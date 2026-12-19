@@ -133,8 +133,8 @@ The numbers are in `parks/params.json`.
 - `parks/out/<COUNTRY>.html` - a standalone spot-check map (Leaflet + OpenStreetMap tiles) with the smallest and the tightest circles listed.
 
 How to run: **Actions** -> **parks** -> **Run workflow**, pick a group (same groups as for the pet places; regions of countries without a city list are skipped), wait for the commit.
-The workflow starts a PostGIS service container, downloads each region from Geofabrik, filters it with `osmium tags-filter`, cuts one extract per city with
-`osmium extract` (in batches), exports it with `osmium export` and computes the circles; the large `.pbf` is deleted right after each region.
+The workflow starts a PostGIS service container, downloads each region from Geofabrik, filters it with `osmium tags-filter`, exports the filtered file ONCE with `osmium export`,
+loads the features into an indexed table of the scratch database and computes the circles city by city from that table (no per-city `osmium` run); the large `.pbf` is deleted right after each region.
 All parts of a country must be processed in the same run (a file may not shrink to less than half without `--allow-shrink`). The workflow is independent of the other two.
 Locally (needs `osmium`, the Node dependency of `parks/package.json` and a PostGIS database whose name contains `scratch`, `tmp`, `temp` or `parks`):
 

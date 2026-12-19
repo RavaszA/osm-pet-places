@@ -3,20 +3,21 @@
 //
 //  1) REGION: one downloaded region (.pbf) -> a part file in --parts-dir (the large .pbf can be deleted afterwards)
 //     node parks/scripts/build-parks.mjs --region europe/hungary --index work/index-v1.json --pbf hungary-latest.osm.pbf --parts-dir work/parts --pg-url postgres://.../parks_scratch
-//       [--work-dir <dir>] [--only id1,id2] [--statement-timeout 300] [--batch 10] [--strategy complete_ways|smart] [--city-seq-dir <dir>] [--cities-dir parks/cities] [--params parks/params.json]
-//     Steps: osmium tags-filter (green areas + excluding features) -> per batch of cities one `osmium extract` (bounding boxes; the strategy is --strategy, default complete_ways; the batch
-//     extracts are deleted right after the batch, and free memory/disk is logged per batch)
-//     -> per city `osmium export` (GeoJSON sequence) -> classification -> PostGIS (TEMP tables of a scratch database) -> circles.
+//       [--work-dir <dir>] [--only id1,id2] [--statement-timeout 300] [--city-seq-dir <dir>] [--cities-dir parks/cities] [--params parks/params.json]
+//     Steps: osmium tags-filter (green areas + excluding features) -> ONE `osmium export` of the whole filtered file (GeoJSON sequence, streamed) -> loaded once into an unlogged
+//     feature table of the scratch database with a GiST index (dropped at the end) -> per city: the features meeting the city's bounding box (the circle box + the exclusion buffer + 25 m,
+//     the same area the former per-city extract covered) -> classification -> PostGIS (TEMP tables) -> circles. No per-city osmium run: memory does not depend on the number of cities.
 //     --only: just these city ids (a small trial run; only [a-z0-9-] and commas). --statement-timeout <seconds> (default 300; 0 = none): a city whose PostGIS work takes longer is skipped
 //     (stats.timeout = 1, no circles) and the run goes on. Every city is logged: loaded areas/excluding features, WKT size, PostGIS time.
-//     --city-seq-dir keeps the per-city GeoJSON sequences (<id>.geojsonseq) for checks.
+//     --city-seq-dir keeps the per-city GeoJSON sequences (<id>.geojsonseq) for checks. (--batch and --strategy of the former extract-based version are ignored.)
 //  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html (per country: parts merged, a green area shared by cities kept once)
 //     node parks/scripts/build-parks.mjs --merge --parts-dir work/parts [--data-dir parks/data] [--out-dir parks/out] [--countries HU,GB] [--allow-shrink]
 //
 // Needs `osmium` (osmium-tool) for REGION. The pg package (parks/package.json) and a PostGIS database whose name contains scratch, tmp, temp or parks
 // (--pg-url or PARKS_DATABASE_URL). Output is deterministic. Data: (c) OpenStreetMap contributors, ODbL.
-import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, readdirSync, copyFileSync, statSync } from 'node:fs';
-import { spawnSync } from 'node:child_process';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, readdirSync, statSync } from 'node:fs';
+import { spawnSync, spawn } from 'node:child_process';
+import { createInterface } from 'node:readline';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -25,6 +26,7 @@ import { parseRegionIndex, regionPartName, REGION_PATH_RE } from '../../scripts/
 import {
   OSMIUM_FILTERS, classifyGeoJsonLines, computeCircles, cityBbox, mergeParts, dedupeSharedParks, buildCountryFile, renderCountryFile,
   validateParams, parseCityList, assertScratchDatabase, ODBL_NOTICE, isStatementTimeout, wktBytes,
+  loadFeatureTable, dropFeatureTable, featureLinesInBox, FEATURE_TABLE,
 } from './parks-lib.mjs';
 import { renderParksHtml, suggestSpotChecks } from './parks-html.mjs';
 
@@ -56,13 +58,6 @@ export function runOsmium(args, run = spawnSync) {
   if (r.status !== 0) throw new Error(`osmium failed (osmium ${args[0]}, exit code ${r.status}): ${String(r.stderr ?? '').trim()}`);
 }
 
-/** The osmium extract configuration of one batch: a bounding box per city, written to <dir>/c<i>.osm.pbf. */
-export function extractConfig(dir, cities, marginM) {
-  return { directory: dir, extracts: cities.map((c, i) => ({ output: `c${i}.osm.pbf`, bbox: cityBbox(c, c.radiusM, marginM) })) };
-}
-
-export const EXTRACT_STRATEGIES = ['complete_ways', 'smart'];
-
 /** One line of free memory (and disk of the working directory), to see the cause if the runner is ever shut down. */
 function resourceLine(dir) {
   let disk = '';
@@ -73,41 +68,41 @@ function resourceLine(dir) {
   return `free memory ${Math.round(os.freemem() / 1048576)} MB of ${Math.round(os.totalmem() / 1048576)} MB${disk}`;
 }
 
-const lineReader = (file) => readFileSync(file, 'utf-8').split('\n');
+/**
+ * The lines of ONE `osmium export` of a whole (filtered) file, streamed: GeoJSON sequence, linestring and polygon geometries, ids as w<n> / a<n> (type_id).
+ * An async generator; a failed or missing osmium is an error with the exact command (raised after the last line).
+ */
+export async function* osmiumExportLines(pbf, spawnFn = spawn) {
+  const args = ['export', pbf, '-f', 'geojsonseq', '--geometry-types=linestring,polygon', '-u', 'type_id'];
+  const child = spawnFn('osmium', args, { stdio: ['ignore', 'pipe', 'pipe'] });
+  let stderr = '';
+  child.stderr.on('data', (d) => { if (stderr.length < 4000) stderr += d; });
+  const done = new Promise((resolve) => { child.on('error', (e) => resolve({ error: e })); child.on('close', (code) => resolve({ code })); });
+  yield* createInterface({ input: child.stdout, crlfDelay: Infinity });
+  const r = await done;
+  if (r.error?.code === 'ENOENT') throw new Error(`osmium was not found. Install: apt-get install -y osmium-tool, then run: osmium ${args.join(' ')}`);
+  if (r.error) throw r.error;
+  if (r.code !== 0) throw new Error(`osmium failed (osmium export, exit code ${r.code}): ${stderr.trim()}`);
+}
 
-/** Processes one batch of cities from the filtered file. @returns Record<cityId, { circles, stats }> */
-async function processBatch({ client, filtered, batch, workDir, params, citySeqDir, strategy, statementTimeoutMs }) {
-  const dir = path.join(workDir, 'extracts');
-  rmSync(dir, { recursive: true, force: true });
-  mkdirSync(dir, { recursive: true });
-  const cfgFile = path.join(workDir, 'extract.json');
+/** One city: its features from the region table, classification, PostGIS. @returns { circles, stats } */
+async function processCity({ client, city, params, citySeqDir, statementTimeoutMs }) {
   // the loaded area is wider than the analysed circle box by the exclusion buffer plus a safety margin: every excluding feature that can touch a clipped park is inside
   const margin = params.exclusionBufferM + 25;
-  writeFileSync(cfgFile, JSON.stringify(extractConfig(dir, batch, margin)));
-  runOsmium(['extract', '-c', cfgFile, '-s', strategy, '--overwrite', filtered]);
-  const out = {};
-  for (let i = 0; i < batch.length; i++) {
-    const city = batch[i];
-    const pbf = path.join(dir, `c${i}.osm.pbf`);
-    const seq = path.join(dir, `c${i}.geojsonseq`);
-    runOsmium(['export', pbf, '-f', 'geojsonseq', '--geometry-types=linestring,polygon', '-u', 'type_id', '-o', seq, '--overwrite']);
-    if (citySeqDir) { mkdirSync(citySeqDir, { recursive: true }); copyFileSync(seq, path.join(citySeqDir, `${city.id}.geojsonseq`)); }
-    const feats = classifyGeoJsonLines(lineReader(seq), { lat: city.lat, lon: city.lon, radiusM: city.radiusM });
-    console.log(`  city ${city.id}: ${feats.parks.length} green areas, ${feats.excl.length} excluding features, WKT ${Math.round((wktBytes(feats.parks) + wktBytes(feats.excl)) / 1024)} kB; PostGIS ...`);
-    const t0 = Date.now();
-    try {
-      const r = await computeCircles(client, city, feats, params, params.minRadiusM, { clipBbox: cityBbox(city, city.radiusM, 0), statementTimeoutMs });
-      out[city.id] = { circles: r.circles, stats: { ...r.stats, lines: feats.stats.lines, bad: feats.stats.bad } };
-      console.log(`  city ${city.id}: ${r.circles.length} circles, PostGIS ${((Date.now() - t0) / 1000).toFixed(1)} s`);
-    } catch (err) {
-      if (!isStatementTimeout(err)) throw err;
-      out[city.id] = { circles: [], stats: { timeout: 1, lines: feats.stats.lines, bad: feats.stats.bad } };
-      console.warn(`  city ${city.id}: TIMEOUT after ${((Date.now() - t0) / 1000).toFixed(1)} s (statement timeout ${statementTimeoutMs / 1000} s) - skipped, no circles`);
-    }
-    rmSync(pbf, { force: true }); rmSync(seq, { force: true });
+  const lines = await featureLinesInBox(client, cityBbox(city, city.radiusM, margin));
+  if (citySeqDir) { mkdirSync(citySeqDir, { recursive: true }); writeFileSync(path.join(citySeqDir, `${city.id}.geojsonseq`), lines.map((l) => `${l}\n`).join('')); }
+  const feats = classifyGeoJsonLines(lines, { lat: city.lat, lon: city.lon, radiusM: city.radiusM });
+  console.log(`  city ${city.id}: ${feats.parks.length} green areas, ${feats.excl.length} excluding features, WKT ${Math.round((wktBytes(feats.parks) + wktBytes(feats.excl)) / 1024)} kB; PostGIS ...`);
+  const t0 = Date.now();
+  try {
+    const r = await computeCircles(client, city, feats, params, params.minRadiusM, { clipBbox: cityBbox(city, city.radiusM, 0), statementTimeoutMs });
+    console.log(`  city ${city.id}: ${r.circles.length} circles, PostGIS ${((Date.now() - t0) / 1000).toFixed(1)} s`);
+    return { circles: r.circles, stats: { ...r.stats, lines: feats.stats.lines, bad: feats.stats.bad } };
+  } catch (err) {
+    if (!isStatementTimeout(err)) throw err;
+    console.warn(`  city ${city.id}: TIMEOUT after ${((Date.now() - t0) / 1000).toFixed(1)} s (statement timeout ${statementTimeoutMs / 1000} s) - skipped, no circles`);
+    return { circles: [], stats: { timeout: 1, lines: feats.stats.lines, bad: feats.stats.bad } };
   }
-  rmSync(dir, { recursive: true, force: true }); // the batch extracts are not needed any more
-  return out;
 }
 
 function readParams(file) { return validateParams(JSON.parse(readFileSync(file, 'utf-8'))); }
@@ -133,33 +128,34 @@ async function regionMode(args) {
   const pgUrl = args['pg-url'] ?? process.env.PARKS_DATABASE_URL;
   if (!pgUrl) throw new Error('Required: --pg-url or PARKS_DATABASE_URL (a scratch PostGIS database).');
   assertScratchDatabase(pgUrl);
-  const batchSize = args.batch ? Number(args.batch) : 10;
-  if (!Number.isInteger(batchSize) || batchSize < 1) throw new Error('--batch must be a positive integer.');
+  for (const k of ['batch', 'strategy']) if (args[k] !== undefined) console.warn(`--${k} is ignored (the region is exported once; there is no per-city extract any more).`);
   const timeoutS = args['statement-timeout'] === undefined ? 300 : Number(args['statement-timeout']);
   if (!Number.isFinite(timeoutS) || timeoutS < 0) throw new Error('--statement-timeout must be a number of seconds (0 = none).');
   const statementTimeoutMs = Math.round(timeoutS * 1000);
-  const strategy = args.strategy ?? 'complete_ways';
-  if (!EXTRACT_STRATEGIES.includes(strategy)) throw new Error(`--strategy must be one of: ${EXTRACT_STRATEGIES.join(', ')}.`);
   const workDir = args['work-dir'] ?? path.join(PARKS_DIR, '..', 'work', 'parks-tmp');
   mkdirSync(workDir, { recursive: true });
   const started = Date.now();
   const filtered = path.join(workDir, 'filtered.osm.pbf');
   runOsmium(['tags-filter', args.pbf, ...OSMIUM_FILTERS, '-o', filtered, '--overwrite']);
-  console.log(`${region}: filtered to ${(statSync(filtered).size / 1e6).toFixed(1)} MB; ${cities.length} cities of ${country}; strategy ${strategy}, batch ${batchSize}; ${resourceLine(workDir)}.`);
+  console.log(`${region}: filtered to ${(statSync(filtered).size / 1e6).toFixed(1)} MB; ${cities.length} cities of ${country}; ${resourceLine(workDir)}.`);
   const client = new pg.Client({ connectionString: pgUrl });
   await client.connect();
   const result = {};
   try {
     await client.query('CREATE EXTENSION IF NOT EXISTS postgis');
-    for (let i = 0; i < cities.length; i += batchSize) {
-      const batch = cities.slice(i, i + batchSize);
-      Object.assign(result, await processBatch({ client, filtered, batch, workDir, params, citySeqDir: args['city-seq-dir'], strategy, statementTimeoutMs }));
-      console.log(`  ${Math.min(i + batchSize, cities.length)}/${cities.length} cities done; ${resourceLine(workDir)}`);
+    const tLoad = Date.now();
+    const load = await loadFeatureTable(client, osmiumExportLines(filtered), { log: (m) => console.log(`${m}; ${resourceLine(workDir)}`) });
+    const size = (await client.query(`SELECT pg_size_pretty(pg_total_relation_size('${FEATURE_TABLE}')) AS s`)).rows[0].s;
+    console.log(`${region}: exported once: ${load.lines} lines, ${load.loaded} loaded into the feature table (${size}, indexed) in ${Math.round((Date.now() - tLoad) / 1000)} s; bad ${load.bad}, failed ${load.failed}; ${resourceLine(workDir)}`);
+    let n = 0;
+    for (const city of cities) {
+      result[city.id] = await processCity({ client, city, params, citySeqDir: args['city-seq-dir'], statementTimeoutMs });
+      if (++n % 10 === 0 || n === cities.length) console.log(`  ${n}/${cities.length} cities done; ${resourceLine(workDir)}`);
     }
   } finally {
+    await dropFeatureTable(client).catch(() => {});
     await client.end();
     rmSync(filtered, { force: true });
-    rmSync(path.join(workDir, 'extracts'), { recursive: true, force: true });
   }
   mkdirSync(args['parts-dir'], { recursive: true });
   const dest = path.join(args['parts-dir'], `${regionPartName(region)}.json`);

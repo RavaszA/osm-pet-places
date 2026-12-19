@@ -183,6 +183,84 @@ export function classifyGeoJsonLines(lines, within = null) {
   return { parks, excl, stats };
 }
 
+// ---------- one feature table per region ----------
+
+/**
+ * Prepares one exported line for the region feature table. Returns { skip: true } for a line that cannot matter (a node, a footpath, an untagged area ...),
+ * { bad: true } for an unusable one (the same checks as classifyGeoJsonLines), else { row: { id, props, geom } } (props and geom are JSON texts).
+ * A line is kept when classifyGeoJsonLines could take a green area or an excluding feature from it, so the classification of the kept lines is unchanged.
+ */
+export function parseLoadableLine(raw) {
+  const text = cleanLine(raw);
+  if (text === '') return { empty: true, skip: true };
+  let f;
+  try { f = JSON.parse(text); } catch { return { bad: true }; }
+  const id = parseOsmId(f?.id);
+  if (!id) return { skip: true };
+  const tags = f?.properties;
+  const g = f?.geometry;
+  if (tags === null || typeof tags !== 'object' || !g) return { bad: true };
+  const isArea = g.type === 'Polygon' || g.type === 'MultiPolygon';
+  const isLine = g.type === 'LineString' || g.type === 'MultiLineString';
+  if (id.area !== isArea || (!isArea && !isLine) || geometryToWkt(g) === null) return { bad: true };
+  if (!(id.area && parkKind(tags)) && !exclusionKind(tags)) return { skip: true };
+  return { row: { id: f.id, props: JSON.stringify(tags), geom: JSON.stringify(g) } };
+}
+
+export const FEATURE_TABLE = 'osm_feat';
+const LOAD_ROWS = 2000;
+const LOAD_BYTES = 8 * 1024 * 1024;
+
+/**
+ * Loads the (async) lines of one region ONCE into an unlogged table of the scratch database (load order, id, props, geom) and indexes it (GiST on geom).
+ * Streams: only one batch of rows is in memory. Drop it with dropFeatureTable. @returns { lines, loaded, bad, failed }
+ */
+export async function loadFeatureTable(client, lines, { log = () => {} } = {}) {
+  await client.query(`DROP TABLE IF EXISTS ${FEATURE_TABLE}`);
+  await client.query(`CREATE UNLOGGED TABLE ${FEATURE_TABLE} (seq bigint GENERATED ALWAYS AS IDENTITY, id text NOT NULL, props text NOT NULL, geom geometry(Geometry, 4326) NOT NULL)`);
+  const stats = { lines: 0, loaded: 0, bad: 0, failed: 0 };
+  let batch = [], bytes = 0;
+  const insert = (rows) => client.query(
+    `INSERT INTO ${FEATURE_TABLE} (id, props, geom) SELECT t.i, t.p, ST_SetSRID(ST_GeomFromGeoJSON(t.g), 4326) FROM unnest($1::text[], $2::text[], $3::text[]) WITH ORDINALITY AS t(i, p, g, n) ORDER BY t.n`,
+    [rows.map((r) => r.id), rows.map((r) => r.props), rows.map((r) => r.geom)]);
+  const flush = async () => {
+    if (batch.length === 0) return;
+    const rows = batch; batch = []; bytes = 0;
+    try { await insert(rows); stats.loaded += rows.length; } catch {
+      // one unusable geometry must not stop a country: retry row by row and skip the failing ones
+      for (const r of rows) {
+        try { await insert([r]); stats.loaded++; } catch (e) { stats.failed++; log(`  WARN feature ${r.id} skipped (${String(e.message).split('\n')[0]})`); }
+      }
+    }
+  };
+  let nextLog = 500000;
+  for await (const raw of lines) {
+    const r = parseLoadableLine(raw);
+    if (r.empty) continue;
+    stats.lines++;
+    if (r.bad) stats.bad++;
+    if (r.row) {
+      batch.push(r.row); bytes += r.row.props.length + r.row.geom.length;
+      if (batch.length >= LOAD_ROWS || bytes >= LOAD_BYTES) await flush();
+    }
+    if (stats.lines >= nextLog) { nextLog += 500000; log(`  ... ${stats.lines} lines read, ${stats.loaded} loaded`); }
+  }
+  await flush();
+  await client.query(`SET maintenance_work_mem = '256MB'`);
+  await client.query(`CREATE INDEX ${FEATURE_TABLE}_geom ON ${FEATURE_TABLE} USING gist (geom)`);
+  await client.query(`ANALYZE ${FEATURE_TABLE}`);
+  return stats;
+}
+
+export const dropFeatureTable = (client) => client.query(`DROP TABLE IF EXISTS ${FEATURE_TABLE}`);
+
+/** The features whose bounding box meets `box` ([minLon, minLat, maxLon, maxLat]), in load order, as GeoJSON lines for classifyGeoJsonLines. */
+export async function featureLinesInBox(client, box) {
+  const r = await client.query(
+    `SELECT id, props, ST_AsGeoJSON(geom, 7) AS g FROM ${FEATURE_TABLE} WHERE geom && ST_MakeEnvelope($1::float8, $2::float8, $3::float8, $4::float8, 4326) ORDER BY seq`, box);
+  return r.rows.map((x) => `{"id":${JSON.stringify(x.id)},"properties":${x.props},"geometry":${x.g}}`);
+}
+
 // ---------- PostGIS ----------
 
 /** Output rounding: the circle stays inside the remainder after rounding. */
