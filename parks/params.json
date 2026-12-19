@@ -1,0 +1,6 @@
+{
+  "minAreaM2": 5000,
+  "exclusionBufferM": 15,
+  "maxPerCity": 10,
+  "minRadiusM": 28.05354318465103
+}

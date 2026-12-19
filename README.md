@@ -109,3 +109,40 @@ country in one run, multi-country regions and `--allow-shrink` apply as for the 
 The data is © OpenStreetMap contributors, available under the
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) (see `LICENSE-DATA.md`).
 The scripts are MIT licensed (see `LICENSE`).
+
+## Parks: free circles in green areas
+
+For every city of a country (the lists are in `parks/cities/<COUNTRY>.json`) the `parks` workflow finds the largest circles that fit inside
+public green areas, away from roads, water, railways, schools, playgrounds, forests and private land.
+
+| Input | OSM tags |
+|---|---|
+| Green areas | `leisure=park`, `garden`, `recreation_ground`, `common`, `nature_reserve`, `dog_park`; `landuse=recreation_ground`, `village_green`, `grass`, `meadow` (not with `access=private` / `no`) |
+| Excluded features | `natural=water`; any `waterway`; `highway` except `footway`, `path`, `cycleway`, `pedestrian`, `track`; any `railway`; `amenity=school` / `kindergarten`; `leisure=playground`; `landuse=forest`, `natural=wood`; anything with `access=private` / `no` |
+
+Roads, railways and waterways count as lines (a closed ring road is a ring, not a filled area); water, forests, schools and the like count as areas.
+Every excluding feature is buffered by `exclusionBufferM`; the circle is the maximum inscribed circle of what is left of a green area
+(computed with PostGIS on a throw-away database). Areas smaller than `minAreaM2` and circles smaller than `minRadiusM` are dropped; at most
+`maxPerCity` circles are kept per city (largest area first). A green area inside the radius of several cities stays with the city whose centre is nearest to it.
+The numbers are in `parks/params.json`.
+
+- `parks/cities/<COUNTRY>.json` - one city per line: `[id, lon, lat, radiusM]`. The city centres come from [GeoNames](https://www.geonames.org) (CC BY 4.0).
+- `parks/data/<COUNTRY>.json` - `{ "version", "country", "source", "cities": { "<id>": [ { "name", "center": [lon, lat], "radiusM", "source": "osm", "ref" }, ... ] } }`,
+  one circle per line. `name` is `null` for an unnamed area; `ref` is `way/123` or `relation/456`. A city without a suitable area has an empty list.
+  The output is deterministic; `version` only increases when the content changes.
+- `parks/out/<COUNTRY>.html` - a standalone spot-check map (Leaflet + OpenStreetMap tiles) with the smallest and the tightest circles listed.
+
+How to run: **Actions** -> **parks** -> **Run workflow**, pick a group (same groups as for the pet places; regions of countries without a city list are skipped), wait for the commit.
+The workflow starts a PostGIS service container, downloads each region from Geofabrik, filters it with `osmium tags-filter`, cuts one extract per city with
+`osmium extract` (in batches), exports it with `osmium export` and computes the circles; the large `.pbf` is deleted right after each region.
+All parts of a country must be processed in the same run (a file may not shrink to less than half without `--allow-shrink`). The workflow is independent of the other two.
+Locally (needs `osmium`, the Node dependency of `parks/package.json` and a PostGIS database whose name contains `scratch`, `tmp`, `temp` or `parks`):
+
+```sh
+npm ci --prefix parks
+node parks/scripts/build-parks.mjs --region europe/hungary --index index-v1.json --pbf hungary-latest.osm.pbf --parts-dir work/parts --pg-url postgres://user:pass@localhost/parks_scratch
+node parks/scripts/build-parks.mjs --merge --parts-dir work/parts
+```
+
+`parks/scripts/make-sample.mjs` writes a small synthetic OSM file (invented geometry) for trying the pipeline without a download.
+The scripts `parks/scripts/*.mjs` use only `scripts/pet-places-lib.mjs` (region index parsing) besides Node.js built-ins and `pg`.

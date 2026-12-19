@@ -1,0 +1,418 @@
+// parks/scripts/parks-lib.mjs - the largest free circle inside public green areas, away from roads, water and other excluded features.
+//
+// Input: lines of `osmium export -f geojsonseq --geometry-types=linestring,polygon -u type_id` (one GeoJSON Feature per line; `id` is w<n> for a way
+// as a line and a<n> for an area; `properties` are the OSM tags). Classification and radius selection are pure functions; the geometry
+// (buffer, difference, maximum inscribed circle) is computed in PostGIS on TEMP tables of a scratch database (nothing is stored permanently).
+// No other geometry library is used.
+// Data: (c) OpenStreetMap contributors, ODbL - the output is a derived database.
+export const ODBL_NOTICE = 'Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)';
+
+// ---------- classification ----------
+
+/** Public green areas (tag -> allowed values). `access=private|no` excludes any of them. */
+export const PARK_TAGS = {
+  leisure: ['park', 'garden', 'recreation_ground', 'common', 'nature_reserve', 'dog_park'],
+  landuse: ['recreation_ground', 'village_green', 'grass', 'meadow'],
+};
+/** Roads of these types are NOT excluded (footpaths and cycle tracks). */
+export const WALKABLE_HIGHWAYS = ['footway', 'path', 'cycleway', 'pedestrian', 'track'];
+export const SCHOOL_AMENITIES = ['school', 'kindergarten'];
+export const FOREST_TAGS = { landuse: ['forest'], natural: ['wood'] };
+
+/** The `osmium tags-filter` expressions: green areas and everything that can exclude them. Referenced nodes/members are kept by osmium. */
+export const OSMIUM_FILTERS = [
+  `nwr/leisure=${PARK_TAGS.leisure.join(',')}`,
+  `nwr/landuse=${[...PARK_TAGS.landuse, ...FOREST_TAGS.landuse].join(',')}`,
+  `nwr/natural=water,${FOREST_TAGS.natural.join(',')}`,
+  'nwr/waterway',
+  'w/highway',
+  'nwr/railway',
+  `nwr/amenity=${SCHOOL_AMENITIES.join(',')}`,
+  'nwr/leisure=playground',
+  'nwr/access=private,no',
+];
+
+const isPrivate = (t) => t.access === 'private' || t.access === 'no';
+
+/** @returns {string|null} the green area type (e.g. "leisure=park"), or null */
+export function parkKind(tags) {
+  if (!tags || isPrivate(tags)) return null;
+  for (const [k, vals] of Object.entries(PARK_TAGS)) if (vals.includes(tags[k])) return `${k}=${tags[k]}`;
+  return null;
+}
+
+/** @returns {string|null} why the feature excludes its surroundings (water | road | railway | school | playground | forest | private), or null */
+export function exclusionKind(tags) {
+  if (!tags) return null;
+  if (tags.natural === 'water' || tags.waterway) return 'water';
+  if (tags.highway && !WALKABLE_HIGHWAYS.includes(tags.highway)) return 'road';
+  if (tags.railway) return 'railway';
+  if (SCHOOL_AMENITIES.includes(tags.amenity)) return 'school';
+  if (tags.leisure === 'playground') return 'playground';
+  if (FOREST_TAGS.landuse.includes(tags.landuse) || FOREST_TAGS.natural.includes(tags.natural)) return 'forest';
+  if (isPrivate(tags)) return 'private';
+  return null;
+}
+
+/** Whether a closed way with these tags is an area (roads, railways and waterways stay lines unless they say `area=yes` / are a riverbank or dock). */
+export function areaLike(tags) {
+  if (tags.highway || tags.railway) return tags.area === 'yes';
+  if (tags.waterway) return tags.waterway === 'riverbank' || tags.waterway === 'dock';
+  return true;
+}
+
+/** osmium ids: w<n> = way (line), a<n> = area (even: closed way n/2, odd: multipolygon relation (n-1)/2). @returns { ref: 'way/123' | 'relation/456', area: boolean } or null */
+export function parseOsmId(id) {
+  const m = typeof id === 'string' ? /^([wa])([0-9]+)$/.exec(id) : null;
+  if (!m) return null;
+  const n = Number(m[2]);
+  if (!Number.isSafeInteger(n)) return null;
+  if (m[1] === 'w') return { ref: `way/${n}`, area: false };
+  return { ref: n % 2 === 0 ? `way/${n / 2}` : `relation/${(n - 1) / 2}`, area: true };
+}
+
+// ---------- geometry -> WKT, distance ----------
+
+const pt = (c) => `${c[0]} ${c[1]}`;
+const ringWkt = (r) => `(${r.map(pt).join(', ')})`;
+const polyWkt = (p) => `(${p.map(ringWkt).join(', ')})`;
+
+/** GeoJSON geometry -> WKT (Polygon, MultiPolygon, LineString, MultiLineString) or null. */
+export function geometryToWkt(g) {
+  if (!g || !Array.isArray(g.coordinates)) return null;
+  switch (g.type) {
+    case 'Polygon': return `POLYGON${polyWkt(g.coordinates)}`;
+    case 'MultiPolygon': return `MULTIPOLYGON(${g.coordinates.map(polyWkt).join(', ')})`;
+    case 'LineString': return `LINESTRING${ringWkt(g.coordinates)}`;
+    case 'MultiLineString': return `MULTILINESTRING(${g.coordinates.map(ringWkt).join(', ')})`;
+    default: return null;
+  }
+}
+
+/** Local planar projection (metres) around a centre: equirectangular, good to a fraction of a percent over 15 km. */
+function localXY(center) {
+  const k = Math.cos((center.lat * Math.PI) / 180);
+  return (c) => [(c[0] - center.lon) * 111320 * k, (c[1] - center.lat) * 111320];
+}
+
+function segDist2(px, py, a, b) {
+  const dx = b[0] - a[0], dy = b[1] - a[1];
+  const len2 = dx * dx + dy * dy;
+  const t = len2 === 0 ? 0 : Math.max(0, Math.min(1, ((px - a[0]) * dx + (py - a[1]) * dy) / len2));
+  const ex = a[0] + t * dx - px, ey = a[1] + t * dy - py;
+  return ex * ex + ey * ey;
+}
+function inRing(x, y, ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+
+/** Distance (m) from the centre to a Polygon / MultiPolygon: 0 if the centre is inside (and not in a hole); else the distance to the nearest edge. */
+export function distanceToAreaM(center, geometry) {
+  const proj = localXY(center);
+  const polys = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
+  let best = Infinity;
+  for (const poly of polys) {
+    const rings = poly.map((r) => r.map(proj));
+    if (inRing(0, 0, rings[0]) && !rings.slice(1).some((h) => inRing(0, 0, h))) return 0;
+    for (const r of rings) for (let i = 1; i < r.length; i++) best = Math.min(best, segDist2(0, 0, r[i - 1], r[i]));
+  }
+  return Math.sqrt(best);
+}
+
+// ---------- GeoJSON lines -> { parks, excl } ----------
+
+const cleanLine = (l) => l.replace(/^\u001e/, '').trim();
+
+/**
+ * Classifies exported features. Green areas come from the area form (a<n>) only. A feature that excludes its surroundings is taken once:
+ * as an area if its tags say area (water, forest, school, ...), as a line otherwise (road, railway, waterway; a closed ring road stays a ring line,
+ * although osmium also reports its inside as an area). A closed line whose tags say area is skipped (its area form is in the input); an unclosed one stays a line.
+ * A green area is also an exclusion if its own tags say so; it keeps both roles.
+ * @param {Iterable<string>} lines
+ * @param {{ lat: number, lon: number, radiusM: number }} [within] only green areas within this distance of the centre are kept (excluding features are not limited)
+ * @returns {{ parks: {ref,name,kind,wkt,rel}[], excl: {ref,kind,wkt,rel,line}[], stats: { lines: number, bad: number } }}
+ */
+export function classifyGeoJsonLines(lines, within = null) {
+  const parks = [], excl = [];
+  const seen = new Set();
+  const stats = { lines: 0, bad: 0 };
+  for (const raw of lines) {
+    const text = cleanLine(raw);
+    if (text === '') continue;
+    stats.lines++;
+    let f;
+    try { f = JSON.parse(text); } catch { stats.bad++; continue; }
+    const id = parseOsmId(f?.id);
+    const tags = f?.properties;
+    const g = f?.geometry;
+    if (!id) continue; // a node or a relation line: not used
+    if (tags === null || typeof tags !== 'object' || !g) { stats.bad++; continue; }
+    const isArea = g.type === 'Polygon' || g.type === 'MultiPolygon';
+    const isLine = g.type === 'LineString' || g.type === 'MultiLineString';
+    if (id.area !== isArea || (!isArea && !isLine)) { stats.bad++; continue; }
+    const wkt = geometryToWkt(g);
+    if (wkt === null) { stats.bad++; continue; }
+    const ref = id.ref;
+    const pk = id.area ? parkKind(tags) : null;
+    let ek = exclusionKind(tags);
+    if (ek) {
+      const wantsArea = areaLike(tags);
+      if (id.area && !wantsArea) ek = null; // a ring road etc.: its line form is used
+      else if (!id.area && wantsArea) {
+        const c = g.type === 'LineString' ? g.coordinates : null;
+        const closedLine = c !== null && c.length >= 4 && c[0][0] === c[c.length - 1][0] && c[0][1] === c[c.length - 1][1];
+        if (closedLine) ek = null; // the area form carries it
+      }
+    }
+    if (pk && !seen.has(`p:${ref}`)) {
+      if (!within || distanceToAreaM(within, g) <= within.radiusM) {
+        seen.add(`p:${ref}`);
+        parks.push({ ref, name: typeof tags.name === 'string' && tags.name.trim() !== '' ? tags.name.trim() : null, kind: pk, wkt, rel: false });
+      }
+    }
+    if (ek && !seen.has(`e:${ref}`)) { seen.add(`e:${ref}`); excl.push({ ref, kind: ek, wkt, rel: false, line: !id.area }); }
+  }
+  const byRef = (a, b) => (a.ref < b.ref ? -1 : a.ref > b.ref ? 1 : 0);
+  parks.sort(byRef);
+  excl.sort(byRef);
+  return { parks, excl, stats };
+}
+
+// ---------- PostGIS ----------
+
+/** Output rounding: the circle stays inside the remainder after rounding. */
+export const OUT_FORMAT = { centerDecimals: 6, radiusDecimals: 1, radiusShrinkM: 0.2 };
+const round = (x, d) => { const f = 10 ** d; return Math.round(x * f) / f; };
+export const formatRadius = (r) => Math.floor((r - OUT_FORMAT.radiusShrinkM) * 10 ** OUT_FORMAT.radiusDecimals) / 10 ** OUT_FORMAT.radiusDecimals;
+
+/** Azimuthal equidistant projection (metres) centred on the city. */
+export const projString = (lat, lon) => `+proj=aeqd +lat_0=${lat} +lon_0=${lon} +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs`;
+
+/** Bounding box [minLon, minLat, maxLon, maxLat] of the circle of `radiusM` around the centre, widened by `marginM`. */
+export function cityBbox({ lat, lon }, radiusM, marginM = 0) {
+  const r = radiusM + marginM;
+  const dLat = r / 111320;
+  const dLon = r / (111320 * Math.cos((lat * Math.PI) / 180));
+  const f = (x) => Math.round(x * 1e7) / 1e7;
+  return [f(lon - dLon), f(lat - dLat), f(lon + dLon), f(lat + dLat)];
+}
+
+const BATCH = 4000;
+async function insertFeatures(client, table, feats, withLine) {
+  for (let i = 0; i < feats.length; i += BATCH) {
+    const b = feats.slice(i, i + BATCH);
+    if (withLine) {
+      await client.query(`INSERT INTO ${table} (ref, kind, wkt, rel, line) SELECT * FROM unnest($1::text[], $2::text[], $3::text[], $4::bool[], $5::bool[])`,
+        [b.map((f) => f.ref), b.map((f) => f.kind), b.map((f) => f.wkt), b.map((f) => f.rel), b.map((f) => f.line)]);
+    } else {
+      await client.query(`INSERT INTO ${table} (ref, name, kind, wkt, rel) SELECT * FROM unnest($1::text[], $2::text[], $3::text[], $4::text[], $5::bool[])`,
+        [b.map((f) => f.ref), b.map((f) => f.name), b.map((f) => f.kind), b.map((f) => f.wkt), b.map((f) => f.rel)]);
+    }
+  }
+}
+
+/**
+ * One city, one transaction, TEMP tables (ON COMMIT DROP): nothing is stored permanently.
+ * Green areas are cut to `clipBbox` (when given): only the part of a park that lies where the excluding features were loaded can hold a circle.
+ * @param client pg client of a scratch database with PostGIS
+ * @param {{ lat: number, lon: number }} city
+ * @param {{ parks: object[], excl: object[] }} features output of classifyGeoJsonLines
+ * @param {{ minAreaM2: number, exclusionBufferM: number, maxPerCity: number }} params
+ * @param {number} minRadiusM smallest accepted circle radius
+ * @param {{ clipBbox?: number[] }} [opts]
+ * @returns {{ circles: { name: string|null, center: [number, number], radiusM: number, ref: string, areaM2: number, clearanceM: number|null }[], stats: object }}
+ */
+export async function computeCircles(client, city, features, params, minRadiusM, { clipBbox = null } = {}) {
+  const proj = projString(city.lat, city.lon);
+  await client.query('BEGIN');
+  try {
+    await client.query(`CREATE TEMP TABLE cp_park (ref text, name text, kind text, wkt text, rel bool) ON COMMIT DROP`);
+    await client.query(`CREATE TEMP TABLE cp_ex (ref text, kind text, wkt text, rel bool, line bool) ON COMMIT DROP`);
+    await insertFeatures(client, 'cp_park', features.parks, false);
+    await insertFeatures(client, 'cp_ex', features.excl, true);
+    const parkGeom = `ST_MakeValid(ST_Transform(ST_SetSRID(CASE WHEN rel THEN ST_BuildArea(ST_UnaryUnion(ST_GeomFromText(wkt))) ELSE ST_GeomFromText(wkt) END, 4326), $1::text))`;
+    const clipped = clipBbox ? `ST_Intersection(${parkGeom}, ST_Transform(ST_MakeEnvelope($2::float8, $3::float8, $4::float8, $5::float8, 4326), $1::text))` : parkGeom;
+    await client.query(
+      `CREATE TEMP TABLE cp_p ON COMMIT DROP AS
+       SELECT ref, name, kind, g, ST_Area(g) AS area FROM (
+         SELECT ref, name, kind, ST_Multi(ST_CollectionExtract(${clipped}, 3)) AS g FROM cp_park) s
+       WHERE g IS NOT NULL AND NOT ST_IsEmpty(g)`, clipBbox ? [proj, ...clipBbox] : [proj]);
+    await client.query(`CREATE INDEX ON cp_p USING gist (g)`);
+    await client.query(
+      `CREATE TEMP TABLE cp_e ON COMMIT DROP AS
+       SELECT ref, kind, g, ST_Buffer(g, $2::float8) AS gb FROM (
+         SELECT ref, kind, ST_MakeValid(ST_Transform(ST_SetSRID(
+           CASE WHEN rel THEN (CASE WHEN line THEN ST_GeomFromText(wkt) ELSE ST_BuildArea(ST_UnaryUnion(ST_GeomFromText(wkt))) END) ELSE ST_GeomFromText(wkt) END, 4326), $1::text)) AS g
+         FROM cp_ex) s
+       WHERE g IS NOT NULL AND NOT ST_IsEmpty(g)`, [proj, params.exclusionBufferM]);
+    await client.query(`CREATE INDEX ON cp_e USING gist (gb)`);
+    await client.query(`CREATE INDEX ON cp_e USING gist (g)`);
+
+    const total = Number((await client.query(`SELECT count(*) AS n FROM cp_p`)).rows[0].n);
+    const big = await client.query(`SELECT ref FROM cp_p WHERE area >= $1`, [params.minAreaM2]);
+    const stats = { parksFound: total, belowMinArea: total - big.rowCount, fullyExcluded: 0, tooSmall: 0, kept: 0, droppedByMaxPerCity: 0 };
+
+    // park minus the buffered excluding features; per piece the maximum inscribed circle, per park the largest radius
+    const res = await client.query(
+      `WITH big AS (SELECT ref, name, kind, g, area FROM cp_p WHERE area >= $1),
+       rem AS (
+         SELECT b.ref, b.name, b.kind, b.area,
+                ST_Difference(b.g, COALESCE((SELECT ST_Union(e.gb) FROM cp_e e WHERE e.gb && b.g), ST_GeomFromText('POLYGON EMPTY'))) AS g
+         FROM big b),
+       comp AS (
+         SELECT r.ref, r.name, r.kind, r.area, (ST_Dump(r.g)).geom AS g FROM rem r WHERE NOT ST_IsEmpty(r.g)),
+       circ AS (
+         SELECT c.ref, c.name, c.kind, c.area, mic.center, mic.radius
+         FROM comp c, LATERAL (SELECT center, radius FROM ST_MaximumInscribedCircle(c.g)) mic
+         WHERE ST_Area(c.g) >= pi() * $2::float8 * $2::float8),
+       best AS (SELECT DISTINCT ON (ref) ref, name, kind, area, center, radius FROM circ ORDER BY ref, radius DESC)
+       SELECT b.ref, b.name, b.kind, b.area, b.radius,
+              ST_X(ST_Transform(b.center, $3::text, 4326)) AS lon, ST_Y(ST_Transform(b.center, $3::text, 4326)) AS lat,
+              (SELECT min(ST_Distance(b.center, e.g)) FROM cp_e e WHERE ST_DWithin(b.center, e.g, 300)) AS clearance
+       FROM best b ORDER BY b.area DESC, b.ref`, [params.minAreaM2, minRadiusM, proj]);
+    const withCircle = new Map(res.rows.map((r) => [r.ref, r]));
+    const remainingRefs = (await client.query(
+      `SELECT b.ref, ST_IsEmpty(ST_Difference(b.g, COALESCE((SELECT ST_Union(e.gb) FROM cp_e e WHERE e.gb && b.g), ST_GeomFromText('POLYGON EMPTY')))) AS empty
+       FROM cp_p b WHERE b.area >= $1`, [params.minAreaM2])).rows;
+    for (const r of remainingRefs) if (!withCircle.has(r.ref)) { if (r.empty) stats.fullyExcluded++; else stats.tooSmall++; }
+    await client.query('COMMIT');
+
+    const nameCount = new Map();
+    for (const r of res.rows) { if (r.name) nameCount.set(r.name, (nameCount.get(r.name) ?? 0) + 1); }
+    const all = res.rows.filter((r) => Number(r.radius) >= minRadiusM).map((r) => ({
+      // an unnamed green area has name null; a name shared by several areas of the city gets the OSM reference appended
+      name: r.name === null ? null : nameCount.get(r.name) === 1 ? r.name : `${r.name} (${r.ref})`,
+      center: [round(Number(r.lon), OUT_FORMAT.centerDecimals), round(Number(r.lat), OUT_FORMAT.centerDecimals)],
+      radiusM: formatRadius(Number(r.radius)), ref: r.ref, areaM2: Math.round(Number(r.area)),
+      clearanceM: r.clearance === null ? null : Math.round((Number(r.clearance) - Number(r.radius)) * 10) / 10,
+    }));
+    const fitting = all.filter((c) => c.radiusM >= minRadiusM);
+    stats.tooSmall += res.rows.length - fitting.length;
+    const kept = fitting.slice(0, params.maxPerCity);
+    stats.droppedByMaxPerCity = fitting.length - kept.length;
+    stats.kept = kept.length;
+    return { circles: kept, stats };
+  } catch (err) {
+    await client.query('ROLLBACK').catch(() => {});
+    throw err;
+  }
+}
+
+// ---------- merging, de-duplication, output ----------
+
+const byAreaThenRef = (a, b) => b.areaM2 - a.areaM2 || (a.ref < b.ref ? -1 : a.ref > b.ref ? 1 : 0);
+
+/** A name shared by several circles of a city gets the OSM reference appended (null names stay null). */
+export function ensureUniqueNames(circles) {
+  const count = new Map();
+  for (const c of circles) if (c.name !== null) count.set(c.name, (count.get(c.name) ?? 0) + 1);
+  return circles.map((c) => (c.name !== null && count.get(c.name) > 1 && !c.name.endsWith(`(${c.ref})`) ? { ...c, name: `${c.name} (${c.ref})` } : c));
+}
+
+/**
+ * Merges the results of several region parts: per city the circles of all parts, one per `ref` (the larger radius wins),
+ * largest area first, at most `maxPerCity`. @param {Record<string, object[]>[]} parts @returns Record<cityId, circles>
+ */
+export function mergeParts(parts, maxPerCity) {
+  const ids = [...new Set(parts.flatMap((p) => Object.keys(p)))].sort();
+  const out = {};
+  for (const id of ids) {
+    const byRef = new Map();
+    for (const p of parts) for (const c of p[id] ?? []) { const cur = byRef.get(c.ref); if (!cur || c.radiusM > cur.radiusM) byRef.set(c.ref, c); }
+    out[id] = ensureUniqueNames([...byRef.values()].sort(byAreaThenRef).slice(0, maxPerCity));
+  }
+  return out;
+}
+
+/**
+ * A green area that lies in the radius of several cities stays with the city whose centre is nearest to the circle (ties: the smaller city id).
+ * @param {Record<string, object[]>} byCity @param {Map<string, [number, number]>} centers city id -> [lon, lat]
+ * @returns {{ byCity: Record<string, object[]>, dropped: number }}
+ */
+export function dedupeSharedParks(byCity, centers) {
+  const dist2 = (id, c) => {
+    const [lon, lat] = centers.get(id);
+    const k = Math.cos((lat * Math.PI) / 180);
+    return ((c.center[0] - lon) * k) ** 2 + (c.center[1] - lat) ** 2;
+  };
+  const owner = new Map(); // ref -> { id, d }
+  for (const id of Object.keys(byCity).sort()) {
+    for (const c of byCity[id]) {
+      const d = dist2(id, c);
+      const cur = owner.get(c.ref);
+      if (!cur || d < cur.d) owner.set(c.ref, { id, d });
+    }
+  }
+  const out = {}; let dropped = 0;
+  for (const [id, circles] of Object.entries(byCity)) {
+    out[id] = circles.filter((c) => { const keep = owner.get(c.ref).id === id; if (!keep) dropped++; return keep; });
+  }
+  return { byCity: out, dropped };
+}
+
+/** The version: the existing file's if the cities did not change, one higher if they did, 1 without a file. */
+export function nextVersion(existing, cities) {
+  if (!existing) return 1;
+  return JSON.stringify(existing.cities) === JSON.stringify(cities) ? existing.version : existing.version + 1;
+}
+
+/** @param {Record<string, object[]>} byCity circles with name, center, radiusM, ref @returns the file object (every processed city is listed, an empty list = no suitable area) */
+export function buildCountryFile(existing, country, byCity) {
+  const cities = {};
+  for (const id of Object.keys(byCity).sort()) cities[id] = byCity[id].map((c) => ({ name: c.name, center: c.center, radiusM: c.radiusM, source: 'osm', ref: c.ref }));
+  return { version: nextVersion(existing, cities), country, source: ODBL_NOTICE, cities };
+}
+
+/** Deterministic text: cities sorted by id, one circle per line. */
+export function renderCountryFile(data) {
+  const ids = Object.keys(data.cities).sort();
+  const blocks = ids.map((id) => {
+    const parks = data.cities[id];
+    if (parks.length === 0) return `    ${JSON.stringify(id)}: []`;
+    const body = parks.map((p) => `      ${JSON.stringify({ name: p.name, center: p.center, radiusM: p.radiusM, source: p.source, ...(p.ref ? { ref: p.ref } : {}) })}`);
+    return `    ${JSON.stringify(id)}: [\n${body.join(',\n')}\n    ]`;
+  });
+  return `{\n  "version": ${data.version},\n  "country": ${JSON.stringify(data.country)},\n  "source": ${JSON.stringify(data.source)},\n  "cities": {\n${blocks.join(',\n')}\n  }\n}\n`;
+}
+
+// ---------- parameters and city lists ----------
+
+/** @throws if the parameters are not four positive numbers */
+export function validateParams(p) {
+  for (const k of ['minAreaM2', 'exclusionBufferM', 'maxPerCity', 'minRadiusM']) {
+    if (typeof p?.[k] !== 'number' || !Number.isFinite(p[k]) || p[k] <= 0) throw new Error(`params: "${k}" must be a positive number.`);
+  }
+  if (!Number.isInteger(p.maxPerCity)) throw new Error('params: "maxPerCity" must be an integer.');
+  return p;
+}
+
+/** A city list: [[id, lon, lat, radiusM], ...] with unique ids. @returns {{ id, lon, lat, radiusM }[]} */
+export function parseCityList(list) {
+  if (!Array.isArray(list)) throw new Error('The city list must be an array of [id, lon, lat, radiusM].');
+  const seen = new Set();
+  return list.map((row, i) => {
+    if (!Array.isArray(row) || row.length !== 4) throw new Error(`City #${i}: expected [id, lon, lat, radiusM].`);
+    const [id, lon, lat, radiusM] = row;
+    if (typeof id !== 'string' || !/^[A-Za-z0-9_-]+$/.test(id)) throw new Error(`City #${i}: bad id.`);
+    if (seen.has(id)) throw new Error(`City ${id}: duplicate id.`);
+    seen.add(id);
+    if (![lon, lat, radiusM].every(Number.isFinite) || Math.abs(lon) > 180 || Math.abs(lat) > 90 || radiusM <= 0) throw new Error(`City ${id}: bad coordinates or radius.`);
+    return { id, lon, lat, radiusM };
+  });
+}
+
+/** Scratch-database guard: only a database whose name says it is a throw-away one (scratch / tmp / temp / parks) is accepted; the default databases are refused. */
+export function assertScratchDatabase(url) {
+  let name;
+  try { name = decodeURIComponent(new URL(url).pathname.replace(/^\//, '')); } catch { throw new Error('The connection string cannot be parsed (its content is not printed).'); }
+  if (!name) throw new Error('The connection string has no database name.');
+  if (['postgres', 'template0', 'template1'].includes(name) || !/(scratch|tmp|temp|parks)/.test(name)) {
+    throw new Error(`GUARD: "${name}" does not look like a scratch database - use a throw-away PostGIS database whose name contains scratch, tmp, temp or parks.`);
+  }
+  return name;
+}
