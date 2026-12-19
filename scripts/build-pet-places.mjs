@@ -53,7 +53,7 @@ export function parseArgs(argv) {
 export function osmiumCommands(pbf, filteredPbf, geojsonseq) {
   return [
     ['osmium', ['tags-filter', pbf, ...OSMIUM_FILTERS, '-o', filteredPbf, '--overwrite']],
-    ['osmium', ['export', filteredPbf, '-f', 'geojsonseq', '-u', 'type_id', '-o', geojsonseq, '--overwrite']],
+    ['osmium', ['export', filteredPbf, '-f', 'geojsonseq', '--geometry-types=point,polygon', '-u', 'type_id', '-o', geojsonseq, '--overwrite']],
   ];
 }
 

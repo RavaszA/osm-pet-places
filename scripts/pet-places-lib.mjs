@@ -184,10 +184,19 @@ export function cleanName(name, maxNameLength) {
   return [...t].slice(0, maxNameLength).join('').trim() || null;
 }
 
+// osmium exports areas as `a<n>`: even = closed way (w n/2), odd = multipolygon relation (r (n-1)/2).
+export function osmRef(id) {
+  const m = /^a([0-9]+)$/.exec(id);
+  if (!m) return id;
+  const n = Number(m[1]);
+  if (!Number.isSafeInteger(n)) return id;
+  return n % 2 === 0 ? `w${n / 2}` : `r${(n - 1) / 2}`;
+}
+
 /** One GeoJSON feature -> [ref, category, name, lon, lat], or null. */
 export function featureToPlace(f, { maxNameLength, excludeRefs = new Set() }) {
   if (f === null || typeof f !== 'object' || f.type !== 'Feature') return null;
-  const ref = typeof f.id === 'string' ? f.id : null;
+  const ref = typeof f.id === 'string' ? osmRef(f.id) : null;
   if (ref === null || !PET_PLACE_REF_RE.test(ref) || excludeRefs.has(ref)) return null;
   const category = classifyTags(f.properties);
   if (category === null) return null;
