@@ -65,6 +65,45 @@ are self-contained (no dependencies). Wrong places found in the spot-check map c
 |---|---|---|
 | _(none yet - run the workflow)_ | | |
 
+## Road hazards (motorways, motorroads, pedestrian crossings)
+
+A second dataset, built by the **road-hazards** workflow and `scripts/build-road-hazards.mjs`, lists the roads that are
+not meant to be walked along, plus the pedestrian bridges and underpasses next to them.
+
+| Kind | OSM tags |
+|---|---|
+| `motorway` | `highway=motorway` or `motorway_link` |
+| `motorroad` | `highway=trunk`, `trunk_link` or `primary` with `motorroad=yes`; also `trunk` / `trunk_link` with `foot=no` |
+| `crossing` | `highway=footway`, `path`, `steps`, `pedestrian` or `cycleway` (without `foot=no`) on a `bridge` or in a `tunnel`, within a configurable distance of a motorway / motorroad line |
+
+Sections of motorways and motorroads that are themselves `bridge=*` or `tunnel=*` (other than `no`) are left out:
+a pedestrian walks on the ground below a viaduct or above a tunnel. Roads under construction or only proposed are never included.
+
+- `data/road-hazards/<COUNTRY>.json` - one file per ISO 3166-1 alpha-2 country code:
+  `{ "version", "country", "extractDate", "source", "lines": [[ref, kind, [[lon, lat], ...]], ...] }`, one line per row.
+  `ref` is `w123` for an OSM way; a way with more points than `maxVertices` is split into pieces `w123#1`, `w123#2`, ... that share an end point.
+  Coordinates have 6 decimals. The lines are simplified (Douglas-Peucker, `simplifyToleranceM`) and sorted by `ref`; the output is deterministic.
+- `out/road-hazards/<COUNTRY>.html` - a standalone spot-check map (hazard lines red / orange, crossings green).
+- The numeric settings are in `scripts/road-hazards-config.json` and can be overridden on the command line
+  (`--simplify-tolerance-m`, `--max-vertices`, `--crossing-keep-buffer-m`).
+
+How to run: **Actions** -> **road-hazards** -> **Run workflow**, pick a group (same groups as for the pet places), wait for the commit.
+The workflow is independent of `pet-places` (its own download and its own output folders). Locally:
+
+```sh
+node scripts/build-road-hazards.mjs --country HU --pbf hungary-latest.osm.pbf --extract-date 2026-12-19
+```
+
+`--pbf` and `--geojsonseq` can be repeated; a way appearing in two inputs is kept once, by `ref`. The same rules about processing all parts of a
+country in one run, multi-country regions and `--allow-shrink` apply as for the pet places. The files `scripts/build-road-hazards.mjs`,
+`scripts/road-hazards-lib.mjs` and `scripts/road-hazards-html.mjs` use only `scripts/pet-places-lib.mjs` besides Node.js built-ins.
+
+### Road hazards per country
+
+| Country | Lines | Extract date |
+|---|---|---|
+| _(none yet - run the workflow)_ | | |
+
 ## License
 
 The data is © OpenStreetMap contributors, available under the

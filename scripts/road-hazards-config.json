@@ -1,0 +1,9 @@
+{
+  "_comment": "Tuning values of the road hazards extractor (scripts/build-road-hazards.mjs). Each can be overridden on the command line (--simplify-tolerance-m, --max-vertices, --crossing-keep-buffer-m).",
+  "simplifyToleranceM": 3,
+  "_comment_simplifyToleranceM": "Douglas-Peucker tolerance in metres: a simplified line deviates from the OpenStreetMap geometry by at most this much.",
+  "maxVertices": 500,
+  "_comment_maxVertices": "A line has at most this many points; a longer way is split into pieces (ref#1, ref#2, ...) that share their end points.",
+  "crossingKeepBufferM": 50,
+  "_comment_crossingKeepBufferM": "A pedestrian bridge or underpass is kept only if it is within this many metres of a motorway or motorroad line."
+}

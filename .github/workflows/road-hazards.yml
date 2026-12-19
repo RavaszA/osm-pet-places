@@ -1,0 +1,93 @@
+name: road-hazards
+
+# Manual run: Actions -> road-hazards -> Run workflow.
+# Downloads the chosen Geofabrik regions one by one (download -> filter -> delete the .pbf),
+# merges the parts per country and commits data/road-hazards/<COUNTRY>.json and out/road-hazards/<COUNTRY>.html.
+# Independent of the pet-places workflow (separate download, separate output folders).
+on:
+  workflow_dispatch:
+    inputs:
+      group:
+        description: 'Region group (see scripts/regions.json); choose "custom" to use the list below'
+        type: choice
+        default: hu-gb
+        options: [hu-gb, europe, americas, rest, custom]
+      regions:
+        description: 'Only for "custom": comma-separated Geofabrik paths, e.g. europe/hungary,europe/austria (all parts of a country in the same run)'
+        type: string
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: road-hazards
+  cancel-in-progress: false
+
+env:
+  USER_AGENT: osm-pet-places/1.0
+  INDEX_URL: https://download.geofabrik.de/index-v1-nogeom.json
+  PAUSE_SECONDS: '20'
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install osmium
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y osmium-tool
+
+      - name: Select regions
+        env:
+          GROUP: ${{ inputs.group }}
+          REGIONS: ${{ inputs.regions }}
+        run: |
+          mkdir -p work/parts
+          curl -fsSL --retry 5 --retry-delay 30 --retry-connrefused -A "$USER_AGENT" -o work/index-v1.json "$INDEX_URL"
+          echo "Index: $(wc -c < work/index-v1.json) bytes"
+          if [ "$GROUP" = "custom" ]; then
+            node scripts/list-regions.mjs --index work/index-v1.json --regions "$REGIONS" > work/regions.tsv
+          else
+            node scripts/list-regions.mjs --index work/index-v1.json --group "$GROUP" > work/regions.tsv
+          fi
+          echo "Regions to process: $(wc -l < work/regions.tsv)"
+          cat work/regions.tsv
+
+      - name: Download and filter, one region at a time
+        run: |
+          set -euo pipefail
+          while IFS=$'\t' read -r region url; do
+            case "$url" in https://download.geofabrik.de/*) ;; *) echo "Unexpected URL: $url" >&2; exit 1 ;; esac
+            echo "::group::$region"
+            curl -fsSL --retry 5 --retry-delay 60 --retry-connrefused -A "$USER_AGENT" -o work/download.osm.pbf "$url"
+            node scripts/build-road-hazards.mjs --region "$region" --pbf work/download.osm.pbf --parts-dir work/parts --work-dir work/tmp
+            rm -rf work/download.osm.pbf work/tmp
+            echo "::endgroup::"
+            sleep "$PAUSE_SECONDS"
+          done < work/regions.tsv
+
+      - name: Merge parts per country
+        run: |
+          node scripts/build-road-hazards.mjs --index work/index-v1.json --parts-dir work/parts --extract-date "$(date -u +%F)"
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/road-hazards out/road-hazards
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Update road hazards data ($(date -u +%F))"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

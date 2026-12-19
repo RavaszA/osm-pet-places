@@ -1,6 +1,6 @@
 # Data license
 
-The files in `data/` and `out/` are a **derived database** of OpenStreetMap data.
+The files in `data/` and `out/` (pet places and road hazards) are a **derived database** of OpenStreetMap data.
 
 © OpenStreetMap contributors. The data is available under the
 [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
