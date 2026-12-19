@@ -3,8 +3,9 @@
 //
 //  1) REGION: one downloaded region (.pbf) -> a part file in --parts-dir (the large .pbf can be deleted afterwards)
 //     node parks/scripts/build-parks.mjs --region europe/hungary --index work/index-v1.json --pbf hungary-latest.osm.pbf --parts-dir work/parts --pg-url postgres://.../parks_scratch
-//       [--work-dir <dir>] [--only id1,id2] [--batch 100] [--city-seq-dir <dir>] [--cities-dir parks/cities] [--params parks/params.json]
-//     Steps: osmium tags-filter (green areas + excluding features) -> per batch of cities one `osmium extract` (bounding boxes, strategy smart)
+//       [--work-dir <dir>] [--only id1,id2] [--batch 10] [--strategy complete_ways|smart] [--city-seq-dir <dir>] [--cities-dir parks/cities] [--params parks/params.json]
+//     Steps: osmium tags-filter (green areas + excluding features) -> per batch of cities one `osmium extract` (bounding boxes; the strategy is --strategy, default complete_ways; the batch
+//     extracts are deleted right after the batch, and free memory/disk is logged per batch)
 //     -> per city `osmium export` (GeoJSON sequence) -> classification -> PostGIS (TEMP tables of a scratch database) -> circles.
 //     --city-seq-dir keeps the per-city GeoJSON sequences (<id>.geojsonseq) for checks.
 //  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html (per country: parts merged, a green area shared by cities kept once)
@@ -14,6 +15,7 @@
 // (--pg-url or PARKS_DATABASE_URL). Output is deterministic. Data: (c) OpenStreetMap contributors, ODbL.
 import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, readdirSync, copyFileSync, statSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pg from 'pg';
@@ -56,10 +58,22 @@ export function extractConfig(dir, cities, marginM) {
   return { directory: dir, extracts: cities.map((c, i) => ({ output: `c${i}.osm.pbf`, bbox: cityBbox(c, c.radiusM, marginM) })) };
 }
 
+export const EXTRACT_STRATEGIES = ['complete_ways', 'smart'];
+
+/** One line of free memory (and disk of the working directory), to see the cause if the runner is ever shut down. */
+function resourceLine(dir) {
+  let disk = '';
+  try {
+    const r = spawnSync('df', ['-h', '--output=avail', dir], { encoding: 'utf-8' });
+    if (r.status === 0) disk = `, free disk ${String(r.stdout).trim().split('\n').pop().trim()}`;
+  } catch { /* df not available: memory only */ }
+  return `free memory ${Math.round(os.freemem() / 1048576)} MB of ${Math.round(os.totalmem() / 1048576)} MB${disk}`;
+}
+
 const lineReader = (file) => readFileSync(file, 'utf-8').split('\n');
 
 /** Processes one batch of cities from the filtered file. @returns Record<cityId, { circles, stats }> */
-async function processBatch({ client, filtered, batch, workDir, params, citySeqDir }) {
+async function processBatch({ client, filtered, batch, workDir, params, citySeqDir, strategy }) {
   const dir = path.join(workDir, 'extracts');
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
@@ -67,7 +81,7 @@ async function processBatch({ client, filtered, batch, workDir, params, citySeqD
   // the loaded area is wider than the analysed circle box by the exclusion buffer plus a safety margin: every excluding feature that can touch a clipped park is inside
   const margin = params.exclusionBufferM + 25;
   writeFileSync(cfgFile, JSON.stringify(extractConfig(dir, batch, margin)));
-  runOsmium(['extract', '-c', cfgFile, '-s', 'smart', '--overwrite', filtered]);
+  runOsmium(['extract', '-c', cfgFile, '-s', strategy, '--overwrite', filtered]);
   const out = {};
   for (let i = 0; i < batch.length; i++) {
     const city = batch[i];
@@ -80,6 +94,7 @@ async function processBatch({ client, filtered, batch, workDir, params, citySeqD
     out[city.id] = { circles: r.circles, stats: { ...r.stats, lines: feats.stats.lines, bad: feats.stats.bad } };
     rmSync(pbf, { force: true }); rmSync(seq, { force: true });
   }
+  rmSync(dir, { recursive: true, force: true }); // the batch extracts are not needed any more
   return out;
 }
 
@@ -103,14 +118,16 @@ async function regionMode(args) {
   const pgUrl = args['pg-url'] ?? process.env.PARKS_DATABASE_URL;
   if (!pgUrl) throw new Error('Required: --pg-url or PARKS_DATABASE_URL (a scratch PostGIS database).');
   assertScratchDatabase(pgUrl);
-  const batchSize = args.batch ? Number(args.batch) : 100;
+  const batchSize = args.batch ? Number(args.batch) : 10;
   if (!Number.isInteger(batchSize) || batchSize < 1) throw new Error('--batch must be a positive integer.');
+  const strategy = args.strategy ?? 'complete_ways';
+  if (!EXTRACT_STRATEGIES.includes(strategy)) throw new Error(`--strategy must be one of: ${EXTRACT_STRATEGIES.join(', ')}.`);
   const workDir = args['work-dir'] ?? path.join(PARKS_DIR, '..', 'work', 'parks-tmp');
   mkdirSync(workDir, { recursive: true });
   const started = Date.now();
   const filtered = path.join(workDir, 'filtered.osm.pbf');
   runOsmium(['tags-filter', args.pbf, ...OSMIUM_FILTERS, '-o', filtered, '--overwrite']);
-  console.log(`${region}: filtered to ${(statSync(filtered).size / 1e6).toFixed(1)} MB; ${cities.length} cities of ${country}.`);
+  console.log(`${region}: filtered to ${(statSync(filtered).size / 1e6).toFixed(1)} MB; ${cities.length} cities of ${country}; strategy ${strategy}, batch ${batchSize}; ${resourceLine(workDir)}.`);
   const client = new pg.Client({ connectionString: pgUrl });
   await client.connect();
   const result = {};
@@ -118,8 +135,8 @@ async function regionMode(args) {
     await client.query('CREATE EXTENSION IF NOT EXISTS postgis');
     for (let i = 0; i < cities.length; i += batchSize) {
       const batch = cities.slice(i, i + batchSize);
-      Object.assign(result, await processBatch({ client, filtered, batch, workDir, params, citySeqDir: args['city-seq-dir'] }));
-      console.log(`  ${Math.min(i + batchSize, cities.length)}/${cities.length} cities done`);
+      Object.assign(result, await processBatch({ client, filtered, batch, workDir, params, citySeqDir: args['city-seq-dir'], strategy }));
+      console.log(`  ${Math.min(i + batchSize, cities.length)}/${cities.length} cities done; ${resourceLine(workDir)}`);
     }
   } finally {
     await client.end();
