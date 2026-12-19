@@ -264,7 +264,15 @@ export function* readLines(file) {
 /** The lines of several files one after the other (in the given order) - the input of buildPlaces; an element on a border that appears twice is kept once, by `ref`. */
 export function* readLinesOf(files) { for (const f of files) yield* readLines(f); }
 
+// Geofabrik URL layouts: <path>-latest.osm.pbf (old) and <path>/<last segment>-latest.osm.pbf (current); both give the region path.
 const REGION_URL_RE = /^https:\/\/download\.geofabrik\.de\/([a-z0-9_/-]+)-latest\.osm\.pbf$/;
+export function regionPathFromUrl(url) {
+  const m = typeof url === 'string' ? REGION_URL_RE.exec(url) : null;
+  if (!m) return null;
+  const seg = m[1].split('/');
+  if (seg.length >= 2 && seg[seg.length - 1] === seg[seg.length - 2]) seg.pop();
+  return seg.join('/');
+}
 export const REGION_PATH_RE = /^[a-z0-9_]+(?:[-/][a-z0-9_]+)*$/;
 /** Region path (europe/hungary) <-> intermediate file name (europe__hungary). */
 export const regionPartName = (regionPath) => regionPath.replaceAll('/', '__');
@@ -280,11 +288,11 @@ export function parseRegionIndex(index) {
   const map = new Map();
   for (const f of index.features) {
     const url = f?.properties?.urls?.pbf;
-    const m = typeof url === 'string' ? REGION_URL_RE.exec(url) : null;
-    if (!m) continue;
+    const regionPath = regionPathFromUrl(url);
+    if (!regionPath) continue;
     const raw = f.properties['iso3166-1:alpha2'];
     const own = Array.isArray(raw) ? raw.filter((c) => typeof c === 'string' && /^[A-Z]{2}$/.test(c)) : [];
-    map.set(m[1], { path: m[1], url, own });
+    map.set(regionPath, { path: regionPath, url, own });
   }
   for (const r of map.values()) {
     let codes = r.own; let p = r.path;

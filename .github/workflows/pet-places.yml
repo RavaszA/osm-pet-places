@@ -60,8 +60,6 @@ jobs:
           mkdir -p work/parts
           curl -fsSL --retry 5 --retry-delay 30 --retry-connrefused -A "$USER_AGENT" -o work/index-v1.json "$INDEX_URL"
           echo "Index: $(wc -c < work/index-v1.json) bytes"
-          head -c 400 work/index-v1.json; echo
-          grep -o '"pbf" *: *"[^"]*hungary[^"]*"' work/index-v1.json | head -3 || true
           if [ "$GROUP" = "custom" ]; then
             node scripts/list-regions.mjs --index work/index-v1.json --regions "$REGIONS" > work/regions.tsv
           else
