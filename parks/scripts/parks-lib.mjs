@@ -202,6 +202,12 @@ export function cityBbox({ lat, lon }, radiusM, marginM = 0) {
   return [f(lon - dLon), f(lat - dLat), f(lon + dLon), f(lat + dLat)];
 }
 
+/** True when a PostgreSQL error is a cancelled statement (statement_timeout). */
+export const isStatementTimeout = (err) => err?.code === '57014';
+
+/** Total size in bytes of the WKT texts of a feature list (what is sent to PostGIS). */
+export const wktBytes = (feats) => feats.reduce((n, f) => n + Buffer.byteLength(f.wkt ?? ''), 0);
+
 const BATCH = 4000;
 async function insertFeatures(client, table, feats, withLine) {
   for (let i = 0; i < feats.length; i += BATCH) {
@@ -224,13 +230,14 @@ async function insertFeatures(client, table, feats, withLine) {
  * @param {{ parks: object[], excl: object[] }} features output of classifyGeoJsonLines
  * @param {{ minAreaM2: number, exclusionBufferM: number, maxPerCity: number }} params
  * @param {number} minRadiusM smallest accepted circle radius
- * @param {{ clipBbox?: number[] }} [opts]
+ * @param {{ clipBbox?: number[], statementTimeoutMs?: number }} [opts] statementTimeoutMs > 0: every statement of the city is cancelled after that long (the error has code 57014, see isStatementTimeout)
  * @returns {{ circles: { name: string|null, center: [number, number], radiusM: number, ref: string, areaM2: number, clearanceM: number|null }[], stats: object }}
  */
-export async function computeCircles(client, city, features, params, minRadiusM, { clipBbox = null } = {}) {
+export async function computeCircles(client, city, features, params, minRadiusM, { clipBbox = null, statementTimeoutMs = 0 } = {}) {
   const proj = projString(city.lat, city.lon);
   await client.query('BEGIN');
   try {
+    if (statementTimeoutMs > 0) await client.query(`SELECT set_config('statement_timeout', $1::text, true)`, [String(Math.round(statementTimeoutMs))]); // local to this transaction
     await client.query(`CREATE TEMP TABLE cp_park (ref text, name text, kind text, wkt text, rel bool) ON COMMIT DROP`);
     await client.query(`CREATE TEMP TABLE cp_ex (ref text, kind text, wkt text, rel bool, line bool) ON COMMIT DROP`);
     await insertFeatures(client, 'cp_park', features.parks, false);

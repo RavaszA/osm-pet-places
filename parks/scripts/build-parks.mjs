@@ -3,10 +3,12 @@
 //
 //  1) REGION: one downloaded region (.pbf) -> a part file in --parts-dir (the large .pbf can be deleted afterwards)
 //     node parks/scripts/build-parks.mjs --region europe/hungary --index work/index-v1.json --pbf hungary-latest.osm.pbf --parts-dir work/parts --pg-url postgres://.../parks_scratch
-//       [--work-dir <dir>] [--only id1,id2] [--batch 10] [--strategy complete_ways|smart] [--city-seq-dir <dir>] [--cities-dir parks/cities] [--params parks/params.json]
+//       [--work-dir <dir>] [--only id1,id2] [--statement-timeout 300] [--batch 10] [--strategy complete_ways|smart] [--city-seq-dir <dir>] [--cities-dir parks/cities] [--params parks/params.json]
 //     Steps: osmium tags-filter (green areas + excluding features) -> per batch of cities one `osmium extract` (bounding boxes; the strategy is --strategy, default complete_ways; the batch
 //     extracts are deleted right after the batch, and free memory/disk is logged per batch)
 //     -> per city `osmium export` (GeoJSON sequence) -> classification -> PostGIS (TEMP tables of a scratch database) -> circles.
+//     --only: just these city ids (a small trial run; only [a-z0-9-] and commas). --statement-timeout <seconds> (default 300; 0 = none): a city whose PostGIS work takes longer is skipped
+//     (stats.timeout = 1, no circles) and the run goes on. Every city is logged: loaded areas/excluding features, WKT size, PostGIS time.
 //     --city-seq-dir keeps the per-city GeoJSON sequences (<id>.geojsonseq) for checks.
 //  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html (per country: parts merged, a green area shared by cities kept once)
 //     node parks/scripts/build-parks.mjs --merge --parts-dir work/parts [--data-dir parks/data] [--out-dir parks/out] [--countries HU,GB] [--allow-shrink]
@@ -22,7 +24,7 @@ import pg from 'pg';
 import { parseRegionIndex, regionPartName, REGION_PATH_RE } from '../../scripts/pet-places-lib.mjs';
 import {
   OSMIUM_FILTERS, classifyGeoJsonLines, computeCircles, cityBbox, mergeParts, dedupeSharedParks, buildCountryFile, renderCountryFile,
-  validateParams, parseCityList, assertScratchDatabase, ODBL_NOTICE,
+  validateParams, parseCityList, assertScratchDatabase, ODBL_NOTICE, isStatementTimeout, wktBytes,
 } from './parks-lib.mjs';
 import { renderParksHtml, suggestSpotChecks } from './parks-html.mjs';
 
@@ -30,6 +32,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PARKS_DIR = path.join(__dirname, '..');
 const FLAGS = new Set(['merge', 'allow-shrink']);
 const SPOT_CHECKS = 10;
+const ONLY_RE = /^[a-z0-9-]+(,[a-z0-9-]+)*$/;
 
 export function parseArgs(argv) {
   const out = {};
@@ -73,7 +76,7 @@ function resourceLine(dir) {
 const lineReader = (file) => readFileSync(file, 'utf-8').split('\n');
 
 /** Processes one batch of cities from the filtered file. @returns Record<cityId, { circles, stats }> */
-async function processBatch({ client, filtered, batch, workDir, params, citySeqDir, strategy }) {
+async function processBatch({ client, filtered, batch, workDir, params, citySeqDir, strategy, statementTimeoutMs }) {
   const dir = path.join(workDir, 'extracts');
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
@@ -90,8 +93,17 @@ async function processBatch({ client, filtered, batch, workDir, params, citySeqD
     runOsmium(['export', pbf, '-f', 'geojsonseq', '--geometry-types=linestring,polygon', '-u', 'type_id', '-o', seq, '--overwrite']);
     if (citySeqDir) { mkdirSync(citySeqDir, { recursive: true }); copyFileSync(seq, path.join(citySeqDir, `${city.id}.geojsonseq`)); }
     const feats = classifyGeoJsonLines(lineReader(seq), { lat: city.lat, lon: city.lon, radiusM: city.radiusM });
-    const r = await computeCircles(client, city, feats, params, params.minRadiusM, { clipBbox: cityBbox(city, city.radiusM, 0) });
-    out[city.id] = { circles: r.circles, stats: { ...r.stats, lines: feats.stats.lines, bad: feats.stats.bad } };
+    console.log(`  city ${city.id}: ${feats.parks.length} green areas, ${feats.excl.length} excluding features, WKT ${Math.round((wktBytes(feats.parks) + wktBytes(feats.excl)) / 1024)} kB; PostGIS ...`);
+    const t0 = Date.now();
+    try {
+      const r = await computeCircles(client, city, feats, params, params.minRadiusM, { clipBbox: cityBbox(city, city.radiusM, 0), statementTimeoutMs });
+      out[city.id] = { circles: r.circles, stats: { ...r.stats, lines: feats.stats.lines, bad: feats.stats.bad } };
+      console.log(`  city ${city.id}: ${r.circles.length} circles, PostGIS ${((Date.now() - t0) / 1000).toFixed(1)} s`);
+    } catch (err) {
+      if (!isStatementTimeout(err)) throw err;
+      out[city.id] = { circles: [], stats: { timeout: 1, lines: feats.stats.lines, bad: feats.stats.bad } };
+      console.warn(`  city ${city.id}: TIMEOUT after ${((Date.now() - t0) / 1000).toFixed(1)} s (statement timeout ${statementTimeoutMs / 1000} s) - skipped, no circles`);
+    }
     rmSync(pbf, { force: true }); rmSync(seq, { force: true });
   }
   rmSync(dir, { recursive: true, force: true }); // the batch extracts are not needed any more
@@ -114,12 +126,18 @@ async function regionMode(args) {
   if (!existsSync(cityFile)) { console.warn(`Skipped: ${region} (no city list ${path.basename(cityFile)}).`); return; }
   const params = readParams(args.params ?? path.join(PARKS_DIR, 'params.json'));
   let cities = parseCityList(JSON.parse(readFileSync(cityFile, 'utf-8')));
-  if (args.only) { const only = new Set(args.only.split(',')); cities = cities.filter((c) => only.has(c.id)); }
+  if (args.only) {
+    if (!ONLY_RE.test(args.only)) throw new Error('--only must be comma-separated city ids: lowercase letters, digits, hyphens.');
+    const only = new Set(args.only.split(',')); cities = cities.filter((c) => only.has(c.id));
+  }
   const pgUrl = args['pg-url'] ?? process.env.PARKS_DATABASE_URL;
   if (!pgUrl) throw new Error('Required: --pg-url or PARKS_DATABASE_URL (a scratch PostGIS database).');
   assertScratchDatabase(pgUrl);
   const batchSize = args.batch ? Number(args.batch) : 10;
   if (!Number.isInteger(batchSize) || batchSize < 1) throw new Error('--batch must be a positive integer.');
+  const timeoutS = args['statement-timeout'] === undefined ? 300 : Number(args['statement-timeout']);
+  if (!Number.isFinite(timeoutS) || timeoutS < 0) throw new Error('--statement-timeout must be a number of seconds (0 = none).');
+  const statementTimeoutMs = Math.round(timeoutS * 1000);
   const strategy = args.strategy ?? 'complete_ways';
   if (!EXTRACT_STRATEGIES.includes(strategy)) throw new Error(`--strategy must be one of: ${EXTRACT_STRATEGIES.join(', ')}.`);
   const workDir = args['work-dir'] ?? path.join(PARKS_DIR, '..', 'work', 'parks-tmp');
@@ -135,7 +153,7 @@ async function regionMode(args) {
     await client.query('CREATE EXTENSION IF NOT EXISTS postgis');
     for (let i = 0; i < cities.length; i += batchSize) {
       const batch = cities.slice(i, i + batchSize);
-      Object.assign(result, await processBatch({ client, filtered, batch, workDir, params, citySeqDir: args['city-seq-dir'], strategy }));
+      Object.assign(result, await processBatch({ client, filtered, batch, workDir, params, citySeqDir: args['city-seq-dir'], strategy, statementTimeoutMs }));
       console.log(`  ${Math.min(i + batchSize, cities.length)}/${cities.length} cities done; ${resourceLine(workDir)}`);
     }
   } finally {
@@ -147,10 +165,12 @@ async function regionMode(args) {
   const dest = path.join(args['parts-dir'], `${regionPartName(region)}.json`);
   writeFileSync(dest, JSON.stringify({ region, country, cities: result }));
   const circles = Object.values(result).reduce((n, c) => n + c.circles.length, 0);
+  const timedOut = Object.entries(result).filter(([, c]) => c.stats?.timeout).map(([id]) => id);
   console.log(`${region}: ${circles} circles in ${Object.keys(result).length} cities (${Math.round((Date.now() - started) / 1000)} s); part: ${dest}`);
+  if (timedOut.length) console.warn(`${region}: ${timedOut.length} cities skipped by statement timeout: ${timedOut.join(', ')}`);
 }
 
-const SUM_KEYS = ['parksFound', 'belowMinArea', 'fullyExcluded', 'tooSmall', 'droppedByMaxPerCity', 'kept', 'lines', 'bad'];
+const SUM_KEYS = ['parksFound', 'belowMinArea', 'fullyExcluded', 'tooSmall', 'droppedByMaxPerCity', 'kept', 'lines', 'bad', 'timeout'];
 
 /** Builds one country's file and spot-check page from its parts. @returns { file, text, stats, dataFile } */
 export function buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink }) {
@@ -208,7 +228,7 @@ function mergeMode(args) {
     const r = buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink: args['allow-shrink'] === true });
     const s = r.stats;
     console.log(`${country}: ${s.circles} circles in ${s.cities} cities (version ${r.file.version}, ${(Buffer.byteLength(r.text) / 1e3).toFixed(1)} kB). ${ODBL_NOTICE}`);
-    console.log(`  green areas found ${s.parksFound}: too small ${s.belowMinArea}, fully excluded ${s.fullyExcluded}, no room for a circle ${s.tooSmall}, over the per-city limit ${s.droppedByMaxPerCity}, kept by a nearer city ${s.sharedWithOtherCity}; input lines ${s.lines}, bad ${s.bad}`);
+    console.log(`  green areas found ${s.parksFound}: too small ${s.belowMinArea}, fully excluded ${s.fullyExcluded}, no room for a circle ${s.tooSmall}, over the per-city limit ${s.droppedByMaxPerCity}, kept by a nearer city ${s.sharedWithOtherCity}; input lines ${s.lines}, bad ${s.bad}, cities skipped by timeout ${s.timeout}`);
     console.log(`  parts: ${parts.map((p) => p.region).join(', ')}`);
     console.log(`  spot-check suggestions:\n${r.spot.map((x) => `    ${x.cityId} / ${x.label} (${x.radiusM} m, free: ${x.clearanceM ?? '-'} m; ${x.why})`).join('\n')}`);
   }
