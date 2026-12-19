@@ -1,0 +1,4 @@
+{
+  "_comment": "Places found to be wrong during manual spot checks, by OSM identifier (e.g. \"n123\", \"w456\", \"r789\"). The extractor skips them; re-run the extractor after editing.",
+  "excludeRefs": []
+}

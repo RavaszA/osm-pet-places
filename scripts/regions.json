@@ -1,0 +1,9 @@
+{
+  "_comment": "Download groups for the workflow. regions = explicit Geofabrik paths; children = the direct sub-regions of a parent; split = replace a very large region by its sub-regions (so the runner disk is enough); skip = leave out (double coverage). All parts of one country should be in the same run.",
+  "groups": {
+    "hu-gb": { "regions": ["europe/hungary", "europe/united-kingdom"] },
+    "europe": { "children": ["europe"], "skip": ["europe/great-britain"] },
+    "americas": { "children": ["north-america", "central-america", "south-america"], "split": ["north-america/us"] },
+    "rest": { "children": ["africa", "asia", "australia-oceania"], "regions": ["antarctica", "russia"] }
+  }
+}

@@ -1,0 +1,3 @@
+*.pbf
+work/
+node_modules/
