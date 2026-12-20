@@ -1,0 +1,13 @@
+{
+"version": 1,
+"country": "FO",
+"source": "OpenStreetMap (ODbL)",
+"extractDate": "2026-12-20",
+"places": [
+["n14166902542","pet_shop","Luksusdjór",-7.307071,62.071666],
+["n4377704104","water",null,-6.777371,62.009599],
+["n444663662","vet","Djóravistin",-7.00784,62.096297],
+["n9634553129","vet","Djóralæknastovan",-6.77321,62.031376],
+["w560094681","dog_park",null,-6.559596,62.22444]
+]
+}

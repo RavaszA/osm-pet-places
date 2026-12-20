@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - MC</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Monaco (MC)</h1>
+ <div>78 places, extract: 2026-12-20. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10862390705","water",null,7.421958,43.735527],["n10867019452","water",null,7.415075,43.731325],["n11148498419","pet_shop","for pets only",7.425432,43.739544],["n11155834850","dog_waste",null,7.430097,43.745869],["n11157143299","dog_waste",null,7.42882,43.742808],["n11157178186","dog_waste",null,7.422438,43.732234],["n11264843045","water",null,7.428332,43.7331],["n11850919172","water",null,7.423738,43.727866],["n11964640819","water",null,7.420221,43.730682],["n11964679516","water",null,7.431144,43.742706],["n12086012969","water",null,7.426514,43.731745],["n12323433366","dog_waste",null,7.419655,43.732206],["n12323436337","dog_waste",null,7.433893,43.748604],["n12323437595","dog_waste",null,7.433893,43.748604],["n12323440743","pet_shop",null,7.429823,43.745646],["n12413997293","water",null,7.430964,43.741701],["n12612653917","water",null,7.424338,43.729696],["n12642563660","dog_waste",null,7.419378,43.728622],["n12685398902","water",null,7.430813,43.742547],["n12716852293","dog_waste",null,7.430591,43.745195],["n12716863128","dog_waste",null,7.43585,43.748778],["n12716863415","dog_waste",null,7.433038,43.747179],["n12716863416","dog_waste",null,7.434581,43.748229],["n12716866615","dog_waste",null,7.434011,43.747778],["n12716869701","water",null,7.421641,43.733455],["n12969495003","water",null,7.430879,43.741258],["n12969535701","water",null,7.431299,43.742374],["n12969535801","water",null,7.431511,43.74264],["n13301722777","dog_waste",null,7.432609,43.74803],["n13301757521","dog_waste",null,7.432606,43.748026],["n13301764829","dog_waste",null,7.432136,43.748052],["n13301766023","dog_waste",null,7.432136,43.748052],["n13302008772","dog_waste",null,7.415313,43.733393],["n13302037698","vet",null,7.423346,43.739603],["n13302040073","dog_waste",null,7.428196,43.744637],["n13302042493","dog_waste",null,7.427316,43.743357],["n13302043494","dog_waste",null,7.431017,43.748054],["n13302049515","dog_waste",null,7.431017,43.748054],["n13302053357","water",null,7.416003,43.733978],["n13302055168","water",null,7.430933,43.747634],["n13302055564","dog_waste",null,7.417817,43.737558],["n13302057901","dog_waste",null,7.416291,43.735086],["n13618484254","dog_waste",null,7.418004,43.733671],["n13618484258","dog_waste",null,7.430439,43.74628],["n13618523767","dog_waste",null,7.413046,43.730173],["n13618525039","dog_waste",null,7.41346,43.730532],["n13618525042","water",null,7.424896,43.740944],["n13618525044","dog_waste",null,7.434876,43.749003],["n13618533715","dog_waste",null,7.438201,43.751163],["n13765880602","water",null,7.419839,43.73333],["n14074733901","water",null,7.421638,43.731177],["n1784106870","water",null,7.421126,43.731278],["n5504097712","water",null,7.41838,43.727083],["n5504757615","water",null,7.423528,43.729808],["n5918146880","water",null,7.417058,43.726863],["n5918769892","water",null,7.419078,43.726629],["n6438487373","water",null,7.415347,43.732065],["n6438987623","dog_waste",null,7.417859,43.737226],["n6438987638","dog_waste",null,7.417816,43.737558],["n6445221021","dog_waste",null,7.423778,43.730111],["n6445480178","dog_waste",null,7.422329,43.729831],["n6445480797","dog_waste",null,7.420988,43.730296],["n6456373641","dog_waste",null,7.425861,43.731134],["n6456543871","water",null,7.420488,43.73026],["n6471920431","dog_waste",null,7.418953,43.738209],["n6471944343","water",null,7.417168,43.735307],["n6696374993","dog_waste",null,7.425996,43.740881],["n6700400068","water",null,7.427079,43.74055],["n7111828564","vet","Clinique vétérinaire Athéna",7.416178,43.733207],["n768946351","dog_waste",null,7.410724,43.731033],["n7778313200","water",null,7.419983,43.726477],["n7778327461","water",null,7.419457,43.732581],["n7778343608","water",null,7.419172,43.735053],["n8759033717","vet","Clinique Veterinaire",7.419949,43.728498],["n9875743318","water",null,7.418291,43.732992],["n9911376534","water",null,7.419441,43.735354],["n9983243574","water",null,7.427337,43.732549],["w360063228","dog_park",null,7.413048,43.730148]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":1,"vet":3,"pet_shop":2,"grooming":0,"shelter":0,"dog_friendly":0,"water":34,"dog_waste":38}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>
