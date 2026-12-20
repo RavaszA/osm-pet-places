@@ -9,7 +9,7 @@
 //     node scripts/build-pet-places.mjs --region europe/hungary --pbf hungary-latest.osm.pbf --parts-dir work/parts
 //  3) MERGE: the parts in --parts-dir (europe__hungary.geojsonseq or .osm.pbf) are merged per country using the Geofabrik index-v1.json
 //     node scripts/build-pet-places.mjs --index index-v1.json --parts-dir work/parts --extract-date 2026-12-18 [--countries HU,GB]
-//     (a region covering several countries is skipped and reported; a country file may not shrink to less than half without --allow-shrink:
+//     (a region covering several countries is skipped and reported, unless scripts/regions.json `assign` attributes it to one country minus another's places; a country file may not shrink to less than half without --allow-shrink:
 //      all parts of one country must be processed in ONE run)
 //        [--data-dir <dir>] [--out-dir <dir>] [--exclude-file <json>] [--work-dir <dir>] [--max-name-length <n>]
 //   (defaults: data, out, scripts/pet-places-exclude.json; intermediate files go under --work-dir (default: the system temp dir) and are removed at the end)
@@ -23,7 +23,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  buildPlaces, parseExcludeList, renderCountryFile, nextVersion, readLinesOf, parseRegionIndex, groupPartsByCountry, partRegionPath, regionPartName,
+  buildPlaces, parseExcludeList, renderCountryFile, nextVersion, readLinesOf, parseRegionIndex, groupPartsByCountry, parseAssignments, partRegionPath, regionPartName,
   REGION_PATH_RE, OSMIUM_FILTERS, ODBL_NOTICE, PET_PLACE_CATEGORIES, DEFAULT_MAX_NAME_LENGTH, validatePetPlaceFile,
 } from './pet-places-lib.mjs';
 import { renderPetPlacesHtml } from './pet-places-html.mjs';
@@ -76,7 +76,11 @@ export function exportWithOsmium(pbf, workDir, run = spawnSync, name = 'filtered
 const bytes = (t) => Buffer.byteLength(t);
 
 /** Builds one country's file and spot-check map from the given geojsonseq files (in the given order; one ref once). @returns { file, text, stats, dataFile } */
-export function buildCountry({ country, seqFiles, extractDate, dataDir, outDir, excludeRefs, maxNameLength, allowShrink = true }) {
+export function buildCountry({ country, seqFiles, extractDate, dataDir, outDir, excludeRefs, maxNameLength, allowShrink = true, minusSeqFiles = [] }) {
+  if (minusSeqFiles.length) { // places that are already in another country's parts (assign.minus) are left out
+    const minusRefs = buildPlaces(readLinesOf(minusSeqFiles), { maxNameLength, excludeRefs }).places.map((p) => p[0]);
+    excludeRefs = new Set([...excludeRefs, ...minusRefs]);
+  }
   const { places, stats } = buildPlaces(readLinesOf(seqFiles), { maxNameLength, excludeRefs });
   const dataFile = path.join(dataDir, `${country}.json`);
   const existing = existsSync(dataFile) ? JSON.parse(readFileSync(dataFile, 'utf-8')) : null;
@@ -162,13 +166,17 @@ function main() {
         if (m[2] === 'osm.pbf') { if (!files.has(region)) files.set(region, exportWithOsmium(full, workDir, spawnSync, m[1])); } else files.set(region, full);
       }
       if (files.size === 0) throw new Error('There is no processable part (.geojsonseq or .osm.pbf) in --parts-dir.');
-      const { byCountry, skipped } = groupPartsByCountry(regionMap, [...files.keys()]);
+      const regionsFile = path.join(__dirname, 'regions.json');
+      const assign = parseAssignments(existsSync(regionsFile) ? JSON.parse(readFileSync(regionsFile, 'utf-8')).assign : {});
+      const { byCountry, skipped, minus } = groupPartsByCountry(regionMap, [...files.keys()], assign);
       for (const s of skipped) console.warn(`Skipped: ${s.region} (${s.reason}: ${s.countries.join(',') || '-'}) - splitting it by country is a separate task.`);
       if (byCountry.size === 0) throw new Error('Not a single region could be mapped to a country.');
       const only = args.countries ? new Set(args.countries.split(',')) : null;
       for (const [country, regions] of byCountry) {
         if (only && !only.has(country)) continue;
-        report(buildCountry({ country, seqFiles: regions.map((r) => files.get(r)), extractDate, dataDir, outDir, excludeRefs, maxNameLength, allowShrink: args['allow-shrink'] === true }));
+        const minusCountries = [...new Set(regions.filter((r) => minus.has(r)).map((r) => minus.get(r)))];
+        const minusSeqFiles = minusCountries.flatMap((m) => byCountry.get(m).filter((r) => !minus.has(r)).map((r) => files.get(r)));
+        report(buildCountry({ country, seqFiles: regions.map((r) => files.get(r)), minusSeqFiles, extractDate, dataDir, outDir, excludeRefs, maxNameLength, allowShrink: args['allow-shrink'] === true }));
         console.log(`  parts: ${regions.join(', ')}`);
       }
     }

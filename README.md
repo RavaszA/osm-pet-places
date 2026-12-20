@@ -33,14 +33,24 @@ table wins. Areas and lines are reduced to one representative point.
 
 Notes:
 
-- Regions are downloaded one at a time, filtered with [osmium-tool](https://osmcode.org/osmium-tool/),
-  and the large `.pbf` is deleted right away, so the run fits on a standard runner.
-- All parts of one country must be processed in the **same run** (for example all US states in
-  `americas`). The extractor refuses to overwrite a country file with less than half of its
-  previous places unless `--allow-shrink` is given.
-- A Geofabrik region that covers several countries at once (for example
-  `europe/ireland-and-northern-ireland`) cannot be split by country and is skipped with a message.
-- Runs are manual; there is no schedule.
+- The run has three jobs. `plan` downloads the Geofabrik index and turns the selection into a job matrix, one entry per region.
+  `build` runs one job per region (download, filter with [osmium-tool](https://osmcode.org/osmium-tool/), upload the small
+  filtered part as an artifact; the large `.pbf` never leaves that job), **at most 4 jobs at a time** (`max-parallel: 4`, to be
+  gentle with the Geofabrik servers). `merge` downloads all parts, merges them per country and commits `data/` and `out/`.
+- `merge` runs its work **only if every `build` job succeeded** (or, if any failed, it commits nothing and lists the failed
+  regions in the log), so a country is never written from an incomplete set of parts. Re-run the failed jobs or the whole run.
+- Only the countries that appear in the run are rewritten; the other `data/<COUNTRY>.json` files stay as they are.
+  The extractor refuses to overwrite a country file with less than half of its previous places unless `--allow-shrink` is given.
+- Region selection: a region whose Geofabrik index entry has no country code or several of them (for example `europe/alps`,
+  `europe/dach`, `europe/britain-and-ireland`, `europe/guernsey-jersey`) cannot be merged by country; it is left out before
+  the matrix is built and logged in the `plan` job as `Skipped: ...`. The `europe` group also lists the overlapping super-regions
+  by name in `scripts/regions.json` (`skip`) and leaves out `europe/great-britain` (covered by `europe/united-kingdom`).
+- `scripts/regions.json` has an `assign` map for multi-country regions that should still be used:
+  `europe/ireland-and-northern-ireland` is attributed to `IE`, minus every place that is also in the `GB` parts
+  (Northern Ireland is already in the United Kingdom extract). If the `GB` parts are not in the same run, `plan`/`merge` stop with an error.
+- The `europe` group is about 45 regions (about 30 GB of `.pbf` in total, the largest single files are a few GB). With 4 parallel jobs the
+  wall-clock time is roughly 1-1.5 hours; every `build` job has a 120 minute limit.
+- Runs are manual; there is no schedule. Tests: `node --test test/regions.test.mjs`.
 
 ## Run locally
 

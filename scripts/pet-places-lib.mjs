@@ -313,22 +313,68 @@ export function parseRegionIndex(index) {
 }
 
 /**
+ * The `assign` field of scripts/regions.json -> Map<region path, { country, minus }>.
+ * A region listed here covers several countries but is attributed to `country`; the places that are also in the parts of `minus` are removed
+ * (e.g. europe/ireland-and-northern-ireland -> IE, minus GB: Northern Ireland is already in the United Kingdom extract).
+ */
+export function parseAssignments(json) {
+  const out = new Map();
+  for (const [region, v] of Object.entries(json ?? {})) {
+    if (!REGION_PATH_RE.test(region) || typeof v?.country !== 'string' || !/^[A-Z]{2}$/.test(v.country)
+      || typeof v.minus !== 'string' || !/^[A-Z]{2}$/.test(v.minus) || v.minus === v.country) {
+      throw new Error(`regions.json: bad assign entry for ${region} (needs "country" and a different "minus", two-letter codes).`);
+    }
+    out.set(region, { country: v.country, minus: v.minus });
+  }
+  return out;
+}
+
+/**
  * Groups the downloaded parts (region paths) by country.
- * @returns { byCountry: Map<country, string[]> (by country code, parts sorted by path), skipped: [{ region, reason, countries }] }
+ * @param assign optional Map from parseAssignments: such a region goes to its `country` even if the index lists several countries.
+ *   The `minus` country must have at least one part in the same run, otherwise this throws (nothing could be subtracted).
+ * @returns { byCountry: Map<country, string[]> (by country code, parts sorted by path), skipped: [{ region, reason, countries }], minus: Map<assigned region, minus country> }
  * A region that is not in the index is an error (typo or outdated index).
  */
-export function groupPartsByCountry(regionMap, regionPaths) {
-  const byCountry = new Map(); const skipped = [];
+export function groupPartsByCountry(regionMap, regionPaths, assign = new Map()) {
+  const byCountry = new Map(); const skipped = []; const minus = new Map();
   for (const path of [...regionPaths].sort()) {
     const r = regionMap.get(path);
     if (!r) throw new Error(`Region ${path} is not in the Geofabrik index.`);
-    if (r.countries.length === 1) {
-      const cc = r.countries[0];
+    const a = assign.get(path);
+    const cc = a ? a.country : (r.countries.length === 1 ? r.countries[0] : null);
+    if (cc !== null) {
       if (!byCountry.has(cc)) byCountry.set(cc, []);
       byCountry.get(cc).push(path);
+      if (a) minus.set(path, a.minus);
     } else skipped.push({ region: path, countries: r.countries, reason: r.countries.length === 0 ? 'has no country code' : 'covers several countries' });
   }
-  return { byCountry: new Map([...byCountry].sort((a, b) => (a[0] < b[0] ? -1 : 1))), skipped };
+  for (const [region, m] of minus) {
+    if (!byCountry.get(m)?.length) throw new Error(`${region} is assigned to ${assign.get(region).country} minus ${m}, but no ${m} part is in this run - it would put ${m} places into ${assign.get(region).country}.`);
+  }
+  return { byCountry: new Map([...byCountry].sort((a, b) => (a[0] < b[0] ? -1 : 1))), skipped, minus };
+}
+
+/**
+ * The region group (resolveRegionGroup) with the single-country rule applied: a region with 0 or >=2 country codes cannot be merged by country,
+ * so it is left out (and reported) before anything is downloaded - unless `assign` names it.
+ * @returns { regions: string[], skipped: [{ region, reason, countries }] }
+ */
+export function selectRegions(regionMap, spec, assign = new Map()) {
+  const all = resolveRegionGroup(regionMap, spec);
+  const regions = []; const skipped = [];
+  for (const p of all) {
+    const c = regionMap.get(p).countries;
+    if (assign.has(p) || c.length === 1) regions.push(p);
+    else skipped.push({ region: p, countries: c, reason: c.length === 0 ? 'has no country code' : 'covers several countries' });
+  }
+  for (const p of regions) {
+    const a = assign.get(p);
+    if (!a) continue;
+    const covered = regions.some((q) => q !== p && (assign.get(q)?.country ?? (regionMap.get(q).countries.length === 1 ? regionMap.get(q).countries[0] : null)) === a.minus);
+    if (!covered) throw new Error(`${p} is assigned to ${a.country} minus ${a.minus}, but the selection has no ${a.minus} region (add it, e.g. europe/united-kingdom).`);
+  }
+  return { regions, skipped };
 }
 
 /**
