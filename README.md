@@ -135,7 +135,10 @@ The numbers are in `parks/params.json`.
 How to run: **Actions** -> **parks** -> **Run workflow**, pick a group (same groups as for the pet places; regions of countries without a city list are skipped), wait for the commit.
 The workflow starts a PostGIS service container, downloads each region from Geofabrik, filters it with `osmium tags-filter`, exports the filtered file ONCE with `osmium export`,
 loads the features into an indexed table of the scratch database and computes the circles city by city from that table (no per-city `osmium` run); the large `.pbf` is deleted right after each region.
-All parts of a country must be processed in the same run (a file may not shrink to less than half without `--allow-shrink`). The workflow is independent of the other two.
+A very large city can be added or redone later without a full run: give `cities` (e.g. the id of London) and tick `commit`; only those cities are recomputed and patched into the existing
+`parks/data/<COUNTRY>.json` (all other cities stay as they are; a city that hits the timeout keeps its old circles), the html is regenerated and committed. Without `commit` a `cities` run is a trial
+that commits nothing. `statement-timeout` (seconds, default 300) is the limit of one PostGIS statement of a city; raise it for a huge city. Locally the same patch is `--merge --patch`.
+All parts of a country must be processed in the same (full) run (a file may not shrink to less than half without `--allow-shrink`). The workflow is independent of the other two.
 Locally (needs `osmium`, the Node dependency of `parks/package.json` and a PostGIS database whose name contains `scratch`, `tmp`, `temp` or `parks`):
 
 ```sh

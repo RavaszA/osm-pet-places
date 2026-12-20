@@ -11,7 +11,9 @@
 //     (stats.timeout = 1, no circles) and the run goes on. Every city is logged: loaded areas/excluding features, WKT size, PostGIS time.
 //     --city-seq-dir keeps the per-city GeoJSON sequences (<id>.geojsonseq) for checks. (--batch and --strategy of the former extract-based version are ignored.)
 //  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html (per country: parts merged, a green area shared by cities kept once)
-//     node parks/scripts/build-parks.mjs --merge --parts-dir work/parts [--data-dir parks/data] [--out-dir parks/out] [--countries HU,GB] [--allow-shrink]
+//     node parks/scripts/build-parks.mjs --merge --parts-dir work/parts [--data-dir parks/data] [--out-dir parks/out] [--countries HU,GB] [--allow-shrink] [--patch]
+//     --patch: the parts hold only some cities (a --only run): ONLY those cities are replaced in the EXISTING data/<COUNTRY>.json, every other city stays byte for byte;
+//     a city that hit the statement timeout keeps its existing circles. A green area already held by an untouched city stays with it (the new city does not take it over).
 //
 // Needs `osmium` (osmium-tool) for REGION. The pg package (parks/package.json) and a PostGIS database whose name contains scratch, tmp, temp or parks
 // (--pg-url or PARKS_DATABASE_URL). Output is deterministic. Data: (c) OpenStreetMap contributors, ODbL.
@@ -32,7 +34,7 @@ import { renderParksHtml, suggestSpotChecks } from './parks-html.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PARKS_DIR = path.join(__dirname, '..');
-const FLAGS = new Set(['merge', 'allow-shrink']);
+const FLAGS = new Set(['merge', 'allow-shrink', 'patch']);
 const SPOT_CHECKS = 10;
 const ONLY_RE = /^[a-z0-9-]+(,[a-z0-9-]+)*$/;
 
@@ -168,14 +170,47 @@ async function regionMode(args) {
 
 const SUM_KEYS = ['parksFound', 'belowMinArea', 'fullyExcluded', 'tooSmall', 'droppedByMaxPerCity', 'kept', 'lines', 'bad', 'timeout'];
 
-/** Builds one country's file and spot-check page from its parts. @returns { file, text, stats, dataFile } */
-export function buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink }) {
-  const merged = mergeParts(parts.map((p) => Object.fromEntries(Object.entries(p.cities).map(([id, v]) => [id, v.circles]))), params.maxPerCity);
-  for (const c of cities) merged[c.id] ??= [];
+/**
+ * --patch: the circles of the cities in `parts` replace those cities in the existing file; every other city is kept as it is.
+ * @returns { byCity, replaced: string[], timedOut: string[], heldByOthers: number, dropped: number }
+ */
+export function patchCities({ existing, parts, cities, params }) {
+  if (!existing) throw new Error('--patch needs an existing data file for the country (use a full run first).');
+  const known = new Set(cities.map((c) => c.id));
+  const replaced = new Set(), timedOut = new Set();
+  for (const p of parts) for (const [id, v] of Object.entries(p.cities)) {
+    if (!known.has(id)) throw new Error(`--patch: city ${id} is not in the city list.`);
+    if (v.stats?.timeout) timedOut.add(id); else replaced.add(id);
+  }
+  for (const id of timedOut) replaced.delete(id);
+  const merged = mergeParts(parts.map((p) => Object.fromEntries(Object.entries(p.cities).filter(([id]) => replaced.has(id)).map(([id, v]) => [id, v.circles]))), params.maxPerCity);
+  for (const id of replaced) merged[id] ??= [];
+  const untouched = Object.fromEntries(Object.entries(existing.cities).filter(([id]) => !replaced.has(id)));
+  const held = new Set(Object.values(untouched).flat().map((c) => c.ref));
+  let heldByOthers = 0;
+  const free = Object.fromEntries(Object.entries(merged).map(([id, l]) => [id, l.filter((c) => { const h = held.has(c.ref); if (h) heldByOthers++; return !h; })]));
   const centers = new Map(cities.map((c) => [c.id, [c.lon, c.lat]]));
-  const { byCity, dropped } = dedupeSharedParks(merged, centers);
+  const { byCity, dropped } = dedupeSharedParks(free, centers);
+  return { byCity: { ...untouched, ...byCity }, replaced: [...replaced].sort(), timedOut: [...timedOut].sort(), heldByOthers, dropped, merged: byCity };
+}
+
+/** Builds one country's file and spot-check page from its parts. @returns { file, text, stats, dataFile } (null with `patch` when no city was replaced) */
+export function buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink, patch = false }) {
   const dataFile = path.join(dataDir, `${country}.json`);
   const existing = existsSync(dataFile) ? JSON.parse(readFileSync(dataFile, 'utf-8')) : null;
+  let byCity, dropped, patched = null;
+  if (patch) {
+    patched = patchCities({ existing, parts, cities, params });
+    byCity = patched.byCity; dropped = patched.dropped + patched.heldByOthers;
+    if (patched.timedOut.length) console.warn(`${country}: ${patched.timedOut.length} city(ies) hit the statement timeout and keep their existing circles: ${patched.timedOut.join(', ')}`);
+    console.log(`${country}: patched ${patched.replaced.length} city(ies): ${patched.replaced.join(', ') || '-'}`);
+    if (patched.replaced.length === 0) return null; // nothing to replace: the country's files stay untouched
+  } else {
+    const merged = mergeParts(parts.map((p) => Object.fromEntries(Object.entries(p.cities).map(([id, v]) => [id, v.circles]))), params.maxPerCity);
+    for (const c of cities) merged[c.id] ??= [];
+    const centers = new Map(cities.map((c) => [c.id, [c.lon, c.lat]]));
+    ({ byCity, dropped } = dedupeSharedParks(merged, centers));
+  }
   const file = buildCountryFile(existing, country, byCity);
   const count = (f) => Object.values(f.cities).reduce((n, l) => n + l.length, 0);
   if (!allowShrink && existing && count(existing) > 0 && count(file) * 2 < count(existing)) {
@@ -195,7 +230,8 @@ export function buildCountry({ country, parts, cities, params, dataDir, outDir, 
   for (const c of [...cities].sort((a, b) => (a.id < b.id ? -1 : 1))) {
     const circles = byCity[c.id] ?? [];
     rows.push({ id: c.id, lat: c.lat, lon: c.lon, parks: circles.map((x) => ({ name: x.name, ref: x.ref, center: x.center, radiusM: x.radiusM })) });
-    for (const x of circles) spotInput.push({ cityId: c.id, name: x.name, ref: x.ref, radiusM: x.radiusM, clearanceM: x.clearanceM });
+    if (patched && !patched.replaced.includes(c.id)) continue; // untouched cities carry no clearance figure: the spot-check list covers the replaced ones
+    for (const x of patched ? patched.merged[c.id] ?? [] : circles) spotInput.push({ cityId: c.id, name: x.name, ref: x.ref, radiusM: x.radiusM, clearanceM: x.clearanceM });
   }
   const countryName = (() => { try { return new Intl.DisplayNames(['en'], { type: 'region' }).of(country) ?? country; } catch { return country; } })();
   const spot = suggestSpotChecks(spotInput, SPOT_CHECKS);
@@ -221,7 +257,8 @@ function mergeMode(args) {
   for (const [country, parts] of byCountry) {
     if (only && !only.has(country)) continue;
     const cities = parseCityList(JSON.parse(readFileSync(path.join(citiesDir, `${country}.json`), 'utf-8')));
-    const r = buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink: args['allow-shrink'] === true });
+    const r = buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink: args['allow-shrink'] === true, patch: args.patch === true });
+    if (!r) { console.log(`${country}: no city of this country in the parts - files unchanged.`); continue; }
     const s = r.stats;
     console.log(`${country}: ${s.circles} circles in ${s.cities} cities (version ${r.file.version}, ${(Buffer.byteLength(r.text) / 1e3).toFixed(1)} kB). ${ODBL_NOTICE}`);
     console.log(`  green areas found ${s.parksFound}: too small ${s.belowMinArea}, fully excluded ${s.fullyExcluded}, no room for a circle ${s.tooSmall}, over the per-city limit ${s.droppedByMaxPerCity}, kept by a nearer city ${s.sharedWithOtherCity}; input lines ${s.lines}, bad ${s.bad}, cities skipped by timeout ${s.timeout}`);

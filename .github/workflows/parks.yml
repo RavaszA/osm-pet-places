@@ -1,6 +1,6 @@
 name: parks
 
-# Manual run: Actions -> parks -> Run workflow.
+# Manual run: Actions -> parks -> Run workflow. With "cities" + "commit" only those cities are recomputed and patched into the existing files.
 # For every city of the chosen countries (parks/cities/<COUNTRY>.json) it finds the largest free circles inside public green areas,
 # away from roads, water, railways, schools, playgrounds, forests and private land. Downloads the chosen Geofabrik regions one by one
 # (download -> filter -> one export per region -> feature table -> per-city PostGIS -> delete the .pbf), merges the parts per country and commits
@@ -19,10 +19,20 @@ on:
         required: false
         default: ''
       cities:
-        description: 'Optional trial run: comma-separated city ids (only a-z, 0-9, hyphen), e.g. budapest or szeged,eger. Only these are computed and NOTHING is merged or committed.'
+        description: 'Optional partial run: comma-separated city ids (only a-z, 0-9, hyphen), e.g. budapest or szeged,eger. Only these are computed. Without "commit" NOTHING is merged or committed.'
         type: string
         required: false
         default: ''
+      commit:
+        description: 'Only with "cities": merge these cities into the EXISTING parks/data/<COUNTRY>.json (only they are replaced, all others stay as they are; a city that hits the timeout keeps its old circles), regenerate the html and commit'
+        type: boolean
+        required: false
+        default: false
+      statement-timeout:
+        description: 'Seconds one PostGIS statement of a city may take before the city is skipped (0 = no limit); a very large city (London) may need more'
+        type: string
+        required: false
+        default: '300'
 
 permissions:
   contents: write
@@ -36,7 +46,6 @@ env:
   INDEX_URL: https://download.geofabrik.de/index-v1-nogeom.json
   PAUSE_SECONDS: '20'
   PARKS_DATABASE_URL: postgres://postgres:postgres@localhost:5432/parks_scratch
-  PARKS_STATEMENT_TIMEOUT_S: '300'
 
 jobs:
   extract:
@@ -89,8 +98,13 @@ jobs:
       - name: Download, export once and compute per city, one region at a time
         env:
           CITIES: ${{ inputs.cities }}
+          STATEMENT_TIMEOUT_S: ${{ inputs.statement-timeout }}
         run: |
           set -euo pipefail
+          if ! printf '%s' "$STATEMENT_TIMEOUT_S" | grep -qE '^[0-9]+$'; then
+            echo "Bad 'statement-timeout' input: a whole number of seconds (0 = no limit)." >&2
+            exit 1
+          fi
           if [ -n "$CITIES" ] && ! printf '%s' "$CITIES" | grep -qE '^[a-z0-9-]+(,[a-z0-9-]+)*$'; then
             echo "Bad 'cities' input: use comma-separated ids of lowercase letters, digits and hyphens." >&2
             exit 1
@@ -113,25 +127,32 @@ jobs:
             curl -fsSL --retry 5 --retry-delay 60 --retry-connrefused -A "$USER_AGENT" -o work/download.osm.pbf "$url"
             node --max-old-space-size=4096 parks/scripts/build-parks.mjs --region "$region" --index work/index-v1.json --pbf work/download.osm.pbf \
               --parts-dir work/parts --work-dir work/tmp --pg-url "$PARKS_DATABASE_URL" \
-              --statement-timeout "$PARKS_STATEMENT_TIMEOUT_S" "${ONLY[@]}"
+              --statement-timeout "$STATEMENT_TIMEOUT_S" "${ONLY[@]}"
             rm -rf work/download.osm.pbf work/tmp
             echo "::endgroup::"
             sleep "$PAUSE_SECONDS"
           done < work/regions.tsv
           kill "$MONITOR_PID" 2>/dev/null || true
 
-      - name: Trial run result (nothing is committed)
+      - name: Partial run result
         if: ${{ inputs.cities != '' }}
         run: |
           node -e 'const fs=require("fs");for(const n of fs.readdirSync("work/parts")){const p=JSON.parse(fs.readFileSync("work/parts/"+n,"utf8"));for(const [id,c] of Object.entries(p.cities))console.log(p.region,id,c.circles.length+" circles",JSON.stringify(c.stats))}'
 
       - name: Merge parts per country
-        if: ${{ inputs.cities == '' }}
+        if: ${{ inputs.cities == '' || inputs.commit }}
+        env:
+          CITIES: ${{ inputs.cities }}
         run: |
-          node parks/scripts/build-parks.mjs --merge --parts-dir work/parts
+          # a partial run (cities + commit) replaces only its cities in the existing files
+          PATCH=()
+          if [ -n "$CITIES" ]; then PATCH=(--patch); fi
+          node parks/scripts/build-parks.mjs --merge --parts-dir work/parts "${PATCH[@]}"
 
       - name: Commit and push
-        if: ${{ inputs.cities == '' }}
+        if: ${{ inputs.cities == '' || inputs.commit }}
+        env:
+          CITIES: ${{ inputs.cities }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -140,6 +161,10 @@ jobs:
             echo "No changes."
             exit 0
           fi
-          git commit -m "Update parks data ($(date -u +%F))"
+          if [ -n "$CITIES" ]; then
+            git commit -m "Update parks data for $CITIES ($(date -u +%F))"
+          else
+            git commit -m "Update parks data ($(date -u +%F))"
+          fi
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"

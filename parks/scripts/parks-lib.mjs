@@ -325,7 +325,7 @@ export async function computeCircles(client, city, features, params, minRadiusM,
     await client.query(
       `CREATE TEMP TABLE cp_p ON COMMIT DROP AS
        SELECT ref, name, kind, g, ST_Area(g) AS area FROM (
-         SELECT ref, name, kind, ST_Multi(ST_CollectionExtract(${clipped}, 3)) AS g FROM cp_park) s
+         SELECT ref, name, kind, ST_Multi(ST_CollectionExtract(${clipped}, 3)) AS g FROM cp_park OFFSET 0) s
        WHERE g IS NOT NULL AND NOT ST_IsEmpty(g)`, clipBbox ? [proj, ...clipBbox] : [proj]);
     await client.query(`CREATE INDEX ON cp_p USING gist (g)`);
     await client.query(
@@ -333,37 +333,37 @@ export async function computeCircles(client, city, features, params, minRadiusM,
        SELECT ref, kind, g, ST_Buffer(g, $2::float8) AS gb FROM (
          SELECT ref, kind, ST_MakeValid(ST_Transform(ST_SetSRID(
            CASE WHEN rel THEN (CASE WHEN line THEN ST_GeomFromText(wkt) ELSE ST_BuildArea(ST_UnaryUnion(ST_GeomFromText(wkt))) END) ELSE ST_GeomFromText(wkt) END, 4326), $1::text)) AS g
-         FROM cp_ex) s
+         FROM cp_ex OFFSET 0) s
        WHERE g IS NOT NULL AND NOT ST_IsEmpty(g)`, [proj, params.exclusionBufferM]);
     await client.query(`CREATE INDEX ON cp_e USING gist (gb)`);
     await client.query(`CREATE INDEX ON cp_e USING gist (g)`);
 
     const total = Number((await client.query(`SELECT count(*) AS n FROM cp_p`)).rows[0].n);
-    const big = await client.query(`SELECT ref FROM cp_p WHERE area >= $1`, [params.minAreaM2]);
-    const stats = { parksFound: total, belowMinArea: total - big.rowCount, fullyExcluded: 0, tooSmall: 0, kept: 0, droppedByMaxPerCity: 0 };
+    const stats = { parksFound: total, belowMinArea: 0, fullyExcluded: 0, tooSmall: 0, kept: 0, droppedByMaxPerCity: 0 };
 
-    // park minus the buffered excluding features; per piece the maximum inscribed circle, per park the largest radius
+    // park minus the buffered excluding features, computed ONCE per park (a big city has parks that meet thousands of buffers: the union and the difference are the costly part)
+    await client.query(
+      `CREATE TEMP TABLE cp_rem ON COMMIT DROP AS
+       SELECT ref, name, kind, area,
+              ST_Difference(g, COALESCE((SELECT ST_Union(e.gb) FROM cp_e e WHERE e.gb && b.g), ST_GeomFromText('POLYGON EMPTY'))) AS g
+       FROM (SELECT ref, name, kind, g, area FROM cp_p WHERE area >= $1 OFFSET 0) b`, [params.minAreaM2]);
+    stats.belowMinArea = total - Number((await client.query(`SELECT count(*) AS n FROM cp_rem`)).rows[0].n);
+
+    // per piece the maximum inscribed circle, per park the largest radius
     const res = await client.query(
-      `WITH big AS (SELECT ref, name, kind, g, area FROM cp_p WHERE area >= $1),
-       rem AS (
-         SELECT b.ref, b.name, b.kind, b.area,
-                ST_Difference(b.g, COALESCE((SELECT ST_Union(e.gb) FROM cp_e e WHERE e.gb && b.g), ST_GeomFromText('POLYGON EMPTY'))) AS g
-         FROM big b),
-       comp AS (
-         SELECT r.ref, r.name, r.kind, r.area, (ST_Dump(r.g)).geom AS g FROM rem r WHERE NOT ST_IsEmpty(r.g)),
+      `WITH comp AS (
+         SELECT r.ref, r.name, r.kind, r.area, (ST_Dump(r.g)).geom AS g FROM cp_rem r WHERE NOT ST_IsEmpty(r.g)),
        circ AS (
          SELECT c.ref, c.name, c.kind, c.area, mic.center, mic.radius
          FROM comp c, LATERAL (SELECT center, radius FROM ST_MaximumInscribedCircle(c.g)) mic
-         WHERE ST_Area(c.g) >= pi() * $2::float8 * $2::float8),
+         WHERE ST_Area(c.g) >= pi() * $1::float8 * $1::float8),
        best AS (SELECT DISTINCT ON (ref) ref, name, kind, area, center, radius FROM circ ORDER BY ref, radius DESC)
        SELECT b.ref, b.name, b.kind, b.area, b.radius,
-              ST_X(ST_Transform(b.center, $3::text, 4326)) AS lon, ST_Y(ST_Transform(b.center, $3::text, 4326)) AS lat,
+              ST_X(ST_Transform(b.center, $2::text, 4326)) AS lon, ST_Y(ST_Transform(b.center, $2::text, 4326)) AS lat,
               (SELECT min(ST_Distance(b.center, e.g)) FROM cp_e e WHERE ST_DWithin(b.center, e.g, 300)) AS clearance
-       FROM best b ORDER BY b.area DESC, b.ref`, [params.minAreaM2, minRadiusM, proj]);
+       FROM best b ORDER BY b.area DESC, b.ref`, [minRadiusM, proj]);
     const withCircle = new Map(res.rows.map((r) => [r.ref, r]));
-    const remainingRefs = (await client.query(
-      `SELECT b.ref, ST_IsEmpty(ST_Difference(b.g, COALESCE((SELECT ST_Union(e.gb) FROM cp_e e WHERE e.gb && b.g), ST_GeomFromText('POLYGON EMPTY')))) AS empty
-       FROM cp_p b WHERE b.area >= $1`, [params.minAreaM2])).rows;
+    const remainingRefs = (await client.query(`SELECT ref, ST_IsEmpty(g) AS empty FROM cp_rem`)).rows;
     for (const r of remainingRefs) if (!withCircle.has(r.ref)) { if (r.empty) stats.fullyExcluded++; else stats.tooSmall++; }
     await client.query('COMMIT');
 
