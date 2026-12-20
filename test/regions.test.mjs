@@ -96,3 +96,67 @@ test('list-regions: matrix output, skipped regions go to stderr', () => {
   assert.deepEqual(m.include.map((x) => x.part), ['europe__hungary', 'europe__united-kingdom', 'europe__ireland-and-northern-ireland']);
   assert.match(r.stderr, /Skipped: europe\/dach/);
 });
+
+// ---- an assigned region without `minus` (a region with no country code of its own) ----
+const INDEX2 = { features: [...INDEX.features, feat('europe/kosovo'), feat('europe/isle-of-man')] };
+const ASSIGN2 = parseAssignments({ 'europe/ireland-and-northern-ireland': { country: 'IE', minus: 'GB' }, 'europe/kosovo': { country: 'XK' } });
+const map2 = parseRegionIndex(INDEX2);
+
+test('parseAssignments: minus is optional, but must be valid when given', () => {
+  assert.deepEqual(parseAssignments({ 'europe/kosovo': { country: 'XK' } }).get('europe/kosovo'), { country: 'XK', minus: null });
+  assert.throws(() => parseAssignments({ 'europe/kosovo': { country: 'XK', minus: 'xk' } }));
+  assert.throws(() => parseAssignments({ 'europe/kosovo': { country: 'XK', minus: 'XK' } }));
+  const cfg = JSON.parse(readFileSync(path.join(ROOT, 'scripts/regions.json'), 'utf-8'));
+  const real = parseAssignments(cfg.assign);
+  assert.equal(real.get('europe/kosovo').country, 'XK');
+  assert.equal(real.get('europe/isle-of-man').country, 'IM');
+});
+
+test('selectRegions / groupPartsByCountry: an assigned region without minus needs no other country', () => {
+  const sel = selectRegions(map2, { regions: ['europe/kosovo', 'europe/isle-of-man'] }, ASSIGN2);
+  assert.deepEqual(sel.regions, ['europe/kosovo']);
+  assert.deepEqual(sel.skipped.map((s) => s.region), ['europe/isle-of-man']);
+  const r = groupPartsByCountry(map2, ['europe/kosovo', 'europe/austria'], ASSIGN2);
+  assert.deepEqual([...r.byCountry], [['AT', ['europe/austria']], ['XK', ['europe/kosovo']]]);
+  assert.equal(r.minus.size, 0);
+});
+
+test('merge: XK from an assigned region without minus; nothing is subtracted', () => {
+  const dir = setup({ europe__kosovo: seq(water('n300'), water('n301')), europe__austria: seq(water('n1')) });
+  writeFileSync(path.join(dir, 'index.json'), JSON.stringify(INDEX2));
+  const r = merge(dir);
+  assert.equal(r.status, 0, r.stderr);
+  assert.deepEqual(places(dir, 'XK'), ['n300', 'n301']);
+  assert.deepEqual(places(dir, 'AT'), ['n1']);
+});
+
+// ---- parks: filter-regions ----
+test('parks filter-regions: assign, city lists, --only and the matrix format', () => {
+  const dir = setup({});
+  writeFileSync(path.join(dir, 'index.json'), JSON.stringify(INDEX2));
+  mkdirSync(path.join(dir, 'cities'));
+  const list = (ids) => JSON.stringify(ids.map((id) => [id, 19, 47, 1000]));
+  writeFileSync(path.join(dir, 'cities', 'HU.json'), list(['budapest', 'szeged']));
+  writeFileSync(path.join(dir, 'cities', 'GB.json'), list(['london']));
+  writeFileSync(path.join(dir, 'cities', 'IE.json'), list(['dublin']));
+  writeFileSync(path.join(dir, 'cities', 'XK.json'), list(['pristina']));
+  const tsv = ['europe/hungary', 'europe/austria', 'europe/united-kingdom', 'europe/ireland-and-northern-ireland', 'europe/kosovo', 'europe/dach', 'europe/isle-of-man']
+    .map((p) => `${p}\thttps://download.geofabrik.de/${p}-latest.osm.pbf`).join('\n');
+  writeFileSync(path.join(dir, 'regions.tsv'), `${tsv}\n`);
+  const run = (...extra) => spawnSync('node', [path.join(ROOT, 'parks/scripts/filter-regions.mjs'), '--index', path.join(dir, 'index.json'), '--regions-file', path.join(dir, 'regions.tsv'),
+    '--cities-dir', path.join(dir, 'cities'), ...extra], { encoding: 'utf-8' });
+  const all = run('--format', 'matrix');
+  assert.equal(all.status, 0, all.stderr);
+  assert.deepEqual(JSON.parse(all.stdout).include.map((x) => x.part),
+    ['europe__hungary', 'europe__united-kingdom', 'europe__ireland-and-northern-ireland', 'europe__kosovo']);
+  assert.match(all.stderr, /europe\/austria \(no city list for AT\)/);
+  assert.match(all.stderr, /europe\/dach \(countries: AT,CH,DE\)|europe\/dach \(countries: DE,AT,CH\)|europe\/dach \(countries: /);
+  assert.equal(run().stdout.trim().split('\n').length, 4, 'TSV output when no --format');
+  const one = run('--format', 'matrix', '--only', 'szeged,dublin');
+  assert.equal(one.status, 0, one.stderr);
+  assert.deepEqual(JSON.parse(one.stdout).include.map((x) => x.region), ['europe/hungary', 'europe/ireland-and-northern-ireland']);
+  const bad = run('--only', 'szeged,nowhere');
+  assert.notEqual(bad.status, 0);
+  assert.match(bad.stderr, /not found.*nowhere/);
+  assert.notEqual(run('--only', 'Bad_ID').status, 0);
+});

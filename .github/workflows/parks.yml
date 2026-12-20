@@ -2,9 +2,12 @@ name: parks
 
 # Manual run: Actions -> parks -> Run workflow. With "cities" + "commit" only those cities are recomputed and patched into the existing files.
 # For every city of the chosen countries (parks/cities/<COUNTRY>.json) it finds the largest free circles inside public green areas,
-# away from roads, water, railways, schools, playgrounds, forests and private land. Downloads the chosen Geofabrik regions one by one
-# (download -> filter -> one export per region -> feature table -> per-city PostGIS -> delete the .pbf), merges the parts per country and commits
-# parks/data/<COUNTRY>.json and parks/out/<COUNTRY>.html.
+# away from roads, water, railways, schools, playgrounds, forests and private land.
+# plan:  lists the regions (a region of one country, or one assigned to a country in scripts/regions.json, that has a city list) as a job matrix;
+#        with "cities" only the regions whose country list holds one of those cities.
+# build: one matrix job per region, each with its own PostGIS service (download -> filter -> one export -> feature table -> per-city PostGIS -> small part), at most 4 at a time.
+# merge: runs only if every build succeeded; merges the parts per country and commits parks/data/<COUNTRY>.json and parks/out/<COUNTRY>.html.
+#        Countries that are not in the run keep their files untouched.
 on:
   workflow_dispatch:
     inputs:
@@ -32,10 +35,11 @@ on:
         description: 'Seconds one PostGIS statement of a city may take before the city is skipped (0 = no limit); a very large city (London) may need more'
         type: string
         required: false
-        default: '300'
+        default: '900'
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: parks
@@ -44,13 +48,71 @@ concurrency:
 env:
   USER_AGENT: osm-pet-places/1.0
   INDEX_URL: https://download.geofabrik.de/index-v1-nogeom.json
-  PAUSE_SECONDS: '20'
   PARKS_DATABASE_URL: postgres://postgres:postgres@localhost:5432/parks_scratch
 
 jobs:
-  extract:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      matrix: ${{ steps.select.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Select regions
+        id: select
+        env:
+          GROUP: ${{ inputs.group }}
+          REGIONS: ${{ inputs.regions }}
+          CITIES: ${{ inputs.cities }}
+          STATEMENT_TIMEOUT_S: ${{ inputs.statement-timeout }}
+        run: |
+          set -euo pipefail
+          if ! printf '%s' "$STATEMENT_TIMEOUT_S" | grep -qE '^[0-9]+$'; then
+            echo "Bad 'statement-timeout' input: a whole number of seconds (0 = no limit)." >&2
+            exit 1
+          fi
+          if [ -n "$CITIES" ] && ! printf '%s' "$CITIES" | grep -qE '^[a-z0-9-]+(,[a-z0-9-]+)*$'; then
+            echo "Bad 'cities' input: use comma-separated ids of lowercase letters, digits and hyphens." >&2
+            exit 1
+          fi
+          mkdir -p work
+          curl -fsSL --retry 5 --retry-delay 30 --retry-connrefused -A "$USER_AGENT" -o work/index-v1.json "$INDEX_URL"
+          echo "Index: $(wc -c < work/index-v1.json) bytes"
+          if [ "$GROUP" = "custom" ]; then
+            node scripts/list-regions.mjs --index work/index-v1.json --regions "$REGIONS" > work/regions-all.tsv
+          else
+            node scripts/list-regions.mjs --index work/index-v1.json --group "$GROUP" > work/regions-all.tsv
+          fi
+          ONLY=()
+          if [ -n "$CITIES" ]; then ONLY=(--only "$CITIES"); echo "Trial run, only: $CITIES"; fi
+          node parks/scripts/filter-regions.mjs --index work/index-v1.json --regions-file work/regions-all.tsv --format matrix "${ONLY[@]}" > work/matrix.json
+          echo "Regions to process: $(jq '.include | length' work/matrix.json)"
+          jq -r '.include[].region' work/matrix.json
+          echo "matrix=$(jq -c . work/matrix.json)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plan
+          path: |
+            work/index-v1.json
+            work/matrix.json
+          retention-days: 2
+          if-no-files-found: error
+
+  build:
+    name: build ${{ matrix.region }}
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     services:
       postgres:
         image: postgis/postgis:16-3.4
@@ -78,29 +140,15 @@ jobs:
           sudo apt-get install -y osmium-tool
           npm ci --prefix parks
 
-      - name: Select regions
+      - name: Download, export once and compute per city
         env:
-          GROUP: ${{ inputs.group }}
-          REGIONS: ${{ inputs.regions }}
-        run: |
-          mkdir -p work/parts
-          curl -fsSL --retry 5 --retry-delay 30 --retry-connrefused -A "$USER_AGENT" -o work/index-v1.json "$INDEX_URL"
-          echo "Index: $(wc -c < work/index-v1.json) bytes"
-          if [ "$GROUP" = "custom" ]; then
-            node scripts/list-regions.mjs --index work/index-v1.json --regions "$REGIONS" > work/regions-all.tsv
-          else
-            node scripts/list-regions.mjs --index work/index-v1.json --group "$GROUP" > work/regions-all.tsv
-          fi
-          node parks/scripts/filter-regions.mjs --index work/index-v1.json --regions-file work/regions-all.tsv > work/regions.tsv
-          echo "Regions to process: $(wc -l < work/regions.tsv)"
-          awk '{print}' work/regions.tsv
-
-      - name: Download, export once and compute per city, one region at a time
-        env:
+          REGION: ${{ matrix.region }}
+          URL: ${{ matrix.url }}
           CITIES: ${{ inputs.cities }}
           STATEMENT_TIMEOUT_S: ${{ inputs.statement-timeout }}
         run: |
           set -euo pipefail
+          case "$URL" in https://download.geofabrik.de/*) ;; *) echo "Unexpected URL: $URL" >&2; exit 1 ;; esac
           if ! printf '%s' "$STATEMENT_TIMEOUT_S" | grep -qE '^[0-9]+$'; then
             echo "Bad 'statement-timeout' input: a whole number of seconds (0 = no limit)." >&2
             exit 1
@@ -111,6 +159,8 @@ jobs:
           fi
           ONLY=()
           if [ -n "$CITIES" ]; then ONLY=(--only "$CITIES"); echo "Trial run, only: $CITIES"; fi
+          mkdir -p work/parts
+          curl -fsSL --retry 5 --retry-delay 30 --retry-connrefused -A "$USER_AGENT" -o work/index-v1.json "$INDEX_URL"
           # Memory monitor: every 2 s one line (used/available memory and the 3 largest processes by RSS), to see what grows before a shutdown.
           (
             while true; do
@@ -120,18 +170,12 @@ jobs:
           ) &
           MONITOR_PID=$!
           trap 'kill "$MONITOR_PID" 2>/dev/null || true' EXIT
-          while IFS=$'\t' read -r region url; do
-            case "$url" in https://download.geofabrik.de/*) ;; *) echo "Unexpected URL: $url" >&2; exit 1 ;; esac
-            echo "::group::$region"
-            echo "Before $region: $(free -m | awk '/^Mem:/ {print "memory total " $2 " MB, free " $4 " MB, available " $7 " MB"}'); disk: $(df -h . | awk 'NR==2 {print $4 " free of " $2}')"
-            curl -fsSL --retry 5 --retry-delay 60 --retry-connrefused -A "$USER_AGENT" -o work/download.osm.pbf "$url"
-            node --max-old-space-size=4096 parks/scripts/build-parks.mjs --region "$region" --index work/index-v1.json --pbf work/download.osm.pbf \
-              --parts-dir work/parts --work-dir work/tmp --pg-url "$PARKS_DATABASE_URL" \
-              --statement-timeout "$STATEMENT_TIMEOUT_S" "${ONLY[@]}"
-            rm -rf work/download.osm.pbf work/tmp
-            echo "::endgroup::"
-            sleep "$PAUSE_SECONDS"
-          done < work/regions.tsv
+          echo "Before $REGION: $(free -m | awk '/^Mem:/ {print "memory total " $2 " MB, free " $4 " MB, available " $7 " MB"}'); disk: $(df -h . | awk 'NR==2 {print $4 " free of " $2}')"
+          curl -fsSL --retry 5 --retry-delay 60 --retry-connrefused -A "$USER_AGENT" -o work/download.osm.pbf "$URL"
+          node --max-old-space-size=4096 parks/scripts/build-parks.mjs --region "$REGION" --index work/index-v1.json --pbf work/download.osm.pbf \
+            --parts-dir work/parts --work-dir work/tmp --pg-url "$PARKS_DATABASE_URL" \
+            --statement-timeout "$STATEMENT_TIMEOUT_S" "${ONLY[@]}"
+          rm -rf work/download.osm.pbf work/tmp
           kill "$MONITOR_PID" 2>/dev/null || true
 
       - name: Partial run result
@@ -139,18 +183,71 @@ jobs:
         run: |
           node -e 'const fs=require("fs");for(const n of fs.readdirSync("work/parts")){const p=JSON.parse(fs.readFileSync("work/parts/"+n,"utf8"));for(const [id,c] of Object.entries(p.cities))console.log(p.region,id,c.circles.length+" circles",JSON.stringify(c.stats))}'
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          path: work/parts/${{ matrix.part }}.json
+          retention-days: 2
+          compression-level: 6
+          if-no-files-found: error
+
+  merge:
+    needs: [plan, build]
+    if: ${{ !cancelled() && (inputs.cities == '' || inputs.commit) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Stop if any build failed
+        if: ${{ needs.build.result != 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILD_RESULT: ${{ needs.build.result }}
+        run: |
+          echo "::error::The build jobs did not all succeed (result: $BUILD_RESULT). Nothing is merged or committed, so no country gets partial data."
+          echo "Failed or unfinished regions:"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" \
+            --jq '.jobs[] | select((.name | startswith("build ")) and .conclusion != "success") | "  \(.name) (\(.conclusion))"' || true
+          exit 1
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: work
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: work/parts
+          merge-multiple: true
+
+      - name: Check that every planned part is present
+        run: |
+          missing=0
+          for part in $(jq -r '.include[].part' work/matrix.json); do
+            if [ ! -f "work/parts/$part.json" ]; then echo "::error::Missing part: $part"; missing=1; fi
+          done
+          [ "$missing" = 0 ]
+          ls -l work/parts
+
+      - name: Install the Node dependency
+        run: npm ci --prefix parks
+
       - name: Merge parts per country
-        if: ${{ inputs.cities == '' || inputs.commit }}
         env:
           CITIES: ${{ inputs.cities }}
         run: |
-          # a partial run (cities + commit) replaces only its cities in the existing files
+          # a partial run (cities + commit) replaces only its cities in the existing files; countries without a part are not touched
           PATCH=()
           if [ -n "$CITIES" ]; then PATCH=(--patch); fi
           node parks/scripts/build-parks.mjs --merge --parts-dir work/parts "${PATCH[@]}"
 
       - name: Commit and push
-        if: ${{ inputs.cities == '' || inputs.commit }}
         env:
           CITIES: ${{ inputs.cities }}
         run: |

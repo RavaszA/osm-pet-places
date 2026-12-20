@@ -314,19 +314,27 @@ export function parseRegionIndex(index) {
 
 /**
  * The `assign` field of scripts/regions.json -> Map<region path, { country, minus }>.
- * A region listed here covers several countries but is attributed to `country`; the places that are also in the parts of `minus` are removed
- * (e.g. europe/ireland-and-northern-ireland -> IE, minus GB: Northern Ireland is already in the United Kingdom extract).
+ * A region listed here covers several countries (or has no country code) but is attributed to `country`; the places that are also in the parts of `minus` are removed
+ * (e.g. europe/ireland-and-northern-ireland -> IE, minus GB: Northern Ireland is already in the United Kingdom extract). `minus` is optional:
+ * without it nothing is subtracted (e.g. europe/kosovo -> XK, a region that overlaps no other extract).
  */
 export function parseAssignments(json) {
   const out = new Map();
   for (const [region, v] of Object.entries(json ?? {})) {
+    const hasMinus = v?.minus !== undefined;
     if (!REGION_PATH_RE.test(region) || typeof v?.country !== 'string' || !/^[A-Z]{2}$/.test(v.country)
-      || typeof v.minus !== 'string' || !/^[A-Z]{2}$/.test(v.minus) || v.minus === v.country) {
-      throw new Error(`regions.json: bad assign entry for ${region} (needs "country" and a different "minus", two-letter codes).`);
+      || (hasMinus && (typeof v.minus !== 'string' || !/^[A-Z]{2}$/.test(v.minus) || v.minus === v.country))) {
+      throw new Error(`regions.json: bad assign entry for ${region} (needs "country", and an optional different "minus", two-letter codes).`);
     }
-    out.set(region, { country: v.country, minus: v.minus });
+    out.set(region, { country: v.country, minus: hasMinus ? v.minus : null });
   }
   return out;
+}
+
+/** The country a region is attributed to: its `assign` entry (Map value from parseAssignments), else its only country code; null if neither. */
+export function regionCountry(info, assignment) {
+  if (assignment) return assignment.country;
+  return info.countries.length === 1 ? info.countries[0] : null;
 }
 
 /**
@@ -346,7 +354,7 @@ export function groupPartsByCountry(regionMap, regionPaths, assign = new Map()) 
     if (cc !== null) {
       if (!byCountry.has(cc)) byCountry.set(cc, []);
       byCountry.get(cc).push(path);
-      if (a) minus.set(path, a.minus);
+      if (a?.minus) minus.set(path, a.minus);
     } else skipped.push({ region: path, countries: r.countries, reason: r.countries.length === 0 ? 'has no country code' : 'covers several countries' });
   }
   for (const [region, m] of minus) {
@@ -370,7 +378,7 @@ export function selectRegions(regionMap, spec, assign = new Map()) {
   }
   for (const p of regions) {
     const a = assign.get(p);
-    if (!a) continue;
+    if (!a?.minus) continue;
     const covered = regions.some((q) => q !== p && (assign.get(q)?.country ?? (regionMap.get(q).countries.length === 1 ? regionMap.get(q).countries[0] : null)) === a.minus);
     if (!covered) throw new Error(`${p} is assigned to ${a.country} minus ${a.minus}, but the selection has no ${a.minus} region (add it, e.g. europe/united-kingdom).`);
   }

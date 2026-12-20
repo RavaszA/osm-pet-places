@@ -48,9 +48,11 @@ Notes:
 - `scripts/regions.json` has an `assign` map for multi-country regions that should still be used:
   `europe/ireland-and-northern-ireland` is attributed to `IE`, minus every place that is also in the `GB` parts
   (Northern Ireland is already in the United Kingdom extract). If the `GB` parts are not in the same run, `plan`/`merge` stop with an error.
+  `europe/kosovo` (`XK`) and `europe/isle-of-man` (`IM`) have no country code in the index; they are attributed without a `minus`
+  (nothing is subtracted, no other extract overlaps them). The `parks` workflow uses the same map.
 - The `europe` group is about 45 regions (about 30 GB of `.pbf` in total, the largest single files are a few GB). With 4 parallel jobs the
   wall-clock time is roughly 1-1.5 hours; every `build` job has a 120 minute limit.
-- Runs are manual; there is no schedule. Tests: `node --test test/regions.test.mjs`.
+- Runs are manual; there is no schedule. Tests: `node --test test/*.mjs`.
 
 ## Run locally
 
@@ -142,13 +144,18 @@ The numbers are in `parks/params.json`.
   The output is deterministic; `version` only increases when the content changes.
 - `parks/out/<COUNTRY>.html` - a standalone spot-check map (Leaflet + OpenStreetMap tiles) with the smallest and the tightest circles listed.
 
-How to run: **Actions** -> **parks** -> **Run workflow**, pick a group (same groups as for the pet places; regions of countries without a city list are skipped), wait for the commit.
-The workflow starts a PostGIS service container, downloads each region from Geofabrik, filters it with `osmium tags-filter`, exports the filtered file ONCE with `osmium export`,
-loads the features into an indexed table of the scratch database and computes the circles city by city from that table (no per-city `osmium` run); the large `.pbf` is deleted right after each region.
-A very large city can be added or redone later without a full run: give `cities` (e.g. the id of London) and tick `commit`; only those cities are recomputed and patched into the existing
-`parks/data/<COUNTRY>.json` (all other cities stay as they are; a city that hits the timeout keeps its old circles), the html is regenerated and committed. Without `commit` a `cities` run is a trial
-that commits nothing. `statement-timeout` (seconds, default 300) is the limit of one PostGIS statement of a city; raise it for a huge city. Locally the same patch is `--merge --patch`.
+How to run: **Actions** -> **parks** -> **Run workflow**, pick a group (same groups as for the pet places), wait for the commit. The run has three stages like the pet-places workflow:
+`plan` lists the regions as a job matrix (a region of one country, or one attributed to a country in the `assign` map of `scripts/regions.json`, and only if `parks/cities/<COUNTRY>.json` exists;
+the others are logged as `Not used`), `build` runs one matrix job per region (at most 4 at a time, 350 minute limit), `merge` runs only if every `build` succeeded, merges the parts per country and commits
+`parks/data` and `parks/out`; if any region failed nothing is committed and the failed regions are listed. Countries that are not in the run keep their files.
+Each `build` job has its own PostGIS service container, downloads its region from Geofabrik, filters it with `osmium tags-filter`, exports the filtered file ONCE with `osmium export`,
+loads the features into an indexed table of the scratch database and computes the circles city by city from that table (no per-city `osmium` run); the large `.pbf` is deleted right after the region. The job log carries a memory line every 2 seconds.
+The country of `europe/ireland-and-northern-ireland` is `IE` and its cities are those of `parks/cities/IE.json` (city based, no subtraction needed); the cities of `GB` come from `europe/united-kingdom`.
+A very large city can be added or redone later without a full run: give `cities` (e.g. the id of London) and tick `commit`; `plan` then keeps only the regions whose country list holds one of those ids,
+only those cities are recomputed and patched into the existing `parks/data/<COUNTRY>.json` (all other cities stay as they are; a city that hits the timeout keeps its old circles), the html is regenerated and committed. Without `commit` a `cities` run is a trial
+that commits nothing. `statement-timeout` (seconds, default 900) is the limit of one PostGIS statement of a city; raise it for a huge city. Locally the same patch is `--merge --patch`.
 All parts of a country must be processed in the same (full) run (a file may not shrink to less than half without `--allow-shrink`). The workflow is independent of the other two.
+The city lists of the whole `europe` group (about 6,800 cities in 45 countries) were exported with a script of the data owner; the largest are DE (963), GB (804), FR (657), IT (598), ES (544), TR (417), PL (345).
 Locally (needs `osmium`, the Node dependency of `parks/package.json` and a PostGIS database whose name contains `scratch`, `tmp`, `temp` or `parks`):
 
 ```sh

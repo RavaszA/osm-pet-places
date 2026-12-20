@@ -1,23 +1,29 @@
 // parks/scripts/filter-regions.mjs - keeps, from the "<region path><TAB><pbf URL>" lines of scripts/list-regions.mjs, only the regions the parks
-// pipeline can use: a region of exactly one country that has a city list parks/cities/<COUNTRY>.json. The others are reported on stderr.
+// pipeline can use: a region of exactly one country (or one named in the `assign` map of scripts/regions.json, whose country is then used) that has a city list
+// parks/cities/<COUNTRY>.json. The others are reported on stderr.
 //
-//   node parks/scripts/filter-regions.mjs --index work/index-v1.json --regions-file work/regions-all.tsv [--cities-dir parks/cities] > work/regions.tsv
+//   node parks/scripts/filter-regions.mjs --index work/index-v1.json --regions-file work/regions-all.tsv [--cities-dir parks/cities] [--only id1,id2] [--format matrix] > work/regions.tsv
+//     --only: a partial run: keep only the regions whose country city list contains one of these city ids (every id must be found in a kept region)
+//     --format matrix: one line of JSON {"include":[{"region","url","part"}]} (a GitHub Actions matrix) instead of the TSV lines
 import { readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseRegionIndex } from '../../scripts/pet-places-lib.mjs';
+import { parseRegionIndex, parseAssignments, regionCountry, regionPartName } from '../../scripts/pet-places-lib.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-export function filterRegions(tsv, regionMap, hasCities) {
+/** @param assign optional Map from parseAssignments; @param hasCity optional (country, onlyIds) => boolean for a partial run */
+export function filterRegions(tsv, regionMap, hasCities, assign = new Map(), hasCity = null) {
   const keep = []; const skipped = [];
   for (const line of tsv.split('\n').filter(Boolean)) {
     const [region] = line.split('\t');
     const info = regionMap.get(region);
     if (!info) throw new Error(`Region ${region} is not in the Geofabrik index.`);
-    if (info.countries.length !== 1) skipped.push(`${region} (countries: ${info.countries.join(',') || '-'})`);
-    else if (!hasCities(info.countries[0])) skipped.push(`${region} (no city list for ${info.countries[0]})`);
-    else keep.push(line);
+    const cc = regionCountry(info, assign.get(region));
+    if (cc === null) skipped.push(`${region} (countries: ${info.countries.join(',') || '-'})`);
+    else if (!hasCities(cc)) skipped.push(`${region} (no city list for ${cc})`);
+    else if (hasCity && !hasCity(cc)) skipped.push(`${region} (none of the requested cities in ${cc})`);
+    else keep.push({ line, country: cc });
   }
   return { keep, skipped };
 }
@@ -31,10 +37,25 @@ function main() {
   }
   if (!args.index || !args['regions-file']) throw new Error('Required: --index <index-v1.json> --regions-file <tsv>');
   const dir = args['cities-dir'] ?? path.join(__dirname, '..', 'cities');
-  const { keep, skipped } = filterRegions(readFileSync(args['regions-file'], 'utf-8'), parseRegionIndex(JSON.parse(readFileSync(args.index, 'utf-8'))), (cc) => existsSync(path.join(dir, `${cc}.json`)));
+  const regionsJson = path.join(__dirname, '..', '..', 'scripts', 'regions.json');
+  const assign = parseAssignments(existsSync(regionsJson) ? JSON.parse(readFileSync(regionsJson, 'utf-8')).assign : {});
+  const only = args.only ? args.only.split(',') : null;
+  if (only && !/^[a-z0-9-]+(,[a-z0-9-]+)*$/.test(args.only)) throw new Error('--only must be comma-separated city ids: lowercase letters, digits, hyphens.');
+  if (args.format !== undefined && args.format !== 'matrix') throw new Error('--format must be "matrix" (or omitted).');
+  const cityIds = (cc) => new Set(JSON.parse(readFileSync(path.join(dir, `${cc}.json`), 'utf-8')).map((r) => r[0]));
+  const found = new Set();
+  const hasCity = only ? (cc) => { const ids = cityIds(cc); const hit = only.filter((id) => ids.has(id)); hit.forEach((id) => found.add(id)); return hit.length > 0; } : null;
+  const regionMap = parseRegionIndex(JSON.parse(readFileSync(args.index, 'utf-8')));
+  const { keep, skipped } = filterRegions(readFileSync(args['regions-file'], 'utf-8'), regionMap, (cc) => existsSync(path.join(dir, `${cc}.json`)), assign, hasCity);
   for (const s of skipped) console.error(`Not used: ${s}`);
-  if (keep.length === 0) throw new Error('No region is left: there is no city list for the selected regions.');
-  for (const l of keep) console.log(l);
+  if (keep.length === 0) throw new Error(only ? 'No region is left: none of the requested cities is in the selected regions.' : 'No region is left: there is no city list for the selected regions.');
+  if (only) { const missing = only.filter((id) => !found.has(id)); if (missing.length) throw new Error(`City id(s) not found in the selected regions: ${missing.join(', ')}.`); }
+  if (args.format === 'matrix') {
+    if (keep.length > 256) throw new Error(`${keep.length} regions exceed the GitHub matrix limit of 256.`);
+    console.log(JSON.stringify({ include: keep.map((k) => { const [region, url] = k.line.split('\t'); return { region, url, part: regionPartName(region) }; }) }));
+    return;
+  }
+  for (const k of keep) console.log(k.line);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

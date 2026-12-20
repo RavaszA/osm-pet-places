@@ -24,7 +24,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pg from 'pg';
-import { parseRegionIndex, regionPartName, REGION_PATH_RE } from '../../scripts/pet-places-lib.mjs';
+import { parseRegionIndex, parseAssignments, regionCountry, regionPartName, REGION_PATH_RE } from '../../scripts/pet-places-lib.mjs';
 import {
   OSMIUM_FILTERS, classifyGeoJsonLines, computeCircles, cityBbox, mergeParts, dedupeSharedParks, buildCountryFile, renderCountryFile,
   validateParams, parseCityList, assertScratchDatabase, ODBL_NOTICE, isStatementTimeout, wktBytes,
@@ -116,8 +116,10 @@ async function regionMode(args) {
   if (!existsSync(args.pbf)) throw new Error(`The input file does not exist: ${args.pbf}`);
   const info = parseRegionIndex(JSON.parse(readFileSync(args.index, 'utf-8'))).get(region);
   if (!info) throw new Error(`Region ${region} is not in the Geofabrik index.`);
-  if (info.countries.length !== 1) { console.warn(`Skipped: ${region} (it covers ${info.countries.length} countries: ${info.countries.join(',') || '-'}).`); return; }
-  const country = info.countries[0];
+  const regionsFile = path.join(PARKS_DIR, '..', 'scripts', 'regions.json');
+  const assign = parseAssignments(existsSync(regionsFile) ? JSON.parse(readFileSync(regionsFile, 'utf-8')).assign : {});
+  const country = regionCountry(info, assign.get(region)); // an assigned region (e.g. Ireland + Northern Ireland -> IE) uses that country's city list
+  if (country === null) { console.warn(`Skipped: ${region} (it covers ${info.countries.length} countries: ${info.countries.join(',') || '-'}).`); return; }
   const citiesDir = args['cities-dir'] ?? path.join(PARKS_DIR, 'cities');
   const cityFile = path.join(citiesDir, `${country}.json`);
   if (!existsSync(cityFile)) { console.warn(`Skipped: ${region} (no city list ${path.basename(cityFile)}).`); return; }

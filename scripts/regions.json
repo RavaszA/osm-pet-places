@@ -1,6 +1,10 @@
 {
-  "_comment": "Download groups for the workflow. regions = explicit Geofabrik paths; children = the direct sub-regions of a parent; split = replace a very large region by its sub-regions (so the runner disk is enough); skip = leave out (double coverage); assign = a multi-country region attributed to one country, minus the places that are in the `minus` country parts (the pet-places workflow also leaves out every other region with 0 or >=2 country codes). All parts of one country should be in the same run.",
-  "assign": { "europe/ireland-and-northern-ireland": { "country": "IE", "minus": "GB" } },
+  "_comment": "Download groups for the workflow. regions = explicit Geofabrik paths; children = the direct sub-regions of a parent; split = replace a very large region by its sub-regions (so the runner disk is enough); skip = leave out (double coverage); assign = a multi-country region attributed to one country, optionally minus the places that are in the `minus` country parts (the pet-places workflow also leaves out every other region with 0 or >=2 country codes). All parts of one country should be in the same run.",
+  "assign": {
+    "europe/ireland-and-northern-ireland": { "country": "IE", "minus": "GB" },
+    "europe/isle-of-man": { "country": "IM" },
+    "europe/kosovo": { "country": "XK" }
+  },
   "groups": {
     "hu-gb": { "regions": ["europe/hungary", "europe/united-kingdom"] },
     "europe": { "children": ["europe"], "skip": ["europe/great-britain", "europe/alps", "europe/dach", "europe/britain-and-ireland"] },
