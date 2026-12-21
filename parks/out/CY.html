@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - CY</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Cyprus (CY)</h1>
+ <div>16 cities, 61 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-145963","lat":34.7207,"lon":33.0845,"parks":[{"name":null,"ref":"way/1494253950","center":[33.060806,34.726735],"radiusM":29.5}]},{"id":"gn-146054","lat":35.1487,"lon":33.3338,"parks":[{"name":"Presidential Park","ref":"relation/7244364","center":[33.349166,35.157744],"radiusM":81.7},{"name":"Πάρκο Αγίου Δημητρίου","ref":"way/493408631","center":[33.356015,35.153363],"radiusM":72.9},{"name":"Eleon Leisure Park","ref":"way/835306519","center":[33.344759,35.164551],"radiusM":43.4},{"name":"Πάρκο Τάκη Ζεμπύλα","ref":"way/23607299","center":[33.342091,35.155796],"radiusM":42},{"name":"Πάρκο \"Χαράλαμπου & Ελισάβετ Παντελίδη\"","ref":"way/1111792343","center":[33.32271,35.151385],"radiusM":35}]},{"id":"gn-146189","lat":35.0417,"lon":33.7083,"parks":[]},{"id":"gn-146214","lat":34.7768,"lon":32.4245,"parks":[{"name":"Φάρος Κάτω Πάφου","ref":"relation/14980473","center":[32.408498,34.76303],"radiusM":178.1},{"name":null,"ref":"way/1071527153","center":[32.440494,34.759993],"radiusM":43.4},{"name":"Park of Colours","ref":"way/1185539777","center":[32.4243,34.782015],"radiusM":59.1},{"name":"Δασούδη","ref":"way/5671995","center":[32.433553,34.789244],"radiusM":31.9},{"name":"Δημοτικός κήπος","ref":"way/206247570","center":[32.423249,34.773762],"radiusM":39.5},{"name":null,"ref":"way/299675043","center":[32.408634,34.777216],"radiusM":32.6},{"name":null,"ref":"way/22732942","center":[32.431176,34.77184],"radiusM":35.3},{"name":null,"ref":"way/1073593541","center":[32.421328,34.795595],"radiusM":30.2}]},{"id":"gn-146268","lat":35.1728,"lon":33.354,"parks":[{"name":"Γραμμικό Πάρκο Πεδιαίου","ref":"relation/19371874","center":[33.3505,35.168418],"radiusM":41},{"name":null,"ref":"way/5928051","center":[33.3505,35.168418],"radiusM":41},{"name":"Μετόχι Κύκκου","ref":"way/372969413","center":[33.340887,35.163181],"radiusM":70.2},{"name":null,"ref":"way/545226962","center":[33.355817,35.176008],"radiusM":38.7},{"name":"Δημοτικός Κήπος Λευκωσίας","ref":"way/22634563","center":[33.353826,35.173046],"radiusM":49},{"name":"Πάρκο Ακροπόλεως","ref":"relation/7244345","center":[33.361277,35.146563],"radiusM":29.5},{"name":"Çağlayan Parkı","ref":"way/322104089","center":[33.367046,35.181755],"radiusM":35.3}]},{"id":"gn-146286","lat":35.1987,"lon":32.9934,"parks":[{"name":"Güzelyurt Festival Parkı","ref":"way/893395979","center":[33.000091,35.205017],"radiusM":30.4}]},{"id":"gn-146384","lat":34.6841,"lon":33.0379,"parks":[{"name":"Δημοτικός Κήπος Λεμεσού","ref":"way/112318490","center":[33.053848,34.683899],"radiusM":39.7},{"name":null,"ref":"way/1008870344","center":[33.022168,34.7038],"radiusM":60.7},{"name":null,"ref":"way/1535172423","center":[33.042836,34.710121],"radiusM":40},{"name":null,"ref":"way/1363854908","center":[33.015928,34.676752],"radiusM":32.2},{"name":null,"ref":"way/1445960309","center":[33.052254,34.682292],"radiusM":35}]},{"id":"gn-146400","lat":34.9221,"lon":33.6279,"parks":[{"name":"Αλυκές Λάρνακας","ref":"relation/14980477","center":[33.603071,34.907125],"radiusM":233.4},{"name":"Pattihio Forest Park","ref":"way/21164138","center":[33.624899,34.907341],"radiusM":106.2},{"name":"Στάδιο Αντώνης Παπαδόπουλος Ανόρθωσις Αμμοχώστου","ref":"way/1106949959","center":[33.620739,34.937446],"radiusM":61.7},{"name":"Muncipal Park \"Salina\"","ref":"way/24717095","center":[33.624847,34.915519],"radiusM":36.1},{"name":null,"ref":"way/843029277","center":[33.631205,34.915809],"radiusM":33.9},{"name":null,"ref":"way/513962310","center":[33.613144,34.922705],"radiusM":28.1}]},{"id":"gn-146412","lat":35.3363,"lon":33.3173,"parks":[{"name":null,"ref":"way/435908887","center":[33.314242,35.331844],"radiusM":33.3}]},{"id":"gn-146516","lat":34.6972,"lon":32.9932,"parks":[{"name":null,"ref":"way/1121185777","center":[33.001308,34.712173],"radiusM":133.3},{"name":"Εθνικό Δασικό Πάρκο Πολεμιδιών","ref":"relation/14999128","center":[33.001308,34.712173],"radiusM":133.3},{"name":"Kale Vounari","ref":"way/596811543","center":[32.983401,34.698538],"radiusM":103.6},{"name":null,"ref":"way/112022909","center":[33.002007,34.685769],"radiusM":55.5},{"name":null,"ref":"way/1008022132","center":[32.992551,34.704702],"radiusM":30}]},{"id":"gn-146523","lat":35.1176,"lon":33.3254,"parks":[{"name":null,"ref":"way/486879392","center":[33.304872,35.123742],"radiusM":31},{"name":"Lakatamia St. George's Park","ref":"way/486879647","center":[33.298406,35.111493],"radiusM":31.4}]},{"id":"gn-146617","lat":35.1249,"lon":33.9414,"parks":[{"name":"Dr. Fazıl Küçük Stadyumu","ref":"way/256897703","center":[33.953418,35.119189],"radiusM":67},{"name":"Anıt Parkı","ref":"way/348035495","center":[33.939617,35.120011],"radiusM":52.3},{"name":null,"ref":"way/760241255","center":[33.942175,35.127956],"radiusM":33.1}]},{"id":"gn-146619","lat":35.1542,"lon":33.3964,"parks":[{"name":"Εθνικό Πάρκο Αθαλάσσας","ref":"relation/13075200","center":[33.390595,35.135012],"radiusM":268.5},{"name":"Εθνικο δασικο παρκο Παιδαγωγικής Ακαδημίας","ref":"relation/3048699","center":[33.3834,35.161299],"radiusM":134.7},{"name":"Park of Saint George","ref":"relation/7311407","center":[33.399159,35.143136],"radiusM":74.5},{"name":null,"ref":"way/1539947790","center":[33.403399,35.146923],"radiusM":77.2},{"name":null,"ref":"way/1539947791","center":[33.40552,35.146158],"radiusM":34},{"name":"Spyros Kyprianou Park","ref":"way/491383869","center":[33.383205,35.155575],"radiusM":50.1},{"name":null,"ref":"way/730779839","center":[33.395025,35.16569],"radiusM":31.4},{"name":null,"ref":"way/227689610","center":[33.372518,35.158185],"radiusM":34.7}]},{"id":"gn-146638","lat":35.1627,"lon":33.8832,"parks":[{"name":"Lion's Garden","ref":"way/697635146","center":[33.901146,35.163846],"radiusM":31.6},{"name":null,"ref":"way/977423992","center":[33.904653,35.149235],"radiusM":30.1}]},{"id":"gn-146796","lat":34.9478,"lon":33.5881,"parks":[{"name":"Εθνικού Δασικού Πάρκου Ριζοελιάς","ref":"relation/14999127","center":[33.572704,34.944745],"radiusM":262.1},{"name":null,"ref":"relation/11078013","center":[33.561756,34.938762],"radiusM":89.5},{"name":null,"ref":"way/797919529","center":[33.564781,34.940373],"radiusM":85.2}]},{"id":"gn-18918","lat":35.0125,"lon":34.0583,"parks":[{"name":null,"ref":"way/1274321996","center":[34.047578,35.003174],"radiusM":34.6},{"name":null,"ref":"way/483513096","center":[34.060617,35.0084],"radiusM":36.4},{"name":null,"ref":"way/483199693","center":[34.065795,34.999554],"radiusM":33.1},{"name":null,"ref":"way/483199618","center":[34.064695,35.001158],"radiusM":32.2}]}],"spot":[{"cityId":"gn-146400","name":null,"ref":"way/513962310","radiusM":28.1,"clearanceM":15,"label":"way/513962310","why":"smallest radius"},{"cityId":"gn-145963","name":null,"ref":"way/1494253950","radiusM":29.5,"clearanceM":15,"label":"way/1494253950","why":"smallest radius"},{"cityId":"gn-146268","name":"Πάρκο Ακροπόλεως","ref":"relation/7244345","radiusM":29.5,"clearanceM":15,"label":"Πάρκο Ακροπόλεως","why":"smallest radius"},{"cityId":"gn-146516","name":null,"ref":"way/1008022132","radiusM":30,"clearanceM":15,"label":"way/1008022132","why":"smallest radius"},{"cityId":"gn-146638","name":null,"ref":"way/977423992","radiusM":30.1,"clearanceM":15,"label":"way/977423992","why":"smallest radius"},{"cityId":"gn-146384","name":null,"ref":"way/1008870344","radiusM":60.7,"clearanceM":14.9,"label":"way/1008870344","why":"closest to an excluded feature"},{"cityId":"gn-146619","name":"Εθνικο δασικο παρκο Παιδαγωγικής Ακαδημίας","ref":"relation/3048699","radiusM":134.7,"clearanceM":14.9,"label":"Εθνικο δασικο παρκο Παιδαγωγικής Ακαδημίας","why":"closest to an excluded feature"},{"cityId":"gn-146619","name":"Park of Saint George","ref":"relation/7311407","radiusM":74.5,"clearanceM":14.9,"label":"Park of Saint George","why":"closest to an excluded feature"},{"cityId":"gn-146054","name":"Presidential Park","ref":"relation/7244364","radiusM":81.7,"clearanceM":15,"label":"Presidential Park","why":"closest to an excluded feature"},{"cityId":"gn-146054","name":"Πάρκο \"Χαράλαμπου & Ελισάβετ Παντελίδη\"","ref":"way/1111792343","radiusM":35,"clearanceM":15,"label":"Πάρκο \"Χαράλαμπου & Ελισάβετ Παντελίδη\"","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

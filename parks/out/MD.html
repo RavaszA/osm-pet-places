@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - MD</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Moldova (MD)</h1>
+ <div>22 cities, 88 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-617076","lat":48.1732,"lon":27.3008,"parks":[{"name":"Grădina Publică „Vasile Alecsandri”","ref":"way/104174125","center":[27.303097,48.176146],"radiusM":152.9}]},{"id":"gn-617180","lat":47.2102,"lon":27.8001,"parks":[{"name":null,"ref":"way/1324659030","center":[27.777097,47.22349],"radiusM":148.2},{"name":null,"ref":"way/1324676608","center":[27.793914,47.190798],"radiusM":91.9},{"name":null,"ref":"way/1324666737","center":[27.790657,47.196812],"radiusM":32.5},{"name":null,"ref":"way/1326492300","center":[27.806866,47.215739],"radiusM":48.2},{"name":null,"ref":"way/1326241137","center":[27.818392,47.195656],"radiusM":31.8}]},{"id":"gn-617239","lat":46.8428,"lon":29.6284,"parks":[{"name":null,"ref":"relation/14039845","center":[29.597024,46.860515],"radiusM":228.9},{"name":null,"ref":"relation/14039847","center":[29.591388,46.862109],"radiusM":99.1},{"name":"Республиканский ботанический сад","ref":"way/89871590","center":[29.642872,46.831498],"radiusM":62.5},{"name":"Колкотовая балка","ref":"way/637593874","center":[29.647846,46.866981],"radiusM":86.3},{"name":"Екатерининский парк","ref":"way/1004357493","center":[29.610332,46.837501],"radiusM":38.7},{"name":"Сквер имени де Волана","ref":"relation/11670688","center":[29.610572,46.83526],"radiusM":39.3},{"name":null,"ref":"way/426607626","center":[29.616274,46.826024],"radiusM":76.5},{"name":null,"ref":"way/962051959","center":[29.594504,46.824691],"radiusM":29.2},{"name":null,"ref":"way/296009655","center":[29.640855,46.829508],"radiusM":50.1},{"name":null,"ref":"way/426396153","center":[29.598562,46.831148],"radiusM":36.9}]},{"id":"gn-617302","lat":47.1422,"lon":28.6077,"parks":[{"name":null,"ref":"way/997934614","center":[28.581371,47.132944],"radiusM":106.5},{"name":null,"ref":"way/997900660","center":[28.578222,47.13405],"radiusM":106.6},{"name":null,"ref":"way/997934619","center":[28.586075,47.133961],"radiusM":30.2}]},{"id":"gn-617345","lat":47.6558,"lon":28.0473,"parks":[]},{"id":"gn-617367","lat":48.1566,"lon":28.2849,"parks":[{"name":null,"ref":"way/114392344","center":[28.277288,48.174478],"radiusM":252.5},{"name":null,"ref":"way/114382602","center":[28.25858,48.176595],"radiusM":186.6},{"name":"Grădina Publică „Petru Rareș“","ref":"relation/12593747","center":[28.304384,48.160356],"radiusM":35.3},{"name":"Parcul „Mihai Eminescu”","ref":"way/83416579","center":[28.299236,48.153312],"radiusM":49.5},{"name":"Parcul Central „Grigore Vieru”","ref":"way/50834436","center":[28.300791,48.156816],"radiusM":38.5}]},{"id":"gn-617381","lat":46.7293,"lon":29.7045,"parks":[{"name":"Zona Ramsar „Nistrul de Jos“","ref":"relation/8115626","center":[29.685947,46.71014],"radiusM":365.8},{"name":null,"ref":"way/325508829","center":[29.692115,46.742985],"radiusM":33.2},{"name":null,"ref":"way/401498453","center":[29.707883,46.721023],"radiusM":42.9}]},{"id":"gn-617486","lat":47.7682,"lon":29.01,"parks":[{"name":"Городской парк","ref":"way/692722007","center":[29.009275,47.767592],"radiusM":83.7},{"name":"Набережный парк","ref":"way/1458030803","center":[28.985311,47.761539],"radiusM":41.4},{"name":null,"ref":"way/234746897","center":[28.99435,47.758987],"radiusM":30.1},{"name":null,"ref":"way/454300138","center":[29.022986,47.776854],"radiusM":47.4}]},{"id":"gn-617638","lat":47.385,"lon":28.8254,"parks":[{"name":"Parcul Nordic","ref":"relation/15397921","center":[28.824182,47.392337],"radiusM":109.1},{"name":"Parcul Ivanos","ref":"way/140154053","center":[28.828296,47.375525],"radiusM":78.9}]},{"id":"gn-617993","lat":46.8309,"lon":28.59,"parks":[{"name":"Parcul „Victoria”","ref":"way/168085254","center":[28.573872,46.833853],"radiusM":74.2},{"name":"Traseul de Motocross „Hîncești”","ref":"way/1201681646","center":[28.563979,46.83352],"radiusM":114.5},{"name":null,"ref":"way/1340243473","center":[28.614921,46.829621],"radiusM":44.9},{"name":null,"ref":"way/1340041844","center":[28.57449,46.829394],"radiusM":43.9},{"name":null,"ref":"way/1339456353","center":[28.603,46.821735],"radiusM":32.4},{"name":null,"ref":"way/1340237369","center":[28.614509,46.827564],"radiusM":28.8}]},{"id":"gn-618054","lat":46.9765,"lon":28.819,"parks":[{"name":null,"ref":"way/1043086212","center":[28.808953,46.973543],"radiusM":28.3},{"name":null,"ref":"way/1057640221","center":[28.84807,46.97144],"radiusM":49.4},{"name":null,"ref":"way/1057640222","center":[28.850162,46.972001],"radiusM":32.9},{"name":null,"ref":"way/1003022505","center":[28.804431,46.958509],"radiusM":32}]},{"id":"gn-618120","lat":46.6374,"lon":29.4109,"parks":[{"name":null,"ref":"way/43592230","center":[29.410337,46.649724],"radiusM":81},{"name":null,"ref":"way/1355653669","center":[29.404719,46.639806],"radiusM":33}]},{"id":"gn-618329","lat":47.8917,"lon":28.2934,"parks":[{"name":null,"ref":"way/140674146","center":[28.304232,47.883921],"radiusM":67.1},{"name":null,"ref":"way/55700412","center":[28.298599,47.895173],"radiusM":78.8}]},{"id":"gn-618356","lat":47.0216,"lon":28.763,"parks":[{"name":null,"ref":"way/902553404","center":[28.757809,47.041967],"radiusM":47.1}]},{"id":"gn-618365","lat":47.2656,"lon":29.1667,"parks":[{"name":null,"ref":"way/470206682","center":[29.158831,47.287008],"radiusM":116.8},{"name":null,"ref":"way/298347717","center":[29.149828,47.26875],"radiusM":48.6},{"name":null,"ref":"way/458717041","center":[29.146023,47.278728],"radiusM":52}]},{"id":"gn-618370","lat":48.0369,"lon":27.8124,"parks":[{"name":null,"ref":"way/100314770","center":[27.811852,48.023633],"radiusM":193.5},{"name":null,"ref":"way/50226687","center":[27.815589,48.03447],"radiusM":112.1},{"name":null,"ref":"way/100314743","center":[27.804875,48.039991],"radiusM":70.2},{"name":null,"ref":"way/100314751","center":[27.804523,48.038241],"radiusM":55.8},{"name":null,"ref":"way/674449354","center":[27.818935,48.032357],"radiusM":37}]},{"id":"gn-618405","lat":46.2949,"lon":28.6571,"parks":[{"name":null,"ref":"relation/15012533","center":[28.635979,46.300615],"radiusM":55.6},{"name":"Parcul Central","ref":"way/73352484","center":[28.656887,46.300163],"radiusM":35.5}]},{"id":"gn-618426","lat":47.009,"lon":28.8594,"parks":[{"name":"Parcul „La Izvor”","ref":"relation/12347290","center":[28.794116,47.04976],"radiusM":170.3},{"name":"Parcul „Valea Trandafirilor”","ref":"relation/13721147","center":[28.853889,47.003655],"radiusM":162.9},{"name":"Parcul „Valea Morilor”","ref":"relation/9892239","center":[28.808933,47.013725],"radiusM":162.6},{"name":"Pădurea-parc „Buiucani”","ref":"relation/12347291","center":[28.785178,47.053169],"radiusM":84.7},{"name":"Scuarul „Ginta Latină - Vadul lui Vodă”","ref":"relation/14878257","center":[28.882453,47.03173],"radiusM":83.5},{"name":null,"ref":"way/1089404686","center":[28.870668,46.972745],"radiusM":88.5},{"name":"Traseul de Motocross „Schinoasa”","ref":"way/912510537","center":[28.783864,46.999451],"radiusM":34.6},{"name":"Grădina Catedralei","ref":"relation/12313262","center":[28.833089,47.026092],"radiusM":58.1},{"name":null,"ref":"way/1253782185","center":[28.929659,46.961532],"radiusM":39.3},{"name":"Grădina Publică ,,Alunelul\"","ref":"way/29022625","center":[28.804113,47.036334],"radiusM":68.4}]},{"id":"gn-618450","lat":46.0617,"lon":28.8308,"parks":[{"name":"Новый Парк","ref":"way/134679173","center":[28.830707,46.060909],"radiusM":94.9},{"name":null,"ref":"way/285446373","center":[28.832915,46.054839],"radiusM":56.4}]},{"id":"gn-618456","lat":45.9046,"lon":28.1952,"parks":[{"name":"Parcul Central din Cahul","ref":"way/42145800","center":[28.188244,45.90256],"radiusM":113.3},{"name":null,"ref":"way/1355329442","center":[28.219612,45.917308],"radiusM":47.8}]},{"id":"gn-618577","lat":46.8316,"lon":29.4767,"parks":[{"name":"Парк Дружбы народов","ref":"way/405098009","center":[29.458031,46.849286],"radiusM":68.5},{"name":"Октябрьский парк","ref":"way/160143062","center":[29.490398,46.826962],"radiusM":49.2},{"name":"Парк имени Александра Невского","ref":"way/528376472","center":[29.487516,46.835691],"radiusM":78.6},{"name":null,"ref":"way/441953214","center":[29.461472,46.814512],"radiusM":41.3},{"name":"Мемориал Воинской Славы","ref":"way/38633094","center":[29.467337,46.843224],"radiusM":40.9},{"name":null,"ref":"way/425926821","center":[29.500127,46.835549],"radiusM":28.7}]},{"id":"gn-618605","lat":47.7629,"lon":27.9285,"parks":[{"name":null,"ref":"way/149863229","center":[27.91539,47.745718],"radiusM":112.2},{"name":"Parcul Central","ref":"way/82297895","center":[27.930423,47.760981],"radiusM":83.8},{"name":"Parcul Episcopiei","ref":"way/82297908","center":[27.895794,47.766185],"radiusM":95.1},{"name":null,"ref":"way/149861720","center":[27.902724,47.744216],"radiusM":70.1},{"name":"Parcul Victoriei","ref":"way/82297888","center":[27.895328,47.757764],"radiusM":79.6},{"name":"Parcul Andrieș","ref":"way/82297906","center":[27.925565,47.754891],"radiusM":58.8},{"name":null,"ref":"relation/5411066","center":[27.923687,47.7595],"radiusM":46.1},{"name":null,"ref":"way/148806779","center":[27.950042,47.77301],"radiusM":54},{"name":"Scuarul Clasicilor","ref":"way/462400653","center":[27.925397,47.758426],"radiusM":33.8},{"name":null,"ref":"way/149184935","center":[27.92301,47.73914],"radiusM":32.5}]}],"spot":[{"cityId":"gn-618054","name":null,"ref":"way/1043086212","radiusM":28.3,"clearanceM":65.2,"label":"way/1043086212","why":"smallest radius"},{"cityId":"gn-618577","name":null,"ref":"way/425926821","radiusM":28.7,"clearanceM":15,"label":"way/425926821","why":"smallest radius"},{"cityId":"gn-617993","name":null,"ref":"way/1340237369","radiusM":28.8,"clearanceM":15,"label":"way/1340237369","why":"smallest radius"},{"cityId":"gn-617239","name":null,"ref":"way/962051959","radiusM":29.2,"clearanceM":15,"label":"way/962051959","why":"smallest radius"},{"cityId":"gn-617486","name":null,"ref":"way/234746897","radiusM":30.1,"clearanceM":15,"label":"way/234746897","why":"smallest radius"},{"cityId":"gn-617367","name":null,"ref":"way/114392344","radiusM":252.5,"clearanceM":14.9,"label":"way/114392344","why":"closest to an excluded feature"},{"cityId":"gn-618426","name":"Traseul de Motocross „Schinoasa”","ref":"way/912510537","radiusM":34.6,"clearanceM":14.9,"label":"Traseul de Motocross „Schinoasa”","why":"closest to an excluded feature"},{"cityId":"gn-618605","name":"Parcul Victoriei","ref":"way/82297888","radiusM":79.6,"clearanceM":14.9,"label":"Parcul Victoriei","why":"closest to an excluded feature"},{"cityId":"gn-617076","name":"Grădina Publică „Vasile Alecsandri”","ref":"way/104174125","radiusM":152.9,"clearanceM":15,"label":"Grădina Publică „Vasile Alecsandri”","why":"closest to an excluded feature"},{"cityId":"gn-617180","name":null,"ref":"way/1324659030","radiusM":148.2,"clearanceM":15,"label":"way/1324659030","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

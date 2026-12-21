@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - AL</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Albania (AL)</h1>
+ <div>24 cities, 70 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-3183719","lat":40.4696,"lon":19.4838,"parks":[{"name":"Parku i Shtëpisë së Pavarësisë","ref":"way/965240672","center":[19.485542,40.451911],"radiusM":49},{"name":null,"ref":"way/290219987","center":[19.49033,40.471314],"radiusM":30.1},{"name":null,"ref":"way/638976989","center":[19.48981,40.455424],"radiusM":36},{"name":null,"ref":"way/1214492298","center":[19.477289,40.487969],"radiusM":31.4}]},{"id":"gn-3183875","lat":41.3274,"lon":19.8187,"parks":[{"name":"Parku i Madh i Tiranës","ref":"relation/3351946","center":[19.81607,41.307415],"radiusM":68.6},{"name":"Parku i Liqenit të Paskuqanit","ref":"relation/15019457","center":[19.803342,41.3621],"radiusM":118.6},{"name":"Kopshti Botanik i Tiranës","ref":"way/410298399","center":[19.808077,41.311003],"radiusM":54.7},{"name":null,"ref":"way/1487827911","center":[19.810944,41.371823],"radiusM":106.8},{"name":null,"ref":"way/469038698","center":[19.772876,41.331839],"radiusM":60.8},{"name":"Parku Zoologjik i Tiranës","ref":"way/233519313","center":[19.810235,41.309044],"radiusM":28.3},{"name":"Kryegjyshata Botërore e Bektashinjve","ref":"way/467590550","center":[19.848617,41.330602],"radiusM":48.8},{"name":null,"ref":"way/469038700","center":[19.766521,41.338653],"radiusM":87.1},{"name":null,"ref":"way/468350978","center":[19.758046,41.340497],"radiusM":61.9},{"name":null,"ref":"way/1375064015","center":[19.848464,41.330495],"radiusM":38.8}]},{"id":"gn-3184081","lat":42.0683,"lon":19.5126,"parks":[{"name":"Livadhet - Fusha e Marokes","ref":"way/395027769","center":[19.487555,42.060889],"radiusM":429.9},{"name":null,"ref":"way/759152474","center":[19.493188,42.058935],"radiusM":234.8},{"name":null,"ref":"way/424973918","center":[19.501607,42.046636],"radiusM":87.6},{"name":null,"ref":"way/626196565","center":[19.493539,42.074501],"radiusM":83.7},{"name":null,"ref":"way/1356407677","center":[19.486069,42.06748],"radiusM":84.4},{"name":null,"ref":"way/395027768","center":[19.497566,42.056515],"radiusM":50.2},{"name":null,"ref":"way/333847445","center":[19.495567,42.052596],"radiusM":32.4},{"name":null,"ref":"way/620333442","center":[19.510416,42.080154],"radiusM":33.8},{"name":null,"ref":"way/587994871","center":[19.509451,42.087997],"radiusM":34.7},{"name":null,"ref":"way/792119008","center":[19.497163,42.087157],"radiusM":42.5}]},{"id":"gn-3184271","lat":41.3228,"lon":19.5103,"parks":[{"name":null,"ref":"way/1349636502","center":[19.487459,41.330282],"radiusM":44.6},{"name":null,"ref":"way/1349636503","center":[19.494632,41.332538],"radiusM":36.5}]},{"id":"gn-3184497","lat":41.0461,"lon":19.7511,"parks":[]},{"id":"gn-3184517","lat":40.6428,"lon":19.6508,"parks":[]},{"id":"gn-3184518","lat":40.6833,"lon":19.6194,"parks":[]},{"id":"gn-3184862","lat":40.9419,"lon":19.705,"parks":[]},{"id":"gn-3184935","lat":41.7836,"lon":19.6436,"parks":[{"name":"Rezervati Natyror i Menaxhuar \"Kunë-Vain-Tale\"","ref":"way/538922409","center":[19.617345,41.790678],"radiusM":320.9},{"name":null,"ref":"way/1503729773","center":[19.658385,41.797776],"radiusM":43.1},{"name":"Ancient Lissus","ref":"way/1172168746","center":[19.643132,41.782454],"radiusM":35.3},{"name":"Kalaja e Lezhës","ref":"way/387238482","center":[19.650324,41.783668],"radiusM":44},{"name":null,"ref":"way/248316773","center":[19.643946,41.780977],"radiusM":31.6},{"name":null,"ref":"way/1503878863","center":[19.644648,41.79017],"radiusM":30.1}]},{"id":"gn-3185060","lat":40.8003,"lon":19.9167,"parks":[{"name":"Parku i Kuçovës","ref":"way/1116018333","center":[19.912766,40.801549],"radiusM":44.2}]},{"id":"gn-3185082","lat":41.5092,"lon":19.7928,"parks":[{"name":"Peisazhi i Mbrojtur Kraste-Verjon","ref":"way/681889025","center":[19.76733,41.495608],"radiusM":223},{"name":"Kalaja e Krujës","ref":"way/226764511","center":[19.793355,41.506237],"radiusM":32.2}]},{"id":"gn-3185211","lat":41.1856,"lon":19.5569,"parks":[{"name":"Parku i Kavajës","ref":"way/832742714","center":[19.552009,41.185527],"radiusM":128.8}]},{"id":"gn-3185638","lat":41.4783,"lon":19.7178,"parks":[{"name":null,"ref":"way/1594715337","center":[19.721772,41.474893],"radiusM":56.3},{"name":null,"ref":"way/1593399740","center":[19.722647,41.482975],"radiusM":44.7},{"name":null,"ref":"way/1594689178","center":[19.740905,41.468719],"radiusM":29.6}]},{"id":"gn-3185672","lat":40.7251,"lon":19.5582,"parks":[{"name":null,"ref":"way/1178792097","center":[19.559547,40.725632],"radiusM":31}]},{"id":"gn-3185728","lat":41.3236,"lon":19.4547,"parks":[{"name":null,"ref":"way/751054434","center":[19.457748,41.340458],"radiusM":95.5},{"name":null,"ref":"way/751054433","center":[19.460562,41.336589],"radiusM":92.9},{"name":null,"ref":"way/751054429","center":[19.458442,41.335921],"radiusM":84.9},{"name":"Shetitorja Vollga","ref":"way/307034648","center":[19.444851,41.309302],"radiusM":36},{"name":null,"ref":"way/1132049244","center":[19.448759,41.326999],"radiusM":29},{"name":null,"ref":"way/1018502856","center":[19.424672,41.346289],"radiusM":44.7},{"name":null,"ref":"way/1132049245","center":[19.448696,41.325156],"radiusM":35},{"name":null,"ref":"way/345756243","center":[19.469402,41.315799],"radiusM":31.2},{"name":"Parku Vala","ref":"way/173254313","center":[19.449419,41.328759],"radiusM":32.2}]},{"id":"gn-3186084","lat":40.7058,"lon":19.9522,"parks":[{"name":null,"ref":"way/1271395983","center":[19.935346,40.716493],"radiusM":53.9},{"name":"Parku i Osumit","ref":"way/414829040","center":[19.95383,40.703414],"radiusM":29.4},{"name":null,"ref":"way/1382541455","center":[19.955818,40.702311],"radiusM":39.2},{"name":"Stadiumi i Vjeter","ref":"way/169413818","center":[19.957997,40.700962],"radiusM":36.1}]},{"id":"gn-363243","lat":39.8753,"lon":20.0048,"parks":[]},{"id":"gn-781988","lat":40.9025,"lon":20.6525,"parks":[{"name":"Rezervat Natyror i Menaxhuar \"Liqeni Pogradecit\"","ref":"relation/11663833","center":[20.634926,40.892681],"radiusM":1022},{"name":null,"ref":"way/259080264","center":[20.6802,40.90044],"radiusM":35.3}]},{"id":"gn-782519","lat":41.1794,"lon":20.315,"parks":[{"name":"Rezervati Natyror i Menaxhuar \"Kuturman\"","ref":"way/538937325","center":[20.294992,41.19996],"radiusM":210.8},{"name":"Parku i Qershive","ref":"way/1117846055","center":[20.311958,41.184827],"radiusM":55.5}]},{"id":"gn-782661","lat":42.0769,"lon":20.4219,"parks":[{"name":null,"ref":"way/1360999986","center":[20.432602,42.093266],"radiusM":34.2}]},{"id":"gn-782756","lat":40.6186,"lon":20.7808,"parks":[{"name":"Parku \"Rinia\"","ref":"way/237662683","center":[20.788575,40.628162],"radiusM":101.6},{"name":"Parku Vangjush Mio","ref":"way/197797967","center":[20.778477,40.616199],"radiusM":29},{"name":"Bashta e Shën Mërisë","ref":"way/237965849","center":[20.77668,40.621314],"radiusM":34.5},{"name":null,"ref":"way/685097234","center":[20.773856,40.624331],"radiusM":46.9},{"name":"Parku Japonez","ref":"way/1230433054","center":[20.786997,40.612419],"radiusM":31.6}]},{"id":"gn-783148","lat":40.0758,"lon":20.1389,"parks":[{"name":null,"ref":"way/232569598","center":[20.146718,40.08012],"radiusM":34.2}]},{"id":"gn-783263","lat":41.1114,"lon":20.0822,"parks":[{"name":"Parku Rinia","ref":"way/362226799","center":[20.090052,41.11874],"radiusM":71.9},{"name":null,"ref":"way/475501676","center":[20.09393,41.102411],"radiusM":62.1},{"name":null,"ref":"way/267557816","center":[20.085372,41.098104],"radiusM":47},{"name":"Aqif Pasha","ref":"way/240238884","center":[20.08192,41.11191],"radiusM":33.4}]},{"id":"gn-783508","lat":41.4917,"lon":20.2219,"parks":[{"name":null,"ref":"way/1307060857","center":[20.243155,41.475286],"radiusM":126.5},{"name":null,"ref":"way/1361727860","center":[20.216338,41.470533],"radiusM":142.7}]}],"spot":[{"cityId":"gn-3183875","name":"Parku Zoologjik i Tiranës","ref":"way/233519313","radiusM":28.3,"clearanceM":15,"label":"Parku Zoologjik i Tiranës","why":"smallest radius"},{"cityId":"gn-3185728","name":null,"ref":"way/1132049244","radiusM":29,"clearanceM":15,"label":"way/1132049244","why":"smallest radius"},{"cityId":"gn-782756","name":"Parku Vangjush Mio","ref":"way/197797967","radiusM":29,"clearanceM":15,"label":"Parku Vangjush Mio","why":"smallest radius"},{"cityId":"gn-3186084","name":"Parku i Osumit","ref":"way/414829040","radiusM":29.4,"clearanceM":15.2,"label":"Parku i Osumit","why":"smallest radius"},{"cityId":"gn-3185638","name":null,"ref":"way/1594689178","radiusM":29.6,"clearanceM":15.1,"label":"way/1594689178","why":"smallest radius"},{"cityId":"gn-3183875","name":"Kryegjyshata Botërore e Bektashinjve","ref":"way/467590550","radiusM":48.8,"clearanceM":14.9,"label":"Kryegjyshata Botërore e Bektashinjve","why":"closest to an excluded feature"},{"cityId":"gn-782756","name":null,"ref":"way/685097234","radiusM":46.9,"clearanceM":14.9,"label":"way/685097234","why":"closest to an excluded feature"},{"cityId":"gn-783263","name":"Parku Rinia","ref":"way/362226799","radiusM":71.9,"clearanceM":14.9,"label":"Parku Rinia","why":"closest to an excluded feature"},{"cityId":"gn-3183719","name":null,"ref":"way/1214492298","radiusM":31.4,"clearanceM":15,"label":"way/1214492298","why":"closest to an excluded feature"},{"cityId":"gn-3183719","name":null,"ref":"way/638976989","radiusM":36,"clearanceM":15,"label":"way/638976989","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

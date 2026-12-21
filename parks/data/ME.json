@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "country": "ME",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3193044": [
+      {"name":"Sadine","center":[19.223668,42.447035],"radiusM":354.3,"source":"osm","ref":"way/175501089"},
+      {"name":"Park šuma Gorica","center":[19.274431,42.446319],"radiusM":102.8,"source":"osm","ref":"way/28132307"},
+      {"name":"Zlatica","center":[19.287011,42.459485],"radiusM":267.1,"source":"osm","ref":"way/28132265"},
+      {"name":"Duklja","center":[19.263223,42.467029],"radiusM":145.9,"source":"osm","ref":"way/961707114"},
+      {"name":null,"center":[19.293137,42.458726],"radiusM":149.4,"source":"osm","ref":"way/28132298"},
+      {"name":"Park šuma Ljubović","center":[19.251163,42.431143],"radiusM":41.7,"source":"osm","ref":"way/28139637"},
+      {"name":"Njegošev park","center":[19.259271,42.442576],"radiusM":68.5,"source":"osm","ref":"way/28130532"},
+      {"name":"Park Petrovića","center":[19.248767,42.438773],"radiusM":48.6,"source":"osm","ref":"way/185576915"},
+      {"name":null,"center":[19.256795,42.441154],"radiusM":40.7,"source":"osm","ref":"way/1552485827"},
+      {"name":null,"center":[19.268856,42.422481],"radiusM":46.5,"source":"osm","ref":"way/28162299"}
+    ],
+    "gn-3193161": [
+      {"name":null,"center":[19.364722,43.341686],"radiusM":824.6,"source":"osm","ref":"way/813694542"},
+      {"name":null,"center":[19.355328,43.352453],"radiusM":28.3,"source":"osm","ref":"way/458111478"}
+    ],
+    "gn-3194494": [
+      {"name":null,"center":[18.919274,42.758221],"radiusM":224.8,"source":"osm","ref":"way/1305138484"},
+      {"name":null,"center":[18.927147,42.765064],"radiusM":185.9,"source":"osm","ref":"way/1304930560"},
+      {"name":null,"center":[18.932553,42.761552],"radiusM":127,"source":"osm","ref":"way/1305119352"},
+      {"name":null,"center":[18.928941,42.76006],"radiusM":142,"source":"osm","ref":"way/1305119355"},
+      {"name":null,"center":[18.924773,42.759861],"radiusM":130.5,"source":"osm","ref":"way/1305119353"},
+      {"name":null,"center":[18.934673,42.786727],"radiusM":102,"source":"osm","ref":"way/1304548738"},
+      {"name":null,"center":[18.916017,42.775836],"radiusM":100.2,"source":"osm","ref":"way/691714701"},
+      {"name":null,"center":[18.92352,42.771538],"radiusM":54.7,"source":"osm","ref":"way/1304930557"},
+      {"name":null,"center":[18.922565,42.76745],"radiusM":52.1,"source":"osm","ref":"way/1304930558"},
+      {"name":null,"center":[18.915186,42.777782],"radiusM":104.5,"source":"osm","ref":"way/691714700"}
+    ],
+    "gn-3199394": [
+      {"name":null,"center":[18.50741,42.454506],"radiusM":28.3,"source":"osm","ref":"way/146506607"}
+    ],
+    "gn-3202641": [
+      {"name":null,"center":[18.92797,42.386164],"radiusM":83.1,"source":"osm","ref":"way/36559309"},
+      {"name":null,"center":[18.925143,42.38556],"radiusM":63.4,"source":"osm","ref":"way/188519826"},
+      {"name":null,"center":[18.930904,42.379739],"radiusM":55.4,"source":"osm","ref":"way/1154381517"},
+      {"name":null,"center":[18.914216,42.394343],"radiusM":37.3,"source":"osm","ref":"way/220005693"},
+      {"name":null,"center":[18.920722,42.394542],"radiusM":33,"source":"osm","ref":"way/210041668"},
+      {"name":null,"center":[18.931315,42.380933],"radiusM":32.2,"source":"osm","ref":"way/1154382124"},
+      {"name":null,"center":[18.918699,42.4051],"radiusM":35.1,"source":"osm","ref":"way/1173428748"}
+    ],
+    "gn-3203106": [
+      {"name":null,"center":[18.844479,42.286715],"radiusM":41.6,"source":"osm","ref":"way/1168228421"},
+      {"name":null,"center":[18.841261,42.290936],"radiusM":31.3,"source":"osm","ref":"way/1384582513"}
+    ],
+    "gn-3204176": [
+      {"name":null,"center":[19.71882,43.057932],"radiusM":123.9,"source":"osm","ref":"way/544280328"},
+      {"name":null,"center":[19.752221,43.02645],"radiusM":78.2,"source":"osm","ref":"way/395067622"},
+      {"name":null,"center":[19.743511,43.045917],"radiusM":108,"source":"osm","ref":"way/531184872"},
+      {"name":null,"center":[19.719065,43.03691],"radiusM":103.6,"source":"osm","ref":"way/530790396"},
+      {"name":null,"center":[19.777179,43.038605],"radiusM":88.8,"source":"osm","ref":"way/396133124"},
+      {"name":null,"center":[19.737153,43.036463],"radiusM":86.1,"source":"osm","ref":"way/530796485"},
+      {"name":null,"center":[19.761001,43.021456],"radiusM":116.5,"source":"osm","ref":"way/395069528"},
+      {"name":null,"center":[19.774035,43.059341],"radiusM":157.2,"source":"osm","ref":"way/414163662"},
+      {"name":null,"center":[19.777434,43.043849],"radiusM":66.1,"source":"osm","ref":"way/988698828"},
+      {"name":null,"center":[19.773769,43.026636],"radiusM":100.4,"source":"osm","ref":"way/395072268"}
+    ],
+    "gn-3204509": [
+      {"name":"Bigovica","center":[19.093924,42.074075],"radiusM":73,"source":"osm","ref":"way/757914027"},
+      {"name":null,"center":[19.090588,42.102829],"radiusM":65.2,"source":"osm","ref":"relation/14092947"},
+      {"name":null,"center":[19.099846,42.115266],"radiusM":56.8,"source":"osm","ref":"way/1051664089"},
+      {"name":null,"center":[19.097732,42.102654],"radiusM":45.3,"source":"osm","ref":"way/172299341"},
+      {"name":null,"center":[19.093668,42.101449],"radiusM":47.3,"source":"osm","ref":"way/658706403"},
+      {"name":null,"center":[19.097951,42.086161],"radiusM":46.8,"source":"osm","ref":"way/1051381645"},
+      {"name":null,"center":[19.116351,42.111359],"radiusM":41.3,"source":"osm","ref":"way/1381271765"},
+      {"name":null,"center":[19.113141,42.108256],"radiusM":37.8,"source":"osm","ref":"way/1188171892"},
+      {"name":null,"center":[19.108235,42.113182],"radiusM":36.6,"source":"osm","ref":"way/255708305"},
+      {"name":null,"center":[19.092038,42.10072],"radiusM":32.3,"source":"osm","ref":"way/255691563"}
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - GE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Georgia (GE)</h1>
+ <div>17 cities, 101 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-610824","lat":42.5084,"lon":41.868,"parks":[{"name":"ზუგდიდის ბოტანიკური ბაღი","ref":"relation/22786894","center":[41.879693,42.512016],"radiusM":140.3},{"name":null,"ref":"relation/22786893","center":[41.87379,42.510783],"radiusM":108.2},{"name":null,"ref":"relation/22786895","center":[41.87321,42.509346],"radiusM":31.4}]},{"id":"gn-610864","lat":42.1075,"lon":43.0329,"parks":[{"name":null,"ref":"way/835483091","center":[43.036751,42.10607],"radiusM":50.5}]},{"id":"gn-611403","lat":42.2276,"lon":43.9686,"parks":[{"name":null,"ref":"way/111571880","center":[43.942137,42.213788],"radiusM":318.8},{"name":null,"ref":"way/110185073","center":[43.940702,42.232921],"radiusM":200.3},{"name":null,"ref":"way/111571272","center":[43.94905,42.210941],"radiusM":212.9},{"name":null,"ref":"way/110185695","center":[43.94819,42.242678],"radiusM":159.2},{"name":null,"ref":"way/110185072","center":[43.943521,42.237263],"radiusM":153.8},{"name":"Централон культурæ æмæ улæфыны парк","ref":"relation/19578312","center":[43.978729,42.226812],"radiusM":30.6},{"name":null,"ref":"way/108582248","center":[43.975936,42.243934],"radiusM":58.4},{"name":null,"ref":"way/110183324","center":[43.949081,42.230638],"radiusM":93},{"name":null,"ref":"way/102544090","center":[43.96835,42.206818],"radiusM":58.6},{"name":null,"ref":"way/102284777","center":[43.958042,42.227354],"radiusM":64.3}]},{"id":"gn-611694","lat":41.9196,"lon":45.47,"parks":[{"name":"ნადიკვარი","ref":"way/693500391","center":[45.478923,41.913315],"radiusM":34.4},{"name":null,"ref":"way/1382397493","center":[45.447052,41.922734],"radiusM":32.3},{"name":null,"ref":"way/1368797861","center":[45.493341,41.927513],"radiusM":38.9},{"name":null,"ref":"way/696091995","center":[45.499671,41.919953],"radiusM":30.7},{"name":null,"ref":"way/866077345","center":[45.450453,41.930659],"radiusM":32.8},{"name":null,"ref":"way/799112346","center":[45.493387,41.919634],"radiusM":32.7}]},{"id":"gn-611717","lat":41.6914,"lon":44.8341,"parks":[{"name":"თბილისის დენდროლოგიური პარკი","ref":"relation/18152885","center":[44.84909,41.72884],"radiusM":175},{"name":"ეროვნული ბოტანიკური ბაღი","ref":"relation/19630635","center":[44.801172,41.683361],"radiusM":51.6},{"name":null,"ref":"relation/19423320","center":[44.829187,41.745993],"radiusM":152},{"name":"ვაკის პარკი","ref":"relation/17233994","center":[44.750365,41.711075],"radiusM":60.2},{"name":"მთაწმინდის პარკი","ref":"relation/13443464","center":[44.781039,41.694782],"radiusM":61.4},{"name":"ჰუალინგის პარკი","ref":"way/787399102","center":[44.872954,41.716758],"radiusM":88.9},{"name":"მზიურის პარკი","ref":"way/34747066","center":[44.77039,41.712788],"radiusM":31.2},{"name":"თბილისის ზოოპარკი","ref":"way/104122415","center":[44.774932,41.713513],"radiusM":45.8},{"name":"კიკვიძის პარკი","ref":"relation/22000058","center":[44.789496,41.748793],"radiusM":85.1},{"name":"რიყის პარკი","ref":"relation/9868102","center":[44.810033,41.694363],"radiusM":54.2}]},{"id":"gn-611847","lat":43.007,"lon":40.9893,"parks":[{"name":null,"ref":"way/256125390","center":[40.982141,42.999167],"radiusM":244.4},{"name":"Сквер им. И. А. Когония","ref":"way/81246681","center":[41.01372,42.996001],"radiusM":65.1},{"name":"Надежда Курченко лпарк","ref":"way/82190739","center":[41.014086,43.007767],"radiusM":34.2},{"name":"Парк площади Свободы","ref":"way/79142956","center":[41.01865,43.002525],"radiusM":45.6},{"name":"Парк им. Ю. Н. Воронова","ref":"way/82167012","center":[41.014549,43.00043],"radiusM":47.4},{"name":null,"ref":"way/197900727","center":[40.968915,43.012564],"radiusM":29.2},{"name":null,"ref":"way/106637584","center":[40.978464,43.026589],"radiusM":33.3},{"name":null,"ref":"way/106648148","center":[40.989051,43.021756],"radiusM":31.7}]},{"id":"gn-612126","lat":42.1537,"lon":42.3352,"parks":[{"name":null,"ref":"way/495525519","center":[42.317955,42.162333],"radiusM":65.6},{"name":null,"ref":"way/1149901735","center":[42.322331,42.144461],"radiusM":63.9},{"name":null,"ref":"way/503778276","center":[42.310859,42.163413],"radiusM":68.8},{"name":null,"ref":"way/1149901870","center":[42.328082,42.145582],"radiusM":41.6},{"name":null,"ref":"way/1150986578","center":[42.31128,42.153027],"radiusM":46.7},{"name":null,"ref":"way/442176602","center":[42.307699,42.153143],"radiusM":46},{"name":null,"ref":"way/1194925158","center":[42.307409,42.158223],"radiusM":34.3},{"name":null,"ref":"way/993288999","center":[42.336371,42.166987],"radiusM":36.9},{"name":null,"ref":"way/1149901869","center":[42.324846,42.144612],"radiusM":36.1}]},{"id":"gn-612287","lat":41.5627,"lon":44.9787,"parks":[{"name":"კულტურისა და დასვენების პარკი","ref":"relation/2378320","center":[45.004466,41.54158],"radiusM":70.8},{"name":"ახალგაზრდობის ბაღი","ref":"relation/18063907","center":[44.984639,41.556365],"radiusM":43.1},{"name":"ლეონიძის სკვერი","ref":"way/174040406","center":[44.977057,41.570963],"radiusM":43},{"name":null,"ref":"way/174040424","center":[44.97357,41.570646],"radiusM":78.4},{"name":null,"ref":"way/176011319","center":[44.992314,41.54524],"radiusM":54.2},{"name":null,"ref":"way/175859190","center":[44.98177,41.552782],"radiusM":53.9},{"name":null,"ref":"way/936346767","center":[45.012052,41.563401],"radiusM":36.6},{"name":null,"ref":"way/976096669","center":[44.985488,41.575099],"radiusM":28.3}]},{"id":"gn-612366","lat":42.1427,"lon":41.6738,"parks":[{"name":null,"ref":"way/338835804","center":[41.674322,42.14108],"radiusM":95.3},{"name":null,"ref":"way/908367671","center":[41.672871,42.16445],"radiusM":78.5},{"name":null,"ref":"way/921178015","center":[41.675532,42.157364],"radiusM":40.4},{"name":null,"ref":"way/913443066","center":[41.685783,42.132295],"radiusM":31.6}]},{"id":"gn-613074","lat":41.4876,"lon":44.7985,"parks":[{"name":null,"ref":"way/1235645793","center":[44.803042,41.502414],"radiusM":32.7}]},{"id":"gn-613607","lat":42.2679,"lon":42.6946,"parks":[{"name":null,"ref":"relation/15098183","center":[42.703351,42.286414],"radiusM":86.8},{"name":null,"ref":"relation/15093409","center":[42.683498,42.282132],"radiusM":40.9},{"name":"ქუთაისის კოლხური ბოტანიკური ბაღი","ref":"relation/9701387","center":[42.711202,42.279393],"radiusM":57.7},{"name":"ახალგაზრდობის პარკი","ref":"way/100748143","center":[42.681606,42.250417],"radiusM":99.5},{"name":"კულტურა და დასვენების პარკი","ref":"way/204510466","center":[42.696249,42.270371],"radiusM":82.8},{"name":null,"ref":"way/1037301705","center":[42.700949,42.265817],"radiusM":38.6},{"name":null,"ref":"relation/15093412","center":[42.683274,42.28049],"radiusM":48.7},{"name":"ხარაზოვის პარკი","ref":"way/604747134","center":[42.715816,42.265911],"radiusM":45.4},{"name":"დიდების ბაღი","ref":"way/100750947","center":[42.692413,42.262337],"radiusM":47.5},{"name":null,"ref":"way/914367413","center":[42.661767,42.264238],"radiusM":29}]},{"id":"gn-613762","lat":41.8328,"lon":41.7782,"parks":[{"name":"ქობულეთის სახელმწიფო ნაკრძალი","ref":"relation/17800958","center":[41.795335,41.850482],"radiusM":530.5},{"name":"ცენტრალური პარკი","ref":"way/1182690181","center":[41.778133,41.846841],"radiusM":59.7},{"name":null,"ref":"way/1015277413","center":[41.778642,41.852664],"radiusM":61},{"name":null,"ref":"way/1088830673","center":[41.77716,41.83762],"radiusM":52.9},{"name":null,"ref":"way/1015287538","center":[41.778834,41.851031],"radiusM":35}]},{"id":"gn-613988","lat":41.9973,"lon":43.5991,"parks":[{"name":null,"ref":"way/279500000","center":[43.592321,42.004727],"radiusM":41.7},{"name":null,"ref":"way/103938877","center":[43.596001,41.995419],"radiusM":47.9}]},{"id":"gn-614455","lat":41.9853,"lon":44.1129,"parks":[{"name":null,"ref":"way/656419891","center":[44.090288,41.979707],"radiusM":223},{"name":null,"ref":"way/795386565","center":[44.085234,41.980663],"radiusM":115.2},{"name":"კულტურისა და დასვენების პარკი \"ახალბაღი\"","ref":"relation/2784811","center":[44.102505,41.98146],"radiusM":102.9},{"name":null,"ref":"way/103942971","center":[44.108945,41.986357],"radiusM":67.1},{"name":null,"ref":"relation/13503195","center":[44.119398,42.002684],"radiusM":28.8},{"name":null,"ref":"relation/13503455","center":[44.118013,42.005831],"radiusM":28.8},{"name":null,"ref":"relation/13503452","center":[44.119576,42.005737],"radiusM":42.5},{"name":null,"ref":"relation/13503458","center":[44.120056,42.00423],"radiusM":33.6},{"name":null,"ref":"way/103942963","center":[44.105615,41.987086],"radiusM":36},{"name":null,"ref":"way/633274997","center":[44.116174,42.006572],"radiusM":43}]},{"id":"gn-615532","lat":41.6408,"lon":41.6306,"parks":[{"name":null,"ref":"way/289715353","center":[41.623538,41.648705],"radiusM":38.2},{"name":"ლეხ და მარია კაჩინსკების პარკი","ref":"way/1104528856","center":[41.598266,41.626986],"radiusM":65.2},{"name":"6 მაისი პარკი","ref":"relation/3164797","center":[41.626493,41.646401],"radiusM":32.4},{"name":null,"ref":"relation/3848307","center":[41.610983,41.639553],"radiusM":58.5},{"name":null,"ref":"way/96042369","center":[41.632896,41.651784],"radiusM":35.2},{"name":"შინდისის გმირების სახელობის პარკი","ref":"way/456726791","center":[41.634485,41.633242],"radiusM":42.5},{"name":null,"ref":"way/1105067612","center":[41.640424,41.655269],"radiusM":33}]},{"id":"gn-615860","lat":41.6395,"lon":42.986,"parks":[{"name":null,"ref":"way/1483589246","center":[43.004425,41.645156],"radiusM":45.4},{"name":"რაბათის ციხე-სიმაგრე","ref":"relation/9448437","center":[42.977583,41.642797],"radiusM":41.4}]},{"id":"gn-615912","lat":43.0806,"lon":40.8383,"parks":[{"name":"Приморский парк","ref":"relation/16226440","center":[40.81598,43.085316],"radiusM":30.4},{"name":null,"ref":"way/769933444","center":[40.822404,43.084733],"radiusM":45.5},{"name":null,"ref":"way/885450319","center":[40.820618,43.086679],"radiusM":40.9},{"name":null,"ref":"way/308108859","center":[40.851713,43.083662],"radiusM":40.7},{"name":null,"ref":"way/998245699","center":[40.816361,43.090308],"radiusM":33.8}]}],"spot":[{"cityId":"gn-612287","name":null,"ref":"way/976096669","radiusM":28.3,"clearanceM":15,"label":"way/976096669","why":"smallest radius"},{"cityId":"gn-614455","name":null,"ref":"relation/13503195","radiusM":28.8,"clearanceM":107.7,"label":"relation/13503195","why":"smallest radius"},{"cityId":"gn-614455","name":null,"ref":"relation/13503455","radiusM":28.8,"clearanceM":26.6,"label":"relation/13503455","why":"smallest radius"},{"cityId":"gn-613607","name":null,"ref":"way/914367413","radiusM":29,"clearanceM":37.3,"label":"way/914367413","why":"smallest radius"},{"cityId":"gn-611847","name":null,"ref":"way/197900727","radiusM":29.2,"clearanceM":15,"label":"way/197900727","why":"smallest radius"},{"cityId":"gn-611694","name":"ნადიკვარი","ref":"way/693500391","radiusM":34.4,"clearanceM":14.9,"label":"ნადიკვარი","why":"closest to an excluded feature"},{"cityId":"gn-615532","name":"ლეხ და მარია კაჩინსკების პარკი","ref":"way/1104528856","radiusM":65.2,"clearanceM":14.9,"label":"ლეხ და მარია კაჩინსკების პარკი","why":"closest to an excluded feature"},{"cityId":"gn-610824","name":null,"ref":"relation/22786893","radiusM":108.2,"clearanceM":15,"label":"relation/22786893","why":"closest to an excluded feature"},{"cityId":"gn-610824","name":"ზუგდიდის ბოტანიკური ბაღი","ref":"relation/22786894","radiusM":140.3,"clearanceM":15,"label":"ზუგდიდის ბოტანიკური ბაღი","why":"closest to an excluded feature"},{"cityId":"gn-610864","name":null,"ref":"way/835483091","radiusM":50.5,"clearanceM":15,"label":"way/835483091","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

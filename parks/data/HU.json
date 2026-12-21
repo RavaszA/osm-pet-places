@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "HU",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -86,12 +86,12 @@
       {"name":null,"center":[17.895693,47.269091],"radiusM":167.6,"source":"osm","ref":"relation/2306526"},
       {"name":null,"center":[17.844064,47.267548],"radiusM":238.7,"source":"osm","ref":"relation/2274361"},
       {"name":"Zirci Arborétum","center":[17.881485,47.260491],"radiusM":101.3,"source":"osm","ref":"relation/2262232"},
+      {"name":"Zirci arborétum természetvédelmi terület","center":[17.88138,47.260471],"radiusM":93.4,"source":"osm","ref":"relation/23134943"},
       {"name":null,"center":[17.872253,47.270681],"radiusM":85.9,"source":"osm","ref":"relation/2274372"},
       {"name":null,"center":[17.882208,47.241939],"radiusM":87.8,"source":"osm","ref":"relation/2274375"},
       {"name":null,"center":[17.852776,47.255547],"radiusM":54.4,"source":"osm","ref":"relation/2274378"},
       {"name":null,"center":[17.899465,47.247986],"radiusM":39,"source":"osm","ref":"relation/12672033"},
-      {"name":"Apátsági kert","center":[17.875615,47.26261],"radiusM":46.3,"source":"osm","ref":"relation/7413336"},
-      {"name":null,"center":[17.872143,47.25466],"radiusM":38.1,"source":"osm","ref":"relation/2274420"}
+      {"name":"Apátsági kert","center":[17.875615,47.26261],"radiusM":46.3,"source":"osm","ref":"relation/7413336"}
     ],
     "gn-3042603": [
       {"name":null,"center":[17.07329,46.92559],"radiusM":160.6,"source":"osm","ref":"relation/13905455"},
@@ -776,7 +776,7 @@
       {"name":null,"center":[18.248555,46.202522],"radiusM":52.3,"source":"osm","ref":"relation/15584983"}
     ],
     "gn-3049519": [
-      {"name":null,"center":[18.100905,47.738119],"radiusM":179.2,"source":"osm","ref":"relation/2756257"},
+      {"name":null,"center":[18.100922,47.73813],"radiusM":179.8,"source":"osm","ref":"relation/2756257"},
       {"name":null,"center":[18.104904,47.727364],"radiusM":35,"source":"osm","ref":"relation/13240023"},
       {"name":null,"center":[18.143919,47.742328],"radiusM":86.1,"source":"osm","ref":"relation/15868787"},
       {"name":null,"center":[18.086956,47.748104],"radiusM":77.5,"source":"osm","ref":"relation/2756259"},
@@ -1094,9 +1094,9 @@
     ],
     "gn-3053476": [
       {"name":null,"center":[19.16396,47.650041],"radiusM":247.2,"source":"osm","ref":"relation/15260952"},
-      {"name":null,"center":[19.160867,47.644072],"radiusM":118.4,"source":"osm","ref":"relation/11923083"},
+      {"name":null,"center":[19.158401,47.64225],"radiusM":214.6,"source":"osm","ref":"relation/11923083"},
       {"name":null,"center":[19.149474,47.655839],"radiusM":147.4,"source":"osm","ref":"relation/11741084"},
-      {"name":null,"center":[19.145034,47.648431],"radiusM":90.8,"source":"osm","ref":"relation/11226790"},
+      {"name":null,"center":[19.145041,47.64843],"radiusM":90.9,"source":"osm","ref":"relation/11226790"},
       {"name":null,"center":[19.153609,47.653669],"radiusM":86.1,"source":"osm","ref":"relation/11184636"},
       {"name":null,"center":[19.146161,47.623285],"radiusM":35.5,"source":"osm","ref":"relation/12577161"},
       {"name":null,"center":[19.120691,47.645123],"radiusM":69,"source":"osm","ref":"relation/13321314"},
@@ -1272,7 +1272,7 @@
       {"name":"Vásártér","center":[18.51276,46.299331],"radiusM":29.5,"source":"osm","ref":"way/1015939753"}
     ],
     "gn-3055030": [
-      {"name":null,"center":[18.661344,47.471115],"radiusM":88.2,"source":"osm","ref":"relation/7669069"},
+      {"name":null,"center":[18.661319,47.47111],"radiusM":87.9,"source":"osm","ref":"relation/7669069"},
       {"name":null,"center":[18.653224,47.49091],"radiusM":96.7,"source":"osm","ref":"relation/7669090"},
       {"name":null,"center":[18.631632,47.496289],"radiusM":102.5,"source":"osm","ref":"way/296627993"},
       {"name":null,"center":[18.663249,47.485466],"radiusM":83,"source":"osm","ref":"relation/7669093"},
@@ -2017,7 +2017,7 @@
       {"name":null,"center":[21.491053,47.796102],"radiusM":46.7,"source":"osm","ref":"way/1157663530"}
     ],
     "gn-720292": [
-      {"name":null,"center":[21.491701,47.6793],"radiusM":105,"source":"osm","ref":"relation/15655255"},
+      {"name":null,"center":[21.491698,47.679296],"radiusM":105.1,"source":"osm","ref":"relation/15655255"},
       {"name":null,"center":[21.522082,47.667035],"radiusM":81.7,"source":"osm","ref":"way/1194730326"},
       {"name":null,"center":[21.52446,47.654403],"radiusM":35.5,"source":"osm","ref":"relation/15762368"},
       {"name":null,"center":[21.483952,47.668165],"radiusM":44.7,"source":"osm","ref":"relation/15765744"},

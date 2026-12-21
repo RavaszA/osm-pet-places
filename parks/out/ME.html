@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - ME</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Montenegro (ME)</h1>
+ <div>8 cities, 52 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-3193044","lat":42.4412,"lon":19.2631,"parks":[{"name":"Sadine","ref":"way/175501089","center":[19.223668,42.447035],"radiusM":354.3},{"name":"Park šuma Gorica","ref":"way/28132307","center":[19.274431,42.446319],"radiusM":102.8},{"name":"Zlatica","ref":"way/28132265","center":[19.287011,42.459485],"radiusM":267.1},{"name":"Duklja","ref":"way/961707114","center":[19.263223,42.467029],"radiusM":145.9},{"name":null,"ref":"way/28132298","center":[19.293137,42.458726],"radiusM":149.4},{"name":"Park šuma Ljubović","ref":"way/28139637","center":[19.251163,42.431143],"radiusM":41.7},{"name":"Njegošev park","ref":"way/28130532","center":[19.259271,42.442576],"radiusM":68.5},{"name":"Park Petrovića","ref":"way/185576915","center":[19.248767,42.438773],"radiusM":48.6},{"name":null,"ref":"way/1552485827","center":[19.256795,42.441154],"radiusM":40.7},{"name":null,"ref":"way/28162299","center":[19.268856,42.422481],"radiusM":46.5}]},{"id":"gn-3193161","lat":43.3567,"lon":19.3584,"parks":[{"name":null,"ref":"way/813694542","center":[19.364722,43.341686],"radiusM":824.6},{"name":null,"ref":"way/458111478","center":[19.355328,43.352453],"radiusM":28.3}]},{"id":"gn-3194494","lat":42.7731,"lon":18.9445,"parks":[{"name":null,"ref":"way/1305138484","center":[18.919274,42.758221],"radiusM":224.8},{"name":null,"ref":"way/1304930560","center":[18.927147,42.765064],"radiusM":185.9},{"name":null,"ref":"way/1305119352","center":[18.932553,42.761552],"radiusM":127},{"name":null,"ref":"way/1305119355","center":[18.928941,42.76006],"radiusM":142},{"name":null,"ref":"way/1305119353","center":[18.924773,42.759861],"radiusM":130.5},{"name":null,"ref":"way/1304548738","center":[18.934673,42.786727],"radiusM":102},{"name":null,"ref":"way/691714701","center":[18.916017,42.775836],"radiusM":100.2},{"name":null,"ref":"way/1304930557","center":[18.92352,42.771538],"radiusM":54.7},{"name":null,"ref":"way/1304930558","center":[18.922565,42.76745],"radiusM":52.1},{"name":null,"ref":"way/691714700","center":[18.915186,42.777782],"radiusM":104.5}]},{"id":"gn-3199394","lat":42.4531,"lon":18.5375,"parks":[{"name":null,"ref":"way/146506607","center":[18.50741,42.454506],"radiusM":28.3}]},{"id":"gn-3202641","lat":42.3906,"lon":18.9142,"parks":[{"name":null,"ref":"way/36559309","center":[18.92797,42.386164],"radiusM":83.1},{"name":null,"ref":"way/188519826","center":[18.925143,42.38556],"radiusM":63.4},{"name":null,"ref":"way/1154381517","center":[18.930904,42.379739],"radiusM":55.4},{"name":null,"ref":"way/220005693","center":[18.914216,42.394343],"radiusM":37.3},{"name":null,"ref":"way/210041668","center":[18.920722,42.394542],"radiusM":33},{"name":null,"ref":"way/1154382124","center":[18.931315,42.380933],"radiusM":32.2},{"name":null,"ref":"way/1173428748","center":[18.918699,42.4051],"radiusM":35.1}]},{"id":"gn-3203106","lat":42.2872,"lon":18.8392,"parks":[{"name":null,"ref":"way/1168228421","center":[18.844479,42.286715],"radiusM":41.6},{"name":null,"ref":"way/1384582513","center":[18.841261,42.290936],"radiusM":31.3}]},{"id":"gn-3204176","lat":43.0383,"lon":19.7476,"parks":[{"name":null,"ref":"way/544280328","center":[19.71882,43.057932],"radiusM":123.9},{"name":null,"ref":"way/395067622","center":[19.752221,43.02645],"radiusM":78.2},{"name":null,"ref":"way/531184872","center":[19.743511,43.045917],"radiusM":108},{"name":null,"ref":"way/530790396","center":[19.719065,43.03691],"radiusM":103.6},{"name":null,"ref":"way/396133124","center":[19.777179,43.038605],"radiusM":88.8},{"name":null,"ref":"way/530796485","center":[19.737153,43.036463],"radiusM":86.1},{"name":null,"ref":"way/395069528","center":[19.761001,43.021456],"radiusM":116.5},{"name":null,"ref":"way/414163662","center":[19.774035,43.059341],"radiusM":157.2},{"name":null,"ref":"way/988698828","center":[19.777434,43.043849],"radiusM":66.1},{"name":null,"ref":"way/395072268","center":[19.773769,43.026636],"radiusM":100.4}]},{"id":"gn-3204509","lat":42.0937,"lon":19.0984,"parks":[{"name":"Bigovica","ref":"way/757914027","center":[19.093924,42.074075],"radiusM":73},{"name":null,"ref":"relation/14092947","center":[19.090588,42.102829],"radiusM":65.2},{"name":null,"ref":"way/1051664089","center":[19.099846,42.115266],"radiusM":56.8},{"name":null,"ref":"way/172299341","center":[19.097732,42.102654],"radiusM":45.3},{"name":null,"ref":"way/658706403","center":[19.093668,42.101449],"radiusM":47.3},{"name":null,"ref":"way/1051381645","center":[19.097951,42.086161],"radiusM":46.8},{"name":null,"ref":"way/1381271765","center":[19.116351,42.111359],"radiusM":41.3},{"name":null,"ref":"way/1188171892","center":[19.113141,42.108256],"radiusM":37.8},{"name":null,"ref":"way/255708305","center":[19.108235,42.113182],"radiusM":36.6},{"name":null,"ref":"way/255691563","center":[19.092038,42.10072],"radiusM":32.3}]}],"spot":[{"cityId":"gn-3193161","name":null,"ref":"way/458111478","radiusM":28.3,"clearanceM":15,"label":"way/458111478","why":"smallest radius"},{"cityId":"gn-3199394","name":null,"ref":"way/146506607","radiusM":28.3,"clearanceM":15,"label":"way/146506607","why":"smallest radius"},{"cityId":"gn-3203106","name":null,"ref":"way/1384582513","radiusM":31.3,"clearanceM":15,"label":"way/1384582513","why":"smallest radius"},{"cityId":"gn-3202641","name":null,"ref":"way/1154382124","radiusM":32.2,"clearanceM":15,"label":"way/1154382124","why":"smallest radius"},{"cityId":"gn-3204509","name":null,"ref":"way/255691563","radiusM":32.3,"clearanceM":15,"label":"way/255691563","why":"smallest radius"},{"cityId":"gn-3193044","name":null,"ref":"way/28162299","radiusM":46.5,"clearanceM":14.9,"label":"way/28162299","why":"closest to an excluded feature"},{"cityId":"gn-3193044","name":null,"ref":"way/1552485827","radiusM":40.7,"clearanceM":15,"label":"way/1552485827","why":"closest to an excluded feature"},{"cityId":"gn-3193044","name":"Park Petrovića","ref":"way/185576915","radiusM":48.6,"clearanceM":15,"label":"Park Petrovića","why":"closest to an excluded feature"},{"cityId":"gn-3193044","name":"Njegošev park","ref":"way/28130532","radiusM":68.5,"clearanceM":15,"label":"Njegošev park","why":"closest to an excluded feature"},{"cityId":"gn-3193044","name":"Zlatica","ref":"way/28132265","radiusM":267.1,"clearanceM":15,"label":"Zlatica","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

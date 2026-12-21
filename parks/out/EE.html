@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - EE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Estonia (EE)</h1>
+ <div>7 cities, 56 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-587577","lat":58.3632,"lon":25.5916,"parks":[{"name":"Viljandi maastikukaitseala","ref":"way/679431663","center":[25.629365,58.362803],"radiusM":73.1},{"name":"Lossipark","ref":"way/653438746","center":[25.597503,58.360272],"radiusM":68.6},{"name":null,"ref":"way/82715366","center":[25.597956,58.357264],"radiusM":110.9},{"name":"Valuoja org","ref":"way/27481545","center":[25.586149,58.364118],"radiusM":34.7},{"name":null,"ref":"way/81495432","center":[25.588791,58.372398],"radiusM":28.8},{"name":null,"ref":"way/192991897","center":[25.589378,58.354126],"radiusM":85.4},{"name":null,"ref":"way/193102121","center":[25.580673,58.344868],"radiusM":43.6},{"name":null,"ref":"way/391042099","center":[25.562367,58.36976],"radiusM":64.8},{"name":"Tüma päikesepaneel","ref":"way/1008189692","center":[25.559101,58.368475],"radiusM":53.2},{"name":null,"ref":"way/24268092","center":[25.55174,58.357669],"radiusM":70.1}]},{"id":"gn-588335","lat":58.3806,"lon":26.7251,"parks":[{"name":"Ropka-Ihaste looduskaitseala","ref":"relation/14353994","center":[26.756251,58.35978],"radiusM":181.7},{"name":"Dendropark","ref":"way/698093742","center":[26.699642,58.391493],"radiusM":52.4},{"name":null,"ref":"way/578121604","center":[26.744231,58.397886],"radiusM":99.9},{"name":"Toomemäe park","ref":"relation/13064318","center":[26.711476,58.380172],"radiusM":48.8},{"name":"Toomemägi","ref":"relation/163861","center":[26.72006,58.379093],"radiusM":39.6},{"name":null,"ref":"way/753736591","center":[26.744835,58.401901],"radiusM":120.9},{"name":null,"ref":"way/683398195","center":[26.687075,58.367607],"radiusM":127.6},{"name":null,"ref":"way/486663553","center":[26.706917,58.390306],"radiusM":50.5},{"name":"Raadi mõisa park","ref":"way/577000928","center":[26.743216,58.399923],"radiusM":83.5},{"name":null,"ref":"way/486663552","center":[26.743058,58.372647],"radiusM":86.2}]},{"id":"gn-588409","lat":59.437,"lon":24.7535,"parks":[{"name":"Kadrioru park","ref":"relation/9259639","center":[24.787721,59.437668],"radiusM":50.9},{"name":"Lillepi park","ref":"way/813965137","center":[24.830742,59.460422],"radiusM":53.9},{"name":"Pae park","ref":"way/61009054","center":[24.802752,59.43389],"radiusM":60.5},{"name":"Stroomi rannapark","ref":"way/487389308","center":[24.682291,59.437141],"radiusM":77.6},{"name":null,"ref":"way/296670937","center":[24.808933,59.41266],"radiusM":43.9},{"name":null,"ref":"way/85738233","center":[24.831338,59.414176],"radiusM":70.6},{"name":"Maarjamäe mälestusväli","ref":"way/545452827","center":[24.813671,59.454722],"radiusM":91.9},{"name":"Kopli kalmistupark","ref":"way/25822245","center":[24.683888,59.45266],"radiusM":88},{"name":"Kopli mägi","ref":"way/162538859","center":[24.687839,59.460298],"radiusM":90.6},{"name":"Toompark","ref":"way/8101399","center":[24.735966,59.438351],"radiusM":36.3}]},{"id":"gn-589580","lat":58.3859,"lon":24.4971,"parks":[{"name":"Rannapark","ref":"relation/1141520","center":[24.49046,58.378877],"radiusM":111.2},{"name":null,"ref":"way/827050824","center":[24.473979,58.406704],"radiusM":132.8},{"name":null,"ref":"way/478335112","center":[24.530127,58.370366],"radiusM":106.9},{"name":"Vallikäär","ref":"way/73988370","center":[24.492605,58.384224],"radiusM":31.4},{"name":null,"ref":"way/704637993","center":[24.457694,58.389237],"radiusM":98.9},{"name":"Vana-Pärnu metsapark","ref":"way/704886772","center":[24.472724,58.385342],"radiusM":29.9},{"name":"Rääma park","ref":"way/264291370","center":[24.510455,58.392994],"radiusM":43.9},{"name":null,"ref":"way/45560832","center":[24.477477,58.404271],"radiusM":51.2},{"name":null,"ref":"way/827443717","center":[24.472867,58.402889],"radiusM":50.1},{"name":null,"ref":"way/769124879","center":[24.484783,58.407624],"radiusM":42.4}]},{"id":"gn-590031","lat":59.3772,"lon":28.1903,"parks":[{"name":null,"ref":"way/737946708","center":[28.18262,59.390467],"radiusM":64.9},{"name":null,"ref":"way/737839360","center":[28.188077,59.381855],"radiusM":52.6},{"name":null,"ref":"way/229809691","center":[28.157166,59.363433],"radiusM":123.9},{"name":null,"ref":"way/1546227378","center":[28.207882,59.388156],"radiusM":72.2},{"name":"Võidu park","ref":"way/37682106","center":[28.194671,59.366749],"radiusM":73.7},{"name":"Pähklimäe allee","ref":"way/42211480","center":[28.173684,59.386509],"radiusM":45.2},{"name":"EV100 park","ref":"way/1052063296","center":[28.193422,59.382991],"radiusM":48},{"name":null,"ref":"way/738207345","center":[28.192212,59.389541],"radiusM":100},{"name":null,"ref":"way/776723931","center":[28.15329,59.382438],"radiusM":38.9},{"name":"Sutthoffi park","ref":"way/1082915429","center":[28.193974,59.392857],"radiusM":71.9}]},{"id":"gn-590447","lat":59.4653,"lon":24.9822,"parks":[{"name":null,"ref":"way/1150763631","center":[24.96423,59.467537],"radiusM":101.9},{"name":"Lennula plats","ref":"way/1116950403","center":[24.958862,59.467507],"radiusM":45.3},{"name":null,"ref":"way/444861763","center":[25.016742,59.479483],"radiusM":31.3}]},{"id":"gn-591260","lat":59.3986,"lon":27.2731,"parks":[{"name":"Kohtla-Järve Rahvapark","ref":"way/958002186","center":[27.266134,59.399739],"radiusM":118},{"name":null,"ref":"way/480817311","center":[27.313868,59.405577],"radiusM":189.6},{"name":"Vanalinna park","ref":"way/942099410","center":[27.256238,59.390471],"radiusM":39.8}]}],"spot":[{"cityId":"gn-587577","name":null,"ref":"way/81495432","radiusM":28.8,"clearanceM":14.9,"label":"way/81495432","why":"smallest radius"},{"cityId":"gn-589580","name":"Vana-Pärnu metsapark","ref":"way/704886772","radiusM":29.9,"clearanceM":15.1,"label":"Vana-Pärnu metsapark","why":"smallest radius"},{"cityId":"gn-590447","name":null,"ref":"way/444861763","radiusM":31.3,"clearanceM":15,"label":"way/444861763","why":"smallest radius"},{"cityId":"gn-589580","name":"Vallikäär","ref":"way/73988370","radiusM":31.4,"clearanceM":15,"label":"Vallikäär","why":"smallest radius"},{"cityId":"gn-587577","name":"Valuoja org","ref":"way/27481545","radiusM":34.7,"clearanceM":15,"label":"Valuoja org","why":"smallest radius"},{"cityId":"gn-587577","name":null,"ref":"way/192991897","radiusM":85.4,"clearanceM":14.9,"label":"way/192991897","why":"closest to an excluded feature"},{"cityId":"gn-590031","name":null,"ref":"way/737946708","radiusM":64.9,"clearanceM":14.9,"label":"way/737946708","why":"closest to an excluded feature"},{"cityId":"gn-590031","name":null,"ref":"way/776723931","radiusM":38.9,"clearanceM":14.9,"label":"way/776723931","why":"closest to an excluded feature"},{"cityId":"gn-590447","name":null,"ref":"way/1150763631","radiusM":101.9,"clearanceM":14.9,"label":"way/1150763631","why":"closest to an excluded feature"},{"cityId":"gn-587577","name":"Tüma päikesepaneel","ref":"way/1008189692","radiusM":53.2,"clearanceM":15,"label":"Tüma päikesepaneel","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

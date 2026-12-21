@@ -1,0 +1,1123 @@
+{
+  "version": 1,
+  "country": "RO",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-662187": [
+      {"name":null,"center":[25.334482,43.663318],"radiusM":82.1,"source":"osm","ref":"way/87359866"},
+      {"name":"Parcul Central","center":[25.365032,43.6538],"radiusM":71.7,"source":"osm","ref":"way/50010283"}
+    ],
+    "gn-662284": [
+      {"name":null,"center":[25.290446,45.56304],"radiusM":296,"source":"osm","ref":"way/87848306"},
+      {"name":"Piatra Craiului","center":[25.290422,45.562942],"radiusM":285.9,"source":"osm","ref":"relation/2196572"},
+      {"name":null,"center":[25.288773,45.581777],"radiusM":146.1,"source":"osm","ref":"relation/1302255"},
+      {"name":null,"center":[25.343617,45.568531],"radiusM":83,"source":"osm","ref":"way/1110170674"},
+      {"name":null,"center":[25.344218,45.570842],"radiusM":51,"source":"osm","ref":"way/1110170675"},
+      {"name":null,"center":[25.331814,45.567115],"radiusM":44.1,"source":"osm","ref":"way/1110171144"}
+    ],
+    "gn-662334": [
+      {"name":null,"center":[23.027788,47.197212],"radiusM":402.9,"source":"osm","ref":"way/87142704"},
+      {"name":null,"center":[23.02761,47.218316],"radiusM":332.6,"source":"osm","ref":"way/87144638"},
+      {"name":null,"center":[23.073279,47.21763],"radiusM":300.2,"source":"osm","ref":"way/87147000"},
+      {"name":null,"center":[23.081274,47.181827],"radiusM":134.6,"source":"osm","ref":"way/87141531"},
+      {"name":null,"center":[23.022973,47.204118],"radiusM":83.8,"source":"osm","ref":"way/1566882529"},
+      {"name":"Parc Central","center":[23.057524,47.184047],"radiusM":30.8,"source":"osm","ref":"way/448977324"},
+      {"name":null,"center":[23.036031,47.216604],"radiusM":33.9,"source":"osm","ref":"way/746486523"}
+    ],
+    "gn-662432": [
+      {"name":null,"center":[23.274946,45.400401],"radiusM":107.3,"source":"osm","ref":"way/86962711"},
+      {"name":null,"center":[23.269409,45.381125],"radiusM":110,"source":"osm","ref":"way/86960613"},
+      {"name":null,"center":[23.266717,45.402458],"radiusM":103.8,"source":"osm","ref":"way/86962647"},
+      {"name":null,"center":[23.290969,45.401044],"radiusM":70.3,"source":"osm","ref":"way/86964440"}
+    ],
+    "gn-662476": [
+      {"name":null,"center":[26.154875,44.507096],"radiusM":321.1,"source":"osm","ref":"way/937851884"},
+      {"name":null,"center":[26.199173,44.509815],"radiusM":108.7,"source":"osm","ref":"way/88018578"},
+      {"name":"Parcul Regina Ana","center":[26.145041,44.500329],"radiusM":42.2,"source":"osm","ref":"way/937855283"}
+    ],
+    "gn-662699": [
+      {"name":"Parcul Natural Munții Maramureșului","center":[24.454752,47.689383],"radiusM":104.6,"source":"osm","ref":"relation/2405972"},
+      {"name":null,"center":[24.414202,47.692353],"radiusM":135.2,"source":"osm","ref":"way/87245710"},
+      {"name":null,"center":[24.41891,47.726158],"radiusM":206.6,"source":"osm","ref":"relation/8358276"},
+      {"name":null,"center":[24.433402,47.717038],"radiusM":108.5,"source":"osm","ref":"relation/8356895"},
+      {"name":null,"center":[24.446349,47.688539],"radiusM":109.8,"source":"osm","ref":"way/87245707"},
+      {"name":null,"center":[24.433403,47.728635],"radiusM":71.4,"source":"osm","ref":"relation/8357795"},
+      {"name":null,"center":[24.406972,47.7259],"radiusM":151.4,"source":"osm","ref":"relation/8391660"},
+      {"name":null,"center":[24.416662,47.729135],"radiusM":92.7,"source":"osm","ref":"way/87897592"},
+      {"name":null,"center":[24.460981,47.705761],"radiusM":141.8,"source":"osm","ref":"way/87248281"},
+      {"name":null,"center":[24.414282,47.71895],"radiusM":87.5,"source":"osm","ref":"way/597917038"}
+    ],
+    "gn-663100": [
+      {"name":null,"center":[25.370594,47.362965],"radiusM":329.9,"source":"osm","ref":"way/87234743"},
+      {"name":null,"center":[25.396618,47.360874],"radiusM":243.6,"source":"osm","ref":"way/87233949"},
+      {"name":null,"center":[25.342115,47.358818],"radiusM":360.5,"source":"osm","ref":"way/87232960"},
+      {"name":null,"center":[25.335483,47.336973],"radiusM":145.2,"source":"osm","ref":"way/87231842"},
+      {"name":null,"center":[25.384679,47.332162],"radiusM":247.1,"source":"osm","ref":"way/87231851"},
+      {"name":null,"center":[25.36542,47.338945],"radiusM":119.1,"source":"osm","ref":"way/87231901"},
+      {"name":"Parcul Municipal","center":[25.356791,47.340741],"radiusM":31.6,"source":"osm","ref":"way/40012740"}
+    ],
+    "gn-663118": [
+      {"name":null,"center":[27.74892,46.638522],"radiusM":321.5,"source":"osm","ref":"way/87171044"},
+      {"name":null,"center":[27.70351,46.626503],"radiusM":223,"source":"osm","ref":"way/87163209"},
+      {"name":"Parc Copou","center":[27.728113,46.647243],"radiusM":127.3,"source":"osm","ref":"way/40223313"},
+      {"name":null,"center":[27.720294,46.638924],"radiusM":42.8,"source":"osm","ref":"way/401741888"},
+      {"name":"Curtea domnească Vaslui","center":[27.731578,46.632583],"radiusM":32.8,"source":"osm","ref":"way/407674219"}
+    ],
+    "gn-664074": [
+      {"name":null,"center":[26.62364,44.720996],"radiusM":267.6,"source":"osm","ref":"way/86943263"},
+      {"name":null,"center":[26.637128,44.728595],"radiusM":211.7,"source":"osm","ref":"way/86943660"},
+      {"name":null,"center":[26.662975,44.699736],"radiusM":150.7,"source":"osm","ref":"way/86942410"},
+      {"name":null,"center":[26.648018,44.704532],"radiusM":123.5,"source":"osm","ref":"way/86942565"},
+      {"name":null,"center":[26.663422,44.71397],"radiusM":79.9,"source":"osm","ref":"way/86943237"},
+      {"name":"Parcul Spitalul Vechi","center":[26.637246,44.714516],"radiusM":31.5,"source":"osm","ref":"way/1466818953"}
+    ],
+    "gn-664437": [
+      {"name":null,"center":[24.853023,43.752389],"radiusM":419.5,"source":"osm","ref":"way/1388169618"},
+      {"name":null,"center":[24.883289,43.740262],"radiusM":321.9,"source":"osm","ref":"way/87359843"},
+      {"name":null,"center":[24.854541,43.760838],"radiusM":80.2,"source":"osm","ref":"relation/2893327"},
+      {"name":null,"center":[24.898006,43.751199],"radiusM":102.7,"source":"osm","ref":"way/87359933"},
+      {"name":null,"center":[24.868,43.747282],"radiusM":36.4,"source":"osm","ref":"way/122067636"}
+    ],
+    "gn-664460": [
+      {"name":null,"center":[23.753214,46.561265],"radiusM":197.1,"source":"osm","ref":"way/87088988"},
+      {"name":null,"center":[23.754207,46.548661],"radiusM":68,"source":"osm","ref":"way/350994168"},
+      {"name":"Parcul Municipal Turda","center":[23.785323,46.566966],"radiusM":44.9,"source":"osm","ref":"way/469426808"},
+      {"name":null,"center":[23.772011,46.579938],"radiusM":28.2,"source":"osm","ref":"way/631297612"},
+      {"name":null,"center":[23.774632,46.544884],"radiusM":40.9,"source":"osm","ref":"way/966418008"},
+      {"name":"Parcul Tineretului","center":[23.809169,46.555442],"radiusM":28.4,"source":"osm","ref":"way/577527785"}
+    ],
+    "gn-664518": [
+      {"name":null,"center":[28.797276,45.200592],"radiusM":62.9,"source":"osm","ref":"way/86994030"},
+      {"name":"Parcul Victoria","center":[28.787884,45.176827],"radiusM":35.7,"source":"osm","ref":"way/854978528"},
+      {"name":null,"center":[28.780201,45.181148],"radiusM":41.3,"source":"osm","ref":"way/1551488443"},
+      {"name":"Heroes Mausoleum","center":[28.791623,45.174732],"radiusM":34.8,"source":"osm","ref":"way/724774042"}
+    ],
+    "gn-664963": [
+      {"name":null,"center":[24.280724,46.352204],"radiusM":239.5,"source":"osm","ref":"way/87075609"},
+      {"name":null,"center":[24.316257,46.332664],"radiusM":190.7,"source":"osm","ref":"way/87074592"},
+      {"name":null,"center":[24.308933,46.310219],"radiusM":85.6,"source":"osm","ref":"way/87071732"},
+      {"name":"Ștrand Sportiv Petriș Târnăveni","center":[24.299866,46.332584],"radiusM":69.1,"source":"osm","ref":"way/1120590559"},
+      {"name":null,"center":[24.294107,46.330446],"radiusM":30.2,"source":"osm","ref":"way/747281730"}
+    ],
+    "gn-665000": [
+      {"name":null,"center":[26.151214,45.979458],"radiusM":211.7,"source":"osm","ref":"way/791183610"},
+      {"name":null,"center":[26.147298,46.004829],"radiusM":111.8,"source":"osm","ref":"way/790911689"},
+      {"name":null,"center":[26.145403,46.01231],"radiusM":98.5,"source":"osm","ref":"way/790911719"},
+      {"name":null,"center":[26.157719,45.999773],"radiusM":40.4,"source":"osm","ref":"way/791174231"},
+      {"name":"Parcul Molnár Józsiás","center":[26.13687,45.997642],"radiusM":35.4,"source":"osm","ref":"way/157912758"},
+      {"name":null,"center":[26.125006,45.998099],"radiusM":34.9,"source":"osm","ref":"way/771053494"}
+    ],
+    "gn-665003": [
+      {"name":null,"center":[26.389143,47.219217],"radiusM":360.3,"source":"osm","ref":"way/87234442"},
+      {"name":null,"center":[26.346493,47.181649],"radiusM":91,"source":"osm","ref":"way/87231200"},
+      {"name":null,"center":[26.335046,47.208961],"radiusM":104.8,"source":"osm","ref":"way/87232771"},
+      {"name":null,"center":[26.369921,47.221554],"radiusM":100.6,"source":"osm","ref":"way/87234502"},
+      {"name":"Cetate","center":[26.346031,47.210404],"radiusM":52.1,"source":"osm","ref":"way/267216038"}
+    ],
+    "gn-665004": [
+      {"name":null,"center":[24.529738,46.534533],"radiusM":273.2,"source":"osm","ref":"way/87097548"},
+      {"name":null,"center":[24.575606,46.517986],"radiusM":172.6,"source":"osm","ref":"way/87096471"},
+      {"name":null,"center":[24.512966,46.536791],"radiusM":206.4,"source":"osm","ref":"way/87097546"},
+      {"name":null,"center":[24.595942,46.564789],"radiusM":212.6,"source":"osm","ref":"way/1500888915"},
+      {"name":null,"center":[24.523562,46.568358],"radiusM":167.9,"source":"osm","ref":"way/87098481"},
+      {"name":null,"center":[24.581944,46.511819],"radiusM":135.4,"source":"osm","ref":"way/353797375"},
+      {"name":null,"center":[24.563923,46.529235],"radiusM":149.1,"source":"osm","ref":"way/87097480"},
+      {"name":"Green Park Substejeriș","center":[24.58565,46.530059],"radiusM":63.3,"source":"osm","ref":"way/1061401259"},
+      {"name":null,"center":[24.572293,46.562503],"radiusM":57.8,"source":"osm","ref":"way/188356696"},
+      {"name":null,"center":[24.563779,46.558337],"radiusM":42.4,"source":"osm","ref":"way/190964918"}
+    ],
+    "gn-665010": [
+      {"name":null,"center":[23.256847,45.058189],"radiusM":272,"source":"osm","ref":"way/87815776"},
+      {"name":"Parcul Narciselor","center":[23.302154,45.042886],"radiusM":137.6,"source":"osm","ref":"way/87558377"},
+      {"name":null,"center":[23.262322,45.029113],"radiusM":73.8,"source":"osm","ref":"way/88002085"},
+      {"name":"Parcul Coloanei","center":[23.285571,45.037233],"radiusM":78.9,"source":"osm","ref":"way/249727879"},
+      {"name":null,"center":[23.272542,45.041151],"radiusM":34.3,"source":"osm","ref":"way/269783173"},
+      {"name":"Parcul Insulița","center":[23.26635,45.04503],"radiusM":33.6,"source":"osm","ref":"way/728404550"}
+    ],
+    "gn-665024": [
+      {"name":null,"center":[25.437919,44.904617],"radiusM":185.2,"source":"osm","ref":"way/86943242"},
+      {"name":null,"center":[25.442257,44.945869],"radiusM":220.7,"source":"osm","ref":"way/86944434"},
+      {"name":null,"center":[25.486352,44.930105],"radiusM":161.9,"source":"osm","ref":"way/1130565107"},
+      {"name":null,"center":[25.487125,44.924657],"radiusM":95.2,"source":"osm","ref":"way/88109018"},
+      {"name":"Parcul Chindia (way/41678079)","center":[25.461916,44.934339],"radiusM":38.6,"source":"osm","ref":"way/41678079"},
+      {"name":"Parcul Chindia (relation/1250552)","center":[25.461916,44.934339],"radiusM":38.6,"source":"osm","ref":"relation/1250552"},
+      {"name":null,"center":[25.458493,44.938832],"radiusM":92.1,"source":"osm","ref":"way/1130564034"},
+      {"name":"Parcul Mitropoliei","center":[25.460189,44.925946],"radiusM":52.9,"source":"osm","ref":"relation/14219819"},
+      {"name":"Parc UM Gară","center":[25.461214,44.913579],"radiusM":43.1,"source":"osm","ref":"way/932641999"},
+      {"name":"PARK Aschiuta","center":[25.472181,44.919824],"radiusM":28.5,"source":"osm","ref":"way/1073630151"}
+    ],
+    "gn-665087": [
+      {"name":null,"center":[21.178526,45.775487],"radiusM":329.1,"source":"osm","ref":"relation/20265091"},
+      {"name":null,"center":[21.187654,45.770263],"radiusM":354.8,"source":"osm","ref":"relation/20265093"},
+      {"name":null,"center":[21.275768,45.747581],"radiusM":87,"source":"osm","ref":"way/87576538"},
+      {"name":null,"center":[21.244793,45.719103],"radiusM":153.8,"source":"osm","ref":"way/86968968"},
+      {"name":"Parcul Pădurice","center":[21.242567,45.733242],"radiusM":69,"source":"osm","ref":"way/1561104435"},
+      {"name":"Parcul Botanic","center":[21.225363,45.758766],"radiusM":33.6,"source":"osm","ref":"way/222924327"},
+      {"name":"Parcul Copiilor Ion Creangă","center":[21.235806,45.751695],"radiusM":48.9,"source":"osm","ref":"way/195309870"},
+      {"name":"Parcul Civic","center":[21.230061,45.754034],"radiusM":69.7,"source":"osm","ref":"way/438016914"},
+      {"name":"Parcul Rozelor","center":[21.23154,45.750068],"radiusM":29.3,"source":"osm","ref":"relation/1250434"},
+      {"name":null,"center":[21.241289,45.776585],"radiusM":59.5,"source":"osm","ref":"way/106300133"}
+    ],
+    "gn-665355": [
+      {"name":null,"center":[27.45068,45.857097],"radiusM":516.7,"source":"osm","ref":"way/87074972"},
+      {"name":null,"center":[27.418977,45.831507],"radiusM":195.3,"source":"osm","ref":"way/87071361"},
+      {"name":null,"center":[27.422539,45.856374],"radiusM":116.2,"source":"osm","ref":"way/452136971"},
+      {"name":"Parcul Regina Elisabeta","center":[27.429228,45.838915],"radiusM":92.5,"source":"osm","ref":"way/42494038"},
+      {"name":"Parcul Feroviarilor","center":[27.410094,45.844922],"radiusM":63.6,"source":"osm","ref":"way/247459868"},
+      {"name":"Parcul Alexandru Ioan Cuza","center":[27.432955,45.844058],"radiusM":53.2,"source":"osm","ref":"way/246337159"},
+      {"name":null,"center":[27.438244,45.839032],"radiusM":37.7,"source":"osm","ref":"way/243967605"},
+      {"name":null,"center":[27.419836,45.848935],"radiusM":29.2,"source":"osm","ref":"way/111345142"}
+    ],
+    "gn-665850": [
+      {"name":null,"center":[26.241559,47.6127],"radiusM":168.4,"source":"osm","ref":"way/87341162"},
+      {"name":"Parcul Dendrologic Sipote-Cetate","center":[26.270435,47.645333],"radiusM":104,"source":"osm","ref":"way/88337258"},
+      {"name":null,"center":[26.221375,47.640304],"radiusM":141.6,"source":"osm","ref":"way/87341905"},
+      {"name":null,"center":[26.282175,47.613572],"radiusM":86.3,"source":"osm","ref":"way/87341333"},
+      {"name":null,"center":[26.266096,47.623185],"radiusM":39.9,"source":"osm","ref":"way/1580720573"},
+      {"name":"Parcul Central","center":[26.259661,47.642971],"radiusM":51.3,"source":"osm","ref":"way/31566528"},
+      {"name":"Parcul Universității","center":[26.245842,47.640408],"radiusM":40.7,"source":"osm","ref":"way/490481830"},
+      {"name":"Ruinele Curții Domnești","center":[26.262956,47.645659],"radiusM":33,"source":"osm","ref":"way/687447007"}
+    ],
+    "gn-666767": [
+      {"name":null,"center":[24.388394,44.414419],"radiusM":105.2,"source":"osm","ref":"way/668017919"},
+      {"name":null,"center":[24.395499,44.442611],"radiusM":210.5,"source":"osm","ref":"way/1130618658"},
+      {"name":null,"center":[24.357253,44.452092],"radiusM":130.7,"source":"osm","ref":"way/86870035"},
+      {"name":null,"center":[24.386017,44.411506],"radiusM":73.3,"source":"osm","ref":"relation/16024744"},
+      {"name":null,"center":[24.336652,44.445853],"radiusM":111.4,"source":"osm","ref":"way/1174843265"},
+      {"name":"Dealul Grădiște","center":[24.350697,44.428989],"radiusM":53,"source":"osm","ref":"way/413275265"},
+      {"name":null,"center":[24.337566,44.443449],"radiusM":164,"source":"osm","ref":"way/1174843263"},
+      {"name":null,"center":[24.392527,44.420905],"radiusM":74.9,"source":"osm","ref":"way/1130626851"},
+      {"name":null,"center":[24.383833,44.411575],"radiusM":80.8,"source":"osm","ref":"way/87547220"},
+      {"name":null,"center":[24.36163,44.412746],"radiusM":53,"source":"osm","ref":"way/87275743"}
+    ],
+    "gn-666958": [
+      {"name":null,"center":[25.613061,45.722808],"radiusM":253.6,"source":"osm","ref":"way/86989979"},
+      {"name":null,"center":[25.635431,45.723588],"radiusM":430.6,"source":"osm","ref":"way/88121132"},
+      {"name":null,"center":[25.650641,45.714953],"radiusM":158.6,"source":"osm","ref":"way/86989476"},
+      {"name":null,"center":[25.649404,45.731045],"radiusM":246.1,"source":"osm","ref":"relation/3950845"},
+      {"name":null,"center":[25.668032,45.717743],"radiusM":71.8,"source":"osm","ref":"way/334347901"}
+    ],
+    "gn-667101": [
+      {"name":null,"center":[22.824745,47.239802],"radiusM":298.3,"source":"osm","ref":"way/87144599"}
+    ],
+    "gn-667227": [
+      {"name":null,"center":[23.89147,47.910153],"radiusM":66.8,"source":"osm","ref":"way/86812684"},
+      {"name":null,"center":[23.858668,47.923719],"radiusM":65.7,"source":"osm","ref":"way/587561897"},
+      {"name":"Grădina Morii","center":[23.879042,47.918923],"radiusM":60.8,"source":"osm","ref":"way/217710913"}
+    ],
+    "gn-667268": [
+      {"name":"Parcul Sub-Arini","center":[24.141491,45.783693],"radiusM":67.3,"source":"osm","ref":"way/40118744"},
+      {"name":null,"center":[24.163525,45.775215],"radiusM":104.1,"source":"osm","ref":"way/770632750"},
+      {"name":null,"center":[24.187297,45.800436],"radiusM":37.2,"source":"osm","ref":"way/88174508"},
+      {"name":null,"center":[24.162595,45.777079],"radiusM":28.6,"source":"osm","ref":"way/1518456533"},
+      {"name":null,"center":[24.153017,45.784594],"radiusM":41.4,"source":"osm","ref":"way/163783849"},
+      {"name":null,"center":[24.141026,45.788475],"radiusM":38.3,"source":"osm","ref":"way/164316203"},
+      {"name":null,"center":[24.138095,45.792952],"radiusM":34.3,"source":"osm","ref":"way/164326343"},
+      {"name":"Parcul Reșița","center":[24.165361,45.808182],"radiusM":32.8,"source":"osm","ref":"way/624229920"},
+      {"name":"Parcul Cristianului","center":[24.133258,45.781571],"radiusM":33.8,"source":"osm","ref":"way/45874025"},
+      {"name":"Parcul Reconstrucției","center":[24.142447,45.800731],"radiusM":30.5,"source":"osm","ref":"way/40118671"}
+    ],
+    "gn-667303": [
+      {"name":null,"center":[25.772339,45.882794],"radiusM":707.1,"source":"osm","ref":"way/87034221"},
+      {"name":null,"center":[25.765358,45.860772],"radiusM":303.1,"source":"osm","ref":"way/87028688"},
+      {"name":null,"center":[25.805779,45.872027],"radiusM":116.2,"source":"osm","ref":"way/231715063"},
+      {"name":null,"center":[25.753225,45.870183],"radiusM":76.6,"source":"osm","ref":"way/333265165"},
+      {"name":"Parcul Elisabeta","center":[25.786549,45.865637],"radiusM":38.9,"source":"osm","ref":"way/34698858"},
+      {"name":null,"center":[25.803472,45.855092],"radiusM":29.3,"source":"osm","ref":"way/502179769"},
+      {"name":"Grădina muzeului","center":[25.785306,45.861893],"radiusM":38.9,"source":"osm","ref":"way/376382866"}
+    ],
+    "gn-667526": [
+      {"name":null,"center":[23.573463,45.975016],"radiusM":261.5,"source":"osm","ref":"way/805486005"},
+      {"name":null,"center":[23.575464,45.941298],"radiusM":221.1,"source":"osm","ref":"way/86981738"},
+      {"name":null,"center":[23.559249,45.973007],"radiusM":82.3,"source":"osm","ref":"way/805462950"},
+      {"name":"Parcul Arini","center":[23.560411,45.944635],"radiusM":89,"source":"osm","ref":"way/88338184"},
+      {"name":null,"center":[23.601682,45.96041],"radiusM":125.4,"source":"osm","ref":"way/86982008"},
+      {"name":null,"center":[23.587189,45.978263],"radiusM":76.8,"source":"osm","ref":"way/86985708"}
+    ],
+    "gn-667873": [
+      {"name":null,"center":[22.855853,47.790517],"radiusM":43.8,"source":"osm","ref":"way/544128064"},
+      {"name":null,"center":[22.849665,47.801934],"radiusM":111,"source":"osm","ref":"way/991776867"},
+      {"name":"Grădina Romei","center":[22.889965,47.794107],"radiusM":52.5,"source":"osm","ref":"way/40599831"},
+      {"name":"Parcul Cubic","center":[22.882613,47.807835],"radiusM":55.7,"source":"osm","ref":"way/970850673"},
+      {"name":"Parcul Central","center":[22.874319,47.792877],"radiusM":36.8,"source":"osm","ref":"relation/20301841"},
+      {"name":"Parcul Liniștii","center":[22.860329,47.787267],"radiusM":37.7,"source":"osm","ref":"way/42112761"},
+      {"name":null,"center":[22.863185,47.780096],"radiusM":44.4,"source":"osm","ref":"way/1313292839"},
+      {"name":null,"center":[22.886116,47.781384],"radiusM":35.3,"source":"osm","ref":"way/545286043"},
+      {"name":null,"center":[22.877349,47.807312],"radiusM":36.8,"source":"osm","ref":"way/535345167"},
+      {"name":null,"center":[22.898013,47.793699],"radiusM":34.6,"source":"osm","ref":"way/1295992414"}
+    ],
+    "gn-668129": [
+      {"name":null,"center":[21.672591,46.789068],"radiusM":274.5,"source":"osm","ref":"way/87087443"},
+      {"name":null,"center":[21.632054,46.81172],"radiusM":253.2,"source":"osm","ref":"way/87089052"},
+      {"name":null,"center":[21.655554,46.819964],"radiusM":216,"source":"osm","ref":"way/87094776"},
+      {"name":null,"center":[21.627316,46.796651],"radiusM":137.6,"source":"osm","ref":"way/87087784"},
+      {"name":null,"center":[21.661451,46.801772],"radiusM":48.3,"source":"osm","ref":"way/46982000"},
+      {"name":"Parcul de la gara","center":[21.644791,46.807054],"radiusM":29.3,"source":"osm","ref":"way/47219877"},
+      {"name":"Teren de antrenament","center":[21.67234,46.804794],"radiusM":37.3,"source":"osm","ref":"way/117207231"}
+    ],
+    "gn-668314": [
+      {"name":null,"center":[25.691712,45.605105],"radiusM":270.8,"source":"osm","ref":"relation/1292968"},
+      {"name":null,"center":[25.739048,45.60718],"radiusM":149.8,"source":"osm","ref":"way/86981917"},
+      {"name":null,"center":[25.682205,45.63013],"radiusM":132,"source":"osm","ref":"way/86980761"}
+    ],
+    "gn-668605": [
+      {"name":null,"center":[24.990544,44.124162],"radiusM":230.4,"source":"osm","ref":"way/86841692"},
+      {"name":null,"center":[24.96069,44.110673],"radiusM":59.2,"source":"osm","ref":"way/86840538"},
+      {"name":"Parcul de Nord","center":[24.979568,44.12133],"radiusM":108.6,"source":"osm","ref":"way/52878228"},
+      {"name":null,"center":[24.993551,44.138336],"radiusM":91,"source":"osm","ref":"way/86843235"},
+      {"name":"Grădina Publică","center":[24.986663,44.113996],"radiusM":68.2,"source":"osm","ref":"way/45162739"},
+      {"name":"Parcul Central","center":[24.995108,44.110471],"radiusM":40.7,"source":"osm","ref":"way/45081326"}
+    ],
+    "gn-668732": [
+      {"name":null,"center":[26.906236,46.918651],"radiusM":447.8,"source":"osm","ref":"way/87190833"},
+      {"name":null,"center":[26.951495,46.917281],"radiusM":200.5,"source":"osm","ref":"way/87186231"},
+      {"name":null,"center":[26.92024,46.913443],"radiusM":106.2,"source":"osm","ref":"way/87179937"},
+      {"name":null,"center":[26.896482,46.93248],"radiusM":217.8,"source":"osm","ref":"way/1596004459"},
+      {"name":null,"center":[26.950632,46.912867],"radiusM":158,"source":"osm","ref":"way/87181203"},
+      {"name":"Parcul Municipal","center":[26.925098,46.934471],"radiusM":123.2,"source":"osm","ref":"way/69358385"},
+      {"name":"Complex sportiv și de Agrement „Moldova”","center":[26.934024,46.913885],"radiusM":78.1,"source":"osm","ref":"way/1329198779"},
+      {"name":"Parcul Zăvoi","center":[26.939997,46.917229],"radiusM":83.6,"source":"osm","ref":"way/88338560"},
+      {"name":null,"center":[26.930994,46.925869],"radiusM":28.2,"source":"osm","ref":"way/1573215860"}
+    ],
+    "gn-668828": [
+      {"name":null,"center":[25.468654,45.565672],"radiusM":366.4,"source":"osm","ref":"way/86979527"},
+      {"name":null,"center":[25.46131,45.568451],"radiusM":152.8,"source":"osm","ref":"way/87589576"},
+      {"name":null,"center":[25.428491,45.579422],"radiusM":183.3,"source":"osm","ref":"way/86979564"},
+      {"name":null,"center":[25.424415,45.596374],"radiusM":38.5,"source":"osm","ref":"way/86979683"},
+      {"name":"Trambulina Valea Cărbunării","center":[25.471037,45.57095],"radiusM":62.1,"source":"osm","ref":"way/182103204"}
+    ],
+    "gn-668872": [
+      {"name":null,"center":[24.352045,45.085975],"radiusM":145,"source":"osm","ref":"way/1169858510"},
+      {"name":null,"center":[24.390567,45.091661],"radiusM":62.8,"source":"osm","ref":"way/86944295"},
+      {"name":null,"center":[24.353767,45.078528],"radiusM":77.4,"source":"osm","ref":"way/267179663"},
+      {"name":null,"center":[24.372859,45.081873],"radiusM":62.4,"source":"osm","ref":"way/1072212926"},
+      {"name":null,"center":[24.383262,45.091179],"radiusM":31.3,"source":"osm","ref":"way/87324422"},
+      {"name":"Parcul Zăvoi","center":[24.354629,45.10254],"radiusM":89.4,"source":"osm","ref":"way/119344299"},
+      {"name":null,"center":[24.36411,45.088638],"radiusM":54.8,"source":"osm","ref":"way/1158652011"},
+      {"name":"Ștrandul Ostroveni","center":[24.362049,45.081657],"radiusM":73.9,"source":"osm","ref":"way/521704808"},
+      {"name":null,"center":[24.37711,45.118368],"radiusM":37.4,"source":"osm","ref":"way/1087224029"},
+      {"name":null,"center":[24.341059,45.104924],"radiusM":35.9,"source":"osm","ref":"way/674033027"}
+    ],
+    "gn-668873": [
+      {"name":null,"center":[27.027816,45.376039],"radiusM":162.9,"source":"osm","ref":"way/88337056"},
+      {"name":null,"center":[27.070918,45.381732],"radiusM":313.3,"source":"osm","ref":"way/86980243"},
+      {"name":"Parcul Central","center":[27.04682,45.379099],"radiusM":59.1,"source":"osm","ref":"way/313528462"},
+      {"name":"Parc Anghel Saligny","center":[27.064699,45.388033],"radiusM":32.7,"source":"osm","ref":"way/1062668957"},
+      {"name":null,"center":[27.052001,45.400424],"radiusM":68.2,"source":"osm","ref":"way/391959333"},
+      {"name":"Parc Slam Râmnic","center":[27.056585,45.390979],"radiusM":33.9,"source":"osm","ref":"way/1062668958"},
+      {"name":"Parcul Orizont","center":[27.038844,45.383636],"radiusM":28.1,"source":"osm","ref":"way/392085351"}
+    ],
+    "gn-668954": [
+      {"name":null,"center":[21.864347,45.310341],"radiusM":226.4,"source":"osm","ref":"way/86938874"},
+      {"name":null,"center":[21.865628,45.290302],"radiusM":167.9,"source":"osm","ref":"way/86935880"},
+      {"name":null,"center":[21.916599,45.299613],"radiusM":62.6,"source":"osm","ref":"way/88181753"},
+      {"name":null,"center":[21.89468,45.321217],"radiusM":123.3,"source":"osm","ref":"way/1338593195"},
+      {"name":null,"center":[21.867024,45.31804],"radiusM":110,"source":"osm","ref":"way/1372688907"},
+      {"name":null,"center":[21.892869,45.285012],"radiusM":84.9,"source":"osm","ref":"way/853542609"},
+      {"name":null,"center":[21.881271,45.309535],"radiusM":61.4,"source":"osm","ref":"way/1544565771"},
+      {"name":"Parcul Intim","center":[21.876921,45.316815],"radiusM":41.2,"source":"osm","ref":"way/469378515"},
+      {"name":"Parcul Carașana","center":[21.890665,45.289624],"radiusM":30.7,"source":"osm","ref":"way/469378509"}
+    ],
+    "gn-669289": [
+      {"name":null,"center":[25.900024,47.869969],"radiusM":242.5,"source":"osm","ref":"way/87347803"},
+      {"name":null,"center":[25.915132,47.846451],"radiusM":34.8,"source":"osm","ref":"way/293178050"}
+    ],
+    "gn-669870": [
+      {"name":null,"center":[26.157831,44.387894],"radiusM":225.4,"source":"osm","ref":"way/86888131"},
+      {"name":"Parcul Natural Văcărești","center":[26.137497,44.394949],"radiusM":108.1,"source":"osm","ref":"way/88105780"},
+      {"name":null,"center":[26.137333,44.395116],"radiusM":97.6,"source":"osm","ref":"way/770250542"},
+      {"name":null,"center":[26.194884,44.375741],"radiusM":257.7,"source":"osm","ref":"way/219200313"},
+      {"name":null,"center":[26.140798,44.393335],"radiusM":142.4,"source":"osm","ref":"way/88336791"},
+      {"name":null,"center":[26.166355,44.400561],"radiusM":71.4,"source":"osm","ref":"way/1064421329"},
+      {"name":null,"center":[26.186218,44.400867],"radiusM":116.9,"source":"osm","ref":"way/1066986635"},
+      {"name":null,"center":[26.185222,44.395367],"radiusM":85.4,"source":"osm","ref":"way/1064421330"},
+      {"name":null,"center":[26.190048,44.399062],"radiusM":68.4,"source":"osm","ref":"way/1066986634"},
+      {"name":null,"center":[26.194422,44.393741],"radiusM":52.1,"source":"osm","ref":"way/1458836901"}
+    ],
+    "gn-670474": [
+      {"name":null,"center":[26.004891,44.976664],"radiusM":230.3,"source":"osm","ref":"way/86958839"},
+      {"name":null,"center":[26.031643,44.978413],"radiusM":236.1,"source":"osm","ref":"way/86959263"},
+      {"name":"Parcul Municipal Ploiești Vest","center":[25.989821,44.92296],"radiusM":156.8,"source":"osm","ref":"way/444473098"},
+      {"name":null,"center":[26.014021,44.964715],"radiusM":131.2,"source":"osm","ref":"way/86957274"},
+      {"name":"Parcul Regele Mihai I al României","center":[26.013037,44.929645],"radiusM":95.2,"source":"osm","ref":"way/22906774"},
+      {"name":null,"center":[26.052144,44.968625],"radiusM":114.7,"source":"osm","ref":"way/86958270"},
+      {"name":null,"center":[26.04477,44.957607],"radiusM":155.5,"source":"osm","ref":"way/222683249"},
+      {"name":"Parcul Meșteșugăresc","center":[26.009556,44.956986],"radiusM":56.6,"source":"osm","ref":"way/40484258"},
+      {"name":"Parcul Aurora","center":[25.98613,44.93583],"radiusM":35.3,"source":"osm","ref":"way/39690601"},
+      {"name":"Parcul Sud","center":[26.032377,44.926618],"radiusM":32.1,"source":"osm","ref":"relation/12024204"}
+    ],
+    "gn-670609": [
+      {"name":null,"center":[24.864696,44.826352],"radiusM":220.2,"source":"osm","ref":"way/86929273"},
+      {"name":"Lunca Argeșului","center":[24.869528,44.869962],"radiusM":123.8,"source":"osm","ref":"way/524769567"},
+      {"name":null,"center":[24.884894,44.858756],"radiusM":69.7,"source":"osm","ref":"relation/7023661"},
+      {"name":"Parcul Ștrand","center":[24.884894,44.858756],"radiusM":69.7,"source":"osm","ref":"way/88344087"},
+      {"name":null,"center":[24.862071,44.876168],"radiusM":94,"source":"osm","ref":"way/86934508"},
+      {"name":"Parcul Tineretului","center":[24.883733,44.845169],"radiusM":33.5,"source":"osm","ref":"way/1053881356"},
+      {"name":null,"center":[24.889823,44.849808],"radiusM":51.4,"source":"osm","ref":"way/264456305"},
+      {"name":null,"center":[24.88646,44.856907],"radiusM":30.9,"source":"osm","ref":"way/477866655"},
+      {"name":null,"center":[24.887619,44.852287],"radiusM":35.9,"source":"osm","ref":"way/137371669"},
+      {"name":"Parcul Republicii","center":[24.879275,44.851443],"radiusM":32.5,"source":"osm","ref":"way/233860331"}
+    ],
+    "gn-670889": [
+      {"name":null,"center":[26.312799,46.901592],"radiusM":216.3,"source":"osm","ref":"way/88052516"},
+      {"name":"Bahrin","center":[26.341218,46.89459],"radiusM":101.6,"source":"osm","ref":"way/87172714"},
+      {"name":null,"center":[26.330848,46.918302],"radiusM":192.8,"source":"osm","ref":"way/87173293"},
+      {"name":null,"center":[26.301525,46.925205],"radiusM":122.3,"source":"osm","ref":"way/87173682"},
+      {"name":"Poiana Bighirea","center":[26.328836,46.918215],"radiusM":199.4,"source":"osm","ref":"way/893779610"},
+      {"name":"Poiana Opleanului","center":[26.312312,46.903153],"radiusM":176.1,"source":"osm","ref":"way/892007870"},
+      {"name":"Poiana Mălăiușului","center":[26.302854,46.916168],"radiusM":104.6,"source":"osm","ref":"way/1039508471"},
+      {"name":"Poiana Covăției","center":[26.341278,46.89455],"radiusM":97.3,"source":"osm","ref":"way/1039503775"},
+      {"name":"Poiana Fântâna Popii","center":[26.328478,46.911537],"radiusM":94.1,"source":"osm","ref":"way/893779611"},
+      {"name":"Poiana Arsura","center":[26.309907,46.910319],"radiusM":82.2,"source":"osm","ref":"way/903821122"}
+    ],
+    "gn-670938": [
+      {"name":null,"center":[23.38957,45.404791],"radiusM":306.2,"source":"osm","ref":"way/86964396"},
+      {"name":null,"center":[23.349934,45.411224],"radiusM":263.4,"source":"osm","ref":"way/86966151"},
+      {"name":null,"center":[23.383592,45.423027],"radiusM":224.6,"source":"osm","ref":"way/86966893"},
+      {"name":null,"center":[23.342632,45.423656],"radiusM":149.7,"source":"osm","ref":"way/86967889"},
+      {"name":null,"center":[23.372894,45.431064],"radiusM":308.2,"source":"osm","ref":"way/86967640"},
+      {"name":null,"center":[23.348677,45.397498],"radiusM":246.9,"source":"osm","ref":"way/86962701"},
+      {"name":null,"center":[23.341458,45.409338],"radiusM":137.3,"source":"osm","ref":"way/86963509"},
+      {"name":null,"center":[23.351087,45.429197],"radiusM":151,"source":"osm","ref":"way/86967570"},
+      {"name":null,"center":[23.358004,45.399092],"radiusM":186.2,"source":"osm","ref":"way/86963052"}
+    ],
+    "gn-670969": [
+      {"name":null,"center":[23.395528,45.441686],"radiusM":264.9,"source":"osm","ref":"way/86968460"},
+      {"name":null,"center":[23.443095,45.450971],"radiusM":309,"source":"osm","ref":"way/86968892"},
+      {"name":null,"center":[23.407076,45.463054],"radiusM":163.7,"source":"osm","ref":"way/86969284"},
+      {"name":null,"center":[23.439356,45.469876],"radiusM":102.5,"source":"osm","ref":"way/86970241"},
+      {"name":null,"center":[23.420545,45.438598],"radiusM":251.4,"source":"osm","ref":"way/86968479"},
+      {"name":null,"center":[23.386578,45.458934],"radiusM":145.6,"source":"osm","ref":"way/86968996"},
+      {"name":null,"center":[23.442715,45.430769],"radiusM":83.9,"source":"osm","ref":"way/88026628"}
+    ],
+    "gn-671382": [
+      {"name":"Parcul Pantelimon","center":[26.203413,44.437244],"radiusM":176.5,"source":"osm","ref":"way/23581105"},
+      {"name":null,"center":[26.173386,44.450997],"radiusM":82.9,"source":"osm","ref":"way/1214604520"},
+      {"name":"Parcul Morarilor (way/23581184)","center":[26.170971,44.438657],"radiusM":51.1,"source":"osm","ref":"way/23581184"},
+      {"name":"Parcul Morarilor (relation/1250926)","center":[26.170971,44.438657],"radiusM":51.1,"source":"osm","ref":"relation/1250926"},
+      {"name":null,"center":[26.227708,44.454368],"radiusM":72.8,"source":"osm","ref":"way/832771046"},
+      {"name":"Parcul Sticlăriei","center":[26.175509,44.437313],"radiusM":29.2,"source":"osm","ref":"way/23739420"},
+      {"name":null,"center":[26.230346,44.448323],"radiusM":81.2,"source":"osm","ref":"way/832771041"},
+      {"name":"Ferma Animalelor","center":[26.210573,44.467422],"radiusM":52.5,"source":"osm","ref":"way/1173862898"},
+      {"name":"Parcul Florilor","center":[26.169469,44.443863],"radiusM":28.7,"source":"osm","ref":"way/23704035"},
+      {"name":null,"center":[26.175726,44.445744],"radiusM":35,"source":"osm","ref":"way/1214606257"}
+    ],
+    "gn-671757": [
+      {"name":null,"center":[23.2148,45.831286],"radiusM":415.1,"source":"osm","ref":"way/86979165"},
+      {"name":"Arsenal Park","center":[23.168782,45.827215],"radiusM":78.6,"source":"osm","ref":"way/62381553"},
+      {"name":null,"center":[23.170725,45.812217],"radiusM":152.4,"source":"osm","ref":"way/86978893"},
+      {"name":null,"center":[23.195772,45.837056],"radiusM":40.7,"source":"osm","ref":"way/454023923"}
+    ],
+    "gn-671768": [
+      {"name":null,"center":[21.902424,47.036523],"radiusM":133.7,"source":"osm","ref":"relation/16365442"},
+      {"name":null,"center":[21.905619,47.035745],"radiusM":120.6,"source":"osm","ref":"way/1422488643"},
+      {"name":null,"center":[21.901303,47.024883],"radiusM":48.9,"source":"osm","ref":"way/1422487649"},
+      {"name":null,"center":[21.902247,47.029097],"radiusM":69.7,"source":"osm","ref":"way/1422487647"},
+      {"name":null,"center":[21.917184,47.049607],"radiusM":117.4,"source":"osm","ref":"way/544725981"},
+      {"name":"Parcul 1 Decembrie","center":[21.935542,47.053064],"radiusM":80.9,"source":"osm","ref":"way/41319694"},
+      {"name":"Parcul Salca","center":[21.945735,47.038864],"radiusM":45.2,"source":"osm","ref":"way/258200491"},
+      {"name":"Parcul Ion C. Brătianu","center":[21.944962,47.056051],"radiusM":69.9,"source":"osm","ref":"way/41234533"},
+      {"name":"Parcul Episcop Schlauch Lőrinc","center":[21.931101,47.068805],"radiusM":69.9,"source":"osm","ref":"way/985910143"},
+      {"name":"Parcul Olosig","center":[21.923347,47.071862],"radiusM":65.9,"source":"osm","ref":"way/190501550"}
+    ],
+    "gn-671832": [
+      {"name":null,"center":[26.625388,44.064142],"radiusM":247.8,"source":"osm","ref":"relation/2848986"},
+      {"name":null,"center":[26.625137,44.085944],"radiusM":142.8,"source":"osm","ref":"way/88103842"},
+      {"name":null,"center":[26.619236,44.085831],"radiusM":73.9,"source":"osm","ref":"way/88001274"},
+      {"name":null,"center":[26.633531,44.094366],"radiusM":42.7,"source":"osm","ref":"way/88001130"},
+      {"name":null,"center":[26.637533,44.094008],"radiusM":65.7,"source":"osm","ref":"way/37973587"},
+      {"name":"Parcul Nou Oltenita","center":[26.634717,44.093593],"radiusM":52.1,"source":"osm","ref":"way/1298852848"}
+    ],
+    "gn-671964": [
+      {"name":null,"center":[25.317132,46.286664],"radiusM":369.8,"source":"osm","ref":"relation/4036802"},
+      {"name":"Vármező","center":[25.271693,46.282371],"radiusM":287.9,"source":"osm","ref":"way/87081530"},
+      {"name":null,"center":[25.30002,46.298052],"radiusM":76.7,"source":"osm","ref":"relation/6746733"},
+      {"name":null,"center":[25.308345,46.278124],"radiusM":64,"source":"osm","ref":"way/87080990"},
+      {"name":null,"center":[25.282741,46.297785],"radiusM":29.1,"source":"osm","ref":"relation/6678664"},
+      {"name":"Parcul Orășenesc - Városi Park","center":[25.29002,46.304829],"radiusM":46.4,"source":"osm","ref":"relation/6675145"},
+      {"name":"Dávid Ferenc park","center":[25.308775,46.311705],"radiusM":32.3,"source":"osm","ref":"way/84751516"}
+    ],
+    "gn-672024": [
+      {"name":null,"center":[23.87732,46.364469],"radiusM":402.6,"source":"osm","ref":"way/87072112"},
+      {"name":null,"center":[23.864161,46.369799],"radiusM":199.7,"source":"osm","ref":"way/87071813"},
+      {"name":null,"center":[23.83564,46.394987],"radiusM":338.1,"source":"osm","ref":"way/87074234"},
+      {"name":null,"center":[23.871708,46.400104],"radiusM":322.9,"source":"osm","ref":"way/87075036"},
+      {"name":null,"center":[23.879318,46.39504],"radiusM":184.8,"source":"osm","ref":"way/87075009"},
+      {"name":null,"center":[23.841236,46.361637],"radiusM":87.5,"source":"osm","ref":"way/87070098"},
+      {"name":null,"center":[23.818071,46.381576],"radiusM":47.9,"source":"osm","ref":"way/87072119"},
+      {"name":null,"center":[23.861463,46.385863],"radiusM":36.5,"source":"osm","ref":"way/286069068"}
+    ],
+    "gn-672486": [
+      {"name":null,"center":[28.624027,44.323374],"radiusM":38,"source":"osm","ref":"way/1547967809"},
+      {"name":null,"center":[28.618598,44.322304],"radiusM":40.4,"source":"osm","ref":"way/292286971"},
+      {"name":null,"center":[28.618712,44.325174],"radiusM":36.5,"source":"osm","ref":"way/258462627"},
+      {"name":"Parcul Ion Dobre","center":[28.616484,44.316963],"radiusM":32,"source":"osm","ref":"way/220176007"}
+    ],
+    "gn-672757": [
+      {"name":null,"center":[22.961785,44.790313],"radiusM":123.4,"source":"osm","ref":"way/1298818233"},
+      {"name":null,"center":[22.972578,44.803041],"radiusM":45.2,"source":"osm","ref":"way/580400601"},
+      {"name":"Parc Primărie","center":[22.967938,44.801112],"radiusM":35.6,"source":"osm","ref":"way/292199107"}
+    ],
+    "gn-672862": [
+      {"name":null,"center":[25.617901,44.979381],"radiusM":88.3,"source":"osm","ref":"way/86950959"},
+      {"name":null,"center":[25.655634,44.975898],"radiusM":163.9,"source":"osm","ref":"way/88021851"},
+      {"name":null,"center":[25.638176,45.004596],"radiusM":95.5,"source":"osm","ref":"way/1364114179"},
+      {"name":"Parc \"Blocu' Turn\"","center":[25.643965,44.980498],"radiusM":31,"source":"osm","ref":"way/931767581"},
+      {"name":"Parcul Mare","center":[25.643199,44.98426],"radiusM":28.2,"source":"osm","ref":"way/413555167"}
+    ],
+    "gn-672926": [
+      {"name":null,"center":[26.460464,46.469391],"radiusM":304.2,"source":"osm","ref":"way/87105727"},
+      {"name":null,"center":[26.512552,46.461577],"radiusM":208.5,"source":"osm","ref":"way/87105439"},
+      {"name":null,"center":[26.472991,46.454758],"radiusM":148.9,"source":"osm","ref":"way/87646509"},
+      {"name":null,"center":[26.474049,46.492179],"radiusM":167.6,"source":"osm","ref":"way/87105891"},
+      {"name":null,"center":[26.486874,46.490102],"radiusM":62.5,"source":"osm","ref":"way/1128457832"},
+      {"name":null,"center":[26.476833,46.454391],"radiusM":135.8,"source":"osm","ref":"way/87104999"},
+      {"name":null,"center":[26.510717,46.480145],"radiusM":81.9,"source":"osm","ref":"way/1128459931"},
+      {"name":null,"center":[26.513197,46.488029],"radiusM":52.2,"source":"osm","ref":"way/1128459083"},
+      {"name":null,"center":[26.505811,46.481462],"radiusM":81.1,"source":"osm","ref":"way/1128459932"},
+      {"name":null,"center":[26.50557,46.487365],"radiusM":31.2,"source":"osm","ref":"way/1128458566"}
+    ],
+    "gn-673033": [
+      {"name":null,"center":[26.430739,45.022581],"radiusM":531.5,"source":"osm","ref":"way/219073873"},
+      {"name":null,"center":[26.429161,45.016175],"radiusM":58.6,"source":"osm","ref":"way/86968828"},
+      {"name":null,"center":[26.435399,44.999004],"radiusM":61.8,"source":"osm","ref":"way/103548329"}
+    ],
+    "gn-673441": [
+      {"name":null,"center":[25.788457,46.334221],"radiusM":312.8,"source":"osm","ref":"way/87096612"},
+      {"name":null,"center":[25.829096,46.33115],"radiusM":264.1,"source":"osm","ref":"way/87623015"},
+      {"name":null,"center":[25.829096,46.33115],"radiusM":264.1,"source":"osm","ref":"relation/20302803"},
+      {"name":null,"center":[25.829605,46.369071],"radiusM":225.2,"source":"osm","ref":"way/87888793"},
+      {"name":null,"center":[25.799891,46.3299],"radiusM":209.1,"source":"osm","ref":"way/87888069"},
+      {"name":"Csihányos","center":[25.804944,46.328678],"radiusM":125.3,"source":"osm","ref":"way/1240841683"},
+      {"name":null,"center":[25.819446,46.359691],"radiusM":71.5,"source":"osm","ref":"way/1243482864"},
+      {"name":"Parcul Central","center":[25.802061,46.359314],"radiusM":34.6,"source":"osm","ref":"relation/17223093"},
+      {"name":null,"center":[25.800982,46.355319],"radiusM":53.7,"source":"osm","ref":"way/1175717224"},
+      {"name":null,"center":[25.811215,46.328156],"radiusM":37.3,"source":"osm","ref":"way/1180256302"}
+    ],
+    "gn-673634": [
+      {"name":null,"center":[24.379597,46.153274],"radiusM":156,"source":"osm","ref":"way/87050217"},
+      {"name":null,"center":[24.337828,46.159558],"radiusM":30.2,"source":"osm","ref":"way/1069220385"},
+      {"name":null,"center":[24.35314,46.153972],"radiusM":55.1,"source":"osm","ref":"way/1068238223"},
+      {"name":null,"center":[24.358967,46.171232],"radiusM":33.1,"source":"osm","ref":"way/1069216614"},
+      {"name":null,"center":[24.332437,46.149088],"radiusM":29.3,"source":"osm","ref":"way/224008656"}
+    ],
+    "gn-673636": [
+      {"name":null,"center":[28.265167,44.229118],"radiusM":173.9,"source":"osm","ref":"way/86925927"},
+      {"name":null,"center":[28.30019,44.250221],"radiusM":53.4,"source":"osm","ref":"way/86928856"},
+      {"name":null,"center":[28.292992,44.266355],"radiusM":143.4,"source":"osm","ref":"way/86929404"},
+      {"name":null,"center":[28.264117,44.248945],"radiusM":66.5,"source":"osm","ref":"way/1182091458"},
+      {"name":null,"center":[28.252966,44.255596],"radiusM":80.9,"source":"osm","ref":"way/86928659"}
+    ],
+    "gn-673921": [
+      {"name":null,"center":[28.58472,43.837557],"radiusM":122.5,"source":"osm","ref":"way/257031949"},
+      {"name":null,"center":[28.567392,43.832033],"radiusM":154,"source":"osm","ref":"way/223530314"},
+      {"name":"Rezervaţia Naturală Obanul Mare şi Peştera Movile","center":[28.558964,43.826894],"radiusM":227,"source":"osm","ref":"way/86873092"},
+      {"name":"Parc Evergreen","center":[28.570707,43.810513],"radiusM":37.6,"source":"osm","ref":"way/294468246"},
+      {"name":null,"center":[28.569694,43.809604],"radiusM":39.5,"source":"osm","ref":"way/1418987604"},
+      {"name":"Parc Mangalia","center":[28.584267,43.809387],"radiusM":30.1,"source":"osm","ref":"way/220251067"},
+      {"name":"Parc Tosca","center":[28.587434,43.822305],"radiusM":38.1,"source":"osm","ref":"way/220570640"}
+    ],
+    "gn-674295": [
+      {"name":null,"center":[23.25455,45.352871],"radiusM":232.3,"source":"osm","ref":"way/86957173"},
+      {"name":null,"center":[23.22743,45.349578],"radiusM":153.3,"source":"osm","ref":"way/86956297"},
+      {"name":null,"center":[23.245221,45.37611],"radiusM":225.4,"source":"osm","ref":"way/86960346"},
+      {"name":null,"center":[23.228858,45.371405],"radiusM":171.6,"source":"osm","ref":"way/86958843"},
+      {"name":null,"center":[23.236255,45.354461],"radiusM":104.1,"source":"osm","ref":"way/86956967"},
+      {"name":null,"center":[23.261292,45.355205],"radiusM":114.2,"source":"osm","ref":"way/86957715"},
+      {"name":null,"center":[23.224124,45.375014],"radiusM":103.4,"source":"osm","ref":"way/86959047"}
+    ],
+    "gn-674531": [
+      {"name":null,"center":[21.9296,45.67918],"radiusM":140.5,"source":"osm","ref":"way/86971176"},
+      {"name":null,"center":[21.919999,45.678855],"radiusM":127.6,"source":"osm","ref":"way/86971084"},
+      {"name":null,"center":[21.92626,45.707355],"radiusM":190.3,"source":"osm","ref":"way/87576953"},
+      {"name":null,"center":[21.932932,45.692309],"radiusM":180.2,"source":"osm","ref":"way/86972085"},
+      {"name":null,"center":[21.88985,45.709325],"radiusM":192.7,"source":"osm","ref":"way/86973847"},
+      {"name":"Insula Cotu Mic","center":[21.895148,45.695836],"radiusM":80.9,"source":"osm","ref":"way/46706494"},
+      {"name":"Parcul Ștrand","center":[21.908489,45.681899],"radiusM":45.2,"source":"osm","ref":"way/169446232"},
+      {"name":"Parcul George Enescu","center":[21.898483,45.687162],"radiusM":38.2,"source":"osm","ref":"way/46678908"},
+      {"name":"Parcul Copiilor","center":[21.907619,45.685568],"radiusM":28.5,"source":"osm","ref":"way/46680364"},
+      {"name":null,"center":[21.920601,45.670675],"radiusM":28.8,"source":"osm","ref":"way/1281918675"}
+    ],
+    "gn-674541": [
+      {"name":null,"center":[24.078879,46.501333],"radiusM":301.8,"source":"osm","ref":"way/87088430"},
+      {"name":null,"center":[24.11722,46.477043],"radiusM":231,"source":"osm","ref":"way/87083451"},
+      {"name":null,"center":[24.104795,46.488615],"radiusM":129,"source":"osm","ref":"way/87085310"},
+      {"name":null,"center":[24.123094,46.503575],"radiusM":130.7,"source":"osm","ref":"way/87088757"},
+      {"name":null,"center":[24.082596,46.473399],"radiusM":30.2,"source":"osm","ref":"way/804935144"},
+      {"name":"Parcul Tineretului","center":[24.097015,46.478994],"radiusM":34.4,"source":"osm","ref":"way/421979006"}
+    ],
+    "gn-675810": [
+      {"name":null,"center":[27.62995,47.183712],"radiusM":561.9,"source":"osm","ref":"relation/1303169"},
+      {"name":null,"center":[27.565889,47.202173],"radiusM":275,"source":"osm","ref":"way/87243924"},
+      {"name":null,"center":[27.539611,47.155502],"radiusM":228.6,"source":"osm","ref":"way/87241005"},
+      {"name":null,"center":[27.640307,47.206809],"radiusM":266.3,"source":"osm","ref":"way/87244868"},
+      {"name":"Grădina Botanică Anastasie Fătu","center":[27.552646,47.190554],"radiusM":135.7,"source":"osm","ref":"relation/1251249"},
+      {"name":null,"center":[27.636955,47.164508],"radiusM":185.4,"source":"osm","ref":"relation/18791270"},
+      {"name":null,"center":[27.636566,47.137077],"radiusM":135.7,"source":"osm","ref":"way/87240189"},
+      {"name":null,"center":[27.652452,47.150156],"radiusM":229.8,"source":"osm","ref":"way/87241124"},
+      {"name":null,"center":[27.654998,47.182332],"radiusM":83.6,"source":"osm","ref":"way/87243146"},
+      {"name":null,"center":[27.656054,47.193376],"radiusM":91.8,"source":"osm","ref":"way/86811038"}
+    ],
+    "gn-675892": [
+      {"name":null,"center":[28.070846,46.694802],"radiusM":139.4,"source":"osm","ref":"way/87179930"}
+    ],
+    "gn-675918": [
+      {"name":null,"center":[22.877922,45.746406],"radiusM":202.9,"source":"osm","ref":"way/86977174"},
+      {"name":null,"center":[22.888599,45.767991],"radiusM":208.9,"source":"osm","ref":"way/86977445"},
+      {"name":null,"center":[22.88496,45.72875],"radiusM":133.6,"source":"osm","ref":"way/86976822"},
+      {"name":null,"center":[22.930247,45.763759],"radiusM":108.3,"source":"osm","ref":"relation/1292936"},
+      {"name":"Parcul Corvin","center":[22.909579,45.754463],"radiusM":58.1,"source":"osm","ref":"way/23754437"},
+      {"name":null,"center":[22.909123,45.727902],"radiusM":39.3,"source":"osm","ref":"way/86976802"}
+    ],
+    "gn-676527": [
+      {"name":null,"center":[25.876095,47.56038],"radiusM":255,"source":"osm","ref":"way/87336945"},
+      {"name":null,"center":[25.924874,47.547471],"radiusM":218.5,"source":"osm","ref":"way/87255565"},
+      {"name":null,"center":[25.885541,47.570897],"radiusM":127.5,"source":"osm","ref":"way/87336666"},
+      {"name":null,"center":[25.868195,47.563493],"radiusM":110.1,"source":"osm","ref":"way/88054624"},
+      {"name":"Parcul Ariniș","center":[25.885094,47.544834],"radiusM":137.3,"source":"osm","ref":"way/217964644"},
+      {"name":"Parcul Piticilor","center":[25.886616,47.546684],"radiusM":39.5,"source":"osm","ref":"way/1504429304"}
+    ],
+    "gn-677106": [
+      {"name":null,"center":[25.946971,43.871062],"radiusM":504,"source":"osm","ref":"way/88359225"},
+      {"name":null,"center":[25.987619,43.900867],"radiusM":209.9,"source":"osm","ref":"way/1381918531"},
+      {"name":null,"center":[25.98713,43.896445],"radiusM":221.1,"source":"osm","ref":"way/87544867"},
+      {"name":null,"center":[25.932092,43.872416],"radiusM":44.1,"source":"osm","ref":"way/1386352233"},
+      {"name":null,"center":[25.960053,43.880475],"radiusM":85.4,"source":"osm","ref":"relation/10324432"},
+      {"name":null,"center":[25.978605,43.879773],"radiusM":83.1,"source":"osm","ref":"way/747810290"},
+      {"name":null,"center":[25.978725,43.892091],"radiusM":65.3,"source":"osm","ref":"way/748553847"},
+      {"name":"Parcul Tineretului","center":[25.982167,43.899842],"radiusM":37.3,"source":"osm","ref":"way/1379162907"},
+      {"name":null,"center":[25.937537,43.873045],"radiusM":38.2,"source":"osm","ref":"way/1513264840"},
+      {"name":null,"center":[25.960805,43.900709],"radiusM":69.2,"source":"osm","ref":"way/1377617920"}
+    ],
+    "gn-677429": [
+      {"name":null,"center":[23.915957,47.01678],"radiusM":233.4,"source":"osm","ref":"way/87136762"},
+      {"name":null,"center":[23.940621,47.019621],"radiusM":330,"source":"osm","ref":"way/87136025"},
+      {"name":null,"center":[23.947183,47.039218],"radiusM":187.3,"source":"osm","ref":"way/87139116"},
+      {"name":null,"center":[23.888179,47.043878],"radiusM":253.9,"source":"osm","ref":"way/87652948"},
+      {"name":null,"center":[23.904503,47.033444],"radiusM":90.5,"source":"osm","ref":"way/88337201"},
+      {"name":null,"center":[23.886163,47.033046],"radiusM":166.6,"source":"osm","ref":"way/87138501"},
+      {"name":"Parcul Mare","center":[23.902505,47.030846],"radiusM":76.4,"source":"osm","ref":"way/219223803"},
+      {"name":null,"center":[23.90547,47.038621],"radiusM":51.7,"source":"osm","ref":"way/352285616"},
+      {"name":"Parcul Mic","center":[23.907182,47.027794],"radiusM":37.5,"source":"osm","ref":"way/219223361"},
+      {"name":null,"center":[23.915586,47.027216],"radiusM":44.6,"source":"osm","ref":"way/354074133"}
+    ],
+    "gn-677458": [
+      {"name":null,"center":[25.625383,46.738926],"radiusM":598.6,"source":"osm","ref":"relation/1297742"},
+      {"name":null,"center":[25.621005,46.703212],"radiusM":307.4,"source":"osm","ref":"relation/1297113"},
+      {"name":null,"center":[25.585717,46.718101],"radiusM":98.5,"source":"osm","ref":"way/484928933"},
+      {"name":null,"center":[25.59943,46.717181],"radiusM":105.7,"source":"osm","ref":"way/485074109"},
+      {"name":null,"center":[25.596336,46.725522],"radiusM":93.4,"source":"osm","ref":"way/484897427"},
+      {"name":null,"center":[25.607347,46.719766],"radiusM":65.3,"source":"osm","ref":"way/484908709"},
+      {"name":null,"center":[25.589363,46.714625],"radiusM":78.5,"source":"osm","ref":"way/484929163"},
+      {"name":null,"center":[25.609686,46.726831],"radiusM":83.3,"source":"osm","ref":"way/484920525"},
+      {"name":null,"center":[25.623995,46.724184],"radiusM":74.7,"source":"osm","ref":"way/485048372"},
+      {"name":null,"center":[25.618235,46.722141],"radiusM":61.5,"source":"osm","ref":"way/485071178"}
+    ],
+    "gn-677697": [
+      {"name":null,"center":[28.063576,45.41272],"radiusM":694.6,"source":"osm","ref":"way/87020273"},
+      {"name":"Grădina Botanică Galați","center":[28.030412,45.420659],"radiusM":100.4,"source":"osm","ref":"way/12503918"},
+      {"name":"Faleza Dunării","center":[28.037912,45.42068],"radiusM":53.8,"source":"osm","ref":"way/20482032"},
+      {"name":null,"center":[28.020022,45.418167],"radiusM":46.8,"source":"osm","ref":"way/13446887"},
+      {"name":"Parcul Rizer","center":[28.044873,45.449406],"radiusM":58,"source":"osm","ref":"way/11138934"},
+      {"name":"Parcul CFR","center":[28.043903,45.464094],"radiusM":67.8,"source":"osm","ref":"way/26574636"},
+      {"name":"Parcul Corneliu Coposu","center":[28.024039,45.425004],"radiusM":29.4,"source":"osm","ref":"way/14452103"},
+      {"name":"pastragoți forest","center":[28.02286,45.422723],"radiusM":43.2,"source":"osm","ref":"way/180570286"},
+      {"name":"Parc Turnul de Televiziune","center":[28.025229,45.4129],"radiusM":41,"source":"osm","ref":"way/42716084"},
+      {"name":"Rozarium","center":[28.031138,45.423598],"radiusM":52.4,"source":"osm","ref":"way/878287207"}
+    ],
+    "gn-677742": [
+      {"name":null,"center":[25.343315,44.729207],"radiusM":285.6,"source":"osm","ref":"way/86928630"},
+      {"name":"Parcul Găești","center":[25.318849,44.719108],"radiusM":60.9,"source":"osm","ref":"way/351796987"}
+    ],
+    "gn-678015": [
+      {"name":null,"center":[27.212544,45.690802],"radiusM":225.7,"source":"osm","ref":"way/87042104"},
+      {"name":null,"center":[27.199826,45.679506],"radiusM":217.6,"source":"osm","ref":"way/87035511"},
+      {"name":"Parcul Nicolae Bălcescu","center":[27.177324,45.700605],"radiusM":50.6,"source":"osm","ref":"way/256638571"},
+      {"name":"Parcul Robert Schuman","center":[27.187667,45.694818],"radiusM":32.8,"source":"osm","ref":"way/55217393"},
+      {"name":null,"center":[27.18413,45.681721],"radiusM":33.3,"source":"osm","ref":"way/1164726790"},
+      {"name":null,"center":[27.182487,45.680991],"radiusM":39.4,"source":"osm","ref":"way/415263287"}
+    ],
+    "gn-678261": [
+      {"name":null,"center":[23.502626,44.533175],"radiusM":624.6,"source":"osm","ref":"way/87291942"},
+      {"name":null,"center":[23.509071,44.540884],"radiusM":226.4,"source":"osm","ref":"way/86867074"},
+      {"name":null,"center":[23.531429,44.558148],"radiusM":138,"source":"osm","ref":"way/913569624"},
+      {"name":null,"center":[23.539805,44.557095],"radiusM":145.6,"source":"osm","ref":"way/87789886"},
+      {"name":null,"center":[23.499361,44.556778],"radiusM":74.1,"source":"osm","ref":"way/913569628"},
+      {"name":null,"center":[23.527399,44.572124],"radiusM":37.3,"source":"osm","ref":"way/86869127"}
+    ],
+    "gn-678306": [
+      {"name":null,"center":[27.835818,44.362367],"radiusM":168.7,"source":"osm","ref":"relation/2880685"},
+      {"name":"Parcul Trandafirilor","center":[27.831362,44.405313],"radiusM":49.6,"source":"osm","ref":"way/256490507"}
+    ],
+    "gn-678459": [
+      {"name":null,"center":[26.311047,47.445768],"radiusM":335,"source":"osm","ref":"way/87248290"},
+      {"name":null,"center":[26.271157,47.454044],"radiusM":281.5,"source":"osm","ref":"way/87248591"},
+      {"name":null,"center":[26.318552,47.429732],"radiusM":201.2,"source":"osm","ref":"way/87245847"},
+      {"name":"Nada Florilor","center":[26.305724,47.469394],"radiusM":91.7,"source":"osm","ref":"way/217934024"},
+      {"name":"Dumbrava Minunată","center":[26.277915,47.457447],"radiusM":73.5,"source":"osm","ref":"way/217934023"}
+    ],
+    "gn-678499": [
+      {"name":null,"center":[24.98111,45.867118],"radiusM":224,"source":"osm","ref":"way/87002337"},
+      {"name":null,"center":[24.937259,45.854879],"radiusM":215.9,"source":"osm","ref":"relation/7186721"},
+      {"name":null,"center":[24.956167,45.865637],"radiusM":187.3,"source":"osm","ref":"way/87000257"},
+      {"name":null,"center":[24.937211,45.86482],"radiusM":212.4,"source":"osm","ref":"way/87921665"},
+      {"name":"Parcul Regina Maria","center":[24.968408,45.830137],"radiusM":99.5,"source":"osm","ref":"way/148464088"},
+      {"name":null,"center":[24.946464,45.845197],"radiusM":103.5,"source":"osm","ref":"way/867230634"},
+      {"name":null,"center":[24.973527,45.845564],"radiusM":37.3,"source":"osm","ref":"way/363943923"}
+    ],
+    "gn-678817": [
+      {"name":null,"center":[22.627767,44.633856],"radiusM":213.9,"source":"osm","ref":"way/86865553"},
+      {"name":"Pădurea Crihala","center":[22.646945,44.64826],"radiusM":122.2,"source":"osm","ref":"way/128505378"},
+      {"name":null,"center":[22.639749,44.627297],"radiusM":66.6,"source":"osm","ref":"way/128765417"},
+      {"name":"Parcul Dragalina","center":[22.65618,44.623556],"radiusM":63.9,"source":"osm","ref":"way/128291809"},
+      {"name":null,"center":[22.66781,44.625075],"radiusM":63.7,"source":"osm","ref":"way/128393075"},
+      {"name":"Parcul Rozelor (way/128291808)","center":[22.649232,44.622698],"radiusM":33.3,"source":"osm","ref":"way/128291808"},
+      {"name":"Parcul Gării","center":[22.646924,44.622621],"radiusM":30.8,"source":"osm","ref":"way/224198440"},
+      {"name":null,"center":[22.682399,44.633125],"radiusM":52.7,"source":"osm","ref":"way/289503724"},
+      {"name":null,"center":[22.650634,44.635242],"radiusM":53.3,"source":"osm","ref":"way/128358248"},
+      {"name":null,"center":[22.644904,44.642558],"radiusM":42.3,"source":"osm","ref":"way/267056637"}
+    ],
+    "gn-678978": [
+      {"name":null,"center":[24.290959,44.64341],"radiusM":212.7,"source":"osm","ref":"way/86883554"},
+      {"name":null,"center":[24.274132,44.670029],"radiusM":270.1,"source":"osm","ref":"way/86746074"},
+      {"name":"Parc Batca","center":[24.268235,44.657967],"radiusM":37.5,"source":"osm","ref":"relation/2499556"}
+    ],
+    "gn-679065": [
+      {"name":null,"center":[26.406569,47.934988],"radiusM":220.2,"source":"osm","ref":"way/87350997"},
+      {"name":null,"center":[26.388518,47.928806],"radiusM":139.8,"source":"osm","ref":"way/87349380"},
+      {"name":null,"center":[26.415525,47.939379],"radiusM":75.7,"source":"osm","ref":"way/87898566"},
+      {"name":null,"center":[26.381994,47.949913],"radiusM":59.1,"source":"osm","ref":"way/1592331961"},
+      {"name":null,"center":[26.419496,47.95714],"radiusM":56,"source":"osm","ref":"way/595473651"},
+      {"name":"Parcul Cholet","center":[26.402518,47.947663],"radiusM":52.6,"source":"osm","ref":"way/282866341"},
+      {"name":null,"center":[26.432672,47.948753],"radiusM":63.9,"source":"osm","ref":"way/87661310"},
+      {"name":"Parc Brazi","center":[26.385634,47.949521],"radiusM":61.5,"source":"osm","ref":"way/592359156"},
+      {"name":null,"center":[26.394331,47.96485],"radiusM":39.2,"source":"osm","ref":"way/1592206822"},
+      {"name":"Grădina de Vară","center":[26.38964,47.953027],"radiusM":49.7,"source":"osm","ref":"way/448997401"}
+    ],
+    "gn-679452": [
+      {"name":null,"center":[22.91315,45.903884],"radiusM":207.8,"source":"osm","ref":"relation/19080352"},
+      {"name":null,"center":[22.91762,45.902067],"radiusM":56.5,"source":"osm","ref":"way/86979479"},
+      {"name":null,"center":[22.886131,45.883752],"radiusM":42.3,"source":"osm","ref":"way/1384404433"},
+      {"name":null,"center":[22.885432,45.884834],"radiusM":47.3,"source":"osm","ref":"way/1384414561"},
+      {"name":"Parcul Operei","center":[22.905484,45.879154],"radiusM":34.1,"source":"osm","ref":"way/37589042"}
+    ],
+    "gn-679550": [
+      {"name":null,"center":[23.885097,47.167917],"radiusM":363.8,"source":"osm","ref":"way/87161710"},
+      {"name":null,"center":[23.851341,47.130548],"radiusM":333.5,"source":"osm","ref":"way/87148081"},
+      {"name":null,"center":[23.849294,47.146046],"radiusM":293.8,"source":"osm","ref":"way/87153090"},
+      {"name":null,"center":[23.894929,47.137411],"radiusM":148.5,"source":"osm","ref":"way/87893879"},
+      {"name":null,"center":[23.835699,47.145627],"radiusM":153.1,"source":"osm","ref":"way/87148746"},
+      {"name":null,"center":[23.883087,47.133186],"radiusM":29.5,"source":"osm","ref":"way/1524892797"},
+      {"name":"Parcul Mare","center":[23.871761,47.146329],"radiusM":40.1,"source":"osm","ref":"way/272149452"}
+    ],
+    "gn-679907": [
+      {"name":null,"center":[24.681629,45.130032],"radiusM":268.8,"source":"osm","ref":"way/87906083"},
+      {"name":null,"center":[24.699978,45.147865],"radiusM":437.2,"source":"osm","ref":"way/87827778"},
+      {"name":null,"center":[24.668262,45.128113],"radiusM":120.5,"source":"osm","ref":"way/267000039"},
+      {"name":null,"center":[24.655824,45.145197],"radiusM":148.1,"source":"osm","ref":"way/86954140"},
+      {"name":null,"center":[24.689299,45.121478],"radiusM":177.6,"source":"osm","ref":"way/86951944"},
+      {"name":null,"center":[24.69676,45.118322],"radiusM":182.9,"source":"osm","ref":"way/86951407"},
+      {"name":null,"center":[24.686779,45.154864],"radiusM":198.9,"source":"osm","ref":"way/87829010"},
+      {"name":null,"center":[24.660091,45.152878],"radiusM":72.6,"source":"osm","ref":"way/86955642"},
+      {"name":null,"center":[24.66881,45.152999],"radiusM":85.7,"source":"osm","ref":"way/88364023"},
+      {"name":null,"center":[24.643656,45.116583],"radiusM":109,"source":"osm","ref":"way/86950519"}
+    ],
+    "gn-679995": [
+      {"name":null,"center":[23.347968,45.83384],"radiusM":452.3,"source":"osm","ref":"way/86979542"},
+      {"name":null,"center":[23.391052,45.856205],"radiusM":231.4,"source":"osm","ref":"way/86979483"},
+      {"name":null,"center":[23.386443,45.819692],"radiusM":74.7,"source":"osm","ref":"way/87845761"},
+      {"name":null,"center":[23.357457,45.81496],"radiusM":60.8,"source":"osm","ref":"way/86302124"},
+      {"name":null,"center":[23.391966,45.837831],"radiusM":112.6,"source":"osm","ref":"way/488219471"},
+      {"name":null,"center":[23.395649,45.833501],"radiusM":57.6,"source":"osm","ref":"way/490902321"},
+      {"name":"Parcul Micro 7","center":[23.35733,45.841939],"radiusM":50.9,"source":"osm","ref":"way/454023436"}
+    ],
+    "gn-680332": [
+      {"name":null,"center":[23.766827,44.296423],"radiusM":366.8,"source":"osm","ref":"way/221796496"},
+      {"name":null,"center":[23.753958,44.319601],"radiusM":203.4,"source":"osm","ref":"way/86843402"},
+      {"name":"Parcul Nicolae Romanescu","center":[23.802238,44.300638],"radiusM":151.7,"source":"osm","ref":"way/28132031"},
+      {"name":null,"center":[23.785629,44.286187],"radiusM":197.5,"source":"osm","ref":"way/221607851"},
+      {"name":null,"center":[23.830745,44.293543],"radiusM":134.6,"source":"osm","ref":"way/787109210"},
+      {"name":"Parcul Tineretului","center":[23.756244,44.308363],"radiusM":225,"source":"osm","ref":"way/88336643"},
+      {"name":null,"center":[23.773438,44.289315],"radiusM":137,"source":"osm","ref":"way/1020492154"},
+      {"name":"Parcul Craiovița","center":[23.76759,44.333573],"radiusM":124,"source":"osm","ref":"way/353848175"},
+      {"name":null,"center":[23.846047,44.328268],"radiusM":85.1,"source":"osm","ref":"way/952793182"},
+      {"name":"Grădina Botanică Universitară Alexandru Buia","center":[23.785509,44.325011],"radiusM":72.4,"source":"osm","ref":"way/223929490"}
+    ],
+    "gn-680897": [
+      {"name":null,"center":[24.474439,43.765745],"radiusM":123.6,"source":"osm","ref":"way/87359242"},
+      {"name":"Baza de agrement Faleza Dunării","center":[24.529526,43.773459],"radiusM":128.4,"source":"osm","ref":"relation/9842991"},
+      {"name":"Parcul Carol I","center":[24.501894,43.772611],"radiusM":46.5,"source":"osm","ref":"way/707595781"},
+      {"name":"Parcul Faleza Dunării","center":[24.509229,43.771713],"radiusM":30.9,"source":"osm","ref":"way/707647063"}
+    ],
+    "gn-680963": [
+      {"name":"Parcul Tăbăcăriei","center":[28.631383,44.20902],"radiusM":90.6,"source":"osm","ref":"relation/12667111"},
+      {"name":null,"center":[28.625407,44.215768],"radiusM":49.6,"source":"osm","ref":"way/263778835"},
+      {"name":"Parcul Primăriei","center":[28.650833,44.177366],"radiusM":52.5,"source":"osm","ref":"way/173038855"},
+      {"name":null,"center":[28.609651,44.191818],"radiusM":41.9,"source":"osm","ref":"way/1001408246"},
+      {"name":"Parcul Gării","center":[28.635263,44.168778],"radiusM":89.5,"source":"osm","ref":"way/47708437"},
+      {"name":null,"center":[28.643786,44.217439],"radiusM":76.4,"source":"osm","ref":"way/1018527698"},
+      {"name":null,"center":[28.647776,44.213848],"radiusM":56.3,"source":"osm","ref":"way/1018527697"},
+      {"name":"Parcul Carol I","center":[28.658025,44.173113],"radiusM":29.5,"source":"osm","ref":"way/928210762"},
+      {"name":null,"center":[28.609803,44.20464],"radiusM":34.8,"source":"osm","ref":"way/1010518892"},
+      {"name":"Parcul Km 4-5","center":[28.625736,44.14656],"radiusM":31.2,"source":"osm","ref":"relation/12557366"}
+    ],
+    "gn-681017": [
+      {"name":null,"center":[26.423137,46.412855],"radiusM":176.3,"source":"osm","ref":"way/87890419"},
+      {"name":null,"center":[26.419282,46.415569],"radiusM":184.6,"source":"osm","ref":"way/87103527"},
+      {"name":null,"center":[26.434374,46.404011],"radiusM":83.2,"source":"osm","ref":"way/87103524"},
+      {"name":null,"center":[26.446672,46.437572],"radiusM":100.3,"source":"osm","ref":"way/87104583"},
+      {"name":null,"center":[26.420337,46.400585],"radiusM":124.9,"source":"osm","ref":"way/87103371"},
+      {"name":null,"center":[26.407709,46.420306],"radiusM":130,"source":"osm","ref":"way/87644553"},
+      {"name":null,"center":[26.405554,46.418393],"radiusM":125.2,"source":"osm","ref":"way/760894275"},
+      {"name":null,"center":[26.443261,46.423801],"radiusM":36,"source":"osm","ref":"way/760528123"},
+      {"name":"Parcul Comănești","center":[26.445584,46.419506],"radiusM":84,"source":"osm","ref":"way/177543158"},
+      {"name":null,"center":[26.462107,46.414137],"radiusM":34.2,"source":"osm","ref":"way/763080735"}
+    ],
+    "gn-681179": [
+      {"name":null,"center":[25.457364,45.681675],"radiusM":458.4,"source":"osm","ref":"way/1070240371"},
+      {"name":null,"center":[25.42693,45.686469],"radiusM":322.3,"source":"osm","ref":"way/86981839"},
+      {"name":null,"center":[25.471623,45.717559],"radiusM":97.8,"source":"osm","ref":"way/86988758"},
+      {"name":null,"center":[25.446279,45.699781],"radiusM":42.2,"source":"osm","ref":"way/178935789"}
+    ],
+    "gn-681290": [
+      {"name":null,"center":[23.583312,46.74151],"radiusM":105.7,"source":"osm","ref":"relation/12121057"},
+      {"name":null,"center":[23.632998,46.739672],"radiusM":194.1,"source":"osm","ref":"relation/12232557"},
+      {"name":null,"center":[23.576981,46.773573],"radiusM":95.5,"source":"osm","ref":"way/350890662"},
+      {"name":null,"center":[23.621032,46.73004],"radiusM":143.3,"source":"osm","ref":"relation/12227641"},
+      {"name":null,"center":[23.582775,46.799851],"radiusM":240.4,"source":"osm","ref":"way/1426082023"},
+      {"name":null,"center":[23.654885,46.751217],"radiusM":97.4,"source":"osm","ref":"way/87101691"},
+      {"name":null,"center":[23.55876,46.745518],"radiusM":65.1,"source":"osm","ref":"relation/9598945"},
+      {"name":"Băile Someșeni","center":[23.652041,46.780472],"radiusM":170.1,"source":"osm","ref":"way/88337192"},
+      {"name":null,"center":[23.545504,46.779066],"radiusM":127.3,"source":"osm","ref":"relation/12172875"},
+      {"name":"Parcul Sportiv Universitar prof. dr. Iuliu Hațieganu","center":[23.558867,46.765981],"radiusM":171.4,"source":"osm","ref":"way/31713733"}
+    ],
+    "gn-681502": [
+      {"name":null,"center":[24.150367,45.729818],"radiusM":247.7,"source":"osm","ref":"way/86979237"},
+      {"name":null,"center":[24.166462,45.699991],"radiusM":638.3,"source":"osm","ref":"way/86978904"},
+      {"name":null,"center":[24.170005,45.71405],"radiusM":377.9,"source":"osm","ref":"way/86979273"},
+      {"name":null,"center":[24.133529,45.694932],"radiusM":76,"source":"osm","ref":"way/86978720"}
+    ],
+    "gn-681845": [
+      {"name":null,"center":[25.594983,47.548407],"radiusM":231.8,"source":"osm","ref":"way/87250603"},
+      {"name":null,"center":[25.544058,47.552217],"radiusM":253.9,"source":"osm","ref":"way/87248609"},
+      {"name":null,"center":[25.581438,47.539322],"radiusM":174.9,"source":"osm","ref":"way/87245853"},
+      {"name":null,"center":[25.579032,47.513305],"radiusM":226.1,"source":"osm","ref":"way/87243888"},
+      {"name":null,"center":[25.539027,47.543668],"radiusM":123.9,"source":"osm","ref":"way/87245852"},
+      {"name":null,"center":[25.5646,47.549799],"radiusM":110.9,"source":"osm","ref":"way/32873252"},
+      {"name":null,"center":[25.561505,47.516238],"radiusM":62,"source":"osm","ref":"way/296904613"},
+      {"name":"Parcul Mihai Eminescu","center":[25.558332,47.533447],"radiusM":47.8,"source":"osm","ref":"way/32687388"}
+    ],
+    "gn-681862": [
+      {"name":null,"center":[25.740878,45.146496],"radiusM":164.5,"source":"osm","ref":"way/88027342"},
+      {"name":null,"center":[25.721087,45.135379],"radiusM":151.9,"source":"osm","ref":"way/88173978"},
+      {"name":null,"center":[25.765116,45.120504],"radiusM":134.5,"source":"osm","ref":"way/88026782"},
+      {"name":null,"center":[25.719026,45.147218],"radiusM":93.8,"source":"osm","ref":"way/88027329"},
+      {"name":"Parcul Soceram","center":[25.729786,45.145289],"radiusM":59.7,"source":"osm","ref":"way/1265741538"},
+      {"name":"Mușcel Fântâna cu Cireși","center":[25.738536,45.148313],"radiusM":38.5,"source":"osm","ref":"way/195972532"},
+      {"name":"Complex Amana Inn","center":[25.728657,45.129066],"radiusM":34.1,"source":"osm","ref":"way/202094329"}
+    ],
+    "gn-681865": [
+      {"name":null,"center":[23.882013,46.568351],"radiusM":237.9,"source":"osm","ref":"relation/5231678"},
+      {"name":null,"center":[23.857519,46.566408],"radiusM":263.1,"source":"osm","ref":"relation/5231820"},
+      {"name":null,"center":[23.907954,46.529278],"radiusM":192,"source":"osm","ref":"relation/5231273"},
+      {"name":null,"center":[23.865057,46.543847],"radiusM":252.1,"source":"osm","ref":"way/87088841"},
+      {"name":null,"center":[23.87243,46.568074],"radiusM":91.8,"source":"osm","ref":"way/87093767"},
+      {"name":null,"center":[23.90558,46.532921],"radiusM":81.7,"source":"osm","ref":"way/350681846"},
+      {"name":null,"center":[23.903749,46.546611],"radiusM":128.8,"source":"osm","ref":"way/350751731"},
+      {"name":null,"center":[23.894071,46.559946],"radiusM":49.1,"source":"osm","ref":"way/350762542"},
+      {"name":null,"center":[23.896833,46.556991],"radiusM":54.5,"source":"osm","ref":"way/350762539"},
+      {"name":"La Broscuța","center":[23.894771,46.542076],"radiusM":38.5,"source":"osm","ref":"way/980872479"}
+    ],
+    "gn-682321": [
+      {"name":null,"center":[28.06164,44.350316],"radiusM":195.9,"source":"osm","ref":"way/86931115"},
+      {"name":null,"center":[28.044298,44.361094],"radiusM":107,"source":"osm","ref":"way/88019404"},
+      {"name":null,"center":[28.062523,44.330121],"radiusM":125.6,"source":"osm","ref":"way/86929627"},
+      {"name":null,"center":[28.044435,44.317594],"radiusM":48.4,"source":"osm","ref":"relation/2880308"}
+    ],
+    "gn-682685": [
+      {"name":"Parc Dendrologic","center":[22.467198,47.68357],"radiusM":110.7,"source":"osm","ref":"way/176001472"},
+      {"name":"Parcul Șomoș","center":[22.450622,47.684325],"radiusM":42,"source":"osm","ref":"relation/21701918"},
+      {"name":null,"center":[22.468881,47.682072],"radiusM":59.8,"source":"osm","ref":"way/93276806"},
+      {"name":null,"center":[22.468527,47.681806],"radiusM":41.1,"source":"osm","ref":"way/413532327"},
+      {"name":"Strand Termal Carei","center":[22.455844,47.672477],"radiusM":42.8,"source":"osm","ref":"way/412920923"}
+    ],
+    "gn-682729": [
+      {"name":null,"center":[22.200493,45.421856],"radiusM":175.5,"source":"osm","ref":"way/86950601"},
+      {"name":null,"center":[22.238756,45.433243],"radiusM":171.5,"source":"osm","ref":"way/86951194"},
+      {"name":null,"center":[22.246614,45.400729],"radiusM":149.5,"source":"osm","ref":"way/86948273"},
+      {"name":null,"center":[22.193022,45.431732],"radiusM":106.1,"source":"osm","ref":"way/86952327"},
+      {"name":null,"center":[22.228757,45.438398],"radiusM":84.5,"source":"osm","ref":"way/86951624"},
+      {"name":"Parcul de sculptură în andezit","center":[22.194541,45.414691],"radiusM":35,"source":"osm","ref":"relation/7757086"}
+    ],
+    "gn-682747": [
+      {"name":null,"center":[24.352004,44.098075],"radiusM":188.5,"source":"osm","ref":"way/1130851729"},
+      {"name":"Parcul Constantin Poroineanu","center":[24.337362,44.11747],"radiusM":45.1,"source":"osm","ref":"relation/8012246"},
+      {"name":null,"center":[24.320316,44.12032],"radiusM":127.6,"source":"osm","ref":"way/86836163"},
+      {"name":null,"center":[24.345212,44.115413],"radiusM":31.9,"source":"osm","ref":"way/793753231"}
+    ],
+    "gn-683034": [
+      {"name":null,"center":[22.931535,43.978245],"radiusM":168,"source":"osm","ref":"way/87359258"},
+      {"name":null,"center":[22.904597,43.979181],"radiusM":101.6,"source":"osm","ref":"way/88140654"},
+      {"name":null,"center":[22.941264,43.997631],"radiusM":40.3,"source":"osm","ref":"way/84503625"},
+      {"name":"Parcul Poporului","center":[22.931729,43.996699],"radiusM":57.9,"source":"osm","ref":"way/309797260"},
+      {"name":"Parcul Mihai Eminescu","center":[22.945416,43.993214],"radiusM":32.8,"source":"osm","ref":"way/108378988"},
+      {"name":null,"center":[22.963539,43.997276],"radiusM":30.4,"source":"osm","ref":"way/228845748"},
+      {"name":null,"center":[22.946598,44.010461],"radiusM":28.9,"source":"osm","ref":"way/1544912887"}
+    ],
+    "gn-683123": [
+      {"name":null,"center":[26.857449,45.16749],"radiusM":367.3,"source":"osm","ref":"way/86976976"},
+      {"name":null,"center":[26.829716,45.166748],"radiusM":112.9,"source":"osm","ref":"way/86976869"},
+      {"name":null,"center":[26.804524,45.132164],"radiusM":313.4,"source":"osm","ref":"way/86975479"},
+      {"name":"Parcul Tineretului","center":[26.829362,45.161269],"radiusM":44.7,"source":"osm","ref":"way/204868580"},
+      {"name":"Parcul Marghiloman","center":[26.844731,45.146333],"radiusM":88.5,"source":"osm","ref":"way/364179404"},
+      {"name":"Parcul Crâng","center":[26.803491,45.147333],"radiusM":29,"source":"osm","ref":"way/866363006"},
+      {"name":null,"center":[26.821076,45.169969],"radiusM":38.1,"source":"osm","ref":"way/393422366"}
+    ],
+    "gn-683365": [
+      {"name":null,"center":[26.674008,46.714721],"radiusM":356.3,"source":"osm","ref":"way/87147559"},
+      {"name":null,"center":[26.682225,46.704379],"radiusM":306.6,"source":"osm","ref":"way/87144237"},
+      {"name":null,"center":[26.69824,46.704019],"radiusM":99.1,"source":"osm","ref":"way/87143660"},
+      {"name":null,"center":[26.673175,46.738066],"radiusM":121,"source":"osm","ref":"way/87155069"},
+      {"name":null,"center":[26.706182,46.7382],"radiusM":106.7,"source":"osm","ref":"way/87161728"}
+    ],
+    "gn-683394": [
+      {"name":"Domeniul Știrbey","center":[25.937125,44.565446],"radiusM":83.9,"source":"osm","ref":"way/88337886"},
+      {"name":"Parcul dintre Flori","center":[25.950227,44.552044],"radiusM":49.8,"source":"osm","ref":"way/407167229"},
+      {"name":"Parcul Buftea","center":[25.972951,44.549909],"radiusM":44,"source":"osm","ref":"way/1569996228"},
+      {"name":null,"center":[25.956105,44.541385],"radiusM":51,"source":"osm","ref":"way/1367621396"},
+      {"name":"Parcul Raja","center":[25.937585,44.575869],"radiusM":30.4,"source":"osm","ref":"way/628769871"}
+    ],
+    "gn-683506": [
+      {"name":null,"center":[26.048838,44.520176],"radiusM":465.5,"source":"osm","ref":"way/297015457"},
+      {"name":null,"center":[26.000184,44.465717],"radiusM":392.5,"source":"osm","ref":"way/1184831592"},
+      {"name":null,"center":[26.029786,44.401151],"radiusM":406.8,"source":"osm","ref":"way/86887057"},
+      {"name":"Parcul Tineretului","center":[26.115415,44.402509],"radiusM":82.6,"source":"osm","ref":"way/14360895"},
+      {"name":null,"center":[25.985745,44.394169],"radiusM":148.3,"source":"osm","ref":"way/235709065"},
+      {"name":null,"center":[26.128893,44.481008],"radiusM":239,"source":"osm","ref":"way/117140693"}
+    ],
+    "gn-683760": [
+      {"name":null,"center":[25.642742,45.171346],"radiusM":328.4,"source":"osm","ref":"way/86970158"},
+      {"name":null,"center":[25.688013,45.199491],"radiusM":155.2,"source":"osm","ref":"way/86972329"},
+      {"name":null,"center":[25.637593,45.19012],"radiusM":215.6,"source":"osm","ref":"way/86971115"},
+      {"name":"Parcul Brâncoveanu","center":[25.667574,45.180273],"radiusM":69.1,"source":"osm","ref":"way/168912210"}
+    ],
+    "gn-683844": [
+      {"name":"Aria Protejată Muntele Tâmpa","center":[25.59074,45.631283],"radiusM":50.4,"source":"osm","ref":"relation/2196513"},
+      {"name":null,"center":[25.650929,45.63885],"radiusM":428.7,"source":"osm","ref":"way/960825251"},
+      {"name":null,"center":[25.567078,45.634811],"radiusM":166.6,"source":"osm","ref":"way/88338157"},
+      {"name":null,"center":[25.59576,45.683492],"radiusM":142.6,"source":"osm","ref":"way/222234075"},
+      {"name":null,"center":[25.642431,45.63358],"radiusM":153.7,"source":"osm","ref":"way/468673686"},
+      {"name":"Stadion Municipal Brașov","center":[25.572804,45.659483],"radiusM":72.4,"source":"osm","ref":"way/715818143"},
+      {"name":"Parcul Sportiv","center":[25.615117,45.663212],"radiusM":79.9,"source":"osm","ref":"way/26451418"},
+      {"name":null,"center":[25.576258,45.661668],"radiusM":68.6,"source":"osm","ref":"way/715818151"},
+      {"name":"Parcul Nicolae Titulescu","center":[25.591586,45.645981],"radiusM":43.4,"source":"osm","ref":"way/555937769"},
+      {"name":null,"center":[25.58366,45.67223],"radiusM":71.8,"source":"osm","ref":"way/1202748459"}
+    ],
+    "gn-683902": [
+      {"name":"Parc Monument","center":[27.941912,45.254532],"radiusM":165,"source":"osm","ref":"way/23838507"},
+      {"name":null,"center":[27.981563,45.291915],"radiusM":127.8,"source":"osm","ref":"way/1085833139"},
+      {"name":"Jakobsonstal","center":[27.98134,45.29556],"radiusM":103.5,"source":"osm","ref":"way/225287702"},
+      {"name":"Faleza Dunării","center":[27.971276,45.263425],"radiusM":43.9,"source":"osm","ref":"way/469698600"},
+      {"name":null,"center":[27.990095,45.28736],"radiusM":62.2,"source":"osm","ref":"way/1127436043"},
+      {"name":"Grădina Mare (Publică)","center":[27.978423,45.275075],"radiusM":101.2,"source":"osm","ref":"way/91728171"},
+      {"name":null,"center":[27.986681,45.290189],"radiusM":54.3,"source":"osm","ref":"way/1085833137"},
+      {"name":"Parcul Esplanadei","center":[27.969438,45.261641],"radiusM":39.7,"source":"osm","ref":"way/469691464"},
+      {"name":null,"center":[27.992612,45.294912],"radiusM":41.5,"source":"osm","ref":"way/1127440251"},
+      {"name":"Parcul Triunghi","center":[27.937331,45.259703],"radiusM":54,"source":"osm","ref":"way/584768682"}
+    ],
+    "gn-683974": [
+      {"name":null,"center":[22.800487,46.119374],"radiusM":249.5,"source":"osm","ref":"way/86992610"},
+      {"name":null,"center":[22.802272,46.130052],"radiusM":142.1,"source":"osm","ref":"way/86993339"},
+      {"name":null,"center":[22.805549,46.143627],"radiusM":92.9,"source":"osm","ref":"way/86996008"},
+      {"name":null,"center":[22.753079,46.131004],"radiusM":105.5,"source":"osm","ref":"way/86992379"},
+      {"name":null,"center":[22.755383,46.122419],"radiusM":83.7,"source":"osm","ref":"way/87601546"},
+      {"name":null,"center":[22.789532,46.136367],"radiusM":66.8,"source":"osm","ref":"way/330575693"},
+      {"name":"Parcul Tineretului","center":[22.794805,46.127635],"radiusM":28.3,"source":"osm","ref":"way/320169736"}
+    ],
+    "gn-684039": [
+      {"name":null,"center":[26.649667,47.731717],"radiusM":128.6,"source":"osm","ref":"way/87346793"},
+      {"name":null,"center":[26.673994,47.765725],"radiusM":136.1,"source":"osm","ref":"way/87347579"},
+      {"name":"Parcul Cornișa","center":[26.638072,47.737694],"radiusM":95,"source":"osm","ref":"way/277120274"},
+      {"name":"Teren de antrenament Jandarmerie","center":[26.687798,47.730572],"radiusM":171.2,"source":"osm","ref":"way/308354753"},
+      {"name":null,"center":[26.698874,47.75376],"radiusM":62,"source":"osm","ref":"relation/4113323"},
+      {"name":null,"center":[26.684395,47.769844],"radiusM":138.8,"source":"osm","ref":"way/87348585"},
+      {"name":"Parcul Mihai Eminescu","center":[26.652753,47.742618],"radiusM":77.9,"source":"osm","ref":"way/34923920"},
+      {"name":null,"center":[26.692634,47.756525],"radiusM":77.2,"source":"osm","ref":"way/307860835"},
+      {"name":"Pajiștea Trei coline","center":[26.675772,47.728488],"radiusM":52.1,"source":"osm","ref":"way/87346460"},
+      {"name":null,"center":[26.66295,47.72856],"radiusM":112,"source":"osm","ref":"way/87346456"}
+    ],
+    "gn-684156": [
+      {"name":null,"center":[24.686623,47.654013],"radiusM":198.3,"source":"osm","ref":"way/87245784"},
+      {"name":null,"center":[24.670602,47.674402],"radiusM":125.1,"source":"osm","ref":"way/87248626"},
+      {"name":null,"center":[24.631236,47.640337],"radiusM":95.7,"source":"osm","ref":"way/87243596"}
+    ],
+    "gn-684490": [
+      {"name":null,"center":[21.698424,45.383235],"radiusM":273.5,"source":"osm","ref":"way/86944073"},
+      {"name":null,"center":[21.712247,45.35854],"radiusM":311.7,"source":"osm","ref":"way/86941281"},
+      {"name":null,"center":[21.72533,45.369021],"radiusM":222.9,"source":"osm","ref":"way/86941906"}
+    ],
+    "gn-684612": [
+      {"name":null,"center":[23.899475,46.192593],"radiusM":513.2,"source":"osm","ref":"way/87045370"},
+      {"name":null,"center":[23.896904,46.166055],"radiusM":114.1,"source":"osm","ref":"way/87035436"},
+      {"name":null,"center":[23.910832,46.153626],"radiusM":108.5,"source":"osm","ref":"way/87033651"},
+      {"name":"Câmpia Libertății","center":[23.927558,46.174766],"radiusM":71.9,"source":"osm","ref":"way/200196758"},
+      {"name":null,"center":[23.905257,46.16545],"radiusM":64.7,"source":"osm","ref":"way/682518048"},
+      {"name":null,"center":[23.922221,46.196978],"radiusM":64.6,"source":"osm","ref":"way/87048097"},
+      {"name":"Parcul \"Avram Iancu\"","center":[23.919796,46.175557],"radiusM":49.8,"source":"osm","ref":"way/226552093"},
+      {"name":"Parcul Veza","center":[23.924442,46.169275],"radiusM":53,"source":"osm","ref":"way/1465359003"},
+      {"name":"Piața 1848","center":[23.922406,46.174064],"radiusM":34.1,"source":"osm","ref":"way/200183923"}
+    ],
+    "gn-684657": [
+      {"name":null,"center":[24.470998,47.143433],"radiusM":163.3,"source":"osm","ref":"way/87171963"},
+      {"name":null,"center":[24.524585,47.117831],"radiusM":85.5,"source":"osm","ref":"way/87170344"},
+      {"name":"Parcul Regele Mihai I","center":[24.501714,47.131583],"radiusM":40.3,"source":"osm","ref":"way/29462444"},
+      {"name":null,"center":[24.519148,47.1447],"radiusM":83.8,"source":"osm","ref":"way/42305547"},
+      {"name":null,"center":[24.495911,47.132197],"radiusM":30.7,"source":"osm","ref":"way/1020281040"}
+    ],
+    "gn-684802": [
+      {"name":null,"center":[27.691606,46.246876],"radiusM":288.4,"source":"osm","ref":"way/87104864"},
+      {"name":null,"center":[27.653584,46.250851],"radiusM":378.6,"source":"osm","ref":"way/87105261"},
+      {"name":null,"center":[27.683578,46.216647],"radiusM":152.4,"source":"osm","ref":"way/228689072"},
+      {"name":"Grădina Publică","center":[27.673613,46.242188],"radiusM":147.3,"source":"osm","ref":"way/208636037"},
+      {"name":null,"center":[27.685588,46.210653],"radiusM":144.8,"source":"osm","ref":"way/87103554"},
+      {"name":null,"center":[27.665854,46.210328],"radiusM":82.7,"source":"osm","ref":"way/88135813"},
+      {"name":"Parcul \"Victor Ion Popa\"","center":[27.670496,46.230231],"radiusM":41.5,"source":"osm","ref":"way/208580342"},
+      {"name":null,"center":[27.65473,46.216092],"radiusM":33.4,"source":"osm","ref":"way/229904077"}
+    ],
+    "gn-685586": [
+      {"name":"Rezervația Naturală Valea Oltețului","center":[24.117577,44.330527],"radiusM":60.1,"source":"osm","ref":"way/1212828602"},
+      {"name":null,"center":[24.071228,44.35952],"radiusM":148.5,"source":"osm","ref":"way/86850696"},
+      {"name":null,"center":[24.082636,44.369406],"radiusM":100.3,"source":"osm","ref":"way/86852116"},
+      {"name":"Parcul Orășenesc Balș","center":[24.100027,44.349356],"radiusM":73.2,"source":"osm","ref":"way/607319782"},
+      {"name":"Parc Balta Gării","center":[24.114887,44.34036],"radiusM":35.2,"source":"osm","ref":"way/607282750"}
+    ],
+    "gn-685785": [
+      {"name":null,"center":[23.377674,44.032289],"radiusM":63.3,"source":"osm","ref":"way/86830372"},
+      {"name":"Parcul Bălăsan (way/448661104)","center":[23.343743,44.024718],"radiusM":47.2,"source":"osm","ref":"way/448661104"},
+      {"name":null,"center":[23.363531,44.030049],"radiusM":107.3,"source":"osm","ref":"way/884213400"},
+      {"name":"Parcul Tineretului","center":[23.342512,44.020052],"radiusM":61.5,"source":"osm","ref":"way/422506997"},
+      {"name":"Ștrand Turedu","center":[23.344548,44.024062],"radiusM":30.9,"source":"osm","ref":"way/448661108"}
+    ],
+    "gn-685811": [
+      {"name":"Parcul Central Băicoi","center":[25.843595,45.036939],"radiusM":56.5,"source":"osm","ref":"way/559730397"},
+      {"name":"Parcul Copiilor","center":[25.850613,45.034605],"radiusM":48.5,"source":"osm","ref":"way/894855845"},
+      {"name":"Parcul Tineretului","center":[25.835084,45.03163],"radiusM":42.8,"source":"osm","ref":"way/896561953"}
+    ],
+    "gn-685823": [
+      {"name":null,"center":[23.662183,47.642963],"radiusM":249.5,"source":"osm","ref":"way/87236281"},
+      {"name":null,"center":[23.72295,47.654475],"radiusM":194.7,"source":"osm","ref":"way/87237103"},
+      {"name":null,"center":[23.688101,47.671923],"radiusM":62.6,"source":"osm","ref":"way/593676085"},
+      {"name":"Grădina Danila","center":[23.690042,47.674572],"radiusM":73.7,"source":"osm","ref":"way/593658818"},
+      {"name":null,"center":[23.689682,47.66044],"radiusM":32.8,"source":"osm","ref":"way/186330025"}
+    ],
+    "gn-685826": [
+      {"name":null,"center":[23.559817,47.637943],"radiusM":219.7,"source":"osm","ref":"way/87235291"},
+      {"name":"Parcul Municipal Regina Maria","center":[23.572,47.667831],"radiusM":62.4,"source":"osm","ref":"way/298267728"},
+      {"name":"Parcul Tineretului","center":[23.57646,47.665754],"radiusM":65.4,"source":"osm","ref":"way/298268665"},
+      {"name":"Muzeul Satului","center":[23.579641,47.66829],"radiusM":56.7,"source":"osm","ref":"way/443628303"},
+      {"name":null,"center":[23.577675,47.676309],"radiusM":45.4,"source":"osm","ref":"way/858504605"},
+      {"name":"Parcul Arhiepiscop Iustinian","center":[23.574623,47.647566],"radiusM":69,"source":"osm","ref":"way/443628310"},
+      {"name":"Parcul Mara","center":[23.570134,47.652578],"radiusM":69.4,"source":"osm","ref":"way/29218896"},
+      {"name":"Parcul Scriitorilor","center":[23.571743,47.658009],"radiusM":34.4,"source":"osm","ref":"way/443628287"},
+      {"name":"Vechiul Ștrand Municipal","center":[23.58265,47.665233],"radiusM":35.1,"source":"osm","ref":"way/660276791"},
+      {"name":null,"center":[23.577589,47.680674],"radiusM":36.3,"source":"osm","ref":"way/630952744"}
+    ],
+    "gn-685948": [
+      {"name":null,"center":[26.91781,46.586928],"radiusM":181.6,"source":"osm","ref":"way/88372717"},
+      {"name":null,"center":[26.882623,46.552884],"radiusM":212.5,"source":"osm","ref":"way/87130415"},
+      {"name":null,"center":[26.936273,46.558788],"radiusM":248.1,"source":"osm","ref":"way/87132748"},
+      {"name":null,"center":[26.931037,46.557148],"radiusM":120.8,"source":"osm","ref":"way/87131572"},
+      {"name":null,"center":[26.937256,46.547764],"radiusM":100.8,"source":"osm","ref":"way/87130786"},
+      {"name":"Parcul Cancicov","center":[26.90568,46.557643],"radiusM":157.3,"source":"osm","ref":"way/88337200"},
+      {"name":"Athletic Park Bacău","center":[26.89484,46.561772],"radiusM":53.5,"source":"osm","ref":"way/1481968920"},
+      {"name":"Parcul Catedralei","center":[26.911951,46.57018],"radiusM":54.2,"source":"osm","ref":"way/230291929"},
+      {"name":null,"center":[26.899323,46.57694],"radiusM":36.8,"source":"osm","ref":"way/119323552"},
+      {"name":"Gepex Park","center":[26.917973,46.576985],"radiusM":44.9,"source":"osm","ref":"way/172674901"}
+    ],
+    "gn-686254": [
+      {"name":null,"center":[21.34773,46.166033],"radiusM":228.7,"source":"osm","ref":"way/86980452"},
+      {"name":null,"center":[21.33891,46.173825],"radiusM":169.4,"source":"osm","ref":"way/86980395"},
+      {"name":null,"center":[21.353054,46.160355],"radiusM":179.9,"source":"osm","ref":"way/1419963085"},
+      {"name":"Fosta fabrică de cărămidă","center":[21.284586,46.162099],"radiusM":129.7,"source":"osm","ref":"way/88366992"},
+      {"name":null,"center":[21.331357,46.155797],"radiusM":225.9,"source":"osm","ref":"way/86980227"},
+      {"name":null,"center":[21.296447,46.161356],"radiusM":89.5,"source":"osm","ref":"way/895164582"},
+      {"name":null,"center":[21.277336,46.175344],"radiusM":160.2,"source":"osm","ref":"way/88041985"},
+      {"name":"Parcul Europa","center":[21.326693,46.178784],"radiusM":59.4,"source":"osm","ref":"way/16076528"},
+      {"name":null,"center":[21.34158,46.168414],"radiusM":76.8,"source":"osm","ref":"way/1395730217"},
+      {"name":null,"center":[21.280513,46.187798],"radiusM":48.1,"source":"osm","ref":"way/1044487084"}
+    ],
+    "gn-686502": [
+      {"name":null,"center":[25.317674,43.988716],"radiusM":156.9,"source":"osm","ref":"way/86836303"},
+      {"name":null,"center":[25.335375,43.986582],"radiusM":193.9,"source":"osm","ref":"way/86836210"},
+      {"name":"Parcul „Pădurea Vedea”","center":[25.335599,43.9778],"radiusM":45.8,"source":"osm","ref":"way/1312413689"},
+      {"name":null,"center":[25.325516,43.985048],"radiusM":134.4,"source":"osm","ref":"way/1474036975"},
+      {"name":null,"center":[25.346496,43.970353],"radiusM":123.6,"source":"osm","ref":"way/1422852937"},
+      {"name":null,"center":[25.35008,43.96351],"radiusM":35.6,"source":"osm","ref":"way/1474036974"},
+      {"name":null,"center":[25.330957,43.984407],"radiusM":59.4,"source":"osm","ref":"way/1474036972"},
+      {"name":null,"center":[25.343682,43.974542],"radiusM":71.2,"source":"osm","ref":"way/1474036971"},
+      {"name":"Parcul Valahia","center":[25.304788,43.972445],"radiusM":39.6,"source":"osm","ref":"way/1421762677"}
+    ],
+    "gn-686578": [
+      {"name":null,"center":[23.601187,46.078736],"radiusM":306.6,"source":"osm","ref":"way/87013430"},
+      {"name":null,"center":[23.595877,46.054893],"radiusM":114.2,"source":"osm","ref":"way/86999734"},
+      {"name":null,"center":[23.554963,46.054389],"radiusM":87.6,"source":"osm","ref":"way/87002665"},
+      {"name":null,"center":[23.572575,46.087846],"radiusM":145.8,"source":"osm","ref":"way/87015906"},
+      {"name":"Parcul Central Alba Iulia","center":[23.565701,46.069046],"radiusM":61.4,"source":"osm","ref":"way/24040789"},
+      {"name":"Piața Iuliu Maniu","center":[23.581026,46.069752],"radiusM":34.8,"source":"osm","ref":"way/218099082"}
+    ],
+    "gn-686590": [
+      {"name":null,"center":[23.716275,46.297474],"radiusM":189.2,"source":"osm","ref":"way/87418955"},
+      {"name":null,"center":[23.695212,46.305556],"radiusM":137.5,"source":"osm","ref":"way/87058302"},
+      {"name":null,"center":[23.723716,46.331422],"radiusM":126.5,"source":"osm","ref":"way/87066234"}
+    ],
+    "gn-686669": [
+      {"name":null,"center":[27.166635,46.091305],"radiusM":498.3,"source":"osm","ref":"way/87095087"},
+      {"name":null,"center":[27.177063,46.082698],"radiusM":257.7,"source":"osm","ref":"way/493280589"},
+      {"name":null,"center":[27.155408,46.085312],"radiusM":83.9,"source":"osm","ref":"way/87093627"},
+      {"name":null,"center":[27.150546,46.092607],"radiusM":118.3,"source":"osm","ref":"way/1292342384"},
+      {"name":null,"center":[27.185312,46.095245],"radiusM":61,"source":"osm","ref":"way/219491284"}
+    ],
+    "gn-6945426": [
+      {"name":null,"center":[26.742598,47.227981],"radiusM":172.3,"source":"osm","ref":"way/88139975"},
+      {"name":null,"center":[26.715414,47.256306],"radiusM":127.5,"source":"osm","ref":"way/87238511"},
+      {"name":null,"center":[26.71684,47.260163],"radiusM":142,"source":"osm","ref":"way/691253231"},
+      {"name":null,"center":[26.705431,47.237574],"radiusM":127.3,"source":"osm","ref":"way/919123334"},
+      {"name":null,"center":[26.734023,47.255614],"radiusM":133.2,"source":"osm","ref":"way/692253432"},
+      {"name":"Parcul Peștișorul","center":[26.728127,47.245346],"radiusM":65,"source":"osm","ref":"way/953643770"},
+      {"name":null,"center":[26.722031,47.26824],"radiusM":124.5,"source":"osm","ref":"way/87240829"},
+      {"name":null,"center":[26.738168,47.252059],"radiusM":84.4,"source":"osm","ref":"way/693555402"},
+      {"name":null,"center":[26.707847,47.230249],"radiusM":108.4,"source":"osm","ref":"way/1065279857"},
+      {"name":null,"center":[26.740124,47.251281],"radiusM":34.8,"source":"osm","ref":"way/693555401"}
+    ],
+    "gn-7733099": [
+      {"name":null,"center":[24.916352,44.965894],"radiusM":169.2,"source":"osm","ref":"way/86943198"},
+      {"name":null,"center":[24.970338,44.964561],"radiusM":266.6,"source":"osm","ref":"way/86943292"},
+      {"name":null,"center":[24.921699,44.945505],"radiusM":99,"source":"osm","ref":"way/1225142516"},
+      {"name":null,"center":[24.922286,44.94753],"radiusM":85.6,"source":"osm","ref":"way/86940517"},
+      {"name":null,"center":[24.943904,44.94772],"radiusM":62.8,"source":"osm","ref":"way/838338654"},
+      {"name":null,"center":[24.915767,44.94681],"radiusM":88.3,"source":"osm","ref":"way/1225142515"}
+    ],
+    "gn-8436351": [
+      {"name":"Reservația Stejarii Multiseculari de la Breite","center":[24.76757,46.211595],"radiusM":198,"source":"osm","ref":"way/86408756"},
+      {"name":null,"center":[24.781423,46.201184],"radiusM":248.5,"source":"osm","ref":"way/87067785"},
+      {"name":null,"center":[24.804315,46.243305],"radiusM":61.4,"source":"osm","ref":"relation/1295881"},
+      {"name":null,"center":[24.767897,46.230199],"radiusM":41.3,"source":"osm","ref":"way/966477073"},
+      {"name":null,"center":[24.785163,46.232556],"radiusM":58.1,"source":"osm","ref":"way/1052674244"},
+      {"name":null,"center":[24.773523,46.223858],"radiusM":58.9,"source":"osm","ref":"way/966477062"},
+      {"name":null,"center":[24.782571,46.230915],"radiusM":34,"source":"osm","ref":"way/1052674243"},
+      {"name":null,"center":[24.778951,46.229137],"radiusM":37.4,"source":"osm","ref":"way/966477059"}
+    ],
+    "gn-8581467": [
+      {"name":null,"center":[27.391883,44.584329],"radiusM":233.1,"source":"osm","ref":"way/86943193"},
+      {"name":null,"center":[27.357477,44.546232],"radiusM":154.2,"source":"osm","ref":"way/86938881"},
+      {"name":null,"center":[27.389942,44.570493],"radiusM":111.4,"source":"osm","ref":"way/1130863028"},
+      {"name":null,"center":[27.37129,44.576302],"radiusM":126.7,"source":"osm","ref":"way/86941756"},
+      {"name":"Parcul Tineretului","center":[27.360626,44.556421],"radiusM":173,"source":"osm","ref":"way/253305936"},
+      {"name":null,"center":[27.357569,44.554757],"radiusM":69.4,"source":"osm","ref":"way/1130864331"},
+      {"name":"Parc Ialomița","center":[27.370656,44.55975],"radiusM":92.6,"source":"osm","ref":"way/253305937"},
+      {"name":null,"center":[27.383505,44.565368],"radiusM":64.1,"source":"osm","ref":"way/254128800"},
+      {"name":null,"center":[27.35718,44.55747],"radiusM":57.3,"source":"osm","ref":"way/1130864332"},
+      {"name":"Parc MB-uri","center":[27.38062,44.563699],"radiusM":30.9,"source":"osm","ref":"way/254128801"}
+    ]
+  }
+}

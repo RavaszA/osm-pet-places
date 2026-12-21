@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "country": "LU",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2960316": [
+      {"name":"Parc municipal Edouard André","center":[6.125726,49.615077],"radiusM":79.1,"source":"osm","ref":"way/122763202"},
+      {"name":"Arboretum Kirchberg Parc Central","center":[6.155234,49.624928],"radiusM":46.5,"source":"osm","ref":"way/33767711"},
+      {"name":null,"center":[6.152348,49.623091],"radiusM":69.1,"source":"osm","ref":"way/1061777685"},
+      {"name":"Parc de Merl","center":[6.113153,49.606474],"radiusM":48.2,"source":"osm","ref":"way/9653953"},
+      {"name":"Park Dräi Eechelen","center":[6.140869,49.617044],"radiusM":45.8,"source":"osm","ref":"way/547913324"},
+      {"name":null,"center":[6.147241,49.611651],"radiusM":45.7,"source":"osm","ref":"way/777685565"},
+      {"name":"Parc Tony Neuman","center":[6.110647,49.621275],"radiusM":60.1,"source":"osm","ref":"way/40525702"},
+      {"name":null,"center":[6.147559,49.590279],"radiusM":70,"source":"osm","ref":"way/1064561920"},
+      {"name":"Parc Edmond J. Klein","center":[6.122689,49.609519],"radiusM":42.4,"source":"osm","ref":"way/371189372"},
+      {"name":"Parc Kaltreis","center":[6.150949,49.592747],"radiusM":31.1,"source":"osm","ref":"way/9356196"}
+    ],
+    "gn-2960596": [
+      {"name":"Réserve naturelle Lalléngerbierg - Brucherbierg","center":[6.001311,49.495827],"radiusM":128.6,"source":"osm","ref":"way/524586635"},
+      {"name":"Réserve Naturelle Leiffrächen","center":[6.01265,49.473824],"radiusM":53.2,"source":"osm","ref":"way/846197390"},
+      {"name":null,"center":[6.001306,49.495823],"radiusM":128.8,"source":"osm","ref":"relation/2289365"},
+      {"name":null,"center":[5.951206,49.490125],"radiusM":175.8,"source":"osm","ref":"way/638703142"},
+      {"name":"Réserve naturelle Brill","center":[6.007181,49.508358],"radiusM":42.3,"source":"osm","ref":"way/370550894"},
+      {"name":null,"center":[5.998989,49.481989],"radiusM":78.7,"source":"osm","ref":"way/352562330"},
+      {"name":null,"center":[5.978958,49.511586],"radiusM":74.2,"source":"osm","ref":"way/382224382"},
+      {"name":null,"center":[5.953321,49.493373],"radiusM":76.9,"source":"osm","ref":"way/495861171"},
+      {"name":null,"center":[6.002714,49.489082],"radiusM":74.8,"source":"osm","ref":"relation/6830173"},
+      {"name":null,"center":[6.004335,49.491055],"radiusM":34.3,"source":"osm","ref":"relation/2738114"}
+    ],
+    "gn-2960634": [
+      {"name":"Réserve naturelle Haard","center":[6.067349,49.476752],"radiusM":116.5,"source":"osm","ref":"way/431826128"},
+      {"name":null,"center":[6.11289,49.479023],"radiusM":146.9,"source":"osm","ref":"way/420213450"},
+      {"name":null,"center":[6.067904,49.497579],"radiusM":188.5,"source":"osm","ref":"way/1453387181"},
+      {"name":null,"center":[6.054608,49.492311],"radiusM":121,"source":"osm","ref":"relation/14516564"},
+      {"name":null,"center":[6.107029,49.465973],"radiusM":159.1,"source":"osm","ref":"way/420528867"},
+      {"name":null,"center":[6.06271,49.477052],"radiusM":56.9,"source":"osm","ref":"relation/9444753"},
+      {"name":null,"center":[6.113649,49.467941],"radiusM":77.1,"source":"osm","ref":"relation/6849096"},
+      {"name":null,"center":[6.073954,49.490475],"radiusM":63.8,"source":"osm","ref":"relation/8030476"},
+      {"name":null,"center":[6.110384,49.4712],"radiusM":102.3,"source":"osm","ref":"way/1096777094"},
+      {"name":null,"center":[6.120926,49.481489],"radiusM":82.1,"source":"osm","ref":"way/420479472"}
+    ]
+  }
+}

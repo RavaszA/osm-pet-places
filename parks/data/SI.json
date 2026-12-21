@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "country": "SI",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3188915": [
+      {"name":null,"center":[15.067403,46.174003],"radiusM":53,"source":"osm","ref":"relation/6751941"},
+      {"name":null,"center":[15.028328,46.166579],"radiusM":85.1,"source":"osm","ref":"relation/8791681"},
+      {"name":null,"center":[15.051699,46.172761],"radiusM":41.8,"source":"osm","ref":"relation/6738411"},
+      {"name":null,"center":[15.070533,46.145946],"radiusM":39.1,"source":"osm","ref":"relation/6741945"},
+      {"name":null,"center":[15.071999,46.140577],"radiusM":72.9,"source":"osm","ref":"relation/6741949"},
+      {"name":null,"center":[15.066324,46.165638],"radiusM":45.9,"source":"osm","ref":"relation/6751760"},
+      {"name":null,"center":[15.038266,46.172288],"radiusM":73.1,"source":"osm","ref":"relation/6738386"},
+      {"name":null,"center":[15.042227,46.137594],"radiusM":80.7,"source":"osm","ref":"way/632247316"},
+      {"name":null,"center":[15.051268,46.169421],"radiusM":40.9,"source":"osm","ref":"relation/6738404"},
+      {"name":null,"center":[15.040089,46.174157],"radiusM":58.5,"source":"osm","ref":"relation/6738409"}
+    ],
+    "gn-3189075": [
+      {"name":null,"center":[15.09367,46.352601],"radiusM":51.2,"source":"osm","ref":"relation/7582832"},
+      {"name":null,"center":[15.142837,46.354013],"radiusM":89.5,"source":"osm","ref":"relation/7349301"},
+      {"name":null,"center":[15.128453,46.335617],"radiusM":96.5,"source":"osm","ref":"relation/7271797"},
+      {"name":null,"center":[15.132963,46.339849],"radiusM":48.8,"source":"osm","ref":"relation/7271830"},
+      {"name":"Vista park","center":[15.090926,46.369744],"radiusM":79.9,"source":"osm","ref":"way/1029265283"},
+      {"name":null,"center":[15.105515,46.368405],"radiusM":69.2,"source":"osm","ref":"way/140854725"},
+      {"name":null,"center":[15.082421,46.352508],"radiusM":34.5,"source":"osm","ref":"relation/7582842"},
+      {"name":null,"center":[15.121396,46.337098],"radiusM":60.1,"source":"osm","ref":"relation/7271823"},
+      {"name":null,"center":[15.129997,46.361333],"radiusM":47.4,"source":"osm","ref":"relation/7349316"},
+      {"name":null,"center":[15.112635,46.336527],"radiusM":67.3,"source":"osm","ref":"relation/7271644"}
+    ],
+    "gn-3192241": [
+      {"name":"Panorama","center":[15.865577,46.424636],"radiusM":140.8,"source":"osm","ref":"way/177841800"},
+      {"name":null,"center":[15.872159,46.39915],"radiusM":82.8,"source":"osm","ref":"way/274254870"},
+      {"name":null,"center":[15.858223,46.400624],"radiusM":32.8,"source":"osm","ref":"way/1242299118"},
+      {"name":null,"center":[15.896467,46.414979],"radiusM":34.1,"source":"osm","ref":"way/1250509904"},
+      {"name":null,"center":[15.863291,46.398973],"radiusM":51.4,"source":"osm","ref":"way/1307036967"},
+      {"name":"Ljudski vrt","center":[15.876256,46.428521],"radiusM":30.4,"source":"osm","ref":"way/778540378"},
+      {"name":null,"center":[15.854784,46.398321],"radiusM":28.8,"source":"osm","ref":"way/1243663021"},
+      {"name":null,"center":[15.856076,46.398141],"radiusM":30.2,"source":"osm","ref":"way/1242611454"},
+      {"name":null,"center":[15.886843,46.414543],"radiusM":35.1,"source":"osm","ref":"way/1253652562"},
+      {"name":null,"center":[15.855469,46.413877],"radiusM":40.6,"source":"osm","ref":"way/1242897947"}
+    ],
+    "gn-3194351": [
+      {"name":null,"center":[15.188338,45.814248],"radiusM":67.5,"source":"osm","ref":"relation/8059983"},
+      {"name":null,"center":[15.15322,45.791105],"radiusM":80.3,"source":"osm","ref":"relation/8843132"},
+      {"name":null,"center":[15.198129,45.812492],"radiusM":78.5,"source":"osm","ref":"relation/8059962"},
+      {"name":null,"center":[15.158856,45.814304],"radiusM":54.9,"source":"osm","ref":"relation/8842803"},
+      {"name":null,"center":[15.183481,45.790991],"radiusM":76.2,"source":"osm","ref":"relation/8842998"},
+      {"name":null,"center":[15.141057,45.815712],"radiusM":41.6,"source":"osm","ref":"relation/8837628"},
+      {"name":null,"center":[15.146992,45.820993],"radiusM":89.7,"source":"osm","ref":"relation/19345307"},
+      {"name":null,"center":[15.173226,45.784621],"radiusM":61.9,"source":"osm","ref":"relation/8843142"},
+      {"name":null,"center":[15.151748,45.824636],"radiusM":40.2,"source":"osm","ref":"relation/8813954"},
+      {"name":null,"center":[15.176975,45.822314],"radiusM":55.8,"source":"osm","ref":"relation/8813973"}
+    ],
+    "gn-3195506": [
+      {"name":null,"center":[15.624905,46.567736],"radiusM":136.9,"source":"osm","ref":"way/275763781"},
+      {"name":"Mestni park","center":[15.646415,46.565155],"radiusM":113.1,"source":"osm","ref":"way/10473149"},
+      {"name":null,"center":[15.665815,46.565532],"radiusM":76.4,"source":"osm","ref":"way/106472739"},
+      {"name":null,"center":[15.622344,46.571708],"radiusM":125.2,"source":"osm","ref":"way/275773656"},
+      {"name":null,"center":[15.650393,46.570395],"radiusM":47.2,"source":"osm","ref":"way/275746180"},
+      {"name":null,"center":[15.673738,46.564023],"radiusM":64.3,"source":"osm","ref":"way/101720073"},
+      {"name":null,"center":[15.63432,46.574327],"radiusM":30.9,"source":"osm","ref":"way/275746174"},
+      {"name":null,"center":[15.677396,46.549718],"radiusM":88.9,"source":"osm","ref":"way/542989877"},
+      {"name":null,"center":[15.640733,46.57726],"radiusM":58,"source":"osm","ref":"way/278071320"},
+      {"name":null,"center":[15.67001,46.564805],"radiusM":63.3,"source":"osm","ref":"way/209169795"}
+    ],
+    "gn-3196359": [
+      {"name":"Park Gustava Tönniesa","center":[14.459578,46.059911],"radiusM":44.9,"source":"osm","ref":"way/502729437"},
+      {"name":"Park Angele Piskernik","center":[14.45955,46.063565],"radiusM":89,"source":"osm","ref":"way/692798851"},
+      {"name":"Park Tivoli","center":[14.49537,46.054656],"radiusM":105.2,"source":"osm","ref":"relation/14958542"},
+      {"name":null,"center":[14.506651,46.014808],"radiusM":131.9,"source":"osm","ref":"relation/5981510"},
+      {"name":null,"center":[14.520561,46.023326],"radiusM":103.4,"source":"osm","ref":"relation/5981539"},
+      {"name":null,"center":[14.528447,46.022893],"radiusM":91.5,"source":"osm","ref":"relation/5981537"},
+      {"name":null,"center":[14.518748,46.026458],"radiusM":80.8,"source":"osm","ref":"relation/5981536"},
+      {"name":"Park Muste","center":[14.550236,46.049454],"radiusM":73.1,"source":"osm","ref":"relation/7015081"},
+      {"name":null,"center":[14.505587,46.021407],"radiusM":74.6,"source":"osm","ref":"relation/5981538"},
+      {"name":null,"center":[14.491528,46.016071],"radiusM":63.9,"source":"osm","ref":"relation/6248160"}
+    ],
+    "gn-3197378": [
+      {"name":null,"center":[14.335946,46.235918],"radiusM":44.7,"source":"osm","ref":"relation/6681452"},
+      {"name":null,"center":[14.341863,46.227165],"radiusM":64.7,"source":"osm","ref":"relation/6681513"},
+      {"name":null,"center":[14.36518,46.254845],"radiusM":76.6,"source":"osm","ref":"relation/6681509"},
+      {"name":null,"center":[14.331504,46.226142],"radiusM":59.8,"source":"osm","ref":"relation/6681464"},
+      {"name":null,"center":[14.345433,46.25981],"radiusM":89.7,"source":"osm","ref":"way/450335859"},
+      {"name":null,"center":[14.371766,46.255406],"radiusM":47,"source":"osm","ref":"way/450335225"},
+      {"name":null,"center":[14.381671,46.23053],"radiusM":68.6,"source":"osm","ref":"way/450335103"},
+      {"name":null,"center":[14.342552,46.24622],"radiusM":31.6,"source":"osm","ref":"relation/6681503"},
+      {"name":null,"center":[14.3706,46.253092],"radiusM":38.3,"source":"osm","ref":"way/450335999"},
+      {"name":null,"center":[14.382329,46.249344],"radiusM":44.8,"source":"osm","ref":"relation/6681495"}
+    ],
+    "gn-3197753": [
+      {"name":"Naravni rezervat Škocjanski zatok / Riserva naturale di Val Stagnon","center":[13.758409,45.54879],"radiusM":217.3,"source":"osm","ref":"way/172851630"},
+      {"name":null,"center":[13.750929,45.529218],"radiusM":95.1,"source":"osm","ref":"relation/5280124"},
+      {"name":"Park Bonifika / Parco Bonifica","center":[13.722816,45.544339],"radiusM":44.1,"source":"osm","ref":"way/648080223"},
+      {"name":null,"center":[13.760732,45.548883],"radiusM":69.9,"source":"osm","ref":"way/388765836"},
+      {"name":null,"center":[13.738403,45.545376],"radiusM":60.3,"source":"osm","ref":"way/200132966"},
+      {"name":null,"center":[13.758094,45.547069],"radiusM":43,"source":"osm","ref":"way/388765673"},
+      {"name":null,"center":[13.758763,45.547542],"radiusM":28.2,"source":"osm","ref":"way/388765646"},
+      {"name":null,"center":[13.757774,45.546311],"radiusM":29,"source":"osm","ref":"way/388765611"},
+      {"name":null,"center":[13.724736,45.54092],"radiusM":29.7,"source":"osm","ref":"way/194474088"},
+      {"name":null,"center":[13.710056,45.535525],"radiusM":28.3,"source":"osm","ref":"way/353678185"}
+    ],
+    "gn-3202781": [
+      {"name":null,"center":[15.275958,46.213988],"radiusM":94.7,"source":"osm","ref":"relation/6971227"},
+      {"name":null,"center":[15.285899,46.215915],"radiusM":75.5,"source":"osm","ref":"relation/6971246"},
+      {"name":null,"center":[15.243226,46.244212],"radiusM":97.3,"source":"osm","ref":"relation/6991830"},
+      {"name":null,"center":[15.24417,46.248366],"radiusM":84.3,"source":"osm","ref":"relation/6991812"},
+      {"name":null,"center":[15.235255,46.241738],"radiusM":51,"source":"osm","ref":"relation/6991818"},
+      {"name":null,"center":[15.270779,46.243558],"radiusM":65.1,"source":"osm","ref":"relation/6972667"},
+      {"name":null,"center":[15.255018,46.242007],"radiusM":66.4,"source":"osm","ref":"way/475549604"},
+      {"name":null,"center":[15.237553,46.243079],"radiusM":91.8,"source":"osm","ref":"relation/6991810"},
+      {"name":"Mestni park Celje","center":[15.260602,46.22622],"radiusM":51.6,"source":"osm","ref":"way/47952317"},
+      {"name":null,"center":[15.256211,46.24629],"radiusM":63.3,"source":"osm","ref":"relation/6991815"}
+    ]
+  }
+}

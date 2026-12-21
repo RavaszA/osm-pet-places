@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "GB",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -182,7 +182,7 @@
       {"name":null,"center":[-1.334348,54.511732],"radiusM":123.7,"source":"osm","ref":"relation/13930975"},
       {"name":null,"center":[-1.322939,54.50687],"radiusM":74.1,"source":"osm","ref":"way/100030418"},
       {"name":null,"center":[-1.35012,54.510147],"radiusM":51,"source":"osm","ref":"way/1456948745"},
-      {"name":"Yarm School Playing Field","center":[-1.347059,54.494346],"radiusM":86.5,"source":"osm","ref":"way/130513784"},
+      {"name":"Yarm School Playing Field","center":[-1.347131,54.494372],"radiusM":83.2,"source":"osm","ref":"way/130513784"},
       {"name":"Round Hill Country Park","center":[-1.333793,54.515757],"radiusM":59.1,"source":"osm","ref":"way/1078413487"},
       {"name":null,"center":[-1.325324,54.502556],"radiusM":52.2,"source":"osm","ref":"way/177637300"},
       {"name":null,"center":[-1.342978,54.499588],"radiusM":58,"source":"osm","ref":"way/152283596"},
@@ -715,7 +715,7 @@
     ],
     "gn-2634677": [
       {"name":"Cassiobury Park","center":[-0.419774,51.659511],"radiusM":111.2,"source":"osm","ref":"way/7936710"},
-      {"name":"South Oxhey Playing Fields","center":[-0.394668,51.631671],"radiusM":128,"source":"osm","ref":"way/7989099"},
+      {"name":"South Oxhey Playing Fields","center":[-0.394597,51.631593],"radiusM":118.8,"source":"osm","ref":"way/7989099"},
       {"name":"Former Bushey Hall Golf Course","center":[-0.373112,51.661952],"radiusM":110.2,"source":"osm","ref":"way/47032484"},
       {"name":null,"center":[-0.415878,51.639132],"radiusM":161,"source":"osm","ref":"way/765657846"},
       {"name":null,"center":[-0.407223,51.636074],"radiusM":95.2,"source":"osm","ref":"way/765657841"},
@@ -3925,7 +3925,7 @@
       {"name":null,"center":[-2.818876,54.054603],"radiusM":72.6,"source":"osm","ref":"way/125566863"},
       {"name":null,"center":[-2.826996,54.040507],"radiusM":60.5,"source":"osm","ref":"relation/20132845"},
       {"name":null,"center":[-2.81055,54.068079],"radiusM":98.1,"source":"osm","ref":"way/688710312"},
-      {"name":"Quay Meadow","center":[-2.80613,54.051551],"radiusM":44.2,"source":"osm","ref":"way/125697050"},
+      {"name":"Quay Meadow","center":[-2.806075,54.051541],"radiusM":45.5,"source":"osm","ref":"way/125697050"},
       {"name":"Memorial Playing Fields","center":[-2.781712,54.05221],"radiusM":76.5,"source":"osm","ref":"way/202589180"},
       {"name":null,"center":[-2.811911,54.034503],"radiusM":97.7,"source":"osm","ref":"way/181601772"}
     ],
@@ -5691,8 +5691,7 @@
       {"name":null,"center":[-1.345149,50.948971],"radiusM":105.1,"source":"osm","ref":"way/1072235317"},
       {"name":null,"center":[-1.35566,50.948721],"radiusM":113.9,"source":"osm","ref":"way/262382115"},
       {"name":"Fleming Park","center":[-1.370616,50.967173],"radiusM":63.5,"source":"osm","ref":"relation/19128016"},
-      {"name":"Bishopstoke Recreation Ground","center":[-1.342805,50.973372],"radiusM":110,"source":"osm","ref":"way/159140643"},
-      {"name":null,"center":[-1.356081,50.953971],"radiusM":70.5,"source":"osm","ref":"way/262382122"}
+      {"name":"Bishopstoke Recreation Ground","center":[-1.342805,50.973372],"radiusM":110,"source":"osm","ref":"way/159140643"}
     ],
     "gn-2650405": [
       {"name":"Calderglen Country Park","center":[-4.150221,55.752148],"radiusM":92.1,"source":"osm","ref":"relation/7804915"},
@@ -5739,7 +5738,7 @@
       {"name":"Saffrons Sports Club","center":[0.275646,50.766231],"radiusM":77.8,"source":"osm","ref":"way/851779164"},
       {"name":"Five Acre Field","center":[0.310337,50.785462],"radiusM":83,"source":"osm","ref":"way/181679304"},
       {"name":"Old Town Recreation Ground","center":[0.252375,50.772916],"radiusM":80.9,"source":"osm","ref":"way/34211922"},
-      {"name":null,"center":[0.283219,50.783211],"radiusM":87,"source":"osm","ref":"way/1502910821"},
+      {"name":null,"center":[0.283219,50.783211],"radiusM":87,"source":"osm","ref":"way/1595935441"},
       {"name":null,"center":[0.2801,50.784255],"radiusM":47.3,"source":"osm","ref":"way/1502935876"}
     ],
     "gn-2650628": [
@@ -5771,7 +5770,7 @@
       {"name":"Pittencrieff Park","center":[-3.466611,56.067617],"radiusM":128.1,"source":"osm","ref":"way/96444708"},
       {"name":"Pitreavie Playing Fields","center":[-3.430936,56.052225],"radiusM":120.4,"source":"osm","ref":"way/115985845"},
       {"name":"Rex Park","center":[-3.443464,56.065797],"radiusM":39.5,"source":"osm","ref":"way/167450215"},
-      {"name":"Dunfermline Public Park","center":[-3.450705,56.069468],"radiusM":80.1,"source":"osm","ref":"relation/9101313"},
+      {"name":"Dunfermline Public Park","center":[-3.450705,56.069472],"radiusM":80.1,"source":"osm","ref":"relation/9101313"},
       {"name":null,"center":[-3.421825,56.076169],"radiusM":30.9,"source":"osm","ref":"way/650378234"},
       {"name":null,"center":[-3.492615,56.077271],"radiusM":110.3,"source":"osm","ref":"way/204237058"},
       {"name":null,"center":[-3.464199,56.087306],"radiusM":69,"source":"osm","ref":"way/761324199"},
@@ -7319,12 +7318,13 @@
       {"name":null,"center":[-2.440479,53.75958],"radiusM":76.8,"source":"osm","ref":"way/1340150446"}
     ],
     "gn-2655557": [
+      {"name":null,"center":[-1.332031,50.964455],"radiusM":124.6,"source":"osm","ref":"way/1015028250"},
       {"name":null,"center":[-1.315637,50.950597],"radiusM":187.5,"source":"osm","ref":"way/1015028254"},
       {"name":"Stoke Common Park","center":[-1.319043,50.976105],"radiusM":120,"source":"osm","ref":"way/1417586780"},
       {"name":"High Hill","center":[-1.335666,50.944759],"radiusM":75.8,"source":"osm","ref":"way/24005913"},
       {"name":null,"center":[-1.316757,50.983334],"radiusM":145.5,"source":"osm","ref":"way/561250071"},
       {"name":null,"center":[-1.315019,50.986519],"radiusM":141.3,"source":"osm","ref":"way/561249976"},
-      {"name":null,"center":[-1.314614,50.959719],"radiusM":109.5,"source":"osm","ref":"way/1015028253"}
+      {"name":null,"center":[-1.314442,50.959701],"radiusM":113.1,"source":"osm","ref":"way/1015028253"}
     ],
     "gn-2655562": [
       {"name":null,"center":[0.175194,51.855933],"radiusM":94.3,"source":"osm","ref":"way/257677700"},
@@ -8239,8 +8239,8 @@
       {"name":null,"center":[-0.425033,51.670258],"radiusM":151.4,"source":"osm","ref":"way/406790362"},
       {"name":null,"center":[-0.428317,51.69115],"radiusM":90.3,"source":"osm","ref":"way/87966167"},
       {"name":"Garston Park","center":[-0.380651,51.69192],"radiusM":71,"source":"osm","ref":"way/30345028"},
-      {"name":"Woodside Playing Fields","center":[-0.390003,51.693752],"radiusM":69.6,"source":"osm","ref":"way/1068025477"},
       {"name":null,"center":[-0.373418,51.668853],"radiusM":106.6,"source":"osm","ref":"way/252109508"},
+      {"name":"Woodside Playing Fields","center":[-0.389995,51.693754],"radiusM":69.6,"source":"osm","ref":"way/1068025477"},
       {"name":null,"center":[-0.386077,51.697582],"radiusM":74.8,"source":"osm","ref":"way/197710299"},
       {"name":"Stanborough Park","center":[-0.394404,51.686265],"radiusM":66.3,"source":"osm","ref":"way/30344799"}
     ],

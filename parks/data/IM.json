@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "country": "IM",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3042237": [
+      {"name":null,"center":[-4.480022,54.142061],"radiusM":188.2,"source":"osm","ref":"way/1011493570"},
+      {"name":"Noble's Park","center":[-4.479798,54.165972],"radiusM":85.2,"source":"osm","ref":"way/1493985811"},
+      {"name":null,"center":[-4.49879,54.13718],"radiusM":135.1,"source":"osm","ref":"way/896163225"},
+      {"name":null,"center":[-4.4905,54.143696],"radiusM":85.4,"source":"osm","ref":"way/127579639"},
+      {"name":null,"center":[-4.491364,54.13673],"radiusM":156.2,"source":"osm","ref":"way/896163224"},
+      {"name":null,"center":[-4.498346,54.141196],"radiusM":128.5,"source":"osm","ref":"way/127579635"},
+      {"name":null,"center":[-4.505669,54.168829],"radiusM":91.9,"source":"osm","ref":"way/1011328789"},
+      {"name":null,"center":[-4.49777,54.160538],"radiusM":101.6,"source":"osm","ref":"way/897131183"},
+      {"name":null,"center":[-4.519676,54.141386],"radiusM":127.5,"source":"osm","ref":"way/894021346"},
+      {"name":null,"center":[-4.505124,54.13513],"radiusM":127.9,"source":"osm","ref":"way/896163208"}
+    ]
+  }
+}

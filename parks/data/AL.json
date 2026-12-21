@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "country": "AL",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3183719": [
+      {"name":"Parku i Shtëpisë së Pavarësisë","center":[19.485542,40.451911],"radiusM":49,"source":"osm","ref":"way/965240672"},
+      {"name":null,"center":[19.49033,40.471314],"radiusM":30.1,"source":"osm","ref":"way/290219987"},
+      {"name":null,"center":[19.48981,40.455424],"radiusM":36,"source":"osm","ref":"way/638976989"},
+      {"name":null,"center":[19.477289,40.487969],"radiusM":31.4,"source":"osm","ref":"way/1214492298"}
+    ],
+    "gn-3183875": [
+      {"name":"Parku i Madh i Tiranës","center":[19.81607,41.307415],"radiusM":68.6,"source":"osm","ref":"relation/3351946"},
+      {"name":"Parku i Liqenit të Paskuqanit","center":[19.803342,41.3621],"radiusM":118.6,"source":"osm","ref":"relation/15019457"},
+      {"name":"Kopshti Botanik i Tiranës","center":[19.808077,41.311003],"radiusM":54.7,"source":"osm","ref":"way/410298399"},
+      {"name":null,"center":[19.810944,41.371823],"radiusM":106.8,"source":"osm","ref":"way/1487827911"},
+      {"name":null,"center":[19.772876,41.331839],"radiusM":60.8,"source":"osm","ref":"way/469038698"},
+      {"name":"Parku Zoologjik i Tiranës","center":[19.810235,41.309044],"radiusM":28.3,"source":"osm","ref":"way/233519313"},
+      {"name":"Kryegjyshata Botërore e Bektashinjve","center":[19.848617,41.330602],"radiusM":48.8,"source":"osm","ref":"way/467590550"},
+      {"name":null,"center":[19.766521,41.338653],"radiusM":87.1,"source":"osm","ref":"way/469038700"},
+      {"name":null,"center":[19.758046,41.340497],"radiusM":61.9,"source":"osm","ref":"way/468350978"},
+      {"name":null,"center":[19.848464,41.330495],"radiusM":38.8,"source":"osm","ref":"way/1375064015"}
+    ],
+    "gn-3184081": [
+      {"name":"Livadhet - Fusha e Marokes","center":[19.487555,42.060889],"radiusM":429.9,"source":"osm","ref":"way/395027769"},
+      {"name":null,"center":[19.493188,42.058935],"radiusM":234.8,"source":"osm","ref":"way/759152474"},
+      {"name":null,"center":[19.501607,42.046636],"radiusM":87.6,"source":"osm","ref":"way/424973918"},
+      {"name":null,"center":[19.493539,42.074501],"radiusM":83.7,"source":"osm","ref":"way/626196565"},
+      {"name":null,"center":[19.486069,42.06748],"radiusM":84.4,"source":"osm","ref":"way/1356407677"},
+      {"name":null,"center":[19.497566,42.056515],"radiusM":50.2,"source":"osm","ref":"way/395027768"},
+      {"name":null,"center":[19.495567,42.052596],"radiusM":32.4,"source":"osm","ref":"way/333847445"},
+      {"name":null,"center":[19.510416,42.080154],"radiusM":33.8,"source":"osm","ref":"way/620333442"},
+      {"name":null,"center":[19.509451,42.087997],"radiusM":34.7,"source":"osm","ref":"way/587994871"},
+      {"name":null,"center":[19.497163,42.087157],"radiusM":42.5,"source":"osm","ref":"way/792119008"}
+    ],
+    "gn-3184271": [
+      {"name":null,"center":[19.487459,41.330282],"radiusM":44.6,"source":"osm","ref":"way/1349636502"},
+      {"name":null,"center":[19.494632,41.332538],"radiusM":36.5,"source":"osm","ref":"way/1349636503"}
+    ],
+    "gn-3184497": [],
+    "gn-3184517": [],
+    "gn-3184518": [],
+    "gn-3184862": [],
+    "gn-3184935": [
+      {"name":"Rezervati Natyror i Menaxhuar \"Kunë-Vain-Tale\"","center":[19.617345,41.790678],"radiusM":320.9,"source":"osm","ref":"way/538922409"},
+      {"name":null,"center":[19.658385,41.797776],"radiusM":43.1,"source":"osm","ref":"way/1503729773"},
+      {"name":"Ancient Lissus","center":[19.643132,41.782454],"radiusM":35.3,"source":"osm","ref":"way/1172168746"},
+      {"name":"Kalaja e Lezhës","center":[19.650324,41.783668],"radiusM":44,"source":"osm","ref":"way/387238482"},
+      {"name":null,"center":[19.643946,41.780977],"radiusM":31.6,"source":"osm","ref":"way/248316773"},
+      {"name":null,"center":[19.644648,41.79017],"radiusM":30.1,"source":"osm","ref":"way/1503878863"}
+    ],
+    "gn-3185060": [
+      {"name":"Parku i Kuçovës","center":[19.912766,40.801549],"radiusM":44.2,"source":"osm","ref":"way/1116018333"}
+    ],
+    "gn-3185082": [
+      {"name":"Peisazhi i Mbrojtur Kraste-Verjon","center":[19.76733,41.495608],"radiusM":223,"source":"osm","ref":"way/681889025"},
+      {"name":"Kalaja e Krujës","center":[19.793355,41.506237],"radiusM":32.2,"source":"osm","ref":"way/226764511"}
+    ],
+    "gn-3185211": [
+      {"name":"Parku i Kavajës","center":[19.552009,41.185527],"radiusM":128.8,"source":"osm","ref":"way/832742714"}
+    ],
+    "gn-3185638": [
+      {"name":null,"center":[19.721772,41.474893],"radiusM":56.3,"source":"osm","ref":"way/1594715337"},
+      {"name":null,"center":[19.722647,41.482975],"radiusM":44.7,"source":"osm","ref":"way/1593399740"},
+      {"name":null,"center":[19.740905,41.468719],"radiusM":29.6,"source":"osm","ref":"way/1594689178"}
+    ],
+    "gn-3185672": [
+      {"name":null,"center":[19.559547,40.725632],"radiusM":31,"source":"osm","ref":"way/1178792097"}
+    ],
+    "gn-3185728": [
+      {"name":null,"center":[19.457748,41.340458],"radiusM":95.5,"source":"osm","ref":"way/751054434"},
+      {"name":null,"center":[19.460562,41.336589],"radiusM":92.9,"source":"osm","ref":"way/751054433"},
+      {"name":null,"center":[19.458442,41.335921],"radiusM":84.9,"source":"osm","ref":"way/751054429"},
+      {"name":"Shetitorja Vollga","center":[19.444851,41.309302],"radiusM":36,"source":"osm","ref":"way/307034648"},
+      {"name":null,"center":[19.448759,41.326999],"radiusM":29,"source":"osm","ref":"way/1132049244"},
+      {"name":null,"center":[19.424672,41.346289],"radiusM":44.7,"source":"osm","ref":"way/1018502856"},
+      {"name":null,"center":[19.448696,41.325156],"radiusM":35,"source":"osm","ref":"way/1132049245"},
+      {"name":null,"center":[19.469402,41.315799],"radiusM":31.2,"source":"osm","ref":"way/345756243"},
+      {"name":"Parku Vala","center":[19.449419,41.328759],"radiusM":32.2,"source":"osm","ref":"way/173254313"}
+    ],
+    "gn-3186084": [
+      {"name":null,"center":[19.935346,40.716493],"radiusM":53.9,"source":"osm","ref":"way/1271395983"},
+      {"name":"Parku i Osumit","center":[19.95383,40.703414],"radiusM":29.4,"source":"osm","ref":"way/414829040"},
+      {"name":null,"center":[19.955818,40.702311],"radiusM":39.2,"source":"osm","ref":"way/1382541455"},
+      {"name":"Stadiumi i Vjeter","center":[19.957997,40.700962],"radiusM":36.1,"source":"osm","ref":"way/169413818"}
+    ],
+    "gn-363243": [],
+    "gn-781988": [
+      {"name":"Rezervat Natyror i Menaxhuar \"Liqeni Pogradecit\"","center":[20.634926,40.892681],"radiusM":1022,"source":"osm","ref":"relation/11663833"},
+      {"name":null,"center":[20.6802,40.90044],"radiusM":35.3,"source":"osm","ref":"way/259080264"}
+    ],
+    "gn-782519": [
+      {"name":"Rezervati Natyror i Menaxhuar \"Kuturman\"","center":[20.294992,41.19996],"radiusM":210.8,"source":"osm","ref":"way/538937325"},
+      {"name":"Parku i Qershive","center":[20.311958,41.184827],"radiusM":55.5,"source":"osm","ref":"way/1117846055"}
+    ],
+    "gn-782661": [
+      {"name":null,"center":[20.432602,42.093266],"radiusM":34.2,"source":"osm","ref":"way/1360999986"}
+    ],
+    "gn-782756": [
+      {"name":"Parku \"Rinia\"","center":[20.788575,40.628162],"radiusM":101.6,"source":"osm","ref":"way/237662683"},
+      {"name":"Parku Vangjush Mio","center":[20.778477,40.616199],"radiusM":29,"source":"osm","ref":"way/197797967"},
+      {"name":"Bashta e Shën Mërisë","center":[20.77668,40.621314],"radiusM":34.5,"source":"osm","ref":"way/237965849"},
+      {"name":null,"center":[20.773856,40.624331],"radiusM":46.9,"source":"osm","ref":"way/685097234"},
+      {"name":"Parku Japonez","center":[20.786997,40.612419],"radiusM":31.6,"source":"osm","ref":"way/1230433054"}
+    ],
+    "gn-783148": [
+      {"name":null,"center":[20.146718,40.08012],"radiusM":34.2,"source":"osm","ref":"way/232569598"}
+    ],
+    "gn-783263": [
+      {"name":"Parku Rinia","center":[20.090052,41.11874],"radiusM":71.9,"source":"osm","ref":"way/362226799"},
+      {"name":null,"center":[20.09393,41.102411],"radiusM":62.1,"source":"osm","ref":"way/475501676"},
+      {"name":null,"center":[20.085372,41.098104],"radiusM":47,"source":"osm","ref":"way/267557816"},
+      {"name":"Aqif Pasha","center":[20.08192,41.11191],"radiusM":33.4,"source":"osm","ref":"way/240238884"}
+    ],
+    "gn-783508": [
+      {"name":null,"center":[20.243155,41.475286],"radiusM":126.5,"source":"osm","ref":"way/1307060857"},
+      {"name":null,"center":[20.216338,41.470533],"radiusM":142.7,"source":"osm","ref":"way/1361727860"}
+    ]
+  }
+}

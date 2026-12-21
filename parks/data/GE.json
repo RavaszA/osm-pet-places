@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "country": "GE",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-610824": [
+      {"name":"ზუგდიდის ბოტანიკური ბაღი","center":[41.879693,42.512016],"radiusM":140.3,"source":"osm","ref":"relation/22786894"},
+      {"name":null,"center":[41.87379,42.510783],"radiusM":108.2,"source":"osm","ref":"relation/22786893"},
+      {"name":null,"center":[41.87321,42.509346],"radiusM":31.4,"source":"osm","ref":"relation/22786895"}
+    ],
+    "gn-610864": [
+      {"name":null,"center":[43.036751,42.10607],"radiusM":50.5,"source":"osm","ref":"way/835483091"}
+    ],
+    "gn-611403": [
+      {"name":null,"center":[43.942137,42.213788],"radiusM":318.8,"source":"osm","ref":"way/111571880"},
+      {"name":null,"center":[43.940702,42.232921],"radiusM":200.3,"source":"osm","ref":"way/110185073"},
+      {"name":null,"center":[43.94905,42.210941],"radiusM":212.9,"source":"osm","ref":"way/111571272"},
+      {"name":null,"center":[43.94819,42.242678],"radiusM":159.2,"source":"osm","ref":"way/110185695"},
+      {"name":null,"center":[43.943521,42.237263],"radiusM":153.8,"source":"osm","ref":"way/110185072"},
+      {"name":"Централон культурæ æмæ улæфыны парк","center":[43.978729,42.226812],"radiusM":30.6,"source":"osm","ref":"relation/19578312"},
+      {"name":null,"center":[43.975936,42.243934],"radiusM":58.4,"source":"osm","ref":"way/108582248"},
+      {"name":null,"center":[43.949081,42.230638],"radiusM":93,"source":"osm","ref":"way/110183324"},
+      {"name":null,"center":[43.96835,42.206818],"radiusM":58.6,"source":"osm","ref":"way/102544090"},
+      {"name":null,"center":[43.958042,42.227354],"radiusM":64.3,"source":"osm","ref":"way/102284777"}
+    ],
+    "gn-611694": [
+      {"name":"ნადიკვარი","center":[45.478923,41.913315],"radiusM":34.4,"source":"osm","ref":"way/693500391"},
+      {"name":null,"center":[45.447052,41.922734],"radiusM":32.3,"source":"osm","ref":"way/1382397493"},
+      {"name":null,"center":[45.493341,41.927513],"radiusM":38.9,"source":"osm","ref":"way/1368797861"},
+      {"name":null,"center":[45.499671,41.919953],"radiusM":30.7,"source":"osm","ref":"way/696091995"},
+      {"name":null,"center":[45.450453,41.930659],"radiusM":32.8,"source":"osm","ref":"way/866077345"},
+      {"name":null,"center":[45.493387,41.919634],"radiusM":32.7,"source":"osm","ref":"way/799112346"}
+    ],
+    "gn-611717": [
+      {"name":"თბილისის დენდროლოგიური პარკი","center":[44.84909,41.72884],"radiusM":175,"source":"osm","ref":"relation/18152885"},
+      {"name":"ეროვნული ბოტანიკური ბაღი","center":[44.801172,41.683361],"radiusM":51.6,"source":"osm","ref":"relation/19630635"},
+      {"name":null,"center":[44.829187,41.745993],"radiusM":152,"source":"osm","ref":"relation/19423320"},
+      {"name":"ვაკის პარკი","center":[44.750365,41.711075],"radiusM":60.2,"source":"osm","ref":"relation/17233994"},
+      {"name":"მთაწმინდის პარკი","center":[44.781039,41.694782],"radiusM":61.4,"source":"osm","ref":"relation/13443464"},
+      {"name":"ჰუალინგის პარკი","center":[44.872954,41.716758],"radiusM":88.9,"source":"osm","ref":"way/787399102"},
+      {"name":"მზიურის პარკი","center":[44.77039,41.712788],"radiusM":31.2,"source":"osm","ref":"way/34747066"},
+      {"name":"თბილისის ზოოპარკი","center":[44.774932,41.713513],"radiusM":45.8,"source":"osm","ref":"way/104122415"},
+      {"name":"კიკვიძის პარკი","center":[44.789496,41.748793],"radiusM":85.1,"source":"osm","ref":"relation/22000058"},
+      {"name":"რიყის პარკი","center":[44.810033,41.694363],"radiusM":54.2,"source":"osm","ref":"relation/9868102"}
+    ],
+    "gn-611847": [
+      {"name":null,"center":[40.982141,42.999167],"radiusM":244.4,"source":"osm","ref":"way/256125390"},
+      {"name":"Сквер им. И. А. Когония","center":[41.01372,42.996001],"radiusM":65.1,"source":"osm","ref":"way/81246681"},
+      {"name":"Надежда Курченко лпарк","center":[41.014086,43.007767],"radiusM":34.2,"source":"osm","ref":"way/82190739"},
+      {"name":"Парк площади Свободы","center":[41.01865,43.002525],"radiusM":45.6,"source":"osm","ref":"way/79142956"},
+      {"name":"Парк им. Ю. Н. Воронова","center":[41.014549,43.00043],"radiusM":47.4,"source":"osm","ref":"way/82167012"},
+      {"name":null,"center":[40.968915,43.012564],"radiusM":29.2,"source":"osm","ref":"way/197900727"},
+      {"name":null,"center":[40.978464,43.026589],"radiusM":33.3,"source":"osm","ref":"way/106637584"},
+      {"name":null,"center":[40.989051,43.021756],"radiusM":31.7,"source":"osm","ref":"way/106648148"}
+    ],
+    "gn-612126": [
+      {"name":null,"center":[42.317955,42.162333],"radiusM":65.6,"source":"osm","ref":"way/495525519"},
+      {"name":null,"center":[42.322331,42.144461],"radiusM":63.9,"source":"osm","ref":"way/1149901735"},
+      {"name":null,"center":[42.310859,42.163413],"radiusM":68.8,"source":"osm","ref":"way/503778276"},
+      {"name":null,"center":[42.328082,42.145582],"radiusM":41.6,"source":"osm","ref":"way/1149901870"},
+      {"name":null,"center":[42.31128,42.153027],"radiusM":46.7,"source":"osm","ref":"way/1150986578"},
+      {"name":null,"center":[42.307699,42.153143],"radiusM":46,"source":"osm","ref":"way/442176602"},
+      {"name":null,"center":[42.307409,42.158223],"radiusM":34.3,"source":"osm","ref":"way/1194925158"},
+      {"name":null,"center":[42.336371,42.166987],"radiusM":36.9,"source":"osm","ref":"way/993288999"},
+      {"name":null,"center":[42.324846,42.144612],"radiusM":36.1,"source":"osm","ref":"way/1149901869"}
+    ],
+    "gn-612287": [
+      {"name":"კულტურისა და დასვენების პარკი","center":[45.004466,41.54158],"radiusM":70.8,"source":"osm","ref":"relation/2378320"},
+      {"name":"ახალგაზრდობის ბაღი","center":[44.984639,41.556365],"radiusM":43.1,"source":"osm","ref":"relation/18063907"},
+      {"name":"ლეონიძის სკვერი","center":[44.977057,41.570963],"radiusM":43,"source":"osm","ref":"way/174040406"},
+      {"name":null,"center":[44.97357,41.570646],"radiusM":78.4,"source":"osm","ref":"way/174040424"},
+      {"name":null,"center":[44.992314,41.54524],"radiusM":54.2,"source":"osm","ref":"way/176011319"},
+      {"name":null,"center":[44.98177,41.552782],"radiusM":53.9,"source":"osm","ref":"way/175859190"},
+      {"name":null,"center":[45.012052,41.563401],"radiusM":36.6,"source":"osm","ref":"way/936346767"},
+      {"name":null,"center":[44.985488,41.575099],"radiusM":28.3,"source":"osm","ref":"way/976096669"}
+    ],
+    "gn-612366": [
+      {"name":null,"center":[41.674322,42.14108],"radiusM":95.3,"source":"osm","ref":"way/338835804"},
+      {"name":null,"center":[41.672871,42.16445],"radiusM":78.5,"source":"osm","ref":"way/908367671"},
+      {"name":null,"center":[41.675532,42.157364],"radiusM":40.4,"source":"osm","ref":"way/921178015"},
+      {"name":null,"center":[41.685783,42.132295],"radiusM":31.6,"source":"osm","ref":"way/913443066"}
+    ],
+    "gn-613074": [
+      {"name":null,"center":[44.803042,41.502414],"radiusM":32.7,"source":"osm","ref":"way/1235645793"}
+    ],
+    "gn-613607": [
+      {"name":null,"center":[42.703351,42.286414],"radiusM":86.8,"source":"osm","ref":"relation/15098183"},
+      {"name":null,"center":[42.683498,42.282132],"radiusM":40.9,"source":"osm","ref":"relation/15093409"},
+      {"name":"ქუთაისის კოლხური ბოტანიკური ბაღი","center":[42.711202,42.279393],"radiusM":57.7,"source":"osm","ref":"relation/9701387"},
+      {"name":"ახალგაზრდობის პარკი","center":[42.681606,42.250417],"radiusM":99.5,"source":"osm","ref":"way/100748143"},
+      {"name":"კულტურა და დასვენების პარკი","center":[42.696249,42.270371],"radiusM":82.8,"source":"osm","ref":"way/204510466"},
+      {"name":null,"center":[42.700949,42.265817],"radiusM":38.6,"source":"osm","ref":"way/1037301705"},
+      {"name":null,"center":[42.683274,42.28049],"radiusM":48.7,"source":"osm","ref":"relation/15093412"},
+      {"name":"ხარაზოვის პარკი","center":[42.715816,42.265911],"radiusM":45.4,"source":"osm","ref":"way/604747134"},
+      {"name":"დიდების ბაღი","center":[42.692413,42.262337],"radiusM":47.5,"source":"osm","ref":"way/100750947"},
+      {"name":null,"center":[42.661767,42.264238],"radiusM":29,"source":"osm","ref":"way/914367413"}
+    ],
+    "gn-613762": [
+      {"name":"ქობულეთის სახელმწიფო ნაკრძალი","center":[41.795335,41.850482],"radiusM":530.5,"source":"osm","ref":"relation/17800958"},
+      {"name":"ცენტრალური პარკი","center":[41.778133,41.846841],"radiusM":59.7,"source":"osm","ref":"way/1182690181"},
+      {"name":null,"center":[41.778642,41.852664],"radiusM":61,"source":"osm","ref":"way/1015277413"},
+      {"name":null,"center":[41.77716,41.83762],"radiusM":52.9,"source":"osm","ref":"way/1088830673"},
+      {"name":null,"center":[41.778834,41.851031],"radiusM":35,"source":"osm","ref":"way/1015287538"}
+    ],
+    "gn-613988": [
+      {"name":null,"center":[43.592321,42.004727],"radiusM":41.7,"source":"osm","ref":"way/279500000"},
+      {"name":null,"center":[43.596001,41.995419],"radiusM":47.9,"source":"osm","ref":"way/103938877"}
+    ],
+    "gn-614455": [
+      {"name":null,"center":[44.090288,41.979707],"radiusM":223,"source":"osm","ref":"way/656419891"},
+      {"name":null,"center":[44.085234,41.980663],"radiusM":115.2,"source":"osm","ref":"way/795386565"},
+      {"name":"კულტურისა და დასვენების პარკი \"ახალბაღი\"","center":[44.102505,41.98146],"radiusM":102.9,"source":"osm","ref":"relation/2784811"},
+      {"name":null,"center":[44.108945,41.986357],"radiusM":67.1,"source":"osm","ref":"way/103942971"},
+      {"name":null,"center":[44.119398,42.002684],"radiusM":28.8,"source":"osm","ref":"relation/13503195"},
+      {"name":null,"center":[44.118013,42.005831],"radiusM":28.8,"source":"osm","ref":"relation/13503455"},
+      {"name":null,"center":[44.119576,42.005737],"radiusM":42.5,"source":"osm","ref":"relation/13503452"},
+      {"name":null,"center":[44.120056,42.00423],"radiusM":33.6,"source":"osm","ref":"relation/13503458"},
+      {"name":null,"center":[44.105615,41.987086],"radiusM":36,"source":"osm","ref":"way/103942963"},
+      {"name":null,"center":[44.116174,42.006572],"radiusM":43,"source":"osm","ref":"way/633274997"}
+    ],
+    "gn-615532": [
+      {"name":null,"center":[41.623538,41.648705],"radiusM":38.2,"source":"osm","ref":"way/289715353"},
+      {"name":"ლეხ და მარია კაჩინსკების პარკი","center":[41.598266,41.626986],"radiusM":65.2,"source":"osm","ref":"way/1104528856"},
+      {"name":"6 მაისი პარკი","center":[41.626493,41.646401],"radiusM":32.4,"source":"osm","ref":"relation/3164797"},
+      {"name":null,"center":[41.610983,41.639553],"radiusM":58.5,"source":"osm","ref":"relation/3848307"},
+      {"name":null,"center":[41.632896,41.651784],"radiusM":35.2,"source":"osm","ref":"way/96042369"},
+      {"name":"შინდისის გმირების სახელობის პარკი","center":[41.634485,41.633242],"radiusM":42.5,"source":"osm","ref":"way/456726791"},
+      {"name":null,"center":[41.640424,41.655269],"radiusM":33,"source":"osm","ref":"way/1105067612"}
+    ],
+    "gn-615860": [
+      {"name":null,"center":[43.004425,41.645156],"radiusM":45.4,"source":"osm","ref":"way/1483589246"},
+      {"name":"რაბათის ციხე-სიმაგრე","center":[42.977583,41.642797],"radiusM":41.4,"source":"osm","ref":"relation/9448437"}
+    ],
+    "gn-615912": [
+      {"name":"Приморский парк","center":[40.81598,43.085316],"radiusM":30.4,"source":"osm","ref":"relation/16226440"},
+      {"name":null,"center":[40.822404,43.084733],"radiusM":45.5,"source":"osm","ref":"way/769933444"},
+      {"name":null,"center":[40.820618,43.086679],"radiusM":40.9,"source":"osm","ref":"way/885450319"},
+      {"name":null,"center":[40.851713,43.083662],"radiusM":40.7,"source":"osm","ref":"way/308108859"},
+      {"name":null,"center":[40.816361,43.090308],"radiusM":33.8,"source":"osm","ref":"way/998245699"}
+    ]
+  }
+}

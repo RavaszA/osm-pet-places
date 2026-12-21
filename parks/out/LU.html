@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - LU</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Luxembourg (LU)</h1>
+ <div>3 cities, 30 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-2960316","lat":49.6098,"lon":6.1327,"parks":[{"name":"Parc municipal Edouard André","ref":"way/122763202","center":[6.125726,49.615077],"radiusM":79.1},{"name":"Arboretum Kirchberg Parc Central","ref":"way/33767711","center":[6.155234,49.624928],"radiusM":46.5},{"name":null,"ref":"way/1061777685","center":[6.152348,49.623091],"radiusM":69.1},{"name":"Parc de Merl","ref":"way/9653953","center":[6.113153,49.606474],"radiusM":48.2},{"name":"Park Dräi Eechelen","ref":"way/547913324","center":[6.140869,49.617044],"radiusM":45.8},{"name":null,"ref":"way/777685565","center":[6.147241,49.611651],"radiusM":45.7},{"name":"Parc Tony Neuman","ref":"way/40525702","center":[6.110647,49.621275],"radiusM":60.1},{"name":null,"ref":"way/1064561920","center":[6.147559,49.590279],"radiusM":70},{"name":"Parc Edmond J. Klein","ref":"way/371189372","center":[6.122689,49.609519],"radiusM":42.4},{"name":"Parc Kaltreis","ref":"way/9356196","center":[6.150949,49.592747],"radiusM":31.1}]},{"id":"gn-2960596","lat":49.4958,"lon":5.9806,"parks":[{"name":"Réserve naturelle Lalléngerbierg - Brucherbierg","ref":"way/524586635","center":[6.001311,49.495827],"radiusM":128.6},{"name":"Réserve Naturelle Leiffrächen","ref":"way/846197390","center":[6.01265,49.473824],"radiusM":53.2},{"name":null,"ref":"relation/2289365","center":[6.001306,49.495823],"radiusM":128.8},{"name":null,"ref":"way/638703142","center":[5.951206,49.490125],"radiusM":175.8},{"name":"Réserve naturelle Brill","ref":"way/370550894","center":[6.007181,49.508358],"radiusM":42.3},{"name":null,"ref":"way/352562330","center":[5.998989,49.481989],"radiusM":78.7},{"name":null,"ref":"way/382224382","center":[5.978958,49.511586],"radiusM":74.2},{"name":null,"ref":"way/495861171","center":[5.953321,49.493373],"radiusM":76.9},{"name":null,"ref":"relation/6830173","center":[6.002714,49.489082],"radiusM":74.8},{"name":null,"ref":"relation/2738114","center":[6.004335,49.491055],"radiusM":34.3}]},{"id":"gn-2960634","lat":49.4806,"lon":6.0875,"parks":[{"name":"Réserve naturelle Haard","ref":"way/431826128","center":[6.067349,49.476752],"radiusM":116.5},{"name":null,"ref":"way/420213450","center":[6.11289,49.479023],"radiusM":146.9},{"name":null,"ref":"way/1453387181","center":[6.067904,49.497579],"radiusM":188.5},{"name":null,"ref":"relation/14516564","center":[6.054608,49.492311],"radiusM":121},{"name":null,"ref":"way/420528867","center":[6.107029,49.465973],"radiusM":159.1},{"name":null,"ref":"relation/9444753","center":[6.06271,49.477052],"radiusM":56.9},{"name":null,"ref":"relation/6849096","center":[6.113649,49.467941],"radiusM":77.1},{"name":null,"ref":"relation/8030476","center":[6.073954,49.490475],"radiusM":63.8},{"name":null,"ref":"way/1096777094","center":[6.110384,49.4712],"radiusM":102.3},{"name":null,"ref":"way/420479472","center":[6.120926,49.481489],"radiusM":82.1}]}],"spot":[{"cityId":"gn-2960316","name":"Parc Kaltreis","ref":"way/9356196","radiusM":31.1,"clearanceM":15,"label":"Parc Kaltreis","why":"smallest radius"},{"cityId":"gn-2960596","name":null,"ref":"relation/2738114","radiusM":34.3,"clearanceM":15.1,"label":"relation/2738114","why":"smallest radius"},{"cityId":"gn-2960596","name":"Réserve naturelle Brill","ref":"way/370550894","radiusM":42.3,"clearanceM":15,"label":"Réserve naturelle Brill","why":"smallest radius"},{"cityId":"gn-2960316","name":"Parc Edmond J. Klein","ref":"way/371189372","radiusM":42.4,"clearanceM":15.1,"label":"Parc Edmond J. Klein","why":"smallest radius"},{"cityId":"gn-2960316","name":null,"ref":"way/777685565","radiusM":45.7,"clearanceM":15,"label":"way/777685565","why":"smallest radius"},{"cityId":"gn-2960316","name":"Parc municipal Edouard André","ref":"way/122763202","radiusM":79.1,"clearanceM":14.9,"label":"Parc municipal Edouard André","why":"closest to an excluded feature"},{"cityId":"gn-2960596","name":"Réserve Naturelle Leiffrächen","ref":"way/846197390","radiusM":53.2,"clearanceM":14.9,"label":"Réserve Naturelle Leiffrächen","why":"closest to an excluded feature"},{"cityId":"gn-2960634","name":null,"ref":"relation/9444753","radiusM":56.9,"clearanceM":14.9,"label":"relation/9444753","why":"closest to an excluded feature"},{"cityId":"gn-2960634","name":null,"ref":"way/420213450","radiusM":146.9,"clearanceM":14.9,"label":"way/420213450","why":"closest to an excluded feature"},{"cityId":"gn-2960316","name":"Arboretum Kirchberg Parc Central","ref":"way/33767711","radiusM":46.5,"clearanceM":15,"label":"Arboretum Kirchberg Parc Central","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

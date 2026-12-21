@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "country": "XK",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-783770": [
+      {"name":null,"center":[20.853756,42.896861],"radiusM":50.4,"source":"osm","ref":"way/1083545998"},
+      {"name":null,"center":[20.85288,42.899899],"radiusM":28.1,"source":"osm","ref":"way/1083546005"}
+    ],
+    "gn-784097": [
+      {"name":null,"center":[20.937603,42.838448],"radiusM":58.5,"source":"osm","ref":"way/199240956"}
+    ],
+    "gn-784372": [
+      {"name":null,"center":[21.335151,42.316698],"radiusM":68.8,"source":"osm","ref":"way/1341586155"},
+      {"name":null,"center":[21.36618,42.325656],"radiusM":41.5,"source":"osm","ref":"way/1148875426"},
+      {"name":null,"center":[21.366434,42.324795],"radiusM":30.3,"source":"osm","ref":"way/681856008"},
+      {"name":null,"center":[21.360668,42.318133],"radiusM":30,"source":"osm","ref":"way/1141673786"}
+    ],
+    "gn-784759": [
+      {"name":"Parku \"Kodra e Sherretëve\"","center":[21.12812,42.363446],"radiusM":76.2,"source":"osm","ref":"way/1488944314"}
+    ],
+    "gn-785238": [
+      {"name":null,"center":[20.841981,42.339545],"radiusM":84.3,"source":"osm","ref":"way/1388849422"}
+    ],
+    "gn-785485": [
+      {"name":null,"center":[21.025603,42.439027],"radiusM":39,"source":"osm","ref":"way/1415217254"},
+      {"name":"NRW Park","center":[21.062156,42.448556],"radiusM":58,"source":"osm","ref":"way/1186527642"}
+    ],
+    "gn-786712": [
+      {"name":null,"center":[20.752892,42.217843],"radiusM":45.9,"source":"osm","ref":"relation/16704243"},
+      {"name":"Parku i Qytetit","center":[20.727261,42.207035],"radiusM":61.8,"source":"osm","ref":"way/243338877"},
+      {"name":null,"center":[20.774457,42.227698],"radiusM":36.4,"source":"osm","ref":"way/1388071476"},
+      {"name":"Kalaja e Prizrenit","center":[20.745738,42.209507],"radiusM":34.2,"source":"osm","ref":"way/136001313"},
+      {"name":null,"center":[20.726068,42.233489],"radiusM":44.2,"source":"osm","ref":"way/298785369"}
+    ],
+    "gn-786714": [
+      {"name":"Peisazhi i Mbrojtur \"Gërmia\"","center":[21.198662,42.674676],"radiusM":69.7,"source":"osm","ref":"way/470716146"},
+      {"name":"Zona e Mbrojtur e Kishnicës","center":[21.206446,42.627519],"radiusM":100.4,"source":"osm","ref":"way/762950433"},
+      {"name":"Gazimestan","center":[21.12964,42.687737],"radiusM":164.6,"source":"osm","ref":"way/511842774"},
+      {"name":"Taukbahçe","center":[21.178239,42.665597],"radiusM":55,"source":"osm","ref":"way/464513994"},
+      {"name":"Sunny Hill Festival Park","center":[21.125141,42.708028],"radiusM":134,"source":"osm","ref":"way/1060878988"},
+      {"name":null,"center":[21.178991,42.686159],"radiusM":72.4,"source":"osm","ref":"way/806714222"},
+      {"name":null,"center":[21.127102,42.619697],"radiusM":30.5,"source":"osm","ref":"way/376266029"},
+      {"name":"Varrezat e Dëshmorëve","center":[21.174917,42.658144],"radiusM":69.3,"source":"osm","ref":"way/5884709"}
+    ],
+    "gn-786950": [
+      {"name":"Parku i Pishave","center":[21.201675,42.908884],"radiusM":153.8,"source":"osm","ref":"way/456247447"},
+      {"name":"Manchester Peace Park","center":[21.197645,42.908616],"radiusM":53.8,"source":"osm","ref":"way/759070798"}
+    ],
+    "gn-787157": [
+      {"name":null,"center":[20.262069,42.678435],"radiusM":184.5,"source":"osm","ref":"way/456043678"},
+      {"name":"Parku i Qytetit \"Karagaç\"","center":[20.290414,42.653121],"radiusM":111.5,"source":"osm","ref":"way/367139016"},
+      {"name":null,"center":[20.311283,42.656138],"radiusM":32.6,"source":"osm","ref":"way/463935391"},
+      {"name":null,"center":[20.314564,42.666277],"radiusM":28.7,"source":"osm","ref":"way/1276497548"},
+      {"name":null,"center":[20.314783,42.665753],"radiusM":29.6,"source":"osm","ref":"way/420917129"}
+    ],
+    "gn-787456": [
+      {"name":"Kullose","center":[20.673975,42.384202],"radiusM":30.1,"source":"osm","ref":"way/1254292821"}
+    ],
+    "gn-788470": [],
+    "gn-788731": [
+      {"name":"Kamilja","center":[20.822553,43.089987],"radiusM":87.4,"source":"osm","ref":"way/511819811"}
+    ],
+    "gn-789225": [
+      {"name":null,"center":[20.856896,42.880571],"radiusM":130.1,"source":"osm","ref":"way/902809938"},
+      {"name":"Parku i Qytetit","center":[20.862638,42.889772],"radiusM":43.6,"source":"osm","ref":"way/144092561"},
+      {"name":null,"center":[20.857663,42.88248],"radiusM":51.2,"source":"osm","ref":"way/902809937"},
+      {"name":null,"center":[20.86445,42.901639],"radiusM":29.8,"source":"osm","ref":"way/1083574889"}
+    ],
+    "gn-789228": [
+      {"name":null,"center":[21.098164,42.657149],"radiusM":551,"source":"osm","ref":"way/490690402"},
+      {"name":null,"center":[21.06837,42.65431],"radiusM":215.4,"source":"osm","ref":"way/463291045"},
+      {"name":null,"center":[21.09666,42.671721],"radiusM":193.3,"source":"osm","ref":"way/490690409"},
+      {"name":null,"center":[21.087659,42.679341],"radiusM":120.1,"source":"osm","ref":"way/902142413"},
+      {"name":null,"center":[21.076731,42.680562],"radiusM":89.8,"source":"osm","ref":"way/902142418"},
+      {"name":null,"center":[21.100681,42.672403],"radiusM":62.2,"source":"osm","ref":"way/490690412"},
+      {"name":null,"center":[21.11092,42.649234],"radiusM":52.2,"source":"osm","ref":"way/631598824"},
+      {"name":null,"center":[21.117301,42.669519],"radiusM":57.2,"source":"osm","ref":"way/633880247"},
+      {"name":null,"center":[21.100385,42.670123],"radiusM":41,"source":"osm","ref":"way/387596830"},
+      {"name":null,"center":[21.066123,42.670476],"radiusM":46,"source":"osm","ref":"way/455711183"}
+    ],
+    "gn-789996": [
+      {"name":"Parku i Qytetit","center":[20.487898,42.781271],"radiusM":37.4,"source":"osm","ref":"way/887704143"}
+    ],
+    "gn-790674": [
+      {"name":null,"center":[21.458068,42.458151],"radiusM":71.9,"source":"osm","ref":"way/529274474"},
+      {"name":"Plantacionet e SHMB ''Arbëria''","center":[21.484499,42.44378],"radiusM":58.6,"source":"osm","ref":"way/460168213"},
+      {"name":"Parku \" Banja\"","center":[21.459787,42.47308],"radiusM":56,"source":"osm","ref":"way/1265665283"},
+      {"name":null,"center":[21.455465,42.467919],"radiusM":28.7,"source":"osm","ref":"way/529084459"},
+      {"name":"Parku sekondar i qytetit","center":[21.465161,42.455221],"radiusM":28.2,"source":"osm","ref":"way/460142624"}
+    ],
+    "gn-790701": [],
+    "gn-791122": [
+      {"name":null,"center":[20.678337,42.021976],"radiusM":387.9,"source":"osm","ref":"way/458911488"},
+      {"name":null,"center":[20.672482,42.028644],"radiusM":384.9,"source":"osm","ref":"relation/6967195"},
+      {"name":null,"center":[20.666264,42.019666],"radiusM":142.6,"source":"osm","ref":"way/459414808"},
+      {"name":null,"center":[20.662744,42.005319],"radiusM":28.9,"source":"osm","ref":"relation/6802792"},
+      {"name":null,"center":[20.661846,42.020575],"radiusM":41.2,"source":"osm","ref":"way/484493586"},
+      {"name":null,"center":[20.655295,42.019676],"radiusM":29.2,"source":"osm","ref":"way/459414791"},
+      {"name":null,"center":[20.669137,42.018778],"radiusM":30.3,"source":"osm","ref":"way/459414819"}
+    ],
+    "gn-791580": [
+      {"name":null,"center":[20.272014,42.546691],"radiusM":49.1,"source":"osm","ref":"way/399752946"},
+      {"name":null,"center":[20.274143,42.545339],"radiusM":50.7,"source":"osm","ref":"way/399752942"},
+      {"name":null,"center":[20.273238,42.546517],"radiusM":38.2,"source":"osm","ref":"way/399752944"},
+      {"name":null,"center":[20.266059,42.547884],"radiusM":42.2,"source":"osm","ref":"way/399754339"},
+      {"name":null,"center":[20.266656,42.546947],"radiusM":35.6,"source":"osm","ref":"way/399751723"}
+    ],
+    "gn-791646": [
+      {"name":"Shkugeza","center":[20.424175,42.360104],"radiusM":250.6,"source":"osm","ref":"way/1094358205"},
+      {"name":"Parku i Shkugzës","center":[20.424224,42.360176],"radiusM":258.6,"source":"osm","ref":"way/511821093"},
+      {"name":"Parku i Lirisë","center":[20.432649,42.374097],"radiusM":64.9,"source":"osm","ref":"way/222036367"},
+      {"name":null,"center":[20.434727,42.386722],"radiusM":57.2,"source":"osm","ref":"way/451318662"},
+      {"name":"Parku i Qytetit","center":[20.429801,42.384319],"radiusM":37.1,"source":"osm","ref":"way/222092370"}
+    ]
+  }
+}

@@ -1,0 +1,2155 @@
+{
+  "version": 1,
+  "country": "TR",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-10346824": [
+      {"name":null,"center":[28.90763,40.242589],"radiusM":89.8,"source":"osm","ref":"relation/23094854"},
+      {"name":null,"center":[28.908591,40.241045],"radiusM":68.9,"source":"osm","ref":"way/1593684622"},
+      {"name":null,"center":[28.96917,40.207542],"radiusM":65,"source":"osm","ref":"way/1552110479"},
+      {"name":null,"center":[28.962992,40.251618],"radiusM":75.2,"source":"osm","ref":"way/782642956"},
+      {"name":null,"center":[28.890096,40.227563],"radiusM":61,"source":"osm","ref":"way/1593667800"},
+      {"name":null,"center":[28.973995,40.205987],"radiusM":30.8,"source":"osm","ref":"way/365383248"},
+      {"name":null,"center":[28.957642,40.21707],"radiusM":62.3,"source":"osm","ref":"way/297143608"},
+      {"name":null,"center":[28.888039,40.228684],"radiusM":55.6,"source":"osm","ref":"relation/23094494"},
+      {"name":null,"center":[28.940705,40.213365],"radiusM":63.6,"source":"osm","ref":"way/831369711"},
+      {"name":null,"center":[28.901625,40.223448],"radiusM":39.1,"source":"osm","ref":"way/1543249347"}
+    ],
+    "gn-11238838": [
+      {"name":null,"center":[29.010711,37.768702],"radiusM":133.2,"source":"osm","ref":"way/1455953299"},
+      {"name":"Adalet Parkı","center":[29.037981,37.777212],"radiusM":81.2,"source":"osm","ref":"way/314377973"},
+      {"name":null,"center":[29.025748,37.784421],"radiusM":69.4,"source":"osm","ref":"way/479279883"},
+      {"name":"Sümer Parkı","center":[29.08763,37.793996],"radiusM":70.2,"source":"osm","ref":"way/367487664"},
+      {"name":"Merkezefendi Lavanta Bahçesi","center":[29.038022,37.800478],"radiusM":75,"source":"osm","ref":"way/1055459109"},
+      {"name":null,"center":[29.023362,37.784213],"radiusM":59.3,"source":"osm","ref":"way/1455952825"},
+      {"name":"Azerbaycan Karabağ Parkı (way/367641872)","center":[29.017651,37.796122],"radiusM":42.1,"source":"osm","ref":"way/367641872"},
+      {"name":"Denizli Büyükşehir Belediyesi Fidanlığı","center":[29.044527,37.772526],"radiusM":49.3,"source":"osm","ref":"way/371182868"},
+      {"name":"Kazım Arslan Parkı","center":[29.02463,37.789031],"radiusM":32,"source":"osm","ref":"way/367662172"},
+      {"name":"Gümüşler Parkı","center":[29.04509,37.786183],"radiusM":39.5,"source":"osm","ref":"way/302375941"}
+    ],
+    "gn-13591680": [
+      {"name":null,"center":[38.237783,37.744751],"radiusM":168.7,"source":"osm","ref":"way/1476419093"},
+      {"name":null,"center":[38.235417,37.747974],"radiusM":106.8,"source":"osm","ref":"way/1476465915"},
+      {"name":"Eğriçayı Parkı","center":[38.242193,37.746782],"radiusM":120.9,"source":"osm","ref":"way/351652470"},
+      {"name":null,"center":[38.247407,37.75813],"radiusM":28.3,"source":"osm","ref":"way/351652466"},
+      {"name":null,"center":[38.24149,37.747018],"radiusM":29,"source":"osm","ref":"way/999858383"}
+    ],
+    "gn-296137": [],
+    "gn-296173": [],
+    "gn-296562": [
+      {"name":null,"center":[34.813772,39.83765],"radiusM":49.5,"source":"osm","ref":"way/755292604"},
+      {"name":"Çapanoğlu Kent Park","center":[34.825357,39.831887],"radiusM":68.1,"source":"osm","ref":"way/317769391"},
+      {"name":null,"center":[34.809273,39.832235],"radiusM":33.2,"source":"osm","ref":"way/1108932786"},
+      {"name":"Koç Emek Parkı","center":[34.782627,39.814165],"radiusM":33.4,"source":"osm","ref":"way/90138188"}
+    ],
+    "gn-296829": [],
+    "gn-296832": [
+      {"name":null,"center":[40.837227,37.35071],"radiusM":92,"source":"osm","ref":"way/590697864"},
+      {"name":null,"center":[40.839301,37.353094],"radiusM":113.8,"source":"osm","ref":"way/590697902"},
+      {"name":null,"center":[40.839367,37.349626],"radiusM":87.8,"source":"osm","ref":"way/590705021"},
+      {"name":null,"center":[40.824672,37.337249],"radiusM":96.7,"source":"osm","ref":"way/590697861"},
+      {"name":null,"center":[40.831745,37.340175],"radiusM":72.2,"source":"osm","ref":"way/590697862"},
+      {"name":null,"center":[40.82759,37.336535],"radiusM":66.6,"source":"osm","ref":"way/590697859"},
+      {"name":null,"center":[40.833304,37.344788],"radiusM":41.8,"source":"osm","ref":"way/590697863"},
+      {"name":null,"center":[40.815327,37.338695],"radiusM":35.4,"source":"osm","ref":"way/810795841"}
+    ],
+    "gn-296852": [],
+    "gn-296895": [
+      {"name":"Höyük Parkı","center":[34.478732,39.644103],"radiusM":64.1,"source":"osm","ref":"way/171546580"}
+    ],
+    "gn-297090": [
+      {"name":null,"center":[27.268337,37.368522],"radiusM":35,"source":"osm","ref":"way/1341063515"}
+    ],
+    "gn-297564": [
+      {"name":null,"center":[28.153465,37.348217],"radiusM":67.5,"source":"osm","ref":"way/1428572614"},
+      {"name":"Gençlik Parkı","center":[28.134475,37.341038],"radiusM":41.3,"source":"osm","ref":"way/623762414"}
+    ],
+    "gn-297789": [],
+    "gn-297917": [
+      {"name":null,"center":[35.348272,38.09868],"radiusM":31.7,"source":"osm","ref":"way/531453819"}
+    ],
+    "gn-298033": [
+      {"name":null,"center":[39.74705,37.222998],"radiusM":82.3,"source":"osm","ref":"way/1351509577"},
+      {"name":"Park (way/659029378)","center":[39.769986,37.218178],"radiusM":93.3,"source":"osm","ref":"way/659029378"},
+      {"name":null,"center":[39.750663,37.222991],"radiusM":39.1,"source":"osm","ref":"way/659029397"},
+      {"name":null,"center":[39.772752,37.210025],"radiusM":36.8,"source":"osm","ref":"way/804654634"},
+      {"name":null,"center":[39.746869,37.229007],"radiusM":31.7,"source":"osm","ref":"way/1025132779"},
+      {"name":null,"center":[39.752529,37.230635],"radiusM":30.8,"source":"osm","ref":"way/487973378"},
+      {"name":null,"center":[39.749411,37.24275],"radiusM":29,"source":"osm","ref":"way/487973364"},
+      {"name":null,"center":[39.752719,37.220102],"radiusM":38.9,"source":"osm","ref":"way/793054992"},
+      {"name":null,"center":[39.738779,37.232313],"radiusM":30,"source":"osm","ref":"way/1026979749"}
+    ],
+    "gn-298088": [],
+    "gn-298117": [
+      {"name":null,"center":[43.325369,38.472275],"radiusM":192.4,"source":"osm","ref":"way/1230833058"},
+      {"name":"Atatürk Kültür Parkı","center":[43.348199,38.499639],"radiusM":123.3,"source":"osm","ref":"way/564928423"},
+      {"name":null,"center":[43.321742,38.497937],"radiusM":136.5,"source":"osm","ref":"way/1552239453"},
+      {"name":null,"center":[43.395835,38.517511],"radiusM":129.4,"source":"osm","ref":"way/1428536779"},
+      {"name":null,"center":[43.335825,38.495801],"radiusM":96.6,"source":"osm","ref":"way/1279419339"},
+      {"name":null,"center":[43.345784,38.465412],"radiusM":79.6,"source":"osm","ref":"way/725059964"},
+      {"name":null,"center":[43.335807,38.504676],"radiusM":36.8,"source":"osm","ref":"way/895580699"},
+      {"name":null,"center":[43.39863,38.505167],"radiusM":47.1,"source":"osm","ref":"way/1134806022"},
+      {"name":"Kent Park","center":[43.378453,38.499667],"radiusM":55.7,"source":"osm","ref":"way/926313917"},
+      {"name":null,"center":[43.405692,38.499605],"radiusM":47.3,"source":"osm","ref":"way/1134806021"}
+    ],
+    "gn-298230": [],
+    "gn-298299": [
+      {"name":"Huzurpark","center":[29.375292,38.678055],"radiusM":65.4,"source":"osm","ref":"way/493776370"},
+      {"name":"Çocuk Kent","center":[29.435062,38.662082],"radiusM":64.7,"source":"osm","ref":"way/1292263557"},
+      {"name":"Anıttepe","center":[29.380297,38.693951],"radiusM":78.9,"source":"osm","ref":"way/1360621088"},
+      {"name":"Uşak Millet Bahçesi","center":[29.403779,38.672516],"radiusM":89.6,"source":"osm","ref":"way/1074178045"},
+      {"name":"Çokkozlar Parkı","center":[29.401712,38.696928],"radiusM":77.5,"source":"osm","ref":"way/1292319441"},
+      {"name":"Çoban Çeşme Parkı","center":[29.400067,38.644219],"radiusM":38.2,"source":"osm","ref":"way/366427654"},
+      {"name":"Akşemseddin Parkı","center":[29.39151,38.643413],"radiusM":41,"source":"osm","ref":"way/990664804"},
+      {"name":"100. Yıl Parkı","center":[29.417206,38.673691],"radiusM":39.9,"source":"osm","ref":"way/1182673659"},
+      {"name":"Dikilitaş Millet Bahçesi","center":[29.39032,38.677709],"radiusM":37.4,"source":"osm","ref":"way/1292426634"},
+      {"name":"Lambalı Park","center":[29.413301,38.684365],"radiusM":28.3,"source":"osm","ref":"way/617179429"}
+    ],
+    "gn-298316": [
+      {"name":null,"center":[26.784998,38.317207],"radiusM":56.1,"source":"osm","ref":"way/356091342"},
+      {"name":null,"center":[26.784026,38.318456],"radiusM":30.2,"source":"osm","ref":"way/745292598"},
+      {"name":null,"center":[26.782947,38.318142],"radiusM":28.5,"source":"osm","ref":"way/745292597"},
+      {"name":null,"center":[26.769275,38.319368],"radiusM":28.2,"source":"osm","ref":"way/357663366"}
+    ],
+    "gn-298326": [
+      {"name":"Göreme Millî Parkı","center":[34.891682,38.645445],"radiusM":733.6,"source":"osm","ref":"relation/252585"},
+      {"name":null,"center":[34.918192,38.631377],"radiusM":28.9,"source":"osm","ref":"way/36838161"},
+      {"name":null,"center":[34.921191,38.636699],"radiusM":37.5,"source":"osm","ref":"way/559154615"},
+      {"name":null,"center":[34.904655,38.64555],"radiusM":28.3,"source":"osm","ref":"way/725880631"}
+    ],
+    "gn-298333": [
+      {"name":"Eyyübiye Millet Bahçesi","center":[38.815799,37.124321],"radiusM":129.3,"source":"osm","ref":"way/1147821005"},
+      {"name":"Cumhuriyet Parkı","center":[38.846231,37.165236],"radiusM":34.6,"source":"osm","ref":"way/272558678"},
+      {"name":null,"center":[38.81908,37.180773],"radiusM":84.1,"source":"osm","ref":"way/584459140"},
+      {"name":"Ayn Zeliha Parkı","center":[38.783293,37.146627],"radiusM":95.6,"source":"osm","ref":"way/188882054"},
+      {"name":"Haleplibahçe Parkı","center":[38.782682,37.151602],"radiusM":84.8,"source":"osm","ref":"way/474496686"},
+      {"name":"GAP Sukay Parkı","center":[38.843137,37.169198],"radiusM":88.6,"source":"osm","ref":"way/553331777"},
+      {"name":"Yaşam Parkı","center":[38.804855,37.210223],"radiusM":99.5,"source":"osm","ref":"way/652071620"},
+      {"name":null,"center":[38.843486,37.166803],"radiusM":96,"source":"osm","ref":"way/712003384"},
+      {"name":"Selahaddin-i Eyyubi Parkı","center":[38.778975,37.179058],"radiusM":105.6,"source":"osm","ref":"way/590585751"},
+      {"name":null,"center":[38.815268,37.182546],"radiusM":51.4,"source":"osm","ref":"way/713736473"}
+    ],
+    "gn-298435": [
+      {"name":null,"center":[35.906916,36.43049],"radiusM":72,"source":"osm","ref":"way/267366416"},
+      {"name":null,"center":[35.907571,36.432128],"radiusM":50,"source":"osm","ref":"way/267365651"},
+      {"name":null,"center":[35.909176,36.432191],"radiusM":49.6,"source":"osm","ref":"way/267365540"},
+      {"name":null,"center":[35.906783,36.43304],"radiusM":32.4,"source":"osm","ref":"way/267365529"}
+    ],
+    "gn-298806": [
+      {"name":"Irlamaz Vadisi Rekreasyon Alanı","center":[27.69285,38.492141],"radiusM":79,"source":"osm","ref":"way/1466761070"},
+      {"name":null,"center":[27.725361,38.488474],"radiusM":69.3,"source":"osm","ref":"way/865450911"},
+      {"name":null,"center":[27.725816,38.494763],"radiusM":40.5,"source":"osm","ref":"way/865450913"},
+      {"name":null,"center":[27.705815,38.497289],"radiusM":39.8,"source":"osm","ref":"way/354700917"},
+      {"name":null,"center":[27.703671,38.492368],"radiusM":29.1,"source":"osm","ref":"way/242845192"}
+    ],
+    "gn-298846": [
+      {"name":null,"center":[39.53159,39.107629],"radiusM":119.5,"source":"osm","ref":"way/449564606"},
+      {"name":null,"center":[39.569606,39.097157],"radiusM":141,"source":"osm","ref":"way/451443776"},
+      {"name":null,"center":[39.529649,39.102325],"radiusM":91.8,"source":"osm","ref":"way/449548862"},
+      {"name":null,"center":[39.532118,39.100887],"radiusM":56.9,"source":"osm","ref":"way/450022740"},
+      {"name":null,"center":[39.533663,39.118849],"radiusM":44.1,"source":"osm","ref":"way/450233315"},
+      {"name":null,"center":[39.548653,39.102827],"radiusM":43.6,"source":"osm","ref":"relation/11833206"},
+      {"name":null,"center":[39.56177,39.097223],"radiusM":92,"source":"osm","ref":"way/484212381"},
+      {"name":null,"center":[39.540386,39.078029],"radiusM":29.5,"source":"osm","ref":"way/1531415304"},
+      {"name":"Gola Çeto Parkı","center":[39.554268,39.102551],"radiusM":45.3,"source":"osm","ref":"way/394693256"},
+      {"name":null,"center":[39.532216,39.119271],"radiusM":48.2,"source":"osm","ref":"way/450233313"}
+    ],
+    "gn-298935": [
+      {"name":"Torbalı Yaşam Kampüsü","center":[27.352664,38.163751],"radiusM":42.5,"source":"osm","ref":"way/623782835"},
+      {"name":null,"center":[27.349663,38.163414],"radiusM":28.4,"source":"osm","ref":"way/1417233006"}
+    ],
+    "gn-299137": [
+      {"name":null,"center":[27.722905,38.096622],"radiusM":50.3,"source":"osm","ref":"way/427571712"},
+      {"name":null,"center":[27.732079,38.090796],"radiusM":43.4,"source":"osm","ref":"way/427579823"},
+      {"name":"Cumhuriyet Meydanı","center":[27.731848,38.089551],"radiusM":33.5,"source":"osm","ref":"way/1352941164"}
+    ],
+    "gn-299545": [
+      {"name":null,"center":[29.486171,39.535177],"radiusM":72.5,"source":"osm","ref":"way/1090467187"},
+      {"name":"Mülayim Tepe","center":[29.485861,39.545662],"radiusM":81.5,"source":"osm","ref":"way/762515849"},
+      {"name":null,"center":[29.516558,39.545349],"radiusM":30,"source":"osm","ref":"way/972252290"},
+      {"name":null,"center":[29.472469,39.551852],"radiusM":29.2,"source":"osm","ref":"way/523992112"}
+    ],
+    "gn-299582": [
+      {"name":"Sahil Parkı","center":[42.293809,38.491203],"radiusM":64.9,"source":"osm","ref":"way/965962635"},
+      {"name":"Tatvan Millet Bahçesi","center":[42.278198,38.506375],"radiusM":86.6,"source":"osm","ref":"way/656738748"},
+      {"name":null,"center":[42.307455,38.480535],"radiusM":66.1,"source":"osm","ref":"way/1194212604"},
+      {"name":"Karatay Parkı","center":[42.278491,38.499549],"radiusM":36.8,"source":"osm","ref":"way/1341878767"}
+    ],
+    "gn-299643": [
+      {"name":null,"center":[33.88077,36.318765],"radiusM":35.8,"source":"osm","ref":"way/602390059"},
+      {"name":null,"center":[33.908823,36.317514],"radiusM":35.3,"source":"osm","ref":"way/1072253693"}
+    ],
+    "gn-299817": [
+      {"name":null,"center":[34.917416,36.919921],"radiusM":74.1,"source":"osm","ref":"way/689618314"},
+      {"name":null,"center":[34.917409,36.921537],"radiusM":48.5,"source":"osm","ref":"way/439006570"},
+      {"name":null,"center":[34.897466,36.931929],"radiusM":50.8,"source":"osm","ref":"way/178130052"},
+      {"name":null,"center":[34.896025,36.912355],"radiusM":68.8,"source":"osm","ref":"way/279725044"},
+      {"name":"Tarsus Kültür Parkı","center":[34.886383,36.916279],"radiusM":56.1,"source":"osm","ref":"way/376385441"},
+      {"name":"Atatürk Parkı","center":[34.888655,36.912361],"radiusM":69,"source":"osm","ref":"way/307712913"},
+      {"name":"Ötüken Vadisi","center":[34.852025,36.926773],"radiusM":61.2,"source":"osm","ref":"way/433809631"},
+      {"name":"Tarsus Belediyesi Spor ve Piknik Alanı","center":[34.920367,36.927459],"radiusM":41.3,"source":"osm","ref":"way/379345069"},
+      {"name":null,"center":[34.866688,36.939799],"radiusM":38.1,"source":"osm","ref":"way/683444243"},
+      {"name":null,"center":[34.892174,36.91231],"radiusM":36.3,"source":"osm","ref":"way/440287735"}
+    ],
+    "gn-299900": [
+      {"name":"Talas Millet Bahçesi","center":[35.560067,38.695778],"radiusM":78.1,"source":"osm","ref":"way/893901790"},
+      {"name":"Rıfat Yıldırım Yaşam Parkı","center":[35.553748,38.705464],"radiusM":55.5,"source":"osm","ref":"way/895815882"},
+      {"name":null,"center":[35.534873,38.700701],"radiusM":57.6,"source":"osm","ref":"way/255892777"},
+      {"name":null,"center":[35.528853,38.701637],"radiusM":28.5,"source":"osm","ref":"way/1110531446"},
+      {"name":null,"center":[35.528882,38.702699],"radiusM":28.9,"source":"osm","ref":"way/255898472"},
+      {"name":null,"center":[35.531713,38.704262],"radiusM":31.2,"source":"osm","ref":"way/255896134"},
+      {"name":"Mehmet Şafak Yaşam Parkı","center":[35.541423,38.684917],"radiusM":54.4,"source":"osm","ref":"way/894293870"},
+      {"name":null,"center":[35.531559,38.703224],"radiusM":34.8,"source":"osm","ref":"way/255896120"},
+      {"name":null,"center":[35.531151,38.705986],"radiusM":29.6,"source":"osm","ref":"way/255896132"},
+      {"name":null,"center":[35.563526,38.669506],"radiusM":34.5,"source":"osm","ref":"way/958372223"}
+    ],
+    "gn-300058": [
+      {"name":"Susurluk Belediye Parkı","center":[28.156238,39.917956],"radiusM":72.9,"source":"osm","ref":"way/229494844"}
+    ],
+    "gn-300075": [
+      {"name":null,"center":[38.424203,36.990951],"radiusM":33.3,"source":"osm","ref":"way/713918283"}
+    ],
+    "gn-300352": [
+      {"name":"Park (way/303738056)","center":[35.186116,39.807186],"radiusM":78.6,"source":"osm","ref":"way/303738056"},
+      {"name":"Park (way/303753965)","center":[35.212475,39.809729],"radiusM":34,"source":"osm","ref":"way/303753965"}
+    ],
+    "gn-300371": [
+      {"name":null,"center":[27.609698,39.187776],"radiusM":49.5,"source":"osm","ref":"way/1238553656"},
+      {"name":"Bülent Ecevit Parkı (Kültür Park)","center":[27.609763,39.180345],"radiusM":54.7,"source":"osm","ref":"way/258665494"},
+      {"name":"13 Eylül Parkı","center":[27.60552,39.183299],"radiusM":32.4,"source":"osm","ref":"way/258665804"}
+    ],
+    "gn-300377": [],
+    "gn-300399": [
+      {"name":null,"center":[27.422856,37.765092],"radiusM":32.6,"source":"osm","ref":"way/1378700648"},
+      {"name":null,"center":[27.394807,37.767577],"radiusM":41.1,"source":"osm","ref":"way/1245332212"},
+      {"name":"Söke Atatürk Şehir Parkı","center":[27.407347,37.754752],"radiusM":43,"source":"osm","ref":"way/155470120"},
+      {"name":null,"center":[27.421399,37.748645],"radiusM":31.4,"source":"osm","ref":"way/842264578"},
+      {"name":"Barış Manço Parkı","center":[27.40027,37.740463],"radiusM":29.9,"source":"osm","ref":"way/746621884"},
+      {"name":null,"center":[27.398176,37.76377],"radiusM":32.6,"source":"osm","ref":"way/1252136974"}
+    ],
+    "gn-300614": [
+      {"name":"Ofis Parkı","center":[39.32705,37.751302],"radiusM":29.9,"source":"osm","ref":"way/392560722"},
+      {"name":null,"center":[39.336489,37.73312],"radiusM":40.3,"source":"osm","ref":"way/496869319"},
+      {"name":null,"center":[39.305973,37.736487],"radiusM":29.6,"source":"osm","ref":"way/1279106073"}
+    ],
+    "gn-300619": [
+      {"name":"Yumurtatepe Bölge Parkı","center":[36.980051,39.738226],"radiusM":42.6,"source":"osm","ref":"way/1216984464"},
+      {"name":"27 Haziran Öğretmenler Millet Bahçesi","center":[37.011915,39.75336],"radiusM":76.5,"source":"osm","ref":"way/396667740"},
+      {"name":"Sivas Millet Bahçesi","center":[37.003145,39.741542],"radiusM":66.9,"source":"osm","ref":"way/443114298"},
+      {"name":"Şehitler Bölge Parkı","center":[37.038309,39.75657],"radiusM":87.5,"source":"osm","ref":"way/503551391"},
+      {"name":null,"center":[36.975609,39.737873],"radiusM":53.6,"source":"osm","ref":"way/1421352092"},
+      {"name":null,"center":[36.996876,39.727999],"radiusM":69.2,"source":"osm","ref":"way/1216984463"},
+      {"name":"Etem Bey Parkı","center":[37.014968,39.760034],"radiusM":59.2,"source":"osm","ref":"way/396695337"},
+      {"name":null,"center":[37.031184,39.760236],"radiusM":38.8,"source":"osm","ref":"way/696779776"},
+      {"name":null,"center":[37.016032,39.734642],"radiusM":32.2,"source":"osm","ref":"way/312760055"},
+      {"name":null,"center":[37.037498,39.74506],"radiusM":35.9,"source":"osm","ref":"way/351160927"}
+    ],
+    "gn-300640": [
+      {"name":"Engelsiz Yaşam Parkı","center":[42.454362,37.52217],"radiusM":31.3,"source":"osm","ref":"way/707286592"}
+    ],
+    "gn-300791": [],
+    "gn-300796": [
+      {"name":null,"center":[41.001355,38.137537],"radiusM":143.7,"source":"osm","ref":"way/600607589"},
+      {"name":"1. Kılıçarslan Kent Meydanı Parkı","center":[41.004566,38.147852],"radiusM":38.2,"source":"osm","ref":"way/1393641049"},
+      {"name":null,"center":[40.992835,38.145373],"radiusM":35.4,"source":"osm","ref":"way/724298159"}
+    ],
+    "gn-300797": [
+      {"name":null,"center":[42.453364,37.25937],"radiusM":51,"source":"osm","ref":"way/708446301"},
+      {"name":"Yılmaz Güney Parkı","center":[42.457706,37.259678],"radiusM":47.6,"source":"osm","ref":"way/349732744"},
+      {"name":"Ahmet Kaya Parkı","center":[42.456241,37.256713],"radiusM":32.3,"source":"osm","ref":"way/344950197"},
+      {"name":null,"center":[42.438867,37.249201],"radiusM":30.6,"source":"osm","ref":"way/831769575"},
+      {"name":"Yeşiltepe parkı","center":[42.471187,37.248133],"radiusM":41,"source":"osm","ref":"way/261691616"}
+    ],
+    "gn-300808": [
+      {"name":"Sevgi Parkı","center":[33.930688,36.388417],"radiusM":33.5,"source":"osm","ref":"way/1322129206"}
+    ],
+    "gn-300822": [
+      {"name":"Botan Vadisi Millî Parkı","center":[41.969693,37.913138],"radiusM":198.5,"source":"osm","ref":"relation/11201845"},
+      {"name":"Kızlar Tepesi Parkı","center":[41.935531,37.933664],"radiusM":49.3,"source":"osm","ref":"way/1388207122"},
+      {"name":null,"center":[41.93121,37.926237],"radiusM":67.5,"source":"osm","ref":"way/727707805"},
+      {"name":null,"center":[41.943934,37.935588],"radiusM":67,"source":"osm","ref":"way/1425777645"},
+      {"name":null,"center":[41.941432,37.939235],"radiusM":43.8,"source":"osm","ref":"way/865241567"},
+      {"name":null,"center":[41.918516,37.916337],"radiusM":30.4,"source":"osm","ref":"way/880571815"},
+      {"name":"KENT MEYDANI ( 15 TEMMUZ MEYDANI )","center":[41.940562,37.929622],"radiusM":40.9,"source":"osm","ref":"way/1350336952"},
+      {"name":null,"center":[41.933833,37.933683],"radiusM":34.4,"source":"osm","ref":"way/708395771"},
+      {"name":null,"center":[41.921493,37.925634],"radiusM":37.3,"source":"osm","ref":"way/727670000"},
+      {"name":null,"center":[41.942608,37.92101],"radiusM":31.6,"source":"osm","ref":"way/727739236"}
+    ],
+    "gn-301010": [
+      {"name":"Seydişehir Millet Bahçesi","center":[31.845978,37.405589],"radiusM":124.1,"source":"osm","ref":"way/1214743527"},
+      {"name":null,"center":[31.841117,37.431661],"radiusM":80,"source":"osm","ref":"way/335550726"},
+      {"name":"Necmettin Erbakan Parkı","center":[31.831224,37.427754],"radiusM":34.3,"source":"osm","ref":"way/1321425883"},
+      {"name":null,"center":[31.848108,37.424844],"radiusM":31.6,"source":"osm","ref":"way/311386757"},
+      {"name":null,"center":[31.841922,37.426752],"radiusM":29.1,"source":"osm","ref":"way/1456702211"}
+    ],
+    "gn-301089": [],
+    "gn-301101": [
+      {"name":null,"center":[31.089201,36.925553],"radiusM":33.7,"source":"osm","ref":"way/1443939082"},
+      {"name":null,"center":[31.11519,36.902693],"radiusM":57.7,"source":"osm","ref":"way/1466470459"},
+      {"name":null,"center":[31.081357,36.918124],"radiusM":35.5,"source":"osm","ref":"way/895035889"},
+      {"name":"9 Mart 1926 Parkı","center":[31.100664,36.914743],"radiusM":28.8,"source":"osm","ref":"way/125085664"}
+    ],
+    "gn-301116": [
+      {"name":null,"center":[33.563868,38.927736],"radiusM":47.9,"source":"osm","ref":"way/1445783519"},
+      {"name":null,"center":[33.532132,38.937093],"radiusM":38.4,"source":"osm","ref":"way/1154903442"}
+    ],
+    "gn-301172": [],
+    "gn-301209": [],
+    "gn-301256": [
+      {"name":"Ahmet Ferahlı Parkı","center":[27.368049,37.948511],"radiusM":34.3,"source":"osm","ref":"way/1568366666"}
+    ],
+    "gn-301350": [],
+    "gn-301537": [
+      {"name":null,"center":[36.401874,39.361535],"radiusM":31,"source":"osm","ref":"way/992290962"}
+    ],
+    "gn-301539": [],
+    "gn-301827": [],
+    "gn-301911": [
+      {"name":"Hisar Kalesi","center":[30.27238,38.469338],"radiusM":46.9,"source":"osm","ref":"way/597208851"}
+    ],
+    "gn-301975": [],
+    "gn-302043": [
+      {"name":null,"center":[28.141323,38.467983],"radiusM":71.3,"source":"osm","ref":"way/1567900028"},
+      {"name":null,"center":[28.136518,38.473431],"radiusM":81.9,"source":"osm","ref":"way/1567900041"},
+      {"name":null,"center":[28.13939,38.473233],"radiusM":55.6,"source":"osm","ref":"way/1567900045"},
+      {"name":"Adacık-2","center":[28.167533,38.478933],"radiusM":41.8,"source":"osm","ref":"way/1564375760"},
+      {"name":"Şht. Fevzi Tüzünalp Parkı","center":[28.127139,38.482702],"radiusM":61.8,"source":"osm","ref":"way/391322734"},
+      {"name":"Mimar Ferdi Zeyrek Parkı","center":[28.16289,38.472928],"radiusM":43,"source":"osm","ref":"way/853504095"},
+      {"name":"Gümüşçayı Rekreasyon Alanı","center":[28.16541,38.474092],"radiusM":34.3,"source":"osm","ref":"way/1561990711"},
+      {"name":"Atatürk Kent Meydanı","center":[28.13711,38.487258],"radiusM":41.2,"source":"osm","ref":"way/391255719"},
+      {"name":null,"center":[28.168275,38.481353],"radiusM":34.3,"source":"osm","ref":"way/1564443378"},
+      {"name":"Gümüşçayı Parkı (way/1555118983)","center":[28.161838,38.470898],"radiusM":54.1,"source":"osm","ref":"way/1555118983"}
+    ],
+    "gn-302355": [],
+    "gn-302525": [
+      {"name":"Sakarya Meydan Muharebesi Tarihî Millî Parkı","center":[32.133485,39.58726],"radiusM":143,"source":"osm","ref":"way/1527644089"},
+      {"name":null,"center":[32.132071,39.596688],"radiusM":30.8,"source":"osm","ref":"way/1583765352"},
+      {"name":null,"center":[32.141438,39.569449],"radiusM":37.3,"source":"osm","ref":"way/1425736937"},
+      {"name":"Yunus Emre Parkı (way/712300165)","center":[32.135953,39.583116],"radiusM":31.8,"source":"osm","ref":"way/712300165"},
+      {"name":null,"center":[32.147196,39.560032],"radiusM":39.1,"source":"osm","ref":"way/704239603"},
+      {"name":null,"center":[32.142349,39.574019],"radiusM":34.1,"source":"osm","ref":"way/1344871174"},
+      {"name":null,"center":[32.143668,39.573638],"radiusM":34,"source":"osm","ref":"way/1344871176"},
+      {"name":"Yunus Emre Parkı (way/335347541)","center":[32.128378,39.575761],"radiusM":33.8,"source":"osm","ref":"way/335347541"}
+    ],
+    "gn-302800": [],
+    "gn-302819": [],
+    "gn-302824": [
+      {"name":null,"center":[41.676388,39.974609],"radiusM":54.5,"source":"osm","ref":"way/1019650516"}
+    ],
+    "gn-303195": [
+      {"name":"Osmaniye Zorkun Yaylası Yaban Hayatı Geliştirme Sahası","center":[36.261574,37.046588],"radiusM":148.2,"source":"osm","ref":"way/1353138496"},
+      {"name":"Osmaniye Millet Bahçesi","center":[36.227162,37.063245],"radiusM":51.8,"source":"osm","ref":"way/1354586443"},
+      {"name":"Karaçay Mesire Alanı ve Yürüyüş Yolu","center":[36.275211,37.048775],"radiusM":31.3,"source":"osm","ref":"way/1139166060"},
+      {"name":null,"center":[36.246253,37.073919],"radiusM":28.1,"source":"osm","ref":"way/404707120"}
+    ],
+    "gn-303290": [],
+    "gn-303354": [],
+    "gn-303700": [
+      {"name":null,"center":[27.993706,38.231305],"radiusM":45.6,"source":"osm","ref":"way/381214101"},
+      {"name":"Ödemiş Tayyare Parkı","center":[27.972649,38.228692],"radiusM":43.3,"source":"osm","ref":"way/553488411"},
+      {"name":null,"center":[27.981001,38.235194],"radiusM":33.7,"source":"osm","ref":"way/872295497"}
+    ],
+    "gn-303750": [
+      {"name":null,"center":[41.200965,37.065934],"radiusM":209.6,"source":"osm","ref":"way/1346293583"},
+      {"name":null,"center":[41.193933,37.084321],"radiusM":174.9,"source":"osm","ref":"way/383052674"},
+      {"name":null,"center":[41.220789,37.06771],"radiusM":106.8,"source":"osm","ref":"way/1135006430"},
+      {"name":null,"center":[41.215231,37.065171],"radiusM":49.3,"source":"osm","ref":"way/1092621862"},
+      {"name":null,"center":[41.210631,37.062142],"radiusM":50.8,"source":"osm","ref":"way/720483308"},
+      {"name":null,"center":[41.21923,37.059875],"radiusM":42.2,"source":"osm","ref":"way/1360849411"},
+      {"name":"حديقة قدور بيك","center":[41.230999,37.062557],"radiusM":46.3,"source":"osm","ref":"way/114325612"},
+      {"name":null,"center":[41.198771,37.086588],"radiusM":32.8,"source":"osm","ref":"way/338313018"},
+      {"name":"Park","center":[41.209491,37.081126],"radiusM":40.7,"source":"osm","ref":"way/218869215"},
+      {"name":null,"center":[41.205708,37.089948],"radiusM":33.3,"source":"osm","ref":"way/1295350480"}
+    ],
+    "gn-303798": [
+      {"name":"Nizip Millet Bahçesi","center":[37.809527,37.012813],"radiusM":77.2,"source":"osm","ref":"way/1324151937"},
+      {"name":null,"center":[37.800619,37.013586],"radiusM":46,"source":"osm","ref":"way/220343043"}
+    ],
+    "gn-303827": [
+      {"name":null,"center":[34.684975,37.987245],"radiusM":83.2,"source":"osm","ref":"way/691045060"},
+      {"name":null,"center":[34.680897,37.97985],"radiusM":50.1,"source":"osm","ref":"way/691035629"},
+      {"name":null,"center":[34.669419,37.987934],"radiusM":34.7,"source":"osm","ref":"way/989020245"},
+      {"name":"Kale Parkı","center":[34.678971,37.967066],"radiusM":43.5,"source":"osm","ref":"way/235332171"},
+      {"name":null,"center":[34.694587,37.968124],"radiusM":38,"source":"osm","ref":"way/320703602"},
+      {"name":null,"center":[34.67449,37.98508],"radiusM":34.1,"source":"osm","ref":"way/1555170262"},
+      {"name":"SEYİT ONBAŞI PARKI","center":[34.68794,37.957842],"radiusM":30.2,"source":"osm","ref":"way/320822088"}
+    ],
+    "gn-303831": [
+      {"name":"Nevşehir Millet Bahçesi","center":[34.718668,38.605541],"radiusM":51.7,"source":"osm","ref":"way/1531925637"},
+      {"name":"Kahveci Dağı","center":[34.709761,38.613059],"radiusM":46.4,"source":"osm","ref":"way/1531925629"},
+      {"name":"Kültür Parkı","center":[34.704946,38.618942],"radiusM":53.9,"source":"osm","ref":"way/1423955125"},
+      {"name":null,"center":[34.694677,38.607284],"radiusM":31.2,"source":"osm","ref":"way/1531925623"},
+      {"name":"Bahçelievler Parkı","center":[34.714085,38.633549],"radiusM":31.1,"source":"osm","ref":"way/1000490637"},
+      {"name":null,"center":[34.703038,38.63207],"radiusM":30.3,"source":"osm","ref":"way/1557807346"}
+    ],
+    "gn-303873": [
+      {"name":"Sümer Park","center":[28.325719,37.896735],"radiusM":56.4,"source":"osm","ref":"way/292844875"},
+      {"name":null,"center":[28.336248,37.909455],"radiusM":77.1,"source":"osm","ref":"way/1190965614"},
+      {"name":"Atatürk Parkı","center":[28.321725,37.916069],"radiusM":56,"source":"osm","ref":"way/333883338"},
+      {"name":"Cumhuriyet Parkı","center":[28.328681,37.912096],"radiusM":31.6,"source":"osm","ref":"way/298065195"},
+      {"name":null,"center":[28.315691,37.908071],"radiusM":28.4,"source":"osm","ref":"way/495456548"}
+    ],
+    "gn-304013": [
+      {"name":"Musa Eroğlu Sevgi Parkı","center":[33.441657,36.652871],"radiusM":61.1,"source":"osm","ref":"way/658693168"},
+      {"name":null,"center":[33.440096,36.653261],"radiusM":43.6,"source":"osm","ref":"way/253040894"}
+    ],
+    "gn-304081": [
+      {"name":"Lale Vadisi","center":[41.50002,38.751183],"radiusM":37.8,"source":"osm","ref":"way/692163813"},
+      {"name":"Atatürk Parkı","center":[41.499642,38.745654],"radiusM":42.2,"source":"osm","ref":"way/168013188"}
+    ],
+    "gn-304184": [
+      {"name":null,"center":[28.372917,37.213458],"radiusM":63.9,"source":"osm","ref":"way/696843083"},
+      {"name":null,"center":[28.363787,37.205472],"radiusM":50,"source":"osm","ref":"way/697723742"},
+      {"name":null,"center":[28.375739,37.212428],"radiusM":35.3,"source":"osm","ref":"way/696973928"},
+      {"name":"Uçurum Parkı","center":[28.376947,37.213705],"radiusM":32,"source":"osm","ref":"way/696973921"},
+      {"name":"Nazım Hikmet Parkı","center":[28.348332,37.219764],"radiusM":30.2,"source":"osm","ref":"way/390997790"}
+    ],
+    "gn-304196": [
+      {"name":null,"center":[34.371909,39.05448],"radiusM":33.8,"source":"osm","ref":"relation/21124734"}
+    ],
+    "gn-304355": [
+      {"name":null,"center":[27.793973,37.316172],"radiusM":43.4,"source":"osm","ref":"way/610864746"},
+      {"name":null,"center":[27.794909,37.31642],"radiusM":37.2,"source":"osm","ref":"way/610864747"},
+      {"name":null,"center":[27.793825,37.315435],"radiusM":35.3,"source":"osm","ref":"way/610864745"}
+    ],
+    "gn-304382": [
+      {"name":null,"center":[41.351616,37.418523],"radiusM":29.7,"source":"osm","ref":"way/262502132"}
+    ],
+    "gn-304531": [
+      {"name":"Atatürk Parkı","center":[34.62735,36.793056],"radiusM":67.6,"source":"osm","ref":"relation/3917705"},
+      {"name":"Kültür Parkı","center":[34.611048,36.782141],"radiusM":31.4,"source":"osm","ref":"way/394526768"},
+      {"name":"68'liler Barış Ormanı","center":[34.615293,36.846423],"radiusM":90.3,"source":"osm","ref":"way/1526356619"},
+      {"name":"Mersin Millet Bahçesi Akdeniz","center":[34.628283,36.788547],"radiusM":88.8,"source":"osm","ref":"way/1067129301"},
+      {"name":"Bilge Kaan Parkı ve Spor Tesisi","center":[34.624342,36.848769],"radiusM":78,"source":"osm","ref":"way/303774723"},
+      {"name":"Tırmıl Miting Meydanı","center":[34.662155,36.823311],"radiusM":87.3,"source":"osm","ref":"way/420259295"},
+      {"name":"Mersin Millet Bahçesi Yenişehir","center":[34.617686,36.78647],"radiusM":81.8,"source":"osm","ref":"way/1039302628"},
+      {"name":null,"center":[34.618837,36.835378],"radiusM":64.2,"source":"osm","ref":"way/366771339"},
+      {"name":null,"center":[34.674706,36.822868],"radiusM":28.3,"source":"osm","ref":"way/1269031956"},
+      {"name":null,"center":[34.618137,36.839751],"radiusM":39.6,"source":"osm","ref":"way/674106101"}
+    ],
+    "gn-304612": [
+      {"name":"Göl Park","center":[27.086156,38.592237],"radiusM":70.4,"source":"osm","ref":"way/492998159"},
+      {"name":null,"center":[27.074449,38.607994],"radiusM":64.2,"source":"osm","ref":"way/158249552"},
+      {"name":null,"center":[27.060452,38.61004],"radiusM":63.5,"source":"osm","ref":"way/1222796608"}
+    ],
+    "gn-304782": [
+      {"name":"Marmaris Millî Parkı","center":[28.269349,36.841534],"radiusM":997.3,"source":"osm","ref":"relation/11202937"},
+      {"name":"Fethiye-Kaş Deniz Milli Parkı","center":[28.270252,36.841729],"radiusM":1017.9,"source":"osm","ref":"relation/21238763"},
+      {"name":null,"center":[28.283384,36.849268],"radiusM":47.9,"source":"osm","ref":"way/1216166508"}
+    ],
+    "gn-304797": [
+      {"name":null,"center":[40.737182,37.305465],"radiusM":50.1,"source":"osm","ref":"way/1038606773"},
+      {"name":null,"center":[40.719806,37.306987],"radiusM":33.6,"source":"osm","ref":"way/491793106"},
+      {"name":null,"center":[40.720778,37.325075],"radiusM":30,"source":"osm","ref":"way/1461632603"},
+      {"name":"15 Temmuz Demokrasi ve Şehitler Parkı","center":[40.720452,37.323611],"radiusM":32.9,"source":"osm","ref":"way/172277774"}
+    ],
+    "gn-304827": [
+      {"name":"Spil Dağı Millî Parkı","center":[27.455707,38.587314],"radiusM":1196.9,"source":"osm","ref":"way/126623874"},
+      {"name":null,"center":[27.443983,38.641158],"radiusM":68.4,"source":"osm","ref":"way/654883911"},
+      {"name":"Laleli Yürüyüş Parkı","center":[27.394203,38.615338],"radiusM":29.5,"source":"osm","ref":"way/632752839"},
+      {"name":"Malta Parkı","center":[27.413221,38.613125],"radiusM":29.2,"source":"osm","ref":"way/1303351935"},
+      {"name":"Ulu Park","center":[27.42696,38.613336],"radiusM":32.9,"source":"osm","ref":"way/509669284"},
+      {"name":null,"center":[27.382835,38.608862],"radiusM":40.5,"source":"osm","ref":"way/1495855382"},
+      {"name":"Fatih Parkı","center":[27.433776,38.616104],"radiusM":60.4,"source":"osm","ref":"way/328763199"},
+      {"name":null,"center":[27.391652,38.629752],"radiusM":36.1,"source":"osm","ref":"way/1300129643"},
+      {"name":null,"center":[27.444136,38.637846],"radiusM":34,"source":"osm","ref":"way/654883908"},
+      {"name":null,"center":[27.455996,38.616612],"radiusM":36.3,"source":"osm","ref":"way/394043265"}
+    ],
+    "gn-304854": [
+      {"name":"Türkbeleni Ormanı","center":[31.432971,36.793793],"radiusM":97.7,"source":"osm","ref":"way/82228300"},
+      {"name":null,"center":[31.416336,36.786546],"radiusM":68.9,"source":"osm","ref":"way/587825403"},
+      {"name":null,"center":[31.415757,36.783141],"radiusM":56.5,"source":"osm","ref":"way/1132010909"},
+      {"name":null,"center":[31.443106,36.80145],"radiusM":69.2,"source":"osm","ref":"way/1196326873"},
+      {"name":null,"center":[31.422003,36.782225],"radiusM":29.7,"source":"osm","ref":"way/587825402"},
+      {"name":"Atatürk Kültür Merkezi","center":[31.454003,36.789143],"radiusM":73.2,"source":"osm","ref":"way/587825413"},
+      {"name":"Fidanlık","center":[31.460341,36.794885],"radiusM":29.4,"source":"osm","ref":"way/326198029"},
+      {"name":null,"center":[31.422505,36.776895],"radiusM":38.6,"source":"osm","ref":"way/1222229792"},
+      {"name":null,"center":[31.413182,36.792753],"radiusM":48.6,"source":"osm","ref":"way/587825407"},
+      {"name":null,"center":[31.420673,36.778072],"radiusM":34,"source":"osm","ref":"way/1222229786"}
+    ],
+    "gn-304916": [
+      {"name":"Malazgirt Meydan Muharebesi Tarihi Milli Parkı","center":[42.509676,39.137956],"radiusM":214.7,"source":"osm","ref":"way/170242414"},
+      {"name":null,"center":[42.533176,39.14577],"radiusM":31,"source":"osm","ref":"way/718140939"}
+    ],
+    "gn-304922": [
+      {"name":"Turgut Özal Tabiat Parkı","center":[38.381699,38.351437],"radiusM":74.2,"source":"osm","ref":"way/342536470"},
+      {"name":"100.Yıl Kent Parkı","center":[38.268451,38.327904],"radiusM":79.9,"source":"osm","ref":"way/1106305337"},
+      {"name":null,"center":[38.343254,38.385812],"radiusM":99.7,"source":"osm","ref":"way/1165642921"},
+      {"name":"Beydağı Tabiat Parkı","center":[38.340538,38.337085],"radiusM":35.9,"source":"osm","ref":"way/882795969"},
+      {"name":"Abdullah Gül Parkı","center":[38.296463,38.346825],"radiusM":80,"source":"osm","ref":"way/125769993"},
+      {"name":null,"center":[38.341401,38.384896],"radiusM":84.3,"source":"osm","ref":"way/1165642922"},
+      {"name":null,"center":[38.273016,38.343853],"radiusM":32.3,"source":"osm","ref":"way/297031336"},
+      {"name":"Malatya Millet Bahçesi","center":[38.330453,38.352079],"radiusM":41.7,"source":"osm","ref":"way/691966138"},
+      {"name":"Yeşilyurt Millet Bahçesi","center":[38.273003,38.34385],"radiusM":32.4,"source":"osm","ref":"way/1530047713"},
+      {"name":"Sümer Parkı","center":[38.290094,38.346921],"radiusM":44.5,"source":"osm","ref":"way/220341330"}
+    ],
+    "gn-304964": [
+      {"name":null,"center":[32.110852,36.481131],"radiusM":37.3,"source":"osm","ref":"way/1057653390"},
+      {"name":null,"center":[32.117332,36.488623],"radiusM":34.4,"source":"osm","ref":"way/971899424"}
+    ],
+    "gn-305089": [],
+    "gn-305268": [
+      {"name":"Park Yedigöller","center":[29.976617,39.445699],"radiusM":173.4,"source":"osm","ref":"way/1297286761"},
+      {"name":"Yedigöller Tabiat Parkı","center":[29.973677,39.441157],"radiusM":165.3,"source":"osm","ref":"way/1311637761"},
+      {"name":"Kent Park","center":[29.96917,39.428652],"radiusM":104.9,"source":"osm","ref":"way/313829610"},
+      {"name":"Kütahya Şehzadeler Parkı","center":[29.979913,39.445684],"radiusM":82.1,"source":"osm","ref":"way/1089077176"},
+      {"name":"Ressam Ahmet Yakupoğlu Parkı","center":[29.985892,39.414487],"radiusM":66.2,"source":"osm","ref":"way/312182025"},
+      {"name":null,"center":[29.989319,39.42564],"radiusM":64,"source":"osm","ref":"way/1296473670"},
+      {"name":null,"center":[29.989452,39.453104],"radiusM":36.3,"source":"osm","ref":"way/1311637758"},
+      {"name":null,"center":[29.977169,39.454655],"radiusM":48.8,"source":"osm","ref":"way/1296473714"},
+      {"name":"A101 park","center":[29.979239,39.453346],"radiusM":37.1,"source":"osm","ref":"way/1311637756"},
+      {"name":null,"center":[29.984638,39.454795],"radiusM":35.6,"source":"osm","ref":"way/1349560526"}
+    ],
+    "gn-305359": [
+      {"name":"Kasım Yaman Parkı","center":[27.260155,37.8619],"radiusM":40.8,"source":"osm","ref":"way/551614062"}
+    ],
+    "gn-305532": [
+      {"name":"Atatürk Parkı","center":[41.696651,37.926461],"radiusM":75.2,"source":"osm","ref":"way/462468238"},
+      {"name":"Park","center":[41.698581,37.926981],"radiusM":31.4,"source":"osm","ref":"way/335565176"},
+      {"name":null,"center":[41.700679,37.935776],"radiusM":40.9,"source":"osm","ref":"way/533334641"}
+    ],
+    "gn-305680": [
+      {"name":"Antalya Büyük Şehir Belediyesi Beykonak Sahil Tesisleri","center":[30.305266,36.309179],"radiusM":86.5,"source":"osm","ref":"way/1218028600"}
+    ],
+    "gn-305742": [
+      {"name":"Alparslan Türkeş Parkı","center":[33.090097,39.088211],"radiusM":58.1,"source":"osm","ref":"way/691477830"},
+      {"name":"Olof Palme Parkı","center":[33.071171,39.090212],"radiusM":35.3,"source":"osm","ref":"way/231011437"},
+      {"name":"Mevlana Parkı","center":[33.080163,39.095377],"radiusM":34.6,"source":"osm","ref":"way/231011433"},
+      {"name":null,"center":[33.061721,39.092167],"radiusM":29.2,"source":"osm","ref":"way/691478093"}
+    ],
+    "gn-305750": [],
+    "gn-305810": [
+      {"name":null,"center":[28.643996,38.544238],"radiusM":46.6,"source":"osm","ref":"way/210253134"}
+    ],
+    "gn-306041": [
+      {"name":null,"center":[41.495648,38.196037],"radiusM":99.4,"source":"osm","ref":"way/1290018419"}
+    ],
+    "gn-306112": [
+      {"name":null,"center":[35.826097,37.462613],"radiusM":39.9,"source":"osm","ref":"way/1250185498"},
+      {"name":null,"center":[35.819298,37.451109],"radiusM":30.2,"source":"osm","ref":"way/688993735"}
+    ],
+    "gn-306207": [
+      {"name":"Piknik Alanı","center":[39.841052,38.730538],"radiusM":55.9,"source":"osm","ref":"way/818724247"}
+    ],
+    "gn-306474": [],
+    "gn-306571": [
+      {"name":"Dutlukır Piknik Alanı","center":[32.396425,37.822783],"radiusM":339.6,"source":"osm","ref":"way/254342060"},
+      {"name":"Karatay Lavanta Bahçeleri","center":[32.562425,37.815419],"radiusM":173.1,"source":"osm","ref":"way/1312576343"},
+      {"name":"Karatay Şehir Parkı","center":[32.549177,37.875359],"radiusM":84,"source":"osm","ref":"way/260415201"},
+      {"name":null,"center":[32.447077,37.913983],"radiusM":137.2,"source":"osm","ref":"way/1531694720"},
+      {"name":"Hobi Bahçesi","center":[32.555248,37.81685],"radiusM":130.6,"source":"osm","ref":"way/821396791"},
+      {"name":"Meram Karaaslan Hadimi  Parkı","center":[32.516931,37.809641],"radiusM":100.2,"source":"osm","ref":"way/246809751"},
+      {"name":"Hobi Bahçeleri (way/1233231738)","center":[32.477074,37.953394],"radiusM":59.1,"source":"osm","ref":"way/1233231738"},
+      {"name":null,"center":[32.461939,37.950002],"radiusM":83,"source":"osm","ref":"way/301634312"},
+      {"name":null,"center":[32.431185,37.914418],"radiusM":118.4,"source":"osm","ref":"way/1355332436"},
+      {"name":"Olimpiyat Parkı","center":[32.537156,37.807325],"radiusM":66.2,"source":"osm","ref":"way/273487744"}
+    ],
+    "gn-306626": [
+      {"name":null,"center":[31.879982,36.584845],"radiusM":51.4,"source":"osm","ref":"way/628978480"},
+      {"name":"Picnic Area","center":[31.894537,36.57475],"radiusM":30.7,"source":"osm","ref":"way/211264193"},
+      {"name":null,"center":[31.891056,36.581843],"radiusM":39,"source":"osm","ref":"way/824142415"},
+      {"name":"Konaklı Alaettinoğlu Kültür Parkı","center":[31.886861,36.584218],"radiusM":37.7,"source":"osm","ref":"way/566757411"},
+      {"name":"Hervas Parkı","center":[31.874677,36.585099],"radiusM":30.7,"source":"osm","ref":"way/569022604"},
+      {"name":null,"center":[31.874829,36.585671],"radiusM":32.2,"source":"osm","ref":"way/628978478"}
+    ],
+    "gn-306641": [
+      {"name":"İnciraltı Kent Ormanı","center":[27.061168,38.409238],"radiusM":263.4,"source":"osm","ref":"way/477654579"},
+      {"name":null,"center":[27.068048,38.390922],"radiusM":30.9,"source":"osm","ref":"way/1068317045"},
+      {"name":"Kent Tarihi Parkı","center":[27.127253,38.417105],"radiusM":45.7,"source":"osm","ref":"relation/6040265"},
+      {"name":"Susuzdede Parkı","center":[27.093192,38.399911],"radiusM":34.9,"source":"osm","ref":"relation/14243535"},
+      {"name":null,"center":[27.099528,38.36189],"radiusM":33.4,"source":"osm","ref":"way/852653905"},
+      {"name":"Şirinyer Parkı","center":[27.150183,38.390766],"radiusM":42,"source":"osm","ref":"way/684817631"},
+      {"name":"Karafatma Parkı","center":[27.118814,38.399784],"radiusM":52.9,"source":"osm","ref":"way/226930995"}
+    ],
+    "gn-307084": [
+      {"name":null,"center":[40.58824,37.192146],"radiusM":58.7,"source":"osm","ref":"way/379741849"},
+      {"name":null,"center":[40.588096,37.196732],"radiusM":31.5,"source":"osm","ref":"way/220326777"},
+      {"name":null,"center":[40.608432,37.191605],"radiusM":30.4,"source":"osm","ref":"way/675689363"}
+    ],
+    "gn-307211": [],
+    "gn-307515": [
+      {"name":null,"center":[34.157473,39.146077],"radiusM":81.3,"source":"osm","ref":"way/448737992"},
+      {"name":null,"center":[34.128457,39.144157],"radiusM":45.6,"source":"osm","ref":"way/680743897"},
+      {"name":"Masal Parkı","center":[34.161315,39.153211],"radiusM":43.9,"source":"osm","ref":"relation/17332750"},
+      {"name":"Ahi Evran Külliyesi","center":[34.159398,39.148204],"radiusM":34.9,"source":"osm","ref":"way/448737988"},
+      {"name":null,"center":[34.143382,39.163106],"radiusM":33.7,"source":"osm","ref":"way/680718941"},
+      {"name":"Cacabey Meydanı","center":[34.161211,39.145751],"radiusM":34.5,"source":"osm","ref":"way/128727442"},
+      {"name":null,"center":[34.160485,39.157386],"radiusM":34.1,"source":"osm","ref":"way/1260615525"},
+      {"name":"Gazi Parkı","center":[34.167379,39.138181],"radiusM":31.4,"source":"osm","ref":"way/448873728"},
+      {"name":"Hılla Nilüferli Parkı","center":[34.143978,39.154443],"radiusM":32.6,"source":"osm","ref":"way/680714165"}
+    ],
+    "gn-307623": [],
+    "gn-307654": [
+      {"name":null,"center":[33.510795,39.837466],"radiusM":37.9,"source":"osm","ref":"way/330895343"},
+      {"name":null,"center":[33.484179,39.85293],"radiusM":47.7,"source":"osm","ref":"way/1106036115"},
+      {"name":null,"center":[33.500419,39.839336],"radiusM":56,"source":"osm","ref":"way/547715511"}
+    ],
+    "gn-307657": [],
+    "gn-307677": [
+      {"name":"Adana Seyhan Baraj Gölü Yaban Hayatı Geliştirme Sahası","center":[35.244191,37.06944],"radiusM":333.3,"source":"osm","ref":"way/1353138666"},
+      {"name":null,"center":[35.243504,37.04555],"radiusM":101.5,"source":"osm","ref":"way/1303361515"},
+      {"name":"Sakıp Sabancı Parkı","center":[35.247752,37.052684],"radiusM":74.6,"source":"osm","ref":"way/114229599"},
+      {"name":"Çanakkale ve Adana Şehitleri Parkı","center":[35.25705,37.044408],"radiusM":64.8,"source":"osm","ref":"way/1303366279"},
+      {"name":"Kasım Gülek Çocuk ve Dinlenme Parkı","center":[35.241228,37.045452],"radiusM":55.7,"source":"osm","ref":"way/1303361513"},
+      {"name":null,"center":[35.2522,37.027799],"radiusM":28.1,"source":"osm","ref":"way/1221738207"},
+      {"name":null,"center":[35.237185,37.030283],"radiusM":50.6,"source":"osm","ref":"way/1208240947"},
+      {"name":null,"center":[35.256878,37.053653],"radiusM":29.1,"source":"osm","ref":"way/1233545855"},
+      {"name":null,"center":[35.256195,37.053046],"radiusM":34.3,"source":"osm","ref":"way/1233545854"},
+      {"name":null,"center":[35.250086,37.033263],"radiusM":33.6,"source":"osm","ref":"way/1221738271"}
+    ],
+    "gn-307864": [
+      {"name":"Karataş Parkı","center":[37.125648,36.718026],"radiusM":93.5,"source":"osm","ref":"way/1096656213"},
+      {"name":null,"center":[37.138763,36.706906],"radiusM":37.5,"source":"osm","ref":"way/745614015"},
+      {"name":null,"center":[37.121148,36.711589],"radiusM":28.5,"source":"osm","ref":"way/1150897703"},
+      {"name":null,"center":[37.112265,36.7143],"radiusM":30.2,"source":"osm","ref":"way/1096299009"}
+    ],
+    "gn-308024": [],
+    "gn-308220": [
+      {"name":null,"center":[30.553487,36.604376],"radiusM":167.2,"source":"osm","ref":"way/448935594"},
+      {"name":"Olbia","center":[30.568639,36.600562],"radiusM":53.9,"source":"osm","ref":"way/176923510"},
+      {"name":"Kuğulu Park","center":[30.563531,36.606462],"radiusM":50.7,"source":"osm","ref":"way/577806165"},
+      {"name":"Schwabach","center":[30.570456,36.596884],"radiusM":42.5,"source":"osm","ref":"way/177042328"}
+    ],
+    "gn-308224": [],
+    "gn-308464": [
+      {"name":"Recep Tayyip Erdoğan Millet Bahçesi","center":[35.510399,38.703961],"radiusM":167.5,"source":"osm","ref":"way/1086244513"},
+      {"name":null,"center":[35.530053,38.707678],"radiusM":73.9,"source":"osm","ref":"way/255917630"},
+      {"name":"Anadolu Harikalar Diyarı","center":[35.557097,38.770435],"radiusM":118.1,"source":"osm","ref":"way/395504460"},
+      {"name":"Kadir Has Kültür Parkı","center":[35.493031,38.747383],"radiusM":152.8,"source":"osm","ref":"way/223645168"},
+      {"name":"Karpuzatan Hobi Bahçesi","center":[35.449769,38.766631],"radiusM":29,"source":"osm","ref":"way/258827820"},
+      {"name":null,"center":[35.521754,38.70465],"radiusM":55,"source":"osm","ref":"way/255923052"},
+      {"name":null,"center":[35.519855,38.703041],"radiusM":125.3,"source":"osm","ref":"way/255922391"},
+      {"name":null,"center":[35.49825,38.771693],"radiusM":53,"source":"osm","ref":"way/953307245"},
+      {"name":"İsmail Tarman Parkı","center":[35.449533,38.808675],"radiusM":74.5,"source":"osm","ref":"way/847979813"}
+    ],
+    "gn-308988": [
+      {"name":"Seyirtepesi","center":[27.120851,38.489466],"radiusM":337,"source":"osm","ref":"way/354957578"},
+      {"name":null,"center":[27.146361,38.490751],"radiusM":132.3,"source":"osm","ref":"way/1134230745"},
+      {"name":"Bostanlı Rekreasyon Alanı","center":[27.089214,38.457695],"radiusM":52,"source":"osm","ref":"way/551931940"},
+      {"name":"Kordonboyu","center":[27.139702,38.435985],"radiusM":46.1,"source":"osm","ref":"way/93204922"},
+      {"name":"Dr. Ekrem Akurgal Yaşam Parkı","center":[27.15853,38.477153],"radiusM":64.2,"source":"osm","ref":"way/376080376"},
+      {"name":"Bayraklı Turgut Özal Rekreasyon Alanı","center":[27.159385,38.466433],"radiusM":44.6,"source":"osm","ref":"way/551048415"},
+      {"name":null,"center":[27.085869,38.467334],"radiusM":52.3,"source":"osm","ref":"way/552092347"}
+    ],
+    "gn-309415": [
+      {"name":null,"center":[33.523968,37.712376],"radiusM":154.3,"source":"osm","ref":"way/1545092663"},
+      {"name":"Yarenler Parkı","center":[33.545631,37.704044],"radiusM":95.3,"source":"osm","ref":"way/700676915"},
+      {"name":"Millet Bahcesi","center":[33.526412,37.708108],"radiusM":67.1,"source":"osm","ref":"way/1329169422"}
+    ],
+    "gn-309527": [
+      {"name":null,"center":[33.20451,37.160363],"radiusM":149.4,"source":"osm","ref":"way/781399984"},
+      {"name":null,"center":[33.248597,37.16712],"radiusM":59.9,"source":"osm","ref":"way/1128388538"},
+      {"name":"Karaman Kalesi","center":[33.206256,37.182045],"radiusM":136.5,"source":"osm","ref":"way/175582819"},
+      {"name":"Karaman Aktekke Millet Bahçesi","center":[33.20873,37.182645],"radiusM":53.7,"source":"osm","ref":"way/1128388539"},
+      {"name":null,"center":[33.246125,37.178359],"radiusM":43.9,"source":"osm","ref":"way/1388994331"},
+      {"name":"Erbakan parkı","center":[33.191572,37.183312],"radiusM":37.7,"source":"osm","ref":"way/519142135"},
+      {"name":null,"center":[33.221044,37.168681],"radiusM":41.9,"source":"osm","ref":"way/189521359"},
+      {"name":null,"center":[33.242148,37.164182],"radiusM":43.6,"source":"osm","ref":"way/798151734"},
+      {"name":null,"center":[33.227655,37.180733],"radiusM":29.6,"source":"osm","ref":"way/685079412"},
+      {"name":null,"center":[33.192403,37.184104],"radiusM":33.3,"source":"osm","ref":"way/519142134"}
+    ],
+    "gn-309647": [
+      {"name":null,"center":[43.03747,39.725303],"radiusM":118.1,"source":"osm","ref":"way/863613064"},
+      {"name":null,"center":[43.035186,39.719784],"radiusM":79,"source":"osm","ref":"way/1131925294"}
+    ],
+    "gn-309663": [
+      {"name":null,"center":[40.053438,38.946824],"radiusM":58.4,"source":"osm","ref":"way/352631206"},
+      {"name":null,"center":[40.049942,38.942783],"radiusM":35.6,"source":"osm","ref":"way/352793861"}
+    ],
+    "gn-310004": [],
+    "gn-310641": [],
+    "gn-310855": [
+      {"name":null,"center":[38.645686,37.776721],"radiusM":32.8,"source":"osm","ref":"way/1125626512"},
+      {"name":null,"center":[38.614309,37.804845],"radiusM":38.6,"source":"osm","ref":"way/731261972"}
+    ],
+    "gn-310859": [
+      {"name":"Atatürk Parkı","center":[36.923737,37.557609],"radiusM":60.3,"source":"osm","ref":"way/304512939"},
+      {"name":"Millet Bahçesi","center":[36.912768,37.573131],"radiusM":88.3,"source":"osm","ref":"way/587872250"},
+      {"name":"Muhsin Yazıcıoğlu Parkı","center":[36.931428,37.601976],"radiusM":54.5,"source":"osm","ref":"way/597901345"},
+      {"name":"Aşık Mahsuni Şerif Mesire Alanı","center":[36.922492,37.598416],"radiusM":41.5,"source":"osm","ref":"way/587869965"},
+      {"name":"Kuzey Park","center":[36.883231,37.601637],"radiusM":54.9,"source":"osm","ref":"way/1423241272"},
+      {"name":"12 Şubat Parkı","center":[36.881599,37.588175],"radiusM":43.6,"source":"osm","ref":"way/582203576"},
+      {"name":null,"center":[36.934154,37.602086],"radiusM":34.2,"source":"osm","ref":"way/597901349"},
+      {"name":null,"center":[36.884466,37.593925],"radiusM":40,"source":"osm","ref":"way/280157381"},
+      {"name":null,"center":[36.948044,37.579199],"radiusM":29.2,"source":"osm","ref":"way/482234908"}
+    ],
+    "gn-310892": [],
+    "gn-310907": [],
+    "gn-311046": [
+      {"name":"Gediz Deltası","center":[27.00398,38.453943],"radiusM":837.1,"source":"osm","ref":"relation/1715004"},
+      {"name":"Kültürpark","center":[27.147497,38.429288],"radiusM":133.3,"source":"osm","ref":"way/555908291"},
+      {"name":null,"center":[27.022552,38.492892],"radiusM":118.7,"source":"osm","ref":"way/1368110480"},
+      {"name":"Aydın Erten Rekreasyon Alanı","center":[27.187894,38.409188],"radiusM":130.2,"source":"osm","ref":"way/23615373"},
+      {"name":"Dr. Behçet Uz Rekreasyon Alanı","center":[27.186909,38.418472],"radiusM":98.2,"source":"osm","ref":"way/990839002"}
+    ],
+    "gn-311073": [
+      {"name":"Gökçay Mesire Alanı","center":[30.54489,37.746926],"radiusM":78.9,"source":"osm","ref":"way/1541296481"},
+      {"name":null,"center":[30.519269,37.756415],"radiusM":47.5,"source":"osm","ref":"way/1369690813"},
+      {"name":null,"center":[30.55767,37.789004],"radiusM":69,"source":"osm","ref":"way/1395205108"},
+      {"name":null,"center":[30.547811,37.793745],"radiusM":36.8,"source":"osm","ref":"way/1395205095"},
+      {"name":null,"center":[30.516522,37.774557],"radiusM":86.6,"source":"osm","ref":"way/1424662559"},
+      {"name":null,"center":[30.546471,37.792301],"radiusM":64.6,"source":"osm","ref":"way/1395182635"},
+      {"name":null,"center":[30.518719,37.758095],"radiusM":74.3,"source":"osm","ref":"way/1370932656"},
+      {"name":null,"center":[30.51881,37.777473],"radiusM":54.4,"source":"osm","ref":"way/1424662579"},
+      {"name":null,"center":[30.554886,37.791681],"radiusM":35.3,"source":"osm","ref":"way/1395205115"},
+      {"name":null,"center":[30.550827,37.791153],"radiusM":51.3,"source":"osm","ref":"way/1395205087"}
+    ],
+    "gn-311111": [
+      {"name":"İskenderun Millet Parkı (way/1459749210)","center":[36.155151,36.585338],"radiusM":83.9,"source":"osm","ref":"way/1459749210"},
+      {"name":"İskenderun Millet Parkı (way/1143687252)","center":[36.164575,36.587368],"radiusM":51,"source":"osm","ref":"way/1143687252"},
+      {"name":"İskenderun Millet Parkı (way/311750773)","center":[36.164575,36.587368],"radiusM":51,"source":"osm","ref":"way/311750773"},
+      {"name":null,"center":[36.16361,36.594979],"radiusM":56.6,"source":"osm","ref":"way/311756847"},
+      {"name":null,"center":[36.17433,36.591251],"radiusM":54.1,"source":"osm","ref":"way/363258447"},
+      {"name":null,"center":[36.146531,36.572416],"radiusM":45.7,"source":"osm","ref":"way/266000226"},
+      {"name":null,"center":[36.139588,36.566757],"radiusM":58.6,"source":"osm","ref":"way/265822268"},
+      {"name":null,"center":[36.146889,36.577908],"radiusM":67.9,"source":"osm","ref":"way/266076488"},
+      {"name":null,"center":[36.169376,36.592807],"radiusM":35.7,"source":"osm","ref":"way/306110197"},
+      {"name":null,"center":[36.200937,36.5821],"radiusM":29.3,"source":"osm","ref":"way/701325281"}
+    ],
+    "gn-311314": [],
+    "gn-311453": [],
+    "gn-311553": [],
+    "gn-311665": [
+      {"name":"Iğdır Millet Bahçesi","center":[44.028438,39.935813],"radiusM":50.6,"source":"osm","ref":"way/1258963609"}
+    ],
+    "gn-311704": [
+      {"name":null,"center":[41.864557,37.329317],"radiusM":50,"source":"osm","ref":"way/685729284"}
+    ],
+    "gn-312024": [],
+    "gn-312114": [],
+    "gn-312134": [
+      {"name":null,"center":[38.97794,37.602686],"radiusM":51.3,"source":"osm","ref":"way/1465585324"},
+      {"name":null,"center":[38.952159,37.582546],"radiusM":45.8,"source":"osm","ref":"way/1465585344"}
+    ],
+    "gn-312156": [],
+    "gn-312899": [],
+    "gn-313013": [],
+    "gn-313331": [
+      {"name":null,"center":[42.022598,38.577075],"radiusM":41,"source":"osm","ref":"way/719359734"}
+    ],
+    "gn-314133": [
+      {"name":"Gölbaşı Özel Çevre Koruma Bölgesi","center":[32.834628,39.764868],"radiusM":400.4,"source":"osm","ref":"way/1414447642"},
+      {"name":"Gölbaşı Millet Bahçesi (way/1412594630)","center":[32.810159,39.811415],"radiusM":168.8,"source":"osm","ref":"way/1412594630"},
+      {"name":"Mogan Parkı","center":[32.789491,39.782399],"radiusM":99.8,"source":"osm","ref":"way/292516468"},
+      {"name":"Gölbaşı Millet Bahçesi (relation/19325365)","center":[32.809928,39.810984],"radiusM":127.8,"source":"osm","ref":"relation/19325365"},
+      {"name":"Gölbaşı Şehir Parkı","center":[32.818307,39.795231],"radiusM":73.2,"source":"osm","ref":"way/862513220"},
+      {"name":"Sazlık","center":[32.797639,39.79226],"radiusM":105.4,"source":"osm","ref":"way/367552801"},
+      {"name":null,"center":[32.800272,39.811337],"radiusM":52.6,"source":"osm","ref":"way/752994874"},
+      {"name":"Atatürk Sahil Parkı","center":[32.802496,39.789015],"radiusM":50.3,"source":"osm","ref":"way/479444467"},
+      {"name":"Alparslan Türkeş Parkı","center":[32.806019,39.785053],"radiusM":79.8,"source":"osm","ref":"way/367550360"},
+      {"name":"Papatya Parkı","center":[32.843691,39.78822],"radiusM":38.9,"source":"osm","ref":"way/1362305145"}
+    ],
+    "gn-314136": [
+      {"name":"Gölbaşı Gölleri Tabiat Parkı","center":[37.611435,37.77869],"radiusM":277,"source":"osm","ref":"relation/2125373"},
+      {"name":"Mimar Sinan Parkı","center":[37.657422,37.793027],"radiusM":28.1,"source":"osm","ref":"way/248215089"}
+    ],
+    "gn-314188": [],
+    "gn-314648": [
+      {"name":"Genç Millet Bahçesi","center":[40.532362,38.751446],"radiusM":84.1,"source":"osm","ref":"way/1324635685"}
+    ],
+    "gn-314665": [],
+    "gn-314716": [
+      {"name":"Adna Menderes Yaşam Parkı","center":[29.391938,38.98371],"radiusM":105.9,"source":"osm","ref":"way/789949663"},
+      {"name":null,"center":[29.393862,38.990577],"radiusM":39,"source":"osm","ref":"way/378344719"}
+    ],
+    "gn-314812": [
+      {"name":"Evliya Tepe","center":[32.291989,36.278977],"radiusM":173.6,"source":"osm","ref":"way/338522332"},
+      {"name":"Atatürk Parkı","center":[32.317447,36.26637],"radiusM":33.2,"source":"osm","ref":"way/160505732"},
+      {"name":null,"center":[32.307064,36.273226],"radiusM":43.6,"source":"osm","ref":"way/278713836"},
+      {"name":null,"center":[32.303078,36.27229],"radiusM":37.1,"source":"osm","ref":"way/279915619"}
+    ],
+    "gn-314830": [
+      {"name":"Yeşilvadi","center":[37.373951,37.025165],"radiusM":89.1,"source":"osm","ref":"way/395572313"},
+      {"name":"Alleben Galle Parkı","center":[37.282762,37.070666],"radiusM":84.5,"source":"osm","ref":"way/1421207049"},
+      {"name":"Şahinler Vadisi Parkı","center":[37.331707,37.020776],"radiusM":66.3,"source":"osm","ref":"way/222638235"},
+      {"name":"Şelale Park","center":[37.31487,37.024727],"radiusM":96.5,"source":"osm","ref":"way/345995278"},
+      {"name":"100. Yıl Atatürk Kültür Parkı","center":[37.376239,37.06476],"radiusM":48.2,"source":"osm","ref":"relation/15468316"},
+      {"name":null,"center":[37.273617,37.078627],"radiusM":136.8,"source":"osm","ref":"way/353158155"},
+      {"name":null,"center":[37.400497,37.061855],"radiusM":94,"source":"osm","ref":"way/1144196962"},
+      {"name":"Uzay Parkı","center":[37.35316,37.0634],"radiusM":94.5,"source":"osm","ref":"way/759042766"},
+      {"name":"Çamlık","center":[37.375008,37.047967],"radiusM":72.8,"source":"osm","ref":"way/255544552"},
+      {"name":"Masal Parkı","center":[37.356736,37.063872],"radiusM":91,"source":"osm","ref":"way/222641224"}
+    ],
+    "gn-314903": [],
+    "gn-314967": [
+      {"name":"Şehit Fethi Bey Park","center":[29.121239,36.649036],"radiusM":48.8,"source":"osm","ref":"relation/14025283"},
+      {"name":null,"center":[29.113984,36.654224],"radiusM":39.3,"source":"osm","ref":"way/186285471"},
+      {"name":null,"center":[29.130794,36.64011],"radiusM":42.8,"source":"osm","ref":"way/1192688361"},
+      {"name":null,"center":[29.122459,36.622582],"radiusM":29.1,"source":"osm","ref":"way/1025308067"},
+      {"name":null,"center":[29.109352,36.622652],"radiusM":37.6,"source":"osm","ref":"way/190123844"}
+    ],
+    "gn-315061": [
+      {"name":"22 Eylül Sosyal Tesisleri","center":[26.336924,39.780522],"radiusM":39.7,"source":"osm","ref":"way/1348660530"},
+      {"name":"Ezine Millet Bahçesi","center":[26.334685,39.785078],"radiusM":31.9,"source":"osm","ref":"way/1348658415"}
+    ],
+    "gn-315202": [
+      {"name":"Sazova Bilim Kültür Sanat Parkı","center":[30.476428,39.768081],"radiusM":133.6,"source":"osm","ref":"way/261834480"},
+      {"name":"Kent Park","center":[30.55077,39.772918],"radiusM":83.4,"source":"osm","ref":"way/124431923"},
+      {"name":null,"center":[30.533733,39.811779],"radiusM":44.9,"source":"osm","ref":"way/1460537413"},
+      {"name":null,"center":[30.439017,39.744551],"radiusM":90.5,"source":"osm","ref":"way/1054344940"},
+      {"name":"Cumhuriyet Parkı","center":[30.491549,39.753779],"radiusM":57.4,"source":"osm","ref":"way/373178905"},
+      {"name":"Anıt Parkı","center":[30.529193,39.785745],"radiusM":80,"source":"osm","ref":"way/274993344"},
+      {"name":"Kanlıkavak Parkı","center":[30.494499,39.769141],"radiusM":46.7,"source":"osm","ref":"relation/13232753"},
+      {"name":null,"center":[30.472158,39.748152],"radiusM":99.3,"source":"osm","ref":"way/722236150"},
+      {"name":"Türk Dünyası Dede Korkut Parkı","center":[30.495437,39.764595],"radiusM":81.5,"source":"osm","ref":"way/364179274"},
+      {"name":null,"center":[30.532432,39.745218],"radiusM":86.4,"source":"osm","ref":"way/417808567"}
+    ],
+    "gn-315368": [
+      {"name":"Olimpiyat Millet Bahçesi","center":[41.249643,39.913712],"radiusM":64.6,"source":"osm","ref":"way/422249723"},
+      {"name":"Atatürk Üniversitesi Hobi Bahçeleri","center":[41.244945,39.909802],"radiusM":49.9,"source":"osm","ref":"way/468233459"},
+      {"name":"Atatürk Üniversitesi Botanik Bahçe","center":[41.25176,39.907718],"radiusM":124.2,"source":"osm","ref":"way/250101740"},
+      {"name":null,"center":[41.272764,39.86416],"radiusM":74.2,"source":"osm","ref":"way/1416731001"},
+      {"name":"Park","center":[41.250721,39.878727],"radiusM":69.4,"source":"osm","ref":"way/301441436"},
+      {"name":null,"center":[41.249138,39.881947],"radiusM":73.9,"source":"osm","ref":"way/397238578"},
+      {"name":"Hobi Bahçeleri","center":[41.214603,39.92382],"radiusM":92.2,"source":"osm","ref":"way/795691929"},
+      {"name":"EBB Kentsel Dönüşüm 1. Etap","center":[41.276658,39.907598],"radiusM":77.2,"source":"osm","ref":"way/468247966"},
+      {"name":"Mevlana Vadisi Parkı","center":[41.261134,39.894012],"radiusM":52.9,"source":"osm","ref":"way/392258732"},
+      {"name":"Mehmet Akif Ersoy Parkı","center":[41.263045,39.88459],"radiusM":70.4,"source":"osm","ref":"way/507482024"}
+    ],
+    "gn-315373": [
+      {"name":"Atatürk Parkı","center":[39.474182,39.748542],"radiusM":65.5,"source":"osm","ref":"way/92654750"},
+      {"name":null,"center":[39.513222,39.716171],"radiusM":37,"source":"osm","ref":"way/463332882"},
+      {"name":null,"center":[39.518473,39.742519],"radiusM":36.9,"source":"osm","ref":"way/803426686"},
+      {"name":"Barış Manço Parkı","center":[39.492326,39.750504],"radiusM":56,"source":"osm","ref":"way/662095929"},
+      {"name":null,"center":[39.490883,39.75105],"radiusM":31.4,"source":"osm","ref":"way/1330163976"},
+      {"name":null,"center":[39.462698,39.749561],"radiusM":29.9,"source":"osm","ref":"way/477833424"},
+      {"name":null,"center":[39.509695,39.746083],"radiusM":29.7,"source":"osm","ref":"way/354031775"}
+    ],
+    "gn-315401": [],
+    "gn-315468": [
+      {"name":null,"center":[39.768967,38.256405],"radiusM":43,"source":"osm","ref":"way/590736031"}
+    ],
+    "gn-315498": [
+      {"name":"Atatürk Kültür Parkı Piknik Alanı","center":[34.064777,37.534956],"radiusM":98.5,"source":"osm","ref":"way/682061295"},
+      {"name":null,"center":[34.054376,37.506765],"radiusM":29.5,"source":"osm","ref":"way/684241050"},
+      {"name":null,"center":[34.038913,37.523828],"radiusM":35.1,"source":"osm","ref":"way/684613252"},
+      {"name":null,"center":[34.053594,37.507342],"radiusM":30.5,"source":"osm","ref":"way/684241027"}
+    ],
+    "gn-315515": [
+      {"name":"Erdemli Çamlığı (Talat Göktepe) Tabiat Parkı","center":[34.286951,36.590967],"radiusM":35.9,"source":"osm","ref":"way/366784535"},
+      {"name":"Av. Ahmet Ramazan Özen Parkı (way/598839414)","center":[34.31876,36.604607],"radiusM":33.1,"source":"osm","ref":"way/598839414"}
+    ],
+    "gn-315530": [
+      {"name":"Millet Parkı","center":[43.361219,39.030245],"radiusM":36.5,"source":"osm","ref":"way/1552761952"}
+    ],
+    "gn-315621": [
+      {"name":null,"center":[31.164798,38.99991],"radiusM":62.6,"source":"osm","ref":"way/1163577192"}
+    ],
+    "gn-315639": [],
+    "gn-315697": [],
+    "gn-315720": [
+      {"name":null,"center":[33.236257,39.919776],"radiusM":30.6,"source":"osm","ref":"way/1138651242"},
+      {"name":null,"center":[33.230037,39.9061],"radiusM":36.6,"source":"osm","ref":"way/1574287193"},
+      {"name":null,"center":[33.242813,39.912863],"radiusM":28.3,"source":"osm","ref":"way/307850424"}
+    ],
+    "gn-315795": [
+      {"name":null,"center":[37.203566,38.195238],"radiusM":44,"source":"osm","ref":"way/861032714"},
+      {"name":"Şht. Er Mehmet İnan Parkı","center":[37.190614,38.196288],"radiusM":36.6,"source":"osm","ref":"way/321959956"},
+      {"name":null,"center":[37.215344,38.194068],"radiusM":28.8,"source":"osm","ref":"way/321947751"}
+    ],
+    "gn-315808": [
+      {"name":"Elazığ Kültür Parkı","center":[39.203946,38.671248],"radiusM":128.7,"source":"osm","ref":"way/289994903"},
+      {"name":null,"center":[39.265578,38.678206],"radiusM":65.7,"source":"osm","ref":"way/1470360626"},
+      {"name":null,"center":[39.190698,38.670351],"radiusM":71.8,"source":"osm","ref":"way/973480461"},
+      {"name":null,"center":[39.262904,38.691289],"radiusM":48,"source":"osm","ref":"way/702424707"},
+      {"name":"Kültür Park","center":[39.202182,38.679732],"radiusM":38.2,"source":"osm","ref":"way/253570726"},
+      {"name":null,"center":[39.163736,38.673264],"radiusM":29.8,"source":"osm","ref":"way/289994905"},
+      {"name":null,"center":[39.189058,38.678326],"radiusM":35.5,"source":"osm","ref":"way/574057189"},
+      {"name":null,"center":[39.221749,38.66909],"radiusM":37.3,"source":"osm","ref":"way/1564314132"},
+      {"name":null,"center":[39.267613,38.680984],"radiusM":33.6,"source":"osm","ref":"way/1226180048"},
+      {"name":null,"center":[39.239014,38.677373],"radiusM":36.2,"source":"osm","ref":"way/574369855"}
+    ],
+    "gn-315905": [],
+    "gn-315985": [
+      {"name":"Faruk Serpil Parkı","center":[27.019168,39.590954],"radiusM":58.8,"source":"osm","ref":"way/361316798"},
+      {"name":"Cumhuriyet Parkı","center":[27.029273,39.591489],"radiusM":28.1,"source":"osm","ref":"way/769259307"}
+    ],
+    "gn-316102": [],
+    "gn-316284": [
+      {"name":null,"center":[36.222535,36.836065],"radiusM":50.4,"source":"osm","ref":"way/393549340"},
+      {"name":null,"center":[36.210905,36.831588],"radiusM":28.6,"source":"osm","ref":"way/393549334"}
+    ],
+    "gn-316411": [],
+    "gn-316541": [
+      {"name":null,"center":[40.189294,37.891256],"radiusM":223.9,"source":"osm","ref":"relation/8845709"},
+      {"name":null,"center":[40.19803,37.889458],"radiusM":154,"source":"osm","ref":"way/623113728"},
+      {"name":null,"center":[40.198763,37.87564],"radiusM":132.2,"source":"osm","ref":"way/632506869"},
+      {"name":null,"center":[40.214977,37.878153],"radiusM":156,"source":"osm","ref":"way/633757651"},
+      {"name":null,"center":[40.188016,37.906472],"radiusM":125.6,"source":"osm","ref":"way/632511651"},
+      {"name":null,"center":[40.199466,37.884769],"radiusM":190.2,"source":"osm","ref":"way/632369158"},
+      {"name":null,"center":[40.204299,37.890161],"radiusM":123.1,"source":"osm","ref":"way/623110936"},
+      {"name":null,"center":[40.185684,37.895219],"radiusM":202.8,"source":"osm","ref":"way/935474940"},
+      {"name":null,"center":[40.231341,37.885807],"radiusM":120.4,"source":"osm","ref":"way/716672903"},
+      {"name":null,"center":[40.216699,37.891662],"radiusM":95.4,"source":"osm","ref":"way/582204483"}
+    ],
+    "gn-316542": [
+      {"name":null,"center":[43.659961,39.554998],"radiusM":38.2,"source":"osm","ref":"way/817841939"}
+    ],
+    "gn-316634": [],
+    "gn-316795": [
+      {"name":"Elbiz Parkı","center":[35.484238,38.391784],"radiusM":40.2,"source":"osm","ref":"way/382436242"},
+      {"name":"Develi İlçe Meydanı ve Parkı","center":[35.491872,38.388812],"radiusM":29.1,"source":"osm","ref":"way/382438486"}
+    ],
+    "gn-317109": [
+      {"name":null,"center":[29.12159,37.773975],"radiusM":229.8,"source":"osm","ref":"way/475709423"},
+      {"name":null,"center":[29.129653,37.74717],"radiusM":271.6,"source":"osm","ref":"way/476110223"},
+      {"name":null,"center":[29.128309,37.758434],"radiusM":225.6,"source":"osm","ref":"way/475708648"},
+      {"name":null,"center":[29.112225,37.771036],"radiusM":166.5,"source":"osm","ref":"way/475709422"},
+      {"name":"Çamlık Parkı","center":[29.091258,37.7411],"radiusM":136.5,"source":"osm","ref":"way/305490990"},
+      {"name":null,"center":[29.123684,37.763546],"radiusM":114.8,"source":"osm","ref":"way/475708643"},
+      {"name":"Akvadi Parkı","center":[29.121617,37.797457],"radiusM":106.6,"source":"osm","ref":"way/661591128"},
+      {"name":null,"center":[29.126229,37.793599],"radiusM":151.2,"source":"osm","ref":"way/485441547"},
+      {"name":null,"center":[29.110315,37.737717],"radiusM":106.9,"source":"osm","ref":"way/386569860"},
+      {"name":"İncilipınar Parkı","center":[29.095474,37.760954],"radiusM":56.3,"source":"osm","ref":"way/120916568"}
+    ],
+    "gn-317241": [],
+    "gn-317587": [
+      {"name":"Mezopotamya Parkı","center":[41.719042,37.53996],"radiusM":31.7,"source":"osm","ref":"way/744873370"}
+    ],
+    "gn-317588": [],
+    "gn-317844": [
+      {"name":null,"center":[32.794981,37.565543],"radiusM":72.2,"source":"osm","ref":"way/905142241"}
+    ],
+    "gn-317851": [],
+    "gn-318137": [],
+    "gn-318253": [
+      {"name":null,"center":[42.198248,37.314604],"radiusM":198,"source":"osm","ref":"relation/14618377"},
+      {"name":null,"center":[42.212249,37.314656],"radiusM":81.1,"source":"osm","ref":"relation/14610664"},
+      {"name":null,"center":[42.201597,37.328876],"radiusM":122.7,"source":"osm","ref":"way/658727855"},
+      {"name":null,"center":[42.207345,37.323249],"radiusM":61.6,"source":"osm","ref":"relation/14606948"},
+      {"name":"Bırca Belek Parkı","center":[42.195,37.327632],"radiusM":48,"source":"osm","ref":"way/1096771923"},
+      {"name":null,"center":[42.194052,37.347418],"radiusM":45.4,"source":"osm","ref":"way/1036817431"},
+      {"name":null,"center":[42.206895,37.325379],"radiusM":100,"source":"osm","ref":"relation/14606949"},
+      {"name":null,"center":[42.19198,37.335708],"radiusM":45.8,"source":"osm","ref":"way/1096197458"},
+      {"name":null,"center":[42.203923,37.323524],"radiusM":63.2,"source":"osm","ref":"way/1096818699"},
+      {"name":null,"center":[42.192998,37.329027],"radiusM":74,"source":"osm","ref":"way/1096771933"}
+    ],
+    "gn-318372": [
+      {"name":"Kuvayi Milliye Parkı","center":[28.065281,37.609079],"radiusM":71.4,"source":"osm","ref":"way/453745376"}
+    ],
+    "gn-318668": [
+      {"name":null,"center":[40.076281,36.859974],"radiusM":157.2,"source":"osm","ref":"way/1134995604"},
+      {"name":null,"center":[40.069532,36.847384],"radiusM":49.2,"source":"osm","ref":"way/220176332"},
+      {"name":null,"center":[40.049393,36.859985],"radiusM":43.7,"source":"osm","ref":"way/365463084"}
+    ],
+    "gn-318675": [
+      {"name":"Büyük Atatürk Parkı","center":[35.808774,37.029998],"radiusM":107.8,"source":"osm","ref":"way/318478558"}
+    ],
+    "gn-318755": [],
+    "gn-318766": [
+      {"name":null,"center":[39.453331,38.14632],"radiusM":60.7,"source":"osm","ref":"way/987186640"},
+      {"name":null,"center":[39.473042,38.139225],"radiusM":43.9,"source":"osm","ref":"way/370875965"}
+    ],
+    "gn-319104": [],
+    "gn-319357": [
+      {"name":"Erzurum Çat Yaban Hayatı Geliştirme Sahası","center":[40.960081,39.598915],"radiusM":659.5,"source":"osm","ref":"way/1353138674"},
+      {"name":null,"center":[40.979875,39.612046],"radiusM":32.3,"source":"osm","ref":"way/1385327956"}
+    ],
+    "gn-319528": [],
+    "gn-320004": [
+      {"name":null,"center":[37.285646,37.762134],"radiusM":46.7,"source":"osm","ref":"way/958249811"}
+    ],
+    "gn-320257": [
+      {"name":"Örnekköy Tabiat Parkı","center":[27.107405,38.512368],"radiusM":457.8,"source":"osm","ref":"way/158711264"},
+      {"name":null,"center":[27.07215,38.473011],"radiusM":63.9,"source":"osm","ref":"way/153724162"},
+      {"name":"Şehit Diplomatlar Parkı","center":[27.085868,38.467333],"radiusM":52.4,"source":"osm","ref":"relation/5669337"},
+      {"name":null,"center":[27.060629,38.519336],"radiusM":29.9,"source":"osm","ref":"way/381248809"},
+      {"name":null,"center":[27.062195,38.506036],"radiusM":28.7,"source":"osm","ref":"way/376171959"},
+      {"name":null,"center":[27.080452,38.482798],"radiusM":69.3,"source":"osm","ref":"way/1558078599"},
+      {"name":null,"center":[27.076237,38.48216],"radiusM":50.4,"source":"osm","ref":"way/1558078601"},
+      {"name":null,"center":[27.07822,38.482571],"radiusM":61.9,"source":"osm","ref":"way/1558078600"},
+      {"name":"Doğa Farkındalık Parkı","center":[27.046673,38.496027],"radiusM":38.1,"source":"osm","ref":"way/1356867248"}
+    ],
+    "gn-320369": [],
+    "gn-320392": [],
+    "gn-320448": [
+      {"name":null,"center":[42.255199,39.089932],"radiusM":44.8,"source":"osm","ref":"way/1395526180"}
+    ],
+    "gn-320533": [],
+    "gn-320552": [
+      {"name":null,"center":[32.941662,36.101702],"radiusM":33.3,"source":"osm","ref":"way/609892328"}
+    ],
+    "gn-320557": [
+      {"name":null,"center":[30.063775,39.905624],"radiusM":74.9,"source":"osm","ref":"way/484696774"},
+      {"name":null,"center":[30.065078,39.902583],"radiusM":30,"source":"osm","ref":"way/484696776"},
+      {"name":null,"center":[30.041717,39.901556],"radiusM":37.2,"source":"osm","ref":"way/896786915"},
+      {"name":null,"center":[30.029591,39.895163],"radiusM":41.1,"source":"osm","ref":"way/1082815107"},
+      {"name":null,"center":[30.065589,39.90801],"radiusM":28.3,"source":"osm","ref":"way/484712956"}
+    ],
+    "gn-320581": [
+      {"name":null,"center":[38.528608,37.359828],"radiusM":49.2,"source":"osm","ref":"way/1576033023"},
+      {"name":null,"center":[38.519995,37.364429],"radiusM":33.4,"source":"osm","ref":"way/840420376"}
+    ],
+    "gn-320857": [
+      {"name":"Aşık Veysel Rekreasyon Alanı","center":[27.208596,38.468193],"radiusM":98.2,"source":"osm","ref":"way/152747911"},
+      {"name":null,"center":[27.209269,38.452398],"radiusM":91.2,"source":"osm","ref":"way/153649384"},
+      {"name":null,"center":[27.241475,38.44518],"radiusM":29.6,"source":"osm","ref":"way/1377234975"},
+      {"name":null,"center":[27.2189,38.443418],"radiusM":43.7,"source":"osm","ref":"way/879008544"},
+      {"name":null,"center":[27.218288,38.441888],"radiusM":82.5,"source":"osm","ref":"way/879004489"},
+      {"name":null,"center":[27.224094,38.44263],"radiusM":75.5,"source":"osm","ref":"way/879008238"},
+      {"name":null,"center":[27.254598,38.452123],"radiusM":73.8,"source":"osm","ref":"way/153678596"},
+      {"name":null,"center":[27.192216,38.483448],"radiusM":55.8,"source":"osm","ref":"way/792159491"},
+      {"name":null,"center":[27.22505,38.447355],"radiusM":41.9,"source":"osm","ref":"way/817877934"},
+      {"name":null,"center":[27.220643,38.443402],"radiusM":77.2,"source":"osm","ref":"way/878978986"}
+    ],
+    "gn-320871": [
+      {"name":null,"center":[34.556439,37.896976],"radiusM":57.4,"source":"osm","ref":"way/858915527"},
+      {"name":null,"center":[34.567155,37.911009],"radiusM":63,"source":"osm","ref":"way/753583092"},
+      {"name":null,"center":[34.56505,37.912364],"radiusM":46.7,"source":"osm","ref":"way/753583091"}
+    ],
+    "gn-320879": [
+      {"name":null,"center":[31.066122,38.708992],"radiusM":71.8,"source":"osm","ref":"way/1163590308"},
+      {"name":null,"center":[31.036297,38.725728],"radiusM":70.1,"source":"osm","ref":"way/1501700050"},
+      {"name":"Akcan Parkı","center":[31.047092,38.691643],"radiusM":68.2,"source":"osm","ref":"way/482200491"},
+      {"name":null,"center":[31.036463,38.727816],"radiusM":50.9,"source":"osm","ref":"way/1501700049"},
+      {"name":null,"center":[31.044333,38.719847],"radiusM":52.4,"source":"osm","ref":"way/539610302"},
+      {"name":"Adalet Parkı","center":[31.049398,38.705798],"radiusM":38.3,"source":"osm","ref":"way/298048126"},
+      {"name":null,"center":[31.036495,38.728653],"radiusM":30,"source":"osm","ref":"way/1501700048"}
+    ],
+    "gn-320995": [],
+    "gn-321025": [
+      {"name":null,"center":[42.092107,38.415734],"radiusM":147.4,"source":"osm","ref":"way/1376108014"},
+      {"name":null,"center":[42.086639,38.415468],"radiusM":113.1,"source":"osm","ref":"way/974216270"},
+      {"name":null,"center":[42.092219,38.413207],"radiusM":49.1,"source":"osm","ref":"way/1376108017"},
+      {"name":null,"center":[42.089734,38.413479],"radiusM":61,"source":"osm","ref":"way/1376108016"},
+      {"name":null,"center":[42.087374,38.417441],"radiusM":33.1,"source":"osm","ref":"way/1376108015"}
+    ],
+    "gn-321031": [
+      {"name":null,"center":[40.66165,37.824966],"radiusM":106.4,"source":"osm","ref":"way/728122511"},
+      {"name":null,"center":[40.656331,37.843348],"radiusM":110.2,"source":"osm","ref":"way/579510687"},
+      {"name":null,"center":[40.661318,37.84145],"radiusM":73.6,"source":"osm","ref":"way/539418779"},
+      {"name":null,"center":[40.656855,37.824719],"radiusM":66.9,"source":"osm","ref":"way/728122512"},
+      {"name":null,"center":[40.658473,37.827854],"radiusM":40,"source":"osm","ref":"way/728122509"},
+      {"name":null,"center":[40.659406,37.830083],"radiusM":42.7,"source":"osm","ref":"way/728122508"},
+      {"name":null,"center":[40.634413,37.83647],"radiusM":42.8,"source":"osm","ref":"way/728847390"},
+      {"name":null,"center":[40.649752,37.831477],"radiusM":34.5,"source":"osm","ref":"way/1319855993"},
+      {"name":"Park","center":[40.656458,37.83314],"radiusM":28.6,"source":"osm","ref":"way/649195011"},
+      {"name":null,"center":[40.659661,37.842758],"radiusM":36.3,"source":"osm","ref":"way/1426081357"}
+    ],
+    "gn-321062": [
+      {"name":"Şanlıurfa Birecik Fırat Yaban Hayatı Geliştirme Sahası","center":[37.976456,37.044432],"radiusM":274.2,"source":"osm","ref":"way/1353138668"},
+      {"name":null,"center":[37.974818,37.023258],"radiusM":46.4,"source":"osm","ref":"way/515529642"},
+      {"name":null,"center":[37.974855,37.017236],"radiusM":57.5,"source":"osm","ref":"way/812927717"}
+    ],
+    "gn-321082": [
+      {"name":null,"center":[40.484955,38.893345],"radiusM":47.5,"source":"osm","ref":"way/974042120"},
+      {"name":null,"center":[40.487513,38.907753],"radiusM":48.2,"source":"osm","ref":"way/718855430"},
+      {"name":null,"center":[40.492002,38.898308],"radiusM":36.3,"source":"osm","ref":"way/718855427"},
+      {"name":"Kültür Parkı","center":[40.50118,38.88462],"radiusM":32.8,"source":"osm","ref":"way/231900632"},
+      {"name":null,"center":[40.514386,38.896485],"radiusM":32.9,"source":"osm","ref":"way/659323945"}
+    ],
+    "gn-321136": [
+      {"name":null,"center":[28.132049,39.388874],"radiusM":29.1,"source":"osm","ref":"way/677596585"}
+    ],
+    "gn-321191": [
+      {"name":"Beyşehir Gölü Millî Parkı","center":[31.710278,37.68953],"radiusM":395.8,"source":"osm","ref":"relation/1715974"},
+      {"name":null,"center":[31.720168,37.678006],"radiusM":95.5,"source":"osm","ref":"way/255032209"},
+      {"name":null,"center":[31.712959,37.668581],"radiusM":42.5,"source":"osm","ref":"way/852056039"},
+      {"name":null,"center":[31.719506,37.687526],"radiusM":57.7,"source":"osm","ref":"way/738309361"}
+    ],
+    "gn-321337": [
+      {"name":null,"center":[37.850471,37.689108],"radiusM":32.4,"source":"osm","ref":"way/307847580"}
+    ],
+    "gn-321426": [
+      {"name":"Bergama Millet Bahçesi","center":[27.17491,39.112371],"radiusM":76.7,"source":"osm","ref":"way/1190013041"},
+      {"name":"Zeytinpark","center":[27.18371,39.114454],"radiusM":41.9,"source":"osm","ref":"way/208533458"}
+    ],
+    "gn-321572": [],
+    "gn-321580": [
+      {"name":"Belek Özel Çevre Koruma Bölgesi","center":[31.08721,36.874141],"radiusM":555.8,"source":"osm","ref":"way/1414437300"},
+      {"name":"Voyage Belek Golf & Spa","center":[31.072952,36.847485],"radiusM":87.5,"source":"osm","ref":"way/134372348"},
+      {"name":null,"center":[31.06993,36.848884],"radiusM":38.3,"source":"osm","ref":"way/406928277"},
+      {"name":"Belek halk plaji","center":[31.079926,36.842707],"radiusM":84.8,"source":"osm","ref":"way/1288003331"},
+      {"name":"Atatürk Parkı","center":[31.067911,36.857788],"radiusM":51.5,"source":"osm","ref":"way/1181476895"},
+      {"name":null,"center":[31.071952,36.849626],"radiusM":33.8,"source":"osm","ref":"way/406937044"},
+      {"name":null,"center":[31.07788,36.843078],"radiusM":56.5,"source":"osm","ref":"way/1288030201"},
+      {"name":null,"center":[31.048789,36.853012],"radiusM":66,"source":"osm","ref":"way/43645372"},
+      {"name":null,"center":[31.040735,36.853803],"radiusM":41,"source":"osm","ref":"way/175789797"},
+      {"name":null,"center":[31.04237,36.854999],"radiusM":30.1,"source":"osm","ref":"way/175790474"}
+    ],
+    "gn-321786": [],
+    "gn-321836": [
+      {"name":"İstiklal Kent Parkı","center":[41.092209,37.914413],"radiusM":79.3,"source":"osm","ref":"way/1025144400"},
+      {"name":"Yaşar Kemal Kent Ormanı","center":[41.145106,37.905673],"radiusM":59.3,"source":"osm","ref":"way/273203744"},
+      {"name":"Mavi Yeşil Batman 1. Etap Parkı","center":[41.08595,37.911338],"radiusM":38.9,"source":"osm","ref":"way/1463980757"},
+      {"name":"Esentepe Millet Bahçesi","center":[41.132112,37.909834],"radiusM":34.5,"source":"osm","ref":"way/1211182623"},
+      {"name":"Batman Millet Bahçesi","center":[41.136824,37.888843],"radiusM":36.5,"source":"osm","ref":"way/674052379"},
+      {"name":"Atatürk Parkı","center":[41.131819,37.895448],"radiusM":47.7,"source":"osm","ref":"way/218991345"},
+      {"name":null,"center":[41.177191,37.92032],"radiusM":37.5,"source":"osm","ref":"way/1310005755"},
+      {"name":"Şerzan Kurt Parkı","center":[41.116977,37.870079],"radiusM":44.5,"source":"osm","ref":"way/223646139"},
+      {"name":null,"center":[41.159899,37.858012],"radiusM":60.9,"source":"osm","ref":"way/746371759"},
+      {"name":null,"center":[41.137503,37.87764],"radiusM":31,"source":"osm","ref":"way/287881727"}
+    ],
+    "gn-321929": [],
+    "gn-322051": [
+      {"name":"Banaz Kültür Parki","center":[29.755314,38.738721],"radiusM":51.3,"source":"osm","ref":"way/346221362"}
+    ],
+    "gn-322165": [
+      {"name":"Atatürk Parkı","center":[27.888071,39.643469],"radiusM":87.3,"source":"osm","ref":"way/232036050"},
+      {"name":"Şehitler Parkı","center":[27.895187,39.659751],"radiusM":99.7,"source":"osm","ref":"way/189277723"},
+      {"name":null,"center":[27.925297,39.631727],"radiusM":84.9,"source":"osm","ref":"way/627426218"},
+      {"name":null,"center":[27.869805,39.649752],"radiusM":44.1,"source":"osm","ref":"way/1150367860"},
+      {"name":null,"center":[27.925158,39.629606],"radiusM":81.3,"source":"osm","ref":"way/627394557"},
+      {"name":null,"center":[27.871247,39.647645],"radiusM":70.1,"source":"osm","ref":"way/1150367850"},
+      {"name":"Kuva-yi Milliye Parkı","center":[27.859081,39.653786],"radiusM":35.3,"source":"osm","ref":"way/232387456"},
+      {"name":null,"center":[27.872747,39.648875],"radiusM":39.6,"source":"osm","ref":"way/1150367853"},
+      {"name":null,"center":[27.917742,39.63688],"radiusM":53.7,"source":"osm","ref":"way/1431656620"},
+      {"name":null,"center":[27.868168,39.647832],"radiusM":36.2,"source":"osm","ref":"relation/15545323"}
+    ],
+    "gn-322673": [],
+    "gn-322830": [
+      {"name":"Aydın Tekstil Parkı","center":[27.854931,37.842619],"radiusM":83.1,"source":"osm","ref":"way/623820854"},
+      {"name":"Pınarbaşı Mesire Alanı","center":[27.845503,37.855717],"radiusM":56.3,"source":"osm","ref":"way/623817829"},
+      {"name":null,"center":[27.858492,37.846238],"radiusM":47.7,"source":"osm","ref":"way/623820148"},
+      {"name":null,"center":[27.861091,37.847469],"radiusM":60.7,"source":"osm","ref":"way/729350781"},
+      {"name":"Mimar Sinan Parkı","center":[27.816194,37.856164],"radiusM":66.8,"source":"osm","ref":"way/1273534806"},
+      {"name":"Aytepe Mesire Alanı","center":[27.851063,37.853183],"radiusM":50,"source":"osm","ref":"way/367777977"},
+      {"name":null,"center":[27.816708,37.853732],"radiusM":41.7,"source":"osm","ref":"way/1314235897"},
+      {"name":"Ismet Sezgin Parki","center":[27.834594,37.852578],"radiusM":33.2,"source":"osm","ref":"way/148088965"}
+    ],
+    "gn-323094": [],
+    "gn-323777": [
+      {"name":"Atatürk Kültür Parkı","center":[30.664978,36.884154],"radiusM":100,"source":"osm","ref":"relation/8398636"},
+      {"name":"Dokuma Park","center":[30.675189,36.912582],"radiusM":147.6,"source":"osm","ref":"way/1117204322"},
+      {"name":"Akdeniz Üniversitesi Botanik Bahçesi","center":[30.661755,36.887032],"radiusM":89,"source":"osm","ref":"way/990980675"},
+      {"name":"Akdeniz Kent Parkı","center":[30.658508,36.87714],"radiusM":92.7,"source":"osm","ref":"way/664088933"},
+      {"name":"Atatürk Parkı","center":[30.680941,36.884224],"radiusM":30.1,"source":"osm","ref":"way/159082483"},
+      {"name":null,"center":[30.638344,36.869736],"radiusM":130,"source":"osm","ref":"way/555906866"},
+      {"name":"Karaalioğlu Parkı","center":[30.703666,36.880991],"radiusM":34.3,"source":"osm","ref":"way/110321827"}
+    ],
+    "gn-323779": [
+      {"name":"Hatay Altınözü Yaban Hayatı Geliştirme Sahası","center":[36.206571,36.175882],"radiusM":529.1,"source":"osm","ref":"way/1353138529"},
+      {"name":"Habibi Neccar Dağı Doğa Koruma Alanı","center":[36.180483,36.210641],"radiusM":181.1,"source":"osm","ref":"way/126796177"},
+      {"name":null,"center":[36.165129,36.183315],"radiusM":106.9,"source":"osm","ref":"way/1140679005"},
+      {"name":null,"center":[36.173238,36.194784],"radiusM":128.2,"source":"osm","ref":"way/1140695939"},
+      {"name":null,"center":[36.181384,36.202492],"radiusM":98.9,"source":"osm","ref":"way/1140699273"},
+      {"name":null,"center":[36.179674,36.209842],"radiusM":127.7,"source":"osm","ref":"relation/15450082"},
+      {"name":null,"center":[36.167286,36.215777],"radiusM":58.4,"source":"osm","ref":"way/1140699296"},
+      {"name":null,"center":[36.159726,36.191233],"radiusM":75.1,"source":"osm","ref":"way/1140675143"},
+      {"name":"Atatürk Parkı","center":[36.157177,36.199615],"radiusM":60.4,"source":"osm","ref":"way/258603973"},
+      {"name":"Vali Utku Acun parkı","center":[36.18427,36.223376],"radiusM":98,"source":"osm","ref":"way/1102942250"}
+    ],
+    "gn-323786": [
+      {"name":null,"center":[32.869035,39.839109],"radiusM":272.8,"source":"osm","ref":"relation/11731189"},
+      {"name":null,"center":[32.742286,39.893397],"radiusM":146.9,"source":"osm","ref":"relation/19738260"},
+      {"name":"Mavi Göl Rekreasyon Alanı","center":[32.987354,39.908699],"radiusM":79.7,"source":"osm","ref":"way/385168754"},
+      {"name":null,"center":[32.855086,39.830811],"radiusM":205.4,"source":"osm","ref":"way/1311686589"},
+      {"name":null,"center":[32.760441,39.866068],"radiusM":284,"source":"osm","ref":"way/266749779"},
+      {"name":"Atatürk Çocukları ve Doğal Yaşam Parkı","center":[32.800188,39.950115],"radiusM":165.2,"source":"osm","ref":"way/1402900589"},
+      {"name":null,"center":[32.794333,40.045395],"radiusM":142.1,"source":"osm","ref":"way/1040187745"},
+      {"name":"Kartaltepe Rekreasyon Alanı","center":[32.816519,40.008762],"radiusM":279.6,"source":"osm","ref":"relation/14181856"}
+    ],
+    "gn-323828": [],
+    "gn-324106": [
+      {"name":null,"center":[26.958202,38.802175],"radiusM":71,"source":"osm","ref":"way/763015221"},
+      {"name":"Avcı Ramadan Parkı","center":[26.963034,38.803067],"radiusM":45.9,"source":"osm","ref":"way/763015210"},
+      {"name":null,"center":[26.978057,38.81191],"radiusM":29.1,"source":"osm","ref":"way/1470082503"},
+      {"name":"Kentpark","center":[26.976552,38.790135],"radiusM":82.4,"source":"osm","ref":"way/1470364336"},
+      {"name":"Gazi Mustafa Kemal Atatürk Parkı","center":[26.972655,38.803355],"radiusM":64.5,"source":"osm","ref":"way/1470082501"},
+      {"name":"Doğapark","center":[26.979691,38.80869],"radiusM":34.8,"source":"osm","ref":"way/1470027264"},
+      {"name":"Bahriye Üçok Parkı","center":[26.970657,38.804747],"radiusM":50,"source":"osm","ref":"way/160515021"},
+      {"name":null,"center":[26.963353,38.794362],"radiusM":59.7,"source":"osm","ref":"way/763015989"},
+      {"name":null,"center":[26.96911,38.78673],"radiusM":30.7,"source":"osm","ref":"way/1470364332"},
+      {"name":"Uğur Mumcu Parkı","center":[26.976902,38.808156],"radiusM":29.7,"source":"osm","ref":"way/632604740"}
+    ],
+    "gn-324172": [
+      {"name":"Kenan Evren Parkı","center":[28.524415,38.337743],"radiusM":81.8,"source":"osm","ref":"way/843707280"},
+      {"name":"Fırat Çakıroğlu Parkı","center":[28.52321,38.336429],"radiusM":40.7,"source":"osm","ref":"way/843707784"},
+      {"name":"Turkuaz Kır Bahçesi","center":[28.52218,38.364121],"radiusM":35,"source":"osm","ref":"way/1270690505"},
+      {"name":null,"center":[28.517541,38.360636],"radiusM":28.4,"source":"osm","ref":"way/853504078"},
+      {"name":"Alaşehir Kongresi Çamlık Parkı","center":[28.514973,38.355355],"radiusM":28.5,"source":"osm","ref":"way/843712935"}
+    ],
+    "gn-324190": [
+      {"name":"Abdurrahman Alaettinoğlu Parkı","center":[31.985606,36.544894],"radiusM":33.9,"source":"osm","ref":"way/367818004"},
+      {"name":"100. Yıl Mustafa Kemal Parkı","center":[31.987687,36.543012],"radiusM":39.8,"source":"osm","ref":"way/367818003"},
+      {"name":null,"center":[31.986834,36.555933],"radiusM":29.7,"source":"osm","ref":"way/607409260"}
+    ],
+    "gn-324490": [
+      {"name":null,"center":[31.415613,38.349667],"radiusM":30.1,"source":"osm","ref":"way/452077381"},
+      {"name":null,"center":[31.416719,38.349448],"radiusM":38.7,"source":"osm","ref":"way/1133748238"}
+    ],
+    "gn-324496": [
+      {"name":null,"center":[33.986677,38.371755],"radiusM":163.5,"source":"osm","ref":"way/686198102"},
+      {"name":"Kılıçarslan Parkı","center":[34.042175,38.381283],"radiusM":62.3,"source":"osm","ref":"way/222532253"},
+      {"name":null,"center":[34.038216,38.352146],"radiusM":123.8,"source":"osm","ref":"way/449992325"},
+      {"name":null,"center":[33.974465,38.377821],"radiusM":133.6,"source":"osm","ref":"way/686200517"},
+      {"name":null,"center":[33.982115,38.382037],"radiusM":72.1,"source":"osm","ref":"way/686200488"},
+      {"name":null,"center":[33.980992,38.374538],"radiusM":75.4,"source":"osm","ref":"way/686198103"},
+      {"name":"Recep Tayyip Erdoğan Gençlik Parkı","center":[34.000217,38.366948],"radiusM":36.3,"source":"osm","ref":"way/750405559"},
+      {"name":null,"center":[33.985659,38.37777],"radiusM":76.6,"source":"osm","ref":"way/686200499"},
+      {"name":"Kültür Park","center":[34.011365,38.367964],"radiusM":50.8,"source":"osm","ref":"way/152242910"},
+      {"name":null,"center":[33.99299,38.365984],"radiusM":31.5,"source":"osm","ref":"way/887551882"}
+    ],
+    "gn-324698": [
+      {"name":"Gölet Doğal Yaşam Alanı","center":[27.819008,38.912833],"radiusM":69.3,"source":"osm","ref":"way/1160377263"},
+      {"name":"Necdi Şentürk Şehir Parkı","center":[27.84074,38.918192],"radiusM":58.3,"source":"osm","ref":"way/944174671"},
+      {"name":null,"center":[27.82881,38.923688],"radiusM":33.6,"source":"osm","ref":"way/1160374767"}
+    ],
+    "gn-324768": [
+      {"name":"Seyrantepe Parkı","center":[35.893097,39.663909],"radiusM":39.4,"source":"osm","ref":"way/930648458"},
+      {"name":null,"center":[35.879462,39.65941],"radiusM":32,"source":"osm","ref":"way/930656905"}
+    ],
+    "gn-324859": [],
+    "gn-324944": [
+      {"name":null,"center":[38.921847,36.705979],"radiusM":191.3,"source":"osm","ref":"way/1134987551"},
+      {"name":null,"center":[38.971401,36.70431],"radiusM":201.7,"source":"osm","ref":"way/1134987510"},
+      {"name":null,"center":[38.96698,36.707112],"radiusM":96.5,"source":"osm","ref":"way/1134969044"},
+      {"name":null,"center":[38.933402,36.718376],"radiusM":58,"source":"osm","ref":"way/712003345"},
+      {"name":null,"center":[38.958615,36.699688],"radiusM":70.1,"source":"osm","ref":"way/353488619"}
+    ],
+    "gn-325103": [
+      {"name":null,"center":[42.479004,38.744454],"radiusM":45,"source":"osm","ref":"way/1536463684"},
+      {"name":null,"center":[42.475918,38.748996],"radiusM":40.6,"source":"osm","ref":"way/718783161"}
+    ],
+    "gn-325303": [
+      {"name":"Başkomutan Tarihî Millî Parkı","center":[30.508523,38.736888],"radiusM":996.4,"source":"osm","ref":"way/126607125"},
+      {"name":null,"center":[30.559601,38.766202],"radiusM":34.4,"source":"osm","ref":"way/1152372531"},
+      {"name":null,"center":[30.52117,38.779392],"radiusM":30.5,"source":"osm","ref":"way/310822776"},
+      {"name":null,"center":[30.529982,38.776483],"radiusM":29,"source":"osm","ref":"way/310822779"},
+      {"name":"Bülent Ecevit Millet Bahçesi","center":[30.557896,38.742629],"radiusM":49.1,"source":"osm","ref":"way/1508132373"},
+      {"name":null,"center":[30.512539,38.774433],"radiusM":52,"source":"osm","ref":"way/996854232"},
+      {"name":null,"center":[30.543219,38.727704],"radiusM":38.8,"source":"osm","ref":"way/1576826933"},
+      {"name":null,"center":[30.50998,38.771822],"radiusM":52.9,"source":"osm","ref":"way/425593295"},
+      {"name":null,"center":[30.530393,38.783153],"radiusM":75.1,"source":"osm","ref":"way/478258747"},
+      {"name":null,"center":[30.56417,38.749375],"radiusM":53.2,"source":"osm","ref":"way/1421050593"}
+    ],
+    "gn-325304": [
+      {"name":"Rabia Parkı","center":[36.924931,38.261046],"radiusM":108,"source":"osm","ref":"way/641517200"},
+      {"name":"Afşin Millet Bahçesi","center":[36.929777,38.238661],"radiusM":124.7,"source":"osm","ref":"way/1138662933"},
+      {"name":"Atilla İmamoğlu Parkı","center":[36.937876,38.241285],"radiusM":47.6,"source":"osm","ref":"way/641487464"},
+      {"name":"Atatürk Parkı","center":[36.913588,38.242717],"radiusM":45.6,"source":"osm","ref":"way/199171888"}
+    ],
+    "gn-325330": [
+      {"name":"Mimar Sinan Kültür Parkı","center":[38.268847,37.760645],"radiusM":44.4,"source":"osm","ref":"way/223412531"},
+      {"name":null,"center":[38.257586,37.779861],"radiusM":46.7,"source":"osm","ref":"way/295324405"},
+      {"name":"Koşu Parkı","center":[38.254635,37.761669],"radiusM":28.7,"source":"osm","ref":"way/222765256"}
+    ],
+    "gn-325336": [
+      {"name":"Adilcevaz Parkı","center":[42.749441,38.794908],"radiusM":48.7,"source":"osm","ref":"way/709233142"},
+      {"name":null,"center":[42.734573,38.799378],"radiusM":31.2,"source":"osm","ref":"way/402399483"}
+    ],
+    "gn-325363": [
+      {"name":null,"center":[35.443033,37.012435],"radiusM":216.9,"source":"osm","ref":"way/1192610418"},
+      {"name":null,"center":[35.265945,36.972926],"radiusM":124.1,"source":"osm","ref":"way/471642067"},
+      {"name":null,"center":[35.335005,36.994101],"radiusM":175.3,"source":"osm","ref":"way/25787237"},
+      {"name":"Eski Baraj Parkı","center":[35.330359,37.024944],"radiusM":165.7,"source":"osm","ref":"way/1064340040"},
+      {"name":null,"center":[35.432107,37.007264],"radiusM":94.7,"source":"osm","ref":"way/1192089091"},
+      {"name":null,"center":[35.422373,36.998475],"radiusM":90.3,"source":"osm","ref":"way/1192089096"},
+      {"name":null,"center":[35.29607,36.991807],"radiusM":119.2,"source":"osm","ref":"way/471733201"},
+      {"name":null,"center":[35.409633,36.993605],"radiusM":104.7,"source":"osm","ref":"way/1192728931"},
+      {"name":null,"center":[35.26996,36.974925],"radiusM":61.5,"source":"osm","ref":"way/471640393"}
+    ],
+    "gn-438055": [],
+    "gn-438400": [
+      {"name":"Şehit Er Veysel Yılmaz Parkı","center":[36.212203,36.639324],"radiusM":31.5,"source":"osm","ref":"way/1455400047"}
+    ],
+    "gn-447273": [],
+    "gn-6620290": [
+      {"name":"Sevket Sabancı Park","center":[27.258087,36.995615],"radiusM":35.1,"source":"osm","ref":"way/25365768"},
+      {"name":null,"center":[27.258139,36.995888],"radiusM":33.7,"source":"osm","ref":"way/589658038"}
+    ],
+    "gn-6692524": [
+      {"name":null,"center":[28.724307,36.710407],"radiusM":44.9,"source":"osm","ref":"way/1080044069"}
+    ],
+    "gn-6947637": [
+      {"name":null,"center":[29.132607,40.966426],"radiusM":113.4,"source":"osm","ref":"way/1486246828"},
+      {"name":null,"center":[29.081259,40.984301],"radiusM":115.1,"source":"osm","ref":"way/237176320"},
+      {"name":"Anadolu Adası","center":[29.121495,40.997418],"radiusM":62,"source":"osm","ref":"way/682369069"},
+      {"name":"Mimar Sinan Parkı","center":[29.113091,40.993662],"radiusM":40.4,"source":"osm","ref":"way/626871607"},
+      {"name":"Gold Country","center":[29.143779,40.96886],"radiusM":37.6,"source":"osm","ref":"way/734744959"},
+      {"name":null,"center":[29.124512,41.007848],"radiusM":92.4,"source":"osm","ref":"way/658264566"},
+      {"name":null,"center":[29.169057,40.994943],"radiusM":78.2,"source":"osm","ref":"way/1059218324"}
+    ],
+    "gn-6947639": [
+      {"name":null,"center":[28.817056,41.079298],"radiusM":241.7,"source":"osm","ref":"relation/20444585"},
+      {"name":"Başakşehir Sular Vadisi","center":[28.805445,41.106173],"radiusM":41.1,"source":"osm","ref":"way/384953012"},
+      {"name":"Kayapark Millet Bahçesi","center":[28.76436,41.10799],"radiusM":56.4,"source":"osm","ref":"relation/21475392"},
+      {"name":null,"center":[28.813488,41.112461],"radiusM":114.8,"source":"osm","ref":"way/907146941"},
+      {"name":null,"center":[28.777691,41.096037],"radiusM":139.9,"source":"osm","ref":"way/1314163844"},
+      {"name":"Başakşehir Millet Bahçesi","center":[28.777367,41.120413],"radiusM":125.8,"source":"osm","ref":"way/792165051"},
+      {"name":null,"center":[28.829398,41.122288],"radiusM":131.2,"source":"osm","ref":"way/1471222311"},
+      {"name":null,"center":[28.813338,41.077928],"radiusM":36.8,"source":"osm","ref":"way/907146925"},
+      {"name":null,"center":[28.803676,41.131267],"radiusM":86.3,"source":"osm","ref":"way/907146942"},
+      {"name":null,"center":[28.776789,41.086257],"radiusM":78.8,"source":"osm","ref":"way/744976103"}
+    ],
+    "gn-6947640": [
+      {"name":"Beylikdüzü Yaşam Vadisi (way/822888295)","center":[28.641397,40.998753],"radiusM":85.5,"source":"osm","ref":"way/822888295"},
+      {"name":"Beylikdüzü Yaşam Vadisi (way/260612750)","center":[28.636549,41.006507],"radiusM":65,"source":"osm","ref":"way/260612750"},
+      {"name":"Şehitler Parkı (way/218458576)","center":[28.671381,41.01813],"radiusM":58.3,"source":"osm","ref":"way/218458576"}
+    ],
+    "gn-6947641": [
+      {"name":null,"center":[28.616185,41.020743],"radiusM":254.7,"source":"osm","ref":"way/1547182044"},
+      {"name":null,"center":[28.621659,41.013981],"radiusM":71.9,"source":"osm","ref":"way/1346178419"},
+      {"name":"Kültür Park","center":[28.574595,41.022197],"radiusM":41.1,"source":"osm","ref":"way/219002156"}
+    ],
+    "gn-6955677": [
+      {"name":"Anıtkabir","center":[32.83661,39.92483],"radiusM":36.9,"source":"osm","ref":"relation/15087280"},
+      {"name":"Altınpark","center":[32.881996,39.963876],"radiusM":171.7,"source":"osm","ref":"way/9779358"},
+      {"name":"Başkent Millet Bahçesi","center":[32.835074,39.944896],"radiusM":64.4,"source":"osm","ref":"way/1038047711"},
+      {"name":"Gençlik Parkı","center":[32.848784,39.938004],"radiusM":84.9,"source":"osm","ref":"way/10711293"},
+      {"name":null,"center":[32.836047,39.964673],"radiusM":162.7,"source":"osm","ref":"way/1140426832"},
+      {"name":"30 Ağustos Zafer Parkı","center":[32.806908,39.920355],"radiusM":122,"source":"osm","ref":"relation/16472353"},
+      {"name":"50. Yıl Parkı","center":[32.875322,39.923231],"radiusM":72.4,"source":"osm","ref":"way/897640718"},
+      {"name":"Öveçler Vadisi (way/241344584)","center":[32.831663,39.894588],"radiusM":64.5,"source":"osm","ref":"way/241344584"},
+      {"name":null,"center":[32.913286,39.904057],"radiusM":84.5,"source":"osm","ref":"way/1324352071"}
+    ],
+    "gn-737022": [
+      {"name":null,"center":[31.778799,41.454013],"radiusM":36.5,"source":"osm","ref":"way/1225405497"},
+      {"name":null,"center":[31.762901,41.455014],"radiusM":32.1,"source":"osm","ref":"way/1302653329"}
+    ],
+    "gn-737054": [],
+    "gn-737071": [
+      {"name":"Kazlıçeşme Sahil Parkı","center":[28.910357,40.984958],"radiusM":57.8,"source":"osm","ref":"way/465151276"},
+      {"name":"Çırpıcı Şehir Parkı","center":[28.890905,41.000357],"radiusM":67.9,"source":"osm","ref":"way/466714102"},
+      {"name":null,"center":[28.924573,40.988808],"radiusM":62.8,"source":"osm","ref":"way/516012697"},
+      {"name":"Aytekin Kotil Parkı","center":[28.881777,40.976472],"radiusM":37.2,"source":"osm","ref":"way/465144875"},
+      {"name":null,"center":[28.891039,40.998403],"radiusM":50.4,"source":"osm","ref":"way/901709255"},
+      {"name":"Şehit Esra Tekin-Hakan Tekin Parkı","center":[28.911824,40.988797],"radiusM":41.2,"source":"osm","ref":"way/563075923"},
+      {"name":"Baruthane Millet Bahçesi","center":[28.85888,40.974763],"radiusM":68.4,"source":"osm","ref":"way/897677482"}
+    ],
+    "gn-737081": [
+      {"name":"Aygaz Parkı","center":[29.012616,41.204191],"radiusM":84.9,"source":"osm","ref":"way/274567156"},
+      {"name":null,"center":[29.038632,41.215672],"radiusM":55.5,"source":"osm","ref":"way/727195645"},
+      {"name":"Doruk Parkı","center":[29.027745,41.215843],"radiusM":32.1,"source":"osm","ref":"way/718392637"},
+      {"name":null,"center":[29.039812,41.206707],"radiusM":30.3,"source":"osm","ref":"way/718365112"},
+      {"name":null,"center":[29.022099,41.200782],"radiusM":29.2,"source":"osm","ref":"way/355450943"}
+    ],
+    "gn-737421": [
+      {"name":null,"center":[39.851511,40.96268],"radiusM":39.8,"source":"osm","ref":"way/1306202323"},
+      {"name":null,"center":[39.86243,40.956513],"radiusM":33.9,"source":"osm","ref":"way/468034181"},
+      {"name":null,"center":[39.840402,40.968874],"radiusM":33.4,"source":"osm","ref":"way/465064973"}
+    ],
+    "gn-737611": [
+      {"name":"Babasultan Parkı","center":[29.645399,40.266798],"radiusM":62.6,"source":"osm","ref":"way/191955176"},
+      {"name":null,"center":[29.655404,40.278785],"radiusM":36.4,"source":"osm","ref":"way/1326493450"}
+    ],
+    "gn-737961": [
+      {"name":null,"center":[29.78533,40.781457],"radiusM":131,"source":"osm","ref":"way/1152688238"},
+      {"name":null,"center":[29.788367,40.771756],"radiusM":90.3,"source":"osm","ref":"way/1304311704"},
+      {"name":null,"center":[29.779332,40.747849],"radiusM":58.1,"source":"osm","ref":"way/1383851408"},
+      {"name":null,"center":[29.779815,40.77188],"radiusM":86.8,"source":"osm","ref":"way/1304311705"},
+      {"name":null,"center":[29.795844,40.774584],"radiusM":51.7,"source":"osm","ref":"way/1304143832"},
+      {"name":null,"center":[29.782919,40.748805],"radiusM":52.9,"source":"osm","ref":"way/1327217888"},
+      {"name":null,"center":[29.801284,40.768076],"radiusM":74.8,"source":"osm","ref":"way/1153718880"},
+      {"name":null,"center":[29.768345,40.771811],"radiusM":30.7,"source":"osm","ref":"way/1154573824"},
+      {"name":null,"center":[29.802608,40.780552],"radiusM":48.8,"source":"osm","ref":"way/1302869165"}
+    ],
+    "gn-738025": [
+      {"name":"Panjin Parkı","center":[29.275224,40.659314],"radiusM":49.2,"source":"osm","ref":"way/252759324"},
+      {"name":"Park","center":[29.252472,40.658159],"radiusM":47.5,"source":"osm","ref":"way/308715329"},
+      {"name":"Yalova Millî Egemenlik Ormanı","center":[29.279189,40.652285],"radiusM":74.5,"source":"osm","ref":"way/166371572"},
+      {"name":"AĞAÇ MÜZESİ","center":[29.248788,40.657182],"radiusM":59.1,"source":"osm","ref":"way/1289713685"},
+      {"name":null,"center":[29.269524,40.659248],"radiusM":45.6,"source":"osm","ref":"way/765606443"},
+      {"name":null,"center":[29.26364,40.634154],"radiusM":28.7,"source":"osm","ref":"way/1306173495"},
+      {"name":null,"center":[29.266985,40.641505],"radiusM":36.2,"source":"osm","ref":"way/760493260"},
+      {"name":"Mahaçkala Parkı","center":[29.274456,40.65809],"radiusM":34.9,"source":"osm","ref":"way/124967168"}
+    ],
+    "gn-738064": [
+      {"name":null,"center":[28.690473,40.994666],"radiusM":303.3,"source":"osm","ref":"way/218904305"},
+      {"name":"Yakuplu Kent Ormanı","center":[28.668772,41.004358],"radiusM":84.6,"source":"osm","ref":"way/218714453"},
+      {"name":null,"center":[28.662494,41.009548],"radiusM":73.2,"source":"osm","ref":"way/1326094320"},
+      {"name":null,"center":[28.679547,40.993792],"radiusM":38.3,"source":"osm","ref":"way/1046613462"},
+      {"name":null,"center":[28.669156,41.0075],"radiusM":49.1,"source":"osm","ref":"way/1332598277"},
+      {"name":null,"center":[28.702991,40.980983],"radiusM":59.4,"source":"osm","ref":"way/1216105664"},
+      {"name":null,"center":[28.668875,40.979579],"radiusM":28.4,"source":"osm","ref":"way/524929798"},
+      {"name":null,"center":[28.655042,40.983064],"radiusM":47.9,"source":"osm","ref":"way/219004870"},
+      {"name":null,"center":[28.656427,40.987734],"radiusM":46.9,"source":"osm","ref":"way/219004832"},
+      {"name":null,"center":[28.677071,41.006613],"radiusM":38.8,"source":"osm","ref":"way/1046613444"}
+    ],
+    "gn-738167": [
+      {"name":null,"center":[35.465077,41.138027],"radiusM":61,"source":"osm","ref":"way/489567350"},
+      {"name":null,"center":[35.470509,41.139572],"radiusM":29,"source":"osm","ref":"way/489567340"}
+    ],
+    "gn-738228": [
+      {"name":null,"center":[39.276831,41.048857],"radiusM":31.6,"source":"osm","ref":"way/458928409"}
+    ],
+    "gn-738251": [],
+    "gn-738329": [
+      {"name":"Büyük Çamlıca","center":[29.06856,41.026599],"radiusM":36.2,"source":"osm","ref":"relation/9948513"},
+      {"name":"Dolmabahçe Sarayı Yerleşkesi","center":[28.999543,41.039166],"radiusM":65.1,"source":"osm","ref":"way/1423624923"},
+      {"name":"Gülhane Parkı","center":[28.980339,41.012826],"radiusM":95.2,"source":"osm","ref":"way/25542618"},
+      {"name":"Özgürlük Parkı","center":[29.053804,40.979267],"radiusM":57,"source":"osm","ref":"way/177436492"},
+      {"name":"Dolmabahçe Sarayı","center":[28.999555,41.039161],"radiusM":65.3,"source":"osm","ref":"way/24826707"},
+      {"name":null,"center":[29.040342,41.042879],"radiusM":34.5,"source":"osm","ref":"way/377198366"},
+      {"name":null,"center":[28.991198,41.043994],"radiusM":32.1,"source":"osm","ref":"way/886660636"},
+      {"name":"Taksim Gezi Parkı","center":[28.987289,41.038519],"radiusM":31.6,"source":"osm","ref":"way/4471925"}
+    ],
+    "gn-738349": [
+      {"name":null,"center":[37.291113,41.126041],"radiusM":45.5,"source":"osm","ref":"way/478683904"}
+    ],
+    "gn-738377": [
+      {"name":"Ümraniye Millet Bahçesi","center":[29.119653,41.042083],"radiusM":95.2,"source":"osm","ref":"way/856325885"},
+      {"name":"Ümraniye Osmangazi Millet Bahçesi","center":[29.15939,41.011075],"radiusM":45.5,"source":"osm","ref":"way/244121598"},
+      {"name":"Şehit Üsteğmen Arif Kalafat Doğa Parkı","center":[29.192249,41.029812],"radiusM":46.2,"source":"osm","ref":"way/453534272"},
+      {"name":null,"center":[29.139205,41.038174],"radiusM":45.5,"source":"osm","ref":"way/1478762859"},
+      {"name":null,"center":[29.145954,41.046298],"radiusM":76.3,"source":"osm","ref":"way/1478762862"}
+    ],
+    "gn-738618": [
+      {"name":null,"center":[36.075223,40.387535],"radiusM":48.3,"source":"osm","ref":"way/885107793"},
+      {"name":"Piknik Alanı","center":[36.064459,40.377248],"radiusM":30.6,"source":"osm","ref":"way/882003376"}
+    ],
+    "gn-738648": [
+      {"name":null,"center":[39.681103,41.001123],"radiusM":104.6,"source":"osm","ref":"way/1365564561"},
+      {"name":null,"center":[39.755934,40.972633],"radiusM":69.9,"source":"osm","ref":"way/1473333863"},
+      {"name":null,"center":[39.686474,41.000854],"radiusM":34.9,"source":"osm","ref":"way/377508493"},
+      {"name":"Çamoba Botanik Parkı","center":[39.708855,40.985535],"radiusM":101.8,"source":"osm","ref":"way/464792967"},
+      {"name":"Karşıyaka Vadisi","center":[39.685907,40.993549],"radiusM":38,"source":"osm","ref":"way/464123990"},
+      {"name":null,"center":[39.741583,40.987333],"radiusM":45.3,"source":"osm","ref":"way/1473355936"},
+      {"name":"Ganita Parkı","center":[39.73008,41.009163],"radiusM":55.3,"source":"osm","ref":"relation/16175531"},
+      {"name":null,"center":[39.728652,40.973823],"radiusM":70.2,"source":"osm","ref":"way/1473355952"},
+      {"name":null,"center":[39.720636,40.974182],"radiusM":61.7,"source":"osm","ref":"way/1473401067"},
+      {"name":null,"center":[39.738239,40.988488],"radiusM":30.1,"source":"osm","ref":"way/1473355937"}
+    ],
+    "gn-738662": [
+      {"name":"Kastamonu Tosya Gavurdağı Yaban Hayatı Geliştirme Sahası","center":[34.01397,41.035203],"radiusM":305.4,"source":"osm","ref":"way/1353138690"}
+    ],
+    "gn-738743": [
+      {"name":null,"center":[36.548818,40.289905],"radiusM":61,"source":"osm","ref":"relation/8669388"},
+      {"name":null,"center":[36.548376,40.336545],"radiusM":29.1,"source":"osm","ref":"way/620665543"},
+      {"name":null,"center":[36.553571,40.327839],"radiusM":54,"source":"osm","ref":"way/1465252050"},
+      {"name":null,"center":[36.561621,40.32677],"radiusM":31.3,"source":"osm","ref":"way/1078962754"},
+      {"name":null,"center":[36.547154,40.294442],"radiusM":34.5,"source":"osm","ref":"way/397068036"}
+    ],
+    "gn-738753": [],
+    "gn-738803": [
+      {"name":null,"center":[36.975021,41.216344],"radiusM":157,"source":"osm","ref":"way/428284051"},
+      {"name":null,"center":[36.980555,41.203655],"radiusM":129.5,"source":"osm","ref":"way/429367066"},
+      {"name":null,"center":[36.965565,41.199968],"radiusM":101,"source":"osm","ref":"way/435132431"},
+      {"name":null,"center":[36.966865,41.204233],"radiusM":55,"source":"osm","ref":"way/429367067"},
+      {"name":null,"center":[36.972963,41.21421],"radiusM":67.9,"source":"osm","ref":"way/421134185"},
+      {"name":null,"center":[36.968923,41.200488],"radiusM":49.8,"source":"osm","ref":"way/422625504"},
+      {"name":null,"center":[36.978769,41.208102],"radiusM":46.7,"source":"osm","ref":"way/428282724"}
+    ],
+    "gn-738858": [
+      {"name":"Büyükçekmece Gölü Doğal Yaşam Parkı","center":[28.558693,41.037625],"radiusM":152.7,"source":"osm","ref":"way/1349971968"}
+    ],
+    "gn-738907": [],
+    "gn-738927": [
+      {"name":"Tekirdağ Millet Bahçesi","center":[27.493847,40.955087],"radiusM":40.9,"source":"osm","ref":"relation/15753071"},
+      {"name":null,"center":[27.537376,40.986751],"radiusM":70.9,"source":"osm","ref":"way/1258456995"},
+      {"name":"Barış ve Özgürlük Parkı","center":[27.523604,40.978272],"radiusM":28.3,"source":"osm","ref":"way/1091390494"}
+    ],
+    "gn-739015": [
+      {"name":null,"center":[36.328484,40.758309],"radiusM":36.2,"source":"osm","ref":"way/858618717"}
+    ],
+    "gn-739061": [],
+    "gn-739209": [],
+    "gn-739215": [],
+    "gn-739236": [],
+    "gn-739251": [
+      {"name":null,"center":[35.657652,40.833679],"radiusM":89.4,"source":"osm","ref":"way/1556553420"},
+      {"name":null,"center":[35.63678,40.840738],"radiusM":48.1,"source":"osm","ref":"way/1554188685"},
+      {"name":null,"center":[35.654201,40.833298],"radiusM":34,"source":"osm","ref":"relation/21361703"},
+      {"name":null,"center":[35.658788,40.82502],"radiusM":42.8,"source":"osm","ref":"way/693414457"},
+      {"name":null,"center":[35.661769,40.824642],"radiusM":37.8,"source":"osm","ref":"way/693439704"},
+      {"name":"Mostar Parkı","center":[35.643372,40.836628],"radiusM":48.4,"source":"osm","ref":"way/674255433"},
+      {"name":null,"center":[35.646309,40.822116],"radiusM":30.3,"source":"osm","ref":"way/1550431823"},
+      {"name":null,"center":[35.65982,40.824422],"radiusM":34.9,"source":"osm","ref":"way/693414454"},
+      {"name":null,"center":[35.644622,40.828029],"radiusM":30.3,"source":"osm","ref":"way/1547783773"},
+      {"name":"Ertuğrul Gazi Parkı","center":[35.635235,40.833446],"radiusM":33.1,"source":"osm","ref":"way/673723955"}
+    ],
+    "gn-739549": [
+      {"name":"Sütlüce-3 Parkı","center":[28.948957,41.055809],"radiusM":90.5,"source":"osm","ref":"relation/17526861"},
+      {"name":"Beşiktaş Millet Bahçesi","center":[29.007407,41.09537],"radiusM":98.8,"source":"osm","ref":"way/1394090867"},
+      {"name":"Maçka Demokrasi Parkı","center":[28.994507,41.042588],"radiusM":62.2,"source":"osm","ref":"way/26970150"},
+      {"name":"Hasbahçe Mesire Alanı","center":[28.968223,41.076587],"radiusM":65.2,"source":"osm","ref":"way/559113185"},
+      {"name":"Gabdullah Tugay Parkı (way/884500207)","center":[28.94374,41.063192],"radiusM":73.8,"source":"osm","ref":"way/884500207"},
+      {"name":"Silahtar Ağa Parkı","center":[28.944192,41.060292],"radiusM":42.1,"source":"osm","ref":"way/467181505"},
+      {"name":"Sadabat Mesire 2 (way/224870845)","center":[28.954007,41.066253],"radiusM":51.5,"source":"osm","ref":"way/224870845"},
+      {"name":"Sadabat Mesire 2 (way/1073977604)","center":[28.958438,41.067161],"radiusM":52.2,"source":"osm","ref":"way/1073977604"}
+    ],
+    "gn-739600": [
+      {"name":null,"center":[35.16464,42.03354],"radiusM":199.7,"source":"osm","ref":"way/891188787"},
+      {"name":null,"center":[35.172802,42.03506],"radiusM":122.2,"source":"osm","ref":"way/891189361"},
+      {"name":null,"center":[35.177394,42.025784],"radiusM":97.7,"source":"osm","ref":"way/892411642"},
+      {"name":null,"center":[35.182742,42.023772],"radiusM":91.8,"source":"osm","ref":"way/891790675"},
+      {"name":null,"center":[35.163566,42.036599],"radiusM":95.9,"source":"osm","ref":"way/892413353"},
+      {"name":null,"center":[35.186119,42.02944],"radiusM":81.7,"source":"osm","ref":"way/891521217"},
+      {"name":null,"center":[35.19125,42.031911],"radiusM":66.7,"source":"osm","ref":"way/891182878"},
+      {"name":null,"center":[35.166958,42.02661],"radiusM":52.9,"source":"osm","ref":"way/890582991"},
+      {"name":null,"center":[35.177505,42.037883],"radiusM":74.7,"source":"osm","ref":"way/890585160"},
+      {"name":null,"center":[35.19105,42.02748],"radiusM":81.7,"source":"osm","ref":"way/891183884"}
+    ],
+    "gn-739634": [
+      {"name":"Silivri Millet Bahçesi","center":[28.25535,41.077233],"radiusM":69.9,"source":"osm","ref":"way/1295530289"},
+      {"name":null,"center":[28.262262,41.089295],"radiusM":47.9,"source":"osm","ref":"way/847302024"},
+      {"name":"Silivri Belediyesi Parkı","center":[28.258624,41.086554],"radiusM":40,"source":"osm","ref":"way/1231332187"},
+      {"name":null,"center":[28.260809,41.089162],"radiusM":43.2,"source":"osm","ref":"way/847302023"},
+      {"name":null,"center":[28.243458,41.082503],"radiusM":38,"source":"osm","ref":"way/1295530321"},
+      {"name":"Silivri Kalepark","center":[28.248345,41.069589],"radiusM":34.3,"source":"osm","ref":"way/1419056225"},
+      {"name":null,"center":[28.232867,41.078451],"radiusM":33,"source":"osm","ref":"way/1175336713"}
+    ],
+    "gn-739636": [
+      {"name":null,"center":[29.606773,41.176151],"radiusM":48.5,"source":"osm","ref":"way/886935479"},
+      {"name":"Ağlayan Kaya Mesire Alanı","center":[29.623259,41.177755],"radiusM":38.1,"source":"osm","ref":"way/1223137531"},
+      {"name":"Vadi İçi Parkı","center":[29.612469,41.179187],"radiusM":34.7,"source":"osm","ref":"way/693972125"}
+    ],
+    "gn-739914": [],
+    "gn-740088": [],
+    "gn-740230": [
+      {"name":null,"center":[30.255955,40.688977],"radiusM":38.7,"source":"osm","ref":"way/583039927"}
+    ],
+    "gn-740264": [
+      {"name":"Batı Park","center":[36.332285,41.321459],"radiusM":91.4,"source":"osm","ref":"relation/15052273"},
+      {"name":"Doğu Park","center":[36.361539,41.275979],"radiusM":105.3,"source":"osm","ref":"way/309226697"},
+      {"name":"Millet Bahçesi","center":[36.356323,41.269676],"radiusM":127.4,"source":"osm","ref":"way/824939717"},
+      {"name":"Sahil Park","center":[36.343356,41.287534],"radiusM":45.3,"source":"osm","ref":"way/310953199"},
+      {"name":"Eğitim Parkı","center":[36.322079,41.287022],"radiusM":53.6,"source":"osm","ref":"way/492839748"},
+      {"name":"Kültür Parkı","center":[36.333684,41.297533],"radiusM":41.8,"source":"osm","ref":"way/499335007"},
+      {"name":null,"center":[36.288235,41.288664],"radiusM":33.9,"source":"osm","ref":"way/333849298"},
+      {"name":"Kefeli Park","center":[36.349299,41.265011],"radiusM":55.7,"source":"osm","ref":"way/498534379"},
+      {"name":"Evcil Hayvan Parkı","center":[36.352242,41.280326],"radiusM":49.2,"source":"osm","ref":"way/425417691"},
+      {"name":"Adnan Kahveci Parkı","center":[36.332717,41.300417],"radiusM":33.9,"source":"osm","ref":"way/499335014"}
+    ],
+    "gn-740430": [
+      {"name":null,"center":[32.686877,41.250456],"radiusM":72.5,"source":"osm","ref":"way/1026024370"},
+      {"name":null,"center":[32.681354,41.246306],"radiusM":33.4,"source":"osm","ref":"way/658376114"}
+    ],
+    "gn-740483": [
+      {"name":null,"center":[40.529531,41.026498],"radiusM":52.6,"source":"osm","ref":"way/362008132"}
+    ],
+    "gn-740881": [],
+    "gn-740883": [
+      {"name":"Kent Park","center":[34.803585,40.970487],"radiusM":40.9,"source":"osm","ref":"way/1296980254"},
+      {"name":"Tabiat Parkı","center":[34.796344,40.965862],"radiusM":44.6,"source":"osm","ref":"way/491604791"}
+    ],
+    "gn-741045": [
+      {"name":null,"center":[29.314029,40.500455],"radiusM":66.4,"source":"osm","ref":"way/445669269"}
+    ],
+    "gn-741100": [
+      {"name":null,"center":[37.893928,40.949043],"radiusM":98.1,"source":"osm","ref":"way/621764964"},
+      {"name":"Ordu Boztepe Tesisleri & Mesire Alanı","center":[37.85953,40.991798],"radiusM":37.4,"source":"osm","ref":"way/503234303"},
+      {"name":null,"center":[37.889299,40.984192],"radiusM":45.1,"source":"osm","ref":"way/224350096"},
+      {"name":null,"center":[37.923884,40.982108],"radiusM":116.1,"source":"osm","ref":"way/1075810432"},
+      {"name":"Durugöl Tabiat Parkı","center":[37.921804,40.980904],"radiusM":54,"source":"osm","ref":"relation/20380020"},
+      {"name":null,"center":[37.884548,40.984801],"radiusM":38.5,"source":"osm","ref":"relation/11175940"},
+      {"name":null,"center":[37.890957,40.984075],"radiusM":37.3,"source":"osm","ref":"way/1306587124"},
+      {"name":null,"center":[37.912566,40.96852],"radiusM":48.9,"source":"osm","ref":"way/677288474"},
+      {"name":"Çamlı Köşk Park","center":[37.872537,41.001954],"radiusM":53.8,"source":"osm","ref":"way/1306587160"}
+    ],
+    "gn-741160": [
+      {"name":"Erzurum Oltu Yaban Hayatı Geliştirme Sahası","center":[42.003776,40.528386],"radiusM":1099.2,"source":"osm","ref":"way/1353138676"},
+      {"name":null,"center":[41.983295,40.548174],"radiusM":38.8,"source":"osm","ref":"way/1118149554"},
+      {"name":null,"center":[41.990692,40.543236],"radiusM":32.9,"source":"osm","ref":"way/490652414"}
+    ],
+    "gn-741240": [
+      {"name":null,"center":[40.256172,40.941034],"radiusM":59.1,"source":"osm","ref":"way/899341580"},
+      {"name":null,"center":[40.252703,40.938839],"radiusM":61.8,"source":"osm","ref":"way/899341582"}
+    ],
+    "gn-741304": [],
+    "gn-741347": [
+      {"name":"Ankara Nallıhan Saçak Yaban Hayatı Geliştirme Sahası","center":[31.330181,40.176734],"radiusM":270.9,"source":"osm","ref":"way/1353138507"},
+      {"name":"Nallıhan Millet Bahçesi","center":[31.344446,40.190755],"radiusM":64.6,"source":"osm","ref":"way/1467673454"}
+    ],
+    "gn-741385": [
+      {"name":null,"center":[28.394879,40.036566],"radiusM":56.7,"source":"osm","ref":"way/1323892721"},
+      {"name":null,"center":[28.39895,40.04114],"radiusM":44.2,"source":"osm","ref":"way/1323892726"},
+      {"name":"Profesör Doktor Aziz Sancar Parkı","center":[28.379425,40.036193],"radiusM":30,"source":"osm","ref":"way/996859216"}
+    ],
+    "gn-741487": [],
+    "gn-741529": [
+      {"name":"Mimarsinan Sahil Parkı","center":[28.544755,40.99461],"radiusM":62.9,"source":"osm","ref":"way/1086495907"},
+      {"name":null,"center":[28.585456,41.020439],"radiusM":28.6,"source":"osm","ref":"way/454287032"}
+    ],
+    "gn-741609": [
+      {"name":"Kültür Parkı","center":[35.460662,40.881073],"radiusM":30,"source":"osm","ref":"way/334667899"},
+      {"name":"Çanakkale Şehitleri Parkı","center":[35.443483,40.874232],"radiusM":28.8,"source":"osm","ref":"way/334661656"}
+    ],
+    "gn-741763": [
+      {"name":null,"center":[29.197924,40.940514],"radiusM":261.6,"source":"osm","ref":"relation/20293937"},
+      {"name":"Orhangazi Şehir Parkı","center":[29.118652,40.926538],"radiusM":206,"source":"osm","ref":"way/313096938"},
+      {"name":"Küçükyalı-İdealtepe Kara ve Sahil Parkı","center":[29.111114,40.936415],"radiusM":150.9,"source":"osm","ref":"way/25935498"},
+      {"name":null,"center":[29.194213,40.958196],"radiusM":100.5,"source":"osm","ref":"way/1486315227"},
+      {"name":"İBB İdealtepe 50. Yıl Korusu","center":[29.122514,40.940418],"radiusM":81.1,"source":"osm","ref":"way/278539558"},
+      {"name":"Kartal Tavşantepe Vadisi Parkı","center":[29.212606,40.939593],"radiusM":44.7,"source":"osm","ref":"way/897093174"},
+      {"name":null,"center":[29.183044,40.952877],"radiusM":50,"source":"osm","ref":"way/1486166679"}
+    ],
+    "gn-741771": [
+      {"name":"100. Yıl Parkı","center":[26.907458,40.889561],"radiusM":43.3,"source":"osm","ref":"way/842132077"}
+    ],
+    "gn-741855": [
+      {"name":"Lüleburgaz Yıldızları Futbol Akademisi","center":[27.344976,41.387106],"radiusM":81.4,"source":"osm","ref":"way/296922625"},
+      {"name":"Lüleburgaz Gençlik Parkı","center":[27.359451,41.406234],"radiusM":48.6,"source":"osm","ref":"way/688274038"},
+      {"name":null,"center":[27.376087,41.396858],"radiusM":46.7,"source":"osm","ref":"way/1498438111"},
+      {"name":"Lüleburgaz Yıldızları Kadın Akademisi","center":[27.348447,41.389256],"radiusM":36.1,"source":"osm","ref":"way/1013540355"},
+      {"name":null,"center":[27.36396,41.396163],"radiusM":38.6,"source":"osm","ref":"way/481517296"},
+      {"name":null,"center":[27.358933,41.383371],"radiusM":31.3,"source":"osm","ref":"way/1091020326"}
+    ],
+    "gn-742238": [],
+    "gn-742394": [
+      {"name":"Atatürk Havalimanı Millet Bahçesi","center":[28.807192,40.97763],"radiusM":39.8,"source":"osm","ref":"way/1355926686"},
+      {"name":"Atatürk Ormanı","center":[28.787695,40.979161],"radiusM":269.7,"source":"osm","ref":"way/176212512"},
+      {"name":"Florya Sosyal Tesisleri","center":[28.810641,40.962616],"radiusM":98,"source":"osm","ref":"relation/9984106"},
+      {"name":"Küçükçekmece Göl Parkı","center":[28.767665,41.001119],"radiusM":34.3,"source":"osm","ref":"way/342595454"},
+      {"name":"Avcılar Sahil Parkı-2","center":[28.741861,40.972111],"radiusM":71.1,"source":"osm","ref":"relation/16035107"},
+      {"name":"Küçükçekmece Menekşe Parkı","center":[28.761757,40.982465],"radiusM":88.6,"source":"osm","ref":"way/170541966"}
+    ],
+    "gn-742658": [],
+    "gn-742902": [],
+    "gn-743051": [
+      {"name":"Kizilcahamam Millet Bahcesi","center":[32.656087,40.477568],"radiusM":85.3,"source":"osm","ref":"way/1533369774"},
+      {"name":null,"center":[32.666402,40.477617],"radiusM":36.4,"source":"osm","ref":"way/1311501799"}
+    ],
+    "gn-743166": [
+      {"name":"Millet Bahçesi","center":[27.213864,41.731836],"radiusM":32.7,"source":"osm","ref":"way/1175010685"}
+    ],
+    "gn-743404": [
+      {"name":"Güvercinlik Piknik Alanı","center":[29.209672,40.186028],"radiusM":94.1,"source":"osm","ref":"way/502887507"},
+      {"name":null,"center":[29.213565,40.18843],"radiusM":59.3,"source":"osm","ref":"way/599297227"},
+      {"name":null,"center":[29.208022,40.187906],"radiusM":54.8,"source":"osm","ref":"way/330413777"},
+      {"name":"Aile Parkı","center":[29.210736,40.197416],"radiusM":41.1,"source":"osm","ref":"way/35407833"}
+    ],
+    "gn-743439": [
+      {"name":null,"center":[26.640232,40.835086],"radiusM":43.8,"source":"osm","ref":"way/696362247"},
+      {"name":"Mehmet Gemici Cennet Bahçesi","center":[26.634561,40.872019],"radiusM":52.7,"source":"osm","ref":"way/457491512"},
+      {"name":null,"center":[26.633172,40.837089],"radiusM":31.2,"source":"osm","ref":"way/696362246"},
+      {"name":"Baygül Çiftliği","center":[26.627121,40.876146],"radiusM":28.9,"source":"osm","ref":"way/1190426306"}
+    ],
+    "gn-743537": [
+      {"name":"İstanbul Büyükşehir Belediyesi KİPTAŞ Parkı","center":[39.451288,40.116808],"radiusM":49.5,"source":"osm","ref":"way/172628694"}
+    ],
+    "gn-743615": [
+      {"name":null,"center":[32.661095,40.223248],"radiusM":31.4,"source":"osm","ref":"way/456435161"}
+    ],
+    "gn-743624": [
+      {"name":"Gırgın Çayırı (Eskiköy Mesire Yeri)","center":[31.33505,40.756699],"radiusM":71.9,"source":"osm","ref":"way/408956571"}
+    ],
+    "gn-743818": [],
+    "gn-743882": [
+      {"name":null,"center":[33.768455,41.372615],"radiusM":44.5,"source":"osm","ref":"way/1295633749"},
+      {"name":null,"center":[33.769166,41.374547],"radiusM":36.6,"source":"osm","ref":"way/263744858"},
+      {"name":"Turhan Topçuoğlu Parkı","center":[33.778818,41.387656],"radiusM":30.4,"source":"osm","ref":"way/281482257"},
+      {"name":"İstiklâl Yolu Parkı","center":[33.764465,41.36263],"radiusM":36.3,"source":"osm","ref":"way/328337896"}
+    ],
+    "gn-743952": [
+      {"name":"Mesut Yılmaz Dinlenme Parkı","center":[43.092097,40.602597],"radiusM":54,"source":"osm","ref":"way/496112603"},
+      {"name":"Kars Millet Bahçesi","center":[43.097046,40.589214],"radiusM":67.3,"source":"osm","ref":"way/309211004"},
+      {"name":null,"center":[43.087744,40.607115],"radiusM":58.4,"source":"osm","ref":"way/547018567"},
+      {"name":null,"center":[43.07457,40.585254],"radiusM":59,"source":"osm","ref":"way/1107572509"},
+      {"name":null,"center":[43.094863,40.587589],"radiusM":29.8,"source":"osm","ref":"way/1107572589"},
+      {"name":null,"center":[43.098569,40.601363],"radiusM":46.7,"source":"osm","ref":"way/306665524"},
+      {"name":"Haydar Aliyev Parkı","center":[43.089433,40.602127],"radiusM":31.3,"source":"osm","ref":"way/496112602"},
+      {"name":null,"center":[43.105627,40.605481],"radiusM":38.3,"source":"osm","ref":"way/258071079"}
+    ],
+    "gn-744092": [
+      {"name":"32 Evler Parkı ve Spor Tesisleri","center":[30.716508,41.099868],"radiusM":32.1,"source":"osm","ref":"way/501051709"}
+    ],
+    "gn-744093": [],
+    "gn-744168": [],
+    "gn-744537": [
+      {"name":"Öğretmenler Parkı","center":[28.373785,40.23074],"radiusM":110.6,"source":"osm","ref":"way/1095164917"},
+      {"name":"Atatürk Kültür Parkı","center":[28.345746,40.204428],"radiusM":86,"source":"osm","ref":"way/193122216"},
+      {"name":null,"center":[28.345997,40.232709],"radiusM":43.7,"source":"osm","ref":"way/1210854686"},
+      {"name":null,"center":[28.357045,40.217476],"radiusM":37.1,"source":"osm","ref":"way/201533059"},
+      {"name":null,"center":[28.352208,40.213011],"radiusM":29.2,"source":"osm","ref":"way/379344850"},
+      {"name":null,"center":[28.367687,40.217565],"radiusM":29.8,"source":"osm","ref":"way/326350804"}
+    ],
+    "gn-744562": [
+      {"name":"Karabük Millet Bahçesi ve Kent Meydanı","center":[32.619754,41.195871],"radiusM":93.1,"source":"osm","ref":"way/375674482"},
+      {"name":null,"center":[32.624229,41.200217],"radiusM":54.1,"source":"osm","ref":"way/1218440534"},
+      {"name":null,"center":[32.626728,41.191573],"radiusM":47.3,"source":"osm","ref":"way/1026025319"},
+      {"name":null,"center":[32.656834,41.209741],"radiusM":37.6,"source":"osm","ref":"way/555822428"},
+      {"name":null,"center":[32.627698,41.190901],"radiusM":34.8,"source":"osm","ref":"way/1026025320"},
+      {"name":"Onur Park","center":[32.620036,41.206985],"radiusM":29.7,"source":"osm","ref":"way/1442083300"}
+    ],
+    "gn-744716": [
+      {"name":null,"center":[30.133049,41.064944],"radiusM":55.2,"source":"osm","ref":"way/1548834666"},
+      {"name":null,"center":[30.145911,41.067428],"radiusM":34.7,"source":"osm","ref":"way/1560836716"},
+      {"name":"Namazgah","center":[30.145986,41.069739],"radiusM":38.5,"source":"osm","ref":"way/383197641"}
+    ],
+    "gn-744873": [],
+    "gn-745026": [
+      {"name":null,"center":[29.706009,40.416681],"radiusM":50.7,"source":"osm","ref":"relation/17450307"},
+      {"name":null,"center":[29.732843,40.440875],"radiusM":63.1,"source":"osm","ref":"way/915070715"},
+      {"name":null,"center":[29.727317,40.447863],"radiusM":55.8,"source":"osm","ref":"way/915070695"},
+      {"name":null,"center":[29.732971,40.439764],"radiusM":58.9,"source":"osm","ref":"way/915070719"},
+      {"name":null,"center":[29.730598,40.440088],"radiusM":42.2,"source":"osm","ref":"way/915070718"},
+      {"name":"Yeşil Cami Parkı","center":[29.726757,40.429613],"radiusM":30.1,"source":"osm","ref":"way/1271234418"},
+      {"name":null,"center":[29.731702,40.441187],"radiusM":36,"source":"osm","ref":"way/915070717"},
+      {"name":null,"center":[29.73168,40.438883],"radiusM":43.1,"source":"osm","ref":"way/915070721"},
+      {"name":null,"center":[29.730199,40.438927],"radiusM":43.2,"source":"osm","ref":"way/915070722"},
+      {"name":null,"center":[29.729613,40.446808],"radiusM":31.8,"source":"osm","ref":"way/915070701"}
+    ],
+    "gn-745028": [
+      {"name":null,"center":[29.944205,40.737509],"radiusM":174.2,"source":"osm","ref":"way/1086547329"},
+      {"name":"Seka Park","center":[29.89842,40.75914],"radiusM":91.8,"source":"osm","ref":"relation/14403717"},
+      {"name":null,"center":[29.905839,40.786916],"radiusM":131.1,"source":"osm","ref":"way/1093611582"},
+      {"name":null,"center":[29.911945,40.783329],"radiusM":87.9,"source":"osm","ref":"way/1090862997"},
+      {"name":"Nazmi Oğuz Parkı","center":[29.9285,40.760469],"radiusM":37.4,"source":"osm","ref":"relation/8308148"},
+      {"name":null,"center":[29.967553,40.757165],"radiusM":128,"source":"osm","ref":"way/1049966203"},
+      {"name":null,"center":[29.968982,40.762364],"radiusM":63.3,"source":"osm","ref":"way/733817688"},
+      {"name":null,"center":[29.90581,40.765475],"radiusM":63.4,"source":"osm","ref":"way/1050274646"},
+      {"name":null,"center":[29.934356,40.785164],"radiusM":63.1,"source":"osm","ref":"way/1086817811"},
+      {"name":null,"center":[29.95223,40.757521],"radiusM":80.8,"source":"osm","ref":"way/1049638298"}
+    ],
+    "gn-745044": [
+      {"name":"Yenikapı Şehir Parkı","center":[28.943109,40.998257],"radiusM":161.7,"source":"osm","ref":"way/440300607"}
+    ],
+    "gn-745076": [],
+    "gn-745169": [
+      {"name":"İnegöl Hikmet Şahin Kültür Parkı","center":[29.502936,40.065076],"radiusM":165.6,"source":"osm","ref":"way/399623236"},
+      {"name":"Kuğulu Park","center":[29.509246,40.069582],"radiusM":39,"source":"osm","ref":"way/457197505"},
+      {"name":"Botanik Park","center":[29.518834,40.076685],"radiusM":76.2,"source":"osm","ref":"way/303620140"},
+      {"name":null,"center":[29.514344,40.0871],"radiusM":33.8,"source":"osm","ref":"way/457194625"}
+    ],
+    "gn-745527": [
+      {"name":"Horasan Mesire Alanı","center":[42.169212,40.043898],"radiusM":28.7,"source":"osm","ref":"way/985755240"}
+    ],
+    "gn-745530": [],
+    "gn-745664": [
+      {"name":null,"center":[30.739085,40.79368],"radiusM":36.9,"source":"osm","ref":"way/442575758"}
+    ],
+    "gn-745697": [],
+    "gn-745714": [],
+    "gn-7458188": [
+      {"name":null,"center":[38.246804,38.301945],"radiusM":51.2,"source":"osm","ref":"way/1560880454"},
+      {"name":null,"center":[38.246582,38.32619],"radiusM":37.6,"source":"osm","ref":"way/730665823"}
+    ],
+    "gn-746232": [],
+    "gn-746234": [
+      {"name":null,"center":[28.59803,40.97783],"radiusM":47.7,"source":"osm","ref":"way/218591012"},
+      {"name":null,"center":[28.617614,41.005341],"radiusM":68.9,"source":"osm","ref":"way/1350757960"},
+      {"name":null,"center":[28.623362,41.009319],"radiusM":71.4,"source":"osm","ref":"way/1346484163"},
+      {"name":null,"center":[28.620244,41.008851],"radiusM":75.3,"source":"osm","ref":"way/1346484165"},
+      {"name":null,"center":[28.610333,40.982117],"radiusM":80.4,"source":"osm","ref":"way/1350751242"},
+      {"name":null,"center":[28.618605,41.009451],"radiusM":59.6,"source":"osm","ref":"way/1346511696"},
+      {"name":null,"center":[28.618861,41.006213],"radiusM":63.4,"source":"osm","ref":"way/1350757949"},
+      {"name":null,"center":[28.596818,40.973803],"radiusM":45,"source":"osm","ref":"way/1346184655"},
+      {"name":null,"center":[28.618506,41.012097],"radiusM":52.2,"source":"osm","ref":"way/1346484162"},
+      {"name":null,"center":[28.598995,40.975032],"radiusM":47.8,"source":"osm","ref":"way/1346184657"}
+    ],
+    "gn-746252": [],
+    "gn-746425": [
+      {"name":null,"center":[39.481149,40.441918],"radiusM":283.7,"source":"osm","ref":"way/1381350062"},
+      {"name":null,"center":[39.445005,40.440993],"radiusM":209.5,"source":"osm","ref":"way/1381350049"},
+      {"name":null,"center":[39.456948,40.450304],"radiusM":57.5,"source":"osm","ref":"way/1381350043"}
+    ],
+    "gn-746552": [
+      {"name":null,"center":[28.849936,40.223949],"radiusM":44.2,"source":"osm","ref":"way/665640353"},
+      {"name":null,"center":[28.83566,40.252021],"radiusM":42,"source":"osm","ref":"way/1592418116"}
+    ],
+    "gn-746565": [
+      {"name":null,"center":[39.003988,41.033581],"radiusM":59.7,"source":"osm","ref":"way/480575758"}
+    ],
+    "gn-746574": [
+      {"name":null,"center":[27.649134,40.111627],"radiusM":91.6,"source":"osm","ref":"way/682124185"},
+      {"name":null,"center":[27.634766,40.107901],"radiusM":46,"source":"osm","ref":"way/702168350"},
+      {"name":null,"center":[27.647628,40.096131],"radiusM":37.4,"source":"osm","ref":"way/682124181"},
+      {"name":null,"center":[27.629613,40.108848],"radiusM":28.3,"source":"osm","ref":"way/1421722813"},
+      {"name":null,"center":[27.667306,40.10065],"radiusM":31.9,"source":"osm","ref":"way/1241465820"},
+      {"name":null,"center":[27.662918,40.108141],"radiusM":28.9,"source":"osm","ref":"way/702166442"}
+    ],
+    "gn-746666": [
+      {"name":"TOKİ Gölcük Millet Bahçesi","center":[29.809837,40.707657],"radiusM":70.4,"source":"osm","ref":"way/1231854438"},
+      {"name":null,"center":[29.839328,40.722379],"radiusM":81,"source":"osm","ref":"way/682823316"},
+      {"name":"Donanma Parkı","center":[29.829604,40.720181],"radiusM":68.7,"source":"osm","ref":"way/1340251665"},
+      {"name":null,"center":[29.810495,40.709045],"radiusM":45,"source":"osm","ref":"way/577517574"},
+      {"name":"Kavaklı Sahil Parkı","center":[29.831792,40.721507],"radiusM":30.2,"source":"osm","ref":"way/682823317"},
+      {"name":null,"center":[29.809574,40.711315],"radiusM":44.9,"source":"osm","ref":"way/689666861"},
+      {"name":null,"center":[29.809826,40.69816],"radiusM":46.6,"source":"osm","ref":"way/577597671"},
+      {"name":null,"center":[29.800232,40.705127],"radiusM":29.6,"source":"osm","ref":"way/1348690295"}
+    ],
+    "gn-746881": [
+      {"name":"Giresun Kalesi (way/297689058)","center":[38.391599,40.921918],"radiusM":113,"source":"osm","ref":"way/297689058"},
+      {"name":"Giresun Adası Botanik Bahçesi","center":[38.403309,40.915185],"radiusM":39.2,"source":"osm","ref":"way/713893819"},
+      {"name":"Giresun Kalesi (way/708790104)","center":[38.390991,40.921671],"radiusM":60,"source":"osm","ref":"way/708790104"},
+      {"name":"Millet Bahçesi","center":[38.371867,40.909808],"radiusM":54.9,"source":"osm","ref":"way/629836614"},
+      {"name":null,"center":[38.364525,40.909155],"radiusM":32.5,"source":"osm","ref":"way/484225940"}
+    ],
+    "gn-746898": [],
+    "gn-746940": [],
+    "gn-746958": [],
+    "gn-746983": [],
+    "gn-747014": [
+      {"name":"Gebze Millet Bahçesi","center":[29.453814,40.803875],"radiusM":223.9,"source":"osm","ref":"way/1150515753"},
+      {"name":null,"center":[29.436367,40.825312],"radiusM":130.8,"source":"osm","ref":"way/1153349872"},
+      {"name":"Tatlıkuyu Vadisi","center":[29.436165,40.788144],"radiusM":115.2,"source":"osm","ref":"way/1092602566"},
+      {"name":"Gebze Merkez Mezarlığı","center":[29.413638,40.815363],"radiusM":129,"source":"osm","ref":"way/164328581"},
+      {"name":"Mecra Parkı","center":[29.434411,40.771886],"radiusM":71.5,"source":"osm","ref":"way/1134501409"},
+      {"name":"Tatlıkuyu Vadisi 2. Etap","center":[29.426736,40.784968],"radiusM":31.6,"source":"osm","ref":"way/726079975"},
+      {"name":null,"center":[29.435455,40.820594],"radiusM":53.8,"source":"osm","ref":"way/1137631197"},
+      {"name":null,"center":[29.400776,40.833204],"radiusM":60,"source":"osm","ref":"way/1153599850"},
+      {"name":null,"center":[29.439828,40.820108],"radiusM":77.4,"source":"osm","ref":"way/1137782237"},
+      {"name":null,"center":[29.434287,40.821933],"radiusM":47.1,"source":"osm","ref":"way/1137794467"}
+    ],
+    "gn-747135": [],
+    "gn-747155": [
+      {"name":"Kitap Kafe","center":[37.500003,41.032766],"radiusM":37.4,"source":"osm","ref":"way/224348963"}
+    ],
+    "gn-747158": [
+      {"name":"Topkapı Şehir Parkı","center":[28.92088,41.018294],"radiusM":65.6,"source":"osm","ref":"way/228042035"}
+    ],
+    "gn-747323": [
+      {"name":null,"center":[28.669435,41.07408],"radiusM":105.3,"source":"osm","ref":"way/290586665"},
+      {"name":"Bahçeşehir Doğa Parkı","center":[28.689418,41.070133],"radiusM":68.5,"source":"osm","ref":"way/97450386"},
+      {"name":null,"center":[28.741095,41.070349],"radiusM":109.9,"source":"osm","ref":"way/1035597644"},
+      {"name":null,"center":[28.661501,41.077697],"radiusM":151.1,"source":"osm","ref":"relation/19409090"},
+      {"name":null,"center":[28.634712,41.085986],"radiusM":93.7,"source":"osm","ref":"way/1308884473"},
+      {"name":null,"center":[28.675987,41.075474],"radiusM":136.7,"source":"osm","ref":"way/290452081"}
+    ],
+    "gn-747340": [
+      {"name":"15 Temmuz Millet Bahçesi","center":[28.879187,41.059983],"radiusM":153.1,"source":"osm","ref":"way/846897431"},
+      {"name":"Bayrampaşa Şehir Parkı","center":[28.887143,41.064102],"radiusM":30.9,"source":"osm","ref":"way/98028258"},
+      {"name":"Yıldızbahçe","center":[28.891125,41.023486],"radiusM":77.4,"source":"osm","ref":"way/1035203747"},
+      {"name":null,"center":[28.825643,41.051642],"radiusM":70.7,"source":"osm","ref":"way/1381652946"},
+      {"name":"Bağcılar Millet Bahçesi","center":[28.870561,41.035623],"radiusM":56.3,"source":"osm","ref":"way/356780542"}
+    ],
+    "gn-747471": [
+      {"name":null,"center":[31.420429,41.277758],"radiusM":33.3,"source":"osm","ref":"relation/3136754"},
+      {"name":null,"center":[31.408212,41.295917],"radiusM":39.2,"source":"osm","ref":"way/1330400376"},
+      {"name":null,"center":[31.438188,41.266744],"radiusM":83,"source":"osm","ref":"way/486210282"},
+      {"name":null,"center":[31.436211,41.268194],"radiusM":54.8,"source":"osm","ref":"way/1330237019"},
+      {"name":null,"center":[31.435446,41.278493],"radiusM":55,"source":"osm","ref":"way/458363393"},
+      {"name":"Kestaneci Piknik Alanı","center":[31.424418,41.300751],"radiusM":48.5,"source":"osm","ref":"way/300128753"},
+      {"name":null,"center":[31.439087,41.271779],"radiusM":31.7,"source":"osm","ref":"way/459665427"},
+      {"name":"İnönü Parkı","center":[31.42166,41.278763],"radiusM":33.8,"source":"osm","ref":"way/232867065"}
+    ],
+    "gn-747482": [
+      {"name":"Seyitgazi Tepesi Doğal Sit Alanı (relation/18379552)","center":[27.79974,40.384188],"radiusM":95.8,"source":"osm","ref":"relation/18379552"},
+      {"name":null,"center":[27.801579,40.401607],"radiusM":63.3,"source":"osm","ref":"way/1202069117"},
+      {"name":"Seyitgazi Tepesi Doğal Sit Alanı (relation/18379551)","center":[27.797797,40.383887],"radiusM":45.1,"source":"osm","ref":"relation/18379551"},
+      {"name":"Tavşan Adası Doğal Sit Alanı","center":[27.788201,40.377601],"radiusM":50.3,"source":"osm","ref":"way/1416167208"},
+      {"name":null,"center":[27.7961,40.420646],"radiusM":35.5,"source":"osm","ref":"way/1181865355"},
+      {"name":null,"center":[27.795754,40.41882],"radiusM":33.5,"source":"osm","ref":"way/1181865351"}
+    ],
+    "gn-747489": [
+      {"name":null,"center":[36.587829,40.685196],"radiusM":85.1,"source":"osm","ref":"relation/17828317"},
+      {"name":null,"center":[36.574902,40.687874],"radiusM":57.7,"source":"osm","ref":"relation/17854157"},
+      {"name":null,"center":[36.579833,40.684468],"radiusM":58.5,"source":"osm","ref":"relation/17830214"},
+      {"name":null,"center":[36.582125,40.685245],"radiusM":35.5,"source":"osm","ref":"relation/17828254"},
+      {"name":null,"center":[36.573165,40.688096],"radiusM":32,"source":"osm","ref":"relation/17854158"},
+      {"name":null,"center":[36.583173,40.686367],"radiusM":38.6,"source":"osm","ref":"relation/17828383"},
+      {"name":null,"center":[36.577376,40.684664],"radiusM":31.6,"source":"osm","ref":"way/1301158754"},
+      {"name":null,"center":[36.578878,40.685476],"radiusM":30.3,"source":"osm","ref":"way/1301161068"},
+      {"name":null,"center":[36.581087,40.686345],"radiusM":38.7,"source":"osm","ref":"way/1301163283"},
+      {"name":null,"center":[36.573772,40.686336],"radiusM":28.4,"source":"osm","ref":"relation/17854179"}
+    ],
+    "gn-747712": [
+      {"name":"Gölet Park","center":[26.591884,41.665734],"radiusM":61.5,"source":"osm","ref":"way/299027184"},
+      {"name":null,"center":[26.575729,41.670663],"radiusM":33.8,"source":"osm","ref":"way/835062865"},
+      {"name":null,"center":[26.57656,41.671554],"radiusM":34.4,"source":"osm","ref":"way/891164535"},
+      {"name":null,"center":[26.571158,41.67444],"radiusM":39.8,"source":"osm","ref":"way/896921125"},
+      {"name":null,"center":[26.578358,41.666554],"radiusM":35.4,"source":"osm","ref":"way/835229152"},
+      {"name":null,"center":[26.529501,41.700733],"radiusM":32.8,"source":"osm","ref":"way/1355699126"},
+      {"name":null,"center":[26.560579,41.677577],"radiusM":28.4,"source":"osm","ref":"way/746174028"},
+      {"name":null,"center":[26.582816,41.669986],"radiusM":29.3,"source":"osm","ref":"way/888280283"},
+      {"name":"Barış Parkı","center":[26.582208,41.660312],"radiusM":31.8,"source":"osm","ref":"way/708483335"},
+      {"name":null,"center":[26.586192,41.658066],"radiusM":28.5,"source":"osm","ref":"way/746655736"}
+    ],
+    "gn-747764": [
+      {"name":"Orman İşletme Müdürlüğü","center":[31.145475,40.841902],"radiusM":72.3,"source":"osm","ref":"way/262230331"},
+      {"name":"Düzce Millet Bahçesi 2","center":[31.153249,40.843187],"radiusM":53,"source":"osm","ref":"way/1513898568"},
+      {"name":"Düzce Millet Bahçesi","center":[31.157839,40.841529],"radiusM":29.3,"source":"osm","ref":"way/850355335"},
+      {"name":"23 Nisan Parkı","center":[31.151157,40.837374],"radiusM":41.7,"source":"osm","ref":"way/277206828"},
+      {"name":"Küçüksu Parkı","center":[31.164055,40.834757],"radiusM":31.6,"source":"osm","ref":"way/277214187"},
+      {"name":"Anıt Park","center":[31.155428,40.840747],"radiusM":37.2,"source":"osm","ref":"way/262230330"},
+      {"name":null,"center":[31.17376,40.836791],"radiusM":30.7,"source":"osm","ref":"way/961388467"},
+      {"name":null,"center":[31.172979,40.837645],"radiusM":28.2,"source":"osm","ref":"way/961388468"}
+    ],
+    "gn-748167": [],
+    "gn-748208": [
+      {"name":null,"center":[29.795571,40.743929],"radiusM":50.6,"source":"osm","ref":"relation/16785469"},
+      {"name":"Harikalar Sahili","center":[29.807425,40.748983],"radiusM":45.3,"source":"osm","ref":"way/445618628"},
+      {"name":"Derince Sağlıklı Yaşam Parkı","center":[29.810683,40.758369],"radiusM":53.1,"source":"osm","ref":"way/1154444212"},
+      {"name":"Tütünçiftlik Sahil","center":[29.793277,40.744872],"radiusM":35.2,"source":"osm","ref":"way/1148999185"},
+      {"name":null,"center":[29.823387,40.764113],"radiusM":40.6,"source":"osm","ref":"way/1204454138"},
+      {"name":null,"center":[29.794901,40.745633],"radiusM":52,"source":"osm","ref":"way/1319217075"}
+    ],
+    "gn-748870": [
+      {"name":null,"center":[33.059073,40.233414],"radiusM":166.5,"source":"osm","ref":"way/221566285"},
+      {"name":null,"center":[33.055925,40.231358],"radiusM":153.9,"source":"osm","ref":"way/221600870"},
+      {"name":null,"center":[33.060028,40.242557],"radiusM":135.2,"source":"osm","ref":"way/218975483"},
+      {"name":null,"center":[33.052306,40.245612],"radiusM":111.9,"source":"osm","ref":"way/218981929"},
+      {"name":null,"center":[33.055485,40.244979],"radiusM":101,"source":"osm","ref":"way/218975484"},
+      {"name":"Çubukabad Parkı","center":[33.023628,40.253598],"radiusM":67.6,"source":"osm","ref":"way/255285500"},
+      {"name":null,"center":[33.056023,40.242279],"radiusM":45.2,"source":"osm","ref":"way/218972999"},
+      {"name":null,"center":[33.043144,40.22726],"radiusM":75.3,"source":"osm","ref":"way/222313434"},
+      {"name":null,"center":[33.044151,40.230073],"radiusM":102.3,"source":"osm","ref":"way/222294018"},
+      {"name":null,"center":[33.028581,40.252739],"radiusM":61,"source":"osm","ref":"way/215252861"}
+    ],
+    "gn-748879": [
+      {"name":"KENTPARK","center":[34.942076,40.544832],"radiusM":73.3,"source":"osm","ref":"way/784901760"},
+      {"name":"İtfaiye Parkı","center":[34.973905,40.561922],"radiusM":98.3,"source":"osm","ref":"way/439878396"},
+      {"name":null,"center":[34.951258,40.527517],"radiusM":85.6,"source":"osm","ref":"way/439874569"},
+      {"name":"Eti Parkı","center":[34.961567,40.53899],"radiusM":88.3,"source":"osm","ref":"way/439878392"},
+      {"name":null,"center":[34.943786,40.547065],"radiusM":32.3,"source":"osm","ref":"way/988852839"},
+      {"name":"Yunus Emre Parkı","center":[34.969222,40.55566],"radiusM":65.7,"source":"osm","ref":"way/334667911"},
+      {"name":"Mehmetçik Parkı","center":[34.964553,40.572564],"radiusM":72.6,"source":"osm","ref":"way/100647540"},
+      {"name":null,"center":[34.932757,40.533026],"radiusM":71.6,"source":"osm","ref":"way/784901763"},
+      {"name":null,"center":[34.954134,40.57204],"radiusM":55.8,"source":"osm","ref":"way/403652650"},
+      {"name":null,"center":[34.954425,40.575311],"radiusM":37,"source":"osm","ref":"way/277548729"}
+    ],
+    "gn-748893": [
+      {"name":"Cumhuriyet Parkı","center":[27.801565,41.145838],"radiusM":82.1,"source":"osm","ref":"way/216121366"},
+      {"name":null,"center":[27.775102,41.182191],"radiusM":33.7,"source":"osm","ref":"way/500725319"},
+      {"name":"Tekirdağ Çorlu Millet Bahçesi","center":[27.810054,41.156255],"radiusM":40.1,"source":"osm","ref":"way/467051034"},
+      {"name":"Nefes Park","center":[27.827994,41.158481],"radiusM":32.7,"source":"osm","ref":"way/817413517"},
+      {"name":"Nazım Hikmet Ran Parkı","center":[27.842627,41.158841],"radiusM":36.1,"source":"osm","ref":"way/627770761"},
+      {"name":"Park","center":[27.816935,41.139043],"radiusM":31,"source":"osm","ref":"way/1117914587"},
+      {"name":"Çorlu Trafik Eğitim Parkı","center":[27.778186,41.157718],"radiusM":31.3,"source":"osm","ref":"way/743215802"}
+    ],
+    "gn-749274": [
+      {"name":null,"center":[28.003543,41.265058],"radiusM":90,"source":"osm","ref":"way/623429579"},
+      {"name":null,"center":[28.002391,41.270637],"radiusM":86.5,"source":"osm","ref":"way/623429578"},
+      {"name":null,"center":[27.994287,41.303072],"radiusM":35.8,"source":"osm","ref":"way/1208277573"},
+      {"name":"Tekirdağ Büyükşehir Belediyesi Kent Park 2. Etap","center":[28.000198,41.280899],"radiusM":56.5,"source":"osm","ref":"way/264906935"},
+      {"name":null,"center":[27.992131,41.291131],"radiusM":45.3,"source":"osm","ref":"way/264308909"},
+      {"name":null,"center":[27.994265,41.294483],"radiusM":45.9,"source":"osm","ref":"way/264312079"},
+      {"name":"Tekirdağ Büyükşehir Belediyesi Çerkezköy Kent Parkı","center":[28.002519,41.280507],"radiusM":32.8,"source":"osm","ref":"way/263618446"},
+      {"name":null,"center":[27.995717,41.296505],"radiusM":32.8,"source":"osm","ref":"way/264312077"},
+      {"name":"Naim Süleymanoğlu Parkı","center":[27.980543,41.28077],"radiusM":30.3,"source":"osm","ref":"way/675322083"},
+      {"name":null,"center":[27.995155,41.295232],"radiusM":30.3,"source":"osm","ref":"way/264312078"}
+    ],
+    "gn-749279": [],
+    "gn-749502": [],
+    "gn-749508": [
+      {"name":null,"center":[32.087335,41.432134],"radiusM":51.9,"source":"osm","ref":"way/1311197897"}
+    ],
+    "gn-749644": [
+      {"name":"Çatalca 100. Yıl Cumhuriyet Parkı","center":[28.455905,41.147974],"radiusM":35.3,"source":"osm","ref":"way/1221971698"}
+    ],
+    "gn-749704": [
+      {"name":"Adapark","center":[36.725805,41.19006],"radiusM":56.2,"source":"osm","ref":"relation/6302969"},
+      {"name":null,"center":[36.727853,41.202889],"radiusM":28.8,"source":"osm","ref":"way/554993736"},
+      {"name":null,"center":[36.723794,41.19929],"radiusM":47.1,"source":"osm","ref":"way/424294582"}
+    ],
+    "gn-749748": [
+      {"name":"Recep Tayyip Erdoğan Parkı","center":[33.634841,40.589547],"radiusM":59.3,"source":"osm","ref":"way/1106437097"},
+      {"name":null,"center":[33.611997,40.606961],"radiusM":40.6,"source":"osm","ref":"way/546815125"},
+      {"name":null,"center":[33.614772,40.621323],"radiusM":58.5,"source":"osm","ref":"way/1371223997"}
+    ],
+    "gn-749780": [
+      {"name":"Çanakkale Savaşları Gelibolu Tarihî Alanı","center":[26.38033,40.144473],"radiusM":83.1,"source":"osm","ref":"relation/1715983"},
+      {"name":"Anadolu Hamidiye Tabyası","center":[26.40271,40.137798],"radiusM":129.3,"source":"osm","ref":"way/303002619"},
+      {"name":"Özgürlük Parkı","center":[26.407776,40.163493],"radiusM":70,"source":"osm","ref":"way/304641246"},
+      {"name":"Halk Bahçesi","center":[26.40626,40.150866],"radiusM":64.9,"source":"osm","ref":"way/170007001"},
+      {"name":null,"center":[26.426053,40.137628],"radiusM":30.7,"source":"osm","ref":"way/1358148468"},
+      {"name":"500 Yıl Parkı","center":[26.417365,40.156917],"radiusM":43.8,"source":"osm","ref":"way/1216345836"},
+      {"name":"Aromatik Ve Tıbbi Bitkiler Parkı","center":[26.412542,40.169857],"radiusM":28.8,"source":"osm","ref":"way/1038039698"},
+      {"name":"Esenler Piknik Alanı","center":[26.40899,40.164462],"radiusM":37,"source":"osm","ref":"way/998207987"},
+      {"name":null,"center":[26.421819,40.156177],"radiusM":28.8,"source":"osm","ref":"way/998018198"},
+      {"name":null,"center":[26.422499,40.142963],"radiusM":28.5,"source":"osm","ref":"way/408278876"}
+    ],
+    "gn-749795": [],
+    "gn-750269": [
+      {"name":"Uludağ Millî Parkı","center":[29.162112,40.095848],"radiusM":1121.5,"source":"osm","ref":"way/126629460"},
+      {"name":null,"center":[29.145626,40.114037],"radiusM":269.1,"source":"osm","ref":"way/1463130876"},
+      {"name":"Hüdavendigar Kent Parkı","center":[29.000776,40.203274],"radiusM":121,"source":"osm","ref":"way/334176086"},
+      {"name":"Soğanlı Botanik Parkı","center":[29.036396,40.219774],"radiusM":83.3,"source":"osm","ref":"way/26445865"},
+      {"name":"Reşat Oyal Kültür Parkı","center":[29.045491,40.194308],"radiusM":146.2,"source":"osm","ref":"way/26434141"},
+      {"name":null,"center":[29.081562,40.252432],"radiusM":196.2,"source":"osm","ref":"way/1557352056"},
+      {"name":"Merinos Parkı","center":[29.055557,40.199004],"radiusM":120,"source":"osm","ref":"way/189723143"},
+      {"name":"Vakıf Kent Parkı","center":[29.162063,40.206333],"radiusM":85.9,"source":"osm","ref":"way/736514193"},
+      {"name":"Gökdere Millet Parkı","center":[29.08556,40.200543],"radiusM":66.8,"source":"osm","ref":"way/234160315"},
+      {"name":"Teoman Özalp Parkı","center":[28.989687,40.24079],"radiusM":86.9,"source":"osm","ref":"way/421507198"}
+    ],
+    "gn-750317": [],
+    "gn-750468": [
+      {"name":"Kalebağı Parkı","center":[34.758493,41.464216],"radiusM":56.8,"source":"osm","ref":"way/679783337"}
+    ],
+    "gn-750516": [
+      {"name":null,"center":[31.571316,40.749371],"radiusM":81.7,"source":"osm","ref":"way/1057691354"},
+      {"name":"Atatürk Orman Parkı","center":[31.617234,40.739072],"radiusM":111.1,"source":"osm","ref":"way/227193372"},
+      {"name":null,"center":[31.601995,40.721367],"radiusM":81.7,"source":"osm","ref":"way/1296651877"},
+      {"name":"Karaçayır Parkı","center":[31.606229,40.72606],"radiusM":80.2,"source":"osm","ref":"way/460831454"},
+      {"name":null,"center":[31.59948,40.721825],"radiusM":40.7,"source":"osm","ref":"way/1296651881"},
+      {"name":null,"center":[31.600407,40.714215],"radiusM":55,"source":"osm","ref":"way/1296651873"},
+      {"name":null,"center":[31.600771,40.72233],"radiusM":51.4,"source":"osm","ref":"way/1296651880"},
+      {"name":null,"center":[31.596117,40.717608],"radiusM":38.7,"source":"osm","ref":"way/1296651863"},
+      {"name":null,"center":[31.607754,40.748262],"radiusM":31.4,"source":"osm","ref":"way/1536469850"},
+      {"name":null,"center":[31.59647,40.719696],"radiusM":39.1,"source":"osm","ref":"way/1296651882"}
+    ],
+    "gn-750598": [
+      {"name":null,"center":[29.991184,40.133781],"radiusM":526,"source":"osm","ref":"way/39085812"},
+      {"name":"Eski Bilecik","center":[29.984655,40.13901],"radiusM":130.4,"source":"osm","ref":"way/464286794"},
+      {"name":null,"center":[29.988462,40.143438],"radiusM":59.8,"source":"osm","ref":"way/464284325"}
+    ],
+    "gn-750605": [
+      {"name":"Biga Şehir Parkı","center":[27.24558,40.229806],"radiusM":57,"source":"osm","ref":"way/1305535352"},
+      {"name":"Çınarlık Parkı","center":[27.244625,40.225017],"radiusM":30.2,"source":"osm","ref":"way/1305535331"},
+      {"name":"Adapark","center":[27.24038,40.233653],"radiusM":34,"source":"osm","ref":"way/1305535361"}
+    ],
+    "gn-750637": [
+      {"name":null,"center":[31.911007,40.147964],"radiusM":44.6,"source":"osm","ref":"way/742408585"},
+      {"name":"Doğan Gürbüztürk Parkı","center":[31.920383,40.163957],"radiusM":29.9,"source":"osm","ref":"way/1212987556"}
+    ],
+    "gn-750735": [
+      {"name":"Park","center":[39.227106,41.055424],"radiusM":38.4,"source":"osm","ref":"way/376963953"}
+    ],
+    "gn-750938": [
+      {"name":null,"center":[40.241954,40.239626],"radiusM":40.9,"source":"osm","ref":"way/978191162"},
+      {"name":null,"center":[40.23955,40.242857],"radiusM":39.5,"source":"osm","ref":"way/978191161"},
+      {"name":null,"center":[40.233199,40.251275],"radiusM":38.5,"source":"osm","ref":"way/1136936056"},
+      {"name":"Hükümet Parkı","center":[40.226015,40.2591],"radiusM":37.1,"source":"osm","ref":"way/598199953"}
+    ],
+    "gn-751057": [
+      {"name":"Bartın Millet Bahçesi","center":[32.330285,41.630818],"radiusM":118,"source":"osm","ref":"way/1330515938"},
+      {"name":"Balamba Tabiat Parkı","center":[32.364728,41.628536],"radiusM":116.3,"source":"osm","ref":"way/999046836"},
+      {"name":"Kaynarca Spor Ve Yaşam Parkı","center":[32.335726,41.645742],"radiusM":49.4,"source":"osm","ref":"way/904779886"},
+      {"name":"Gashane Parkı","center":[32.331794,41.638406],"radiusM":33.5,"source":"osm","ref":"way/1216110943"},
+      {"name":null,"center":[32.313558,41.625582],"radiusM":30.1,"source":"osm","ref":"way/1312974149"}
+    ],
+    "gn-751077": [
+      {"name":"Paşabayırı Mevkii Doğal Sit Alanı","center":[27.952613,40.350644],"radiusM":104.2,"source":"osm","ref":"way/1270831976"},
+      {"name":"General Balcı Çamlığı","center":[27.95408,40.339172],"radiusM":96.5,"source":"osm","ref":"way/279919028"},
+      {"name":"Malta Parkı ve Yaşam Alanı","center":[27.946852,40.348977],"radiusM":32.6,"source":"osm","ref":"way/1527991085"},
+      {"name":"Bandırma Sahil Parkı","center":[27.969277,40.355832],"radiusM":51.5,"source":"osm","ref":"relation/21127145"},
+      {"name":"Atatürk Parkı","center":[27.955773,40.347899],"radiusM":53.3,"source":"osm","ref":"way/791102255"},
+      {"name":null,"center":[27.993438,40.332109],"radiusM":52.3,"source":"osm","ref":"way/1485775440"},
+      {"name":null,"center":[27.982698,40.342369],"radiusM":58.2,"source":"osm","ref":"way/785070306"},
+      {"name":null,"center":[27.955809,40.347916],"radiusM":52.1,"source":"osm","ref":"way/1447521076"},
+      {"name":"Hürriyet Parkı","center":[27.98253,40.355705],"radiusM":37.6,"source":"osm","ref":"way/145929781"},
+      {"name":null,"center":[27.986757,40.364114],"radiusM":39.7,"source":"osm","ref":"way/1040343410"}
+    ],
+    "gn-751324": [],
+    "gn-751335": [
+      {"name":null,"center":[35.917529,41.565496],"radiusM":44,"source":"osm","ref":"way/493635276"},
+      {"name":null,"center":[35.907521,41.560169],"radiusM":36.4,"source":"osm","ref":"way/493635278"},
+      {"name":null,"center":[35.906571,41.561389],"radiusM":37.5,"source":"osm","ref":"way/493635273"}
+    ],
+    "gn-751371": [
+      {"name":"Babaeski Festival Alanı","center":[27.100085,41.428701],"radiusM":72.4,"source":"osm","ref":"way/264450830"}
+    ],
+    "gn-751817": [
+      {"name":"Çoruh Park","center":[41.832867,41.187283],"radiusM":42.6,"source":"osm","ref":"way/441745298"},
+      {"name":null,"center":[41.845153,41.195846],"radiusM":55.4,"source":"osm","ref":"way/300787716"}
+    ],
+    "gn-751838": [
+      {"name":null,"center":[39.938962,40.956275],"radiusM":72.8,"source":"osm","ref":"way/465623267"},
+      {"name":null,"center":[39.929793,40.954588],"radiusM":49.6,"source":"osm","ref":"way/465623266"}
+    ],
+    "gn-751868": [
+      {"name":"Bolluca Millet Bahçesi (way/1410877917)","center":[28.761785,41.198697],"radiusM":55.2,"source":"osm","ref":"way/1410877917"},
+      {"name":"Arnavutköy Şehir Parkı","center":[28.74871,41.180219],"radiusM":88.8,"source":"osm","ref":"way/639965701"},
+      {"name":"Arnavutköy Vadi Parkı","center":[28.72529,41.192023],"radiusM":29.8,"source":"osm","ref":"way/589339000"},
+      {"name":"Bolluca Millet Bahçesi (way/52405048)","center":[28.764811,41.197045],"radiusM":51.1,"source":"osm","ref":"way/52405048"},
+      {"name":null,"center":[28.71098,41.194034],"radiusM":31.4,"source":"osm","ref":"way/739586036"},
+      {"name":"Arnavutköy Zeminüstü Parkı","center":[28.739813,41.183153],"radiusM":34.4,"source":"osm","ref":"way/875137498"}
+    ],
+    "gn-751931": [
+      {"name":null,"center":[41.311308,41.355098],"radiusM":48.3,"source":"osm","ref":"way/614864308"}
+    ],
+    "gn-751949": [],
+    "gn-751952": [
+      {"name":null,"center":[42.706252,41.100067],"radiusM":50,"source":"osm","ref":"way/120494396"},
+      {"name":null,"center":[42.707433,41.101867],"radiusM":28.9,"source":"osm","ref":"way/120649577"},
+      {"name":null,"center":[42.703023,41.11248],"radiusM":31.5,"source":"osm","ref":"way/120629110"}
+    ],
+    "gn-751971": [],
+    "gn-752015": [
+      {"name":null,"center":[35.810949,40.65201],"radiusM":28.1,"source":"osm","ref":"way/1467988141"}
+    ],
+    "gn-752184": [
+      {"name":"Sahil Cocuk Parki","center":[31.38352,41.18509],"radiusM":67.2,"source":"osm","ref":"way/859231871"}
+    ],
+    "gn-752278": [
+      {"name":null,"center":[34.862081,40.178718],"radiusM":66.6,"source":"osm","ref":"way/1104812107"},
+      {"name":null,"center":[34.839397,40.161031],"radiusM":48,"source":"osm","ref":"way/454271037"},
+      {"name":null,"center":[34.828249,40.173729],"radiusM":33,"source":"osm","ref":"way/858805037"},
+      {"name":null,"center":[34.850615,40.162697],"radiusM":37.2,"source":"osm","ref":"way/930235685"}
+    ],
+    "gn-752284": [
+      {"name":null,"center":[33.086931,40.136721],"radiusM":30.9,"source":"osm","ref":"way/393041852"}
+    ],
+    "gn-752288": [
+      {"name":"Akyazı Sosyal Gelişim Merkezi","center":[30.617864,40.685032],"radiusM":45.2,"source":"osm","ref":"way/1555328191"}
+    ],
+    "gn-752489": [],
+    "gn-752584": [
+      {"name":null,"center":[31.103015,41.083238],"radiusM":45.4,"source":"osm","ref":"way/1207754608"}
+    ],
+    "gn-752627": [
+      {"name":null,"center":[39.543592,41.003002],"radiusM":156.1,"source":"osm","ref":"way/1473918082"},
+      {"name":"Akçaabat Sahil Parkı","center":[39.570357,41.023405],"radiusM":50.4,"source":"osm","ref":"way/230100506"},
+      {"name":"Akçaabat Millet Bahçesi","center":[39.584955,41.017241],"radiusM":55.8,"source":"osm","ref":"way/1004354206"},
+      {"name":null,"center":[39.566928,40.999271],"radiusM":41,"source":"osm","ref":"way/1473918080"},
+      {"name":"Yaylacık Parkı","center":[39.5828,41.019266],"radiusM":28.2,"source":"osm","ref":"way/690352201"}
+    ],
+    "gn-752850": [
+      {"name":"Kentpark","center":[30.3891,40.770575],"radiusM":52.3,"source":"osm","ref":"way/235264706"},
+      {"name":"Millet Bahçesi","center":[30.386014,40.776176],"radiusM":62.5,"source":"osm","ref":"way/1218066286"},
+      {"name":null,"center":[30.38116,40.750255],"radiusM":72.6,"source":"osm","ref":"way/1478772800"},
+      {"name":"Atatürk Parkı","center":[30.402217,40.777746],"radiusM":71.6,"source":"osm","ref":"way/399106531"},
+      {"name":"Orman Park","center":[30.386358,40.755549],"radiusM":54.6,"source":"osm","ref":"way/710270018"},
+      {"name":"Serdivan Park","center":[30.364564,40.7764],"radiusM":37.7,"source":"osm","ref":"relation/18321988"},
+      {"name":"Mesire Parkı","center":[30.39274,40.764664],"radiusM":41.2,"source":"osm","ref":"way/555951463"},
+      {"name":null,"center":[30.368195,40.764038],"radiusM":36.8,"source":"osm","ref":"way/1430530632"},
+      {"name":"Sakarya Eğlence Parkı","center":[30.392068,40.765242],"radiusM":36.2,"source":"osm","ref":"way/555952326"},
+      {"name":null,"center":[30.38311,40.7726],"radiusM":29.2,"source":"osm","ref":"way/1475270386"}
+    ],
+    "gn-7627067": [
+      {"name":null,"center":[28.838252,40.978971],"radiusM":146.4,"source":"osm","ref":"way/624791323"},
+      {"name":"Ayamama Yaşam Vadisi 1.Etap","center":[28.842007,40.981066],"radiusM":47.8,"source":"osm","ref":"way/694317200"},
+      {"name":null,"center":[28.823928,40.973133],"radiusM":67.8,"source":"osm","ref":"way/120681418"},
+      {"name":null,"center":[28.807937,40.997792],"radiusM":94.1,"source":"osm","ref":"way/776320843"}
+    ],
+    "gn-7628416": [
+      {"name":null,"center":[28.865783,41.115047],"radiusM":62.6,"source":"osm","ref":"way/963740605"},
+      {"name":null,"center":[28.895744,41.111157],"radiusM":50.8,"source":"osm","ref":"relation/20410268"},
+      {"name":"Cebeci Mahallesi Millet Bahçesi","center":[28.881077,41.10882],"radiusM":68.4,"source":"osm","ref":"way/1417149800"},
+      {"name":"Gazi Parkı","center":[28.899945,41.094814],"radiusM":71,"source":"osm","ref":"way/224813693"}
+    ],
+    "gn-7628419": [
+      {"name":null,"center":[29.294408,40.990895],"radiusM":546.9,"source":"osm","ref":"way/925873486"},
+      {"name":null,"center":[29.300693,40.973465],"radiusM":177.6,"source":"osm","ref":"relation/12522983"},
+      {"name":null,"center":[29.302608,40.999448],"radiusM":141.4,"source":"osm","ref":"way/947447779"},
+      {"name":null,"center":[29.325725,40.941778],"radiusM":162.4,"source":"osm","ref":"way/1412669176"},
+      {"name":"Yenişehir Parkı (way/691165234)","center":[29.29404,40.933902],"radiusM":61,"source":"osm","ref":"way/691165234"},
+      {"name":"Sultanbeyli Gölet","center":[29.27523,40.950309],"radiusM":47.5,"source":"osm","ref":"way/305826759"},
+      {"name":"Yenişehir Mesire Alanı","center":[29.309393,40.945545],"radiusM":72.6,"source":"osm","ref":"way/677500672"},
+      {"name":null,"center":[29.282425,40.932289],"radiusM":64.1,"source":"osm","ref":"way/693775614"},
+      {"name":"Sultanbeyli Millet Bahçesi","center":[29.261859,40.999773],"radiusM":71.9,"source":"osm","ref":"way/1295377855"}
+    ],
+    "gn-7628420": [
+      {"name":null,"center":[29.27726,41.013036],"radiusM":155.8,"source":"osm","ref":"relation/20303724"},
+      {"name":null,"center":[29.23992,40.994396],"radiusM":79.9,"source":"osm","ref":"relation/14225929"},
+      {"name":null,"center":[29.190204,40.979228],"radiusM":95.2,"source":"osm","ref":"way/742797026"},
+      {"name":"Ayazma Yaşam Vadisi","center":[29.264654,41.012998],"radiusM":53.4,"source":"osm","ref":"relation/20303726"},
+      {"name":null,"center":[29.208381,40.965498],"radiusM":56.9,"source":"osm","ref":"relation/8302354"},
+      {"name":null,"center":[29.271319,41.009852],"radiusM":85.5,"source":"osm","ref":"way/1138331876"},
+      {"name":"Sefa Tepesi","center":[29.255942,41.0122],"radiusM":72.6,"source":"osm","ref":"way/571661735"}
+    ],
+    "gn-7701384": [
+      {"name":"Uzundere Rekreasyon Alanı","center":[27.094791,38.358179],"radiusM":79.9,"source":"osm","ref":"way/844020030"},
+      {"name":"Yedigöller","center":[27.188174,38.395196],"radiusM":54.7,"source":"osm","ref":"way/685974071"},
+      {"name":"Hasanağa Parkı","center":[27.180555,38.382304],"radiusM":73.9,"source":"osm","ref":"way/168867642"},
+      {"name":null,"center":[27.150346,38.385657],"radiusM":54,"source":"osm","ref":"way/683827195"},
+      {"name":"Ötüken Parkı","center":[27.156589,38.38498],"radiusM":29.5,"source":"osm","ref":"way/684869057"},
+      {"name":null,"center":[27.150192,38.387212],"radiusM":54.6,"source":"osm","ref":"way/683827191"},
+      {"name":"Buca Halk Parkı","center":[27.162152,38.383388],"radiusM":82.1,"source":"osm","ref":"way/1123170614"}
+    ],
+    "gn-8068982": [
+      {"name":"Olive Garden","center":[32.045943,36.545533],"radiusM":66.7,"source":"osm","ref":"way/974978202"},
+      {"name":null,"center":[32.050238,36.546905],"radiusM":40.4,"source":"osm","ref":"way/1381107540"},
+      {"name":null,"center":[32.045114,36.53979],"radiusM":29.2,"source":"osm","ref":"way/1381100444"}
+    ],
+    "gn-8069036": [
+      {"name":"Devlet Bahçeli Yaşam Alanı","center":[32.010599,36.56188],"radiusM":34.6,"source":"osm","ref":"way/607404939"},
+      {"name":null,"center":[32.031619,36.537658],"radiusM":33.6,"source":"osm","ref":"way/486440704"}
+    ],
+    "gn-8074174": [
+      {"name":null,"center":[30.790118,36.890442],"radiusM":76.5,"source":"osm","ref":"way/215561195"},
+      {"name":"Falez Parkı 1","center":[30.781784,36.850605],"radiusM":67.3,"source":"osm","ref":"way/196124895"},
+      {"name":null,"center":[30.793395,36.897191],"radiusM":71.8,"source":"osm","ref":"way/215546659"},
+      {"name":null,"center":[30.807108,36.892545],"radiusM":35.8,"source":"osm","ref":"way/215561196"},
+      {"name":null,"center":[30.807257,36.890082],"radiusM":77,"source":"osm","ref":"way/215561200"},
+      {"name":null,"center":[30.809132,36.900957],"radiusM":42.8,"source":"osm","ref":"way/215606057"},
+      {"name":null,"center":[30.806398,36.883851],"radiusM":78,"source":"osm","ref":"way/215561193"},
+      {"name":null,"center":[30.79276,36.892528],"radiusM":71.7,"source":"osm","ref":"way/215561201"},
+      {"name":"Yalım Park","center":[30.717319,36.871358],"radiusM":35.2,"source":"osm","ref":"way/299684056"},
+      {"name":null,"center":[30.809965,36.906982],"radiusM":43.9,"source":"osm","ref":"way/215606055"}
+    ],
+    "gn-831432": [
+      {"name":null,"center":[38.69631,40.94836],"radiusM":32,"source":"osm","ref":"way/485318836"}
+    ],
+    "gn-8623183": [
+      {"name":"Mihrabat Korusu","center":[29.074774,41.094654],"radiusM":149.7,"source":"osm","ref":"way/883967369"},
+      {"name":"Otağtepe Fatih Korusu","center":[29.071397,41.08988],"radiusM":35.5,"source":"osm","ref":"way/338806473"},
+      {"name":"Orhan Veli Kanık Parkı","center":[29.08436,41.093444],"radiusM":57.1,"source":"osm","ref":"way/883969450"},
+      {"name":"Sultaniye Parkı","center":[29.099662,41.123338],"radiusM":37.6,"source":"osm","ref":"way/648558876"},
+      {"name":null,"center":[29.085683,41.083439],"radiusM":32.8,"source":"osm","ref":"way/696204050"},
+      {"name":"Mukhtar Hayrullah Ersayın Park","center":[29.076941,41.088851],"radiusM":32.5,"source":"osm","ref":"way/513246087"},
+      {"name":null,"center":[29.094772,41.090615],"radiusM":37.3,"source":"osm","ref":"way/1138012822"}
+    ]
+  }
+}

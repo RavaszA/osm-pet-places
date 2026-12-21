@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - IS</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Iceland (IS)</h1>
+ <div>6 cities, 43 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-2633274","lat":65.6835,"lon":-18.0878,"parks":[{"name":"Þórssvæðið","ref":"way/430357616","center":[-18.117733,65.690774],"radiusM":89.5},{"name":"Glerárdalur","ref":"relation/13264047","center":[-18.140635,65.672755],"radiusM":38.4},{"name":null,"ref":"way/425506410","center":[-18.126456,65.679605],"radiusM":71.5},{"name":null,"ref":"way/431698794","center":[-18.114018,65.698785],"radiusM":54.4},{"name":null,"ref":"way/425101284","center":[-18.135567,65.680982],"radiusM":54.8},{"name":"Lystigarður Akureyrar","ref":"way/420562262","center":[-18.094787,65.674847],"radiusM":40.6},{"name":null,"ref":"relation/13624883","center":[-18.106709,65.669738],"radiusM":29.1},{"name":null,"ref":"way/425178339","center":[-18.125466,65.684019],"radiusM":38.2},{"name":null,"ref":"way/420562266","center":[-18.094903,65.671754],"radiusM":36.4},{"name":null,"ref":"way/414390238","center":[-18.101369,65.670262],"radiusM":41.9}]},{"id":"gn-3413829","lat":64.1355,"lon":-21.8954,"parks":[{"name":"Elliðaárdalur","ref":"relation/3991023","center":[-21.840523,64.115703],"radiusM":34.6},{"name":null,"ref":"way/280345328","center":[-21.94056,64.134724],"radiusM":63.7},{"name":null,"ref":"way/110956023","center":[-21.923588,64.121798],"radiusM":61.9},{"name":"Klambratún","ref":"way/13253293","center":[-21.912552,64.136917],"radiusM":45.3},{"name":"Hljómskálagarðurinn","ref":"way/52275277","center":[-21.940908,64.141066],"radiusM":30.2},{"name":null,"ref":"way/52276222","center":[-21.944372,64.139966],"radiusM":34.7}]},{"id":"gn-3415212","lat":64.1123,"lon":-21.913,"parks":[{"name":"Skerjafjörður innan Garðabæjar","ref":"relation/8328665","center":[-21.940264,64.102053],"radiusM":449.8},{"name":"Bessastaðanes","ref":"way/1186104391","center":[-21.956325,64.106476],"radiusM":394.2},{"name":"Gálgahraun","ref":"way/411196918","center":[-21.960162,64.093371],"radiusM":207.3},{"name":null,"ref":"relation/8328664","center":[-21.937627,64.107554],"radiusM":162.4},{"name":"Kópavogsdalur","ref":"relation/8367786","center":[-21.888717,64.106014],"radiusM":79.4},{"name":null,"ref":"way/225046045","center":[-21.939626,64.128029],"radiusM":79.9},{"name":"Fossvogsdalur","ref":"way/68882274","center":[-21.876957,64.117464],"radiusM":84.2},{"name":null,"ref":"way/411196838","center":[-21.917483,64.116936],"radiusM":157.5},{"name":null,"ref":"relation/2947368","center":[-21.909137,64.092421],"radiusM":47},{"name":"Fossvogsbakkar","ref":"way/589344234","center":[-21.903632,64.119152],"radiusM":97.3}]},{"id":"gn-3415496","lat":64.0049,"lon":-22.5624,"parks":[{"name":null,"ref":"way/1132535993","center":[-22.595127,64.020079],"radiusM":123.1},{"name":null,"ref":"way/642820297","center":[-22.57983,64.008393],"radiusM":31.7}]},{"id":"gn-3416706","lat":64.0671,"lon":-21.9377,"parks":[{"name":"Vífilsstaðahraun","ref":"way/411197270","center":[-21.898053,64.077327],"radiusM":350.2},{"name":"Garðahraun - efra","ref":"relation/8318195","center":[-21.921332,64.081788],"radiusM":185.4},{"name":"Ástjörn og Ásfjall","ref":"way/411196811","center":[-21.942749,64.050843],"radiusM":194.6},{"name":"Hleinar","ref":"relation/8331734","center":[-21.980783,64.077104],"radiusM":124.5},{"name":"Ástjörn","ref":"relation/8328667","center":[-21.962983,64.05113],"radiusM":121},{"name":"Stekkjarhraun","ref":"way/411196972","center":[-21.931808,64.061866],"radiusM":89.3},{"name":"Hvaleyrarlón","ref":"relation/8328666","center":[-21.981038,64.062577],"radiusM":167.1},{"name":"Garðahraun - neðra","ref":"way/411196914","center":[-21.956431,64.088121],"radiusM":160.6},{"name":null,"ref":"way/294836455","center":[-21.935438,64.059297],"radiusM":49},{"name":null,"ref":"way/194100944","center":[-21.930642,64.085957],"radiusM":45.2}]},{"id":"gn-8644037","lat":63.9981,"lon":-22.5611,"parks":[{"name":null,"ref":"way/436096833","center":[-22.59906,63.981876],"radiusM":170.1},{"name":null,"ref":"way/605597492","center":[-22.571158,64.000164],"radiusM":115.1},{"name":null,"ref":"relation/6435015","center":[-22.607738,63.987286],"radiusM":69.6},{"name":null,"ref":"way/1451067643","center":[-22.54798,63.983889],"radiusM":42.4},{"name":null,"ref":"way/268071780","center":[-22.545988,63.985548],"radiusM":29.9}]}],"spot":[{"cityId":"gn-2633274","name":null,"ref":"relation/13624883","radiusM":29.1,"clearanceM":15,"label":"relation/13624883","why":"smallest radius"},{"cityId":"gn-8644037","name":null,"ref":"way/268071780","radiusM":29.9,"clearanceM":15,"label":"way/268071780","why":"smallest radius"},{"cityId":"gn-3413829","name":"Hljómskálagarðurinn","ref":"way/52275277","radiusM":30.2,"clearanceM":15,"label":"Hljómskálagarðurinn","why":"smallest radius"},{"cityId":"gn-3415496","name":null,"ref":"way/642820297","radiusM":31.7,"clearanceM":14.9,"label":"way/642820297","why":"smallest radius"},{"cityId":"gn-3413829","name":"Elliðaárdalur","ref":"relation/3991023","radiusM":34.6,"clearanceM":15,"label":"Elliðaárdalur","why":"smallest radius"},{"cityId":"gn-2633274","name":"Lystigarður Akureyrar","ref":"way/420562262","radiusM":40.6,"clearanceM":14.9,"label":"Lystigarður Akureyrar","why":"closest to an excluded feature"},{"cityId":"gn-3415212","name":"Kópavogsdalur","ref":"relation/8367786","radiusM":79.4,"clearanceM":14.9,"label":"Kópavogsdalur","why":"closest to an excluded feature"},{"cityId":"gn-3415212","name":"Fossvogsdalur","ref":"way/68882274","radiusM":84.2,"clearanceM":14.9,"label":"Fossvogsdalur","why":"closest to an excluded feature"},{"cityId":"gn-3416706","name":"Stekkjarhraun","ref":"way/411196972","radiusM":89.3,"clearanceM":14.9,"label":"Stekkjarhraun","why":"closest to an excluded feature"},{"cityId":"gn-2633274","name":"Glerárdalur","ref":"relation/13264047","radiusM":38.4,"clearanceM":15,"label":"Glerárdalur","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

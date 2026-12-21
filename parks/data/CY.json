@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "country": "CY",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-145963": [
+      {"name":null,"center":[33.060806,34.726735],"radiusM":29.5,"source":"osm","ref":"way/1494253950"}
+    ],
+    "gn-146054": [
+      {"name":"Presidential Park","center":[33.349166,35.157744],"radiusM":81.7,"source":"osm","ref":"relation/7244364"},
+      {"name":"Πάρκο Αγίου Δημητρίου","center":[33.356015,35.153363],"radiusM":72.9,"source":"osm","ref":"way/493408631"},
+      {"name":"Eleon Leisure Park","center":[33.344759,35.164551],"radiusM":43.4,"source":"osm","ref":"way/835306519"},
+      {"name":"Πάρκο Τάκη Ζεμπύλα","center":[33.342091,35.155796],"radiusM":42,"source":"osm","ref":"way/23607299"},
+      {"name":"Πάρκο \"Χαράλαμπου & Ελισάβετ Παντελίδη\"","center":[33.32271,35.151385],"radiusM":35,"source":"osm","ref":"way/1111792343"}
+    ],
+    "gn-146189": [],
+    "gn-146214": [
+      {"name":"Φάρος Κάτω Πάφου","center":[32.408498,34.76303],"radiusM":178.1,"source":"osm","ref":"relation/14980473"},
+      {"name":null,"center":[32.440494,34.759993],"radiusM":43.4,"source":"osm","ref":"way/1071527153"},
+      {"name":"Park of Colours","center":[32.4243,34.782015],"radiusM":59.1,"source":"osm","ref":"way/1185539777"},
+      {"name":"Δασούδη","center":[32.433553,34.789244],"radiusM":31.9,"source":"osm","ref":"way/5671995"},
+      {"name":"Δημοτικός κήπος","center":[32.423249,34.773762],"radiusM":39.5,"source":"osm","ref":"way/206247570"},
+      {"name":null,"center":[32.408634,34.777216],"radiusM":32.6,"source":"osm","ref":"way/299675043"},
+      {"name":null,"center":[32.431176,34.77184],"radiusM":35.3,"source":"osm","ref":"way/22732942"},
+      {"name":null,"center":[32.421328,34.795595],"radiusM":30.2,"source":"osm","ref":"way/1073593541"}
+    ],
+    "gn-146268": [
+      {"name":"Γραμμικό Πάρκο Πεδιαίου","center":[33.3505,35.168418],"radiusM":41,"source":"osm","ref":"relation/19371874"},
+      {"name":null,"center":[33.3505,35.168418],"radiusM":41,"source":"osm","ref":"way/5928051"},
+      {"name":"Μετόχι Κύκκου","center":[33.340887,35.163181],"radiusM":70.2,"source":"osm","ref":"way/372969413"},
+      {"name":null,"center":[33.355817,35.176008],"radiusM":38.7,"source":"osm","ref":"way/545226962"},
+      {"name":"Δημοτικός Κήπος Λευκωσίας","center":[33.353826,35.173046],"radiusM":49,"source":"osm","ref":"way/22634563"},
+      {"name":"Πάρκο Ακροπόλεως","center":[33.361277,35.146563],"radiusM":29.5,"source":"osm","ref":"relation/7244345"},
+      {"name":"Çağlayan Parkı","center":[33.367046,35.181755],"radiusM":35.3,"source":"osm","ref":"way/322104089"}
+    ],
+    "gn-146286": [
+      {"name":"Güzelyurt Festival Parkı","center":[33.000091,35.205017],"radiusM":30.4,"source":"osm","ref":"way/893395979"}
+    ],
+    "gn-146384": [
+      {"name":"Δημοτικός Κήπος Λεμεσού","center":[33.053848,34.683899],"radiusM":39.7,"source":"osm","ref":"way/112318490"},
+      {"name":null,"center":[33.022168,34.7038],"radiusM":60.7,"source":"osm","ref":"way/1008870344"},
+      {"name":null,"center":[33.042836,34.710121],"radiusM":40,"source":"osm","ref":"way/1535172423"},
+      {"name":null,"center":[33.015928,34.676752],"radiusM":32.2,"source":"osm","ref":"way/1363854908"},
+      {"name":null,"center":[33.052254,34.682292],"radiusM":35,"source":"osm","ref":"way/1445960309"}
+    ],
+    "gn-146400": [
+      {"name":"Αλυκές Λάρνακας","center":[33.603071,34.907125],"radiusM":233.4,"source":"osm","ref":"relation/14980477"},
+      {"name":"Pattihio Forest Park","center":[33.624899,34.907341],"radiusM":106.2,"source":"osm","ref":"way/21164138"},
+      {"name":"Στάδιο Αντώνης Παπαδόπουλος Ανόρθωσις Αμμοχώστου","center":[33.620739,34.937446],"radiusM":61.7,"source":"osm","ref":"way/1106949959"},
+      {"name":"Muncipal Park \"Salina\"","center":[33.624847,34.915519],"radiusM":36.1,"source":"osm","ref":"way/24717095"},
+      {"name":null,"center":[33.631205,34.915809],"radiusM":33.9,"source":"osm","ref":"way/843029277"},
+      {"name":null,"center":[33.613144,34.922705],"radiusM":28.1,"source":"osm","ref":"way/513962310"}
+    ],
+    "gn-146412": [
+      {"name":null,"center":[33.314242,35.331844],"radiusM":33.3,"source":"osm","ref":"way/435908887"}
+    ],
+    "gn-146516": [
+      {"name":null,"center":[33.001308,34.712173],"radiusM":133.3,"source":"osm","ref":"way/1121185777"},
+      {"name":"Εθνικό Δασικό Πάρκο Πολεμιδιών","center":[33.001308,34.712173],"radiusM":133.3,"source":"osm","ref":"relation/14999128"},
+      {"name":"Kale Vounari","center":[32.983401,34.698538],"radiusM":103.6,"source":"osm","ref":"way/596811543"},
+      {"name":null,"center":[33.002007,34.685769],"radiusM":55.5,"source":"osm","ref":"way/112022909"},
+      {"name":null,"center":[32.992551,34.704702],"radiusM":30,"source":"osm","ref":"way/1008022132"}
+    ],
+    "gn-146523": [
+      {"name":null,"center":[33.304872,35.123742],"radiusM":31,"source":"osm","ref":"way/486879392"},
+      {"name":"Lakatamia St. George's Park","center":[33.298406,35.111493],"radiusM":31.4,"source":"osm","ref":"way/486879647"}
+    ],
+    "gn-146617": [
+      {"name":"Dr. Fazıl Küçük Stadyumu","center":[33.953418,35.119189],"radiusM":67,"source":"osm","ref":"way/256897703"},
+      {"name":"Anıt Parkı","center":[33.939617,35.120011],"radiusM":52.3,"source":"osm","ref":"way/348035495"},
+      {"name":null,"center":[33.942175,35.127956],"radiusM":33.1,"source":"osm","ref":"way/760241255"}
+    ],
+    "gn-146619": [
+      {"name":"Εθνικό Πάρκο Αθαλάσσας","center":[33.390595,35.135012],"radiusM":268.5,"source":"osm","ref":"relation/13075200"},
+      {"name":"Εθνικο δασικο παρκο Παιδαγωγικής Ακαδημίας","center":[33.3834,35.161299],"radiusM":134.7,"source":"osm","ref":"relation/3048699"},
+      {"name":"Park of Saint George","center":[33.399159,35.143136],"radiusM":74.5,"source":"osm","ref":"relation/7311407"},
+      {"name":null,"center":[33.403399,35.146923],"radiusM":77.2,"source":"osm","ref":"way/1539947790"},
+      {"name":null,"center":[33.40552,35.146158],"radiusM":34,"source":"osm","ref":"way/1539947791"},
+      {"name":"Spyros Kyprianou Park","center":[33.383205,35.155575],"radiusM":50.1,"source":"osm","ref":"way/491383869"},
+      {"name":null,"center":[33.395025,35.16569],"radiusM":31.4,"source":"osm","ref":"way/730779839"},
+      {"name":null,"center":[33.372518,35.158185],"radiusM":34.7,"source":"osm","ref":"way/227689610"}
+    ],
+    "gn-146638": [
+      {"name":"Lion's Garden","center":[33.901146,35.163846],"radiusM":31.6,"source":"osm","ref":"way/697635146"},
+      {"name":null,"center":[33.904653,35.149235],"radiusM":30.1,"source":"osm","ref":"way/977423992"}
+    ],
+    "gn-146796": [
+      {"name":"Εθνικού Δασικού Πάρκου Ριζοελιάς","center":[33.572704,34.944745],"radiusM":262.1,"source":"osm","ref":"relation/14999127"},
+      {"name":null,"center":[33.561756,34.938762],"radiusM":89.5,"source":"osm","ref":"relation/11078013"},
+      {"name":null,"center":[33.564781,34.940373],"radiusM":85.2,"source":"osm","ref":"way/797919529"}
+    ],
+    "gn-18918": [
+      {"name":null,"center":[34.047578,35.003174],"radiusM":34.6,"source":"osm","ref":"way/1274321996"},
+      {"name":null,"center":[34.060617,35.0084],"radiusM":36.4,"source":"osm","ref":"way/483513096"},
+      {"name":null,"center":[34.065795,34.999554],"radiusM":33.1,"source":"osm","ref":"way/483199693"},
+      {"name":null,"center":[34.064695,35.001158],"radiusM":32.2,"source":"osm","ref":"way/483199618"}
+    ]
+  }
+}

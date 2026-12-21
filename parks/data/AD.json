@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "country": "AD",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3040051": [
+      {"name":"Vall del Madriu-Perafita-Claror","center":[1.562489,42.496623],"radiusM":82.5,"source":"osm","ref":"way/1060450474"}
+    ],
+    "gn-3041563": [
+      {"name":null,"center":[1.493471,42.510839],"radiusM":105,"source":"osm","ref":"way/1056199719"},
+      {"name":null,"center":[1.499734,42.515222],"radiusM":45.8,"source":"osm","ref":"way/1056199706"},
+      {"name":null,"center":[1.501018,42.511933],"radiusM":34,"source":"osm","ref":"way/1056330027"},
+      {"name":"Parc Central","center":[1.526134,42.506164],"radiusM":31.8,"source":"osm","ref":"way/6275507"}
+    ]
+  }
+}

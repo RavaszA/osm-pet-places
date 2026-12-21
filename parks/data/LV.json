@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "country": "LV",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-453754": [
+      {"name":null,"center":[25.396735,57.544408],"radiusM":39.6,"source":"osm","ref":"way/1102844433"},
+      {"name":null,"center":[25.446904,57.553134],"radiusM":93.3,"source":"osm","ref":"way/1585052965"},
+      {"name":null,"center":[25.409369,57.53039],"radiusM":54.3,"source":"osm","ref":"way/143413121"},
+      {"name":null,"center":[25.41967,57.548525],"radiusM":76.1,"source":"osm","ref":"way/1585052976"},
+      {"name":null,"center":[25.421339,57.550529],"radiusM":76.9,"source":"osm","ref":"way/143465018"},
+      {"name":null,"center":[25.38641,57.545577],"radiusM":44.9,"source":"osm","ref":"way/1102844421"},
+      {"name":"Memoriāls","center":[25.434188,57.540998],"radiusM":89.4,"source":"osm","ref":"way/82450393"},
+      {"name":null,"center":[25.435537,57.557472],"radiusM":96.5,"source":"osm","ref":"way/1568871886"},
+      {"name":null,"center":[25.404001,57.541698],"radiusM":59.3,"source":"osm","ref":"way/1102844463"},
+      {"name":null,"center":[25.446502,57.555829],"radiusM":65.3,"source":"osm","ref":"way/1102856997"}
+    ],
+    "gn-454310": [
+      {"name":"Piejūras parks","center":[21.531421,57.386141],"radiusM":42.9,"source":"osm","ref":"way/1157799704"},
+      {"name":"Piedzīvojumu parks","center":[21.548679,57.3741],"radiusM":73.1,"source":"osm","ref":"way/120321198"},
+      {"name":"Reņķa dārzs","center":[21.569709,57.384777],"radiusM":111.2,"source":"osm","ref":"way/23002915"},
+      {"name":null,"center":[21.575836,57.382349],"radiusM":56.6,"source":"osm","ref":"way/1157944387"},
+      {"name":"Sarkanmuižas pļava","center":[21.581754,57.388609],"radiusM":48.3,"source":"osm","ref":"way/23159535"},
+      {"name":"Lielais laukums","center":[21.56368,57.38816],"radiusM":67.1,"source":"osm","ref":"way/1587379436"},
+      {"name":"Tilta dārzs","center":[21.584464,57.388277],"radiusM":76,"source":"osm","ref":"way/23159551"},
+      {"name":"Esplanāde","center":[21.553976,57.392797],"radiusM":54.6,"source":"osm","ref":"way/27494905"},
+      {"name":null,"center":[21.536516,57.39039],"radiusM":59.9,"source":"osm","ref":"way/10211887"},
+      {"name":null,"center":[21.592353,57.389572],"radiusM":44.8,"source":"osm","ref":"way/1489229857"}
+    ],
+    "gn-454768": [
+      {"name":"Durbes parks","center":[23.188779,56.962831],"radiusM":138.1,"source":"osm","ref":"way/223139413"},
+      {"name":null,"center":[23.141446,56.964072],"radiusM":40.7,"source":"osm","ref":"way/208522410"},
+      {"name":null,"center":[23.170714,56.960417],"radiusM":52.4,"source":"osm","ref":"relation/20255588"},
+      {"name":"Tukuma pilsētas parks","center":[23.13958,56.962728],"radiusM":46.1,"source":"osm","ref":"way/208517950"},
+      {"name":null,"center":[23.13702,56.960863],"radiusM":54.6,"source":"osm","ref":"way/208530717"},
+      {"name":null,"center":[23.136702,56.971264],"radiusM":42.6,"source":"osm","ref":"way/208527546"},
+      {"name":null,"center":[23.170738,56.965204],"radiusM":35,"source":"osm","ref":"way/208176407"},
+      {"name":null,"center":[23.192269,56.967494],"radiusM":37.2,"source":"osm","ref":"way/616130111"},
+      {"name":null,"center":[23.172783,56.973219],"radiusM":31.7,"source":"osm","ref":"way/723184522"}
+    ],
+    "gn-455898": [
+      {"name":"Nacionālais Botāniskais dārzs","center":[24.363621,56.864695],"radiusM":151.6,"source":"osm","ref":"relation/12747824"},
+      {"name":null,"center":[24.355243,56.848916],"radiusM":139.5,"source":"osm","ref":"way/867734824"},
+      {"name":null,"center":[24.343387,56.860741],"radiusM":58.6,"source":"osm","ref":"relation/12774513"},
+      {"name":null,"center":[24.38752,56.847294],"radiusM":78.4,"source":"osm","ref":"way/1238640179"},
+      {"name":null,"center":[24.340256,56.847122],"radiusM":64.7,"source":"osm","ref":"way/711129666"},
+      {"name":null,"center":[24.394445,56.850036],"radiusM":56.1,"source":"osm","ref":"way/1238640184"},
+      {"name":null,"center":[24.3276,56.86026],"radiusM":58.9,"source":"osm","ref":"way/1077753651"},
+      {"name":null,"center":[24.392241,56.8502],"radiusM":42.2,"source":"osm","ref":"way/1238640183"},
+      {"name":null,"center":[24.339415,56.86522],"radiusM":34,"source":"osm","ref":"way/945409271"},
+      {"name":null,"center":[24.368955,56.868383],"radiusM":49.8,"source":"osm","ref":"way/946125323"}
+    ],
+    "gn-456172": [
+      {"name":null,"center":[24.062641,57.004027],"radiusM":185.5,"source":"osm","ref":"way/636106333"},
+      {"name":"Uzvaras parks (way/23903974)","center":[24.084072,56.94236],"radiusM":60.4,"source":"osm","ref":"way/23903974"},
+      {"name":"Anniņmuižas mežaparks","center":[24.013659,56.95802],"radiusM":36.2,"source":"osm","ref":"relation/18372007"},
+      {"name":"Rīgas Lielie kapi","center":[24.143956,56.97124],"radiusM":156.4,"source":"osm","ref":"way/38067795"},
+      {"name":"Bišumuižas parks","center":[24.138168,56.91308],"radiusM":77.2,"source":"osm","ref":"way/636290905"},
+      {"name":"LU Botāniskais Dārzs","center":[24.061003,56.95033],"radiusM":93.4,"source":"osm","ref":"way/118956831"},
+      {"name":"Kronvalda parks","center":[24.106258,56.956897],"radiusM":52.5,"source":"osm","ref":"way/4394233"},
+      {"name":"Dabas liegums „Krēmeri”","center":[24.081587,57.002819],"radiusM":63.9,"source":"osm","ref":"way/667433255"},
+      {"name":"Lucavsalas atpūtas zona","center":[24.11125,56.92975],"radiusM":47.6,"source":"osm","ref":"way/219735640"},
+      {"name":"Māras dārzs","center":[24.077912,56.928337],"radiusM":45.2,"source":"osm","ref":"way/41213127"}
+    ],
+    "gn-456202": [
+      {"name":"Vipingas meža parks","center":[27.36213,56.506894],"radiusM":78,"source":"osm","ref":"way/346470895"},
+      {"name":"Ziemeļu rajona parks","center":[27.347821,56.524668],"radiusM":74.6,"source":"osm","ref":"way/1490946174"},
+      {"name":null,"center":[27.353921,56.512427],"radiusM":71.1,"source":"osm","ref":"way/1570187790"},
+      {"name":"Kultūras un atpūtas parks","center":[27.338436,56.512575],"radiusM":38,"source":"osm","ref":"way/346476820"},
+      {"name":null,"center":[27.350474,56.511588],"radiusM":63.6,"source":"osm","ref":"way/1213891214"},
+      {"name":null,"center":[27.33228,56.506338],"radiusM":49.2,"source":"osm","ref":"way/38053989"},
+      {"name":null,"center":[27.344431,56.526965],"radiusM":31.9,"source":"osm","ref":"way/1210566327"},
+      {"name":null,"center":[27.3353,56.502494],"radiusM":38.3,"source":"osm","ref":"relation/21721193"},
+      {"name":null,"center":[27.33936,56.519023],"radiusM":34.4,"source":"osm","ref":"way/775066428"},
+      {"name":null,"center":[27.316899,56.501406],"radiusM":29.5,"source":"osm","ref":"way/793486155"}
+    ],
+    "gn-457065": [
+      {"name":"Dabas parks „Ogres Zilie kalni”","center":[24.574361,56.836583],"radiusM":84.7,"source":"osm","ref":"relation/11912489"},
+      {"name":"Dendroloģiskais parks Lazdukalni","center":[24.635469,56.802807],"radiusM":67.5,"source":"osm","ref":"way/40286483"},
+      {"name":null,"center":[24.590486,56.814666],"radiusM":30.6,"source":"osm","ref":"relation/14649154"},
+      {"name":null,"center":[24.644476,56.811676],"radiusM":40,"source":"osm","ref":"way/40484357"},
+      {"name":null,"center":[24.601298,56.817487],"radiusM":38.2,"source":"osm","ref":"way/600853434"},
+      {"name":null,"center":[24.573575,56.817086],"radiusM":36.8,"source":"osm","ref":"relation/21514119"},
+      {"name":null,"center":[24.610287,56.816098],"radiusM":29.4,"source":"osm","ref":"way/621522051"}
+    ],
+    "gn-457954": [
+      {"name":"dabas liegums „Liepājas ezers”","center":[21.039047,56.516958],"radiusM":145.4,"source":"osm","ref":"way/132054403"},
+      {"name":"Jūrmalas parks","center":[20.995269,56.502334],"radiusM":94.2,"source":"osm","ref":"way/75376573"},
+      {"name":"Raiņa parks","center":[21.020723,56.520314],"radiusM":63.6,"source":"osm","ref":"way/76017508"},
+      {"name":"Stadions \"Olimpija\"","center":[20.993255,56.513574],"radiusM":51.8,"source":"osm","ref":"way/1539958956"},
+      {"name":null,"center":[21.008383,56.524913],"radiusM":32.9,"source":"osm","ref":"way/1182208552"},
+      {"name":null,"center":[20.991035,56.512776],"radiusM":30.8,"source":"osm","ref":"way/1057905547"},
+      {"name":"Jāņa Čakstes laukums","center":[21.005591,56.503824],"radiusM":35.8,"source":"osm","ref":"way/76239322"},
+      {"name":null,"center":[21.018362,56.485966],"radiusM":44.2,"source":"osm","ref":"way/252978861"}
+    ],
+    "gn-459201": [
+      {"name":null,"center":[23.780009,56.965306],"radiusM":112.2,"source":"osm","ref":"way/993351888"},
+      {"name":null,"center":[23.784686,56.961776],"radiusM":63.6,"source":"osm","ref":"way/993351887"},
+      {"name":"Dabas liegums \"Lielupes grīvas pļavas\" (way/37285186)","center":[23.778479,56.95445],"radiusM":52.5,"source":"osm","ref":"way/37285186"},
+      {"name":"Dabas liegums \"Lielupes grīvas pļavas\" (way/37285185)","center":[23.77714,56.951094],"radiusM":50.8,"source":"osm","ref":"way/37285185"},
+      {"name":null,"center":[23.760538,56.966498],"radiusM":30.2,"source":"osm","ref":"way/204549288"},
+      {"name":"Horna dārzs","center":[23.798879,56.972947],"radiusM":36.3,"source":"osm","ref":"way/38163276"},
+      {"name":null,"center":[23.788914,56.974402],"radiusM":28.2,"source":"osm","ref":"way/1304666774"}
+    ],
+    "gn-459279": [
+      {"name":"dabas liegums „Lielupes palienes pļavas”","center":[23.747229,56.641182],"radiusM":211.8,"source":"osm","ref":"relation/9375167"},
+      {"name":"Grēbnera parks","center":[23.713874,56.63756],"radiusM":58.7,"source":"osm","ref":"way/138226262"},
+      {"name":"Stacijas parks","center":[23.730083,56.642063],"radiusM":65.9,"source":"osm","ref":"way/126509089"},
+      {"name":"Raiņa parks","center":[23.72374,56.647839],"radiusM":61.9,"source":"osm","ref":"way/98977311"},
+      {"name":null,"center":[23.718504,56.640864],"radiusM":62.6,"source":"osm","ref":"way/791099373"},
+      {"name":"Alunāna parks","center":[23.725401,56.644117],"radiusM":54.2,"source":"osm","ref":"way/193467430"},
+      {"name":"Pils parks","center":[23.732998,56.654541],"radiusM":32,"source":"osm","ref":"relation/20382576"},
+      {"name":"Svētbirze","center":[23.740036,56.660974],"radiusM":36.5,"source":"osm","ref":"way/123080915"},
+      {"name":null,"center":[23.721716,56.653981],"radiusM":46.9,"source":"osm","ref":"way/110378203"},
+      {"name":null,"center":[23.737607,56.64789],"radiusM":33.9,"source":"osm","ref":"way/1052434926"}
+    ],
+    "gn-459283": [
+      {"name":"Meža parks","center":[25.856482,56.483241],"radiusM":168.3,"source":"osm","ref":"way/206275678"},
+      {"name":null,"center":[25.886915,56.519],"radiusM":83.9,"source":"osm","ref":"relation/15857789"},
+      {"name":null,"center":[25.833886,56.517885],"radiusM":91.8,"source":"osm","ref":"way/930350229"},
+      {"name":null,"center":[25.880199,56.491874],"radiusM":92.5,"source":"osm","ref":"way/930449701"},
+      {"name":null,"center":[25.838917,56.513792],"radiusM":60.2,"source":"osm","ref":"way/930350230"},
+      {"name":null,"center":[25.870071,56.486805],"radiusM":86.7,"source":"osm","ref":"way/992458956"},
+      {"name":null,"center":[25.864344,56.487159],"radiusM":98.1,"source":"osm","ref":"way/992458925"},
+      {"name":null,"center":[25.884444,56.493105],"radiusM":85.8,"source":"osm","ref":"way/468714417"},
+      {"name":null,"center":[25.845084,56.485635],"radiusM":37.5,"source":"osm","ref":"way/1245593251"},
+      {"name":null,"center":[25.87902,56.513455],"radiusM":73.7,"source":"osm","ref":"way/1117905426"}
+    ],
+    "gn-460413": [
+      {"name":null,"center":[26.544314,55.890918],"radiusM":57.3,"source":"osm","ref":"way/605523921"},
+      {"name":"Porohovkas parks","center":[26.556343,55.892804],"radiusM":41.7,"source":"osm","ref":"way/367312394"},
+      {"name":"Centrālais parks","center":[26.527468,55.871051],"radiusM":90.2,"source":"osm","ref":"way/27078690"},
+      {"name":null,"center":[26.505494,55.870931],"radiusM":51,"source":"osm","ref":"way/705507949"},
+      {"name":null,"center":[26.560171,55.865682],"radiusM":42.5,"source":"osm","ref":"way/370360864"},
+      {"name":null,"center":[26.495692,55.873738],"radiusM":79.6,"source":"osm","ref":"way/1232196716"},
+      {"name":null,"center":[26.552924,55.866276],"radiusM":37.5,"source":"osm","ref":"way/370361755"},
+      {"name":"Dubrovina parks","center":[26.509943,55.86929],"radiusM":40.1,"source":"osm","ref":"way/27078691"},
+      {"name":null,"center":[26.510759,55.892192],"radiusM":40.7,"source":"osm","ref":"way/764380760"},
+      {"name":null,"center":[26.530031,55.877454],"radiusM":50,"source":"osm","ref":"way/464939032"}
+    ],
+    "gn-460570": [
+      {"name":"Ruckas parks","center":[25.281232,57.310535],"radiusM":57.1,"source":"osm","ref":"way/51289570"},
+      {"name":null,"center":[25.307429,57.310172],"radiusM":99.4,"source":"osm","ref":"way/952740720"},
+      {"name":"Pils parks","center":[25.269039,57.313695],"radiusM":38.7,"source":"osm","ref":"way/51438165"},
+      {"name":null,"center":[25.296277,57.295254],"radiusM":88.6,"source":"osm","ref":"way/953558949"},
+      {"name":"Kalnmuižas parks","center":[25.275404,57.300503],"radiusM":79.6,"source":"osm","ref":"way/951423147"},
+      {"name":null,"center":[25.311978,57.314207],"radiusM":48.3,"source":"osm","ref":"way/953071120"},
+      {"name":"Maija parks","center":[25.274629,57.315474],"radiusM":32,"source":"osm","ref":"way/38749778"},
+      {"name":null,"center":[25.285803,57.322975],"radiusM":55,"source":"osm","ref":"way/955761520"},
+      {"name":null,"center":[25.308111,57.313894],"radiusM":37.3,"source":"osm","ref":"way/953071121"},
+      {"name":null,"center":[25.299495,57.313355],"radiusM":33,"source":"osm","ref":"way/952740708"}
+    ],
+    "gn-864723": [
+      {"name":null,"center":[24.033353,56.902457],"radiusM":85.1,"source":"osm","ref":"way/207832115"},
+      {"name":null,"center":[24.042371,56.902814],"radiusM":33.1,"source":"osm","ref":"way/982329231"},
+      {"name":null,"center":[24.022151,56.917961],"radiusM":58.9,"source":"osm","ref":"relation/13110281"},
+      {"name":null,"center":[24.015677,56.915541],"radiusM":69.5,"source":"osm","ref":"relation/13108750"},
+      {"name":null,"center":[24.053911,56.908786],"radiusM":49.2,"source":"osm","ref":"way/763463924"},
+      {"name":null,"center":[24.024418,56.910769],"radiusM":71.1,"source":"osm","ref":"relation/13170828"},
+      {"name":null,"center":[24.046195,56.908506],"radiusM":45.2,"source":"osm","ref":"relation/17835401"},
+      {"name":null,"center":[24.034375,56.900057],"radiusM":53.3,"source":"osm","ref":"way/207832051"},
+      {"name":null,"center":[24.030801,56.914618],"radiusM":36.7,"source":"osm","ref":"relation/13108747"},
+      {"name":null,"center":[24.088295,56.900328],"radiusM":40.1,"source":"osm","ref":"way/546428945"}
+    ]
+  }
+}

@@ -1,0 +1,1234 @@
+{
+  "version": 1,
+  "country": "PT",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11808241": [
+      {"name":null,"center":[-9.03063,38.535682],"radiusM":44.6,"source":"osm","ref":"way/486230791"},
+      {"name":null,"center":[-8.999207,38.531984],"radiusM":37.8,"source":"osm","ref":"way/564152166"}
+    ],
+    "gn-11886964": [
+      {"name":"Jardim do Cabeço das Rolas","center":[-9.096999,38.760914],"radiusM":40.1,"source":"osm","ref":"way/709781850"},
+      {"name":null,"center":[-9.1185,38.754572],"radiusM":29.1,"source":"osm","ref":"way/958304327"}
+    ],
+    "gn-2261639": [
+      {"name":null,"center":[-8.97539,38.962216],"radiusM":214.9,"source":"osm","ref":"way/841430913"},
+      {"name":null,"center":[-8.981806,38.961994],"radiusM":181.4,"source":"osm","ref":"way/842720364"},
+      {"name":"Complexo Municipal de Desporto, Recreio e Lazer de Vila Franca de Xira","center":[-8.985669,38.965864],"radiusM":34.1,"source":"osm","ref":"way/74692431"},
+      {"name":"Parque Urbano Doutor Luís César Pereira","center":[-8.995493,38.955485],"radiusM":51.3,"source":"osm","ref":"way/23818702"},
+      {"name":"Monte do Senhor da Boa Morte","center":[-8.988724,38.969979],"radiusM":32.6,"source":"osm","ref":"way/461671749"}
+    ],
+    "gn-2261697": [
+      {"name":null,"center":[-9.105414,38.873536],"radiusM":57.3,"source":"osm","ref":"way/943834546"},
+      {"name":"Parque Urbano da Flamenga","center":[-9.088081,38.873673],"radiusM":30.3,"source":"osm","ref":"way/761461475"},
+      {"name":"Forte da Quintela Grande","center":[-9.053509,38.88111],"radiusM":34.5,"source":"osm","ref":"way/364773454"}
+    ],
+    "gn-2262581": [
+      {"name":"Parque Verde da Várzea","center":[-9.262016,39.085855],"radiusM":56.6,"source":"osm","ref":"way/544896398"},
+      {"name":"Parque do Choupal","center":[-9.260604,39.097313],"radiusM":28.5,"source":"osm","ref":"way/545353260"},
+      {"name":"Parque do Castelo","center":[-9.261248,39.094942],"radiusM":62.4,"source":"osm","ref":"way/562076114"}
+    ],
+    "gn-2262582": [
+      {"name":"Jardim das Rosas","center":[-8.53889,39.481411],"radiusM":31.3,"source":"osm","ref":"way/806957652"},
+      {"name":null,"center":[-8.540577,39.479966],"radiusM":37.4,"source":"osm","ref":"way/859194013"}
+    ],
+    "gn-2262644": [
+      {"name":"Parque Urbano do Flecheiro","center":[-8.408084,39.597451],"radiusM":33.3,"source":"osm","ref":"way/1186473403"},
+      {"name":"Parque Urbano de Tomar","center":[-8.410453,39.607547],"radiusM":53.1,"source":"osm","ref":"way/289863542"},
+      {"name":null,"center":[-8.398351,39.608865],"radiusM":35.5,"source":"osm","ref":"relation/16829892"}
+    ],
+    "gn-2262744": [
+      {"name":"Parque Natural da Ria Formosa","center":[-7.643393,37.107714],"radiusM":317.9,"source":"osm","ref":"relation/9749447"},
+      {"name":null,"center":[-7.622992,37.138322],"radiusM":104,"source":"osm","ref":"way/549204680"},
+      {"name":null,"center":[-7.666377,37.125646],"radiusM":101.7,"source":"osm","ref":"way/526435871"},
+      {"name":null,"center":[-7.670083,37.120579],"radiusM":54.3,"source":"osm","ref":"relation/7676544"},
+      {"name":null,"center":[-7.663972,37.128783],"radiusM":92.5,"source":"osm","ref":"way/551668557"},
+      {"name":null,"center":[-7.660286,37.147543],"radiusM":62.6,"source":"osm","ref":"way/572092508"},
+      {"name":null,"center":[-7.675201,37.134322],"radiusM":63.7,"source":"osm","ref":"way/565860740"},
+      {"name":null,"center":[-7.669023,37.130197],"radiusM":56,"source":"osm","ref":"way/565860752"},
+      {"name":null,"center":[-7.633971,37.144575],"radiusM":64.8,"source":"osm","ref":"way/548998349"}
+    ],
+    "gn-2262912": [
+      {"name":"Parque da Pena","center":[-9.392442,38.783488],"radiusM":84.3,"source":"osm","ref":"way/455683568"},
+      {"name":"Jardim da Condessa","center":[-9.398312,38.784712],"radiusM":43.3,"source":"osm","ref":"way/455680123"},
+      {"name":null,"center":[-9.376254,38.780549],"radiusM":55.1,"source":"osm","ref":"way/543971381"},
+      {"name":"Palácio e Parque Biester","center":[-9.393439,38.79392],"radiusM":32.6,"source":"osm","ref":"way/1183431807"},
+      {"name":"Parque das Merendas","center":[-9.392148,38.793124],"radiusM":30.5,"source":"osm","ref":"way/172209889"},
+      {"name":null,"center":[-9.366527,38.815239],"radiusM":49.4,"source":"osm","ref":"way/1274938503"},
+      {"name":"Feteira da Rainha","center":[-9.392342,38.7859],"radiusM":34.4,"source":"osm","ref":"way/232894855"}
+    ],
+    "gn-2262957": [
+      {"name":"Parque Natural da Arrábida","center":[-9.098028,38.431936],"radiusM":1065.1,"source":"osm","ref":"relation/9976449"},
+      {"name":"Parque Marinho Luiz Saldanha - Zona de Protecção Complementar","center":[-9.10027,38.431097],"radiusM":1001.1,"source":"osm","ref":"way/586429634"},
+      {"name":"Parque Marinho Luiz Saldanha - Zona de Protecção Parcial","center":[-9.082383,38.431316],"radiusM":558.5,"source":"osm","ref":"way/539442616"}
+    ],
+    "gn-2262963": [
+      {"name":"Parque Urbano da Várzea","center":[-8.886426,38.534189],"radiusM":97.3,"source":"osm","ref":"way/635429587"},
+      {"name":"Parque Verde da Bela Vista","center":[-8.864939,38.518453],"radiusM":102.3,"source":"osm","ref":"way/113180988"},
+      {"name":"Parque de Vanicelos","center":[-8.897081,38.53687],"radiusM":59,"source":"osm","ref":"relation/13268250"},
+      {"name":"Parque Urbano de Albarquel","center":[-8.910594,38.513654],"radiusM":34.4,"source":"osm","ref":"way/293113885"},
+      {"name":"Parque do Bonfim","center":[-8.891012,38.529154],"radiusM":50.1,"source":"osm","ref":"way/104842015"},
+      {"name":null,"center":[-8.914265,38.538522],"radiusM":60.2,"source":"osm","ref":"way/1534352298"},
+      {"name":"Parque José Afonso","center":[-8.897904,38.521927],"radiusM":58.2,"source":"osm","ref":"way/556455612"},
+      {"name":"Jardim Engenheiro Luís da Fonseca","center":[-8.890901,38.520947],"radiusM":34.3,"source":"osm","ref":"way/104854992"},
+      {"name":null,"center":[-8.912871,38.540346],"radiusM":37.8,"source":"osm","ref":"way/1534352300"}
+    ],
+    "gn-2262968": [
+      {"name":"Parque Urbano da Bela Flôr","center":[-9.172961,38.720493],"radiusM":40.1,"source":"osm","ref":"relation/8416305"},
+      {"name":"Parque Recreativo do Alto da Serafina","center":[-9.177436,38.734535],"radiusM":59,"source":"osm","ref":"relation/14252001"},
+      {"name":"Jardim Gulbenkian","center":[-9.154637,38.736988],"radiusM":37.6,"source":"osm","ref":"way/175173974"},
+      {"name":"Parque do Calhau","center":[-9.17565,38.737472],"radiusM":95.3,"source":"osm","ref":"way/229299093"},
+      {"name":null,"center":[-9.138523,38.750986],"radiusM":87.4,"source":"osm","ref":"way/658732774"},
+      {"name":null,"center":[-9.160996,38.753432],"radiusM":49,"source":"osm","ref":"way/54753998"}
+    ],
+    "gn-2263284": [
+      {"name":null,"center":[-16.935597,32.648996],"radiusM":35.8,"source":"osm","ref":"relation/7096336"},
+      {"name":"Jardim do Lido","center":[-16.93301,32.636234],"radiusM":28.2,"source":"osm","ref":"way/164833263"}
+    ],
+    "gn-2263326": [
+      {"name":"Parque Papa Francisco","center":[-9.091456,38.808368],"radiusM":69.2,"source":"osm","ref":"way/432209502"},
+      {"name":"Quinta dos Remédios","center":[-9.097522,38.811239],"radiusM":85.7,"source":"osm","ref":"way/192348467"},
+      {"name":"Jardim da Ciência Quinta dos Remédios","center":[-9.099015,38.812413],"radiusM":80.6,"source":"osm","ref":"way/782544033"},
+      {"name":"Ecoparque de São João da Talha","center":[-9.10029,38.822002],"radiusM":42.7,"source":"osm","ref":"way/151806999"}
+    ],
+    "gn-2263352": [
+      {"name":null,"center":[-9.318942,38.710577],"radiusM":156.3,"source":"osm","ref":"way/1341230695"},
+      {"name":null,"center":[-9.36271,38.720664],"radiusM":139.8,"source":"osm","ref":"way/1235174589"},
+      {"name":null,"center":[-9.356486,38.719878],"radiusM":130.2,"source":"osm","ref":"way/1235698296"},
+      {"name":null,"center":[-9.323004,38.710992],"radiusM":122.9,"source":"osm","ref":"way/1341241370"},
+      {"name":"Parque Urbano do Outeiro de Polima","center":[-9.324638,38.713526],"radiusM":43,"source":"osm","ref":"relation/8062280"},
+      {"name":null,"center":[-9.35382,38.716724],"radiusM":40.9,"source":"osm","ref":"way/1236280645"}
+    ],
+    "gn-2263432": [],
+    "gn-2263480": [
+      {"name":null,"center":[-8.703147,39.23497],"radiusM":37.9,"source":"osm","ref":"way/919975140"},
+      {"name":null,"center":[-8.662848,39.224788],"radiusM":81.3,"source":"osm","ref":"way/1448034780"},
+      {"name":"Jardim da Liberdade","center":[-8.687052,39.236894],"radiusM":31.1,"source":"osm","ref":"way/166706004"},
+      {"name":"Jardim das Portas do Sol","center":[-8.675456,39.233609],"radiusM":33.5,"source":"osm","ref":"way/546547025"},
+      {"name":"Jardim da República","center":[-8.685696,39.238291],"radiusM":30.7,"source":"osm","ref":"way/278032391"},
+      {"name":null,"center":[-8.657647,39.233145],"radiusM":37.5,"source":"osm","ref":"way/1447951811"}
+    ],
+    "gn-2263523": [
+      {"name":"Parque Urbano de Santa Iria da Azóia","center":[-9.099523,38.849122],"radiusM":156.9,"source":"osm","ref":"way/151806994"},
+      {"name":"Paul da Granja","center":[-9.112203,38.857716],"radiusM":112.1,"source":"osm","ref":"way/394403056"},
+      {"name":null,"center":[-9.08594,38.843986],"radiusM":90.1,"source":"osm","ref":"way/544742990"},
+      {"name":null,"center":[-9.086991,38.8426],"radiusM":84.6,"source":"osm","ref":"way/544742991"},
+      {"name":null,"center":[-9.091574,38.8371],"radiusM":47.2,"source":"osm","ref":"way/473815276"},
+      {"name":null,"center":[-9.101911,38.850716],"radiusM":48.1,"source":"osm","ref":"way/356899978"}
+    ],
+    "gn-2263667": [
+      {"name":"Parque Ribeirinho de Loures","center":[-9.094533,38.802302],"radiusM":162.7,"source":"osm","ref":"way/432466395"},
+      {"name":"Parque Papa Francisco (way/1223153699)","center":[-9.093174,38.791855],"radiusM":219.3,"source":"osm","ref":"way/1223153699"}
+    ],
+    "gn-2263827": [
+      {"name":null,"center":[-9.342359,38.759133],"radiusM":89.3,"source":"osm","ref":"way/1168536865"},
+      {"name":"Parque Urbano da Serra das Minas","center":[-9.327619,38.780209],"radiusM":44,"source":"osm","ref":"way/817464374"},
+      {"name":null,"center":[-9.330781,38.775142],"radiusM":34.9,"source":"osm","ref":"relation/8070141"},
+      {"name":null,"center":[-9.342085,38.777673],"radiusM":30.6,"source":"osm","ref":"way/1160408956"},
+      {"name":null,"center":[-9.325374,38.77717],"radiusM":34.3,"source":"osm","ref":"way/1164479903"},
+      {"name":null,"center":[-9.310305,38.775197],"radiusM":33.6,"source":"osm","ref":"way/546667728"}
+    ],
+    "gn-2264087": [
+      {"name":null,"center":[-9.185434,38.813995],"radiusM":79.7,"source":"osm","ref":"way/1509727332"},
+      {"name":null,"center":[-9.182889,38.808268],"radiusM":34.8,"source":"osm","ref":"way/1509724882"},
+      {"name":null,"center":[-9.192072,38.809345],"radiusM":44.2,"source":"osm","ref":"way/1509734650"},
+      {"name":"Parque Urbano da Ribeirada","center":[-9.183033,38.798582],"radiusM":35.1,"source":"osm","ref":"way/491810583"},
+      {"name":null,"center":[-9.206452,38.804558],"radiusM":42.9,"source":"osm","ref":"way/1512913590"}
+    ],
+    "gn-2264268": [
+      {"name":null,"center":[-9.261963,38.751867],"radiusM":39.3,"source":"osm","ref":"way/181441552"},
+      {"name":null,"center":[-9.25219,38.762955],"radiusM":31.5,"source":"osm","ref":"way/1125321856"}
+    ],
+    "gn-2264269": [
+      {"name":null,"center":[-7.80403,37.075324],"radiusM":31.3,"source":"osm","ref":"way/737517225"}
+    ],
+    "gn-2264299": [
+      {"name":"Reserva Natural Local da Foz do Almargem e do Trafal","center":[-8.075548,37.058987],"radiusM":194.8,"source":"osm","ref":"relation/21478413"},
+      {"name":null,"center":[-8.115483,37.083697],"radiusM":60.9,"source":"osm","ref":"way/552410343"},
+      {"name":"Driving Range","center":[-8.096391,37.09159],"radiusM":40.8,"source":"osm","ref":"way/261784890"},
+      {"name":null,"center":[-8.122138,37.082953],"radiusM":31.6,"source":"osm","ref":"way/1393379067"},
+      {"name":null,"center":[-8.110182,37.071615],"radiusM":44.9,"source":"osm","ref":"way/1257800627"},
+      {"name":null,"center":[-8.089034,37.062355],"radiusM":32.3,"source":"osm","ref":"way/318006226"},
+      {"name":null,"center":[-8.121092,37.083341],"radiusM":34.1,"source":"osm","ref":"way/1393379068"}
+    ],
+    "gn-2264359": [
+      {"name":"Reserva Natural do Estuário do Tejo","center":[-9.05762,38.847935],"radiusM":325.1,"source":"osm","ref":"relation/6301186"},
+      {"name":"Quinta Municipal Nossa Senhora da Piedade","center":[-9.070233,38.863497],"radiusM":53.5,"source":"osm","ref":"way/552174217"},
+      {"name":"Parque Ribeirinho Moinhos da Póvoa","center":[-9.07144,38.844247],"radiusM":54.8,"source":"osm","ref":"way/722069358"},
+      {"name":"Parque Urbano da Póvoa de Santa Iria","center":[-9.056259,38.860776],"radiusM":65.6,"source":"osm","ref":"way/390874463"},
+      {"name":"Parque da Praia dos Pescadores","center":[-9.052566,38.861837],"radiusM":40.2,"source":"osm","ref":"way/441954160"},
+      {"name":null,"center":[-9.076196,38.861709],"radiusM":32.2,"source":"osm","ref":"way/390857524"},
+      {"name":null,"center":[-9.065032,38.862558],"radiusM":35.9,"source":"osm","ref":"way/606085105"},
+      {"name":null,"center":[-9.071484,38.851943],"radiusM":59.4,"source":"osm","ref":"way/1365334056"}
+    ],
+    "gn-2264428": [
+      {"name":null,"center":[-8.697929,37.09706],"radiusM":80.6,"source":"osm","ref":"way/1524184723"},
+      {"name":null,"center":[-8.711007,37.0855],"radiusM":74.8,"source":"osm","ref":"way/331074470"},
+      {"name":null,"center":[-8.675276,37.098225],"radiusM":40.8,"source":"osm","ref":"way/373798490"},
+      {"name":null,"center":[-8.709827,37.091582],"radiusM":58.5,"source":"osm","ref":"way/331074442"},
+      {"name":"Santa Maria","center":[-8.685174,37.097264],"radiusM":56.4,"source":"osm","ref":"way/468884636"}
+    ],
+    "gn-2264456": [
+      {"name":null,"center":[-8.550735,37.12408],"radiusM":48.6,"source":"osm","ref":"way/1525603732"},
+      {"name":"Parque Urbano do Parchal","center":[-8.518647,37.133702],"radiusM":63.7,"source":"osm","ref":"way/1531037107"},
+      {"name":"Parque da Juventude","center":[-8.545942,37.129014],"radiusM":36.2,"source":"osm","ref":"way/217993642"},
+      {"name":null,"center":[-8.561396,37.143259],"radiusM":39.1,"source":"osm","ref":"way/1527310521"},
+      {"name":null,"center":[-8.536237,37.128371],"radiusM":40.8,"source":"osm","ref":"way/99058694"},
+      {"name":null,"center":[-8.547003,37.142298],"radiusM":46.8,"source":"osm","ref":"way/1575915003"},
+      {"name":null,"center":[-8.544813,37.125592],"radiusM":36.8,"source":"osm","ref":"way/1525603707"},
+      {"name":null,"center":[-8.547039,37.120954],"radiusM":51.5,"source":"osm","ref":"way/275028477"},
+      {"name":null,"center":[-8.549069,37.127565],"radiusM":45.4,"source":"osm","ref":"way/1525603757"},
+      {"name":null,"center":[-8.550926,37.15177],"radiusM":38.3,"source":"osm","ref":"way/1576780341"}
+    ],
+    "gn-2264508": [
+      {"name":"Parque Natural da Serra de São Mamede","center":[-7.408678,39.302625],"radiusM":450.7,"source":"osm","ref":"relation/544420"},
+      {"name":"Jardim Avenida da Liberdade","center":[-7.429418,39.298133],"radiusM":29,"source":"osm","ref":"way/229335861"}
+    ],
+    "gn-2264526": [
+      {"name":"Parque Verde de Carnide","center":[-9.192263,38.766365],"radiusM":51.8,"source":"osm","ref":"way/378229072"},
+      {"name":"Pinhal da Paiã","center":[-9.210263,38.776773],"radiusM":123,"source":"osm","ref":"relation/20810698"},
+      {"name":"Quinta das Carmelitas","center":[-9.183733,38.763143],"radiusM":70.8,"source":"osm","ref":"way/1008642727"},
+      {"name":null,"center":[-9.176439,38.772409],"radiusM":44.3,"source":"osm","ref":"way/1494617154"}
+    ],
+    "gn-2264575": [],
+    "gn-2264718": [
+      {"name":null,"center":[-8.904625,38.634952],"radiusM":121.9,"source":"osm","ref":"way/1296115200"},
+      {"name":null,"center":[-8.929834,38.629969],"radiusM":109.8,"source":"osm","ref":"way/1097467504"},
+      {"name":"Quinta L-213","center":[-8.933669,38.625901],"radiusM":75.3,"source":"osm","ref":"way/1016819206"},
+      {"name":null,"center":[-8.918604,38.629447],"radiusM":47.9,"source":"osm","ref":"way/1458094811"},
+      {"name":null,"center":[-8.906971,38.636769],"radiusM":38.9,"source":"osm","ref":"way/1296115213"},
+      {"name":"Artigo 22, L - António Gomes Valente","center":[-8.929257,38.628292],"radiusM":41.2,"source":"osm","ref":"way/1097467503"},
+      {"name":null,"center":[-8.918163,38.633902],"radiusM":32.2,"source":"osm","ref":"way/1296115194"},
+      {"name":null,"center":[-8.901959,38.630974],"radiusM":40,"source":"osm","ref":"way/972279999"},
+      {"name":null,"center":[-8.915483,38.623331],"radiusM":28.2,"source":"osm","ref":"way/1458099098"},
+      {"name":"Jardim da Praça da Independência","center":[-8.913914,38.63115],"radiusM":28.2,"source":"osm","ref":"way/563894850"}
+    ],
+    "gn-2264736": [
+      {"name":"Parque Urbano do Pragal","center":[-9.171068,38.668171],"radiusM":50.9,"source":"osm","ref":"relation/18508359"},
+      {"name":null,"center":[-9.182382,38.67427],"radiusM":112.1,"source":"osm","ref":"way/695939834"},
+      {"name":null,"center":[-9.174146,38.649307],"radiusM":39.6,"source":"osm","ref":"way/375306722"},
+      {"name":null,"center":[-9.184415,38.659572],"radiusM":68,"source":"osm","ref":"way/293207876"},
+      {"name":"Complexo Municipal dos Desportos “Cidade de Almada”","center":[-9.159297,38.657214],"radiusM":48.2,"source":"osm","ref":"way/274779759"},
+      {"name":null,"center":[-9.16887,38.668417],"radiusM":45.5,"source":"osm","ref":"way/237361280"},
+      {"name":null,"center":[-9.178588,38.663223],"radiusM":58.3,"source":"osm","ref":"way/373669211"}
+    ],
+    "gn-2264923": [
+      {"name":"Parque da Avenida","center":[-9.363555,39.353266],"radiusM":81,"source":"osm","ref":"way/138749827"},
+      {"name":null,"center":[-9.378313,39.363338],"radiusM":29,"source":"osm","ref":"way/138744436"}
+    ],
+    "gn-2265169": [
+      {"name":"Área Marinha Protegida das Avencas","center":[-9.361554,38.687388],"radiusM":157.7,"source":"osm","ref":"way/543901152"},
+      {"name":"Monte da Cabeça Gorda","center":[-9.370467,38.708324],"radiusM":78.4,"source":"osm","ref":"way/542946559"},
+      {"name":"Parque Urbano da Bataria da Parede","center":[-9.357722,38.696302],"radiusM":29.3,"source":"osm","ref":"way/1380754095"},
+      {"name":null,"center":[-9.368121,38.698006],"radiusM":48.9,"source":"osm","ref":"way/556158033"},
+      {"name":null,"center":[-9.338216,38.697352],"radiusM":31,"source":"osm","ref":"way/992343066"},
+      {"name":"Parque Urbano do Penedo","center":[-9.359638,38.708128],"radiusM":37.1,"source":"osm","ref":"way/676428767"},
+      {"name":null,"center":[-9.332206,38.701851],"radiusM":34.3,"source":"osm","ref":"way/1338870364"}
+    ],
+    "gn-2265223": [
+      {"name":null,"center":[-8.907482,38.568657],"radiusM":61.1,"source":"osm","ref":"way/1316868323"},
+      {"name":null,"center":[-8.906675,38.5665],"radiusM":76.8,"source":"osm","ref":"way/1317543996"},
+      {"name":null,"center":[-8.896651,38.566039],"radiusM":82.5,"source":"osm","ref":"way/1316882776"},
+      {"name":"Castro de Chibanes","center":[-8.919675,38.563626],"radiusM":56.4,"source":"osm","ref":"way/461958536"},
+      {"name":"Parque Venâncio Ribeiro da Costa","center":[-8.902149,38.566666],"radiusM":66,"source":"osm","ref":"way/364596395"},
+      {"name":null,"center":[-8.904802,38.565127],"radiusM":42.4,"source":"osm","ref":"way/1318340883"},
+      {"name":null,"center":[-8.904941,38.574596],"radiusM":37,"source":"osm","ref":"way/1317536712"},
+      {"name":null,"center":[-8.90359,38.565252],"radiusM":30.8,"source":"osm","ref":"way/1318340880"},
+      {"name":null,"center":[-8.906248,38.565253],"radiusM":33.8,"source":"osm","ref":"way/1318340886"}
+    ],
+    "gn-2265326": [
+      {"name":null,"center":[-9.283407,38.70699],"radiusM":113.4,"source":"osm","ref":"way/949761397"},
+      {"name":"Parque dos Poetas - Fase I","center":[-9.302307,38.702686],"radiusM":77.4,"source":"osm","ref":"way/180060361"},
+      {"name":"Parque dos Poetas - Fase III","center":[-9.301477,38.700255],"radiusM":102.9,"source":"osm","ref":"way/179417836"},
+      {"name":"Quinta Real de Caxias","center":[-9.273742,38.701495],"radiusM":67.1,"source":"osm","ref":"relation/9353914"},
+      {"name":"Parque das Perdizes","center":[-9.299964,38.705701],"radiusM":36.4,"source":"osm","ref":"way/563486183"},
+      {"name":"Parque dos Poetas - Fase II","center":[-9.300453,38.696966],"radiusM":30.7,"source":"osm","ref":"way/179418209"},
+      {"name":null,"center":[-9.31906,38.707268],"radiusM":32.8,"source":"osm","ref":"way/1338099917"}
+    ],
+    "gn-2265428": [
+      {"name":null,"center":[-9.249542,38.76508],"radiusM":97.9,"source":"osm","ref":"way/456459178"},
+      {"name":null,"center":[-9.245151,38.775568],"radiusM":74.9,"source":"osm","ref":"way/662067105"},
+      {"name":"Parque dos Eucaliptos","center":[-9.232272,38.781914],"radiusM":42.9,"source":"osm","ref":"relation/13831539"},
+      {"name":"Parque do Vento","center":[-9.247797,38.768165],"radiusM":78.2,"source":"osm","ref":"way/1060236347"},
+      {"name":null,"center":[-9.239976,38.773857],"radiusM":46.8,"source":"osm","ref":"way/662067101"}
+    ],
+    "gn-2265432": [
+      {"name":"Parque Urbano da Quinta Conde dos Arcos","center":[-9.109583,38.773943],"radiusM":80.5,"source":"osm","ref":"relation/11234326"},
+      {"name":"Parque do Vale do Silêncio","center":[-9.117939,38.768208],"radiusM":69.6,"source":"osm","ref":"way/153605598"},
+      {"name":null,"center":[-9.132701,38.765876],"radiusM":47.6,"source":"osm","ref":"way/161048692"}
+    ],
+    "gn-2265447": [
+      {"name":"Quinta de Marim","center":[-7.817311,37.033151],"radiusM":196.6,"source":"osm","ref":"way/145785586"},
+      {"name":"Parque de Desporto e de Lazer dos Pinheiros de Marim","center":[-7.818638,37.037926],"radiusM":109.2,"source":"osm","ref":"way/145785587"},
+      {"name":null,"center":[-7.864826,37.038027],"radiusM":45.7,"source":"osm","ref":"way/794322319"},
+      {"name":"Horta Francisco das Marinhas (way/992309431)","center":[-7.851163,37.02825],"radiusM":30.2,"source":"osm","ref":"way/992309431"},
+      {"name":"Parque em memória dos Combatentes do Ultramar","center":[-7.839434,37.035747],"radiusM":28.6,"source":"osm","ref":"way/549925034"}
+    ],
+    "gn-2265464": [
+      {"name":null,"center":[-9.31596,38.694287],"radiusM":32,"source":"osm","ref":"way/1338853303"},
+      {"name":"Parque Urbano do Lagoas Park","center":[-9.307564,38.712565],"radiusM":31.9,"source":"osm","ref":"way/780240415"}
+    ],
+    "gn-2265467": [
+      {"name":"Parque Dom Dinis","center":[-9.184449,38.790788],"radiusM":35.8,"source":"osm","ref":"way/343215437"},
+      {"name":null,"center":[-9.187142,38.793162],"radiusM":48.3,"source":"osm","ref":"way/1290069175"},
+      {"name":"Parque das Rolas","center":[-9.159107,38.806217],"radiusM":43.6,"source":"osm","ref":"way/484680395"},
+      {"name":null,"center":[-9.196073,38.791095],"radiusM":55.5,"source":"osm","ref":"way/1522473168"}
+    ],
+    "gn-2265726": [
+      {"name":"Parque Tejo","center":[-9.093634,38.785432],"radiusM":93.7,"source":"osm","ref":"way/174997056"},
+      {"name":"Jardim do Seminário","center":[-9.107643,38.77898],"radiusM":108.3,"source":"osm","ref":"way/819189803"},
+      {"name":"Parque Edgar Sampaio Fontes (way/531344122)","center":[-9.121785,38.76999],"radiusM":45.4,"source":"osm","ref":"way/531344122"},
+      {"name":"Mata da Rua dos Eucaliptos","center":[-9.122931,38.772173],"radiusM":31.7,"source":"osm","ref":"relation/7970823"},
+      {"name":null,"center":[-9.100701,38.796239],"radiusM":31.3,"source":"osm","ref":"way/396138892"}
+    ],
+    "gn-2265788": [
+      {"name":null,"center":[-8.994866,38.710449],"radiusM":201.9,"source":"osm","ref":"way/857768532"},
+      {"name":null,"center":[-8.962399,38.716065],"radiusM":121.5,"source":"osm","ref":"relation/14362640"},
+      {"name":null,"center":[-8.952727,38.719383],"radiusM":94.8,"source":"osm","ref":"way/855923192"},
+      {"name":"Corredor Verde Urbano do Montijo","center":[-8.958712,38.706353],"radiusM":47,"source":"osm","ref":"way/925838303"},
+      {"name":null,"center":[-8.963783,38.720051],"radiusM":98.1,"source":"osm","ref":"way/855927159"},
+      {"name":null,"center":[-8.980777,38.714804],"radiusM":117.3,"source":"osm","ref":"way/850586985"},
+      {"name":null,"center":[-8.995436,38.721067],"radiusM":89.9,"source":"osm","ref":"way/859377848"},
+      {"name":"Pradaria da Quinta do Saldanha","center":[-8.988653,38.705109],"radiusM":60.3,"source":"osm","ref":"relation/12541720"},
+      {"name":null,"center":[-8.986429,38.71895],"radiusM":67.3,"source":"osm","ref":"way/923349625"},
+      {"name":null,"center":[-8.995074,38.714251],"radiusM":66.2,"source":"osm","ref":"way/1450949895"}
+    ],
+    "gn-2265927": [
+      {"name":null,"center":[-9.378371,38.703955],"radiusM":28.2,"source":"osm","ref":"way/514477013"}
+    ],
+    "gn-2266249": [
+      {"name":"Parque Natural das Serras de Aire e Candeeiros","center":[-8.728817,39.477267],"radiusM":798.4,"source":"osm","ref":"relation/540545"}
+    ],
+    "gn-2266319": [
+      {"name":null,"center":[-9.002641,38.651857],"radiusM":63.8,"source":"osm","ref":"way/563616692"},
+      {"name":null,"center":[-9.018158,38.658167],"radiusM":73,"source":"osm","ref":"way/568470478"},
+      {"name":null,"center":[-9.006081,38.638782],"radiusM":65.8,"source":"osm","ref":"way/1098421932"},
+      {"name":null,"center":[-9.009585,38.638751],"radiusM":50.2,"source":"osm","ref":"way/1098421934"},
+      {"name":null,"center":[-9.008271,38.639201],"radiusM":53.8,"source":"osm","ref":"way/1098421942"},
+      {"name":null,"center":[-9.007357,38.638466],"radiusM":45,"source":"osm","ref":"way/1098421933"},
+      {"name":null,"center":[-9.006339,38.640059],"radiusM":39.2,"source":"osm","ref":"way/1098421931"}
+    ],
+    "gn-2266621": [
+      {"name":null,"center":[-9.291106,38.751081],"radiusM":46.8,"source":"osm","ref":"way/779856104"},
+      {"name":null,"center":[-9.270923,38.760323],"radiusM":40.5,"source":"osm","ref":"way/461223213"},
+      {"name":"Parque Urbano Quinta das Flores","center":[-9.279519,38.758949],"radiusM":48.8,"source":"osm","ref":"way/461223631"},
+      {"name":null,"center":[-9.26066,38.753494],"radiusM":36,"source":"osm","ref":"way/181416484"},
+      {"name":null,"center":[-9.292351,38.74898],"radiusM":46.8,"source":"osm","ref":"way/1317376469"}
+    ],
+    "gn-2266629": [
+      {"name":"Parque Urbano do Vale Fundão","center":[-9.108286,38.751918],"radiusM":47.6,"source":"osm","ref":"way/216539832"},
+      {"name":"Geomonumento do Parque da Bela Vista","center":[-9.129344,38.751837],"radiusM":45.7,"source":"osm","ref":"way/603233028"},
+      {"name":"Parque Urbano Mar e Vila","center":[-9.110933,38.738768],"radiusM":49.7,"source":"osm","ref":"way/1258451610"},
+      {"name":"Parque da Quinta das Flores","center":[-9.105869,38.745732],"radiusM":85.3,"source":"osm","ref":"way/216539878"}
+    ],
+    "gn-2266703": [
+      {"name":"Parque da Cerca","center":[-8.935849,39.749231],"radiusM":46.6,"source":"osm","ref":"way/108151918"},
+      {"name":"Parque Mártires do Colonialismo","center":[-8.933755,39.744377],"radiusM":50,"source":"osm","ref":"way/136459005"},
+      {"name":null,"center":[-8.929912,39.738134],"radiusM":47.9,"source":"osm","ref":"way/203598181"},
+      {"name":"Parque do Engenho","center":[-8.933065,39.764284],"radiusM":40.9,"source":"osm","ref":"way/375722812"},
+      {"name":null,"center":[-8.922607,39.743959],"radiusM":32.9,"source":"osm","ref":"way/548454350"},
+      {"name":null,"center":[-8.919485,39.7453],"radiusM":36.5,"source":"osm","ref":"way/546161744"}
+    ],
+    "gn-2266940": [
+      {"name":"Parque da Quinta das Conchas e dos Lilases","center":[-9.156292,38.77009],"radiusM":47.2,"source":"osm","ref":"relation/16536011"},
+      {"name":"Parque Urbano do Vale da Ameixoeira","center":[-9.16198,38.787159],"radiusM":66.3,"source":"osm","ref":"way/206203695"},
+      {"name":"Quinta das Conchas","center":[-9.156292,38.77009],"radiusM":47.2,"source":"osm","ref":"way/54820068"},
+      {"name":"Parque Oeste","center":[-9.151203,38.778015],"radiusM":50.4,"source":"osm","ref":"way/54725246"},
+      {"name":"Parque Botânico do Monteiro-Mor","center":[-9.165571,38.776927],"radiusM":39.7,"source":"osm","ref":"way/461641889"},
+      {"name":"Parque da Encosta do Olival","center":[-9.166702,38.781577],"radiusM":49.6,"source":"osm","ref":"way/1214652943"}
+    ],
+    "gn-2266977": [
+      {"name":"Quinta do Correio-Mor","center":[-9.181955,38.827078],"radiusM":119.2,"source":"osm","ref":"relation/7127990"},
+      {"name":"Paul das Caniceiras","center":[-9.149572,38.84964],"radiusM":174.3,"source":"osm","ref":"way/157818266"},
+      {"name":"Parque Adão Barata","center":[-9.160375,38.824557],"radiusM":46.2,"source":"osm","ref":"way/136711032"},
+      {"name":null,"center":[-9.168294,38.814515],"radiusM":54.8,"source":"osm","ref":"way/144949763"},
+      {"name":"Parque Verde Loureshopping","center":[-9.157417,38.834974],"radiusM":41.6,"source":"osm","ref":"way/220475946"},
+      {"name":null,"center":[-9.160184,38.847245],"radiusM":45.5,"source":"osm","ref":"way/1006730827"},
+      {"name":"Parque Urbano da Encosta de Santo António dos Cavaleiros","center":[-9.161257,38.812911],"radiusM":34.6,"source":"osm","ref":"way/744368349"},
+      {"name":null,"center":[-9.186089,38.827769],"radiusM":42,"source":"osm","ref":"relation/7127991"},
+      {"name":null,"center":[-9.158645,38.840437],"radiusM":37.6,"source":"osm","ref":"way/1553178523"}
+    ],
+    "gn-2266988": [
+      {"name":"Parque Municipal de Loulé","center":[-8.017226,37.144206],"radiusM":61.4,"source":"osm","ref":"way/642042429"},
+      {"name":null,"center":[-8.019926,37.144844],"radiusM":57.3,"source":"osm","ref":"relation/9212117"},
+      {"name":"parque da mata zona norte","center":[-8.019926,37.144844],"radiusM":57.3,"source":"osm","ref":"way/805472495"},
+      {"name":null,"center":[-8.018186,37.145729],"radiusM":39.2,"source":"osm","ref":"way/805138656"}
+    ],
+    "gn-2267057": [
+      {"name":"Parque Eduardo VII","center":[-9.152483,38.727784],"radiusM":81.8,"source":"osm","ref":"relation/13137361"}
+    ],
+    "gn-2267067": [
+      {"name":null,"center":[-9.249808,38.715671],"radiusM":51.4,"source":"osm","ref":"way/425557575"},
+      {"name":"Parque Aventura do Jamor","center":[-9.247279,38.707419],"radiusM":89.2,"source":"osm","ref":"way/341804182"},
+      {"name":null,"center":[-9.268,38.709372],"radiusM":61.5,"source":"osm","ref":"way/1146843171"}
+    ],
+    "gn-2267095": [
+      {"name":"Parque Verde de Leiria","center":[-8.82132,39.741205],"radiusM":46.4,"source":"osm","ref":"way/1100957378"},
+      {"name":"Jardim da Almuinha Grande","center":[-8.813515,39.751891],"radiusM":34.1,"source":"osm","ref":"way/615590614"},
+      {"name":"Quinta da Portela","center":[-8.808432,39.741314],"radiusM":62,"source":"osm","ref":"way/711526234"},
+      {"name":null,"center":[-8.787913,39.751093],"radiusM":57.4,"source":"osm","ref":"way/532306774"},
+      {"name":null,"center":[-8.797384,39.735005],"radiusM":39.6,"source":"osm","ref":"way/506288868"},
+      {"name":null,"center":[-8.809417,39.729925],"radiusM":38.9,"source":"osm","ref":"way/619589493"}
+    ],
+    "gn-2267112": [
+      {"name":"Parque Municipal José Afonso (way/146760167)","center":[-9.042038,38.664075],"radiusM":66.4,"source":"osm","ref":"way/146760167"},
+      {"name":null,"center":[-9.047455,38.646414],"radiusM":73.1,"source":"osm","ref":"way/1095384022"},
+      {"name":"Parque das Salinas","center":[-9.029928,38.653322],"radiusM":34.3,"source":"osm","ref":"way/338465046"},
+      {"name":"Parque Municipal José Afonso (way/146760158)","center":[-9.046651,38.666162],"radiusM":37.6,"source":"osm","ref":"way/146760158"},
+      {"name":"Parque Municipal José Afonso (way/146760156)","center":[-9.045037,38.661498],"radiusM":42.2,"source":"osm","ref":"way/146760156"},
+      {"name":null,"center":[-9.027195,38.660611],"radiusM":36.2,"source":"osm","ref":"way/1092167588"},
+      {"name":"Mata dos Loios","center":[-9.048297,38.650829],"radiusM":48.7,"source":"osm","ref":"way/338543928"},
+      {"name":null,"center":[-9.056218,38.669334],"radiusM":48.6,"source":"osm","ref":"way/487391986"}
+    ],
+    "gn-2267131": [
+      {"name":null,"center":[-7.795034,37.087365],"radiusM":43.9,"source":"osm","ref":"way/1529408287"},
+      {"name":null,"center":[-7.803511,37.073875],"radiusM":61.2,"source":"osm","ref":"way/737517226"},
+      {"name":null,"center":[-7.795885,37.076518],"radiusM":34.6,"source":"osm","ref":"way/712988877"},
+      {"name":null,"center":[-7.792812,37.082252],"radiusM":50.6,"source":"osm","ref":"way/666351642"},
+      {"name":null,"center":[-7.798045,37.079911],"radiusM":56.9,"source":"osm","ref":"way/669848013"},
+      {"name":null,"center":[-7.793369,37.074324],"radiusM":55.3,"source":"osm","ref":"way/990428446"},
+      {"name":null,"center":[-7.795097,37.074273],"radiusM":59.8,"source":"osm","ref":"way/712994545"},
+      {"name":null,"center":[-7.792041,37.086537],"radiusM":43.1,"source":"osm","ref":"way/1529406890"},
+      {"name":null,"center":[-7.780109,37.070668],"radiusM":40.2,"source":"osm","ref":"way/1460242160"},
+      {"name":null,"center":[-7.789348,37.085074],"radiusM":44,"source":"osm","ref":"way/663191012"}
+    ],
+    "gn-2267141": [
+      {"name":"Parque da Paz","center":[-9.166082,38.658718],"radiusM":52.2,"source":"osm","ref":"way/141703997"},
+      {"name":null,"center":[-9.169476,38.64972],"radiusM":68.9,"source":"osm","ref":"way/374630871"},
+      {"name":null,"center":[-9.163768,38.646145],"radiusM":31.4,"source":"osm","ref":"way/374630862"}
+    ],
+    "gn-2267226": [
+      {"name":null,"center":[-8.69261,37.107389],"radiusM":171.3,"source":"osm","ref":"way/159188946"},
+      {"name":null,"center":[-8.7002,37.105613],"radiusM":191.5,"source":"osm","ref":"way/159311296"},
+      {"name":null,"center":[-8.69719,37.101019],"radiusM":81,"source":"osm","ref":"way/1524184758"},
+      {"name":null,"center":[-8.669429,37.122562],"radiusM":107.8,"source":"osm","ref":"way/323822135"},
+      {"name":null,"center":[-8.697356,37.110956],"radiusM":62.6,"source":"osm","ref":"way/642018549"},
+      {"name":null,"center":[-8.69176,37.104242],"radiusM":102.1,"source":"osm","ref":"way/159188930"},
+      {"name":null,"center":[-8.683772,37.123516],"radiusM":104.6,"source":"osm","ref":"way/145018918"},
+      {"name":null,"center":[-8.699184,37.102697],"radiusM":46.2,"source":"osm","ref":"way/159311287"},
+      {"name":null,"center":[-8.690746,37.118665],"radiusM":59.1,"source":"osm","ref":"way/326216280"}
+    ],
+    "gn-2267827": [
+      {"name":"Parque Natural da Madeira","center":[-16.917522,32.688296],"radiusM":86.3,"source":"osm","ref":"relation/9406623"},
+      {"name":"Quinta Jardins do Imperador","center":[-16.906776,32.675543],"radiusM":45.6,"source":"osm","ref":"way/314945470"},
+      {"name":"Quinta das Cruzes","center":[-16.91447,32.651096],"radiusM":30.7,"source":"osm","ref":"way/314260825"}
+    ],
+    "gn-2268339": [
+      {"name":"Zona de Proteção Especial da Ria Formosa","center":[-7.904798,37.02008],"radiusM":203.1,"source":"osm","ref":"relation/9920018"},
+      {"name":"Parque Ribeirinho","center":[-7.947382,37.02511],"radiusM":72.1,"source":"osm","ref":"way/467806928"},
+      {"name":null,"center":[-7.935011,37.034423],"radiusM":105.3,"source":"osm","ref":"way/1159141029"},
+      {"name":null,"center":[-7.926222,37.035748],"radiusM":84.3,"source":"osm","ref":"relation/19900098"},
+      {"name":null,"center":[-7.907435,37.027518],"radiusM":112.6,"source":"osm","ref":"way/634379275"},
+      {"name":null,"center":[-7.917063,37.032393],"radiusM":61.6,"source":"osm","ref":"way/1164644465"},
+      {"name":null,"center":[-7.912827,37.032017],"radiusM":70.3,"source":"osm","ref":"way/1164644466"},
+      {"name":null,"center":[-7.921781,37.032079],"radiusM":86.6,"source":"osm","ref":"way/1159423601"},
+      {"name":null,"center":[-7.932738,37.031201],"radiusM":68,"source":"osm","ref":"way/951272121"}
+    ],
+    "gn-2268373": [
+      {"name":"Parque das Artes e do Desporto","center":[-9.225918,38.774121],"radiusM":101.2,"source":"osm","ref":"relation/8766025"},
+      {"name":"Parque Central da Amadora","center":[-9.235245,38.762637],"radiusM":44.3,"source":"osm","ref":"way/100444567"}
+    ],
+    "gn-2268406": [
+      {"name":"Quinta do Chantre","center":[-7.93196,38.577945],"radiusM":66,"source":"osm","ref":"way/558277838"},
+      {"name":null,"center":[-7.918234,38.578629],"radiusM":69.2,"source":"osm","ref":"way/553533116"},
+      {"name":"Parque da Malagueira","center":[-7.926686,38.571072],"radiusM":35.4,"source":"osm","ref":"way/311255879"},
+      {"name":"Parque Vila Lusitano","center":[-7.920771,38.561994],"radiusM":30.8,"source":"osm","ref":"way/549574112"},
+      {"name":"Jardim Público de Évora","center":[-7.912258,38.566875],"radiusM":38.1,"source":"osm","ref":"way/857661406"},
+      {"name":null,"center":[-7.931048,38.570927],"radiusM":38.1,"source":"osm","ref":"way/503314522"},
+      {"name":"Vila Galé Évora","center":[-7.915513,38.566696],"radiusM":45.4,"source":"osm","ref":"way/365213183"},
+      {"name":null,"center":[-7.913374,38.551072],"radiusM":38,"source":"osm","ref":"way/1234485880"},
+      {"name":null,"center":[-7.915598,38.576849],"radiusM":41.1,"source":"osm","ref":"way/553533114"},
+      {"name":null,"center":[-7.916163,38.562169],"radiusM":40.3,"source":"osm","ref":"way/471919455"}
+    ],
+    "gn-2268436": [
+      {"name":"Bosque do Livramento","center":[-9.375656,38.716335],"radiusM":43.2,"source":"osm","ref":"way/1429738229"},
+      {"name":"Parque Urbano da Quinta da Carreira","center":[-9.382198,38.703377],"radiusM":57.4,"source":"osm","ref":"way/1453091754"},
+      {"name":null,"center":[-9.383916,38.718513],"radiusM":59.7,"source":"osm","ref":"way/1200922214"},
+      {"name":null,"center":[-9.384905,38.714086],"radiusM":28.4,"source":"osm","ref":"way/1190353547"},
+      {"name":null,"center":[-9.382142,38.697499],"radiusM":28.6,"source":"osm","ref":"way/475078314"}
+    ],
+    "gn-2268575": [
+      {"name":"Parque do Bonito","center":[-8.464834,39.480037],"radiusM":51.3,"source":"osm","ref":"way/488298652"},
+      {"name":"Jardim Afonso Serrão Lopes","center":[-8.473664,39.458405],"radiusM":52.5,"source":"osm","ref":"way/164125007"},
+      {"name":null,"center":[-8.450109,39.47805],"radiusM":31.2,"source":"osm","ref":"way/657270395"}
+    ],
+    "gn-2268728": [
+      {"name":"Parque do Neudel","center":[-9.223976,38.743652],"radiusM":45.8,"source":"osm","ref":"way/234053374"},
+      {"name":"Parque Terra da Eira de Alfragide","center":[-9.213204,38.734364],"radiusM":53,"source":"osm","ref":"way/182612817"}
+    ],
+    "gn-2269041": [
+      {"name":null,"center":[-9.145866,38.637636],"radiusM":101.1,"source":"osm","ref":"way/1324076157"},
+      {"name":null,"center":[-9.166512,38.63898],"radiusM":95.6,"source":"osm","ref":"way/318428274"},
+      {"name":"Parque Urbano da Quinta da Marialva","center":[-9.156351,38.633224],"radiusM":43.2,"source":"osm","ref":"relation/7421620"},
+      {"name":null,"center":[-9.164933,38.640645],"radiusM":68.5,"source":"osm","ref":"way/187213001"},
+      {"name":"Bosque Lusitano","center":[-9.160925,38.640706],"radiusM":57.6,"source":"osm","ref":"way/187212706"},
+      {"name":null,"center":[-9.153551,38.622395],"radiusM":75.7,"source":"osm","ref":"relation/10052866"}
+    ],
+    "gn-2269282": [
+      {"name":"Paisagem Protegida da Arriba Fóssil da Costa da Caparica","center":[-9.220691,38.636228],"radiusM":203.9,"source":"osm","ref":"relation/9788340"},
+      {"name":null,"center":[-9.190831,38.609117],"radiusM":66.1,"source":"osm","ref":"way/373826505"},
+      {"name":null,"center":[-9.205679,38.633598],"radiusM":69.1,"source":"osm","ref":"relation/9256232"},
+      {"name":null,"center":[-9.21018,38.639319],"radiusM":96.7,"source":"osm","ref":"way/378819587"},
+      {"name":null,"center":[-9.21555,38.63915],"radiusM":75.8,"source":"osm","ref":"way/378819585"},
+      {"name":null,"center":[-9.203555,38.639086],"radiusM":53.4,"source":"osm","ref":"way/378810176"},
+      {"name":null,"center":[-9.177688,38.614215],"radiusM":33,"source":"osm","ref":"way/373826478"},
+      {"name":"Parque Multiusos da Sobreda","center":[-9.179686,38.636696],"radiusM":55.4,"source":"osm","ref":"way/973168636"},
+      {"name":null,"center":[-9.206776,38.62753],"radiusM":45.5,"source":"osm","ref":"relation/9259214"},
+      {"name":null,"center":[-9.212192,38.638532],"radiusM":67,"source":"osm","ref":"way/378819593"}
+    ],
+    "gn-2269514": [
+      {"name":"Parque Natural do Barrocal","center":[-7.490636,39.810292],"radiusM":289,"source":"osm","ref":"way/553313876"},
+      {"name":"Parques de Lazer das Piscinas","center":[-7.515626,39.819179],"radiusM":117.4,"source":"osm","ref":"way/552235760"},
+      {"name":"Parque Urbano da Cruz do Montalvão","center":[-7.504786,39.81485],"radiusM":48.7,"source":"osm","ref":"way/551263070"},
+      {"name":null,"center":[-7.509424,39.813153],"radiusM":85.7,"source":"osm","ref":"way/555929029"},
+      {"name":null,"center":[-7.496179,39.80636],"radiusM":99,"source":"osm","ref":"way/562602819"},
+      {"name":null,"center":[-7.508619,39.827121],"radiusM":111.1,"source":"osm","ref":"way/1444317071"},
+      {"name":null,"center":[-7.474442,39.822541],"radiusM":68.8,"source":"osm","ref":"way/1202984363"},
+      {"name":null,"center":[-7.478785,39.817654],"radiusM":66.8,"source":"osm","ref":"way/558617617"},
+      {"name":null,"center":[-7.512842,39.808249],"radiusM":68.3,"source":"osm","ref":"way/558244237"},
+      {"name":null,"center":[-7.477006,39.818085],"radiusM":31.2,"source":"osm","ref":"way/561521773"}
+    ],
+    "gn-2269594": [
+      {"name":"Parque Natural de Sintra-Cascais","center":[-9.444121,38.695062],"radiusM":54,"source":"osm","ref":"relation/6267731"},
+      {"name":"Parque Marechal Carmona","center":[-9.422404,38.693228],"radiusM":37.6,"source":"osm","ref":"way/101090594"},
+      {"name":"Parque Urbano Outeiro da Vela","center":[-9.420187,38.706926],"radiusM":50.8,"source":"osm","ref":"way/473643568"},
+      {"name":"Jardins do Museu do Mar","center":[-9.423405,38.695247],"radiusM":44.4,"source":"osm","ref":"way/184241496"},
+      {"name":"Parque da Torre","center":[-9.441165,38.702099],"radiusM":39.8,"source":"osm","ref":"way/469202231"},
+      {"name":null,"center":[-9.424913,38.693985],"radiusM":32.1,"source":"osm","ref":"way/1190196019"}
+    ],
+    "gn-2270148": [
+      {"name":null,"center":[-9.177971,38.758791],"radiusM":95.5,"source":"osm","ref":"way/738383049"},
+      {"name":"Quinta dos Lilases","center":[-9.15964,38.771236],"radiusM":34.6,"source":"osm","ref":"way/54820057"}
+    ],
+    "gn-2270157": [
+      {"name":"Quinta do Grilo","center":[-9.241132,38.721792],"radiusM":106.5,"source":"osm","ref":"way/306146193"},
+      {"name":null,"center":[-9.2404,38.731934],"radiusM":93.4,"source":"osm","ref":"way/975674894"},
+      {"name":"Parque Urbano de Queijas (way/242240424)","center":[-9.257248,38.717716],"radiusM":47.8,"source":"osm","ref":"way/242240424"}
+    ],
+    "gn-2270184": [
+      {"name":null,"center":[-9.325812,38.682439],"radiusM":46.2,"source":"osm","ref":"way/1340238072"},
+      {"name":"Jardim da Alagoa","center":[-9.337697,38.693962],"radiusM":31.3,"source":"osm","ref":"way/559979905"}
+    ],
+    "gn-2270229": [
+      {"name":null,"center":[-9.212144,38.657951],"radiusM":150.6,"source":"osm","ref":"way/377362009"},
+      {"name":null,"center":[-9.217929,38.668319],"radiusM":122.2,"source":"osm","ref":"way/224082369"},
+      {"name":null,"center":[-9.216254,38.646659],"radiusM":57.3,"source":"osm","ref":"way/378810171"},
+      {"name":null,"center":[-9.217894,38.661831],"radiusM":154.4,"source":"osm","ref":"way/223687805"},
+      {"name":null,"center":[-9.214667,38.642595],"radiusM":164.1,"source":"osm","ref":"way/378819589"},
+      {"name":null,"center":[-9.224179,38.658766],"radiusM":128.3,"source":"osm","ref":"relation/5642746"},
+      {"name":null,"center":[-9.180723,38.657895],"radiusM":85.6,"source":"osm","ref":"way/375298601"},
+      {"name":null,"center":[-9.226189,38.661832],"radiusM":77.6,"source":"osm","ref":"way/224391910"},
+      {"name":null,"center":[-9.20485,38.652987],"radiusM":142,"source":"osm","ref":"way/377358422"}
+    ],
+    "gn-2270258": [
+      {"name":"Reserva Natural Parcial do Garajau","center":[-16.845721,32.636844],"radiusM":335.7,"source":"osm","ref":"relation/9317126"},
+      {"name":null,"center":[-16.843313,32.659419],"radiusM":39.3,"source":"osm","ref":"way/722195580"}
+    ],
+    "gn-2270339": [],
+    "gn-2270377": [
+      {"name":null,"center":[-9.127154,38.798258],"radiusM":98,"source":"osm","ref":"way/8053313"},
+      {"name":null,"center":[-9.132098,38.790932],"radiusM":74.7,"source":"osm","ref":"way/398077190"},
+      {"name":null,"center":[-9.136732,38.789531],"radiusM":100.3,"source":"osm","ref":"way/1060359351"},
+      {"name":null,"center":[-9.139399,38.787558],"radiusM":62.9,"source":"osm","ref":"way/1494986530"},
+      {"name":"Parque Urbano do Catujal","center":[-9.123622,38.817206],"radiusM":28.2,"source":"osm","ref":"way/567176467"},
+      {"name":null,"center":[-9.13471,38.785692],"radiusM":59.3,"source":"osm","ref":"way/8053368"},
+      {"name":null,"center":[-9.13571,38.783448],"radiusM":38.7,"source":"osm","ref":"way/8053366"},
+      {"name":null,"center":[-9.105671,38.800614],"radiusM":35.1,"source":"osm","ref":"way/782661177"},
+      {"name":"Jardim da Quinta Alegre","center":[-9.143176,38.78643],"radiusM":51.1,"source":"osm","ref":"way/103079185"}
+    ],
+    "gn-2270380": [
+      {"name":"Área Protegida do Cabo Girão","center":[-16.999307,32.651031],"radiusM":423.3,"source":"osm","ref":"relation/9325865"},
+      {"name":"Reserva Natural Marinha do Cabo Girão","center":[-16.987329,32.64792],"radiusM":388,"source":"osm","ref":"relation/9325868"},
+      {"name":"Monumento Natural do Cabo Girão","center":[-16.996279,32.65378],"radiusM":120,"source":"osm","ref":"relation/9325867"},
+      {"name":"Paisagem Protegida do Cabo Girão","center":[-16.994597,32.651817],"radiusM":82.2,"source":"osm","ref":"relation/9325866"}
+    ],
+    "gn-2270437": [
+      {"name":"Parque Dom Carlos I","center":[-9.133272,39.400842],"radiusM":45.1,"source":"osm","ref":"way/122463623"},
+      {"name":"Quinta da Boneca","center":[-9.128498,39.401079],"radiusM":90.5,"source":"osm","ref":"way/291378759"},
+      {"name":null,"center":[-9.136994,39.416534],"radiusM":62.6,"source":"osm","ref":"way/417733862"},
+      {"name":null,"center":[-9.115384,39.402664],"radiusM":75.3,"source":"osm","ref":"way/676308615"},
+      {"name":null,"center":[-9.115562,39.408368],"radiusM":60.4,"source":"osm","ref":"way/699419345"},
+      {"name":null,"center":[-9.119956,39.402532],"radiusM":55.1,"source":"osm","ref":"way/504767204"},
+      {"name":null,"center":[-9.163468,39.402757],"radiusM":75.1,"source":"osm","ref":"way/410014571"},
+      {"name":null,"center":[-9.127361,39.418508],"radiusM":54.5,"source":"osm","ref":"way/426825805"},
+      {"name":null,"center":[-9.125415,39.412169],"radiusM":69.7,"source":"osm","ref":"way/701904031"},
+      {"name":null,"center":[-9.157989,39.408125],"radiusM":59.7,"source":"osm","ref":"way/672339024"}
+    ],
+    "gn-2270503": [
+      {"name":"Parque Urbano e Linear Dom Domingos Jardo","center":[-9.303607,38.771982],"radiusM":50.5,"source":"osm","ref":"way/146807223"},
+      {"name":null,"center":[-9.283314,38.769903],"radiusM":107.6,"source":"osm","ref":"way/1154284882"},
+      {"name":"Mata do Colaride","center":[-9.288326,38.769028],"radiusM":67.6,"source":"osm","ref":"way/681357689"},
+      {"name":"Jardim da Anta","center":[-9.28681,38.774013],"radiusM":56.3,"source":"osm","ref":"relation/9791624"},
+      {"name":null,"center":[-9.276417,38.772551],"radiusM":42,"source":"osm","ref":"way/1154284885"},
+      {"name":"Parque do Casal da Barota (way/146297568)","center":[-9.279399,38.762965],"radiusM":40.5,"source":"osm","ref":"way/146297568"}
+    ],
+    "gn-2270629": [
+      {"name":"Parque Florestal de Monsanto","center":[-9.207353,38.730883],"radiusM":119.2,"source":"osm","ref":"relation/12883714"},
+      {"name":null,"center":[-9.191276,38.732236],"radiusM":84.3,"source":"osm","ref":"way/502709673"},
+      {"name":null,"center":[-9.196899,38.716328],"radiusM":69.5,"source":"osm","ref":"way/1071916337"}
+    ],
+    "gn-2270962": [
+      {"name":"Quinta da Granja","center":[-9.19303,38.752065],"radiusM":48.6,"source":"osm","ref":"relation/11903790"},
+      {"name":"Parque Bensaúde","center":[-9.175947,38.753114],"radiusM":57.4,"source":"osm","ref":"way/496245733"},
+      {"name":"Parque Silva Porto","center":[-9.2038,38.748527],"radiusM":56.9,"source":"osm","ref":"way/88364929"},
+      {"name":"Parque Urbano da Quinta da Granja","center":[-9.19067,38.752136],"radiusM":46.7,"source":"osm","ref":"way/509552908"}
+    ],
+    "gn-2270978": [
+      {"name":"Tapada da Ajuda","center":[-9.187546,38.716973],"radiusM":90.2,"source":"osm","ref":"relation/9217199"},
+      {"name":"Tapada das Necessidades","center":[-9.169992,38.70913],"radiusM":42.4,"source":"osm","ref":"relation/12988843"},
+      {"name":"Jardim Botânico Tropical","center":[-9.201657,38.699419],"radiusM":42.1,"source":"osm","ref":"relation/8797676"},
+      {"name":"Parque Recreativo dos Moinhos de Santana","center":[-9.207592,38.709506],"radiusM":45,"source":"osm","ref":"relation/17988877"},
+      {"name":"Jardim da Parada","center":[-9.184592,38.711477],"radiusM":56.1,"source":"osm","ref":"relation/10125088"},
+      {"name":"Jardim Vasco da Gama","center":[-9.202437,38.696258],"radiusM":58.7,"source":"osm","ref":"way/19647687"},
+      {"name":"Cova do Sobreiro","center":[-9.18849,38.714085],"radiusM":61.3,"source":"osm","ref":"relation/10128760"}
+    ],
+    "gn-2270981": [
+      {"name":"Quinta do Marquês","center":[-9.263518,38.770643],"radiusM":121.8,"source":"osm","ref":"relation/17734767"},
+      {"name":"Quinta do Bonjardim","center":[-9.273082,38.79026],"radiusM":91.1,"source":"osm","ref":"relation/18307787"},
+      {"name":"Monumento Natural de Carenque","center":[-9.255812,38.775237],"radiusM":62.9,"source":"osm","ref":"relation/9789974"}
+    ],
+    "gn-2270985": [
+      {"name":"Circuito de Manutenção","center":[-7.874387,38.016782],"radiusM":69,"source":"osm","ref":"relation/16057997"},
+      {"name":"Parque da Cidade","center":[-7.876146,38.020147],"radiusM":40.7,"source":"osm","ref":"way/60966938"},
+      {"name":"Mata da Força Aérea","center":[-7.871448,38.009075],"radiusM":76.1,"source":"osm","ref":"way/282533124"},
+      {"name":null,"center":[-7.845997,38.0198],"radiusM":38.1,"source":"osm","ref":"way/548029933"},
+      {"name":"Jardim Municipal de Beja","center":[-7.859097,38.013355],"radiusM":49.1,"source":"osm","ref":"way/61571921"},
+      {"name":null,"center":[-7.870174,38.00768],"radiusM":62,"source":"osm","ref":"way/391615858"},
+      {"name":null,"center":[-7.847278,38.01714],"radiusM":45,"source":"osm","ref":"way/548029934"},
+      {"name":"Pousada de São Francisco","center":[-7.859971,38.012519],"radiusM":43.2,"source":"osm","ref":"way/221339862"},
+      {"name":null,"center":[-7.871745,38.015629],"radiusM":32.9,"source":"osm","ref":"way/547791601"},
+      {"name":null,"center":[-7.876931,38.023049],"radiusM":39.8,"source":"osm","ref":"way/604692398"}
+    ],
+    "gn-2271071": [
+      {"name":"Sítio de Alburrica e Mexilhoeiro e seu Património Moageiro, Ambiental e Paisagístico","center":[-9.088061,38.659572],"radiusM":134.9,"source":"osm","ref":"way/1120250983"},
+      {"name":"Parque da Cidade","center":[-9.05677,38.648525],"radiusM":69.5,"source":"osm","ref":"way/42586659"},
+      {"name":null,"center":[-9.064881,38.645555],"radiusM":37.4,"source":"osm","ref":"way/163127608"},
+      {"name":"Parque Catarina Eufémia","center":[-9.079068,38.661133],"radiusM":35.6,"source":"osm","ref":"way/1094892892"},
+      {"name":null,"center":[-9.063094,38.666672],"radiusM":31.8,"source":"osm","ref":"way/486561705"}
+    ],
+    "gn-2271337": [
+      {"name":"Estadio Municipal","center":[-8.881736,39.080914],"radiusM":58.4,"source":"osm","ref":"way/1148528203"},
+      {"name":null,"center":[-8.879766,39.081047],"radiusM":33.3,"source":"osm","ref":"way/1148528198"}
+    ],
+    "gn-2271473": [
+      {"name":"Quinta dos Sapatos","center":[-9.079696,38.616171],"radiusM":107.6,"source":"osm","ref":"way/510732739"},
+      {"name":null,"center":[-9.084157,38.614712],"radiusM":73,"source":"osm","ref":"way/1026680131"},
+      {"name":null,"center":[-9.09812,38.609016],"radiusM":69.9,"source":"osm","ref":"way/440273150"},
+      {"name":null,"center":[-9.084155,38.620579],"radiusM":55.3,"source":"osm","ref":"way/1327188586"},
+      {"name":null,"center":[-9.084581,38.610217],"radiusM":66.2,"source":"osm","ref":"way/1327556768"},
+      {"name":null,"center":[-9.087256,38.611773],"radiusM":30.7,"source":"osm","ref":"way/233787624"}
+    ],
+    "gn-2271547": [
+      {"name":"Parque Urbano do Vale da Montanha","center":[-9.128973,38.746845],"radiusM":95.1,"source":"osm","ref":"way/1215898835"},
+      {"name":"Parque Urbano do Vale de Chelas","center":[-9.119911,38.753359],"radiusM":71.3,"source":"osm","ref":"way/214778046"},
+      {"name":"Vale de Santo António","center":[-9.12382,38.723516],"radiusM":104.1,"source":"osm","ref":"relation/8152971"},
+      {"name":"Parque Urbano do Casal Vistoso","center":[-9.12551,38.742702],"radiusM":53.7,"source":"osm","ref":"way/214710732"}
+    ],
+    "gn-2271680": [
+      {"name":"Quinta da Atalaia","center":[-9.124816,38.633783],"radiusM":48.9,"source":"osm","ref":"way/187241139"},
+      {"name":null,"center":[-9.130689,38.61852],"radiusM":79,"source":"osm","ref":"way/374633148"},
+      {"name":null,"center":[-9.112931,38.624328],"radiusM":89.6,"source":"osm","ref":"way/141581925"},
+      {"name":"Parque Urbano do Seixal","center":[-9.102642,38.642583],"radiusM":35.7,"source":"osm","ref":"way/976762870"},
+      {"name":null,"center":[-9.134001,38.625155],"radiusM":60.1,"source":"osm","ref":"way/374633098"},
+      {"name":null,"center":[-9.104279,38.637631],"radiusM":57.5,"source":"osm","ref":"way/396890441"},
+      {"name":null,"center":[-9.136276,38.629839],"radiusM":49.9,"source":"osm","ref":"way/230362069"},
+      {"name":"Parque","center":[-9.101414,38.635724],"radiusM":29.4,"source":"osm","ref":"way/396890476"},
+      {"name":null,"center":[-9.089899,38.623403],"radiusM":46,"source":"osm","ref":"way/1328182977"},
+      {"name":null,"center":[-9.096205,38.620412],"radiusM":51.4,"source":"osm","ref":"way/1328096427"}
+    ],
+    "gn-2271772": [],
+    "gn-2271961": [
+      {"name":null,"center":[-9.17007,38.678581],"radiusM":46.5,"source":"osm","ref":"way/237686473"},
+      {"name":"Parque Urbano Comandante Júlio Ferraz","center":[-9.156618,38.677913],"radiusM":38,"source":"osm","ref":"way/247822829"},
+      {"name":null,"center":[-9.1721,38.676176],"radiusM":43.3,"source":"osm","ref":"way/225575938"},
+      {"name":"Parque da Juventude","center":[-9.165253,38.67188],"radiusM":30.1,"source":"osm","ref":"way/145172602"},
+      {"name":null,"center":[-9.156569,38.678035],"radiusM":28.1,"source":"osm","ref":"way/1173177293"}
+    ],
+    "gn-2271977": [
+      {"name":"Parque do Algueirão","center":[-9.359109,38.801857],"radiusM":34.5,"source":"osm","ref":"relation/21785592"},
+      {"name":null,"center":[-9.347146,38.792175],"radiusM":45,"source":"osm","ref":"way/262712478"},
+      {"name":null,"center":[-9.353332,38.787594],"radiusM":63.3,"source":"osm","ref":"way/264388854"},
+      {"name":"Mem Martins Sport Clube","center":[-9.341865,38.782289],"radiusM":59.9,"source":"osm","ref":"way/411060626"},
+      {"name":null,"center":[-9.331424,38.789017],"radiusM":29.2,"source":"osm","ref":"way/145040665"},
+      {"name":"Arsenal 72","center":[-9.355462,38.791399],"radiusM":36.5,"source":"osm","ref":"way/404109703"},
+      {"name":null,"center":[-9.338303,38.808564],"radiusM":29.8,"source":"osm","ref":"way/553781086"}
+    ],
+    "gn-2271985": [
+      {"name":"Jardim António Viana Barreto","center":[-9.21482,38.692837],"radiusM":71.5,"source":"osm","ref":"way/1011831136"},
+      {"name":"Parque Urbano de Miraflores","center":[-9.224828,38.712494],"radiusM":33.2,"source":"osm","ref":"way/160716985"},
+      {"name":"Jardim Ducla Soares","center":[-9.213927,38.701178],"radiusM":43.6,"source":"osm","ref":"relation/15987229"}
+    ],
+    "gn-2272005": [],
+    "gn-2272147": [
+      {"name":null,"center":[-8.959634,39.54306],"radiusM":88.4,"source":"osm","ref":"way/865417743"},
+      {"name":null,"center":[-8.983536,39.537217],"radiusM":66.8,"source":"osm","ref":"way/865470866"},
+      {"name":"Parque Verde","center":[-8.971641,39.546183],"radiusM":35,"source":"osm","ref":"way/679469054"},
+      {"name":null,"center":[-8.977944,39.547066],"radiusM":73.9,"source":"osm","ref":"way/1257566751"},
+      {"name":null,"center":[-8.968363,39.559965],"radiusM":60.3,"source":"osm","ref":"way/865343279"},
+      {"name":null,"center":[-8.979569,39.541639],"radiusM":82.2,"source":"osm","ref":"way/863986708"},
+      {"name":null,"center":[-8.985444,39.53214],"radiusM":45.4,"source":"osm","ref":"way/865478365"},
+      {"name":null,"center":[-8.98151,39.55173],"radiusM":54.8,"source":"osm","ref":"way/865087215"},
+      {"name":"Real Abadia, Congress & Spa Hotel","center":[-8.960993,39.53576],"radiusM":52.6,"source":"osm","ref":"way/1175579951"},
+      {"name":null,"center":[-9.000476,39.553661],"radiusM":41.7,"source":"osm","ref":"way/865155342"}
+    ],
+    "gn-2272215": [
+      {"name":null,"center":[-9.42171,38.730517],"radiusM":74,"source":"osm","ref":"way/1189110438"},
+      {"name":null,"center":[-9.435976,38.727304],"radiusM":94.8,"source":"osm","ref":"way/1189104002"},
+      {"name":null,"center":[-9.413856,38.730519],"radiusM":43.5,"source":"osm","ref":"way/1194318791"},
+      {"name":null,"center":[-9.392205,38.735673],"radiusM":35.4,"source":"osm","ref":"way/1209697943"},
+      {"name":"Parque das Penhas do Marmeleiro","center":[-9.432515,38.730041],"radiusM":29.5,"source":"osm","ref":"way/290336528"},
+      {"name":null,"center":[-9.383576,38.732964],"radiusM":40.4,"source":"osm","ref":"way/1205161387"},
+      {"name":null,"center":[-9.393198,38.737586],"radiusM":43.7,"source":"osm","ref":"way/1209680130"},
+      {"name":null,"center":[-9.381626,38.735877],"radiusM":42.7,"source":"osm","ref":"way/1206083818"},
+      {"name":null,"center":[-9.415041,38.726269],"radiusM":45.1,"source":"osm","ref":"way/1189685858"}
+    ],
+    "gn-2272222": [
+      {"name":"Parque Natural Marinho do Recife do Algarve - Pedra do Valado","center":[-8.268847,37.071825],"radiusM":674.6,"source":"osm","ref":"relation/19362512"},
+      {"name":null,"center":[-8.264603,37.09914],"radiusM":253,"source":"osm","ref":"way/181471117"},
+      {"name":null,"center":[-8.241346,37.105512],"radiusM":88.9,"source":"osm","ref":"way/180820073"},
+      {"name":null,"center":[-8.252015,37.101761],"radiusM":49.8,"source":"osm","ref":"way/181787346"},
+      {"name":null,"center":[-8.233616,37.095291],"radiusM":37.1,"source":"osm","ref":"way/181346255"},
+      {"name":null,"center":[-8.225783,37.096606],"radiusM":43.7,"source":"osm","ref":"way/180840506"},
+      {"name":null,"center":[-8.229916,37.096437],"radiusM":36,"source":"osm","ref":"way/180840563"},
+      {"name":null,"center":[-8.250193,37.093781],"radiusM":41.5,"source":"osm","ref":"way/701776778"},
+      {"name":null,"center":[-8.226231,37.10063],"radiusM":35.9,"source":"osm","ref":"way/180833731"},
+      {"name":"Parque Lúdico","center":[-8.257849,37.089523],"radiusM":28.2,"source":"osm","ref":"way/132219755"}
+    ],
+    "gn-2732265": [
+      {"name":null,"center":[-7.897455,40.68258],"radiusM":154.3,"source":"osm","ref":"way/617203534"},
+      {"name":null,"center":[-7.889547,40.66056],"radiusM":74,"source":"osm","ref":"way/526879854"},
+      {"name":null,"center":[-7.909555,40.667428],"radiusM":113,"source":"osm","ref":"way/527012112"},
+      {"name":"Parque Linear da Aguieira","center":[-7.926901,40.664251],"radiusM":96.2,"source":"osm","ref":"way/518458513"},
+      {"name":null,"center":[-7.895901,40.653279],"radiusM":86.7,"source":"osm","ref":"way/637457407"},
+      {"name":null,"center":[-7.894385,40.646596],"radiusM":95.6,"source":"osm","ref":"way/526879863"},
+      {"name":null,"center":[-7.936858,40.655656],"radiusM":100.9,"source":"osm","ref":"way/617007984"},
+      {"name":null,"center":[-7.918767,40.667314],"radiusM":54.1,"source":"osm","ref":"way/527012114"},
+      {"name":"Mata do Fontelo","center":[-7.900295,40.659748],"radiusM":58,"source":"osm","ref":"way/300074366"},
+      {"name":null,"center":[-7.885355,40.647628],"radiusM":94.8,"source":"osm","ref":"way/620380710"}
+    ],
+    "gn-2732438": [
+      {"name":"Sítio de Importância Comunitária Alvão/Marão","center":[-7.747614,41.283279],"radiusM":66,"source":"osm","ref":"way/460361038"},
+      {"name":"Jardim Botânico da Universidade de Trás-os-Montes e Alto Douro","center":[-7.736441,41.285592],"radiusM":79,"source":"osm","ref":"way/1545175042"},
+      {"name":"Parque Corgo (relation/14679463)","center":[-7.734666,41.300025],"radiusM":44.2,"source":"osm","ref":"relation/14679463"},
+      {"name":"Jardins da Casa de Mateus","center":[-7.71411,41.294969],"radiusM":67.1,"source":"osm","ref":"way/1240483712"},
+      {"name":null,"center":[-7.721334,41.298424],"radiusM":80.4,"source":"osm","ref":"way/1213364407"},
+      {"name":null,"center":[-7.726703,41.298972],"radiusM":84.9,"source":"osm","ref":"way/1213364400"},
+      {"name":null,"center":[-7.736118,41.307285],"radiusM":62.7,"source":"osm","ref":"way/802967545"},
+      {"name":null,"center":[-7.737607,41.291441],"radiusM":40.3,"source":"osm","ref":"way/804999349"}
+    ],
+    "gn-2732475": [
+      {"name":"Parque Biológico de Gaia","center":[-8.562105,41.099864],"radiusM":182.8,"source":"osm","ref":"way/117062572"},
+      {"name":null,"center":[-8.594437,41.102891],"radiusM":49.6,"source":"osm","ref":"way/490366590"},
+      {"name":"Santuário do Monte da Virgem","center":[-8.587976,41.107902],"radiusM":29.8,"source":"osm","ref":"way/553147404"},
+      {"name":null,"center":[-8.580657,41.113227],"radiusM":28.2,"source":"osm","ref":"way/1220170531"},
+      {"name":null,"center":[-8.598124,41.104221],"radiusM":48.2,"source":"osm","ref":"way/490416152"},
+      {"name":null,"center":[-8.599768,41.107239],"radiusM":48.1,"source":"osm","ref":"way/489661734"}
+    ],
+    "gn-2732513": [
+      {"name":null,"center":[-8.646495,40.619119],"radiusM":76.9,"source":"osm","ref":"way/157960902"},
+      {"name":null,"center":[-8.646492,40.620712],"radiusM":47.5,"source":"osm","ref":"way/157960492"},
+      {"name":null,"center":[-8.623558,40.640864],"radiusM":36.9,"source":"osm","ref":"way/1322685633"},
+      {"name":null,"center":[-8.661197,40.631545],"radiusM":32.7,"source":"osm","ref":"way/506578904"},
+      {"name":"Jardim do Rossio","center":[-8.656817,40.641838],"radiusM":34.2,"source":"osm","ref":"way/1051080693"},
+      {"name":null,"center":[-8.641852,40.638898],"radiusM":29.6,"source":"osm","ref":"way/157722003"},
+      {"name":"Parque Urbano de Santiago (way/157717555)","center":[-8.649845,40.630766],"radiusM":31.6,"source":"osm","ref":"way/157717555"}
+    ],
+    "gn-2732544": [
+      {"name":null,"center":[-8.623185,41.113471],"radiusM":81.7,"source":"osm","ref":"way/483718561"},
+      {"name":null,"center":[-8.609315,41.131336],"radiusM":79.2,"source":"osm","ref":"way/488279580"},
+      {"name":null,"center":[-8.598852,41.128274],"radiusM":44.6,"source":"osm","ref":"way/488881805"},
+      {"name":null,"center":[-8.617491,41.119206],"radiusM":51.6,"source":"osm","ref":"way/484527093"}
+    ],
+    "gn-2732649": [
+      {"name":"Paisagem Protegida Regional do Litoral de Vila do Conde e Reserva Ornitológica de Mindelo","center":[-8.739215,41.333424],"radiusM":114.5,"source":"osm","ref":"relation/9822727"},
+      {"name":null,"center":[-8.74188,41.347113],"radiusM":97,"source":"osm","ref":"way/434928810"},
+      {"name":null,"center":[-8.744672,41.36764],"radiusM":77.6,"source":"osm","ref":"way/416546772"},
+      {"name":null,"center":[-8.728582,41.343363],"radiusM":66.1,"source":"osm","ref":"way/435010124"},
+      {"name":null,"center":[-8.737366,41.374147],"radiusM":56.9,"source":"osm","ref":"way/1262645955"},
+      {"name":null,"center":[-8.7481,41.35845],"radiusM":50.9,"source":"osm","ref":"way/134693867"},
+      {"name":null,"center":[-8.73403,41.375199],"radiusM":61.2,"source":"osm","ref":"way/1262630638"},
+      {"name":null,"center":[-8.728788,41.365196],"radiusM":70.1,"source":"osm","ref":"way/426112182"},
+      {"name":"Parque da Cidade João Paulo II","center":[-8.751989,41.362337],"radiusM":42.7,"source":"osm","ref":"way/134656842"},
+      {"name":null,"center":[-8.751981,41.362328],"radiusM":42.5,"source":"osm","ref":"relation/18157672"}
+    ],
+    "gn-2732773": [
+      {"name":"Parque Ecológico Urbano de Viana do Castelo","center":[-8.815868,41.698788],"radiusM":121.7,"source":"osm","ref":"relation/20959272"},
+      {"name":"Campo da Agonía","center":[-8.837344,41.690293],"radiusM":73.7,"source":"osm","ref":"way/1174826244"},
+      {"name":"Parque Pólis","center":[-8.808057,41.697988],"radiusM":65.9,"source":"osm","ref":"way/217169854"},
+      {"name":"Citânia de Santa Luzia","center":[-8.835366,41.704865],"radiusM":61.1,"source":"osm","ref":"way/188625460"},
+      {"name":"Parque de Viana do Castelo","center":[-8.815209,41.696454],"radiusM":42.5,"source":"osm","ref":"way/280129316"},
+      {"name":null,"center":[-8.85408,41.703426],"radiusM":46.5,"source":"osm","ref":"way/1315804572"},
+      {"name":null,"center":[-8.822174,41.684617],"radiusM":42.8,"source":"osm","ref":"way/313727435"}
+    ],
+    "gn-2732785": [
+      {"name":null,"center":[-8.594061,41.248406],"radiusM":93.6,"source":"osm","ref":"way/464792615"},
+      {"name":"Quinta da Gruta","center":[-8.610597,41.264442],"radiusM":41.6,"source":"osm","ref":"way/182511804"},
+      {"name":null,"center":[-8.610388,41.243557],"radiusM":50.8,"source":"osm","ref":"way/1462841816"},
+      {"name":"Parque da Cidade Desportiva da Maia","center":[-8.61592,41.235091],"radiusM":28.3,"source":"osm","ref":"way/587694124"},
+      {"name":null,"center":[-8.611899,41.241832],"radiusM":39.4,"source":"osm","ref":"way/1462841817"}
+    ],
+    "gn-2732978": [
+      {"name":null,"center":[-8.507576,41.204657],"radiusM":48.6,"source":"osm","ref":"way/115008823"},
+      {"name":null,"center":[-8.513131,41.203191],"radiusM":31.2,"source":"osm","ref":"way/1476150444"}
+    ],
+    "gn-2733263": [
+      {"name":null,"center":[-8.616448,41.10968],"radiusM":38.7,"source":"osm","ref":"way/483290586"},
+      {"name":null,"center":[-8.619846,41.112171],"radiusM":30.7,"source":"osm","ref":"way/483718563"}
+    ],
+    "gn-2733352": [
+      {"name":"Parque de Nossa Senhora das Dores e Doutor Lima Carneiro","center":[-8.559367,41.3359],"radiusM":61,"source":"osm","ref":"way/496779039"}
+    ],
+    "gn-2734106": [
+      {"name":"Parque Urbano do Rio Diz","center":[-7.243095,40.54842],"radiusM":58.8,"source":"osm","ref":"way/122261608"},
+      {"name":null,"center":[-7.219536,40.538746],"radiusM":151.5,"source":"osm","ref":"way/1435739258"},
+      {"name":null,"center":[-7.21769,40.542315],"radiusM":76.8,"source":"osm","ref":"way/1435739259"},
+      {"name":null,"center":[-7.244817,40.557299],"radiusM":64.8,"source":"osm","ref":"way/1524557486"},
+      {"name":null,"center":[-7.238737,40.565689],"radiusM":42.8,"source":"osm","ref":"way/1435710937"},
+      {"name":null,"center":[-7.218489,40.55047],"radiusM":52.1,"source":"osm","ref":"way/1435710909"},
+      {"name":null,"center":[-7.246891,40.566046],"radiusM":31.9,"source":"osm","ref":"way/1257129014"}
+    ],
+    "gn-2734140": [
+      {"name":null,"center":[-8.651385,41.195384],"radiusM":150.9,"source":"osm","ref":"way/451657721"},
+      {"name":"Quinta da Prelada","center":[-8.63172,41.173194],"radiusM":99.2,"source":"osm","ref":"relation/9491850"},
+      {"name":"Parque da Prelada","center":[-8.628146,41.174097],"radiusM":56.8,"source":"osm","ref":"way/64359617"},
+      {"name":null,"center":[-8.646904,41.196233],"radiusM":91.1,"source":"osm","ref":"way/451657714"},
+      {"name":"Parque do Carriçal","center":[-8.655357,41.184454],"radiusM":32.8,"source":"osm","ref":"way/552413903"},
+      {"name":"Parque Privativo da Efanor","center":[-8.649479,41.184417],"radiusM":61.3,"source":"osm","ref":"way/182519919"},
+      {"name":null,"center":[-8.642671,41.17992],"radiusM":45.8,"source":"osm","ref":"way/448744847"}
+    ],
+    "gn-2734306": [
+      {"name":null,"center":[-8.613013,41.189628],"radiusM":40,"source":"osm","ref":"way/59465697"}
+    ],
+    "gn-2734363": [
+      {"name":"Parque do Complexo Mineiro de São Pedro da Cova","center":[-8.502665,41.155291],"radiusM":83.8,"source":"osm","ref":"way/461247087"}
+    ],
+    "gn-2734379": [],
+    "gn-2734410": [
+      {"name":null,"center":[-8.451414,40.208274],"radiusM":43,"source":"osm","ref":"way/938106545"},
+      {"name":null,"center":[-8.44407,40.225605],"radiusM":41.4,"source":"osm","ref":"way/1168250373"},
+      {"name":null,"center":[-8.449877,40.215544],"radiusM":61.4,"source":"osm","ref":"way/1354221590"},
+      {"name":null,"center":[-8.470022,40.220824],"radiusM":42.2,"source":"osm","ref":"way/1476622202"},
+      {"name":"Parque Verde do Mondego - Entrada Poente","center":[-8.432774,40.20324],"radiusM":34,"source":"osm","ref":"way/494862079"},
+      {"name":null,"center":[-8.461727,40.216089],"radiusM":43.7,"source":"osm","ref":"way/1210876614"},
+      {"name":null,"center":[-8.451406,40.218021],"radiusM":42,"source":"osm","ref":"way/1354477386"},
+      {"name":null,"center":[-8.455459,40.227192],"radiusM":44,"source":"osm","ref":"way/1355431463"}
+    ],
+    "gn-2734434": [
+      {"name":null,"center":[-8.607541,41.187711],"radiusM":172,"source":"osm","ref":"way/59465696"},
+      {"name":null,"center":[-8.618733,41.189717],"radiusM":90.1,"source":"osm","ref":"way/446754919"},
+      {"name":"Parque Ambiental da Ribeira de Picoutos","center":[-8.617899,41.200779],"radiusM":42.2,"source":"osm","ref":"way/61904523"},
+      {"name":null,"center":[-8.596229,41.198917],"radiusM":69,"source":"osm","ref":"relation/6749609"},
+      {"name":null,"center":[-8.587335,41.191133],"radiusM":38.5,"source":"osm","ref":"way/442864791"}
+    ],
+    "gn-2734484": [
+      {"name":"Parque do Rio Ul","center":[-8.482536,40.902417],"radiusM":60.3,"source":"osm","ref":"way/154749410"},
+      {"name":"Parque Nossa Senhora dos Milagres","center":[-8.486542,40.888356],"radiusM":53.4,"source":"osm","ref":"way/142779565"},
+      {"name":"Jardim Público da Ponte","center":[-8.487521,40.896396],"radiusM":31.6,"source":"osm","ref":"way/154741988"},
+      {"name":"Parque Ferreira de Castro","center":[-8.49078,40.910802],"radiusM":40,"source":"osm","ref":"way/142792348"},
+      {"name":null,"center":[-8.495307,40.889628],"radiusM":28.8,"source":"osm","ref":"way/1191279578"},
+      {"name":"Praça Barbezieux","center":[-8.499131,40.896107],"radiusM":43.4,"source":"osm","ref":"way/221199852"},
+      {"name":null,"center":[-8.478699,40.894132],"radiusM":32,"source":"osm","ref":"way/1257120708"}
+    ],
+    "gn-2734576": [
+      {"name":null,"center":[-8.593184,41.112824],"radiusM":112.8,"source":"osm","ref":"way/549430709"},
+      {"name":"Quinta da Fonte do Touro","center":[-8.61079,41.099588],"radiusM":43.3,"source":"osm","ref":"relation/19091874"},
+      {"name":null,"center":[-8.609928,41.105943],"radiusM":56.7,"source":"osm","ref":"relation/7149863"}
+    ],
+    "gn-2734585": [
+      {"name":"Parque da Quinta da Maia","center":[-8.400462,40.215067],"radiusM":60.8,"source":"osm","ref":"way/1168506710"},
+      {"name":"Penedo da Saudade","center":[-8.41397,40.20563],"radiusM":35.8,"source":"osm","ref":"way/778710503"},
+      {"name":null,"center":[-8.397632,40.202597],"radiusM":34.2,"source":"osm","ref":"way/1054890952"},
+      {"name":null,"center":[-8.405487,40.21973],"radiusM":30.2,"source":"osm","ref":"way/767686456"},
+      {"name":null,"center":[-8.42505,40.201278],"radiusM":30.3,"source":"osm","ref":"way/1258094296"}
+    ],
+    "gn-2735083": [
+      {"name":"Parque dos Salgados","center":[-8.578184,41.180199],"radiusM":41.5,"source":"osm","ref":"way/547108445"},
+      {"name":null,"center":[-8.575605,41.183417],"radiusM":59.8,"source":"osm","ref":"way/466687252"},
+      {"name":null,"center":[-8.571417,41.198145],"radiusM":38.4,"source":"osm","ref":"way/443799620"},
+      {"name":null,"center":[-8.583425,41.187387],"radiusM":44,"source":"osm","ref":"way/442864798"}
+    ],
+    "gn-2735175": [
+      {"name":null,"center":[-8.491567,40.208362],"radiusM":43.3,"source":"osm","ref":"way/1354991789"},
+      {"name":null,"center":[-8.451453,40.212038],"radiusM":28.8,"source":"osm","ref":"way/938106548"}
+    ],
+    "gn-2735787": [
+      {"name":null,"center":[-8.770016,41.393264],"radiusM":151.1,"source":"osm","ref":"way/489338570"},
+      {"name":null,"center":[-8.762053,41.396685],"radiusM":111.5,"source":"osm","ref":"way/1222964022"},
+      {"name":null,"center":[-8.757636,41.396543],"radiusM":153,"source":"osm","ref":"way/1192504347"},
+      {"name":null,"center":[-8.745959,41.393201],"radiusM":103.1,"source":"osm","ref":"way/1238404798"},
+      {"name":null,"center":[-8.736449,41.380603],"radiusM":82.7,"source":"osm","ref":"way/1203831517"},
+      {"name":null,"center":[-8.752435,41.387355],"radiusM":94.1,"source":"osm","ref":"way/1222986462"},
+      {"name":null,"center":[-8.745498,41.384465],"radiusM":77.7,"source":"osm","ref":"way/1237843487"}
+    ],
+    "gn-2735943": [],
+    "gn-2736041": [
+      {"name":"Parque da Vila - Parque Urbano de Ponte de Lima","center":[-8.575319,41.762906],"radiusM":97.1,"source":"osm","ref":"way/738052997"},
+      {"name":null,"center":[-8.587377,41.770966],"radiusM":34.9,"source":"osm","ref":"way/681488050"},
+      {"name":null,"center":[-8.593273,41.769155],"radiusM":64.3,"source":"osm","ref":"way/744956253"},
+      {"name":"Parque Temático do Arnado","center":[-8.588795,41.770164],"radiusM":38.9,"source":"osm","ref":"way/200678984"},
+      {"name":null,"center":[-8.558464,41.754594],"radiusM":31.9,"source":"osm","ref":"way/1151540474"},
+      {"name":null,"center":[-8.586988,41.774974],"radiusM":33.1,"source":"osm","ref":"way/1592370029"},
+      {"name":"Jardin da Villa Moraes","center":[-8.584944,41.764664],"radiusM":30.1,"source":"osm","ref":"way/744932018"},
+      {"name":null,"center":[-8.589734,41.767007],"radiusM":35.4,"source":"osm","ref":"way/744940518"},
+      {"name":null,"center":[-8.59067,41.768718],"radiusM":31.7,"source":"osm","ref":"way/744955901"},
+      {"name":null,"center":[-8.58632,41.764053],"radiusM":32.3,"source":"osm","ref":"way/744959125"}
+    ],
+    "gn-2736521": [
+      {"name":"Parque da Cidade Póvoa de Varzim","center":[-8.754964,41.398303],"radiusM":81.4,"source":"osm","ref":"way/296631922"},
+      {"name":null,"center":[-8.758872,41.400206],"radiusM":88.5,"source":"osm","ref":"way/1192504350"},
+      {"name":null,"center":[-8.748172,41.395241],"radiusM":74.1,"source":"osm","ref":"way/1238398932"},
+      {"name":null,"center":[-8.750733,41.401902],"radiusM":47.9,"source":"osm","ref":"way/1222811029"},
+      {"name":null,"center":[-8.743813,41.389144],"radiusM":65.9,"source":"osm","ref":"way/1239774579"},
+      {"name":null,"center":[-8.760123,41.392662],"radiusM":79.4,"source":"osm","ref":"way/827379297"}
+    ],
+    "gn-2736657": [
+      {"name":"Parque da Cidade de Paredes","center":[-8.326217,41.208222],"radiusM":74.1,"source":"osm","ref":"way/105834761"},
+      {"name":"Jardins da Quinta da Aveleda","center":[-8.305957,41.207673],"radiusM":87.1,"source":"osm","ref":"way/193113119"}
+    ],
+    "gn-2736680": [
+      {"name":"Parque Central da Asprela","center":[-8.605196,41.178815],"radiusM":32.4,"source":"osm","ref":"way/1585620874"},
+      {"name":null,"center":[-8.60309,41.178121],"radiusM":52.4,"source":"osm","ref":"way/238255563"},
+      {"name":null,"center":[-8.621782,41.171458],"radiusM":59.7,"source":"osm","ref":"way/478627051"}
+    ],
+    "gn-2736930": [
+      {"name":"Parque Urbano de Ovar","center":[-8.622015,40.861918],"radiusM":29.8,"source":"osm","ref":"relation/18260637"},
+      {"name":null,"center":[-8.64085,40.855932],"radiusM":93.8,"source":"osm","ref":"way/940201759"},
+      {"name":"Apado","center":[-8.613831,40.846355],"radiusM":33.4,"source":"osm","ref":"way/438984153"}
+    ],
+    "gn-2737039": [
+      {"name":"Parque da Lavandeira","center":[-8.592304,41.121049],"radiusM":103.2,"source":"osm","ref":"way/468263627"},
+      {"name":"Parque das Águas","center":[-8.591214,41.142747],"radiusM":33.4,"source":"osm","ref":"way/474858417"},
+      {"name":"Bio Spot Quinta do Passal","center":[-8.559061,41.127938],"radiusM":31.6,"source":"osm","ref":"way/981830294"}
+    ],
+    "gn-2737523": [
+      {"name":"ZEC Baixo Miño","center":[-8.466083,42.083537],"radiusM":136.5,"source":"osm","ref":"relation/11957746"},
+      {"name":"Parque da Canuda (way/146883084)","center":[-8.503561,42.079285],"radiusM":44.1,"source":"osm","ref":"way/146883084"},
+      {"name":null,"center":[-8.47556,42.077773],"radiusM":36.1,"source":"osm","ref":"way/390618603"},
+      {"name":null,"center":[-8.459233,42.078145],"radiusM":42.8,"source":"osm","ref":"way/390725828"},
+      {"name":"Parque da Canuda (way/1315543028)","center":[-8.500225,42.079412],"radiusM":28.7,"source":"osm","ref":"way/1315543028"},
+      {"name":"Jardim Doutor António Pinto","center":[-8.474594,42.078982],"radiusM":37.3,"source":"osm","ref":"way/373842736"}
+    ],
+    "gn-2737824": [
+      {"name":"Queimódromo","center":[-8.683944,41.172192],"radiusM":67,"source":"osm","ref":"way/556465484"},
+      {"name":null,"center":[-8.668454,41.172611],"radiusM":40.7,"source":"osm","ref":"relation/12078250"},
+      {"name":"Jardim da Avenida de Montevideu","center":[-8.687517,41.16491],"radiusM":31.7,"source":"osm","ref":"way/370626234"},
+      {"name":"Parque das Austrálias","center":[-8.674868,41.183448],"radiusM":42,"source":"osm","ref":"way/1112687908"}
+    ],
+    "gn-2738014": [
+      {"name":"Cidade Desportiva da Maia","center":[-8.615318,41.234289],"radiusM":53.7,"source":"osm","ref":"way/1363130066"},
+      {"name":"Parque de Lazer da Fundação Gramaxo","center":[-8.628734,41.235398],"radiusM":90.5,"source":"osm","ref":"way/553051082"},
+      {"name":"Parque da Ponte de Moreira","center":[-8.644958,41.23689],"radiusM":33.7,"source":"osm","ref":"way/544788250"},
+      {"name":"Parque Urbano Novo Rumo","center":[-8.625472,41.228601],"radiusM":37.5,"source":"osm","ref":"way/27118121"},
+      {"name":null,"center":[-8.647072,41.245522],"radiusM":30.6,"source":"osm","ref":"way/1288910854"},
+      {"name":"Jardim do Sobreiro","center":[-8.617856,41.237585],"radiusM":33.2,"source":"osm","ref":"relation/17821120"},
+      {"name":null,"center":[-8.636747,41.235501],"radiusM":44.5,"source":"osm","ref":"way/1385677381"},
+      {"name":null,"center":[-8.638493,41.253243],"radiusM":39.6,"source":"osm","ref":"way/1289198913"}
+    ],
+    "gn-2738214": [
+      {"name":"Parque de Serralves","center":[-8.656982,41.15495],"radiusM":58.8,"source":"osm","ref":"way/13621449"},
+      {"name":"Parque da Pasteleira","center":[-8.661436,41.151243],"radiusM":73.1,"source":"osm","ref":"way/40651360"},
+      {"name":"Jardim do Passeio Alegre","center":[-8.670896,41.148203],"radiusM":51.4,"source":"osm","ref":"relation/8521873"},
+      {"name":"Jardim da Praça de Mouzinho de Albuquerque","center":[-8.628476,41.158065],"radiusM":30.4,"source":"osm","ref":"way/13531471"},
+      {"name":null,"center":[-8.656489,41.169073],"radiusM":50.5,"source":"osm","ref":"way/480268640"},
+      {"name":"Prado Grande","center":[-8.656935,41.155839],"radiusM":42.5,"source":"osm","ref":"way/481879045"}
+    ],
+    "gn-2738347": [
+      {"name":"Parque da Ciência","center":[-8.656916,41.221442],"radiusM":111.6,"source":"osm","ref":"way/1247726829"},
+      {"name":"Campo de Santana","center":[-8.614895,41.212365],"radiusM":30.1,"source":"osm","ref":"way/446112596"},
+      {"name":null,"center":[-8.618597,41.206013],"radiusM":42.3,"source":"osm","ref":"way/483084998"},
+      {"name":null,"center":[-8.608597,41.217421],"radiusM":52.6,"source":"osm","ref":"way/447473290"},
+      {"name":null,"center":[-8.613821,41.222494],"radiusM":32.8,"source":"osm","ref":"way/284718539"}
+    ],
+    "gn-2738348": [
+      {"name":"Parque Municipal da Quinta da Conceição","center":[-8.687932,41.195051],"radiusM":51.9,"source":"osm","ref":"way/182937245"},
+      {"name":null,"center":[-8.694954,41.192019],"radiusM":63.5,"source":"osm","ref":"way/1056855761"},
+      {"name":null,"center":[-8.701551,41.200909],"radiusM":33.8,"source":"osm","ref":"way/446754907"},
+      {"name":null,"center":[-8.687808,41.206085],"radiusM":55.6,"source":"osm","ref":"way/825253159"},
+      {"name":"Jardim Basílio Teles","center":[-8.683968,41.182967],"radiusM":29,"source":"osm","ref":"way/1026178863"},
+      {"name":null,"center":[-8.712649,41.204557],"radiusM":40.8,"source":"osm","ref":"way/825937563"},
+      {"name":"Parque Canino da Seara","center":[-8.672804,41.187464],"radiusM":29.6,"source":"osm","ref":"way/1112745679"}
+    ],
+    "gn-2738707": [
+      {"name":null,"center":[-8.666431,40.60686],"radiusM":156.4,"source":"osm","ref":"way/815551441"},
+      {"name":null,"center":[-8.670246,40.596503],"radiusM":65.3,"source":"osm","ref":"way/834025142"},
+      {"name":null,"center":[-8.682129,40.584398],"radiusM":77.9,"source":"osm","ref":"way/835791821"},
+      {"name":null,"center":[-8.669464,40.606842],"radiusM":63.6,"source":"osm","ref":"way/815551443"},
+      {"name":null,"center":[-8.680806,40.592448],"radiusM":69.7,"source":"osm","ref":"way/1055073054"},
+      {"name":null,"center":[-8.670183,40.610025],"radiusM":75.8,"source":"osm","ref":"way/815551445"},
+      {"name":null,"center":[-8.657965,40.594684],"radiusM":31.9,"source":"osm","ref":"way/820397342"},
+      {"name":null,"center":[-8.659925,40.596494],"radiusM":31.3,"source":"osm","ref":"way/820397341"},
+      {"name":null,"center":[-8.677005,40.605109],"radiusM":47.1,"source":"osm","ref":"way/1054288914"},
+      {"name":null,"center":[-8.659671,40.594259],"radiusM":47,"source":"osm","ref":"way/820397346"}
+    ],
+    "gn-2738752": [
+      {"name":"Parque da Cidade","center":[-8.2749,41.449485],"radiusM":75.4,"source":"osm","ref":"way/133164225"},
+      {"name":"Colina Sagrada","center":[-8.290177,41.44694],"radiusM":73.2,"source":"osm","ref":"way/32501063"},
+      {"name":"Parque da Cidade Desportiva","center":[-8.321691,41.432769],"radiusM":94.4,"source":"osm","ref":"way/133661046"},
+      {"name":null,"center":[-8.2731,41.43641],"radiusM":47.3,"source":"osm","ref":"way/964402676"},
+      {"name":null,"center":[-8.297656,41.431988],"radiusM":74.1,"source":"osm","ref":"way/1447897358"},
+      {"name":"Jardim da Pousada de Santa Marinha","center":[-8.275671,41.442777],"radiusM":44.2,"source":"osm","ref":"way/220350965"},
+      {"name":null,"center":[-8.319395,41.429896],"radiusM":47.9,"source":"osm","ref":"way/255814784"},
+      {"name":null,"center":[-8.303327,41.437801],"radiusM":37.3,"source":"osm","ref":"way/454928199"},
+      {"name":"Parque Senhora da Luz","center":[-8.315289,41.438698],"radiusM":34.1,"source":"osm","ref":"way/335368351"},
+      {"name":null,"center":[-8.277161,41.442453],"radiusM":28.6,"source":"osm","ref":"way/257162817"}
+    ],
+    "gn-2738785": [
+      {"name":null,"center":[-7.265857,40.542367],"radiusM":42.9,"source":"osm","ref":"relation/2177658"},
+      {"name":"Parque Municipal da Guarda","center":[-7.27505,40.535018],"radiusM":30.1,"source":"osm","ref":"relation/1728414"},
+      {"name":null,"center":[-7.280829,40.536989],"radiusM":32.2,"source":"osm","ref":"way/1534370920"},
+      {"name":"Jardim José de Lemos","center":[-7.268135,40.535877],"radiusM":29.3,"source":"osm","ref":"way/211437813"},
+      {"name":null,"center":[-7.258729,40.541851],"radiusM":28.2,"source":"osm","ref":"way/1550928282"}
+    ],
+    "gn-2738925": [
+      {"name":"Parque do Monte Crasto","center":[-8.536872,41.141754],"radiusM":37.8,"source":"osm","ref":"way/237748491"},
+      {"name":"Parque Urbano de Gondomar","center":[-8.534436,41.135981],"radiusM":29,"source":"osm","ref":"way/1045534388"}
+    ],
+    "gn-2739590": [
+      {"name":"Parque das Abadias (relation/11752556)","center":[-8.860628,40.154639],"radiusM":29.6,"source":"osm","ref":"relation/11752556"},
+      {"name":"Choupal","center":[-8.856781,40.163016],"radiusM":62.8,"source":"osm","ref":"way/469577619"},
+      {"name":null,"center":[-8.865697,40.171185],"radiusM":77.7,"source":"osm","ref":"way/628661547"},
+      {"name":"Quinta de Santa Catarina","center":[-8.863412,40.156242],"radiusM":53.6,"source":"osm","ref":"way/107842104"},
+      {"name":null,"center":[-8.863399,40.159237],"radiusM":62,"source":"osm","ref":"way/270019102"},
+      {"name":null,"center":[-8.868292,40.159041],"radiusM":29.9,"source":"osm","ref":"way/1290542276"},
+      {"name":null,"center":[-8.856399,40.168167],"radiusM":37.7,"source":"osm","ref":"way/1290539236"}
+    ],
+    "gn-2739693": [
+      {"name":null,"center":[-8.181566,41.366523],"radiusM":167.4,"source":"osm","ref":"way/569731272"},
+      {"name":null,"center":[-8.179063,41.373482],"radiusM":207.8,"source":"osm","ref":"way/635746988"},
+      {"name":null,"center":[-8.215286,41.381951],"radiusM":141,"source":"osm","ref":"way/565137471"},
+      {"name":null,"center":[-8.218581,41.360191],"radiusM":94.7,"source":"osm","ref":"way/635752013"},
+      {"name":null,"center":[-8.219286,41.356737],"radiusM":95.3,"source":"osm","ref":"way/672021754"},
+      {"name":null,"center":[-8.208303,41.347358],"radiusM":96.4,"source":"osm","ref":"way/637847466"},
+      {"name":null,"center":[-8.21089,41.360895],"radiusM":118.9,"source":"osm","ref":"way/629489664"},
+      {"name":null,"center":[-8.211052,41.366354],"radiusM":113.4,"source":"osm","ref":"way/567556748"},
+      {"name":null,"center":[-8.220211,41.35258],"radiusM":80.4,"source":"osm","ref":"way/637841805"},
+      {"name":null,"center":[-8.177989,41.360632],"radiusM":76.2,"source":"osm","ref":"way/669705532"}
+    ],
+    "gn-2739723": [
+      {"name":"Parque Urbano Condes de Fijô","center":[-8.545237,40.920012],"radiusM":129.3,"source":"osm","ref":"relation/18468590"},
+      {"name":"Quinta do Castelo","center":[-8.539455,40.919251],"radiusM":88.5,"source":"osm","ref":"way/345506572"},
+      {"name":null,"center":[-8.530266,40.905906],"radiusM":35.2,"source":"osm","ref":"way/179652204"},
+      {"name":null,"center":[-8.535559,40.920261],"radiusM":57.2,"source":"osm","ref":"way/840118125"},
+      {"name":null,"center":[-8.522684,40.910428],"radiusM":33.2,"source":"osm","ref":"way/175941955"},
+      {"name":"Parque","center":[-8.565663,40.923614],"radiusM":51.5,"source":"osm","ref":"way/681502638"},
+      {"name":null,"center":[-8.526938,40.907476],"radiusM":37.2,"source":"osm","ref":"way/179372571"},
+      {"name":null,"center":[-8.530337,40.908619],"radiusM":37.7,"source":"osm","ref":"way/196110895"},
+      {"name":null,"center":[-8.570287,40.929537],"radiusM":44.9,"source":"osm","ref":"way/921774027"},
+      {"name":null,"center":[-8.525458,40.912583],"radiusM":35.3,"source":"osm","ref":"way/1330899756"}
+    ],
+    "gn-2739756": [
+      {"name":"Paisagem Protegida Regional Parque das Serras do Porto","center":[-8.50329,41.17314],"radiusM":32.8,"source":"osm","ref":"relation/10155258"},
+      {"name":"Parque Urbano de Fânzeres","center":[-8.537468,41.158668],"radiusM":64.5,"source":"osm","ref":"way/1017704111"}
+    ],
+    "gn-2739788": [
+      {"name":"Parque Porto Seguro","center":[-8.179725,41.444211],"radiusM":134.5,"source":"osm","ref":"way/187839792"},
+      {"name":null,"center":[-8.164588,41.433149],"radiusM":86,"source":"osm","ref":"way/187992497"}
+    ],
+    "gn-2739848": [
+      {"name":"Parque Natural do Litoral Norte","center":[-8.800879,41.535668],"radiusM":928,"source":"osm","ref":"relation/6320551"},
+      {"name":"Parque da Cidade de Esposende","center":[-8.775406,41.520614],"radiusM":70.5,"source":"osm","ref":"way/1383298591"}
+    ],
+    "gn-2739868": [
+      {"name":"Parque Duarte de Sousa","center":[-8.633522,41.010849],"radiusM":43.6,"source":"osm","ref":"way/699866809"},
+      {"name":"Parque João de Deus","center":[-8.639226,41.007706],"radiusM":39,"source":"osm","ref":"way/61991749"},
+      {"name":null,"center":[-8.633411,41.006042],"radiusM":35.7,"source":"osm","ref":"way/553110087"}
+    ],
+    "gn-2739997": [
+      {"name":null,"center":[-8.558308,41.205852],"radiusM":47.4,"source":"osm","ref":"way/161325946"},
+      {"name":"Parque dos Moutidos","center":[-8.57068,41.212907],"radiusM":39.8,"source":"osm","ref":"way/151271744"},
+      {"name":"Parque da Pícua","center":[-8.567515,41.203402],"radiusM":29.2,"source":"osm","ref":"way/544382866"}
+    ],
+    "gn-2740057": [],
+    "gn-2740174": [
+      {"name":"Região Demarcada do Douro","center":[-7.309143,41.118422],"radiusM":714.6,"source":"osm","ref":"relation/21045875"},
+      {"name":"Zona Especial de Proteção do Alto Douro Vinhateiro","center":[-7.309143,41.118422],"radiusM":714.6,"source":"osm","ref":"relation/21045876"}
+    ],
+    "gn-2740313": [
+      {"name":"Parque Natural da Serra da Estrela","center":[-7.531837,40.301876],"radiusM":116.6,"source":"osm","ref":"relation/9975183"}
+    ],
+    "gn-2740593": [
+      {"name":"Ruínas de Conímbriga","center":[-8.496205,40.098299],"radiusM":95.8,"source":"osm","ref":"way/122078220"},
+      {"name":"Parque Verde da Ribeira de Bruscos - Condeixa","center":[-8.489688,40.111119],"radiusM":46.4,"source":"osm","ref":"relation/11289370"},
+      {"name":"Parque dos Silvais","center":[-8.492369,40.116963],"radiusM":42.1,"source":"osm","ref":"way/552124722"}
+    ],
+    "gn-2740637": [
+      {"name":"Jardim Botânico da Universidade de Coimbra","center":[-8.422545,40.202513],"radiusM":52.9,"source":"osm","ref":"way/22965909"},
+      {"name":"Parque do Choupalinho","center":[-8.428212,40.197435],"radiusM":49.8,"source":"osm","ref":"way/486774016"},
+      {"name":"Parque Verde do Mondego","center":[-8.4239,40.199375],"radiusM":41.8,"source":"osm","ref":"way/122718342"},
+      {"name":"Parque de Santa Cruz","center":[-8.417778,40.208752],"radiusM":40,"source":"osm","ref":"way/18482848"},
+      {"name":"Parque Doutor Manuel Braga","center":[-8.426806,40.20423],"radiusM":43.8,"source":"osm","ref":"way/112266755"},
+      {"name":"Praça da Canção","center":[-8.430963,40.204181],"radiusM":49.9,"source":"osm","ref":"way/112545246"},
+      {"name":"Parque do Vale das Flores","center":[-8.417566,40.193789],"radiusM":33,"source":"osm","ref":"way/1384456801"}
+    ],
+    "gn-2740761": [
+      {"name":"Área Recreativa da Madalena","center":[-7.467695,41.736337],"radiusM":54.2,"source":"osm","ref":"relation/9866204"},
+      {"name":null,"center":[-7.468517,41.743489],"radiusM":64.8,"source":"osm","ref":"way/1112157653"},
+      {"name":"Jardim do Tabolado","center":[-7.471074,41.736969],"radiusM":51.5,"source":"osm","ref":"relation/11185694"},
+      {"name":null,"center":[-7.465685,41.740841],"radiusM":57,"source":"osm","ref":"way/1112156283"},
+      {"name":null,"center":[-7.470858,41.755407],"radiusM":55.7,"source":"osm","ref":"way/1420267947"}
+    ],
+    "gn-2741551": [
+      {"name":"Ecoparque do Atlântico","center":[-8.65492,41.109724],"radiusM":172.9,"source":"osm","ref":"way/1082337977"},
+      {"name":null,"center":[-8.638163,41.119311],"radiusM":30.9,"source":"osm","ref":"way/542287171"},
+      {"name":null,"center":[-8.629553,41.116827],"radiusM":37.4,"source":"osm","ref":"way/484560019"},
+      {"name":null,"center":[-8.628358,41.116411],"radiusM":40,"source":"osm","ref":"way/484560016"},
+      {"name":"Parque da Quinta do Conde das Devesas","center":[-8.619602,41.131697],"radiusM":38.2,"source":"osm","ref":"way/830007657"}
+    ],
+    "gn-2741667": [
+      {"name":"Parque Oriental da cidade do Porto","center":[-8.562578,41.156237],"radiusM":54.6,"source":"osm","ref":"relation/20425072"},
+      {"name":null,"center":[-8.560372,41.142445],"radiusM":38.6,"source":"osm","ref":"way/451902087"},
+      {"name":"Parque de São Roque","center":[-8.589263,41.158804],"radiusM":47.2,"source":"osm","ref":"way/621569208"},
+      {"name":null,"center":[-8.569988,41.152335],"radiusM":35.4,"source":"osm","ref":"way/1061812882"},
+      {"name":null,"center":[-8.581866,41.14932],"radiusM":40.2,"source":"osm","ref":"way/546115778"},
+      {"name":"Parque da Alameda de Cartes","center":[-8.573705,41.158679],"radiusM":32,"source":"osm","ref":"way/1252966415"},
+      {"name":null,"center":[-8.565901,41.150456],"radiusM":36.5,"source":"osm","ref":"way/1066436306"},
+      {"name":null,"center":[-8.588558,41.15516],"radiusM":28.4,"source":"osm","ref":"way/443225943"},
+      {"name":"Jardim da Praça da Corujeira","center":[-8.579173,41.15671],"radiusM":35.8,"source":"osm","ref":"way/35413298"}
+    ],
+    "gn-2741865": [
+      {"name":null,"center":[-7.967074,41.515689],"radiusM":32.4,"source":"osm","ref":"relation/18823255"},
+      {"name":null,"center":[-7.983577,41.529066],"radiusM":40.4,"source":"osm","ref":"relation/18846116"},
+      {"name":null,"center":[-7.98214,41.534652],"radiusM":40.5,"source":"osm","ref":"relation/18846121"},
+      {"name":null,"center":[-7.965084,41.513091],"radiusM":30.1,"source":"osm","ref":"relation/18823253"},
+      {"name":null,"center":[-7.977564,41.525988],"radiusM":29.1,"source":"osm","ref":"relation/18846118"},
+      {"name":null,"center":[-7.980617,41.534302],"radiusM":29,"source":"osm","ref":"relation/18846122"}
+    ],
+    "gn-2742027": [
+      {"name":null,"center":[-6.748377,41.789133],"radiusM":106.5,"source":"osm","ref":"way/696422248"},
+      {"name":null,"center":[-6.755284,41.798668],"radiusM":73.3,"source":"osm","ref":"way/1471451144"},
+      {"name":null,"center":[-6.746863,41.804008],"radiusM":33.6,"source":"osm","ref":"relation/10671092"},
+      {"name":null,"center":[-6.769897,41.795645],"radiusM":37.8,"source":"osm","ref":"way/488487058"},
+      {"name":null,"center":[-6.763101,41.798338],"radiusM":43.9,"source":"osm","ref":"way/630963341"},
+      {"name":"Clube Académico de Bragança","center":[-6.771651,41.805798],"radiusM":61.5,"source":"osm","ref":"way/218907755"},
+      {"name":null,"center":[-6.769753,41.797786],"radiusM":38.8,"source":"osm","ref":"way/488487544"},
+      {"name":null,"center":[-6.772739,41.812052],"radiusM":66.8,"source":"osm","ref":"way/1442570782"},
+      {"name":"Parque da Quinta da Braguinha","center":[-6.758522,41.814591],"radiusM":42.7,"source":"osm","ref":"way/217637700"},
+      {"name":null,"center":[-6.748055,41.805349],"radiusM":37,"source":"osm","ref":"way/219295939"}
+    ],
+    "gn-2742032": [
+      {"name":"Sete Fontes","center":[-8.397757,41.572111],"radiusM":136.3,"source":"osm","ref":"way/471319473"},
+      {"name":"Ecovia da Ribeira de Castro","center":[-8.440632,41.561583],"radiusM":30.1,"source":"osm","ref":"relation/19583868"},
+      {"name":null,"center":[-8.400146,41.565102],"radiusM":32.8,"source":"osm","ref":"way/1376493760"},
+      {"name":null,"center":[-8.439043,41.551197],"radiusM":63.9,"source":"osm","ref":"way/1471840102"}
+    ],
+    "gn-2742051": [
+      {"name":"Parque das Azenhas","center":[-8.551243,41.343545],"radiusM":38.6,"source":"osm","ref":"way/547701553"},
+      {"name":null,"center":[-8.531518,41.352123],"radiusM":31.1,"source":"osm","ref":"way/1026441009"}
+    ],
+    "gn-2742416": [
+      {"name":"Zona Ribeira de Barcelinhos","center":[-8.629598,41.523522],"radiusM":107.8,"source":"osm","ref":"way/553262058"},
+      {"name":"Parque Ribeirinho de Barcelos","center":[-8.613469,41.527611],"radiusM":43,"source":"osm","ref":"way/478336039"},
+      {"name":"Parque da Cidade","center":[-8.614563,41.532508],"radiusM":48.7,"source":"osm","ref":"way/104557499"},
+      {"name":"Parque da Casa de Saúde de São João de Deus","center":[-8.620526,41.540668],"radiusM":43.6,"source":"osm","ref":"way/483562504"},
+      {"name":"UPCA","center":[-8.626811,41.536078],"radiusM":31.2,"source":"osm","ref":"way/601415812"},
+      {"name":null,"center":[-8.629751,41.536894],"radiusM":37.8,"source":"osm","ref":"way/1051243697"},
+      {"name":null,"center":[-8.632098,41.530406],"radiusM":32.2,"source":"osm","ref":"way/1051243707"},
+      {"name":null,"center":[-8.626563,41.536729],"radiusM":43.4,"source":"osm","ref":"way/1051243701"},
+      {"name":null,"center":[-8.624271,41.538956],"radiusM":41.5,"source":"osm","ref":"way/1051243718"},
+      {"name":null,"center":[-8.604021,41.538939],"radiusM":29.4,"source":"osm","ref":"way/1313055220"}
+    ],
+    "gn-2742493": [
+      {"name":"Parque Urbano do Picoto","center":[-8.415159,41.539536],"radiusM":94.5,"source":"osm","ref":"relation/18172365"},
+      {"name":"Parque da Ponte","center":[-8.419042,41.541672],"radiusM":56.4,"source":"osm","ref":"relation/19915700"},
+      {"name":"Parque Desportivo da Rodovia","center":[-8.401394,41.554179],"radiusM":47.1,"source":"osm","ref":"way/106454979"},
+      {"name":null,"center":[-8.386145,41.556882],"radiusM":56.2,"source":"osm","ref":"way/953182046"},
+      {"name":"Complexo Desportivo da Rodovia","center":[-8.407148,41.551824],"radiusM":32.5,"source":"osm","ref":"relation/7813352"},
+      {"name":null,"center":[-8.399302,41.560965],"radiusM":44.6,"source":"osm","ref":"way/448061713"},
+      {"name":null,"center":[-8.405228,41.551799],"radiusM":32.3,"source":"osm","ref":"way/640839632"},
+      {"name":null,"center":[-8.397968,41.551485],"radiusM":32.3,"source":"osm","ref":"way/1470431794"}
+    ],
+    "gn-2742504": [
+      {"name":"Paisagem Protegida Regional da Serra da Aboboreira","center":[-8.04792,41.182262],"radiusM":321.3,"source":"osm","ref":"relation/21403820"},
+      {"name":null,"center":[-8.060528,41.173496],"radiusM":62.2,"source":"osm","ref":"relation/19684943"},
+      {"name":null,"center":[-8.054015,41.16974],"radiusM":57.6,"source":"osm","ref":"relation/19684931"},
+      {"name":null,"center":[-8.051833,41.163043],"radiusM":67.9,"source":"osm","ref":"relation/19432471"},
+      {"name":null,"center":[-8.012546,41.166783],"radiusM":45.2,"source":"osm","ref":"relation/20189082"},
+      {"name":null,"center":[-8.050952,41.165894],"radiusM":42.6,"source":"osm","ref":"relation/19432468"}
+    ],
+    "gn-2742506": [
+      {"name":"Parque Aventura","center":[-8.551811,41.196034],"radiusM":118.3,"source":"osm","ref":"way/116881588"},
+      {"name":null,"center":[-8.542592,41.196693],"radiusM":42.3,"source":"osm","ref":"way/117064500"}
+    ],
+    "gn-2742611": [
+      {"name":null,"center":[-8.632104,40.652605],"radiusM":47.5,"source":"osm","ref":"way/507751977"},
+      {"name":null,"center":[-8.636434,40.666408],"radiusM":45.1,"source":"osm","ref":"way/691209377"},
+      {"name":null,"center":[-8.62935,40.653409],"radiusM":54.4,"source":"osm","ref":"way/797149491"},
+      {"name":null,"center":[-8.63497,40.663553],"radiusM":64.2,"source":"osm","ref":"way/822914350"},
+      {"name":"Parque dos Amores","center":[-8.650545,40.633402],"radiusM":47.2,"source":"osm","ref":"way/538202386"},
+      {"name":"Parque Fonte Nova","center":[-8.645172,40.640227],"radiusM":31.7,"source":"osm","ref":"way/979527733"},
+      {"name":"Parque Aventura Fonte do Meio","center":[-8.624545,40.651056],"radiusM":36.5,"source":"osm","ref":"way/334356950"},
+      {"name":null,"center":[-8.641326,40.638008],"radiusM":39.7,"source":"osm","ref":"way/157722022"},
+      {"name":null,"center":[-8.63726,40.665097],"radiusM":42.6,"source":"osm","ref":"way/822914346"}
+    ],
+    "gn-2742700": [
+      {"name":"Serras da Freita e Arada","center":[-8.225451,40.910292],"radiusM":129.7,"source":"osm","ref":"relation/9866060"},
+      {"name":null,"center":[-8.248733,40.931315],"radiusM":48,"source":"osm","ref":"way/699789692"},
+      {"name":"Piscina","center":[-8.252051,40.931962],"radiusM":33.1,"source":"osm","ref":"way/105798454"}
+    ],
+    "gn-2742804": [
+      {"name":null,"center":[-8.417377,41.827194],"radiusM":57.5,"source":"osm","ref":"way/1543033010"},
+      {"name":null,"center":[-8.389799,41.842547],"radiusM":28.8,"source":"osm","ref":"relation/19968757"},
+      {"name":null,"center":[-8.421172,41.835972],"radiusM":33.4,"source":"osm","ref":"way/1543033008"},
+      {"name":null,"center":[-8.420366,41.830676],"radiusM":29.5,"source":"osm","ref":"way/1244536271"}
+    ],
+    "gn-2743095": [
+      {"name":"Parque Vale do Leça","center":[-8.527663,41.237714],"radiusM":56.3,"source":"osm","ref":"relation/11191111"},
+      {"name":null,"center":[-8.550963,41.237235],"radiusM":43.1,"source":"osm","ref":"way/549551217"}
+    ],
+    "gn-2743131": [
+      {"name":"Parque da Cidade","center":[-8.679458,41.169121],"radiusM":116.2,"source":"osm","ref":"way/559610396"},
+      {"name":null,"center":[-8.680676,41.16453],"radiusM":65.8,"source":"osm","ref":"way/448744875"},
+      {"name":null,"center":[-8.670353,41.159244],"radiusM":44.1,"source":"osm","ref":"way/448744885"},
+      {"name":null,"center":[-8.677303,41.173421],"radiusM":71.6,"source":"osm","ref":"way/448746723"}
+    ],
+    "gn-2743304": [
+      {"name":null,"center":[-8.579305,41.202786],"radiusM":41.6,"source":"osm","ref":"way/152453841"},
+      {"name":null,"center":[-8.567052,41.197511],"radiusM":63.3,"source":"osm","ref":"way/452122914"},
+      {"name":"Quinta da Pícua","center":[-8.565995,41.202311],"radiusM":78.3,"source":"osm","ref":"way/161325268"},
+      {"name":null,"center":[-8.570338,41.201455],"radiusM":48.4,"source":"osm","ref":"way/161325352"},
+      {"name":null,"center":[-8.581013,41.19983],"radiusM":33.1,"source":"osm","ref":"way/443218686"},
+      {"name":null,"center":[-8.574462,41.206562],"radiusM":57.4,"source":"osm","ref":"way/489166288"}
+    ],
+    "gn-2743373": [
+      {"name":"Reserva Natural Local do Estuário do Douro","center":[-8.665311,41.138738],"radiusM":101.7,"source":"osm","ref":"relation/9822550"},
+      {"name":"Parque Ambiental de São Paio","center":[-8.664858,41.135168],"radiusM":53.9,"source":"osm","ref":"way/686469676"},
+      {"name":"Parque da Seca do Bacalhau","center":[-8.66784,41.136005],"radiusM":66.8,"source":"osm","ref":"way/686469675"},
+      {"name":null,"center":[-8.637965,41.149608],"radiusM":34.8,"source":"osm","ref":"way/462840416"},
+      {"name":"Parque da Fundação Engenheiro António de Almeida","center":[-8.64013,41.162702],"radiusM":48.8,"source":"osm","ref":"way/1019590397"}
+    ],
+    "gn-6559488": [
+      {"name":null,"center":[-9.046107,38.586832],"radiusM":89.2,"source":"osm","ref":"way/1460795866"},
+      {"name":null,"center":[-9.039703,38.582139],"radiusM":36.1,"source":"osm","ref":"way/1462061339"},
+      {"name":"Parque da Ribeira","center":[-9.035827,38.574139],"radiusM":64.9,"source":"osm","ref":"way/243295053"},
+      {"name":null,"center":[-9.019163,38.577489],"radiusM":52.8,"source":"osm","ref":"way/867705965"},
+      {"name":"Parque da Vila","center":[-9.036934,38.56604],"radiusM":29.5,"source":"osm","ref":"way/243295693"},
+      {"name":null,"center":[-9.042227,38.584967],"radiusM":48.9,"source":"osm","ref":"way/1466300938"},
+      {"name":null,"center":[-9.017484,38.570555],"radiusM":35.9,"source":"osm","ref":"way/846150972"}
+    ],
+    "gn-6930153": [
+      {"name":"Urbanização Serra de Carnaxide (Aquaterra)","center":[-9.228225,38.732524],"radiusM":160.2,"source":"osm","ref":"way/890791826"},
+      {"name":"Parque Urbano do Alto da Cabreira","center":[-9.210849,38.723408],"radiusM":45.4,"source":"osm","ref":"way/484796333"},
+      {"name":null,"center":[-9.220795,38.725409],"radiusM":81.7,"source":"osm","ref":"way/1309875384"},
+      {"name":null,"center":[-9.225109,38.726963],"radiusM":47.4,"source":"osm","ref":"way/1314234906"},
+      {"name":null,"center":[-9.230942,38.726925],"radiusM":43.8,"source":"osm","ref":"way/1314234905"}
+    ],
+    "gn-6930162": [
+      {"name":"Parque da Bela Vista","center":[-9.128209,38.753295],"radiusM":91.7,"source":"osm","ref":"relation/7117482"},
+      {"name":"Parque José Gomes Ferreira","center":[-9.132784,38.759739],"radiusM":102.1,"source":"osm","ref":"way/153604081"},
+      {"name":null,"center":[-9.127918,38.75987],"radiusM":67.3,"source":"osm","ref":"way/1494975192"},
+      {"name":"Jardim Mário Soares","center":[-9.15402,38.757448],"radiusM":47.9,"source":"osm","ref":"relation/12867796"}
+    ],
+    "gn-6941014": [
+      {"name":"Parque Urbano","center":[-25.662488,37.756841],"radiusM":140.2,"source":"osm","ref":"way/722644449"},
+      {"name":null,"center":[-25.6894,37.740027],"radiusM":37.8,"source":"osm","ref":"way/1300762699"},
+      {"name":"Jardim José do Canto","center":[-25.669621,37.749045],"radiusM":47.6,"source":"osm","ref":"way/73553404"},
+      {"name":"Jardim do Palácio de Sant'Ana","center":[-25.67344,37.750383],"radiusM":35.2,"source":"osm","ref":"relation/12769624"},
+      {"name":null,"center":[-25.66501,37.761396],"radiusM":62.2,"source":"osm","ref":"way/1344878953"},
+      {"name":null,"center":[-25.678185,37.742333],"radiusM":44.7,"source":"osm","ref":"way/948230042"},
+      {"name":null,"center":[-25.654333,37.75551],"radiusM":52.5,"source":"osm","ref":"way/1343533071"},
+      {"name":null,"center":[-25.677995,37.751965],"radiusM":34,"source":"osm","ref":"way/126115578"},
+      {"name":null,"center":[-25.650722,37.749784],"radiusM":53.7,"source":"osm","ref":"way/1344875716"},
+      {"name":null,"center":[-25.67216,37.745601],"radiusM":37.5,"source":"osm","ref":"way/948100376"}
+    ]
+  }
+}

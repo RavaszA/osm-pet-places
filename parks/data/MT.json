@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "country": "MT",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2562266": [
+      {"name":"Park l-Inħawi","center":[14.527577,35.876708],"radiusM":52.7,"source":"osm","ref":"relation/19691531"},
+      {"name":"Il-Park tal-Familja Sant' Antnin","center":[14.554366,35.861627],"radiusM":46.7,"source":"osm","ref":"way/277496981"},
+      {"name":null,"center":[14.533644,35.893118],"radiusM":54.3,"source":"osm","ref":"way/344718952"},
+      {"name":null,"center":[14.529922,35.893433],"radiusM":46.1,"source":"osm","ref":"way/344718977"}
+    ],
+    "gn-2562501": [
+      {"name":"Ġnien il-Ġublew","center":[14.49848,35.892682],"radiusM":56,"source":"osm","ref":"way/22821930"},
+      {"name":null,"center":[14.48615,35.925484],"radiusM":45.5,"source":"osm","ref":"way/554571381"},
+      {"name":"Herbert Ganado Gardens","center":[14.510058,35.893528],"radiusM":29.6,"source":"osm","ref":"way/154334054"},
+      {"name":"Il-Ġonna tal-Argotti","center":[14.502137,35.892276],"radiusM":34,"source":"osm","ref":"way/219061101"},
+      {"name":"Ġnien San Filippu","center":[14.502053,35.891389],"radiusM":33.8,"source":"osm","ref":"way/1443446105"},
+      {"name":null,"center":[14.498914,35.90889],"radiusM":36,"source":"osm","ref":"way/1335046131"}
+    ],
+    "gn-2562541": [
+      {"name":null,"center":[14.417912,35.948053],"radiusM":30,"source":"osm","ref":"way/153019347"}
+    ],
+    "gn-2562629": [
+      {"name":null,"center":[14.480478,35.857863],"radiusM":106.1,"source":"osm","ref":"way/304956140"},
+      {"name":null,"center":[14.47317,35.855811],"radiusM":46.9,"source":"osm","ref":"way/305069264"},
+      {"name":null,"center":[14.476034,35.855693],"radiusM":69.9,"source":"osm","ref":"way/305059588"},
+      {"name":null,"center":[14.478237,35.855607],"radiusM":34.9,"source":"osm","ref":"way/304968255"},
+      {"name":null,"center":[14.47308,35.854096],"radiusM":59.7,"source":"osm","ref":"way/46947190"},
+      {"name":null,"center":[14.46344,35.855336],"radiusM":48.6,"source":"osm","ref":"way/245080752"},
+      {"name":null,"center":[14.482385,35.860329],"radiusM":60.5,"source":"osm","ref":"way/1168566675"},
+      {"name":null,"center":[14.47444,35.859247],"radiusM":40.3,"source":"osm","ref":"way/305102218"},
+      {"name":null,"center":[14.481437,35.85573],"radiusM":59.3,"source":"osm","ref":"way/304819307"},
+      {"name":null,"center":[14.476063,35.857663],"radiusM":62.6,"source":"osm","ref":"way/305069268"}
+    ],
+    "gn-2562704": [
+      {"name":"L-Inħawi Tal-Wej","center":[14.433737,35.917633],"radiusM":140,"source":"osm","ref":"way/1443936611"},
+      {"name":"Il-Park Nazzjonali ta' Ta' Qali","center":[14.42229,35.892784],"radiusM":98,"source":"osm","ref":"way/24321346"},
+      {"name":"Żona għall-Picnics Ta' Qali","center":[14.418847,35.895215],"radiusM":98.2,"source":"osm","ref":"way/486630513"},
+      {"name":null,"center":[14.443693,35.926023],"radiusM":37.3,"source":"osm","ref":"way/391534090"},
+      {"name":null,"center":[14.43815,35.898498],"radiusM":38.1,"source":"osm","ref":"way/345259658"},
+      {"name":null,"center":[14.419986,35.89051],"radiusM":28.3,"source":"osm","ref":"way/1347955126"},
+      {"name":"Palazzo Parisio and Gardens","center":[14.443473,35.91543],"radiusM":29.1,"source":"osm","ref":"way/33684740"}
+    ],
+    "gn-2563191": [
+      {"name":"Il-Ġonna ta' Sant' Anton","center":[14.447939,35.896583],"radiusM":60.9,"source":"osm","ref":"way/47348301"},
+      {"name":"Villa Bologna","center":[14.443307,35.894566],"radiusM":39.8,"source":"osm","ref":"way/85336573"},
+      {"name":null,"center":[14.470537,35.903225],"radiusM":32.8,"source":"osm","ref":"way/222341548"},
+      {"name":"Il-Palazz ta' Sant' Anton","center":[14.446409,35.896595],"radiusM":38.6,"source":"osm","ref":"way/85426535"},
+      {"name":"Ġnien Romeo Romano","center":[14.477543,35.890191],"radiusM":41.9,"source":"osm","ref":"way/328944684"},
+      {"name":null,"center":[14.481154,35.883706],"radiusM":30,"source":"osm","ref":"way/329733866"},
+      {"name":null,"center":[14.456452,35.878507],"radiusM":38.5,"source":"osm","ref":"way/345734262"}
+    ]
+  }
+}
