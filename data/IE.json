@@ -1,8 +1,8 @@
 {
-"version": 1,
+"version": 2,
 "country": "IE",
 "source": "OpenStreetMap (ODbL)",
-"extractDate": "2026-12-20",
+"extractDate": "2026-12-21",
 "places": [
 ["n10003156517","water",null,-6.293018,53.346252],
 ["n10011791391","pet_shop","Pet Paradise",-7.117608,52.26303],
@@ -1178,7 +1178,7 @@
 ["w672428806","vet","Village Vets",-6.378263,53.302225],
 ["w678100284","vet","Glasslyn Large & Small Veterinary Centre",-8.729007,51.7453],
 ["w680780576","vet","Coolcower Veterinary Clinic",-8.938023,51.894837],
-["w683527283","vet","Bairbre O'Malley Veterinary Hospital",-6.112578,53.200724],
+["w683527283","vet","Bairbre O'Malley Veterinary Hospital",-6.11263,53.200748],
 ["w685457691","shelter","Wicklow SPCA & dog pound",-6.165675,52.93737],
 ["w687360151","vet","ARK Veterinary Clinic",-6.741661,52.79894],
 ["w692232913","vet","Castlelands Veterinary Clinic",-9.268214,51.544838],

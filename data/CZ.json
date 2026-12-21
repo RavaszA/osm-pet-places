@@ -1,8 +1,8 @@
 {
-"version": 1,
+"version": 2,
 "country": "CZ",
 "source": "OpenStreetMap (ODbL)",
-"extractDate": "2026-12-20",
+"extractDate": "2026-12-21",
 "places": [
 ["n10000095139","pet_shop","Super zoo",16.597586,49.156604],
 ["n10001767984","pet_shop","Dogfitness.cz",16.421452,49.347734],
@@ -2911,6 +2911,8 @@
 ["n14486228867","water",null,14.454661,49.965449],
 ["n14487040284","water",null,15.801111,50.257017],
 ["n14497606352","grooming",null,14.484771,50.041177],
+["n14505263001","dog_waste",null,13.414618,49.751834],
+["n14505524654","pet_shop","akva-tera-trkal.cz",16.162511,49.742293],
 ["n1469855405","water",null,14.43075,50.09303],
 ["n1472322992","water","studánka V Napajedlách",16.776529,49.245115],
 ["n1476749741","vet",null,14.513595,50.01313],

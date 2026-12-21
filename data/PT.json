@@ -1,8 +1,8 @@
 {
-"version": 1,
+"version": 2,
 "country": "PT",
 "source": "OpenStreetMap (ODbL)",
-"extractDate": "2026-12-20",
+"extractDate": "2026-12-21",
 "places": [
 ["n10000065827","water",null,-9.030854,38.654376],
 ["n10000109837","water",null,-25.145743,37.789624],
@@ -7505,6 +7505,7 @@
 ["w1592195591","dog_friendly","Pizzaria Delícia Siciliana",-8.468249,39.464223],
 ["w1592195599","dog_friendly","Andreia Cabeleireiros",-8.468505,39.463886],
 ["w1594461625","shelter","À grande e à cão",-8.020571,41.504338],
+["w1595932123","dog_park","Parcão UBBO",-9.220843,38.777798],
 ["w159837508","dog_park",null,-9.112908,38.620965],
 ["w161685565","shelter",null,-8.830832,41.867369],
 ["w165551438","vet","Medivet",-8.223361,37.651026],

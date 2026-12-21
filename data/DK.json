@@ -2,7 +2,7 @@
 "version": 1,
 "country": "DK",
 "source": "OpenStreetMap (ODbL)",
-"extractDate": "2026-12-20",
+"extractDate": "2026-12-21",
 "places": [
 ["n10009073180","water",null,14.908775,55.183987],
 ["n10035061005","dog_waste",null,9.93025,55.435569],
