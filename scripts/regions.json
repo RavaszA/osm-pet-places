@@ -8,7 +8,7 @@
   "groups": {
     "hu-gb": { "regions": ["europe/hungary", "europe/united-kingdom"] },
     "europe": { "children": ["europe"], "skip": ["europe/great-britain", "europe/alps", "europe/dach", "europe/britain-and-ireland"] },
-    "americas": { "children": ["north-america", "central-america", "south-america"], "split": ["north-america/us"] },
-    "rest": { "children": ["africa", "asia", "australia-oceania"], "regions": ["antarctica", "russia"] }
+    "americas": { "children": ["north-america", "central-america", "south-america"], "split": ["north-america/us"], "skip": ["north-america/us-midwest", "north-america/us-northeast", "north-america/us-pacific", "north-america/us-south", "north-america/us-west"] },
+    "rest": { "children": ["africa", "asia", "australia-oceania"], "regions": ["antarctica", "russia"], "skip": ["africa/canary-islands"] }
   }
 }
