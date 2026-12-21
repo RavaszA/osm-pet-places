@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "country": "CV",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3374333": [],
+    "gn-3374462": [
+      {"name":null,"center":[-24.991963,16.881334],"radiusM":49.7,"source":"osm","ref":"way/483166405"},
+      {"name":"Torrada","center":[-24.984543,16.880861],"radiusM":50.7,"source":"osm","ref":"way/483666024"},
+      {"name":"Clube Hipico","center":[-24.993085,16.876399],"radiusM":48.7,"source":"osm","ref":"way/483722101"}
+    ],
+    "gn-3374888": [],
+    "gn-8521418": []
+  }
+}

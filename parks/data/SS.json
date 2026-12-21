@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "country": "SS",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-363619": [
+      {"name":"Freedom Square","center":[30.677118,4.092322],"radiusM":59.6,"source":"osm","ref":"way/225604282"}
+    ],
+    "gn-363656": [],
+    "gn-363807": [],
+    "gn-363885": [
+      {"name":null,"center":[27.981625,7.699241],"radiusM":144.1,"source":"osm","ref":"way/250075576"},
+      {"name":null,"center":[27.999704,7.707066],"radiusM":97.9,"source":"osm","ref":"way/171664492"}
+    ],
+    "gn-364367": [
+      {"name":null,"center":[27.403952,8.770229],"radiusM":65.7,"source":"osm","ref":"way/972363794"}
+    ],
+    "gn-365742": [
+      {"name":null,"center":[32.578204,4.407685],"radiusM":45.7,"source":"osm","ref":"relation/13079425"},
+      {"name":null,"center":[32.576624,4.407347],"radiusM":54.8,"source":"osm","ref":"way/972307275"},
+      {"name":"Torit Square","center":[32.579087,4.407304],"radiusM":46.8,"source":"osm","ref":"way/974066799"}
+    ],
+    "gn-365763": [],
+    "gn-367927": [
+      {"name":"Rumbek Freedom Square","center":[29.677086,6.80677],"radiusM":76.2,"source":"osm","ref":"way/276636720"}
+    ],
+    "gn-370737": [
+      {"name":"State Garden","center":[31.660092,9.512718],"radiusM":94,"source":"osm","ref":"way/970975638"},
+      {"name":"Ray Park","center":[31.650744,9.534614],"radiusM":62.5,"source":"osm","ref":"way/970973595"}
+    ],
+    "gn-371466": [
+      {"name":"Freedom Square","center":[30.142237,8.304091],"radiusM":40.5,"source":"osm","ref":"way/298811126"}
+    ],
+    "gn-371712": [],
+    "gn-373130": [],
+    "gn-373303": [
+      {"name":"John Garang Mausoleum Park","center":[31.583537,4.84722],"radiusM":64.5,"source":"osm","ref":"way/320440035"},
+      {"name":null,"center":[31.585563,4.833766],"radiusM":104.8,"source":"osm","ref":"way/1016246722"},
+      {"name":"#Nr143","center":[31.560262,4.808535],"radiusM":76.8,"source":"osm","ref":"way/312829137"},
+      {"name":null,"center":[31.581296,4.849735],"radiusM":48,"source":"osm","ref":"way/380274789"},
+      {"name":"Zain Network main Office","center":[31.539428,4.870357],"radiusM":67.9,"source":"osm","ref":"way/455697993"},
+      {"name":null,"center":[31.57812,4.877094],"radiusM":62.6,"source":"osm","ref":"way/331685055"},
+      {"name":null,"center":[31.577053,4.873694],"radiusM":31.9,"source":"osm","ref":"way/331685448"},
+      {"name":null,"center":[31.559007,4.843527],"radiusM":34.8,"source":"osm","ref":"way/322690685"}
+    ],
+    "gn-374739": [],
+    "gn-375495": [],
+    "gn-377241": []
+  }
+}

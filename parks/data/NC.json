@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "country": "NC",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2139521": [
+      {"name":"Espace vert de l'ex-terrain Laguarde","center":[166.464848,-22.268026],"radiusM":80.8,"source":"osm","ref":"way/73188618"},
+      {"name":null,"center":[166.45709,-22.253221],"radiusM":34,"source":"osm","ref":"way/425931251"},
+      {"name":"Parc municipal du Receiving Georges Brunelet","center":[166.444838,-22.294678],"radiusM":38,"source":"osm","ref":"way/72677336"},
+      {"name":"Haut Commissariat de la République","center":[166.443799,-22.267758],"radiusM":38.9,"source":"osm","ref":"way/37793380"},
+      {"name":"Parc Urbain de Sainte-Marie","center":[166.467789,-22.280546],"radiusM":39.3,"source":"osm","ref":"way/115577271"},
+      {"name":"Place des Cocotiers","center":[166.442983,-22.271003],"radiusM":34,"source":"osm","ref":"way/37333228"},
+      {"name":null,"center":[166.464169,-22.276591],"radiusM":31.2,"source":"osm","ref":"way/110861152"},
+      {"name":null,"center":[166.462166,-22.281556],"radiusM":63.5,"source":"osm","ref":"relation/7765304"},
+      {"name":null,"center":[166.443927,-22.262676],"radiusM":47.7,"source":"osm","ref":"way/675569940"},
+      {"name":"Espace vert de la maison de quartier de la Vallée des Colons","center":[166.458435,-22.279802],"radiusM":33,"source":"osm","ref":"way/542509398"}
+    ],
+    "gn-2140066": [],
+    "gn-2141394": [
+      {"name":"Parc Fayard","center":[166.448305,-22.157348],"radiusM":70.5,"source":"osm","ref":"way/62252601"},
+      {"name":null,"center":[166.450627,-22.151637],"radiusM":72.1,"source":"osm","ref":"way/79690180"},
+      {"name":null,"center":[166.449827,-22.154819],"radiusM":46.9,"source":"osm","ref":"way/76255642"},
+      {"name":"Club Canin de Dumbéa","center":[166.449887,-22.157307],"radiusM":45.8,"source":"osm","ref":"way/420706556"}
+    ]
+  }
+}

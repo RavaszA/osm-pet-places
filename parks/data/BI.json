@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "country": "BI",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-421930": [],
+    "gn-423549": [],
+    "gn-425309": [],
+    "gn-425378": [
+      {"name":null,"center":[29.347361,-3.34763],"radiusM":145.8,"source":"osm","ref":"way/193636072"},
+      {"name":null,"center":[29.321129,-3.326498],"radiusM":160,"source":"osm","ref":"way/642558483"},
+      {"name":null,"center":[29.382125,-3.367004],"radiusM":77.2,"source":"osm","ref":"way/643462505"},
+      {"name":"Jardin Public","center":[29.375465,-3.391951],"radiusM":117.6,"source":"osm","ref":"way/29863497"},
+      {"name":null,"center":[29.388095,-3.392916],"radiusM":72.9,"source":"osm","ref":"way/205352859"},
+      {"name":null,"center":[29.366729,-3.352078],"radiusM":28.5,"source":"osm","ref":"way/643469179"},
+      {"name":null,"center":[29.368822,-3.352458],"radiusM":48,"source":"osm","ref":"way/643469181"},
+      {"name":null,"center":[29.358219,-3.399013],"radiusM":49.9,"source":"osm","ref":"way/112648105"},
+      {"name":null,"center":[29.359043,-3.384451],"radiusM":38.4,"source":"osm","ref":"way/91244522"},
+      {"name":"Place de la Révolution","center":[29.361659,-3.388139],"radiusM":36.4,"source":"osm","ref":"way/46753243"}
+    ],
+    "gn-426272": [
+      {"name":null,"center":[29.934499,-3.423129],"radiusM":29.2,"source":"osm","ref":"way/1004631715"},
+      {"name":null,"center":[29.929557,-3.42356],"radiusM":33.3,"source":"osm","ref":"way/1004993606"},
+      {"name":null,"center":[29.934807,-3.440808],"radiusM":36.9,"source":"osm","ref":"way/1004631693"}
+    ],
+    "gn-426423": [],
+    "gn-427204": [],
+    "gn-428219": [],
+    "gn-428515": [],
+    "gn-428632": [],
+    "gn-430021": [],
+    "gn-430569": [
+      {"name":null,"center":[29.824783,-2.909697],"radiusM":52.6,"source":"osm","ref":"way/580799242"}
+    ],
+    "gn-430952": [],
+    "gn-432456": []
+  }
+}

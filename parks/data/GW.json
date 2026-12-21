@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "country": "GW",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2368657": [],
+    "gn-2370317": [
+      {"name":null,"center":[-15.600875,11.838008],"radiusM":71.4,"source":"osm","ref":"way/130002560"},
+      {"name":null,"center":[-15.594992,11.833894],"radiusM":51.1,"source":"osm","ref":"way/130003718"},
+      {"name":null,"center":[-15.607595,11.851382],"radiusM":56.7,"source":"osm","ref":"relation/5640493"},
+      {"name":null,"center":[-15.608271,11.852823],"radiusM":38,"source":"osm","ref":"relation/5640446"}
+    ],
+    "gn-2370318": [],
+    "gn-2370458": [],
+    "gn-2370740": [],
+    "gn-2372532": [],
+    "gn-2373235": [
+      {"name":null,"center":[-15.609727,11.832144],"radiusM":44.6,"source":"osm","ref":"way/130005403"},
+      {"name":null,"center":[-15.610196,11.835084],"radiusM":48.6,"source":"osm","ref":"way/130005317"},
+      {"name":null,"center":[-15.609592,11.832827],"radiusM":30.6,"source":"osm","ref":"way/130003396"},
+      {"name":null,"center":[-15.609589,11.852387],"radiusM":29.7,"source":"osm","ref":"way/378443229"}
+    ],
+    "gn-2374775": [
+      {"name":"Praça dos Heróis Nacionais","center":[-15.584329,11.863236],"radiusM":38.7,"source":"osm","ref":"way/378151929"}
+    ],
+    "gn-2375254": []
+  }
+}

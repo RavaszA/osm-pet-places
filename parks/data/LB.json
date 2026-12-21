@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "country": "LB",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-266045": [
+      {"name":"Jardin Public Joseph Skaf","center":[35.904929,33.842765],"radiusM":49.6,"source":"osm","ref":"way/301882886"}
+    ],
+    "gn-266826": [
+      {"name":null,"center":[35.822331,34.435807],"radiusM":146.8,"source":"osm","ref":"way/108258141"},
+      {"name":null,"center":[35.822357,34.435869],"radiusM":110.6,"source":"osm","ref":"way/1214830117"},
+      {"name":null,"center":[35.819149,34.443562],"radiusM":59.6,"source":"osm","ref":"relation/13404233"},
+      {"name":null,"center":[35.823527,34.43871],"radiusM":45.6,"source":"osm","ref":"way/685047777"},
+      {"name":null,"center":[35.824873,34.437736],"radiusM":52.2,"source":"osm","ref":"way/685047778"},
+      {"name":null,"center":[35.827667,34.437546],"radiusM":47.3,"source":"osm","ref":"way/185774419"},
+      {"name":"حديقة المنشية","center":[35.838354,34.437349],"radiusM":41.7,"source":"osm","ref":"way/999013474"},
+      {"name":null,"center":[35.813875,34.446768],"radiusM":39.1,"source":"osm","ref":"relation/13404236"},
+      {"name":null,"center":[35.836744,34.445151],"radiusM":34.1,"source":"osm","ref":"way/108246970"}
+    ],
+    "gn-267008": [
+      {"name":"الآثار الرومانية البص","center":[35.209735,33.26754],"radiusM":188.5,"source":"osm","ref":"way/94665744"},
+      {"name":"محمية ساحل صور الطبيعية","center":[35.214862,33.248062],"radiusM":131.6,"source":"osm","ref":"relation/12930487"},
+      {"name":null,"center":[35.210286,33.264227],"radiusM":121.3,"source":"osm","ref":"way/94648862"},
+      {"name":null,"center":[35.215846,33.262183],"radiusM":36.4,"source":"osm","ref":"way/962538460"}
+    ],
+    "gn-267305": [],
+    "gn-268064": [
+      {"name":"حديقة المهندس محمد السعودي","center":[35.363941,33.549904],"radiusM":52,"source":"osm","ref":"way/975044805"},
+      {"name":"حديقة محمد زيدان","center":[35.384305,33.577034],"radiusM":50,"source":"osm","ref":"way/988632570"},
+      {"name":null,"center":[35.37686,33.551477],"radiusM":39.4,"source":"osm","ref":"way/1456980899"}
+    ],
+    "gn-273140": [
+      {"name":null,"center":[35.618152,33.986309],"radiusM":32.1,"source":"osm","ref":"way/556286131"}
+    ],
+    "gn-273203": [
+      {"name":null,"center":[35.645748,34.123464],"radiusM":37.5,"source":"osm","ref":"way/569014106"}
+    ],
+    "gn-273675": [],
+    "gn-274874": [],
+    "gn-276359": [],
+    "gn-276781": [
+      {"name":null,"center":[35.479842,33.795726],"radiusM":108.4,"source":"osm","ref":"relation/13270431"},
+      {"name":"نادي الغولف بيروت","center":[35.490419,33.847671],"radiusM":198.4,"source":"osm","ref":"way/5054304"},
+      {"name":"حرش بيروت","center":[35.508466,33.870636],"radiusM":48.8,"source":"osm","ref":"way/5037938"},
+      {"name":null,"center":[35.487227,33.822927],"radiusM":36.1,"source":"osm","ref":"way/987680198"},
+      {"name":null,"center":[35.492311,33.815217],"radiusM":103.5,"source":"osm","ref":"way/987680215"},
+      {"name":null,"center":[35.488712,33.830455],"radiusM":80.7,"source":"osm","ref":"way/987680199"},
+      {"name":null,"center":[35.486531,33.808481],"radiusM":102.7,"source":"osm","ref":"way/987680217"},
+      {"name":null,"center":[35.497537,33.821704],"radiusM":87.4,"source":"osm","ref":"way/987680214"},
+      {"name":null,"center":[35.486931,33.816552],"radiusM":102.9,"source":"osm","ref":"way/987680204"},
+      {"name":null,"center":[35.520568,33.826589],"radiusM":92.3,"source":"osm","ref":"way/515937157"}
+    ],
+    "gn-277130": [
+      {"name":"قلعة بعلبك","center":[36.204723,34.007547],"radiusM":76,"source":"osm","ref":"relation/3310874"},
+      {"name":"حديقة رأس العين","center":[36.216165,34.000305],"radiusM":46.6,"source":"osm","ref":"way/170949806"}
+    ],
+    "gn-278832": [
+      {"name":null,"center":[35.135758,33.121381],"radiusM":61.7,"source":"osm","ref":"way/963678187"}
+    ],
+    "gn-278913": [],
+    "gn-279997": [],
+    "gn-280155": [],
+    "gn-280425": [
+      {"name":null,"center":[35.591108,33.819299],"radiusM":40.9,"source":"osm","ref":"way/1049390095"}
+    ]
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "country": "IQ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-100077": [
+      {"name":null,"center":[44.251211,33.265506],"radiusM":54,"source":"osm","ref":"way/837304205"},
+      {"name":null,"center":[44.235215,33.262611],"radiusM":52.1,"source":"osm","ref":"way/957587726"},
+      {"name":null,"center":[44.249668,33.268139],"radiusM":38.7,"source":"osm","ref":"way/1155637423"},
+      {"name":null,"center":[44.259886,33.321723],"radiusM":38.7,"source":"osm","ref":"way/1342502945"},
+      {"name":null,"center":[44.261096,33.322033],"radiusM":36.6,"source":"osm","ref":"way/1342502947"},
+      {"name":null,"center":[44.253768,33.313749],"radiusM":38.6,"source":"osm","ref":"way/1132757030"}
+    ],
+    "gn-10303650": [
+      {"name":"پارکا سێمێل","center":[42.866689,36.8536],"radiusM":37.9,"source":"osm","ref":"way/363940961"},
+      {"name":null,"center":[42.88016,36.855917],"radiusM":65.3,"source":"osm","ref":"way/893140001"},
+      {"name":null,"center":[42.855661,36.84988],"radiusM":39.7,"source":"osm","ref":"way/892719499"},
+      {"name":null,"center":[42.863252,36.859902],"radiusM":29.4,"source":"osm","ref":"way/831525265"},
+      {"name":null,"center":[42.863447,36.846377],"radiusM":50.9,"source":"osm","ref":"way/892745631"},
+      {"name":null,"center":[42.863181,36.859064],"radiusM":31.9,"source":"osm","ref":"relation/21815897"}
+    ],
+    "gn-12494059": [],
+    "gn-13631406": [
+      {"name":"باخی گۆڵدن دیزایین","center":[44.842738,35.523576],"radiusM":124.1,"source":"osm","ref":"way/489450821"},
+      {"name":null,"center":[44.847443,35.506288],"radiusM":56.7,"source":"osm","ref":"way/489451001"},
+      {"name":null,"center":[44.835067,35.499938],"radiusM":31.7,"source":"osm","ref":"way/1239146825"},
+      {"name":null,"center":[44.843208,35.511449],"radiusM":33.6,"source":"osm","ref":"way/489451003"},
+      {"name":null,"center":[44.856627,35.501451],"radiusM":31.9,"source":"osm","ref":"way/1000912865"}
+    ],
+    "gn-13631407": [],
+    "gn-13680586": [
+      {"name":null,"center":[43.794732,37.017434],"radiusM":153.8,"source":"osm","ref":"way/1057096705"},
+      {"name":null,"center":[43.777765,37.026698],"radiusM":85.8,"source":"osm","ref":"way/1078032414"},
+      {"name":"کەسکاتی (way/955283819)","center":[43.765551,37.039115],"radiusM":130.4,"source":"osm","ref":"way/955283819"},
+      {"name":"Dreamrose","center":[43.753654,37.042118],"radiusM":57,"source":"osm","ref":"relation/14122199"},
+      {"name":null,"center":[43.788614,37.018418],"radiusM":48.8,"source":"osm","ref":"way/1057096715"}
+    ],
+    "gn-384945": [
+      {"name":null,"center":[45.666088,35.121793],"radiusM":82.6,"source":"osm","ref":"way/439035687"},
+      {"name":"پاركى شار","center":[45.685862,35.112603],"radiusM":42.9,"source":"osm","ref":"way/322508025"},
+      {"name":null,"center":[45.664689,35.119908],"radiusM":39.7,"source":"osm","ref":"way/439035688"},
+      {"name":null,"center":[45.699986,35.099082],"radiusM":40.9,"source":"osm","ref":"way/541013262"}
+    ],
+    "gn-387345": [
+      {"name":null,"center":[44.348736,32.537088],"radiusM":74.5,"source":"osm","ref":"way/1341276781"},
+      {"name":null,"center":[44.339226,32.537621],"radiusM":50.9,"source":"osm","ref":"way/1341276791"}
+    ],
+    "gn-445694": [
+      {"name":"پارکا سەیرانگه","center":[43.881658,36.732398],"radiusM":47.3,"source":"osm","ref":"way/1425583216"},
+      {"name":null,"center":[43.886849,36.738602],"radiusM":39.9,"source":"osm","ref":"way/1119736261"}
+    ],
+    "gn-446208": [
+      {"name":"Kasnazan Park","center":[44.137323,36.198205],"radiusM":92.1,"source":"osm","ref":"way/392533743"},
+      {"name":null,"center":[44.125134,36.206719],"radiusM":52.2,"source":"osm","ref":"way/392535614"},
+      {"name":null,"center":[44.137645,36.211107],"radiusM":28.1,"source":"osm","ref":"way/587281907"},
+      {"name":null,"center":[44.144723,36.210338],"radiusM":34.7,"source":"osm","ref":"way/1033846823"},
+      {"name":null,"center":[44.137931,36.210397],"radiusM":35.1,"source":"osm","ref":"way/587281909"}
+    ],
+    "gn-446732": [],
+    "gn-447022": [
+      {"name":"پارکی دەروازە","center":[44.788689,36.230288],"radiusM":110.6,"source":"osm","ref":"way/781099289"},
+      {"name":null,"center":[44.80309,36.226507],"radiusM":62.4,"source":"osm","ref":"way/830710694"},
+      {"name":"Pshadr Park","center":[44.788949,36.242494],"radiusM":34.5,"source":"osm","ref":"way/830708325"}
+    ],
+    "gn-448149": [],
+    "gn-6765385": [
+      {"name":"Grand Ana Park","center":[41.983748,34.365821],"radiusM":49.3,"source":"osm","ref":"way/1300687607"}
+    ],
+    "gn-6871926": [],
+    "gn-7802746": [
+      {"name":null,"center":[44.455246,33.354107],"radiusM":133.6,"source":"osm","ref":"way/82977314"},
+      {"name":null,"center":[44.445467,33.351164],"radiusM":43.4,"source":"osm","ref":"way/82977724"},
+      {"name":"بارك السعدون","center":[44.425586,33.320477],"radiusM":49.7,"source":"osm","ref":"way/82987226"},
+      {"name":null,"center":[44.438994,33.319302],"radiusM":48.1,"source":"osm","ref":"way/82966393"},
+      {"name":null,"center":[44.482242,33.322722],"radiusM":109.3,"source":"osm","ref":"way/1059791091"},
+      {"name":null,"center":[44.405746,33.349989],"radiusM":65.9,"source":"osm","ref":"way/828917859"},
+      {"name":"متنزه العبيدي","center":[44.50752,33.361353],"radiusM":49.5,"source":"osm","ref":"way/876409790"},
+      {"name":"مدينة بغداد الأولمبية","center":[44.437767,33.326908],"radiusM":59.9,"source":"osm","ref":"way/1495970635"}
+    ],
+    "gn-89570": [
+      {"name":"Happy Park","center":[42.676284,37.122988],"radiusM":95.7,"source":"osm","ref":"way/368751113"},
+      {"name":null,"center":[42.672122,37.172548],"radiusM":68.6,"source":"osm","ref":"way/933930609"},
+      {"name":"پارکا زاخۆ","center":[42.692198,37.147928],"radiusM":33.8,"source":"osm","ref":"way/548578732"},
+      {"name":null,"center":[42.714474,37.166934],"radiusM":86.2,"source":"osm","ref":"way/1218003940"},
+      {"name":null,"center":[42.675636,37.123335],"radiusM":48.2,"source":"osm","ref":"way/1081800057"},
+      {"name":"Baderkhan park","center":[42.680119,37.168238],"radiusM":36.7,"source":"osm","ref":"way/933840065"},
+      {"name":null,"center":[42.675361,37.166159],"radiusM":40.6,"source":"osm","ref":"way/624093169"},
+      {"name":null,"center":[42.676736,37.123417],"radiusM":35.3,"source":"osm","ref":"way/1081800065"},
+      {"name":null,"center":[42.714478,37.166903],"radiusM":68.3,"source":"osm","ref":"way/1288615240"},
+      {"name":null,"center":[42.6766,37.12247],"radiusM":46.3,"source":"osm","ref":"way/1081800064"}
+    ],
+    "gn-89824": [
+      {"name":"متنزة الخمسين","center":[47.932274,30.030372],"radiusM":98.3,"source":"osm","ref":"way/850598030"},
+      {"name":"منتزه ام قصر","center":[47.922696,30.039327],"radiusM":32.4,"source":"osm","ref":"way/371464245"}
+    ],
+    "gn-90026": [
+      {"name":"پارکی دووز خورماتوو","center":[44.637051,34.896965],"radiusM":42.3,"source":"osm","ref":"way/546493701"},
+      {"name":null,"center":[44.621727,34.89448],"radiusM":33.8,"source":"osm","ref":"way/1380956378"}
+    ],
+    "gn-90150": [
+      {"name":"مدينة العاب دريم لاند","center":[43.675955,34.637599],"radiusM":73.2,"source":"osm","ref":"way/415820388"},
+      {"name":null,"center":[43.676274,34.598322],"radiusM":30.9,"source":"osm","ref":"way/335075070"},
+      {"name":null,"center":[43.676562,34.599054],"radiusM":29.7,"source":"osm","ref":"way/335075253"}
+    ],
+    "gn-90199": [],
+    "gn-90353": [
+      {"name":"متنزه تلكيف","center":[43.116616,36.486803],"radiusM":36.7,"source":"osm","ref":"way/523969641"}
+    ],
+    "gn-90532": [
+      {"name":null,"center":[42.841552,36.850423],"radiusM":49.1,"source":"osm","ref":"way/892745626"},
+      {"name":null,"center":[42.816259,36.848846],"radiusM":54.5,"source":"osm","ref":"way/1268495734"},
+      {"name":null,"center":[42.835175,36.873808],"radiusM":37.2,"source":"osm","ref":"way/892745674"},
+      {"name":null,"center":[42.815917,36.855938],"radiusM":51.3,"source":"osm","ref":"way/1268495746"}
+    ],
+    "gn-90708": [],
+    "gn-91057": [
+      {"name":null,"center":[43.240434,35.508079],"radiusM":35.5,"source":"osm","ref":"way/951642966"}
+    ],
+    "gn-91083": [
+      {"name":null,"center":[44.348092,36.398395],"radiusM":44.2,"source":"osm","ref":"way/799239479"},
+      {"name":null,"center":[44.315666,36.409037],"radiusM":31.1,"source":"osm","ref":"way/831447431"}
+    ],
+    "gn-91597": [
+      {"name":null,"center":[43.901527,34.20187],"radiusM":31.1,"source":"osm","ref":"way/353131015"},
+      {"name":null,"center":[43.894377,34.203484],"radiusM":31.3,"source":"osm","ref":"way/1092907084"},
+      {"name":null,"center":[43.901801,34.207434],"radiusM":29.9,"source":"osm","ref":"way/381124112"}
+    ],
+    "gn-91696": [],
+    "gn-91772": [
+      {"name":null,"center":[47.717118,30.124195],"radiusM":46,"source":"osm","ref":"way/409242078"},
+      {"name":"نادي سلة سفوان الرياضي","center":[47.714012,30.117592],"radiusM":30.7,"source":"osm","ref":"way/409055069"}
+    ],
+    "gn-91812": [],
+    "gn-92002": [
+      {"name":null,"center":[44.540939,36.61902],"radiusM":134.9,"source":"osm","ref":"way/539830969"},
+      {"name":null,"center":[44.544053,36.620432],"radiusM":97.7,"source":"osm","ref":"way/539834126"},
+      {"name":null,"center":[44.536254,36.61823],"radiusM":82.6,"source":"osm","ref":"way/539830968"},
+      {"name":null,"center":[44.537591,36.620661],"radiusM":74.8,"source":"osm","ref":"way/539831199"},
+      {"name":null,"center":[44.538466,36.61637],"radiusM":70.1,"source":"osm","ref":"way/539830971"},
+      {"name":"دارستانی ڕواندز","center":[44.536768,36.615929],"radiusM":58.4,"source":"osm","ref":"way/530431554"},
+      {"name":null,"center":[44.537417,36.614879],"radiusM":34.8,"source":"osm","ref":"way/539830970"}
+    ],
+    "gn-92052": [
+      {"name":"پارکی دەروازە","center":[44.878679,36.244841],"radiusM":63.7,"source":"osm","ref":"way/544953459"},
+      {"name":null,"center":[44.864902,36.235042],"radiusM":38.8,"source":"osm","ref":"way/857482100"},
+      {"name":"پارکی مازوو","center":[44.882448,36.261334],"radiusM":28.1,"source":"osm","ref":"way/324615758"},
+      {"name":null,"center":[44.886167,36.261321],"radiusM":29.6,"source":"osm","ref":"way/324615759"}
+    ],
+    "gn-92138": [
+      {"name":null,"center":[41.005151,34.394359],"radiusM":30.1,"source":"osm","ref":"way/289972032"}
+    ],
+    "gn-92362": [],
+    "gn-92430": [
+      {"name":null,"center":[43.379296,36.267296],"radiusM":34.8,"source":"osm","ref":"way/296882295"}
+    ],
+    "gn-92511": [],
+    "gn-9253107": [
+      {"name":null,"center":[43.672559,37.06086],"radiusM":107.3,"source":"osm","ref":"way/910327033"},
+      {"name":null,"center":[43.678705,37.058094],"radiusM":109.9,"source":"osm","ref":"way/909750466"},
+      {"name":null,"center":[43.64504,37.034021],"radiusM":52.4,"source":"osm","ref":"way/895773259"},
+      {"name":null,"center":[43.676277,37.044497],"radiusM":55,"source":"osm","ref":"way/912322535"},
+      {"name":null,"center":[43.679659,37.050757],"radiusM":33.7,"source":"osm","ref":"way/909750461"},
+      {"name":null,"center":[43.632005,37.044638],"radiusM":49.2,"source":"osm","ref":"way/895140105"},
+      {"name":null,"center":[43.679329,37.048604],"radiusM":51.5,"source":"osm","ref":"way/909750462"},
+      {"name":null,"center":[43.646083,37.045041],"radiusM":50,"source":"osm","ref":"way/895990646"},
+      {"name":null,"center":[43.645369,37.050329],"radiusM":42.4,"source":"osm","ref":"way/895990627"},
+      {"name":null,"center":[43.637846,37.055953],"radiusM":39,"source":"osm","ref":"way/895160078"}
+    ],
+    "gn-92537": [
+      {"name":null,"center":[47.29766,31.51986],"radiusM":60.6,"source":"osm","ref":"way/1080882579"}
+    ],
+    "gn-92615": [
+      {"name":null,"center":[45.123194,36.159827],"radiusM":135.1,"source":"osm","ref":"way/1134277888"}
+    ],
+    "gn-93709": [],
+    "gn-94220": [
+      {"name":"Faculty of Education","center":[44.651178,36.08598],"radiusM":56.3,"source":"osm","ref":"way/399708787"},
+      {"name":null,"center":[44.62268,36.084614],"radiusM":29.6,"source":"osm","ref":"way/401818205"},
+      {"name":null,"center":[44.655052,36.089299],"radiusM":35.5,"source":"osm","ref":"way/398314763"},
+      {"name":null,"center":[44.650269,36.085606],"radiusM":33.3,"source":"osm","ref":"way/403826589"}
+    ],
+    "gn-94298": [
+      {"name":"متنزه كفري","center":[44.957122,34.69601],"radiusM":85.7,"source":"osm","ref":"way/381286705"},
+      {"name":null,"center":[44.95348,34.694735],"radiusM":44.7,"source":"osm","ref":"way/326436843"},
+      {"name":null,"center":[44.963538,34.6864],"radiusM":29,"source":"osm","ref":"way/260953570"},
+      {"name":null,"center":[44.969889,34.685064],"radiusM":33.2,"source":"osm","ref":"way/1106026901"}
+    ],
+    "gn-94591": [
+      {"name":null,"center":[45.372146,34.336769],"radiusM":62.2,"source":"osm","ref":"way/337764221"},
+      {"name":"حدیقة باخچةي خوشي","center":[45.393585,34.324186],"radiusM":63.4,"source":"osm","ref":"way/1331386151"},
+      {"name":null,"center":[45.397806,34.336858],"radiusM":55.9,"source":"osm","ref":"way/1097705178"},
+      {"name":null,"center":[45.397584,34.338269],"radiusM":31.4,"source":"osm","ref":"way/1097705177"},
+      {"name":null,"center":[45.398739,34.352378],"radiusM":35.5,"source":"osm","ref":"way/1102564773"}
+    ],
+    "gn-94787": [
+      {"name":null,"center":[44.353387,35.469422],"radiusM":102,"source":"osm","ref":"way/1130998730"},
+      {"name":"متنزه كركوك","center":[44.369046,35.423109],"radiusM":177.9,"source":"osm","ref":"way/432688764"},
+      {"name":null,"center":[44.34112,35.428683],"radiusM":85,"source":"osm","ref":"way/848808153"},
+      {"name":"متنزه باباكركر 2","center":[44.371246,35.408347],"radiusM":139.2,"source":"osm","ref":"way/285941369"},
+      {"name":null,"center":[44.367859,35.409636],"radiusM":102,"source":"osm","ref":"way/603871241"},
+      {"name":"مدينة ألعاب بابا كركر","center":[44.405745,35.511347],"radiusM":117.6,"source":"osm","ref":"way/306872629"},
+      {"name":null,"center":[44.358347,35.463545],"radiusM":103.3,"source":"osm","ref":"way/1130998728"},
+      {"name":null,"center":[44.347278,35.476662],"radiusM":100.6,"source":"osm","ref":"way/1130998731"},
+      {"name":null,"center":[44.371833,35.466271],"radiusM":100.6,"source":"osm","ref":"way/1479594040"},
+      {"name":null,"center":[44.356702,35.465484],"radiusM":102.2,"source":"osm","ref":"way/1130998729"}
+    ],
+    "gn-94824": [
+      {"name":null,"center":[44.103449,32.634392],"radiusM":336.3,"source":"osm","ref":"way/1323608872"},
+      {"name":null,"center":[44.099519,32.559298],"radiusM":97.4,"source":"osm","ref":"way/1324870149"},
+      {"name":null,"center":[44.100385,32.584825],"radiusM":169,"source":"osm","ref":"way/1324633949"},
+      {"name":null,"center":[44.097131,32.628182],"radiusM":217.6,"source":"osm","ref":"way/1323608869"},
+      {"name":"متنزه الميلاد","center":[44.043874,32.559814],"radiusM":103.5,"source":"osm","ref":"way/1190762329"},
+      {"name":null,"center":[44.100447,32.565342],"radiusM":75.6,"source":"osm","ref":"way/1324865187"},
+      {"name":null,"center":[44.117237,32.598554],"radiusM":99.8,"source":"osm","ref":"way/1325003052"},
+      {"name":"مدينة سيد الاوصياء للزائرين","center":[44.074211,32.680732],"radiusM":88.3,"source":"osm","ref":"way/729315118"},
+      {"name":null,"center":[44.097812,32.597302],"radiusM":29.1,"source":"osm","ref":"way/1325129198"},
+      {"name":null,"center":[44.102601,32.576459],"radiusM":63.8,"source":"osm","ref":"way/1324865189"}
+    ],
+    "gn-95005": [
+      {"name":null,"center":[45.316987,34.655906],"radiusM":650,"source":"osm","ref":"relation/17865654"},
+      {"name":null,"center":[45.311418,34.599151],"radiusM":276.9,"source":"osm","ref":"way/1310650343"},
+      {"name":"پارکی شار","center":[45.310178,34.637842],"radiusM":51.3,"source":"osm","ref":"way/1080265035"},
+      {"name":null,"center":[45.297313,34.656416],"radiusM":105.8,"source":"osm","ref":"way/1265826671"},
+      {"name":"گردی شێروانە Sherwana Hill","center":[45.314033,34.606559],"radiusM":39.9,"source":"osm","ref":"way/271121356"},
+      {"name":null,"center":[45.32336,34.623413],"radiusM":81.3,"source":"osm","ref":"way/1295853039"},
+      {"name":"پارکی شێروانە","center":[45.314407,34.608371],"radiusM":40.8,"source":"osm","ref":"way/241417295"},
+      {"name":null,"center":[45.32269,34.621357],"radiusM":66,"source":"osm","ref":"way/1295852392"},
+      {"name":null,"center":[45.307851,34.640393],"radiusM":33.2,"source":"osm","ref":"way/1254296935"},
+      {"name":null,"center":[45.301398,34.63382],"radiusM":38.7,"source":"osm","ref":"way/1243806159"}
+    ],
+    "gn-95446": [
+      {"name":"پارکی سامی عەبدوڕەحمان","center":[43.976919,36.187783],"radiusM":119.4,"source":"osm","ref":"way/245683947"},
+      {"name":"پارکی هەوار","center":[44.095309,36.159913],"radiusM":259.7,"source":"osm","ref":"way/302596549"},
+      {"name":"پارکی پێشمەرگە","center":[44.023805,36.225542],"radiusM":61.5,"source":"osm","ref":"way/557503848"},
+      {"name":null,"center":[43.996943,36.180231],"radiusM":47,"source":"osm","ref":"way/1092160005"},
+      {"name":"پارکی شانەدەر (way/198246711)","center":[44.003321,36.18197],"radiusM":45,"source":"osm","ref":"way/198246711"},
+      {"name":null,"center":[44.059834,36.19886],"radiusM":80.6,"source":"osm","ref":"way/527899286"},
+      {"name":null,"center":[43.990423,36.195482],"radiusM":82,"source":"osm","ref":"way/788618231"},
+      {"name":"پارکی گڵکەند","center":[44.00953,36.182664],"radiusM":115.9,"source":"osm","ref":"way/198181199"},
+      {"name":"پاڕکی منارە","center":[44.000229,36.184766],"radiusM":62,"source":"osm","ref":"way/198202083"},
+      {"name":"Hanging Gardens of Babylon","center":[44.008162,36.232882],"radiusM":97.4,"source":"osm","ref":"way/1578767066"}
+    ],
+    "gn-95788": [],
+    "gn-96046": [
+      {"name":null,"center":[44.355907,36.545007],"radiusM":131.5,"source":"osm","ref":"way/523175987"},
+      {"name":"پارکی هەریر","center":[44.354753,36.547251],"radiusM":61.6,"source":"osm","ref":"way/1008408654"}
+    ],
+    "gn-96205": [
+      {"name":"پارک و شاری یاریی ھەڵەبجە","center":[46.001884,35.168854],"radiusM":73.7,"source":"osm","ref":"way/321660384"},
+      {"name":null,"center":[45.973423,35.185699],"radiusM":44,"source":"osm","ref":"way/1073281382"},
+      {"name":null,"center":[45.980485,35.17896],"radiusM":48.4,"source":"osm","ref":"way/345582719"},
+      {"name":null,"center":[46.000271,35.185282],"radiusM":42,"source":"osm","ref":"way/540950133"},
+      {"name":"باخی گشتی","center":[45.989229,35.176593],"radiusM":44.3,"source":"osm","ref":"way/225695819"}
+    ],
+    "gn-96309": [],
+    "gn-96833": [],
+    "gn-96961": [
+      {"name":"پارکی نیشتیمانی باپشتیان/Bapshtyan national garden","center":[44.52293,36.640893],"radiusM":138.8,"source":"osm","ref":"way/1531705765"},
+      {"name":null,"center":[44.527466,36.643275],"radiusM":100.3,"source":"osm","ref":"way/527638598"},
+      {"name":null,"center":[44.530899,36.639999],"radiusM":31.4,"source":"osm","ref":"way/527640368"},
+      {"name":null,"center":[44.530264,36.642687],"radiusM":34.9,"source":"osm","ref":"way/527640903"}
+    ],
+    "gn-96994": [
+      {"name":"Happy Park - Duhok","center":[42.980859,36.832329],"radiusM":101.2,"source":"osm","ref":"way/953423801"},
+      {"name":null,"center":[42.981768,36.857138],"radiusM":89.3,"source":"osm","ref":"way/866481258"},
+      {"name":"پارکا بارزانی","center":[43.005307,36.846492],"radiusM":45.4,"source":"osm","ref":"way/231866411"},
+      {"name":"Parka Azadî","center":[42.997425,36.847734],"radiusM":50,"source":"osm","ref":"way/245846298"},
+      {"name":"پانۆراما ئازادیێ","center":[42.998857,36.848413],"radiusM":88.7,"source":"osm","ref":"way/246179808"},
+      {"name":null,"center":[42.978527,36.832419],"radiusM":71.7,"source":"osm","ref":"way/965953897"},
+      {"name":null,"center":[42.937857,36.858152],"radiusM":33.1,"source":"osm","ref":"way/783202286"},
+      {"name":"پاركا دهۆک يا كەڤن","center":[42.96438,36.858174],"radiusM":71.9,"source":"osm","ref":"way/780944898"},
+      {"name":null,"center":[42.960536,36.86472],"radiusM":44.6,"source":"osm","ref":"way/783202320"},
+      {"name":null,"center":[42.976833,36.832977],"radiusM":55.6,"source":"osm","ref":"way/965953894"}
+    ],
+    "gn-97417": [
+      {"name":null,"center":[44.840805,35.537641],"radiusM":35,"source":"osm","ref":"way/489450807"},
+      {"name":null,"center":[44.847081,35.544796],"radiusM":34.1,"source":"osm","ref":"way/661097722"},
+      {"name":null,"center":[44.823107,35.533953],"radiusM":39.6,"source":"osm","ref":"way/1447746476"},
+      {"name":null,"center":[44.846254,35.533171],"radiusM":34.2,"source":"osm","ref":"way/1081127334"},
+      {"name":null,"center":[44.82429,35.530814],"radiusM":29.6,"source":"osm","ref":"way/527816540"},
+      {"name":null,"center":[44.819456,35.535736],"radiusM":42.7,"source":"osm","ref":"way/386221867"},
+      {"name":null,"center":[44.812838,35.530688],"radiusM":35,"source":"osm","ref":"way/1447745630"},
+      {"name":null,"center":[44.827113,35.537626],"radiusM":30.4,"source":"osm","ref":"way/386221759"},
+      {"name":null,"center":[44.833681,35.532095],"radiusM":28.9,"source":"osm","ref":"way/778923477"}
+    ],
+    "gn-97783": [
+      {"name":null,"center":[43.499729,34.925176],"radiusM":33.4,"source":"osm","ref":"way/374877965"}
+    ],
+    "gn-97788": [
+      {"name":null,"center":[43.165466,37.248129],"radiusM":36,"source":"osm","ref":"way/893874438"}
+    ],
+    "gn-97825": [
+      {"name":null,"center":[43.021117,37.182677],"radiusM":99.2,"source":"osm","ref":"way/879172205"},
+      {"name":null,"center":[43.032194,37.183103],"radiusM":31.3,"source":"osm","ref":"way/1104652876"},
+      {"name":null,"center":[43.017879,37.180091],"radiusM":38.3,"source":"osm","ref":"way/542389664"},
+      {"name":null,"center":[43.029225,37.162314],"radiusM":30,"source":"osm","ref":"way/546871220"}
+    ],
+    "gn-97890": [
+      {"name":null,"center":[43.373094,36.355291],"radiusM":47.7,"source":"osm","ref":"way/302287007"}
+    ],
+    "gn-97990": [
+      {"name":null,"center":[44.628405,33.744533],"radiusM":31,"source":"osm","ref":"way/388225755"}
+    ],
+    "gn-98012": [
+      {"name":null,"center":[45.95717,35.61804],"radiusM":68.3,"source":"osm","ref":"way/321799417"}
+    ],
+    "gn-98112": [
+      {"name":"متنزه بلد","center":[44.139953,34.005154],"radiusM":38.3,"source":"osm","ref":"way/392907188"},
+      {"name":"مشتل سيد مهند 2","center":[44.145689,34.021032],"radiusM":35.7,"source":"osm","ref":"way/1457835749"}
+    ],
+    "gn-98156": [
+      {"name":null,"center":[44.038404,36.293897],"radiusM":46.6,"source":"osm","ref":"way/1005842515"},
+      {"name":null,"center":[44.047187,36.292797],"radiusM":38.6,"source":"osm","ref":"way/577246615"},
+      {"name":null,"center":[44.038176,36.29116],"radiusM":40.3,"source":"osm","ref":"way/576808310"}
+    ],
+    "gn-98182": [
+      {"name":"جزيرة أم الخنازير","center":[44.373651,33.28971],"radiusM":236.8,"source":"osm","ref":"way/82012284"},
+      {"name":"متنزه الزوراء","center":[44.384285,33.314512],"radiusM":213.5,"source":"osm","ref":"way/83673023"},
+      {"name":"نادي الفروسية","center":[44.285188,33.315553],"radiusM":265.2,"source":"osm","ref":"way/82888331"},
+      {"name":"جزيرة بغداد السياحية","center":[44.343525,33.445002],"radiusM":180.1,"source":"osm","ref":"way/844680048"},
+      {"name":null,"center":[44.441155,33.333395],"radiusM":122,"source":"osm","ref":"way/82965253"},
+      {"name":null,"center":[44.371757,33.289743],"radiusM":161.4,"source":"osm","ref":"way/1178268793"},
+      {"name":null,"center":[44.381291,33.310035],"radiusM":78.4,"source":"osm","ref":"way/82683905"},
+      {"name":"نصب الجندي المجهول","center":[44.38755,33.306471],"radiusM":96.8,"source":"osm","ref":"relation/12646014"},
+      {"name":"متنزه ابو نؤاس","center":[44.417648,33.313675],"radiusM":32.6,"source":"osm","ref":"way/82989621"}
+    ],
+    "gn-98245": [
+      {"name":null,"center":[47.69428,30.39964],"radiusM":38.1,"source":"osm","ref":"way/1529385805"}
+    ],
+    "gn-98459": [],
+    "gn-98463": [
+      {"name":"هەواری شار","center":[45.450918,35.617116],"radiusM":253.2,"source":"osm","ref":"way/319845445"},
+      {"name":"پارکی وەیساوە","center":[45.488045,35.513085],"radiusM":266.9,"source":"osm","ref":"way/1161303478"},
+      {"name":"پارکی ئازادی","center":[45.42997,35.5644],"radiusM":140.1,"source":"osm","ref":"way/232643901"},
+      {"name":null,"center":[45.453299,35.608546],"radiusM":86.8,"source":"osm","ref":"way/1295492373"},
+      {"name":"پارکی مەولانا","center":[45.430121,35.544278],"radiusM":65.7,"source":"osm","ref":"way/728172600"},
+      {"name":"پارکی ماردین","center":[45.466514,35.533565],"radiusM":91.7,"source":"osm","ref":"way/583810273"},
+      {"name":"پارکي مەليک محمود","center":[45.452083,35.582217],"radiusM":101.7,"source":"osm","ref":"way/460704182"},
+      {"name":"باخی گشتی","center":[45.434959,35.557352],"radiusM":49.8,"source":"osm","ref":"way/224111061"},
+      {"name":null,"center":[45.380403,35.572081],"radiusM":52.9,"source":"osm","ref":"way/320507586"},
+      {"name":null,"center":[45.430052,35.538126],"radiusM":46.8,"source":"osm","ref":"way/323626537"}
+    ],
+    "gn-98530": [
+      {"name":"منتزه المحافظة","center":[45.279717,31.309099],"radiusM":70.1,"source":"osm","ref":"way/1358171863"},
+      {"name":"كراج مول البركة","center":[45.2808,31.310797],"radiusM":39.9,"source":"osm","ref":"way/1358169684"}
+    ],
+    "gn-98589": [
+      {"name":null,"center":[44.647669,31.591103],"radiusM":35.4,"source":"osm","ref":"way/459149035"},
+      {"name":"متنزة البلدية","center":[44.641467,31.582887],"radiusM":31.5,"source":"osm","ref":"way/457400882"}
+    ],
+    "gn-98622": [
+      {"name":null,"center":[46.161494,31.420673],"radiusM":75,"source":"osm","ref":"way/984953798"},
+      {"name":null,"center":[46.159845,31.407266],"radiusM":28.7,"source":"osm","ref":"way/984953797"}
+    ],
+    "gn-98629": [],
+    "gn-98677": [],
+    "gn-98685": [
+      {"name":"ملعب الرميثة الاولمبي","center":[45.209951,31.53602],"radiusM":51.5,"source":"osm","ref":"way/1210894076"}
+    ],
+    "gn-98717": [
+      {"name":null,"center":[43.314265,33.435527],"radiusM":55.2,"source":"osm","ref":"way/1245224349"},
+      {"name":null,"center":[43.309237,33.429454],"radiusM":45.4,"source":"osm","ref":"way/650413637"}
+    ],
+    "gn-98822": [],
+    "gn-98846": [
+      {"name":null,"center":[45.411587,32.551324],"radiusM":42.2,"source":"osm","ref":"way/1082617767"}
+    ],
+    "gn-98854": [
+      {"name":null,"center":[46.245127,31.08632],"radiusM":88.8,"source":"osm","ref":"way/400474241"},
+      {"name":null,"center":[46.225231,31.037877],"radiusM":76.3,"source":"osm","ref":"way/849963549"},
+      {"name":"متنزه ال 400","center":[46.242203,31.081612],"radiusM":36.8,"source":"osm","ref":"way/1359673152"},
+      {"name":"حديقة","center":[46.254986,31.023468],"radiusM":46.3,"source":"osm","ref":"way/854112404"},
+      {"name":null,"center":[46.22089,31.04987],"radiusM":36.7,"source":"osm","ref":"way/856121304"},
+      {"name":null,"center":[46.216181,31.053241],"radiusM":34.5,"source":"osm","ref":"way/849592012"},
+      {"name":null,"center":[46.27407,31.066255],"radiusM":30.3,"source":"osm","ref":"way/469704750"},
+      {"name":"متنزه حي الشهداء","center":[46.272535,31.068868],"radiusM":38.3,"source":"osm","ref":"way/849920742"},
+      {"name":"كاع السيد عباس","center":[46.261594,31.020288],"radiusM":32.9,"source":"osm","ref":"way/1584235725"}
+    ],
+    "gn-98860": [
+      {"name":null,"center":[44.396859,32.025355],"radiusM":119.8,"source":"osm","ref":"way/454916677"},
+      {"name":"مدينة الالعاب","center":[44.345027,32.022529],"radiusM":66.5,"source":"osm","ref":"way/991396142"},
+      {"name":"حديقة الجامعة الكبرى","center":[44.375418,32.023748],"radiusM":68.9,"source":"osm","ref":"way/1101372296"},
+      {"name":null,"center":[44.319809,32.047906],"radiusM":33.4,"source":"osm","ref":"way/1158874252"},
+      {"name":null,"center":[44.320644,32.042951],"radiusM":39.1,"source":"osm","ref":"way/1158874253"},
+      {"name":null,"center":[44.331752,32.012344],"radiusM":75.7,"source":"osm","ref":"way/1158840532"},
+      {"name":null,"center":[44.373868,32.020044],"radiusM":63.6,"source":"osm","ref":"way/848886686"},
+      {"name":null,"center":[44.392568,32.00016],"radiusM":49.9,"source":"osm","ref":"way/707048058"},
+      {"name":null,"center":[44.322125,32.033511],"radiusM":46.8,"source":"osm","ref":"way/1158874238"},
+      {"name":"متنزة الكوفة العائلي","center":[44.379226,32.021256],"radiusM":35.5,"source":"osm","ref":"way/1011487569"}
+    ],
+    "gn-98993": [
+      {"name":"حديقة الأمه","center":[47.439515,31.006362],"radiusM":33.4,"source":"osm","ref":"way/1410113028"}
+    ],
+    "gn-99010": [],
+    "gn-99039": [
+      {"name":"منتزة الارجوان","center":[44.295521,32.794879],"radiusM":80.5,"source":"osm","ref":"way/839928736"}
+    ],
+    "gn-99060": [],
+    "gn-99062": [
+      {"name":"المشتل","center":[44.94099,33.976155],"radiusM":38.5,"source":"osm","ref":"way/1067898929"}
+    ],
+    "gn-99072": [
+      {"name":null,"center":[43.126683,36.3965],"radiusM":252.8,"source":"osm","ref":"way/313187786"},
+      {"name":"مدينة الألعاب","center":[43.13614,36.352694],"radiusM":131.7,"source":"osm","ref":"way/1454278853"},
+      {"name":null,"center":[43.084693,36.338292],"radiusM":63.5,"source":"osm","ref":"way/288643935"},
+      {"name":null,"center":[43.141071,36.354078],"radiusM":50.2,"source":"osm","ref":"way/1454278851"},
+      {"name":"متنزه الربيع","center":[43.096229,36.345651],"radiusM":84.5,"source":"osm","ref":"way/1154710246"},
+      {"name":null,"center":[43.154843,36.349684],"radiusM":50,"source":"osm","ref":"relation/12829671"},
+      {"name":null,"center":[43.132347,36.369663],"radiusM":54.5,"source":"osm","ref":"way/1454278902"},
+      {"name":"حديقة الشهداء","center":[43.138756,36.336361],"radiusM":69.9,"source":"osm","ref":"way/199327556"},
+      {"name":"ميدان الرامة","center":[43.134989,36.339153],"radiusM":31.4,"source":"osm","ref":"way/1011916838"},
+      {"name":null,"center":[43.194868,36.367648],"radiusM":72.5,"source":"osm","ref":"way/452085564"}
+    ],
+    "gn-99100": [
+      {"name":null,"center":[44.357017,33.078919],"radiusM":38.1,"source":"osm","ref":"way/987247614"},
+      {"name":"تل شنطونيا الاثري","center":[44.366852,33.065714],"radiusM":93.2,"source":"osm","ref":"way/988606359"},
+      {"name":"حدائق ومتنزهات العطاء","center":[44.366685,33.084199],"radiusM":35.4,"source":"osm","ref":"way/1049909368"},
+      {"name":null,"center":[44.346814,33.074476],"radiusM":50.3,"source":"osm","ref":"way/1044310133"}
+    ],
+    "gn-99103": [
+      {"name":null,"center":[44.40504,32.649781],"radiusM":31.2,"source":"osm","ref":"way/547427528"}
+    ],
+    "gn-99106": [
+      {"name":null,"center":[47.26061,30.930499],"radiusM":249,"source":"osm","ref":"relation/20691171"},
+      {"name":null,"center":[47.231967,30.947132],"radiusM":409.5,"source":"osm","ref":"relation/20415004"},
+      {"name":null,"center":[47.31094,30.928101],"radiusM":131.9,"source":"osm","ref":"relation/20691331"}
+    ],
+    "gn-99131": [
+      {"name":"مدينة ألعاب الكوت","center":[45.83722,32.492829],"radiusM":257.5,"source":"osm","ref":"way/443825776"},
+      {"name":null,"center":[45.830873,32.487294],"radiusM":107.5,"source":"osm","ref":"way/23645444"},
+      {"name":"ميدان المتنبي","center":[45.815764,32.516344],"radiusM":42.6,"source":"osm","ref":"way/505928171"},
+      {"name":null,"center":[45.816314,32.50386],"radiusM":34.9,"source":"osm","ref":"way/973130598"},
+      {"name":null,"center":[45.823786,32.532393],"radiusM":30.3,"source":"osm","ref":"way/973130373"},
+      {"name":"متنزه الشهداء ۳","center":[45.822043,32.545252],"radiusM":39,"source":"osm","ref":"way/318106189"}
+    ],
+    "gn-99135": [],
+    "gn-99169": [],
+    "gn-99226": [
+      {"name":"بستان","center":[44.368283,32.876379],"radiusM":43.8,"source":"osm","ref":"way/821965984"}
+    ],
+    "gn-99306": [],
+    "gn-99344": [
+      {"name":null,"center":[44.222649,32.5314],"radiusM":80.6,"source":"osm","ref":"way/1329043906"},
+      {"name":null,"center":[44.200705,32.555709],"radiusM":51.2,"source":"osm","ref":"way/1325472125"}
+    ],
+    "gn-99347": [
+      {"name":null,"center":[44.401738,32.422817],"radiusM":81.7,"source":"osm","ref":"relation/21018506"},
+      {"name":null,"center":[44.394411,32.454528],"radiusM":80,"source":"osm","ref":"way/621221857"},
+      {"name":null,"center":[44.418233,32.447973],"radiusM":76.5,"source":"osm","ref":"way/579761108"},
+      {"name":null,"center":[44.437461,32.493765],"radiusM":61,"source":"osm","ref":"way/628670686"},
+      {"name":"منتزه الخسروية","center":[44.442769,32.486254],"radiusM":39,"source":"osm","ref":"way/487371354"},
+      {"name":null,"center":[44.432422,32.476556],"radiusM":34.2,"source":"osm","ref":"way/617327255"},
+      {"name":null,"center":[44.419895,32.443175],"radiusM":39.2,"source":"osm","ref":"way/936779296"},
+      {"name":null,"center":[44.428683,32.4496],"radiusM":45.3,"source":"osm","ref":"way/588904541"}
+    ],
+    "gn-99350": [
+      {"name":null,"center":[46.051259,32.168979],"radiusM":46.8,"source":"osm","ref":"way/529141405"},
+      {"name":"منتزه الزهىاء","center":[46.045016,32.173922],"radiusM":32,"source":"osm","ref":"way/530463539"},
+      {"name":null,"center":[46.039626,32.163931],"radiusM":30.3,"source":"osm","ref":"way/529139474"}
+    ],
+    "gn-99434": [],
+    "gn-99439": [
+      {"name":"هور الحمـّار","center":[46.741505,30.985705],"radiusM":714.8,"source":"osm","ref":"relation/13332162"}
+    ],
+    "gn-99446": [
+      {"name":null,"center":[48.474447,29.975795],"radiusM":101.1,"source":"osm","ref":"way/1093280749"},
+      {"name":null,"center":[48.476137,29.977509],"radiusM":82.6,"source":"osm","ref":"way/1093280766"},
+      {"name":"منتزه الفاو","center":[48.465183,29.974849],"radiusM":47.5,"source":"osm","ref":"way/1078937368"},
+      {"name":null,"center":[48.477791,29.974448],"radiusM":33.5,"source":"osm","ref":"way/1093280748"},
+      {"name":"المتنزه العائلي","center":[48.475396,29.97896],"radiusM":38.6,"source":"osm","ref":"way/1093280743"},
+      {"name":null,"center":[48.474328,29.974438],"radiusM":42.1,"source":"osm","ref":"way/1093280744"},
+      {"name":null,"center":[48.479173,29.974773],"radiusM":35.6,"source":"osm","ref":"way/1093280768"},
+      {"name":null,"center":[48.471848,29.974336],"radiusM":39.7,"source":"osm","ref":"way/1093280737"},
+      {"name":null,"center":[48.471403,29.975302],"radiusM":39.2,"source":"osm","ref":"way/1093280738"}
+    ],
+    "gn-99454": [
+      {"name":null,"center":[43.811138,33.355189],"radiusM":29.8,"source":"osm","ref":"way/228898514"},
+      {"name":null,"center":[43.818466,33.356004],"radiusM":28.6,"source":"osm","ref":"way/1212250888"},
+      {"name":null,"center":[43.818257,33.353051],"radiusM":28.7,"source":"osm","ref":"way/1212250887"},
+      {"name":null,"center":[43.769483,33.353746],"radiusM":57.9,"source":"osm","ref":"way/255999319"},
+      {"name":null,"center":[43.817217,33.355241],"radiusM":42.9,"source":"osm","ref":"way/1212250891"},
+      {"name":null,"center":[43.819503,33.353815],"radiusM":42.4,"source":"osm","ref":"way/1212250890"},
+      {"name":null,"center":[43.819019,33.355194],"radiusM":43.2,"source":"osm","ref":"way/1212250892"},
+      {"name":null,"center":[43.817701,33.353854],"radiusM":42.7,"source":"osm","ref":"way/1212250889"}
+    ],
+    "gn-99532": [
+      {"name":"مدينة البصرة الضوئية","center":[47.76601,30.447209],"radiusM":82.7,"source":"osm","ref":"relation/20818640"},
+      {"name":"كازينو لبنان","center":[47.809476,30.508429],"radiusM":180.6,"source":"osm","ref":"way/1410327926"},
+      {"name":"حدائق ياسين خريبط","center":[47.764307,30.532914],"radiusM":66.7,"source":"osm","ref":"relation/20588231"},
+      {"name":null,"center":[47.765258,30.44316],"radiusM":37,"source":"osm","ref":"relation/20818600"},
+      {"name":"Hotel 08","center":[47.775283,30.439342],"radiusM":95,"source":"osm","ref":"way/1127974507"},
+      {"name":"ساحة الحرية","center":[47.8023,30.483359],"radiusM":49.5,"source":"osm","ref":"way/405828562"},
+      {"name":null,"center":[47.79666,30.554417],"radiusM":34.9,"source":"osm","ref":"way/1491874547"},
+      {"name":null,"center":[47.784791,30.442381],"radiusM":86.5,"source":"osm","ref":"way/1422343521"},
+      {"name":null,"center":[47.78408,30.438568],"radiusM":78.6,"source":"osm","ref":"way/1422343526"},
+      {"name":"404","center":[47.775468,30.442649],"radiusM":65.3,"source":"osm","ref":"relation/15094438"}
+    ],
+    "gn-99548": [],
+    "gn-99608": [
+      {"name":null,"center":[47.125448,31.834239],"radiusM":36.1,"source":"osm","ref":"relation/20383658"},
+      {"name":"حديقة سندباد","center":[47.14888,31.83879],"radiusM":47,"source":"osm","ref":"way/446921143"},
+      {"name":null,"center":[47.136443,31.837487],"radiusM":28.1,"source":"osm","ref":"way/1091984978"},
+      {"name":"متنزه النخيل","center":[47.147614,31.828567],"radiusM":49,"source":"osm","ref":"way/463653432"},
+      {"name":"متنزه عائلي","center":[47.147367,31.864843],"radiusM":65.4,"source":"osm","ref":"way/1574013928"},
+      {"name":"منتزه الدولفين","center":[47.149032,31.863766],"radiusM":59.2,"source":"osm","ref":"way/1574007604"},
+      {"name":null,"center":[47.159698,31.847031],"radiusM":52.4,"source":"osm","ref":"way/432621753"},
+      {"name":"متنزه الخضراء","center":[47.124561,31.842782],"radiusM":35.9,"source":"osm","ref":"way/1317197936"},
+      {"name":"حديقة تسواهن","center":[47.160608,31.850083],"radiusM":32.6,"source":"osm","ref":"way/559687901"},
+      {"name":null,"center":[47.148622,31.850411],"radiusM":28.6,"source":"osm","ref":"way/1101811772"}
+    ],
+    "gn-99738": [
+      {"name":"المتنزه","center":[45.240226,32.061193],"radiusM":37,"source":"osm","ref":"way/372000186"}
+    ],
+    "gn-99759": [],
+    "gn-99762": [
+      {"name":"مدينة ارض المرح الترفيهية","center":[44.90658,32.003377],"radiusM":66.9,"source":"osm","ref":"way/706562768"},
+      {"name":"كرين لاند","center":[44.909599,32.003102],"radiusM":85.5,"source":"osm","ref":"way/1460358774"},
+      {"name":null,"center":[44.906891,31.995623],"radiusM":45,"source":"osm","ref":"way/1051785805"},
+      {"name":null,"center":[44.916864,31.989125],"radiusM":38.9,"source":"osm","ref":"way/1530916352"}
+    ]
+  }
+}

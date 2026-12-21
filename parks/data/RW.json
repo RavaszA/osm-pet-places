@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "country": "RW",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-12718708": [],
+    "gn-12718709": [],
+    "gn-12718710": [],
+    "gn-201463": [],
+    "gn-201521": [
+      {"name":"Ubworoherane Stadium","center":[29.636847,-1.503688],"radiusM":73.6,"source":"osm","ref":"way/552169625"}
+    ],
+    "gn-201524": [
+      {"name":null,"center":[29.78746,-2.243081],"radiusM":32.6,"source":"osm","ref":"way/542645525"}
+    ],
+    "gn-201650": [],
+    "gn-201830": [],
+    "gn-201841": [],
+    "gn-201865": [],
+    "gn-202048": [],
+    "gn-202061": [
+      {"name":"Gikondo Wetland Park (way/1209698095)","center":[30.085298,-1.968223],"radiusM":107.6,"source":"osm","ref":"way/1209698095"},
+      {"name":"Gikondo Wetland Park (way/1595427967)","center":[30.092335,-1.9634],"radiusM":117.4,"source":"osm","ref":"way/1595427967"},
+      {"name":null,"center":[30.112472,-1.993752],"radiusM":129.3,"source":"osm","ref":"way/465521310"},
+      {"name":null,"center":[30.068921,-2.00168],"radiusM":93.1,"source":"osm","ref":"way/1049253943"},
+      {"name":null,"center":[30.083119,-1.932479],"radiusM":96,"source":"osm","ref":"way/304797454"},
+      {"name":null,"center":[30.080738,-1.96932],"radiusM":55.6,"source":"osm","ref":"way/214223894"},
+      {"name":null,"center":[30.032367,-1.993593],"radiusM":104.1,"source":"osm","ref":"way/1336436007"},
+      {"name":"Kigali Centenary Park","center":[30.086597,-1.951465],"radiusM":57.5,"source":"osm","ref":"way/1068409927"},
+      {"name":null,"center":[30.086089,-1.955134],"radiusM":133.6,"source":"osm","ref":"way/106084534"},
+      {"name":null,"center":[30.045002,-2.025451],"radiusM":102.7,"source":"osm","ref":"way/1390798386"}
+    ],
+    "gn-202065": [
+      {"name":null,"center":[29.351168,-2.070199],"radiusM":32.3,"source":"osm","ref":"way/751494425"}
+    ],
+    "gn-202068": [],
+    "gn-202217": [],
+    "gn-202239": [],
+    "gn-202326": [
+      {"name":null,"center":[28.899583,-2.487816],"radiusM":49.4,"source":"osm","ref":"way/380873350"}
+    ],
+    "gn-202345": [],
+    "gn-202352": [],
+    "gn-202557": [],
+    "gn-202572": [
+      {"name":"Nyandungu Urban Wetland Eco Tourism Park","center":[30.157025,-1.960792],"radiusM":195.6,"source":"osm","ref":"relation/14458649"}
+    ],
+    "gn-202769": [],
+    "gn-202865": [],
+    "gn-202905": [
+      {"name":null,"center":[29.266489,-1.673675],"radiusM":70.1,"source":"osm","ref":"way/1417735749"},
+      {"name":null,"center":[29.247856,-1.692803],"radiusM":32.1,"source":"osm","ref":"way/671355609"}
+    ],
+    "gn-203046": [],
+    "gn-203104": [],
+    "gn-203112": [
+      {"name":"Ngoma Playground","center":[29.724968,-2.600642],"radiusM":37,"source":"osm","ref":"way/436749613"}
+    ],
+    "gn-203119": [],
+    "gn-203141": [
+      {"name":null,"center":[29.012551,-2.694441],"radiusM":41.2,"source":"osm","ref":"way/916047809"}
+    ],
+    "gn-384104": [],
+    "gn-384181": [],
+    "gn-384266": [],
+    "gn-384311": [],
+    "gn-384320": [],
+    "gn-384535": [],
+    "gn-7021270": [],
+    "gn-7021332": [],
+    "gn-7021400": [],
+    "gn-7021426": [],
+    "gn-7021499": [],
+    "gn-7032689": [],
+    "gn-7062967": [],
+    "gn-7656357": [],
+    "gn-7662752": [],
+    "gn-7662813": []
+  }
+}

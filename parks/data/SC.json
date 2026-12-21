@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "country": "SC",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-241131": [
+      {"name":"Victoria Botanical Gardens","center":[55.452199,-4.630427],"radiusM":73.1,"source":"osm","ref":"way/947166591"},
+      {"name":"Old Childrens playground park","center":[55.455479,-4.625943],"radiusM":34.4,"source":"osm","ref":"way/504513916"},
+      {"name":"Bazar Victoria Park","center":[55.456398,-4.626734],"radiusM":39,"source":"osm","ref":"way/504513920"}
+    ]
+  }
+}

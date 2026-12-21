@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - NA</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Namibia (NA)</h1>
+ <div>18 cities, 67 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-12718704","lat":-17.3932,"lon":15.8911,"parks":[]},{"id":"gn-3352136","lat":-22.5594,"lon":17.0832,"parks":[{"name":"Avis Dam Recreational Area","ref":"relation/16338871","center":[17.127823,-22.575596],"radiusM":130.8},{"name":"National Botanical Garden (South West Nature Reserve)","ref":"way/46840583","center":[17.095238,-22.571826],"radiusM":148.5},{"name":null,"ref":"way/758213505","center":[17.085895,-22.532379],"radiusM":124.6},{"name":null,"ref":"way/1242786079","center":[17.066075,-22.535211],"radiusM":45.7},{"name":null,"ref":"way/905799788","center":[17.062934,-22.569881],"radiusM":68.7},{"name":null,"ref":"way/692538786","center":[17.091666,-22.573567],"radiusM":33.7},{"name":null,"ref":"way/905629999","center":[17.066646,-22.546589],"radiusM":46.3},{"name":"Public Park","ref":"way/30313101","center":[17.080734,-22.591603],"radiusM":28.9},{"name":"Zoo Park","ref":"way/902984540","center":[17.085392,-22.567253],"radiusM":50.2},{"name":"Mattenklodt Park","ref":"way/486701231","center":[17.061474,-22.59058],"radiusM":51.3}]},{"id":"gn-3352593","lat":-19.2484,"lon":17.7135,"parks":[{"name":null,"ref":"way/329697133","center":[17.709428,-19.259966],"radiusM":37.9},{"name":"United Nations Park","ref":"way/197857509","center":[17.718682,-19.244415],"radiusM":56.1},{"name":null,"ref":"way/825166566","center":[17.707532,-19.256125],"radiusM":40.2},{"name":null,"ref":"way/197857510","center":[17.717137,-19.243445],"radiusM":38.7},{"name":"Moth Park","ref":"way/197857463","center":[17.722239,-19.255824],"radiusM":39.2},{"name":null,"ref":"way/789845993","center":[17.69925,-19.249834],"radiusM":28.7},{"name":null,"ref":"way/1559346424","center":[17.711012,-19.256419],"radiusM":29.7}]},{"id":"gn-3352844","lat":-22.6784,"lon":14.5266,"parks":[{"name":"Dorob National Park","ref":"relation/4818345","center":[14.544556,-22.690941],"radiusM":654.5},{"name":null,"ref":"way/83611302","center":[14.529931,-22.665978],"radiusM":121.3},{"name":"Marshall Park","ref":"way/82227383","center":[14.526863,-22.65985],"radiusM":32.8},{"name":"Nordstrand Park","ref":"way/82227376","center":[14.526399,-22.663342],"radiusM":33},{"name":null,"ref":"way/1595766722","center":[14.527943,-22.656421],"radiusM":52.6},{"name":null,"ref":"way/484420809","center":[14.528062,-22.66619],"radiusM":28.1}]},{"id":"gn-3353383","lat":-17.918,"lon":19.7731,"parks":[{"name":null,"ref":"way/227692658","center":[19.751801,-17.933156],"radiusM":243.6},{"name":null,"ref":"way/1090673557","center":[19.771744,-17.925609],"radiusM":56},{"name":"Rundu Beach Recreational Park","ref":"way/1443693795","center":[19.764723,-17.907829],"radiusM":31.4},{"name":null,"ref":"way/1266307408","center":[19.777727,-17.921721],"radiusM":44}]},{"id":"gn-3353540","lat":-23.317,"lon":17.09,"parks":[]},{"id":"gn-3353811","lat":-20.4637,"lon":16.6477,"parks":[{"name":null,"ref":"way/816490845","center":[16.626872,-20.459917],"radiusM":327.6},{"name":null,"ref":"way/823792707","center":[16.641758,-20.48399],"radiusM":209.7},{"name":null,"ref":"way/782521378","center":[16.668876,-20.442815],"radiusM":173.5},{"name":"Paresis Park","ref":"way/83600307","center":[16.642269,-20.463916],"radiusM":176.8},{"name":null,"ref":"way/772122934","center":[16.668456,-20.47696],"radiusM":182.7},{"name":null,"ref":"way/782521396","center":[16.669379,-20.448404],"radiusM":197.2},{"name":null,"ref":"way/1552138950","center":[16.670105,-20.473215],"radiusM":162.8},{"name":null,"ref":"way/775785229","center":[16.661636,-20.454151],"radiusM":137.3},{"name":null,"ref":"way/776198215","center":[16.660715,-20.450295],"radiusM":108.9},{"name":null,"ref":"way/775785230","center":[16.659789,-20.455526],"radiusM":71.8}]},{"id":"gn-3354021","lat":-17.7883,"lon":15.7044,"parks":[{"name":null,"ref":"way/1133491482","center":[15.688648,-17.780316],"radiusM":103.6}]},{"id":"gn-3354147","lat":-17.772,"lon":15.7656,"parks":[{"name":"Mayor's Park","ref":"way/1190545483","center":[15.764647,-17.774335],"radiusM":48.5}]},{"id":"gn-3354247","lat":-17.9082,"lon":15.9804,"parks":[{"name":null,"ref":"way/979902935","center":[15.963496,-17.903711],"radiusM":69.1},{"name":"Ondangwa Tennis Club","ref":"way/1193973545","center":[15.975131,-17.908377],"radiusM":29.4}]},{"id":"gn-3354898","lat":-21.9814,"lon":16.9029,"parks":[{"name":null,"ref":"way/765996034","center":[16.886209,-21.960351],"radiusM":142.5},{"name":null,"ref":"way/1135128847","center":[16.899964,-21.961184],"radiusM":93.6},{"name":null,"ref":"way/765836766","center":[16.922622,-21.972093],"radiusM":120.9},{"name":null,"ref":"way/765922450","center":[16.926436,-21.98285],"radiusM":70.2},{"name":null,"ref":"way/763322679","center":[16.911592,-21.983499],"radiusM":42},{"name":null,"ref":"way/776080478","center":[16.914768,-21.983648],"radiusM":31.7}]},{"id":"gn-3355672","lat":-26.6481,"lon":15.1538,"parks":[{"name":"Namibian Islands Marine Protected Area","ref":"relation/4869693","center":[15.141654,-26.633799],"radiusM":902.9},{"name":"Tsau ǁKhaeb (Sperrgebiet) National Park","ref":"relation/4869664","center":[15.171982,-26.665662],"radiusM":542.3}]},{"id":"gn-3356264","lat":-26.5765,"lon":18.1336,"parks":[{"name":null,"ref":"way/750417958","center":[18.123587,-26.574203],"radiusM":32.3},{"name":null,"ref":"way/1227104567","center":[18.133743,-26.566477],"radiusM":29.8}]},{"id":"gn-3357114","lat":-19.5733,"lon":18.1003,"parks":[{"name":"Omirunga Freehold Conservancy","ref":"way/1529174495","center":[18.086081,-19.594355],"radiusM":154.5},{"name":null,"ref":"way/122923854","center":[18.113024,-19.557875],"radiusM":109.7},{"name":null,"ref":"way/849458868","center":[18.106408,-19.562849],"radiusM":68.7},{"name":null,"ref":"way/238070532","center":[18.107649,-19.559482],"radiusM":41.6}]},{"id":"gn-3357247","lat":-22.4534,"lon":18.9716,"parks":[{"name":null,"ref":"way/736408542","center":[18.969366,-22.443983],"radiusM":36.3}]},{"id":"gn-3359638","lat":-22.9575,"lon":14.5053,"parks":[{"name":null,"ref":"way/485640324","center":[14.488531,-22.968935],"radiusM":36.3},{"name":null,"ref":"way/485398241","center":[14.505426,-22.962938],"radiusM":47.2},{"name":"Lagoon Park","ref":"way/469416975","center":[14.489126,-22.962675],"radiusM":35.7},{"name":"JC Harries Park","ref":"way/373416622","center":[14.500504,-22.959015],"radiusM":43.3},{"name":null,"ref":"way/485636586","center":[14.484109,-22.961202],"radiusM":45.7},{"name":"Meersig Park","ref":"way/168577990","center":[14.49023,-22.974085],"radiusM":35.7},{"name":null,"ref":"way/485641399","center":[14.506361,-22.957903],"radiusM":38.4}]},{"id":"gn-876961","lat":-18.0389,"lon":20.7006,"parks":[]},{"id":"gn-877178","lat":-17.5047,"lon":24.2757,"parks":[{"name":"Zambezi Waterfront Tourism Park","ref":"way/244026498","center":[24.273625,-17.494339],"radiusM":54.5},{"name":"Zambezi Park","ref":"way/984913002","center":[24.280454,-17.506966],"radiusM":58.6},{"name":null,"ref":"way/237174401","center":[24.271732,-17.518468],"radiusM":100},{"name":null,"ref":"way/1244768659","center":[24.272505,-17.499947],"radiusM":39.3}]}],"spot":[{"cityId":"gn-3352844","name":null,"ref":"way/484420809","radiusM":28.1,"clearanceM":15,"label":"way/484420809","why":"smallest radius"},{"cityId":"gn-3352593","name":null,"ref":"way/789845993","radiusM":28.7,"clearanceM":15,"label":"way/789845993","why":"smallest radius"},{"cityId":"gn-3352136","name":"Public Park","ref":"way/30313101","radiusM":28.9,"clearanceM":15,"label":"Public Park","why":"smallest radius"},{"cityId":"gn-3354247","name":"Ondangwa Tennis Club","ref":"way/1193973545","radiusM":29.4,"clearanceM":15,"label":"Ondangwa Tennis Club","why":"smallest radius"},{"cityId":"gn-3352593","name":null,"ref":"way/1559346424","radiusM":29.7,"clearanceM":91.9,"label":"way/1559346424","why":"smallest radius"},{"cityId":"gn-3352136","name":"Avis Dam Recreational Area","ref":"relation/16338871","radiusM":130.8,"clearanceM":15,"label":"Avis Dam Recreational Area","why":"closest to an excluded feature"},{"cityId":"gn-3352136","name":null,"ref":"way/1242786079","radiusM":45.7,"clearanceM":15,"label":"way/1242786079","why":"closest to an excluded feature"},{"cityId":"gn-3352136","name":"National Botanical Garden (South West Nature Reserve)","ref":"way/46840583","radiusM":148.5,"clearanceM":15,"label":"National Botanical Garden (South West Nature Reserve)","why":"closest to an excluded feature"},{"cityId":"gn-3352136","name":"Mattenklodt Park","ref":"way/486701231","radiusM":51.3,"clearanceM":15,"label":"Mattenklodt Park","why":"closest to an excluded feature"},{"cityId":"gn-3352136","name":"Zoo Park","ref":"way/902984540","radiusM":50.2,"clearanceM":15,"label":"Zoo Park","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

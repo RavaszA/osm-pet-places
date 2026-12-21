@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "country": "SY",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-162560": [],
+    "gn-162627": [
+      {"name":null,"center":[36.663062,33.968477],"radiusM":29.8,"source":"osm","ref":"way/266626975"}
+    ],
+    "gn-163270": [],
+    "gn-163345": [
+      {"name":"حديقة طرطوس العامة","center":[35.881971,34.891753],"radiusM":86.3,"source":"osm","ref":"way/90669957"},
+      {"name":"حديقة 6 تشرين","center":[35.895207,34.89463],"radiusM":78.4,"source":"osm","ref":"way/204966338"},
+      {"name":null,"center":[35.877343,34.887855],"radiusM":50.7,"source":"osm","ref":"way/722648395"},
+      {"name":null,"center":[35.879679,34.892583],"radiusM":39.2,"source":"osm","ref":"way/160476347"},
+      {"name":"حديقة الطلائع","center":[35.883079,34.877285],"radiusM":28.6,"source":"osm","ref":"way/160423368"},
+      {"name":null,"center":[35.88259,34.874445],"radiusM":35.1,"source":"osm","ref":"way/722648385"}
+    ],
+    "gn-163476": [],
+    "gn-163533": [],
+    "gn-163779": [],
+    "gn-163806": [
+      {"name":null,"center":[36.071283,32.734448],"radiusM":35.7,"source":"osm","ref":"way/102575752"}
+    ],
+    "gn-163808": [
+      {"name":null,"center":[38.274139,34.554015],"radiusM":64.9,"source":"osm","ref":"way/91481907"}
+    ],
+    "gn-163811": [
+      {"name":"حديقة الملعب","center":[37.534485,36.349536],"radiusM":29.5,"source":"osm","ref":"way/206863376"}
+    ],
+    "gn-163915": [],
+    "gn-164025": [],
+    "gn-164328": [],
+    "gn-164816": [
+      {"name":null,"center":[36.822171,35.883007],"radiusM":45.9,"source":"osm","ref":"way/1499334066"}
+    ],
+    "gn-164898": [],
+    "gn-164947": [
+      {"name":"الحديقة العامة","center":[37.040016,35.013542],"radiusM":71.3,"source":"osm","ref":"way/334186517"},
+      {"name":null,"center":[37.047742,35.003211],"radiusM":49.2,"source":"osm","ref":"way/1116254191"},
+      {"name":null,"center":[37.061011,35.006665],"radiusM":34.2,"source":"osm","ref":"way/1116254204"},
+      {"name":null,"center":[37.032005,35.014788],"radiusM":33.5,"source":"osm","ref":"way/1116276244"},
+      {"name":null,"center":[37.042971,34.998691],"radiusM":30,"source":"osm","ref":"way/1119794358"},
+      {"name":null,"center":[37.049746,35.003027],"radiusM":36,"source":"osm","ref":"way/1116254187"}
+    ],
+    "gn-164994": [],
+    "gn-165060": [],
+    "gn-165929": [],
+    "gn-165997": [],
+    "gn-166111": [],
+    "gn-166285": [],
+    "gn-166331": [],
+    "gn-166365": [
+      {"name":null,"center":[36.039298,32.893161],"radiusM":51.6,"source":"osm","ref":"way/99619989"}
+    ],
+    "gn-166716": [
+      {"name":null,"center":[36.306158,33.487649],"radiusM":42,"source":"osm","ref":"way/138208595"},
+      {"name":null,"center":[36.306553,33.490933],"radiusM":46.1,"source":"osm","ref":"way/204365328"},
+      {"name":null,"center":[36.307675,33.491148],"radiusM":30.1,"source":"osm","ref":"way/204365326"},
+      {"name":"Abo Jamal's garden","center":[36.287662,33.483218],"radiusM":33.8,"source":"osm","ref":"way/858168410"},
+      {"name":null,"center":[36.307816,33.492125],"radiusM":30.6,"source":"osm","ref":"way/204365329"},
+      {"name":"حديقة الثلاث عنزات","center":[36.294663,33.490744],"radiusM":29.8,"source":"osm","ref":"way/29262994"},
+      {"name":null,"center":[36.306526,33.492343],"radiusM":31.6,"source":"osm","ref":"way/204365327"},
+      {"name":null,"center":[36.30622,33.489626],"radiusM":28.2,"source":"osm","ref":"way/138208594"}
+    ],
+    "gn-166742": [],
+    "gn-166833": [],
+    "gn-167046": [
+      {"name":null,"center":[36.344204,35.05388],"radiusM":68.8,"source":"osm","ref":"way/389442637"}
+    ],
+    "gn-167357": [
+      {"name":"الحديقة العامة","center":[37.948976,36.528085],"radiusM":56.8,"source":"osm","ref":"way/255297239"},
+      {"name":"دوار المطاحن","center":[37.960944,36.512729],"radiusM":59.8,"source":"osm","ref":"way/1562643813"},
+      {"name":null,"center":[37.967321,36.533903],"radiusM":39.2,"source":"osm","ref":"way/497868987"},
+      {"name":null,"center":[37.948165,36.514865],"radiusM":28.7,"source":"osm","ref":"way/981960218"},
+      {"name":null,"center":[37.939635,36.52613],"radiusM":29.6,"source":"osm","ref":"way/309121103"},
+      {"name":null,"center":[37.955868,36.513764],"radiusM":32.9,"source":"osm","ref":"way/309150680"}
+    ],
+    "gn-167605": [],
+    "gn-168325": [
+      {"name":null,"center":[36.648528,35.434692],"radiusM":47,"source":"osm","ref":"way/491109095"},
+      {"name":null,"center":[36.646238,35.443482],"radiusM":91.5,"source":"osm","ref":"way/487920677"}
+    ],
+    "gn-168620": [
+      {"name":"الحديقة الغربية","center":[36.597482,35.374537],"radiusM":29,"source":"osm","ref":"way/344491160"}
+    ],
+    "gn-168629": [],
+    "gn-168661": [],
+    "gn-168668": [],
+    "gn-169023": [],
+    "gn-169113": [],
+    "gn-169174": [
+      {"name":null,"center":[36.32605,33.491419],"radiusM":58.5,"source":"osm","ref":"way/218870951"},
+      {"name":null,"center":[36.323677,33.492046],"radiusM":52.3,"source":"osm","ref":"way/218870953"},
+      {"name":null,"center":[36.332742,33.488454],"radiusM":40.7,"source":"osm","ref":"way/228885750"},
+      {"name":null,"center":[36.325102,33.49261],"radiusM":43.8,"source":"osm","ref":"way/218870955"},
+      {"name":null,"center":[36.326345,33.490275],"radiusM":28.2,"source":"osm","ref":"way/1138535743"}
+    ],
+    "gn-169179": [
+      {"name":null,"center":[38.035629,36.805428],"radiusM":207.1,"source":"osm","ref":"way/721008970"},
+      {"name":null,"center":[38.029699,36.838319],"radiusM":181.3,"source":"osm","ref":"way/1134968925"},
+      {"name":null,"center":[37.988988,36.83257],"radiusM":122.2,"source":"osm","ref":"way/986896276"},
+      {"name":null,"center":[38.036421,36.820406],"radiusM":148.6,"source":"osm","ref":"way/721008977"},
+      {"name":null,"center":[38.03311,36.827581],"radiusM":100.9,"source":"osm","ref":"way/721008976"},
+      {"name":null,"center":[38.037437,36.815826],"radiusM":57.1,"source":"osm","ref":"way/721008973"}
+    ],
+    "gn-169304": [
+      {"name":"حديقة السلطان","center":[35.924225,35.362336],"radiusM":32.8,"source":"osm","ref":"way/666365585"}
+    ],
+    "gn-169372": [
+      {"name":null,"center":[36.348851,33.546195],"radiusM":58.6,"source":"osm","ref":"way/166880362"},
+      {"name":null,"center":[36.353512,33.544665],"radiusM":57.3,"source":"osm","ref":"way/166879343"},
+      {"name":null,"center":[36.34921,33.542648],"radiusM":53.4,"source":"osm","ref":"way/166879770"},
+      {"name":null,"center":[36.349792,33.544697],"radiusM":44.2,"source":"osm","ref":"way/166879553"},
+      {"name":null,"center":[36.350514,33.543407],"radiusM":46.9,"source":"osm","ref":"way/166879470"},
+      {"name":null,"center":[36.34839,33.543663],"radiusM":40.5,"source":"osm","ref":"way/166879602"},
+      {"name":null,"center":[36.352101,33.545943],"radiusM":30.4,"source":"osm","ref":"way/166879338"}
+    ],
+    "gn-169375": [],
+    "gn-169389": [
+      {"name":null,"center":[36.623472,35.934526],"radiusM":84.1,"source":"osm","ref":"way/184573723"},
+      {"name":"قصر","center":[36.644985,35.925754],"radiusM":70.1,"source":"osm","ref":"way/973311738"},
+      {"name":null,"center":[36.647461,35.931945],"radiusM":30.2,"source":"osm","ref":"way/492400592"},
+      {"name":null,"center":[36.634135,35.916858],"radiusM":35.6,"source":"osm","ref":"way/492392977"},
+      {"name":"حديقة أمن الدولة","center":[36.639164,35.920999],"radiusM":40.4,"source":"osm","ref":"way/204720095"},
+      {"name":null,"center":[36.631772,35.919844],"radiusM":37.2,"source":"osm","ref":"way/492392994"},
+      {"name":"حديقة الزير","center":[36.622757,35.922535],"radiusM":30.5,"source":"osm","ref":"way/238967209"},
+      {"name":null,"center":[36.641709,35.916433],"radiusM":31.2,"source":"osm","ref":"way/973310831"},
+      {"name":"حديقة احسان مبيض","center":[36.621057,35.924599],"radiusM":31.8,"source":"osm","ref":"way/238967208"}
+    ],
+    "gn-169577": [
+      {"name":"حديقة بوليفارد النصر","center":[36.703656,34.743185],"radiusM":177.9,"source":"osm","ref":"way/1572432361"},
+      {"name":null,"center":[36.674191,34.749637],"radiusM":67.1,"source":"osm","ref":"way/203961006"},
+      {"name":null,"center":[36.702187,34.703748],"radiusM":126.3,"source":"osm","ref":"way/150830729"},
+      {"name":null,"center":[36.745472,34.745958],"radiusM":105.9,"source":"osm","ref":"way/150363192"},
+      {"name":null,"center":[36.664112,34.729971],"radiusM":28.6,"source":"osm","ref":"way/150485014"},
+      {"name":null,"center":[36.712164,34.721492],"radiusM":37.2,"source":"osm","ref":"way/150149543"},
+      {"name":null,"center":[36.717849,34.778914],"radiusM":54.6,"source":"osm","ref":"way/364660605"},
+      {"name":null,"center":[36.709236,34.698243],"radiusM":39.6,"source":"osm","ref":"way/364147438"},
+      {"name":null,"center":[36.723703,34.751135],"radiusM":57.1,"source":"osm","ref":"way/151225563"},
+      {"name":"حديقة الملاهي القديمة","center":[36.707062,34.736992],"radiusM":42.6,"source":"osm","ref":"way/961831743"}
+    ],
+    "gn-169897": [
+      {"name":null,"center":[36.352787,33.547691],"radiusM":42,"source":"osm","ref":"way/166879225"},
+      {"name":null,"center":[36.354726,33.549452],"radiusM":50.8,"source":"osm","ref":"way/166879183"},
+      {"name":null,"center":[36.369438,33.578605],"radiusM":70.6,"source":"osm","ref":"way/482011635"},
+      {"name":null,"center":[36.3687,33.576681],"radiusM":50.5,"source":"osm","ref":"way/565561894"},
+      {"name":null,"center":[36.370572,33.576759],"radiusM":57.5,"source":"osm","ref":"way/565561890"}
+    ],
+    "gn-170017": [
+      {"name":null,"center":[36.74877,35.136931],"radiusM":116,"source":"osm","ref":"way/350899941"},
+      {"name":null,"center":[36.7723,35.119891],"radiusM":121.6,"source":"osm","ref":"way/889929095"},
+      {"name":null,"center":[36.725776,35.137279],"radiusM":68.3,"source":"osm","ref":"way/350914972"},
+      {"name":null,"center":[36.763245,35.133662],"radiusM":84.7,"source":"osm","ref":"way/889951383"},
+      {"name":null,"center":[36.764603,35.135244],"radiusM":45.6,"source":"osm","ref":"way/889951844"},
+      {"name":null,"center":[36.76952,35.121286],"radiusM":93.1,"source":"osm","ref":"way/889922478"},
+      {"name":null,"center":[36.740056,35.128046],"radiusM":74.5,"source":"osm","ref":"way/1411159972"},
+      {"name":"Trice Park","center":[36.704688,35.138685],"radiusM":93.4,"source":"osm","ref":"way/871769893"},
+      {"name":"حديقة أم الحسن","center":[36.756028,35.133662],"radiusM":49.6,"source":"osm","ref":"way/370416456"},
+      {"name":null,"center":[36.757826,35.121293],"radiusM":52.5,"source":"osm","ref":"way/310835293"}
+    ],
+    "gn-170044": [],
+    "gn-170063": [
+      {"name":null,"center":[37.103013,36.156366],"radiusM":271.8,"source":"osm","ref":"way/449288781"},
+      {"name":null,"center":[37.207253,36.179265],"radiusM":137.9,"source":"osm","ref":"way/454737427"},
+      {"name":null,"center":[37.215165,36.207727],"radiusM":180.1,"source":"osm","ref":"way/446111869"},
+      {"name":null,"center":[37.223671,36.210999],"radiusM":198.7,"source":"osm","ref":"way/448004145"},
+      {"name":null,"center":[37.213674,36.18017],"radiusM":134.7,"source":"osm","ref":"way/448989483"},
+      {"name":null,"center":[37.087355,36.18072],"radiusM":146.2,"source":"osm","ref":"way/450829361"},
+      {"name":null,"center":[37.221879,36.188356],"radiusM":168.9,"source":"osm","ref":"way/454758241"},
+      {"name":null,"center":[37.230833,36.17908],"radiusM":75.3,"source":"osm","ref":"way/448989471"},
+      {"name":"Al-Shahba","center":[37.137633,36.193918],"radiusM":103,"source":"osm","ref":"way/1409784231"},
+      {"name":"الحديقة العامة","center":[37.146645,36.210606],"radiusM":89.2,"source":"osm","ref":"way/34131496"}
+    ],
+    "gn-170592": [],
+    "gn-170654": [
+      {"name":"حديقة الأمويين","center":[36.270525,33.516094],"radiusM":104.2,"source":"osm","ref":"way/30419151"},
+      {"name":null,"center":[36.244454,33.487363],"radiusM":161.5,"source":"osm","ref":"way/30397635"},
+      {"name":null,"center":[36.254157,33.525595],"radiusM":89.3,"source":"osm","ref":"way/29550129"},
+      {"name":null,"center":[36.320815,33.536451],"radiusM":30.1,"source":"osm","ref":"way/481685684"},
+      {"name":null,"center":[36.272337,33.505341],"radiusM":61.9,"source":"osm","ref":"way/1111918704"},
+      {"name":"حديقة السلام","center":[36.318609,33.529573],"radiusM":32.3,"source":"osm","ref":"way/30764814"},
+      {"name":"حديقة الطلائع","center":[36.249458,33.499311],"radiusM":47.4,"source":"osm","ref":"way/1115586834"}
+    ],
+    "gn-170785": [
+      {"name":null,"center":[37.702593,36.150831],"radiusM":30.9,"source":"osm","ref":"way/363000146"}
+    ],
+    "gn-170794": [
+      {"name":"الحديقه المركزيه الدير","center":[40.141788,35.333206],"radiusM":28.5,"source":"osm","ref":"relation/2749846"},
+      {"name":"حديقة حويجة صكر","center":[40.16477,35.333073],"radiusM":55.1,"source":"osm","ref":"way/143037048"},
+      {"name":null,"center":[40.152958,35.319562],"radiusM":65,"source":"osm","ref":"way/659919123"},
+      {"name":"حديقة أبو تمام","center":[40.14335,35.328922],"radiusM":29.4,"source":"osm","ref":"way/124095609"},
+      {"name":"حديقة المطار القديم","center":[40.153125,35.327499],"radiusM":49.7,"source":"osm","ref":"way/1192586225"},
+      {"name":null,"center":[40.124402,35.331055],"radiusM":28.1,"source":"osm","ref":"way/657018732"},
+      {"name":null,"center":[40.141362,35.324412],"radiusM":41,"source":"osm","ref":"way/657003848"},
+      {"name":"حديقة الشبيبة","center":[40.130707,35.342024],"radiusM":47.7,"source":"osm","ref":"way/124105786"},
+      {"name":null,"center":[40.113482,35.352065],"radiusM":30.4,"source":"osm","ref":"way/659952957"}
+    ],
+    "gn-170887": [],
+    "gn-170892": [],
+    "gn-170905": [
+      {"name":null,"center":[36.108088,32.632384],"radiusM":108.8,"source":"osm","ref":"way/629496420"},
+      {"name":"حديقة الباسل","center":[36.118402,32.624587],"radiusM":32.7,"source":"osm","ref":"way/92749453"},
+      {"name":"حديفة المطار","center":[36.099463,32.630866],"radiusM":47.6,"source":"osm","ref":"way/92448128"}
+    ],
+    "gn-170959": [],
+    "gn-171147": [],
+    "gn-171451": [],
+    "gn-171694": [],
+    "gn-171830": [
+      {"name":null,"center":[35.948696,35.184473],"radiusM":41.6,"source":"osm","ref":"way/345328502"}
+    ],
+    "gn-171998": [],
+    "gn-172059": [
+      {"name":null,"center":[36.098993,33.702738],"radiusM":32.3,"source":"osm","ref":"way/390294353"}
+    ],
+    "gn-172082": [
+      {"name":"الحديقة العثمانية","center":[37.04083,36.584173],"radiusM":36.9,"source":"osm","ref":"way/1459613219"}
+    ],
+    "gn-172198": [],
+    "gn-172256": [
+      {"name":null,"center":[38.356254,36.902217],"radiusM":166.6,"source":"osm","ref":"way/1134968950"},
+      {"name":null,"center":[38.331704,36.903683],"radiusM":129,"source":"osm","ref":"way/1134968945"},
+      {"name":null,"center":[38.341399,36.873056],"radiusM":94.9,"source":"osm","ref":"way/319019511"},
+      {"name":null,"center":[38.34384,36.897636],"radiusM":120.4,"source":"osm","ref":"way/713286187"},
+      {"name":null,"center":[38.344389,36.889664],"radiusM":31,"source":"osm","ref":"way/587467604"},
+      {"name":"حديقة عامة","center":[38.348189,36.890846],"radiusM":34.7,"source":"osm","ref":"way/241155948"}
+    ],
+    "gn-172349": [],
+    "gn-172374": [
+      {"name":null,"center":[38.559456,35.853292],"radiusM":74.7,"source":"osm","ref":"way/168164572"},
+      {"name":null,"center":[38.544749,35.849287],"radiusM":34,"source":"osm","ref":"way/168164584"},
+      {"name":null,"center":[38.538499,35.849014],"radiusM":35.4,"source":"osm","ref":"way/168164587"},
+      {"name":null,"center":[38.544799,35.850152],"radiusM":31.4,"source":"osm","ref":"way/1425798359"},
+      {"name":null,"center":[38.537756,35.847969],"radiusM":31.6,"source":"osm","ref":"way/353218685"}
+    ],
+    "gn-172408": [
+      {"name":"حديقة الفيحاء","center":[36.584152,32.728492],"radiusM":160.5,"source":"osm","ref":"way/103646380"},
+      {"name":"حديقة الباسل (way/103483195)","center":[36.569006,32.722774],"radiusM":41.4,"source":"osm","ref":"way/103483195"}
+    ],
+    "gn-172469": [],
+    "gn-172503": [
+      {"name":null,"center":[37.369588,36.086563],"radiusM":47,"source":"osm","ref":"way/1425281475"}
+    ],
+    "gn-172946": [
+      {"name":null,"center":[36.733015,34.908298],"radiusM":39.4,"source":"osm","ref":"way/1499918064"}
+    ],
+    "gn-172955": [
+      {"name":null,"center":[39.054631,35.918419],"radiusM":84.2,"source":"osm","ref":"way/651791973"},
+      {"name":"الحديقة البيضاء","center":[38.99825,35.960209],"radiusM":51.4,"source":"osm","ref":"way/203877533"},
+      {"name":"حديقة الاستقلال","center":[38.991753,35.961836],"radiusM":75.7,"source":"osm","ref":"way/203877541"},
+      {"name":"الحديقة المرورية","center":[39.004313,35.960971],"radiusM":39.7,"source":"osm","ref":"way/541979922"},
+      {"name":null,"center":[39.053101,35.920131],"radiusM":60.9,"source":"osm","ref":"way/651791970"},
+      {"name":null,"center":[39.009531,35.950087],"radiusM":66.5,"source":"osm","ref":"way/203921866"},
+      {"name":null,"center":[39.041622,35.921682],"radiusM":45.8,"source":"osm","ref":"way/651791980"},
+      {"name":null,"center":[39.044922,35.920839],"radiusM":46.7,"source":"osm","ref":"way/651791978"},
+      {"name":null,"center":[39.049149,35.920664],"radiusM":53.4,"source":"osm","ref":"way/651791976"},
+      {"name":null,"center":[39.049632,35.923715],"radiusM":41.1,"source":"osm","ref":"way/651791977"}
+    ],
+    "gn-173193": [],
+    "gn-173230": [],
+    "gn-173312": [
+      {"name":null,"center":[36.593188,33.746282],"radiusM":36.3,"source":"osm","ref":"way/1501065115"}
+    ],
+    "gn-173322": [],
+    "gn-173334": [
+      {"name":null,"center":[35.816087,33.137981],"radiusM":490.3,"source":"osm","ref":"relation/5467405"},
+      {"name":null,"center":[35.835573,33.142886],"radiusM":617.3,"source":"osm","ref":"way/600466270"},
+      {"name":null,"center":[35.845077,33.106674],"radiusM":327.6,"source":"osm","ref":"way/600463336"},
+      {"name":null,"center":[35.826779,33.10559],"radiusM":223,"source":"osm","ref":"way/325956491"},
+      {"name":null,"center":[35.842891,33.117861],"radiusM":176.1,"source":"osm","ref":"way/601023765"},
+      {"name":null,"center":[35.825673,33.143777],"radiusM":139.4,"source":"osm","ref":"way/367867333"},
+      {"name":null,"center":[35.836175,33.123058],"radiusM":144.1,"source":"osm","ref":"way/600463339"},
+      {"name":null,"center":[35.84951,33.126342],"radiusM":100.2,"source":"osm","ref":"way/601023751"},
+      {"name":null,"center":[35.847774,33.13504],"radiusM":151.4,"source":"osm","ref":"way/600465097"},
+      {"name":null,"center":[35.849584,33.140794],"radiusM":170.7,"source":"osm","ref":"way/600466266"}
+    ],
+    "gn-173361": [
+      {"name":null,"center":[37.225142,34.237448],"radiusM":85.1,"source":"osm","ref":"way/1212371263"}
+    ],
+    "gn-173377": [
+      {"name":null,"center":[41.200965,37.065932],"radiusM":209.7,"source":"osm","ref":"way/1346293583"},
+      {"name":null,"center":[41.248413,37.031074],"radiusM":133.4,"source":"osm","ref":"way/720487241"},
+      {"name":null,"center":[41.233992,37.030388],"radiusM":136.6,"source":"osm","ref":"way/383049918"},
+      {"name":null,"center":[41.220789,37.06771],"radiusM":106.8,"source":"osm","ref":"way/1135006430"},
+      {"name":null,"center":[41.255943,37.039694],"radiusM":114.3,"source":"osm","ref":"way/720487245"},
+      {"name":null,"center":[41.20625,37.028231],"radiusM":69.6,"source":"osm","ref":"way/122141596"},
+      {"name":null,"center":[41.252373,37.034081],"radiusM":67.9,"source":"osm","ref":"way/720487242"},
+      {"name":null,"center":[41.207343,37.031994],"radiusM":66,"source":"osm","ref":"way/122141597"},
+      {"name":null,"center":[41.215231,37.065172],"radiusM":49.3,"source":"osm","ref":"way/1092621862"},
+      {"name":"الحديقة العامة","center":[41.220115,37.050269],"radiusM":55.1,"source":"osm","ref":"way/101864218"}
+    ],
+    "gn-173480": [
+      {"name":null,"center":[40.453251,35.022921],"radiusM":28.9,"source":"osm","ref":"way/369007388"},
+      {"name":null,"center":[40.458961,35.02106],"radiusM":31.2,"source":"osm","ref":"way/369265368"}
+    ],
+    "gn-173530": [
+      {"name":null,"center":[42.147622,37.179202],"radiusM":92.1,"source":"osm","ref":"relation/17319850"},
+      {"name":null,"center":[42.127549,37.167714],"radiusM":122.8,"source":"osm","ref":"way/1342685657"},
+      {"name":null,"center":[42.150557,37.184181],"radiusM":70.9,"source":"osm","ref":"way/1258901077"},
+      {"name":null,"center":[42.151016,37.194242],"radiusM":28.9,"source":"osm","ref":"way/1262934541"},
+      {"name":null,"center":[42.134711,37.183491],"radiusM":68.1,"source":"osm","ref":"way/1342691323"},
+      {"name":"حديقة ديريك المركزية","center":[42.135496,37.181101],"radiusM":57,"source":"osm","ref":"way/1341203983"},
+      {"name":null,"center":[42.134508,37.172177],"radiusM":29.2,"source":"osm","ref":"way/1342685656"},
+      {"name":null,"center":[42.134446,37.177527],"radiusM":31.6,"source":"osm","ref":"way/1342611783"},
+      {"name":null,"center":[42.139151,37.175783],"radiusM":35.2,"source":"osm","ref":"way/1344861056"},
+      {"name":null,"center":[42.134972,37.181468],"radiusM":34.5,"source":"osm","ref":"way/1341203484"}
+    ],
+    "gn-173576": [
+      {"name":null,"center":[35.806502,35.536368],"radiusM":72.8,"source":"osm","ref":"way/83135348"},
+      {"name":null,"center":[35.782974,35.506874],"radiusM":72.6,"source":"osm","ref":"way/354585190"},
+      {"name":null,"center":[35.789303,35.539295],"radiusM":83,"source":"osm","ref":"way/82463203"},
+      {"name":"حديقة الفرسان","center":[35.786972,35.529141],"radiusM":79.8,"source":"osm","ref":"way/82125029"},
+      {"name":null,"center":[35.741741,35.563747],"radiusM":73.9,"source":"osm","ref":"way/1428383537"},
+      {"name":null,"center":[35.754871,35.555448],"radiusM":42.5,"source":"osm","ref":"way/1428383560"},
+      {"name":null,"center":[35.775185,35.529274],"radiusM":33.6,"source":"osm","ref":"way/346054092"},
+      {"name":"دوار المدينة الرياضية","center":[35.756641,35.554538],"radiusM":35.8,"source":"osm","ref":"way/345338690"},
+      {"name":"حديقة الأندلس","center":[35.777398,35.539956],"radiusM":39.1,"source":"osm","ref":"way/81979583"},
+      {"name":null,"center":[35.747453,35.562493],"radiusM":53.5,"source":"osm","ref":"way/1428372289"}
+    ],
+    "gn-173598": [],
+    "gn-173811": [
+      {"name":null,"center":[40.798666,36.496813],"radiusM":262.6,"source":"osm","ref":"way/720990167"},
+      {"name":null,"center":[40.788066,36.496404],"radiusM":155.9,"source":"osm","ref":"way/720990177"},
+      {"name":null,"center":[40.796278,36.501078],"radiusM":95.2,"source":"osm","ref":"way/720990171"},
+      {"name":null,"center":[40.78835,36.496264],"radiusM":96.6,"source":"osm","ref":"way/720990180"},
+      {"name":null,"center":[40.793624,36.506218],"radiusM":52.3,"source":"osm","ref":"way/720990172"},
+      {"name":null,"center":[40.739623,36.52672],"radiusM":100.1,"source":"osm","ref":"way/1411775541"},
+      {"name":null,"center":[40.799335,36.505931],"radiusM":51.9,"source":"osm","ref":"way/720990173"},
+      {"name":null,"center":[40.748162,36.495024],"radiusM":54.7,"source":"osm","ref":"way/1357526000"},
+      {"name":null,"center":[40.740458,36.499776],"radiusM":38.9,"source":"osm","ref":"way/203483617"},
+      {"name":null,"center":[40.741333,36.512959],"radiusM":32,"source":"osm","ref":"way/203486041"}
+    ],
+    "gn-173819": [],
+    "gn-174018": [],
+    "gn-174186": [],
+    "gn-174259": [],
+    "gn-174448": [
+      {"name":null,"center":[40.921477,34.449414],"radiusM":30.3,"source":"osm","ref":"way/1456456954"}
+    ],
+    "gn-174506": []
+  }
+}

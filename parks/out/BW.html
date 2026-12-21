@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - BW</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Botswana (BW)</h1>
+ <div>25 cities, 26 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-1106213","lat":-24.5669,"lon":25.8742,"parks":[]},{"id":"gn-7573818","lat":-20.4943,"lon":27.0348,"parks":[]},{"id":"gn-8308627","lat":-24.6017,"lon":24.7281,"parks":[]},{"id":"gn-933000","lat":-21.4424,"lon":27.4615,"parks":[]},{"id":"gn-933004","lat":-24.6686,"lon":25.9711,"parks":[{"name":"Gaborone Game Reserve","ref":"relation/6621493","center":[25.9602,-24.648299],"radiusM":238.1}]},{"id":"gn-933018","lat":-24.6701,"lon":25.5398,"parks":[{"name":null,"ref":"way/346837531","center":[25.546804,-24.678051],"radiusM":48},{"name":null,"ref":"way/335828831","center":[25.554426,-24.663546],"radiusM":39.8},{"name":null,"ref":"way/350616960","center":[25.518626,-24.657983],"radiusM":44.7},{"name":null,"ref":"way/336756808","center":[25.545736,-24.666472],"radiusM":38.5}]},{"id":"gn-933088","lat":-22.3875,"lon":26.7108,"parks":[{"name":"Thataganyane","ref":"way/1348308798","center":[26.709317,-22.381011],"radiusM":93.2},{"name":null,"ref":"way/1348293778","center":[26.712201,-22.387083],"radiusM":51.2}]},{"id":"gn-933099","lat":-21.9789,"lon":27.843,"parks":[{"name":"Anne Adams park","ref":"way/604974779","center":[27.838561,-21.973316],"radiusM":142.3}]},{"id":"gn-933141","lat":-24.8716,"lon":25.8699,"parks":[{"name":"Ramotswa Fairgrounds","ref":"way/337609324","center":[25.851196,-24.864706],"radiusM":165.2}]},{"id":"gn-933182","lat":-22.546,"lon":27.1251,"parks":[]},{"id":"gn-933271","lat":-24.7718,"lon":25.4216,"parks":[]},{"id":"gn-933305","lat":-24.4066,"lon":25.4951,"parks":[]},{"id":"gn-933331","lat":-24.6269,"lon":25.8656,"parks":[]},{"id":"gn-933340","lat":-24.4167,"lon":26.15,"parks":[]},{"id":"gn-933366","lat":-19.9833,"lon":23.4167,"parks":[{"name":"Maun Educational Park","ref":"way/384725667","center":[23.43862,-19.988956],"radiusM":164.2}]},{"id":"gn-933471","lat":-23.1041,"lon":26.8142,"parks":[]},{"id":"gn-933521","lat":-25.2243,"lon":25.6773,"parks":[{"name":null,"ref":"way/397231262","center":[25.686226,-25.222512],"radiusM":73.4}]},{"id":"gn-933535","lat":-21.4149,"lon":25.5926,"parks":[]},{"id":"gn-933685","lat":-24.9667,"lon":25.3327,"parks":[{"name":"Mmakgodumo Gardens","ref":"way/1521452235","center":[25.346328,-24.948849],"radiusM":148.2}]},{"id":"gn-933719","lat":-25.4167,"lon":25.55,"parks":[]},{"id":"gn-933759","lat":-21.6978,"lon":21.6458,"parks":[{"name":null,"ref":"way/327294427","center":[21.660519,-21.699512],"radiusM":34.9},{"name":null,"ref":"way/327294428","center":[21.66292,-21.701224],"radiusM":30.8}]},{"id":"gn-933773","lat":-24.6545,"lon":25.9086,"parks":[{"name":"Tsholofelo Park","ref":"way/415636864","center":[25.929045,-24.631164],"radiusM":72.9},{"name":"Tsolofelo Hall Park","ref":"way/503478506","center":[25.930654,-24.632776],"radiusM":94.4},{"name":"Bowasetso Park","ref":"relation/21469817","center":[25.897119,-24.644034],"radiusM":29.8},{"name":"Morakanelo Park","ref":"way/503461034","center":[25.915884,-24.646146],"radiusM":57.6},{"name":"Three Dikgosi Park","ref":"way/370988676","center":[25.90756,-24.644738],"radiusM":44.8},{"name":null,"ref":"way/1281873123","center":[25.907541,-24.630718],"radiusM":46.4},{"name":null,"ref":"way/807638531","center":[25.874769,-24.659175],"radiusM":53.2},{"name":"Three Kings Park","ref":"way/503478974","center":[25.907555,-24.643544],"radiusM":38.8}]},{"id":"gn-933777","lat":-24.6667,"lon":25.7822,"parks":[]},{"id":"gn-933778","lat":-21.17,"lon":27.5078,"parks":[{"name":null,"ref":"way/381526531","center":[27.508169,-21.149572],"radiusM":125.9},{"name":null,"ref":"way/381536783","center":[27.489625,-21.162626],"radiusM":100.7},{"name":null,"ref":"way/381515466","center":[27.50689,-21.147383],"radiusM":54.5}]},{"id":"gn-933885","lat":-21.9655,"lon":28.4363,"parks":[{"name":null,"ref":"way/382623211","center":[28.424412,-21.970304],"radiusM":30.5}]}],"spot":[{"cityId":"gn-933773","name":"Bowasetso Park","ref":"relation/21469817","radiusM":29.8,"clearanceM":22.3,"label":"Bowasetso Park","why":"smallest radius"},{"cityId":"gn-933885","name":null,"ref":"way/382623211","radiusM":30.5,"clearanceM":36.8,"label":"way/382623211","why":"smallest radius"},{"cityId":"gn-933759","name":null,"ref":"way/327294428","radiusM":30.8,"clearanceM":224.5,"label":"way/327294428","why":"smallest radius"},{"cityId":"gn-933759","name":null,"ref":"way/327294427","radiusM":34.9,"clearanceM":154.8,"label":"way/327294427","why":"smallest radius"},{"cityId":"gn-933018","name":null,"ref":"way/336756808","radiusM":38.5,"clearanceM":15,"label":"way/336756808","why":"smallest radius"},{"cityId":"gn-933004","name":"Gaborone Game Reserve","ref":"relation/6621493","radiusM":238.1,"clearanceM":15,"label":"Gaborone Game Reserve","why":"closest to an excluded feature"},{"cityId":"gn-933018","name":null,"ref":"way/346837531","radiusM":48,"clearanceM":15,"label":"way/346837531","why":"closest to an excluded feature"},{"cityId":"gn-933088","name":null,"ref":"way/1348293778","radiusM":51.2,"clearanceM":15,"label":"way/1348293778","why":"closest to an excluded feature"},{"cityId":"gn-933088","name":"Thataganyane","ref":"way/1348308798","radiusM":93.2,"clearanceM":15,"label":"Thataganyane","why":"closest to an excluded feature"},{"cityId":"gn-933099","name":"Anne Adams park","ref":"way/604974779","radiusM":142.3,"clearanceM":15,"label":"Anne Adams park","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

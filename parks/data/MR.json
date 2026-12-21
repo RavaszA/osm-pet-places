@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "country": "MR",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11009418": [
+      {"name":null,"center":[-15.989337,18.088534],"radiusM":45.4,"source":"osm","ref":"way/228849117"},
+      {"name":null,"center":[-15.990515,18.088035],"radiusM":48.6,"source":"osm","ref":"way/332441086"},
+      {"name":null,"center":[-15.991327,18.087535],"radiusM":40.4,"source":"osm","ref":"way/228849119"}
+    ],
+    "gn-11496397": [
+      {"name":null,"center":[-15.912771,18.112816],"radiusM":41,"source":"osm","ref":"way/1110554195"},
+      {"name":null,"center":[-15.922506,18.104997],"radiusM":40.3,"source":"osm","ref":"way/1068543930"},
+      {"name":null,"center":[-15.938261,18.118106],"radiusM":29.6,"source":"osm","ref":"way/1022087984"}
+    ],
+    "gn-12718653": [
+      {"name":null,"center":[-12.026875,17.073403],"radiusM":45.5,"source":"osm","ref":"way/455268182"}
+    ],
+    "gn-12718654": [],
+    "gn-2375558": [],
+    "gn-2376115": [],
+    "gn-2376189": [],
+    "gn-2376719": [
+      {"name":null,"center":[-12.18349,15.175563],"radiusM":49.3,"source":"osm","ref":"way/1082108160"}
+    ],
+    "gn-2376898": [
+      {"name":null,"center":[-15.825151,16.503522],"radiusM":136.7,"source":"osm","ref":"way/762823480"},
+      {"name":null,"center":[-15.818217,16.50465],"radiusM":120.2,"source":"osm","ref":"way/762823471"}
+    ],
+    "gn-2376976": [
+      {"name":null,"center":[-12.68631,16.645158],"radiusM":312.7,"source":"osm","ref":"way/1417742720"},
+      {"name":null,"center":[-12.671057,16.655106],"radiusM":253.4,"source":"osm","ref":"way/1417754799"},
+      {"name":null,"center":[-12.685529,16.659678],"radiusM":217.2,"source":"osm","ref":"way/1417754795"},
+      {"name":null,"center":[-12.66914,16.660429],"radiusM":210.2,"source":"osm","ref":"way/1417754796"},
+      {"name":null,"center":[-12.650469,16.655269],"radiusM":192.6,"source":"osm","ref":"way/1417757260"},
+      {"name":null,"center":[-12.664811,16.659393],"radiusM":203.6,"source":"osm","ref":"way/1417754800"},
+      {"name":null,"center":[-12.667581,16.651897],"radiusM":129.8,"source":"osm","ref":"way/1417756310"},
+      {"name":null,"center":[-12.65941,16.65712],"radiusM":128,"source":"osm","ref":"way/1417757258"}
+    ],
+    "gn-2377450": [
+      {"name":null,"center":[-15.944233,18.15884],"radiusM":346.1,"source":"osm","ref":"way/430059519"},
+      {"name":null,"center":[-15.92089,18.076558],"radiusM":97,"source":"osm","ref":"way/228666965"},
+      {"name":"Palais Présidentiel القصر الرئاسي","center":[-15.970191,18.09237],"radiusM":73.2,"source":"osm","ref":"way/450635206"},
+      {"name":null,"center":[-15.918895,18.080084],"radiusM":118.4,"source":"osm","ref":"way/229021981"},
+      {"name":null,"center":[-15.937396,18.077747],"radiusM":126.7,"source":"osm","ref":"way/228666971"},
+      {"name":null,"center":[-15.902868,18.078939],"radiusM":63.8,"source":"osm","ref":"way/228666955"},
+      {"name":"Station forestière de TenSouelem محطة الغابات تن اسويلم","center":[-15.936985,18.077104],"radiusM":91.3,"source":"osm","ref":"way/240303784"},
+      {"name":null,"center":[-15.914747,18.068003],"radiusM":81.5,"source":"osm","ref":"way/157148738"}
+    ],
+    "gn-2377457": [],
+    "gn-2377539": [
+      {"name":null,"center":[-7.259058,16.623568],"radiusM":30.1,"source":"osm","ref":"way/451118602"}
+    ],
+    "gn-2378160": [],
+    "gn-2378538": [],
+    "gn-2378736": [
+      {"name":null,"center":[-13.500962,16.142432],"radiusM":50.4,"source":"osm","ref":"way/466629887"},
+      {"name":null,"center":[-13.504801,16.140218],"radiusM":36,"source":"osm","ref":"way/466624499"},
+      {"name":null,"center":[-13.502082,16.141323],"radiusM":39.7,"source":"osm","ref":"way/466629729"},
+      {"name":null,"center":[-13.503644,16.13989],"radiusM":28.6,"source":"osm","ref":"way/466624500"}
+    ],
+    "gn-2380066": [],
+    "gn-2380670": [],
+    "gn-2380817": [],
+    "gn-2380954": [],
+    "gn-2381291": [
+      {"name":null,"center":[-9.622784,16.656978],"radiusM":30.5,"source":"osm","ref":"way/887704215"}
+    ],
+    "gn-2381334": [
+      {"name":null,"center":[-13.064074,20.51569],"radiusM":32.6,"source":"osm","ref":"way/428122788"},
+      {"name":null,"center":[-13.063989,20.514969],"radiusM":28.9,"source":"osm","ref":"way/428122793"}
+    ],
+    "gn-2381659": [
+      {"name":null,"center":[-13.896904,17.050399],"radiusM":46.6,"source":"osm","ref":"way/450959286"}
+    ],
+    "gn-2381690": [],
+    "gn-2595352": [
+      {"name":"Château d'Eau برج المياه","center":[-15.965791,18.099691],"radiusM":67,"source":"osm","ref":"relation/14865620"},
+      {"name":"Jardin de la Capitale حديقة العاصمة","center":[-15.968994,18.097752],"radiusM":30.5,"source":"osm","ref":"way/1111814332"},
+      {"name":"Place de la Liberté Nord ساحة الحرية الشمالية","center":[-15.971787,18.089511],"radiusM":34.5,"source":"osm","ref":"way/94938543"},
+      {"name":"Place de la Liberté Sud ساحة الحرية الجنوبية","center":[-15.972111,18.087843],"radiusM":49.3,"source":"osm","ref":"way/94938473"},
+      {"name":null,"center":[-15.967317,18.099923],"radiusM":54.2,"source":"osm","ref":"way/1111810435"}
+    ],
+    "gn-6911696": []
+  }
+}

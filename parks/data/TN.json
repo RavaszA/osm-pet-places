@@ -1,0 +1,406 @@
+{
+  "version": 1,
+  "country": "TN",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11204413": [
+      {"name":null,"center":[10.20323,36.735197],"radiusM":50.4,"source":"osm","ref":"way/173432960"},
+      {"name":null,"center":[10.205748,36.708756],"radiusM":46,"source":"osm","ref":"way/225989719"},
+      {"name":null,"center":[10.209926,36.719768],"radiusM":30.8,"source":"osm","ref":"way/380217664"}
+    ],
+    "gn-11204573": [
+      {"name":"Parc citée Ezzouhour","center":[10.58422,35.793086],"radiusM":31.2,"source":"osm","ref":"way/671093246"}
+    ],
+    "gn-13132708": [],
+    "gn-13132709": [],
+    "gn-13132710": [],
+    "gn-13132711": [
+      {"name":null,"center":[10.069158,36.825726],"radiusM":82.9,"source":"osm","ref":"way/665648864"},
+      {"name":"residene nour","center":[10.097024,36.824965],"radiusM":48.8,"source":"osm","ref":"way/663536803"},
+      {"name":null,"center":[10.079685,36.832172],"radiusM":46.7,"source":"osm","ref":"way/623878971"},
+      {"name":null,"center":[10.0737,36.831087],"radiusM":51.7,"source":"osm","ref":"way/629578255"},
+      {"name":null,"center":[10.089026,36.821177],"radiusM":44.5,"source":"osm","ref":"way/672667718"},
+      {"name":null,"center":[10.068384,36.829491],"radiusM":37.7,"source":"osm","ref":"way/665648862"}
+    ],
+    "gn-13132712": [
+      {"name":"ملعب الخيول بقصر السعيد","center":[10.113425,36.817489],"radiusM":100.4,"source":"osm","ref":"way/158462448"},
+      {"name":"المنتزه البلدي بالتضامن","center":[10.106083,36.828553],"radiusM":37.5,"source":"osm","ref":"way/378440355"},
+      {"name":null,"center":[10.102258,36.824477],"radiusM":40.6,"source":"osm","ref":"way/663536732"},
+      {"name":"maison des jeunes de Douar Hicher","center":[10.095444,36.825527],"radiusM":31.4,"source":"osm","ref":"way/672664374"}
+    ],
+    "gn-2463941": [],
+    "gn-2464041": [
+      {"name":"Parc Temple des Eaux","center":[10.130228,36.387962],"radiusM":48.4,"source":"osm","ref":"way/125480749"},
+      {"name":null,"center":[10.140113,36.390916],"radiusM":28.2,"source":"osm","ref":"way/125480907"}
+    ],
+    "gn-2464168": [],
+    "gn-2464378": [
+      {"name":"منتزه","center":[8.2699,34.486812],"radiusM":42.7,"source":"osm","ref":"way/614061618"}
+    ],
+    "gn-2464470": [
+      {"name":"منتزه البلفيدير","center":[10.173468,36.824248],"radiusM":122.1,"source":"osm","ref":"way/48720329"},
+      {"name":null,"center":[10.185698,36.779947],"radiusM":80.9,"source":"osm","ref":"way/107769564"},
+      {"name":null,"center":[10.201813,36.826205],"radiusM":69.1,"source":"osm","ref":"way/111045290"},
+      {"name":"متحف الذاكرة الوطنية بالسيجومي","center":[10.170434,36.772063],"radiusM":64.5,"source":"osm","ref":"way/179953386"},
+      {"name":null,"center":[10.22827,36.839469],"radiusM":32.5,"source":"osm","ref":"way/94703405"},
+      {"name":"الحديقة اليابانية","center":[10.193278,36.819299],"radiusM":81.2,"source":"osm","ref":"way/95134305"},
+      {"name":null,"center":[10.15146,36.851414],"radiusM":37.3,"source":"osm","ref":"way/180690945"}
+    ],
+    "gn-2464522": [],
+    "gn-2464648": [
+      {"name":"منتزه رأس العين","center":[8.112148,33.908373],"radiusM":44.4,"source":"osm","ref":"way/1552572295"},
+      {"name":"CHRAYET","center":[8.117358,33.912745],"radiusM":59.2,"source":"osm","ref":"way/678274092"},
+      {"name":"Hôtel Hafsi","center":[8.119208,33.914196],"radiusM":74,"source":"osm","ref":"way/678274094"},
+      {"name":"بام بيتش بالس توزر","center":[8.117315,33.916015],"radiusM":41.1,"source":"osm","ref":"way/678238493"},
+      {"name":"القصر الأحمر","center":[8.116374,33.915463],"radiusM":63.1,"source":"osm","ref":"way/678238495"},
+      {"name":"نزل المرادي بتوزر","center":[8.113773,33.911971],"radiusM":44.8,"source":"osm","ref":"way/678274079"},
+      {"name":"Hôtel Golden Yasmin","center":[8.115988,33.91406],"radiusM":55.6,"source":"osm","ref":"way/678274087"},
+      {"name":"El Mouradi Tozeur","center":[8.113937,33.913876],"radiusM":43.9,"source":"osm","ref":"way/678274077"},
+      {"name":"Hôtel la Palmeraie","center":[8.122278,33.91291],"radiusM":29,"source":"osm","ref":"way/678274096"},
+      {"name":"Yadis Oasis Tozeur","center":[8.138109,33.918929],"radiusM":42,"source":"osm","ref":"way/678274095"}
+    ],
+    "gn-2464701": [
+      {"name":null,"center":[10.440017,32.927128],"radiusM":40.3,"source":"osm","ref":"way/215332457"},
+      {"name":null,"center":[10.438809,32.925086],"radiusM":34.6,"source":"osm","ref":"way/215332456"}
+    ],
+    "gn-2464795": [],
+    "gn-2464804": [],
+    "gn-2464809": [],
+    "gn-2464855": [],
+    "gn-2464858": [],
+    "gn-2464860": [
+      {"name":null,"center":[10.099636,33.847456],"radiusM":35.9,"source":"osm","ref":"way/168287857"}
+    ],
+    "gn-2464861": [
+      {"name":"11 Juin - منتزه 11جوان","center":[10.959273,35.656879],"radiusM":54.7,"source":"osm","ref":"way/527377593"},
+      {"name":"Sidi Al Fadhline","center":[10.991212,35.640482],"radiusM":31,"source":"osm","ref":"way/527130344"}
+    ],
+    "gn-2464871": [
+      {"name":null,"center":[8.779552,36.948251],"radiusM":42.6,"source":"osm","ref":"way/129273869"},
+      {"name":null,"center":[8.757593,36.963742],"radiusM":107.6,"source":"osm","ref":"way/97965764"},
+      {"name":null,"center":[8.764538,36.951976],"radiusM":39.8,"source":"osm","ref":"way/252885720"}
+    ],
+    "gn-2464915": [
+      {"name":"Hôtel Riadh Palms","center":[10.63027,35.840965],"radiusM":36.5,"source":"osm","ref":"way/524789707"},
+      {"name":"Parc Sahloul","center":[10.595942,35.827238],"radiusM":60.9,"source":"osm","ref":"way/257750228"},
+      {"name":null,"center":[10.627288,35.818377],"radiusM":37.3,"source":"osm","ref":"way/1322106811"},
+      {"name":"Hôtel Marabout","center":[10.625319,35.844145],"radiusM":50.2,"source":"osm","ref":"way/524912514"},
+      {"name":"حديقة النجوم","center":[10.639136,35.833249],"radiusM":34.6,"source":"osm","ref":"way/27922018"},
+      {"name":null,"center":[10.604189,35.836719],"radiusM":31.2,"source":"osm","ref":"way/1317019793"},
+      {"name":null,"center":[10.62661,35.821209],"radiusM":32.7,"source":"osm","ref":"way/1323515770"},
+      {"name":null,"center":[10.626173,35.817331],"radiusM":29,"source":"osm","ref":"way/1430991194"}
+    ],
+    "gn-2464953": [],
+    "gn-2464960": [
+      {"name":null,"center":[10.252116,36.852914],"radiusM":31.7,"source":"osm","ref":"way/98065452"},
+      {"name":null,"center":[10.279021,36.867541],"radiusM":37.4,"source":"osm","ref":"way/220611522"},
+      {"name":null,"center":[10.221855,36.889872],"radiusM":38,"source":"osm","ref":"way/1505923127"},
+      {"name":null,"center":[10.228737,36.890389],"radiusM":28.6,"source":"osm","ref":"way/1505913794"},
+      {"name":"Park Central - Jardins de l'Aouina","center":[10.254232,36.854977],"radiusM":30.2,"source":"osm","ref":"way/252494030"}
+    ],
+    "gn-2464979": [
+      {"name":"آثار رومانية سبيطلة","center":[9.119537,35.241142],"radiusM":210.3,"source":"osm","ref":"way/37432880"}
+    ],
+    "gn-2465030": [
+      {"name":"Pépinière des forets","center":[9.375559,36.086328],"radiusM":35.3,"source":"osm","ref":"way/289835015"}
+    ],
+    "gn-2465840": [
+      {"name":null,"center":[9.498971,35.057922],"radiusM":132.2,"source":"osm","ref":"way/232175887"},
+      {"name":null,"center":[9.475076,35.0188],"radiusM":128.9,"source":"osm","ref":"way/173071004"},
+      {"name":null,"center":[9.490266,35.019203],"radiusM":109.4,"source":"osm","ref":"way/174837673"},
+      {"name":null,"center":[9.499216,35.021709],"radiusM":53.7,"source":"osm","ref":"way/174837663"},
+      {"name":null,"center":[9.470932,35.055993],"radiusM":94.6,"source":"osm","ref":"way/192230836"},
+      {"name":null,"center":[9.474845,35.056834],"radiusM":65.3,"source":"osm","ref":"way/192230840"},
+      {"name":null,"center":[9.479998,35.059046],"radiusM":91.8,"source":"osm","ref":"way/195828072"},
+      {"name":null,"center":[9.499475,35.054851],"radiusM":60.8,"source":"osm","ref":"way/232129423"},
+      {"name":"منتزه العائلة","center":[9.49499,35.043539],"radiusM":68.7,"source":"osm","ref":"way/173140947"},
+      {"name":null,"center":[9.484364,35.056236],"radiusM":43,"source":"osm","ref":"way/232768009"}
+    ],
+    "gn-2466698": [],
+    "gn-2467242": [],
+    "gn-2467243": [
+      {"name":"Théatre Plein Air Sidi Mansour","center":[10.805814,34.77076],"radiusM":41.2,"source":"osm","ref":"way/914134201"}
+    ],
+    "gn-2467246": [
+      {"name":null,"center":[10.778837,35.776161],"radiusM":118.3,"source":"osm","ref":"way/251710950"},
+      {"name":null,"center":[10.783972,35.779262],"radiusM":41.8,"source":"osm","ref":"way/221631329"}
+    ],
+    "gn-2467454": [
+      {"name":"بارك المدينة تبرورة","center":[10.775132,34.740566],"radiusM":86.7,"source":"osm","ref":"way/39960512"},
+      {"name":"حديقة الحيوانات التوتة","center":[10.743978,34.734531],"radiusM":82.2,"source":"osm","ref":"way/28747070"},
+      {"name":"Résidence du Gouverneur de Sfax","center":[10.727759,34.72609],"radiusM":90.6,"source":"osm","ref":"way/359588841"},
+      {"name":"المرأة والطفل","center":[10.760506,34.738515],"radiusM":55.3,"source":"osm","ref":"way/462817772"},
+      {"name":"Jardin","center":[10.756106,34.739189],"radiusM":29.6,"source":"osm","ref":"way/39935983"},
+      {"name":"حديقة وهران","center":[10.763357,34.738205],"radiusM":31.9,"source":"osm","ref":"way/462817773"}
+    ],
+    "gn-2467521": [],
+    "gn-2467732": [],
+    "gn-2467815": [
+      {"name":null,"center":[10.272741,36.747958],"radiusM":100.8,"source":"osm","ref":"way/104576384"},
+      {"name":null,"center":[10.29557,36.764196],"radiusM":216.4,"source":"osm","ref":"way/103534520"},
+      {"name":null,"center":[10.264813,36.751315],"radiusM":146.5,"source":"osm","ref":"way/106552226"},
+      {"name":null,"center":[10.28393,36.787094],"radiusM":127.2,"source":"osm","ref":"way/103474036"},
+      {"name":null,"center":[10.288251,36.757031],"radiusM":32.9,"source":"osm","ref":"way/104576299"},
+      {"name":null,"center":[10.290609,36.772283],"radiusM":101.9,"source":"osm","ref":"way/103473754"},
+      {"name":null,"center":[10.268267,36.748962],"radiusM":72.1,"source":"osm","ref":"way/103485269"}
+    ],
+    "gn-2467856": [],
+    "gn-2467898": [
+      {"name":null,"center":[10.496763,36.578874],"radiusM":46.2,"source":"osm","ref":"way/102999549"}
+    ],
+    "gn-2467920": [
+      {"name":null,"center":[10.863858,36.575552],"radiusM":29.2,"source":"osm","ref":"way/208442602"}
+    ],
+    "gn-2467959": [
+      {"name":null,"center":[11.099307,36.839036],"radiusM":28.9,"source":"osm","ref":"way/207770543"}
+    ],
+    "gn-2468018": [],
+    "gn-2468106": [],
+    "gn-2468245": [
+      {"name":null,"center":[10.323106,36.859545],"radiusM":85.2,"source":"osm","ref":"way/93264167"},
+      {"name":null,"center":[10.311943,36.859838],"radiusM":34.6,"source":"osm","ref":"way/94449752"},
+      {"name":null,"center":[10.309785,36.856593],"radiusM":44.4,"source":"osm","ref":"way/93571482"},
+      {"name":null,"center":[10.344676,36.873684],"radiusM":64.6,"source":"osm","ref":"way/90240760"},
+      {"name":null,"center":[10.317477,36.857124],"radiusM":31.5,"source":"osm","ref":"way/89090325"}
+    ],
+    "gn-2468285": [
+      {"name":null,"center":[9.909232,36.355391],"radiusM":83.6,"source":"osm","ref":"way/175333768"},
+      {"name":null,"center":[9.900086,36.367605],"radiusM":35.9,"source":"osm","ref":"way/175333781"}
+    ],
+    "gn-2468329": [],
+    "gn-2468353": [
+      {"name":null,"center":[8.800524,34.425633],"radiusM":126.4,"source":"osm","ref":"way/312655428"},
+      {"name":"Arboriculture","center":[8.796806,34.417165],"radiusM":100.4,"source":"osm","ref":"way/312655261"},
+      {"name":null,"center":[8.802984,34.409846],"radiusM":52.9,"source":"osm","ref":"way/1583778829"},
+      {"name":null,"center":[8.798454,34.419452],"radiusM":55.3,"source":"osm","ref":"way/206317366"},
+      {"name":null,"center":[8.806643,34.411711],"radiusM":33.6,"source":"osm","ref":"way/206349900"}
+    ],
+    "gn-2468369": [
+      {"name":"berge de canal","center":[10.11946,33.883018],"radiusM":48.1,"source":"osm","ref":"way/1096507951"}
+    ],
+    "gn-2468561": [],
+    "gn-2468579": [
+      {"name":"Les Pyramides Hotel Club & Spa","center":[10.737602,36.442795],"radiusM":96.7,"source":"osm","ref":"way/244636812"},
+      {"name":"Hôtel Kheops","center":[10.73663,36.444377],"radiusM":62.2,"source":"osm","ref":"way/244636813"},
+      {"name":null,"center":[10.720682,36.453364],"radiusM":60.6,"source":"osm","ref":"way/244673395"},
+      {"name":null,"center":[10.716996,36.454993],"radiusM":59.4,"source":"osm","ref":"way/244673394"},
+      {"name":null,"center":[10.715202,36.444083],"radiusM":31.5,"source":"osm","ref":"way/664503250"},
+      {"name":"Parc de Nabeul","center":[10.736453,36.451038],"radiusM":32.9,"source":"osm","ref":"way/658923545"}
+    ],
+    "gn-2468925": [],
+    "gn-2469081": [],
+    "gn-2469088": [
+      {"name":"منتزه السندباد","center":[9.668988,37.042311],"radiusM":130.6,"source":"osm","ref":"way/680589858"}
+    ],
+    "gn-2469140": [],
+    "gn-2469174": [],
+    "gn-2469230": [
+      {"name":null,"center":[10.250985,36.760982],"radiusM":73.2,"source":"osm","ref":"way/106535252"},
+      {"name":null,"center":[10.240188,36.770696],"radiusM":56.2,"source":"osm","ref":"way/107626358"},
+      {"name":null,"center":[10.230936,36.773566],"radiusM":31.7,"source":"osm","ref":"way/107626409"}
+    ],
+    "gn-2469250": [],
+    "gn-2469256": [],
+    "gn-2469262": [
+      {"name":null,"center":[10.604142,36.674117],"radiusM":111.6,"source":"osm","ref":"way/207294805"},
+      {"name":null,"center":[10.61116,36.675262],"radiusM":101.9,"source":"osm","ref":"way/207294802"}
+    ],
+    "gn-2469264": [
+      {"name":"حديقة اشتتغارد","center":[9.788121,37.15536],"radiusM":52.5,"source":"osm","ref":"way/116022874"}
+    ],
+    "gn-2469268": [],
+    "gn-2469274": [
+      {"name":"مستشفى الرازي","center":[10.083747,36.808423],"radiusM":61.5,"source":"osm","ref":"way/91736991"},
+      {"name":"espace vert","center":[10.089074,36.822892],"radiusM":35.9,"source":"osm","ref":"way/665674894"}
+    ],
+    "gn-2469386": [],
+    "gn-2469473": [],
+    "gn-2470088": [
+      {"name":"جامعة جندوبة","center":[8.760162,36.508531],"radiusM":53.9,"source":"osm","ref":"way/279248643"},
+      {"name":null,"center":[8.753694,36.508735],"radiusM":36.4,"source":"osm","ref":"way/279258608"},
+      {"name":"المعهد العالي للعلوم الإنسانية بجندوبة","center":[8.759973,36.510362],"radiusM":48.7,"source":"osm","ref":"way/279248745"},
+      {"name":null,"center":[8.758644,36.506527],"radiusM":49.8,"source":"osm","ref":"way/279258668"},
+      {"name":null,"center":[8.757,36.507042],"radiusM":50.4,"source":"osm","ref":"way/279258607"}
+    ],
+    "gn-2470173": [
+      {"name":null,"center":[11.111682,33.503181],"radiusM":31.3,"source":"osm","ref":"way/444336119"}
+    ],
+    "gn-2470191": [],
+    "gn-2470384": [
+      {"name":null,"center":[10.865384,33.880328],"radiusM":68.1,"source":"osm","ref":"way/334692953"},
+      {"name":null,"center":[10.856287,33.885593],"radiusM":30.1,"source":"osm","ref":"way/1098652071"}
+    ],
+    "gn-2470579": [
+      {"name":null,"center":[10.622377,35.847573],"radiusM":49.9,"source":"osm","ref":"way/252746149"},
+      {"name":"Jungle park","center":[10.618333,35.851425],"radiusM":64.1,"source":"osm","ref":"way/252745968"},
+      {"name":null,"center":[10.618484,35.856271],"radiusM":36.3,"source":"osm","ref":"way/721881512"},
+      {"name":null,"center":[10.61804,35.857652],"radiusM":34.4,"source":"osm","ref":"way/721881509"}
+    ],
+    "gn-2470588": [],
+    "gn-2470656": [],
+    "gn-2471003": [],
+    "gn-2471012": [],
+    "gn-2471055": [],
+    "gn-2471059": [],
+    "gn-2471287": [],
+    "gn-2471475": [],
+    "gn-2471637": [],
+    "gn-2471788": [],
+    "gn-2472431": [],
+    "gn-2472479": [
+      {"name":"المسلك الصحي بالمروج 1","center":[10.214208,36.738632],"radiusM":51.9,"source":"osm","ref":"way/173489390"},
+      {"name":null,"center":[10.198192,36.765855],"radiusM":34.2,"source":"osm","ref":"way/154804859"},
+      {"name":null,"center":[10.217737,36.73917],"radiusM":31.6,"source":"osm","ref":"way/1512239736"}
+    ],
+    "gn-2472675": [
+      {"name":"المسلك الصحي","center":[10.135578,36.821907],"radiusM":67.3,"source":"osm","ref":"way/100254300"},
+      {"name":"معهد البحوث البيطرية بتونس","center":[10.158812,36.802879],"radiusM":30.3,"source":"osm","ref":"way/180242276"},
+      {"name":null,"center":[10.132996,36.824101],"radiusM":34.1,"source":"osm","ref":"way/103856788"}
+    ],
+    "gn-2472706": [
+      {"name":null,"center":[9.868743,37.283239],"radiusM":76.4,"source":"osm","ref":"relation/6186980"},
+      {"name":"مقبرة الشهداء بنزرت","center":[9.854088,37.27547],"radiusM":48,"source":"osm","ref":"way/256947219"},
+      {"name":null,"center":[9.871587,37.282918],"radiusM":46.9,"source":"osm","ref":"way/256630268"},
+      {"name":"Jardin Sidi Salem","center":[9.877641,37.280654],"radiusM":34.5,"source":"osm","ref":"way/256630189"}
+    ],
+    "gn-2472722": [
+      {"name":"Village Touristique de Mâamoura","center":[10.808737,36.460271],"radiusM":36.4,"source":"osm","ref":"way/677056492"}
+    ],
+    "gn-2472724": [],
+    "gn-2472774": [
+      {"name":null,"center":[9.192208,36.720882],"radiusM":41.4,"source":"osm","ref":"way/130545914"},
+      {"name":null,"center":[9.177705,36.724123],"radiusM":30.4,"source":"osm","ref":"way/1147440776"}
+    ],
+    "gn-2472838": [],
+    "gn-2473164": [
+      {"name":null,"center":[10.109847,36.76153],"radiusM":60.9,"source":"osm","ref":"way/1188419544"},
+      {"name":null,"center":[10.108222,36.759379],"radiusM":38.9,"source":"osm","ref":"way/1190887796"},
+      {"name":null,"center":[10.121433,36.756443],"radiusM":30.2,"source":"osm","ref":"way/1159187191"}
+    ],
+    "gn-2473190": [],
+    "gn-2473229": [
+      {"name":"المنتزه","center":[11.115383,35.235336],"radiusM":42,"source":"osm","ref":"way/206863015"}
+    ],
+    "gn-2473247": [
+      {"name":null,"center":[10.201433,36.849733],"radiusM":41.3,"source":"osm","ref":"way/110960802"},
+      {"name":null,"center":[10.185184,36.839816],"radiusM":131.2,"source":"osm","ref":"way/105557789"},
+      {"name":null,"center":[10.213706,36.844995],"radiusM":84.7,"source":"osm","ref":"way/117147333"},
+      {"name":null,"center":[10.183229,36.840961],"radiusM":53.2,"source":"osm","ref":"way/105557917"},
+      {"name":"Parcours de santé El Menzah 1","center":[10.184237,36.837574],"radiusM":83.7,"source":"osm","ref":"way/102715871"},
+      {"name":null,"center":[10.18302,36.83878],"radiusM":62.1,"source":"osm","ref":"way/105557860"},
+      {"name":null,"center":[10.174297,36.860754],"radiusM":45.4,"source":"osm","ref":"relation/2298910"},
+      {"name":null,"center":[10.195318,36.843681],"radiusM":70.1,"source":"osm","ref":"way/105588220"},
+      {"name":null,"center":[10.186203,36.83703],"radiusM":33.6,"source":"osm","ref":"way/105658979"},
+      {"name":null,"center":[10.187848,36.839628],"radiusM":59.8,"source":"osm","ref":"way/105557768"}
+    ],
+    "gn-2473257": [],
+    "gn-2473420": [],
+    "gn-2473449": [
+      {"name":"فسقيات الأغالبة","center":[10.098502,35.688183],"radiusM":89.5,"source":"osm","ref":"way/94481650"},
+      {"name":null,"center":[10.090337,35.673916],"radiusM":87.1,"source":"osm","ref":"way/124083154"},
+      {"name":null,"center":[10.089122,35.681704],"radiusM":69.8,"source":"osm","ref":"way/124083164"},
+      {"name":"فندق كنتيننتال","center":[10.097505,35.685044],"radiusM":37.1,"source":"osm","ref":"way/286646893"},
+      {"name":null,"center":[10.085291,35.657426],"radiusM":32,"source":"osm","ref":"way/124279542"},
+      {"name":null,"center":[10.090041,35.680485],"radiusM":31.7,"source":"osm","ref":"way/124083162"},
+      {"name":null,"center":[10.107335,35.680542],"radiusM":43.1,"source":"osm","ref":"way/1320550513"}
+    ],
+    "gn-2473457": [],
+    "gn-2473470": [],
+    "gn-2473481": [],
+    "gn-2473483": [],
+    "gn-2473489": [],
+    "gn-2473493": [
+      {"name":"ساحة الزعيم الحبيب بورقيبة","center":[10.831897,35.775481],"radiusM":35.1,"source":"osm","ref":"way/96261529"},
+      {"name":"Jazirat Sidi al Ghudamisi","center":[10.83383,35.786967],"radiusM":35.1,"source":"osm","ref":"way/251624327"}
+    ],
+    "gn-2473496": [],
+    "gn-2473499": [],
+    "gn-2473517": [],
+    "gn-2473531": [],
+    "gn-2473540": [
+      {"name":"متنزه سيدي بوسعيد","center":[10.335889,36.874517],"radiusM":119.7,"source":"osm","ref":"way/144788719"},
+      {"name":null,"center":[10.305998,36.899536],"radiusM":121.8,"source":"osm","ref":"relation/1414032"},
+      {"name":null,"center":[10.338201,36.878056],"radiusM":106.1,"source":"osm","ref":"way/209170237"},
+      {"name":"قصر السعادة","center":[10.331422,36.879405],"radiusM":50.7,"source":"osm","ref":"way/26315641"},
+      {"name":"جامعة قرطاج","center":[10.33581,36.872251],"radiusM":37.3,"source":"osm","ref":"way/95183242"},
+      {"name":null,"center":[10.348392,36.875666],"radiusM":65.1,"source":"osm","ref":"way/90263421"}
+    ],
+    "gn-2473551": [],
+    "gn-2473570": [
+      {"name":null,"center":[10.504815,34.524061],"radiusM":46.6,"source":"osm","ref":"way/188832801"}
+    ],
+    "gn-2473572": [
+      {"name":null,"center":[11.080877,35.508692],"radiusM":46.9,"source":"osm","ref":"relation/18050008"},
+      {"name":null,"center":[11.044001,35.519132],"radiusM":41.7,"source":"osm","ref":"way/1121354562"},
+      {"name":"Fatimid Palace Ruins","center":[11.075037,35.504958],"radiusM":37.2,"source":"osm","ref":"way/1251974366"}
+    ],
+    "gn-2473626": [
+      {"name":"Parc L'Office","center":[10.313006,36.834964],"radiusM":58.9,"source":"osm","ref":"way/93164220"},
+      {"name":"المتحف المسيحي المبكر بقرطاج","center":[10.325478,36.849155],"radiusM":39.1,"source":"osm","ref":"way/93164734"},
+      {"name":"Parc Salammbô","center":[10.325278,36.839105],"radiusM":40.8,"source":"osm","ref":"way/93164152"},
+      {"name":null,"center":[10.300004,36.840435],"radiusM":44.6,"source":"osm","ref":"way/93164541"},
+      {"name":null,"center":[10.301684,36.842665],"radiusM":36.2,"source":"osm","ref":"way/93164498"},
+      {"name":null,"center":[10.299552,36.838833],"radiusM":44.3,"source":"osm","ref":"way/93164409"},
+      {"name":null,"center":[10.324318,36.857391],"radiusM":31.1,"source":"osm","ref":"way/93265220"},
+      {"name":"site archéologique carthage dermech","center":[10.327414,36.851101],"radiusM":38,"source":"osm","ref":"way/791334734"}
+    ],
+    "gn-2473633": [],
+    "gn-2473634": [
+      {"name":"Jardin Public","center":[8.71227,36.17828],"radiusM":61.2,"source":"osm","ref":"way/191436217"},
+      {"name":"Palais présidentiel","center":[8.717899,36.182328],"radiusM":56.5,"source":"osm","ref":"way/191436024"},
+      {"name":null,"center":[8.696939,36.164792],"radiusM":30.2,"source":"osm","ref":"way/179214804"}
+    ],
+    "gn-2473639": [
+      {"name":null,"center":[9.950751,36.838805],"radiusM":60.9,"source":"osm","ref":"way/174498745"}
+    ],
+    "gn-2473654": [
+      {"name":"Archeological Park","center":[10.700079,35.296554],"radiusM":76.1,"source":"osm","ref":"way/218663154"},
+      {"name":"Roman Hippodrome of El Jem","center":[10.694833,35.302271],"radiusM":35.6,"source":"osm","ref":"way/1392859502"},
+      {"name":"Musée et Monuments du Quartier Sud de Thysdrus","center":[10.704946,35.290518],"radiusM":55.8,"source":"osm","ref":"way/218642413"},
+      {"name":null,"center":[10.707866,35.290275],"radiusM":48.6,"source":"osm","ref":"way/218642509"}
+    ],
+    "gn-2473744": [
+      {"name":"Hôtel Bel Azur Thalasso & Bungalows","center":[10.62878,36.400668],"radiusM":86.4,"source":"osm","ref":"way/668131776"},
+      {"name":"Radisson Blu Resort & Thalasso, Hammamet","center":[10.640286,36.403104],"radiusM":74.4,"source":"osm","ref":"way/670006820"},
+      {"name":"Centre Culturel International de Hammamet","center":[10.59543,36.40438],"radiusM":100.6,"source":"osm","ref":"way/669742903"},
+      {"name":"Dar Sébastien, Centre culturel international de Hammamet","center":[10.588982,36.404025],"radiusM":105.7,"source":"osm","ref":"relation/3152096"},
+      {"name":"Hôtel Mediterranée Thalasso Golf","center":[10.643236,36.405355],"radiusM":43.5,"source":"osm","ref":"way/128935520"},
+      {"name":"Hôtel Sindbad","center":[10.598459,36.404199],"radiusM":63.1,"source":"osm","ref":"way/227755692"},
+      {"name":null,"center":[10.631435,36.407613],"radiusM":36.3,"source":"osm","ref":"way/668776865"},
+      {"name":null,"center":[10.636829,36.406944],"radiusM":30.2,"source":"osm","ref":"way/670006818"}
+    ],
+    "gn-2473747": [],
+    "gn-2473826": [],
+    "gn-2473835": [],
+    "gn-2473876": [],
+    "gn-2473913": [],
+    "gn-2473937": [
+      {"name":"El Malga Ajim","center":[10.742233,33.723278],"radiusM":29.7,"source":"osm","ref":"way/1250894624"}
+    ],
+    "gn-2581754": [
+      {"name":"Lido hôtel & spa nabeul","center":[10.755214,36.447259],"radiusM":115.5,"source":"osm","ref":"way/533465358"},
+      {"name":"La Princesse de la mer","center":[10.752212,36.446372],"radiusM":68.3,"source":"osm","ref":"way/658923544"},
+      {"name":"Hôtel Club Riadh","center":[10.751278,36.444845],"radiusM":56.5,"source":"osm","ref":"way/244630965"},
+      {"name":"Hôtel Caribbean World Nabeul","center":[10.746732,36.443357],"radiusM":43.5,"source":"osm","ref":"way/244630964"}
+    ],
+    "gn-2584420": [],
+    "gn-2586370": [
+      {"name":null,"center":[10.299836,36.760769],"radiusM":118.3,"source":"osm","ref":"way/104403394"},
+      {"name":"Parc Ezzahra Lycée","center":[10.32171,36.738673],"radiusM":148.8,"source":"osm","ref":"way/104447067"},
+      {"name":null,"center":[10.302261,36.751305],"radiusM":52.4,"source":"osm","ref":"way/104447087"},
+      {"name":null,"center":[10.297398,36.739071],"radiusM":30.6,"source":"osm","ref":"way/104446999"},
+      {"name":"Parc de loisirs Zahoor","center":[10.319532,36.74137],"radiusM":28.1,"source":"osm","ref":"way/104447071"}
+    ],
+    "gn-6692494": [
+      {"name":null,"center":[10.409037,36.698785],"radiusM":98.2,"source":"osm","ref":"way/35305458"},
+      {"name":"المقبرة العسكرية الالمانية ببرج السدرية","center":[10.399365,36.695599],"radiusM":46.5,"source":"osm","ref":"way/98393079"}
+    ],
+    "gn-7870039": [],
+    "gn-7870240": [
+      {"name":"منتزه النحلي","center":[10.159336,36.883196],"radiusM":125.5,"source":"osm","ref":"way/172589820"},
+      {"name":null,"center":[10.186201,36.909216],"radiusM":42.8,"source":"osm","ref":"way/1505899778"},
+      {"name":null,"center":[10.182815,36.9123],"radiusM":50,"source":"osm","ref":"way/1510573032"},
+      {"name":null,"center":[10.180862,36.906493],"radiusM":30.1,"source":"osm","ref":"way/1503386366"}
+    ]
+  }
+}

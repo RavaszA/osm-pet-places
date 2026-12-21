@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "country": "NA",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-12718704": [],
+    "gn-3352136": [
+      {"name":"Avis Dam Recreational Area","center":[17.127823,-22.575596],"radiusM":130.8,"source":"osm","ref":"relation/16338871"},
+      {"name":"National Botanical Garden (South West Nature Reserve)","center":[17.095238,-22.571826],"radiusM":148.5,"source":"osm","ref":"way/46840583"},
+      {"name":null,"center":[17.085895,-22.532379],"radiusM":124.6,"source":"osm","ref":"way/758213505"},
+      {"name":null,"center":[17.066075,-22.535211],"radiusM":45.7,"source":"osm","ref":"way/1242786079"},
+      {"name":null,"center":[17.062934,-22.569881],"radiusM":68.7,"source":"osm","ref":"way/905799788"},
+      {"name":null,"center":[17.091666,-22.573567],"radiusM":33.7,"source":"osm","ref":"way/692538786"},
+      {"name":null,"center":[17.066646,-22.546589],"radiusM":46.3,"source":"osm","ref":"way/905629999"},
+      {"name":"Public Park","center":[17.080734,-22.591603],"radiusM":28.9,"source":"osm","ref":"way/30313101"},
+      {"name":"Zoo Park","center":[17.085392,-22.567253],"radiusM":50.2,"source":"osm","ref":"way/902984540"},
+      {"name":"Mattenklodt Park","center":[17.061474,-22.59058],"radiusM":51.3,"source":"osm","ref":"way/486701231"}
+    ],
+    "gn-3352593": [
+      {"name":null,"center":[17.709428,-19.259966],"radiusM":37.9,"source":"osm","ref":"way/329697133"},
+      {"name":"United Nations Park","center":[17.718682,-19.244415],"radiusM":56.1,"source":"osm","ref":"way/197857509"},
+      {"name":null,"center":[17.707532,-19.256125],"radiusM":40.2,"source":"osm","ref":"way/825166566"},
+      {"name":null,"center":[17.717137,-19.243445],"radiusM":38.7,"source":"osm","ref":"way/197857510"},
+      {"name":"Moth Park","center":[17.722239,-19.255824],"radiusM":39.2,"source":"osm","ref":"way/197857463"},
+      {"name":null,"center":[17.69925,-19.249834],"radiusM":28.7,"source":"osm","ref":"way/789845993"},
+      {"name":null,"center":[17.711012,-19.256419],"radiusM":29.7,"source":"osm","ref":"way/1559346424"}
+    ],
+    "gn-3352844": [
+      {"name":"Dorob National Park","center":[14.544556,-22.690941],"radiusM":654.5,"source":"osm","ref":"relation/4818345"},
+      {"name":null,"center":[14.529931,-22.665978],"radiusM":121.3,"source":"osm","ref":"way/83611302"},
+      {"name":"Marshall Park","center":[14.526863,-22.65985],"radiusM":32.8,"source":"osm","ref":"way/82227383"},
+      {"name":"Nordstrand Park","center":[14.526399,-22.663342],"radiusM":33,"source":"osm","ref":"way/82227376"},
+      {"name":null,"center":[14.527943,-22.656421],"radiusM":52.6,"source":"osm","ref":"way/1595766722"},
+      {"name":null,"center":[14.528062,-22.66619],"radiusM":28.1,"source":"osm","ref":"way/484420809"}
+    ],
+    "gn-3353383": [
+      {"name":null,"center":[19.751801,-17.933156],"radiusM":243.6,"source":"osm","ref":"way/227692658"},
+      {"name":null,"center":[19.771744,-17.925609],"radiusM":56,"source":"osm","ref":"way/1090673557"},
+      {"name":"Rundu Beach Recreational Park","center":[19.764723,-17.907829],"radiusM":31.4,"source":"osm","ref":"way/1443693795"},
+      {"name":null,"center":[19.777727,-17.921721],"radiusM":44,"source":"osm","ref":"way/1266307408"}
+    ],
+    "gn-3353540": [],
+    "gn-3353811": [
+      {"name":null,"center":[16.626872,-20.459917],"radiusM":327.6,"source":"osm","ref":"way/816490845"},
+      {"name":null,"center":[16.641758,-20.48399],"radiusM":209.7,"source":"osm","ref":"way/823792707"},
+      {"name":null,"center":[16.668876,-20.442815],"radiusM":173.5,"source":"osm","ref":"way/782521378"},
+      {"name":"Paresis Park","center":[16.642269,-20.463916],"radiusM":176.8,"source":"osm","ref":"way/83600307"},
+      {"name":null,"center":[16.668456,-20.47696],"radiusM":182.7,"source":"osm","ref":"way/772122934"},
+      {"name":null,"center":[16.669379,-20.448404],"radiusM":197.2,"source":"osm","ref":"way/782521396"},
+      {"name":null,"center":[16.670105,-20.473215],"radiusM":162.8,"source":"osm","ref":"way/1552138950"},
+      {"name":null,"center":[16.661636,-20.454151],"radiusM":137.3,"source":"osm","ref":"way/775785229"},
+      {"name":null,"center":[16.660715,-20.450295],"radiusM":108.9,"source":"osm","ref":"way/776198215"},
+      {"name":null,"center":[16.659789,-20.455526],"radiusM":71.8,"source":"osm","ref":"way/775785230"}
+    ],
+    "gn-3354021": [
+      {"name":null,"center":[15.688648,-17.780316],"radiusM":103.6,"source":"osm","ref":"way/1133491482"}
+    ],
+    "gn-3354147": [
+      {"name":"Mayor's Park","center":[15.764647,-17.774335],"radiusM":48.5,"source":"osm","ref":"way/1190545483"}
+    ],
+    "gn-3354247": [
+      {"name":null,"center":[15.963496,-17.903711],"radiusM":69.1,"source":"osm","ref":"way/979902935"},
+      {"name":"Ondangwa Tennis Club","center":[15.975131,-17.908377],"radiusM":29.4,"source":"osm","ref":"way/1193973545"}
+    ],
+    "gn-3354898": [
+      {"name":null,"center":[16.886209,-21.960351],"radiusM":142.5,"source":"osm","ref":"way/765996034"},
+      {"name":null,"center":[16.899964,-21.961184],"radiusM":93.6,"source":"osm","ref":"way/1135128847"},
+      {"name":null,"center":[16.922622,-21.972093],"radiusM":120.9,"source":"osm","ref":"way/765836766"},
+      {"name":null,"center":[16.926436,-21.98285],"radiusM":70.2,"source":"osm","ref":"way/765922450"},
+      {"name":null,"center":[16.911592,-21.983499],"radiusM":42,"source":"osm","ref":"way/763322679"},
+      {"name":null,"center":[16.914768,-21.983648],"radiusM":31.7,"source":"osm","ref":"way/776080478"}
+    ],
+    "gn-3355672": [
+      {"name":"Namibian Islands Marine Protected Area","center":[15.141654,-26.633799],"radiusM":902.9,"source":"osm","ref":"relation/4869693"},
+      {"name":"Tsau ǁKhaeb (Sperrgebiet) National Park","center":[15.171982,-26.665662],"radiusM":542.3,"source":"osm","ref":"relation/4869664"}
+    ],
+    "gn-3356264": [
+      {"name":null,"center":[18.123587,-26.574203],"radiusM":32.3,"source":"osm","ref":"way/750417958"},
+      {"name":null,"center":[18.133743,-26.566477],"radiusM":29.8,"source":"osm","ref":"way/1227104567"}
+    ],
+    "gn-3357114": [
+      {"name":"Omirunga Freehold Conservancy","center":[18.086081,-19.594355],"radiusM":154.5,"source":"osm","ref":"way/1529174495"},
+      {"name":null,"center":[18.113024,-19.557875],"radiusM":109.7,"source":"osm","ref":"way/122923854"},
+      {"name":null,"center":[18.106408,-19.562849],"radiusM":68.7,"source":"osm","ref":"way/849458868"},
+      {"name":null,"center":[18.107649,-19.559482],"radiusM":41.6,"source":"osm","ref":"way/238070532"}
+    ],
+    "gn-3357247": [
+      {"name":null,"center":[18.969366,-22.443983],"radiusM":36.3,"source":"osm","ref":"way/736408542"}
+    ],
+    "gn-3359638": [
+      {"name":null,"center":[14.488531,-22.968935],"radiusM":36.3,"source":"osm","ref":"way/485640324"},
+      {"name":null,"center":[14.505426,-22.962938],"radiusM":47.2,"source":"osm","ref":"way/485398241"},
+      {"name":"Lagoon Park","center":[14.489126,-22.962675],"radiusM":35.7,"source":"osm","ref":"way/469416975"},
+      {"name":"JC Harries Park","center":[14.500504,-22.959015],"radiusM":43.3,"source":"osm","ref":"way/373416622"},
+      {"name":null,"center":[14.484109,-22.961202],"radiusM":45.7,"source":"osm","ref":"way/485636586"},
+      {"name":"Meersig Park","center":[14.49023,-22.974085],"radiusM":35.7,"source":"osm","ref":"way/168577990"},
+      {"name":null,"center":[14.506361,-22.957903],"radiusM":38.4,"source":"osm","ref":"way/485641399"}
+    ],
+    "gn-876961": [],
+    "gn-877178": [
+      {"name":"Zambezi Waterfront Tourism Park","center":[24.273625,-17.494339],"radiusM":54.5,"source":"osm","ref":"way/244026498"},
+      {"name":"Zambezi Park","center":[24.280454,-17.506966],"radiusM":58.6,"source":"osm","ref":"way/984913002"},
+      {"name":null,"center":[24.271732,-17.518468],"radiusM":100,"source":"osm","ref":"way/237174401"},
+      {"name":null,"center":[24.272505,-17.499947],"radiusM":39.3,"source":"osm","ref":"way/1244768659"}
+    ]
+  }
+}

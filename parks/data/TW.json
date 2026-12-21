@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "country": "TW",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-12908892": [
+      {"name":"新北大都會公園","center":[121.482907,25.048758],"radiusM":134.4,"source":"osm","ref":"way/429822499"},
+      {"name":"關渡自然公園","center":[121.476392,25.115928],"radiusM":163.9,"source":"osm","ref":"way/174142793"}
+    ],
+    "gn-1665196": [
+      {"name":"斗六膨鼠森林公園","center":[120.530683,23.69644],"radiusM":67.3,"source":"osm","ref":"way/167823208"},
+      {"name":"斗六藝術水岸園區","center":[120.542426,23.700844],"radiusM":90.9,"source":"osm","ref":"way/613719386"},
+      {"name":"人文公園","center":[120.533413,23.696913],"radiusM":69.3,"source":"osm","ref":"way/167708526"},
+      {"name":null,"center":[120.533647,23.695623],"radiusM":33.1,"source":"osm","ref":"way/672344581"},
+      {"name":"斗六公園","center":[120.548996,23.704586],"radiusM":53.4,"source":"osm","ref":"way/242464446"},
+      {"name":null,"center":[120.537221,23.6962],"radiusM":34.2,"source":"osm","ref":"way/672344586"},
+      {"name":null,"center":[120.524747,23.693979],"radiusM":46.4,"source":"osm","ref":"way/1139732485"},
+      {"name":null,"center":[120.535521,23.69192],"radiusM":41.2,"source":"osm","ref":"way/672344566"},
+      {"name":"籽公園","center":[120.542079,23.70491],"radiusM":29.2,"source":"osm","ref":"way/388839527"},
+      {"name":null,"center":[120.53286,23.694622],"radiusM":31.8,"source":"osm","ref":"way/672344569"}
+    ],
+    "gn-1665221": [
+      {"name":"平實公園","center":[120.236389,22.997211],"radiusM":49.4,"source":"osm","ref":"way/531438434"},
+      {"name":"忠孝運動公園","center":[120.241567,23.01302],"radiusM":79.1,"source":"osm","ref":"way/544529986"},
+      {"name":"探索教育公園","center":[120.259171,23.020773],"radiusM":82.9,"source":"osm","ref":"way/396423905"},
+      {"name":"永康公園","center":[120.24482,23.002692],"radiusM":51.2,"source":"osm","ref":"way/284758093"},
+      {"name":"開元公園","center":[120.222795,23.007164],"radiusM":32.5,"source":"osm","ref":"way/160088292"},
+      {"name":null,"center":[120.271179,23.050124],"radiusM":36.1,"source":"osm","ref":"way/182004486"},
+      {"name":null,"center":[120.241425,23.050526],"radiusM":45.7,"source":"osm","ref":"way/182383487"},
+      {"name":"西灣里滯洪池","center":[120.26272,23.014859],"radiusM":62,"source":"osm","ref":"way/958321970"},
+      {"name":"水舞曼波小橋公園","center":[120.234318,23.022137],"radiusM":67.6,"source":"osm","ref":"relation/8208687"},
+      {"name":null,"center":[120.254884,22.990357],"radiusM":52.7,"source":"osm","ref":"way/165711571"}
+    ],
+    "gn-1665259": [
+      {"name":"永靖鄉園藝景觀產業園區","center":[120.529704,23.920143],"radiusM":30.9,"source":"osm","ref":"way/923339131"},
+      {"name":"永靖鄉棒球場","center":[120.561076,23.92714],"radiusM":70.6,"source":"osm","ref":"way/558024265"},
+      {"name":"埔心鄉新舘綠動公園","center":[120.530795,23.937682],"radiusM":78.9,"source":"osm","ref":"way/558017857"},
+      {"name":"四芳運動公園","center":[120.524372,23.925272],"radiusM":31.8,"source":"osm","ref":"relation/13620954"},
+      {"name":"鄭成功公園","center":[120.546522,23.915432],"radiusM":32,"source":"osm","ref":"way/558017837"},
+      {"name":"埔心鄉立公園","center":[120.553026,23.939007],"radiusM":31.5,"source":"osm","ref":"way/558017849"},
+      {"name":"永南埔陽光綠地公園","center":[120.540121,23.918804],"radiusM":28.7,"source":"osm","ref":"way/1474433314"}
+    ],
+    "gn-1665357": [
+      {"name":null,"center":[120.452755,23.141151],"radiusM":73.4,"source":"osm","ref":"way/237228805"},
+      {"name":null,"center":[120.457051,23.142392],"radiusM":98.4,"source":"osm","ref":"way/237133419"},
+      {"name":null,"center":[120.452102,23.128374],"radiusM":64.2,"source":"osm","ref":"way/237119281"},
+      {"name":null,"center":[120.44532,23.116461],"radiusM":77.5,"source":"osm","ref":"way/232501664"},
+      {"name":"玉井運動公園","center":[120.470351,23.121448],"radiusM":86.5,"source":"osm","ref":"way/338750464"},
+      {"name":"噍吧念紀念公園","center":[120.457491,23.118871],"radiusM":52.3,"source":"osm","ref":"way/595156845"},
+      {"name":null,"center":[120.470767,23.104311],"radiusM":44.2,"source":"osm","ref":"way/338750440"}
+    ],
+    "gn-1665443": [
+      {"name":"圓林園","center":[120.577408,23.971083],"radiusM":47,"source":"osm","ref":"way/583602858"},
+      {"name":"南區公園","center":[120.579695,23.938494],"radiusM":51.8,"source":"osm","ref":"way/726179602"},
+      {"name":null,"center":[120.567788,23.969994],"radiusM":28.1,"source":"osm","ref":"way/585340604"},
+      {"name":"公十九公園兼停車場","center":[120.586943,23.95976],"radiusM":47.3,"source":"osm","ref":"way/737859778"},
+      {"name":"三義里公園","center":[120.564051,23.954359],"radiusM":39.5,"source":"osm","ref":"way/737862548"},
+      {"name":"經口環保運動公園","center":[120.55402,23.948957],"radiusM":42.6,"source":"osm","ref":"way/1472003919"},
+      {"name":"員林公園","center":[120.574944,23.957936],"radiusM":29.9,"source":"osm","ref":"way/385554987"},
+      {"name":"員林龍燈公園","center":[120.568569,23.970709],"radiusM":38.5,"source":"osm","ref":"way/555907390"},
+      {"name":"雕刻員林公園","center":[120.569034,23.949083],"radiusM":42.8,"source":"osm","ref":"way/931670727"},
+      {"name":"源潭里社區公園","center":[120.551991,23.966296],"radiusM":30.9,"source":"osm","ref":"way/694095825"}
+    ],
+    "gn-1665491": [
+      {"name":"三鶯藝術村","center":[121.361128,24.953851],"radiusM":103.5,"source":"osm","ref":"way/240590820"},
+      {"name":"永吉公園","center":[121.335097,24.962034],"radiusM":46,"source":"osm","ref":"relation/11329253"},
+      {"name":"陶瓷藝術園區","center":[121.350011,24.946942],"radiusM":39.7,"source":"osm","ref":"way/240590236"},
+      {"name":"八德區大安公園化公墓","center":[121.32943,24.944842],"radiusM":33.5,"source":"osm","ref":"relation/20020915"},
+      {"name":"尖山公園","center":[121.346603,24.947089],"radiusM":55.9,"source":"osm","ref":"way/334824544"},
+      {"name":null,"center":[121.356969,24.944812],"radiusM":42.5,"source":"osm","ref":"way/454655665"},
+      {"name":null,"center":[121.35863,24.951563],"radiusM":43,"source":"osm","ref":"way/1302657582"},
+      {"name":null,"center":[121.355314,24.951551],"radiusM":46.1,"source":"osm","ref":"way/1302657585"}
+    ],
+    "gn-1665892": [
+      {"name":null,"center":[120.678576,24.052612],"radiusM":33.1,"source":"osm","ref":"way/1433485888"},
+      {"name":null,"center":[120.679314,24.050879],"radiusM":42.9,"source":"osm","ref":"way/1433485890"},
+      {"name":"瑞城公園","center":[120.703304,24.08384],"radiusM":42.8,"source":"osm","ref":"way/261827297"},
+      {"name":"民主草坪","center":[120.698709,24.052385],"radiusM":61.8,"source":"osm","ref":"way/1195404454"},
+      {"name":"東湖公園","center":[120.694533,24.08504],"radiusM":59.6,"source":"osm","ref":"way/222159320"},
+      {"name":"坑口社區運動公園","center":[120.701109,24.042158],"radiusM":33.4,"source":"osm","ref":"way/733211268"},
+      {"name":null,"center":[120.68727,24.049253],"radiusM":35.5,"source":"osm","ref":"way/487856082"},
+      {"name":"北峰公園","center":[120.692221,24.071446],"radiusM":33.3,"source":"osm","ref":"way/775912917"},
+      {"name":"青年公園","center":[120.693327,24.084593],"radiusM":31.2,"source":"osm","ref":"way/545432779"},
+      {"name":null,"center":[120.697259,24.054785],"radiusM":32.7,"source":"osm","ref":"way/444283537"}
+    ],
+    "gn-1666323": [
+      {"name":"莿桐公園","center":[120.508062,23.756905],"radiusM":31.1,"source":"osm","ref":"relation/15506023"}
+    ],
+    "gn-1666596": [
+      {"name":"青洲遊憩區 (海水浴場露營區)","center":[120.45575,22.446471],"radiusM":59.2,"source":"osm","ref":"way/463593707"},
+      {"name":"紅樹林復育濕地公園","center":[120.455707,22.450926],"radiusM":32.6,"source":"osm","ref":"way/561547947"},
+      {"name":"鎮海公園","center":[120.440663,22.460968],"radiusM":39.9,"source":"osm","ref":"way/556155100"}
+    ],
+    "gn-1666855": [
+      {"name":null,"center":[120.690583,23.987903],"radiusM":87,"source":"osm","ref":"relation/2678323"},
+      {"name":"中山公園","center":[120.688651,23.980998],"radiusM":74.8,"source":"osm","ref":"relation/2668650"},
+      {"name":null,"center":[120.700676,23.975663],"radiusM":50.7,"source":"osm","ref":"way/1038825289"},
+      {"name":null,"center":[120.702725,23.976617],"radiusM":49.1,"source":"osm","ref":"way/1038825287"},
+      {"name":null,"center":[120.688711,23.981243],"radiusM":34.5,"source":"osm","ref":"way/198710697"},
+      {"name":"酷比親子運動公園","center":[120.693925,23.977975],"radiusM":30.6,"source":"osm","ref":"relation/2746383"}
+    ],
+    "gn-1667027": [
+      {"name":"竹南運動公園","center":[120.886971,24.689084],"radiusM":106,"source":"osm","ref":"way/265600398"},
+      {"name":"頭份運動公園","center":[120.892048,24.689537],"radiusM":79.3,"source":"osm","ref":"way/472996144"},
+      {"name":null,"center":[120.901153,24.679135],"radiusM":67.8,"source":"osm","ref":"way/991837753"},
+      {"name":"竹南科學園區5號公園","center":[120.910129,24.70984],"radiusM":41.9,"source":"osm","ref":"way/545201019"},
+      {"name":"蟠桃公園","center":[120.911567,24.696375],"radiusM":37.5,"source":"osm","ref":"way/198876061"},
+      {"name":"忠孝公園","center":[120.90906,24.693298],"radiusM":29.8,"source":"osm","ref":"way/988794679"}
+    ],
+    "gn-1667121": [
+      {"name":"好田森林","center":[120.535014,23.893793],"radiusM":53.4,"source":"osm","ref":"way/1040870263"}
+    ],
+    "gn-1667471": [
+      {"name":null,"center":[120.585594,23.871521],"radiusM":56.5,"source":"osm","ref":"way/841234474"},
+      {"name":null,"center":[120.584533,23.875898],"radiusM":56.4,"source":"osm","ref":"way/829418190"},
+      {"name":null,"center":[120.582214,23.875068],"radiusM":56.6,"source":"osm","ref":"way/829418194"},
+      {"name":null,"center":[120.578233,23.874617],"radiusM":80.4,"source":"osm","ref":"way/829418195"},
+      {"name":null,"center":[120.581335,23.872067],"radiusM":54.6,"source":"osm","ref":"way/841234470"},
+      {"name":null,"center":[120.583369,23.872318],"radiusM":62.3,"source":"osm","ref":"way/841234471"},
+      {"name":null,"center":[120.581862,23.876292],"radiusM":52.8,"source":"osm","ref":"way/829418193"},
+      {"name":null,"center":[120.579041,23.873145],"radiusM":62.7,"source":"osm","ref":"way/829418197"},
+      {"name":null,"center":[120.580256,23.878339],"radiusM":63,"source":"osm","ref":"way/844252268"}
+    ],
+    "gn-1667982": [
+      {"name":"淡水河口保護區","center":[121.420244,25.168774],"radiusM":87,"source":"osm","ref":"relation/7071783"},
+      {"name":"淡水河紅樹林自然保留區","center":[121.454916,25.156704],"radiusM":171.3,"source":"osm","ref":"relation/7006150"},
+      {"name":"八里左岸公園","center":[121.418825,25.163444],"radiusM":68.5,"source":"osm","ref":"way/780733310"},
+      {"name":"挖子尾自然保留區","center":[121.417942,25.164882],"radiusM":94.9,"source":"osm","ref":"relation/7004405"},
+      {"name":"十三行文化公園","center":[121.413805,25.16355],"radiusM":65,"source":"osm","ref":"way/366269947"},
+      {"name":null,"center":[121.434155,25.189203],"radiusM":76.6,"source":"osm","ref":"way/965670221"},
+      {"name":null,"center":[121.440928,25.193822],"radiusM":62.6,"source":"osm","ref":"relation/4790404"},
+      {"name":"公八萬坪公園","center":[121.441898,25.186718],"radiusM":85.6,"source":"osm","ref":"way/291716311"},
+      {"name":"公二十三號公園","center":[121.428868,25.198769],"radiusM":74.2,"source":"osm","ref":"way/292695220"},
+      {"name":"捷運公園","center":[121.445666,25.166787],"radiusM":34.7,"source":"osm","ref":"way/291268694"}
+    ],
+    "gn-1668295": [
+      {"name":"臺東森林公園","center":[121.159829,22.762616],"radiusM":64.8,"source":"osm","ref":"way/253330922"},
+      {"name":"海濱公園(馬卡巴嗨公園)","center":[121.158834,22.750412],"radiusM":47.2,"source":"osm","ref":"way/253331468"},
+      {"name":"濱海綠廊營造計畫","center":[121.162458,22.753871],"radiusM":59.3,"source":"osm","ref":"way/724751341"},
+      {"name":"大草原","center":[121.159829,22.762616],"radiusM":64.8,"source":"osm","ref":"way/429570769"},
+      {"name":"台東公園","center":[121.14471,22.748586],"radiusM":64,"source":"osm","ref":"way/253330509"},
+      {"name":"東海運動公園","center":[121.142202,22.744093],"radiusM":52.3,"source":"osm","ref":"way/253422826"},
+      {"name":"生日蛋糕公園","center":[121.148727,22.765186],"radiusM":37.9,"source":"osm","ref":"way/253413459"},
+      {"name":"運動場","center":[121.121162,22.758578],"radiusM":37.1,"source":"osm","ref":"way/1413454157"},
+      {"name":null,"center":[121.155267,22.747087],"radiusM":34.3,"source":"osm","ref":"way/1464872668"},
+      {"name":"精勤校區大草坪","center":[121.123634,22.756049],"radiusM":37.4,"source":"osm","ref":"way/1416870645"}
+    ],
+    "gn-1668341": [
+      {"name":"陽明山國家公園","center":[121.555472,25.172131],"radiusM":234.8,"source":"osm","ref":"relation/3518719"},
+      {"name":"七星山自然文化景觀特別景觀區","center":[121.555472,25.172131],"radiusM":234.8,"source":"osm","ref":"relation/7230692"},
+      {"name":"大屯連峰自然文化景觀特別景觀區","center":[121.523481,25.173529],"radiusM":106.8,"source":"osm","ref":"relation/7230690"},
+      {"name":"磺嘴山生態保護區","center":[121.607698,25.181261],"radiusM":176.9,"source":"osm","ref":"relation/7230695"},
+      {"name":"磺嘴山大尖後山外圍特別景觀區","center":[121.611451,25.185777],"radiusM":159.1,"source":"osm","ref":"relation/7230693"},
+      {"name":"陽明山自然文化景觀特別景觀區","center":[121.524189,25.143885],"radiusM":63.8,"source":"osm","ref":"relation/7230691"},
+      {"name":"鹿角坑生態保護區","center":[121.545052,25.183657],"radiusM":190.8,"source":"osm","ref":"relation/7230697"}
+    ],
+    "gn-1668347": [
+      {"name":null,"center":[120.320006,23.460398],"radiusM":88,"source":"osm","ref":"way/1102969157"},
+      {"name":"嘉己人公園","center":[120.322574,23.456382],"radiusM":71.8,"source":"osm","ref":"way/544468342"},
+      {"name":null,"center":[120.324506,23.453445],"radiusM":62.8,"source":"osm","ref":"way/771649840"},
+      {"name":"太保市運動公園","center":[120.337012,23.472171],"radiusM":53.3,"source":"osm","ref":"way/557184437"},
+      {"name":null,"center":[120.321867,23.460343],"radiusM":58.4,"source":"osm","ref":"way/1102957984"},
+      {"name":null,"center":[120.321546,23.45783],"radiusM":40,"source":"osm","ref":"way/1493646544"}
+    ],
+    "gn-1668353": [
+      {"name":null,"center":[120.327723,23.295412],"radiusM":152.9,"source":"osm","ref":"way/178765881"},
+      {"name":null,"center":[120.325645,23.302309],"radiusM":90,"source":"osm","ref":"way/196487421"},
+      {"name":"新營鐵道地景公園","center":[120.319676,23.301035],"radiusM":81.5,"source":"osm","ref":"way/584930422"},
+      {"name":null,"center":[120.301284,23.317169],"radiusM":59.7,"source":"osm","ref":"way/201259110"},
+      {"name":null,"center":[120.332969,23.300227],"radiusM":62.6,"source":"osm","ref":"way/196487426"},
+      {"name":"南瀛綠都心","center":[120.31548,23.309249],"radiusM":50.8,"source":"osm","ref":"way/193833927"},
+      {"name":null,"center":[120.300913,23.311398],"radiusM":53.1,"source":"osm","ref":"way/195873007"},
+      {"name":"長勝營區公園","center":[120.303862,23.29938],"radiusM":48.7,"source":"osm","ref":"relation/11164916"},
+      {"name":null,"center":[120.311299,23.32249],"radiusM":54.3,"source":"osm","ref":"way/565149335"},
+      {"name":null,"center":[120.299895,23.324856],"radiusM":51.4,"source":"osm","ref":"way/199978702"}
+    ],
+    "gn-1668355": [
+      {"name":"台江國家公園","center":[120.115535,22.994972],"radiusM":1721.7,"source":"osm","ref":"relation/4074850"},
+      {"name":"海域一般管制區","center":[120.115423,22.994692],"radiusM":1711.8,"source":"osm","ref":"relation/7144212"},
+      {"name":"台糖沙崙農場","center":[120.294386,22.934148],"radiusM":312.5,"source":"osm","ref":"relation/20347649"},
+      {"name":null,"center":[120.26778,22.9434],"radiusM":155.7,"source":"osm","ref":"way/558014456"},
+      {"name":null,"center":[120.248915,23.075239],"radiusM":219.7,"source":"osm","ref":"way/182384558"},
+      {"name":"台糖大洲農場","center":[120.269578,23.065159],"radiusM":292.5,"source":"osm","ref":"way/174054175"},
+      {"name":"南臺南站副都心","center":[120.22416,22.962722],"radiusM":94.9,"source":"osm","ref":"way/265205472"},
+      {"name":"城西濕地景觀區","center":[120.107595,23.027648],"radiusM":263.1,"source":"osm","ref":"relation/7144207"},
+      {"name":"鷸鴴科保護區","center":[120.14055,23.047881],"radiusM":284.9,"source":"osm","ref":"relation/7144210"},
+      {"name":null,"center":[120.206104,22.938717],"radiusM":146.4,"source":"osm","ref":"way/367116665"}
+    ],
+    "gn-1668399": [
+      {"name":"臺中中央公園","center":[120.655554,24.182722],"radiusM":107.6,"source":"osm","ref":"relation/7139001"},
+      {"name":null,"center":[120.624669,24.254187],"radiusM":290.5,"source":"osm","ref":"way/677439894"},
+      {"name":null,"center":[120.620989,24.244429],"radiusM":155.5,"source":"osm","ref":"way/677439895"},
+      {"name":"水堀頭公園","center":[120.619667,24.201287],"radiusM":104.7,"source":"osm","ref":"way/384536418"},
+      {"name":"慈濟後花園","center":[120.725194,24.195986],"radiusM":62.1,"source":"osm","ref":"way/317197710"},
+      {"name":"文山環保生態教育園區","center":[120.587745,24.156968],"radiusM":48.2,"source":"osm","ref":"way/704352274"},
+      {"name":"葫蘆墩公園","center":[120.720603,24.259873],"radiusM":41.6,"source":"osm","ref":"relation/5292024"},
+      {"name":null,"center":[120.603339,24.140621],"radiusM":142.4,"source":"osm","ref":"way/840595003"}
+    ],
+    "gn-1668467": [
+      {"name":"月眉人工濕地生態公園","center":[121.299732,24.899718],"radiusM":49.1,"source":"osm","ref":"way/733880828"},
+      {"name":"大嵙崁人工濕地","center":[121.282797,24.890227],"radiusM":44.9,"source":"osm","ref":"way/796759356"},
+      {"name":"大溪河濱公園","center":[121.282571,24.89172],"radiusM":49.6,"source":"osm","ref":"way/514669037"},
+      {"name":"中正公園","center":[121.28477,24.884157],"radiusM":40,"source":"osm","ref":"way/47442665"}
+    ],
+    "gn-1668875": [
+      {"name":"溪洲河濱運動公園","center":[121.43883,24.992952],"radiusM":174.6,"source":"osm","ref":"way/344200568"},
+      {"name":"城林人工濕地","center":[121.429404,24.972237],"radiusM":76.1,"source":"osm","ref":"way/278454999"},
+      {"name":"打鳥埤人工濕地","center":[121.433067,24.980042],"radiusM":62.1,"source":"osm","ref":"way/278455000"},
+      {"name":"原住民主題公園","center":[121.41919,24.970894],"radiusM":131.7,"source":"osm","ref":"way/206762872"},
+      {"name":"浮洲人工濕地","center":[121.438654,24.997973],"radiusM":124.4,"source":"osm","ref":"way/216932144"},
+      {"name":"鹿角溪溼地","center":[121.422936,24.971534],"radiusM":56.9,"source":"osm","ref":"relation/6723363"},
+      {"name":null,"center":[121.439835,25.006052],"radiusM":34.6,"source":"osm","ref":"way/216932146"},
+      {"name":null,"center":[121.444544,25.017488],"radiusM":42.7,"source":"osm","ref":"way/344200570"},
+      {"name":"媽祖田河濱公園","center":[121.41239,24.964668],"radiusM":127.2,"source":"osm","ref":"way/401945828"}
+    ],
+    "gn-1669506": [
+      {"name":null,"center":[120.583133,23.880845],"radiusM":78.2,"source":"osm","ref":"way/829418189"},
+      {"name":null,"center":[120.57614,23.87944],"radiusM":48,"source":"osm","ref":"way/829418185"},
+      {"name":null,"center":[120.58188,23.879366],"radiusM":57.8,"source":"osm","ref":"way/841234475"},
+      {"name":null,"center":[120.581211,23.880468],"radiusM":50.6,"source":"osm","ref":"way/844252267"},
+      {"name":null,"center":[120.578506,23.882495],"radiusM":38,"source":"osm","ref":"way/829418188"},
+      {"name":null,"center":[120.578651,23.881117],"radiusM":38.3,"source":"osm","ref":"way/829418187"},
+      {"name":null,"center":[120.579039,23.877423],"radiusM":46,"source":"osm","ref":"way/844252269"}
+    ],
+    "gn-1670029": [
+      {"name":"台北市野雁保護區","center":[121.490532,25.040637],"radiusM":178.8,"source":"osm","ref":"relation/7018055"},
+      {"name":"華中河濱公園","center":[121.492451,25.015751],"radiusM":100.7,"source":"osm","ref":"way/349570054"},
+      {"name":"江子翠河口景觀河濱公園","center":[121.464344,25.035016],"radiusM":108.4,"source":"osm","ref":"way/344200574"},
+      {"name":"幸福水漾公園","center":[121.476198,25.059759],"radiusM":78.5,"source":"osm","ref":"way/344208113"},
+      {"name":"永和綠寶石河濱公園","center":[121.508902,25.018979],"radiusM":114.4,"source":"osm","ref":"way/352454043"},
+      {"name":"西盛環保公園","center":[121.442659,25.021513],"radiusM":103.7,"source":"osm","ref":"way/344200571"},
+      {"name":"青年公園","center":[121.505507,25.022351],"radiusM":93.5,"source":"osm","ref":"way/262721113"}
+    ],
+    "gn-1670106": [
+      {"name":"景觀公園","center":[121.385741,24.950618],"radiusM":32.1,"source":"osm","ref":"way/232951684"},
+      {"name":"新北市客家文化園區","center":[121.359953,24.941143],"radiusM":33.5,"source":"osm","ref":"way/249362151"},
+      {"name":null,"center":[121.350654,24.936109],"radiusM":44.1,"source":"osm","ref":"way/454655660"},
+      {"name":null,"center":[121.397836,24.942576],"radiusM":45.4,"source":"osm","ref":"way/401945829"},
+      {"name":"心湖北側草皮","center":[121.368199,24.943577],"radiusM":36.8,"source":"osm","ref":"way/1317872969"}
+    ],
+    "gn-1670157": [
+      {"name":"北海岸沿海保護區","center":[121.484037,25.275421],"radiusM":535.6,"source":"osm","ref":"relation/7063878"},
+      {"name":"三芝旅遊服務中心","center":[121.508203,25.249354],"radiusM":44.1,"source":"osm","ref":"way/343713245"},
+      {"name":null,"center":[121.492661,25.255139],"radiusM":29.5,"source":"osm","ref":"way/816881698"}
+    ],
+    "gn-1670264": [
+      {"name":"臺中都會公園","center":[120.595791,24.209707],"radiusM":135,"source":"osm","ref":"way/314373925"},
+      {"name":"拍瀑拉水里社公園","center":[120.56315,24.198494],"radiusM":39,"source":"osm","ref":"way/353969853"},
+      {"name":"青山公園","center":[120.567183,24.225633],"radiusM":39.7,"source":"osm","ref":"way/338493512"},
+      {"name":"明秀公園","center":[120.573029,24.204326],"radiusM":38.6,"source":"osm","ref":"way/353991794"},
+      {"name":"六福公園","center":[120.57926,24.215896],"radiusM":40.5,"source":"osm","ref":"way/353991796"},
+      {"name":null,"center":[120.572655,24.196724],"radiusM":41.1,"source":"osm","ref":"way/1429501753"},
+      {"name":null,"center":[120.571675,24.193644],"radiusM":37.2,"source":"osm","ref":"way/1429501762"},
+      {"name":null,"center":[120.571275,24.195558],"radiusM":40.3,"source":"osm","ref":"way/1429501755"},
+      {"name":null,"center":[120.578205,24.225822],"radiusM":32.9,"source":"osm","ref":"way/405994676"},
+      {"name":"三鹿公園","center":[120.567717,24.201427],"radiusM":33.7,"source":"osm","ref":"way/557400336"}
+    ],
+    "gn-1670295": [
+      {"name":"彰雲嘉沿海保護區","center":[120.145433,23.392605],"radiusM":858.3,"source":"osm","ref":"relation/7073701"},
+      {"name":"好美寮自然保護區","center":[120.148138,23.367744],"radiusM":690.8,"source":"osm","ref":"relation/7073700"},
+      {"name":null,"center":[120.165163,23.380592],"radiusM":65.9,"source":"osm","ref":"way/967840596"},
+      {"name":"風華再現水環境公園二期","center":[120.161569,23.380609],"radiusM":91.4,"source":"osm","ref":"way/1531020786"},
+      {"name":null,"center":[120.145274,23.379813],"radiusM":47,"source":"osm","ref":"relation/10994414"},
+      {"name":"布袋海景公園","center":[120.148827,23.377846],"radiusM":88.5,"source":"osm","ref":"way/397647802"},
+      {"name":null,"center":[120.17965,23.391289],"radiusM":49.1,"source":"osm","ref":"way/1495222333"},
+      {"name":null,"center":[120.15203,23.380917],"radiusM":40.9,"source":"osm","ref":"way/626001430"},
+      {"name":null,"center":[120.147515,23.379153],"radiusM":42.8,"source":"osm","ref":"way/651129325"}
+    ],
+    "gn-1670310": [
+      {"name":"埔里鎮運動公園","center":[120.970054,23.970458],"radiusM":41.1,"source":"osm","ref":"relation/8051531"},
+      {"name":"藝文中心休憩園區","center":[120.971603,23.970822],"radiusM":54.5,"source":"osm","ref":"way/589259480"}
+    ],
+    "gn-1670436": [],
+    "gn-1670697": [
+      {"name":"萬景景觀","center":[120.5066,23.85902],"radiusM":89.6,"source":"osm","ref":"way/1027059835"},
+      {"name":"思恩公園","center":[120.525041,23.879286],"radiusM":40.4,"source":"osm","ref":"way/493509149"}
+    ],
+    "gn-1670826": [
+      {"name":"北港運動公園","center":[120.303852,23.576181],"radiusM":80.7,"source":"osm","ref":"way/370274825"},
+      {"name":"北港滯洪池","center":[120.277593,23.571879],"radiusM":50.3,"source":"osm","ref":"way/296426239"},
+      {"name":null,"center":[120.305922,23.564629],"radiusM":29,"source":"osm","ref":"way/473711856"}
+    ],
+    "gn-1670909": [
+      {"name":"瑞興溼地公園","center":[121.302742,24.915299],"radiusM":125.2,"source":"osm","ref":"way/380701111"},
+      {"name":"大湳森林公園","center":[121.300067,24.950493],"radiusM":82.8,"source":"osm","ref":"relation/7577042"},
+      {"name":"山豬湖自然生態公園","center":[121.306574,24.906082],"radiusM":45.3,"source":"osm","ref":"way/733880595"},
+      {"name":"大溪埔頂公園","center":[121.28217,24.908458],"radiusM":91,"source":"osm","ref":"way/263765113"},
+      {"name":"八德埤塘自然生態公園","center":[121.311451,24.94389],"radiusM":44.8,"source":"osm","ref":"way/427778849"},
+      {"name":"景觀土丘","center":[121.319306,24.925443],"radiusM":64.5,"source":"osm","ref":"way/547919641"},
+      {"name":"霄裡公園","center":[121.259613,24.932686],"radiusM":80.1,"source":"osm","ref":"way/366479970"},
+      {"name":"士校大池埤塘公園","center":[121.258845,24.940286],"radiusM":32.3,"source":"osm","ref":"way/343929209"},
+      {"name":"龍岡萬坪公園","center":[121.250842,24.932894],"radiusM":51.1,"source":"osm","ref":"relation/8367594"}
+    ],
+    "gn-1671444": [
+      {"name":"中原文創園區","center":[121.241418,24.964426],"radiusM":74,"source":"osm","ref":"way/123684883"},
+      {"name":"中山公園","center":[121.250643,24.986146],"radiusM":29.5,"source":"osm","ref":"way/110014786"},
+      {"name":null,"center":[121.238946,24.960296],"radiusM":67.7,"source":"osm","ref":"way/587183262"},
+      {"name":null,"center":[121.261335,24.97922],"radiusM":40.2,"source":"osm","ref":"way/485476343"},
+      {"name":null,"center":[121.281714,24.97511],"radiusM":40.1,"source":"osm","ref":"way/1115019062"},
+      {"name":"興仁親子公園","center":[121.263942,24.965324],"radiusM":41,"source":"osm","ref":"way/359497431"},
+      {"name":"龍山埤塘生態公園","center":[121.264824,24.975617],"radiusM":48.3,"source":"osm","ref":"way/1009207438"},
+      {"name":null,"center":[121.268011,24.96842],"radiusM":45.1,"source":"osm","ref":"way/431028375"},
+      {"name":null,"center":[121.258659,24.982874],"radiusM":41.9,"source":"osm","ref":"way/1020165606"}
+    ],
+    "gn-1671467": [
+      {"name":"迎風河濱公園","center":[121.569122,25.073228],"radiusM":158.9,"source":"osm","ref":"way/385941045"},
+      {"name":"美堤河濱公園","center":[121.560772,25.074805],"radiusM":116.3,"source":"osm","ref":"way/385941046"},
+      {"name":null,"center":[121.553824,25.070691],"radiusM":85.7,"source":"osm","ref":"way/498435008"},
+      {"name":"彩虹河濱公園","center":[121.57116,25.063463],"radiusM":84.8,"source":"osm","ref":"way/588528707"},
+      {"name":"觀山河濱公園","center":[121.570077,25.069946],"radiusM":83.3,"source":"osm","ref":"way/468371626"},
+      {"name":"南湖右岸河濱公園","center":[121.616002,25.065044],"radiusM":48.3,"source":"osm","ref":"way/43565999"},
+      {"name":"成美右岸河濱公園","center":[121.585671,25.055459],"radiusM":57.8,"source":"osm","ref":"way/588628968"},
+      {"name":"大湖公園","center":[121.602879,25.082655],"radiusM":52.6,"source":"osm","ref":"way/189784276"},
+      {"name":"內湖復育園區","center":[121.607899,25.061764],"radiusM":88.6,"source":"osm","ref":"way/596404742"},
+      {"name":"成美左岸河濱公園","center":[121.572055,25.051409],"radiusM":35.2,"source":"osm","ref":"way/596306247"}
+    ],
+    "gn-1671566": [
+      {"name":"921地震公園","center":[120.687384,23.925674],"radiusM":86.4,"source":"osm","ref":"way/388794044"},
+      {"name":"中山公園","center":[120.687681,23.910943],"radiusM":50.8,"source":"osm","ref":"way/293842558"}
+    ],
+    "gn-1671971": [
+      {"name":"貓貍山公園","center":[120.808967,24.555763],"radiusM":63,"source":"osm","ref":"way/367977358"},
+      {"name":"大倫國中分校用地","center":[120.823107,24.574626],"radiusM":83.4,"source":"osm","ref":"way/362337794"},
+      {"name":"貓裏喵親子公園","center":[120.838292,24.564351],"radiusM":35.3,"source":"osm","ref":"way/762496671"},
+      {"name":null,"center":[120.841364,24.577259],"radiusM":34.7,"source":"osm","ref":"way/694196792"}
+    ],
+    "gn-1672228": [
+      {"name":"案山濕地示範公園","center":[119.577729,23.554643],"radiusM":73.2,"source":"osm","ref":"way/629255840"},
+      {"name":"觀音亭海濱公園","center":[119.56257,23.569303],"radiusM":77.8,"source":"osm","ref":"relation/9532608"},
+      {"name":"雙湖園","center":[119.600838,23.55367],"radiusM":97.7,"source":"osm","ref":"relation/15885602"},
+      {"name":null,"center":[119.578165,23.586747],"radiusM":102.4,"source":"osm","ref":"way/727636518"},
+      {"name":"菊苑","center":[119.605294,23.55834],"radiusM":97.4,"source":"osm","ref":"way/559467144"},
+      {"name":"導航站台","center":[119.598783,23.554185],"radiusM":61.8,"source":"osm","ref":"way/674373599"},
+      {"name":"澎湖第三漁港國際廣場","center":[119.577528,23.567265],"radiusM":81.2,"source":"osm","ref":"way/699048148"},
+      {"name":"東衛石雕公園","center":[119.597624,23.571589],"radiusM":37.2,"source":"osm","ref":"way/559471176"},
+      {"name":null,"center":[119.579937,23.57635],"radiusM":38.2,"source":"osm","ref":"way/863661597"},
+      {"name":null,"center":[119.580992,23.576568],"radiusM":41.6,"source":"osm","ref":"way/863661475"}
+    ],
+    "gn-1672551": [
+      {"name":"石馬公園","center":[120.758609,23.726729],"radiusM":37.2,"source":"osm","ref":"way/1204827852"}
+    ],
+    "gn-1672869": [
+      {"name":"雲林湖本八色鳥野生動物重要棲息環境","center":[120.638006,23.745002],"radiusM":79.2,"source":"osm","ref":"relation/7022756"},
+      {"name":"養豬場","center":[120.604623,23.778763],"radiusM":51.1,"source":"osm","ref":"way/486617544"},
+      {"name":"林內紙蝶生態地景園區","center":[120.614674,23.763339],"radiusM":36,"source":"osm","ref":"way/650706664"},
+      {"name":"林內鄉減災公園","center":[120.611658,23.75069],"radiusM":34.7,"source":"osm","ref":"way/670512469"}
+    ],
+    "gn-1673816": [
+      {"name":"澄清湖風景區","center":[120.341803,22.660316],"radiusM":150.8,"source":"osm","ref":"relation/4783696"},
+      {"name":"高雄果嶺自然公園","center":[120.335843,22.665444],"radiusM":202.3,"source":"osm","ref":"relation/8211005"},
+      {"name":"衛武營都會公園","center":[120.339215,22.618927],"radiusM":103.4,"source":"osm","ref":"relation/8834161"},
+      {"name":"國立科學工藝博物館","center":[120.32204,22.638856],"radiusM":73.5,"source":"osm","ref":"way/205750104"},
+      {"name":"文化中心","center":[120.316634,22.627534],"radiusM":61.9,"source":"osm","ref":"way/108131874"},
+      {"name":"鳳山體育園區","center":[120.354447,22.622162],"radiusM":131.2,"source":"osm","ref":"way/1212673916"},
+      {"name":null,"center":[120.352304,22.607366],"radiusM":34.8,"source":"osm","ref":"way/937794635"},
+      {"name":"夢裡森林公園","center":[120.353077,22.667384],"radiusM":62.2,"source":"osm","ref":"relation/21893857"},
+      {"name":"頂明公園","center":[120.352162,22.586568],"radiusM":81.2,"source":"osm","ref":"way/351047317"},
+      {"name":"大東濕地公園","center":[120.364741,22.626388],"radiusM":76.1,"source":"osm","ref":"relation/8272461"}
+    ],
+    "gn-1673820": [
+      {"name":"壽山國家自然公園","center":[120.289003,22.675981],"radiusM":60.4,"source":"osm","ref":"relation/7014272"},
+      {"name":"舊鐵橋濕地","center":[120.428867,22.654195],"radiusM":270.5,"source":"osm","ref":"way/326363516"},
+      {"name":"高雄都會公園","center":[120.307315,22.73235],"radiusM":224.7,"source":"osm","ref":"way/197993473"},
+      {"name":"蓮池潭風景區","center":[120.301698,22.687603],"radiusM":58.3,"source":"osm","ref":"way/1286153138"},
+      {"name":"內惟埤文化園區","center":[120.282979,22.657535],"radiusM":80.6,"source":"osm","ref":"way/93837449"},
+      {"name":null,"center":[120.367234,22.576152],"radiusM":119.6,"source":"osm","ref":"relation/5461351"},
+      {"name":"雙湖森林公園","center":[120.332751,22.663874],"radiusM":78.3,"source":"osm","ref":"relation/8211006"}
+    ],
+    "gn-1674199": [
+      {"name":"宜蘭河濱公園","center":[121.757532,24.764867],"radiusM":76.8,"source":"osm","ref":"way/833514826"},
+      {"name":"宜蘭運動公園","center":[121.757137,24.74011],"radiusM":105.3,"source":"osm","ref":"way/85252668"},
+      {"name":"宜蘭市綠色生態公園","center":[121.760554,24.752047],"radiusM":35.9,"source":"osm","ref":"way/1206749086"},
+      {"name":"金山公園","center":[121.730185,24.748838],"radiusM":56.9,"source":"osm","ref":"way/961922241"},
+      {"name":"大草坪","center":[121.754564,24.738473],"radiusM":47.3,"source":"osm","ref":"way/457806018"},
+      {"name":"宜蘭中山公園","center":[121.753294,24.753453],"radiusM":58.2,"source":"osm","ref":"way/245319122"},
+      {"name":"員山同樂三角埤公園","center":[121.730221,24.766739],"radiusM":35.1,"source":"osm","ref":"way/1135830753"},
+      {"name":null,"center":[121.744058,24.749558],"radiusM":35.1,"source":"osm","ref":"way/547438310"},
+      {"name":null,"center":[121.739882,24.755848],"radiusM":28.2,"source":"osm","ref":"way/1595621283"},
+      {"name":null,"center":[121.747601,24.745383],"radiusM":35.6,"source":"osm","ref":"way/547390718"}
+    ],
+    "gn-1674504": [
+      {"name":"南濱公園","center":[121.60793,23.96377],"radiusM":64,"source":"osm","ref":"way/91242667"},
+      {"name":"美崙海濱公園","center":[121.621466,23.981445],"radiusM":48.4,"source":"osm","ref":"way/90964682"},
+      {"name":"北濱公園","center":[121.618085,23.977912],"radiusM":54.6,"source":"osm","ref":"way/91018424"},
+      {"name":"花蓮縣運動休閒園區","center":[121.585214,23.968442],"radiusM":82,"source":"osm","ref":"way/1338615008"},
+      {"name":null,"center":[121.625487,23.9763],"radiusM":65.3,"source":"osm","ref":"way/1234784154"},
+      {"name":"花崗山運動公園","center":[121.614393,23.977005],"radiusM":66.2,"source":"osm","ref":"way/1348964022"},
+      {"name":null,"center":[121.622139,23.978891],"radiusM":69.8,"source":"osm","ref":"way/1234784156"},
+      {"name":"東大門共融公園","center":[121.612634,23.971538],"radiusM":46.4,"source":"osm","ref":"way/1236763468"},
+      {"name":"陽光電城園區","center":[121.610741,23.972815],"radiusM":56.3,"source":"osm","ref":"relation/3326569"},
+      {"name":"公正新村 (已拆)","center":[121.618688,23.987017],"radiusM":38.2,"source":"osm","ref":"relation/20110550"}
+    ],
+    "gn-1674615": [
+      {"name":"亞泥休閒林園","center":[121.637233,24.136635],"radiusM":45,"source":"osm","ref":"way/655414781"},
+      {"name":null,"center":[121.627174,24.11953],"radiusM":29.3,"source":"osm","ref":"way/1274838975"},
+      {"name":"三棧槌球場","center":[121.615166,24.104924],"radiusM":29.6,"source":"osm","ref":"way/536538792"},
+      {"name":null,"center":[121.623421,24.11302],"radiusM":35,"source":"osm","ref":"way/1274850106"},
+      {"name":null,"center":[121.627156,24.111281],"radiusM":32.7,"source":"osm","ref":"way/1274856216"},
+      {"name":"新城公園","center":[121.649618,24.129069],"radiusM":38.6,"source":"osm","ref":"way/804059473"}
+    ],
+    "gn-1674975": [
+      {"name":"新港公園","center":[120.345362,23.552471],"radiusM":54.4,"source":"osm","ref":"way/422134064"}
+    ],
+    "gn-1675151": [
+      {"name":"青青草原","center":[120.934533,24.768816],"radiusM":175.5,"source":"osm","ref":"way/220360067"},
+      {"name":"十八尖山公園","center":[120.982316,24.792536],"radiusM":32.9,"source":"osm","ref":"way/220025982"},
+      {"name":null,"center":[120.971357,24.773523],"radiusM":51.4,"source":"osm","ref":"way/160953408"},
+      {"name":"高峰植物園","center":[120.985975,24.784331],"radiusM":79.6,"source":"osm","ref":"way/257146095"},
+      {"name":"新竹市濱海野生動物保護區","center":[120.916189,24.80879],"radiusM":91.6,"source":"osm","ref":"relation/7015019"},
+      {"name":"新竹公園","center":[120.978512,24.800592],"radiusM":73.7,"source":"osm","ref":"way/257131838"},
+      {"name":"國立陽明交大新竹光復校區西區公園","center":[120.993265,24.786826],"radiusM":33.3,"source":"osm","ref":"way/558811467"},
+      {"name":"靈隱寺公園","center":[120.972714,24.772132],"radiusM":89.3,"source":"osm","ref":"way/302192519"}
+    ],
+    "gn-1675170": [
+      {"name":"金門國家公園","center":[118.429362,24.442963],"radiusM":103.7,"source":"osm","ref":"relation/7042792"},
+      {"name":"中正公園","center":[118.425498,24.437164],"radiusM":44.8,"source":"osm","ref":"way/281058784"},
+      {"name":"中正紀念林","center":[118.431883,24.442947],"radiusM":66.7,"source":"osm","ref":"way/1450790638"},
+      {"name":"赤后山公園","center":[118.408692,24.439552],"radiusM":57,"source":"osm","ref":"way/1360929066"},
+      {"name":"太湖遊憩區","center":[118.428787,24.437314],"radiusM":42.5,"source":"osm","ref":"way/1450790637"},
+      {"name":"羅保田神父紀念公園","center":[118.419349,24.43802],"radiusM":41.3,"source":"osm","ref":"way/280413459"},
+      {"name":null,"center":[118.427474,24.451648],"radiusM":28.1,"source":"osm","ref":"way/1448333462"}
+    ],
+    "gn-1675232": [
+      {"name":"西螺大橋蝴蝶公園","center":[120.460734,23.806244],"radiusM":99,"source":"osm","ref":"way/1088627395"},
+      {"name":"西螺大橋公園","center":[120.46061,23.803526],"radiusM":67.5,"source":"osm","ref":"way/737213585"},
+      {"name":"森活武樹園區","center":[120.455536,23.806006],"radiusM":41.1,"source":"osm","ref":"way/1379643063"}
+    ],
+    "gn-1675281": [
+      {"name":"糖廠親子公園","center":[120.481419,23.948905],"radiusM":59.5,"source":"osm","ref":"way/557841994"},
+      {"name":"溪湖中央公園","center":[120.478515,23.948994],"radiusM":50.1,"source":"osm","ref":"way/917938616"},
+      {"name":"溪湖運動公園","center":[120.475461,23.962255],"radiusM":32.5,"source":"osm","ref":"way/469412791"}
+    ],
+    "gn-1675393": [
+      {"name":null,"center":[121.651028,25.066721],"radiusM":96,"source":"osm","ref":"way/539876891"},
+      {"name":"大公雞公園","center":[121.640125,25.076803],"radiusM":61.7,"source":"osm","ref":"way/515896352"},
+      {"name":null,"center":[121.648452,25.073908],"radiusM":41.5,"source":"osm","ref":"way/1423905236"},
+      {"name":null,"center":[121.647075,25.07381],"radiusM":49.2,"source":"osm","ref":"way/1423905235"},
+      {"name":null,"center":[121.645172,25.073261],"radiusM":31.4,"source":"osm","ref":"way/1423905233"},
+      {"name":null,"center":[121.658304,25.065199],"radiusM":37.1,"source":"osm","ref":"relation/4602171"},
+      {"name":"城中公園","center":[121.660416,25.073408],"radiusM":28.3,"source":"osm","ref":"relation/4599224"}
+    ],
+    "gn-1676242": [
+      {"name":"墾丁國家公園","center":[120.761905,22.006768],"radiusM":62.1,"source":"osm","ref":"relation/4129686"},
+      {"name":"特別景觀區","center":[120.757512,22.00776],"radiusM":51.6,"source":"osm","ref":"relation/7228699"},
+      {"name":"恆春鎮石牌公園","center":[120.742564,22.004689],"radiusM":47.7,"source":"osm","ref":"way/232206673"}
+    ],
+    "gn-1676682": [
+      {"name":"后里環保公園","center":[120.704338,24.287928],"radiusM":127.4,"source":"osm","ref":"way/427746160"},
+      {"name":"后里苗圃","center":[120.701114,24.288255],"radiusM":104.6,"source":"osm","ref":"way/427750636"},
+      {"name":"豐洲公園","center":[120.701304,24.266309],"radiusM":36.3,"source":"osm","ref":"way/692893300"}
+    ],
+    "gn-1676909": [
+      {"name":"二崙運動公園","center":[120.406831,23.775662],"radiusM":60.7,"source":"osm","ref":"relation/3438015"},
+      {"name":"二崙打牛湳公園","center":[120.400907,23.765365],"radiusM":51.9,"source":"osm","ref":"way/668365010"},
+      {"name":"定安綠化公園","center":[120.423869,23.7902],"radiusM":33.1,"source":"osm","ref":"way/1374619582"}
+    ],
+    "gn-1676914": [
+      {"name":"洪醒夫公園","center":[120.365928,23.893035],"radiusM":52.3,"source":"osm","ref":"way/297131838"},
+      {"name":"文教園區附設公園","center":[120.361658,23.896423],"radiusM":41.4,"source":"osm","ref":"way/556180421"},
+      {"name":"芳苑運動公園","center":[120.347093,23.907207],"radiusM":43.2,"source":"osm","ref":"way/480867299"}
+    ],
+    "gn-1677053": [
+      {"name":"頭前溪竹東生態公園","center":[121.091161,24.744603],"radiusM":100.1,"source":"osm","ref":"way/149557631"},
+      {"name":null,"center":[121.087692,24.729557],"radiusM":35.1,"source":"osm","ref":"way/544273822"}
+    ],
+    "gn-1677099": [
+      {"name":"國立台灣大學下坪熱帶植物園","center":[120.671778,23.774842],"radiusM":91.9,"source":"osm","ref":"way/336643422"},
+      {"name":"文四運動公園","center":[120.689604,23.755622],"radiusM":83.3,"source":"osm","ref":"way/371368620"},
+      {"name":null,"center":[120.673491,23.758378],"radiusM":53.9,"source":"osm","ref":"way/1009678741"},
+      {"name":"迦南美地生態教育園區","center":[120.692739,23.752673],"radiusM":57.9,"source":"osm","ref":"way/632062889"},
+      {"name":"竹山文化園區","center":[120.679994,23.747219],"radiusM":52.6,"source":"osm","ref":"way/626681818"},
+      {"name":null,"center":[120.689145,23.755657],"radiusM":37.3,"source":"osm","ref":"way/829255708"}
+    ],
+    "gn-1677112": [
+      {"name":"頭前溪河濱公園","center":[121.004366,24.816521],"radiusM":105.7,"source":"osm","ref":"way/446969351"},
+      {"name":null,"center":[121.018265,24.821028],"radiusM":76.9,"source":"osm","ref":"way/272762875"},
+      {"name":"頭前溪高灘地第二期","center":[121.009361,24.817659],"radiusM":70.7,"source":"osm","ref":"way/916588372"},
+      {"name":"頭前溪高灘地第一期","center":[121.004828,24.820479],"radiusM":31.9,"source":"osm","ref":"way/353985247"},
+      {"name":"民俗公園","center":[121.024261,24.811085],"radiusM":64.7,"source":"osm","ref":"way/380944540"},
+      {"name":null,"center":[121.027607,24.857636],"radiusM":84.7,"source":"osm","ref":"way/491609694"},
+      {"name":"鳳山溪麻園生態公園（荒廢）","center":[120.982096,24.855667],"radiusM":55.8,"source":"osm","ref":"way/488846567"},
+      {"name":null,"center":[121.019654,24.823938],"radiusM":86.5,"source":"osm","ref":"way/323405060"},
+      {"name":"福興空氣品質淨化區","center":[121.020478,24.821591],"radiusM":50.2,"source":"osm","ref":"way/871548895"},
+      {"name":"義民廟觀光大花園","center":[121.036535,24.844938],"radiusM":58.8,"source":"osm","ref":"way/327224564"}
+    ],
+    "gn-1678008": [
+      {"name":"莒光公園","center":[118.317483,24.428552],"radiusM":47.5,"source":"osm","ref":"way/281067887"},
+      {"name":"金城海濱公園","center":[118.309243,24.430392],"radiusM":70.3,"source":"osm","ref":"way/275481146"},
+      {"name":"石雕公園","center":[118.314988,24.426988],"radiusM":48.5,"source":"osm","ref":"way/275481534"},
+      {"name":"東門公園","center":[118.321351,24.432271],"radiusM":34.8,"source":"osm","ref":"relation/17721229"},
+      {"name":"榕園","center":[118.321357,24.44899],"radiusM":30.1,"source":"osm","ref":"way/344755813"},
+      {"name":null,"center":[118.323357,24.448939],"radiusM":34.2,"source":"osm","ref":"way/344755827"}
+    ],
+    "gn-1678228": [
+      {"name":null,"center":[121.717521,25.113552],"radiusM":172.6,"source":"osm","ref":"way/371550290"},
+      {"name":"和平島公園","center":[121.768373,25.161517],"radiusM":48.5,"source":"osm","ref":"relation/7210301"},
+      {"name":"天外天環保公園","center":[121.777558,25.121258],"radiusM":107.5,"source":"osm","ref":"way/748641089"},
+      {"name":null,"center":[121.722907,25.113191],"radiusM":103.8,"source":"osm","ref":"way/910937399"},
+      {"name":"暖暖運動公園","center":[121.740531,25.096423],"radiusM":65.6,"source":"osm","ref":"way/157708358"},
+      {"name":"中正公園","center":[121.750381,25.133231],"radiusM":35.4,"source":"osm","ref":"way/220817255"},
+      {"name":"星空草原活動區","center":[121.758176,25.112835],"radiusM":57.5,"source":"osm","ref":"way/389201608"},
+      {"name":"碧砂公園","center":[121.78425,25.146365],"radiusM":49.7,"source":"osm","ref":"way/253279116"},
+      {"name":null,"center":[121.724395,25.128274],"radiusM":29.2,"source":"osm","ref":"way/371444106"},
+      {"name":"碇內公園","center":[121.754242,25.095481],"radiusM":44.5,"source":"osm","ref":"way/221596551"}
+    ],
+    "gn-1678836": [
+      {"name":"北香湖公園","center":[120.445615,23.493991],"radiusM":101.8,"source":"osm","ref":"way/357023758"},
+      {"name":"嘉義公園","center":[120.465807,23.480981],"radiusM":82.1,"source":"osm","ref":"way/263449317"},
+      {"name":"港坪運動公園","center":[120.422143,23.477502],"radiusM":132.2,"source":"osm","ref":"way/263740646"},
+      {"name":"河濱運動公園","center":[120.461345,23.458054],"radiusM":49.2,"source":"osm","ref":"way/263742488"},
+      {"name":"嘉義樹木園(植物園)","center":[120.468499,23.482524],"radiusM":49.4,"source":"osm","ref":"way/320329907"},
+      {"name":"阿里山林業村林業藝術園區","center":[120.449876,23.487277],"radiusM":106.4,"source":"osm","ref":"way/320807049"},
+      {"name":"都會森林公園","center":[120.47158,23.482599],"radiusM":84.8,"source":"osm","ref":"way/320329915"},
+      {"name":"二二八國家紀念公園","center":[120.414351,23.465605],"radiusM":67.8,"source":"osm","ref":"way/257941527"},
+      {"name":"埤仔頭植物園","center":[120.448715,23.490639],"radiusM":73.5,"source":"osm","ref":"way/357023705"},
+      {"name":"文化公園","center":[120.450941,23.474738],"radiusM":65.7,"source":"osm","ref":"way/163108598"}
+    ],
+    "gn-1679047": [
+      {"name":"八大森林遊樂園","center":[120.55995,22.546149],"radiusM":87.2,"source":"osm","ref":"way/1408210437"},
+      {"name":"潮好玩幸福村","center":[120.539028,22.532887],"radiusM":40.8,"source":"osm","ref":"relation/8902559"},
+      {"name":"中山公園","center":[120.550874,22.54641],"radiusM":64,"source":"osm","ref":"way/355039755"},
+      {"name":"潮州運動公園","center":[120.548189,22.544792],"radiusM":73.3,"source":"osm","ref":"way/224987275"}
+    ],
+    "gn-1679136": [
+      {"name":null,"center":[120.597036,24.066715],"radiusM":97.3,"source":"osm","ref":"way/1236256989"},
+      {"name":"彰化市景觀公園","center":[120.555187,24.100481],"radiusM":30.5,"source":"osm","ref":"way/558400631"},
+      {"name":null,"center":[120.568555,24.095167],"radiusM":67,"source":"osm","ref":"way/1236256993"},
+      {"name":"香山步道東方公園","center":[120.594318,24.063216],"radiusM":36.6,"source":"osm","ref":"way/1117297252"},
+      {"name":null,"center":[120.584064,24.080071],"radiusM":44.9,"source":"osm","ref":"way/337767000"}
+    ],
+    "gn-1993459": [
+      {"name":null,"center":[120.554367,24.0664],"radiusM":73.2,"source":"osm","ref":"way/273229802"},
+      {"name":"華陽公園","center":[120.556136,24.068378],"radiusM":99,"source":"osm","ref":"way/311693212"},
+      {"name":null,"center":[120.529053,24.085735],"radiusM":56.1,"source":"osm","ref":"way/1236256997"},
+      {"name":"延和公園","center":[120.539321,24.05997],"radiusM":53,"source":"osm","ref":"way/604006801"},
+      {"name":null,"center":[120.538378,24.052137],"radiusM":63.2,"source":"osm","ref":"way/282209386"},
+      {"name":"延平公園","center":[120.541213,24.065461],"radiusM":46.2,"source":"osm","ref":"way/232498206"},
+      {"name":"八卦山自然生態園區","center":[120.550558,24.078052],"radiusM":43,"source":"osm","ref":"way/1328723392"}
+    ],
+    "gn-6696918": [
+      {"name":"南昌森林運動公園","center":[121.312828,25.020577],"radiusM":73.6,"source":"osm","ref":"way/263930033"},
+      {"name":"陽明運動公園","center":[121.308738,24.981439],"radiusM":70.7,"source":"osm","ref":"way/170132360"},
+      {"name":"桃園藝文廣場","center":[121.299496,25.017479],"radiusM":83.3,"source":"osm","ref":"way/256114883"},
+      {"name":null,"center":[121.284992,24.976952],"radiusM":84.7,"source":"osm","ref":"way/1115019063"},
+      {"name":"風禾公園","center":[121.290896,25.001601],"radiusM":34.4,"source":"osm","ref":"way/377403891"},
+      {"name":"玉山公園","center":[121.300903,24.982163],"radiusM":37.2,"source":"osm","ref":"relation/3789389"},
+      {"name":"三民運動公園","center":[121.319666,25.001133],"radiusM":36.4,"source":"osm","ref":"way/129526738"},
+      {"name":null,"center":[121.276384,25.019537],"radiusM":33.5,"source":"osm","ref":"way/726027394"}
+    ],
+    "gn-7601921": [
+      {"name":"虎山公園","center":[120.698737,23.950854],"radiusM":91.3,"source":"osm","ref":"way/307401620"},
+      {"name":"中興新村921重建紀念公園","center":[120.687726,23.957317],"radiusM":64.6,"source":"osm","ref":"way/468282557"},
+      {"name":null,"center":[120.667444,23.949433],"radiusM":46.7,"source":"osm","ref":"way/1435589081"},
+      {"name":null,"center":[120.668453,23.947947],"radiusM":51.6,"source":"osm","ref":"way/1435589077"},
+      {"name":null,"center":[120.669966,23.948325],"radiusM":33.3,"source":"osm","ref":"way/1435589083"},
+      {"name":"省政府資料館前遊憩廣場","center":[120.687047,23.956237],"radiusM":42.9,"source":"osm","ref":"way/468282558"},
+      {"name":"光華公園(兒童公園)","center":[120.693741,23.949172],"radiusM":34.1,"source":"osm","ref":"way/283054062"}
+    ]
+  }
+}

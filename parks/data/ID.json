@@ -1,0 +1,1742 @@
+{
+  "version": 1,
+  "country": "ID",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11919949": [],
+    "gn-1213442": [],
+    "gn-1213493": [],
+    "gn-1213495": [],
+    "gn-1213500": [
+      {"name":"Alun-alun Tebing Tinggi","center":[99.162759,3.327076],"radiusM":35.1,"source":"osm","ref":"way/29984471"}
+    ],
+    "gn-1213504": [],
+    "gn-1213530": [],
+    "gn-1213547": [
+      {"name":null,"center":[99.812589,2.963856],"radiusM":87.4,"source":"osm","ref":"way/598472696"},
+      {"name":null,"center":[99.799831,2.964299],"radiusM":74,"source":"osm","ref":"way/639474723"},
+      {"name":null,"center":[99.801367,2.964069],"radiusM":53.5,"source":"osm","ref":"way/639474721"}
+    ],
+    "gn-1213614": [
+      {"name":null,"center":[98.634367,3.589384],"radiusM":39.9,"source":"osm","ref":"way/560165284"}
+    ],
+    "gn-1213655": [
+      {"name":"Alun-Alun T. Amir Hamzah (Tribun)","center":[98.446332,3.743406],"radiusM":57.4,"source":"osm","ref":"way/744592079"},
+      {"name":"Taman Budaya T. Amir Hamzah","center":[98.448576,3.744227],"radiusM":58.8,"source":"osm","ref":"way/744807057"}
+    ],
+    "gn-1213713": [],
+    "gn-1213721": [],
+    "gn-1213821": [],
+    "gn-1213840": [
+      {"name":"Taman Rekreasi Sidikalang","center":[98.314239,2.74316],"radiusM":41.7,"source":"osm","ref":"way/1052211231"},
+      {"name":"Lapangan Sudirman","center":[98.31539,2.749778],"radiusM":28.5,"source":"osm","ref":"way/1052209717"}
+    ],
+    "gn-1213855": [],
+    "gn-1214026": [
+      {"name":null,"center":[95.327135,5.900072],"radiusM":38.4,"source":"osm","ref":"way/630294491"},
+      {"name":null,"center":[95.32497,5.891507],"radiusM":36.9,"source":"osm","ref":"way/630294494"}
+    ],
+    "gn-1214055": [],
+    "gn-1214073": [],
+    "gn-1214189": [
+      {"name":null,"center":[98.887475,3.649285],"radiusM":170.9,"source":"osm","ref":"way/807818972"},
+      {"name":null,"center":[98.872839,3.627066],"radiusM":134,"source":"osm","ref":"way/807818979"},
+      {"name":null,"center":[98.872816,3.639016],"radiusM":49.6,"source":"osm","ref":"way/367604054"},
+      {"name":null,"center":[98.88871,3.646841],"radiusM":87,"source":"osm","ref":"way/807818971"},
+      {"name":null,"center":[98.882369,3.648626],"radiusM":50.8,"source":"osm","ref":"way/367604059"},
+      {"name":null,"center":[98.888533,3.643754],"radiusM":77,"source":"osm","ref":"way/807818976"},
+      {"name":null,"center":[98.862053,3.628186],"radiusM":49.1,"source":"osm","ref":"way/367604060"},
+      {"name":null,"center":[98.876779,3.64299],"radiusM":49,"source":"osm","ref":"way/367604056"},
+      {"name":null,"center":[98.893587,3.64946],"radiusM":29.7,"source":"osm","ref":"way/807818973"},
+      {"name":null,"center":[98.865417,3.631544],"radiusM":47.7,"source":"osm","ref":"way/367604052"}
+    ],
+    "gn-1214191": [],
+    "gn-1214204": [
+      {"name":"Taman Bahagia","center":[99.075165,2.961843],"radiusM":36.2,"source":"osm","ref":"way/630288052"},
+      {"name":"Taman Sangnaualuh","center":[99.061104,2.957182],"radiusM":54.4,"source":"osm","ref":"way/615164555"},
+      {"name":"Lapangan Adam Malik","center":[99.059655,2.955866],"radiusM":31.2,"source":"osm","ref":"way/516981413"},
+      {"name":null,"center":[99.076327,2.97119],"radiusM":41.3,"source":"osm","ref":"way/630288047"},
+      {"name":"Lapangan Horbo","center":[99.06853,2.944219],"radiusM":31.8,"source":"osm","ref":"way/630288051"},
+      {"name":null,"center":[99.045159,2.968286],"radiusM":30,"source":"osm","ref":"way/1307483297"}
+    ],
+    "gn-1214256": [],
+    "gn-1214294": [],
+    "gn-1214302": [],
+    "gn-1214369": [],
+    "gn-1214488": [],
+    "gn-1214520": [
+      {"name":null,"center":[98.71181,3.63785],"radiusM":307,"source":"osm","ref":"way/599382297"},
+      {"name":"Taman Cadika Pramuka","center":[98.657658,3.52984],"radiusM":108,"source":"osm","ref":"way/549181776"},
+      {"name":null,"center":[98.63479,3.640983],"radiusM":178.3,"source":"osm","ref":"way/605663019"},
+      {"name":"Kebun Binatang Medan","center":[98.644447,3.482432],"radiusM":223.5,"source":"osm","ref":"way/288138764"},
+      {"name":null,"center":[98.706721,3.638703],"radiusM":166.3,"source":"osm","ref":"way/599382287"},
+      {"name":null,"center":[98.66529,3.552701],"radiusM":37.4,"source":"osm","ref":"way/416015985"},
+      {"name":null,"center":[98.680259,3.56423],"radiusM":116.6,"source":"osm","ref":"way/416015982"},
+      {"name":null,"center":[98.700392,3.636008],"radiusM":53.1,"source":"osm","ref":"way/288679927"},
+      {"name":"Lapangan Merdeka","center":[98.678597,3.590468],"radiusM":91.3,"source":"osm","ref":"way/28896327"},
+      {"name":null,"center":[98.679161,3.566235],"radiusM":68,"source":"osm","ref":"way/416015975"}
+    ],
+    "gn-1214658": [
+      {"name":null,"center":[97.129143,5.149606],"radiusM":83.8,"source":"osm","ref":"way/406732373"},
+      {"name":null,"center":[97.122129,5.172473],"radiusM":71.1,"source":"osm","ref":"way/375369065"},
+      {"name":null,"center":[97.125714,5.169568],"radiusM":43.7,"source":"osm","ref":"way/375369066"},
+      {"name":null,"center":[97.142068,5.178912],"radiusM":33.3,"source":"osm","ref":"relation/3995379"},
+      {"name":null,"center":[97.120505,5.175693],"radiusM":33,"source":"osm","ref":"way/380044355"},
+      {"name":"Lapangan Hiraq","center":[97.143196,5.179528],"radiusM":29.5,"source":"osm","ref":"way/300163859"}
+    ],
+    "gn-1214724": [
+      {"name":"Taman Hutan Kota Langsa","center":[97.943259,4.491256],"radiusM":60.7,"source":"osm","ref":"way/1050226927"},
+      {"name":null,"center":[97.997101,4.474064],"radiusM":109.6,"source":"osm","ref":"way/1499799245"},
+      {"name":null,"center":[97.981428,4.477917],"radiusM":47.4,"source":"osm","ref":"way/1459953886"},
+      {"name":null,"center":[97.994389,4.474043],"radiusM":62.3,"source":"osm","ref":"way/1499799259"},
+      {"name":null,"center":[97.994606,4.472905],"radiusM":44,"source":"osm","ref":"way/1499799260"},
+      {"name":null,"center":[97.995616,4.473958],"radiusM":33.2,"source":"osm","ref":"way/1499799261"}
+    ],
+    "gn-1214776": [],
+    "gn-1214800": [
+      {"name":"Suaka Margasatwa Karang Gading dan Langkat Timur Laut","center":[98.632213,3.864064],"radiusM":830.4,"source":"osm","ref":"relation/8624264"}
+    ],
+    "gn-1214882": [
+      {"name":"Alun-Alun Kisaran","center":[99.610232,2.993335],"radiusM":84.3,"source":"osm","ref":"way/1049243915"},
+      {"name":null,"center":[99.610513,2.990473],"radiusM":52.3,"source":"osm","ref":"way/1049243921"}
+    ],
+    "gn-1214965": [],
+    "gn-1215102": [
+      {"name":null,"center":[97.625508,1.280321],"radiusM":37.6,"source":"osm","ref":"way/294641007"}
+    ],
+    "gn-1215199": [
+      {"name":null,"center":[98.684784,3.487596],"radiusM":34.6,"source":"osm","ref":"way/551205684"},
+      {"name":null,"center":[98.663715,3.511168],"radiusM":41.1,"source":"osm","ref":"way/585462754"},
+      {"name":null,"center":[98.687048,3.51342],"radiusM":39.8,"source":"osm","ref":"way/548465446"},
+      {"name":null,"center":[98.682375,3.521228],"radiusM":28.8,"source":"osm","ref":"way/548011136"},
+      {"name":null,"center":[98.669978,3.505931],"radiusM":30.4,"source":"osm","ref":"way/577816301"}
+    ],
+    "gn-1215326": [],
+    "gn-1215350": [],
+    "gn-1215355": [
+      {"name":"Lapangan Sepak Bola Mapolresta BInjai","center":[98.483606,3.597724],"radiusM":62.7,"source":"osm","ref":"way/360811024"},
+      {"name":"Lapangan Merdeka","center":[98.481401,3.603259],"radiusM":54.1,"source":"osm","ref":"way/204963066"},
+      {"name":null,"center":[98.506689,3.603643],"radiusM":59.2,"source":"osm","ref":"way/639501094"},
+      {"name":null,"center":[98.500174,3.601958],"radiusM":32.5,"source":"osm","ref":"way/639501096"},
+      {"name":"Lapangan Olahraga Perguruan Ahmad Yani Binjai","center":[98.492384,3.615199],"radiusM":29.3,"source":"osm","ref":"way/204967346"}
+    ],
+    "gn-1215395": [
+      {"name":null,"center":[98.511282,3.198341],"radiusM":68.1,"source":"osm","ref":"way/1054401094"}
+    ],
+    "gn-1215412": [],
+    "gn-1215468": [],
+    "gn-1215498": [],
+    "gn-1215502": [
+      {"name":"Blang Padang","center":[95.313423,5.550629],"radiusM":76.2,"source":"osm","ref":"way/275535074"},
+      {"name":"Taman Ratu Safiatuddin","center":[95.337971,5.570229],"radiusM":89.9,"source":"osm","ref":"way/309573030"},
+      {"name":null,"center":[95.318931,5.543949],"radiusM":38.7,"source":"osm","ref":"way/638604254"},
+      {"name":"Taman Budaya Aceh","center":[95.315371,5.545081],"radiusM":32.1,"source":"osm","ref":"way/341400686"},
+      {"name":"Hutan Kota Peulanggahan","center":[95.310782,5.562765],"radiusM":73.7,"source":"osm","ref":"way/1517084349"},
+      {"name":null,"center":[95.321666,5.523909],"radiusM":53.1,"source":"osm","ref":"way/330738623"},
+      {"name":"Taman Edukasi Tsunami","center":[95.306686,5.546728],"radiusM":40.1,"source":"osm","ref":"way/212381906"},
+      {"name":null,"center":[95.325277,5.523658],"radiusM":30,"source":"osm","ref":"way/330738637"},
+      {"name":"Taman Sari","center":[95.315926,5.545866],"radiusM":28.4,"source":"osm","ref":"way/303390566"},
+      {"name":null,"center":[95.32442,5.525185],"radiusM":37,"source":"osm","ref":"way/330738639"}
+    ],
+    "gn-13405902": [],
+    "gn-13645283": [
+      {"name":null,"center":[115.1855,-8.615533],"radiusM":40.5,"source":"osm","ref":"way/1089361345"},
+      {"name":null,"center":[115.162499,-8.623999],"radiusM":28.9,"source":"osm","ref":"way/1348720157"},
+      {"name":null,"center":[115.184643,-8.64304],"radiusM":36.7,"source":"osm","ref":"way/1090944601"},
+      {"name":null,"center":[115.160993,-8.644925],"radiusM":30.6,"source":"osm","ref":"way/1093714254"}
+    ],
+    "gn-13680164": [
+      {"name":"Plaza Bhinneka Tunggal Ika","center":[116.707999,-0.972349],"radiusM":71.9,"source":"osm","ref":"way/1252135630"},
+      {"name":"Taman Kusuma Bangsa","center":[116.703799,-0.966572],"radiusM":71.6,"source":"osm","ref":"way/1256762871"},
+      {"name":"Plaza Seremoni","center":[116.700066,-0.962944],"radiusM":77.1,"source":"osm","ref":"way/1252151803"}
+    ],
+    "gn-1621177": [
+      {"name":"Taman Wisdom Park UGM","center":[110.38474,-7.769619],"radiusM":62.3,"source":"osm","ref":"way/1388723257"},
+      {"name":"Alun Alun Kidul","center":[110.363204,-7.811861],"radiusM":52.7,"source":"osm","ref":"way/550611994"},
+      {"name":"Taman Pintar Yogyakarta","center":[110.367836,-7.801059],"radiusM":29.5,"source":"osm","ref":"way/779341108"},
+      {"name":"Lapangan Pancasila","center":[110.377383,-7.771425],"radiusM":44.1,"source":"osm","ref":"way/120379355"},
+      {"name":null,"center":[110.371773,-7.761809],"radiusM":28.5,"source":"osm","ref":"way/923600625"}
+    ],
+    "gn-1621395": [
+      {"name":"Alun-Alun Wonosobo","center":[109.903353,-7.358844],"radiusM":60.4,"source":"osm","ref":"way/246702707"}
+    ],
+    "gn-1621399": [
+      {"name":"Lapangan Lebakbulus","center":[110.596158,-7.96752],"radiusM":39.8,"source":"osm","ref":"way/993616198"},
+      {"name":"Alun-Alun Wonosari","center":[110.60084,-7.964994],"radiusM":36,"source":"osm","ref":"way/307380869"}
+    ],
+    "gn-1621416": [
+      {"name":"TAMAN MAKAM PAHLAWAN","center":[109.598923,-6.989517],"radiusM":70.5,"source":"osm","ref":"way/802359627"}
+    ],
+    "gn-1621439": [],
+    "gn-1621520": [
+      {"name":"Lapangan Pekuncen","center":[109.624849,-6.890174],"radiusM":36.9,"source":"osm","ref":"way/637416800"},
+      {"name":"Lapangan Galih","center":[109.619884,-6.89743],"radiusM":37.6,"source":"osm","ref":"way/637422590"}
+    ],
+    "gn-1621613": [
+      {"name":null,"center":[108.489655,-6.707034],"radiusM":35.3,"source":"osm","ref":"way/464062658"},
+      {"name":"Tropikana Waterpark","center":[108.502174,-6.702305],"radiusM":32.3,"source":"osm","ref":"way/1416964733"}
+    ],
+    "gn-1621655": [],
+    "gn-1621659": [],
+    "gn-1621678": [],
+    "gn-1621884": [
+      {"name":"Watampone Green Epicentrum","center":[120.327753,-4.543597],"radiusM":48.1,"source":"osm","ref":"way/286547850"},
+      {"name":"Taman Bunga","center":[120.328027,-4.538126],"radiusM":32.8,"source":"osm","ref":"way/427064522"},
+      {"name":"Lapangan Merdeka Bone","center":[120.327517,-4.538981],"radiusM":30.9,"source":"osm","ref":"way/427064224"}
+    ],
+    "gn-1622090": [],
+    "gn-1622138": [],
+    "gn-1622167": [
+      {"name":null,"center":[138.945512,-4.0759],"radiusM":108.9,"source":"osm","ref":"way/587119553"},
+      {"name":null,"center":[138.946695,-4.08632],"radiusM":104.3,"source":"osm","ref":"way/585339881"},
+      {"name":null,"center":[138.938825,-4.108383],"radiusM":43.1,"source":"osm","ref":"way/587062742"},
+      {"name":null,"center":[138.960141,-4.10906],"radiusM":65.6,"source":"osm","ref":"way/586783471"},
+      {"name":null,"center":[138.944601,-4.111967],"radiusM":70.1,"source":"osm","ref":"way/586783505"},
+      {"name":null,"center":[138.929087,-4.08817],"radiusM":86.1,"source":"osm","ref":"way/587062799"},
+      {"name":null,"center":[138.960571,-4.083932],"radiusM":78.1,"source":"osm","ref":"way/589148134"},
+      {"name":null,"center":[138.945948,-4.117085],"radiusM":63.2,"source":"osm","ref":"way/586813074"},
+      {"name":null,"center":[138.957293,-4.107157],"radiusM":38.8,"source":"osm","ref":"way/586783470"},
+      {"name":null,"center":[138.949641,-4.114139],"radiusM":44.7,"source":"osm","ref":"way/586783501"}
+    ],
+    "gn-1622293": [
+      {"name":"Cagar Alam Pulau Waigeo Barat","center":[130.501124,-0.231935],"radiusM":1823.4,"source":"osm","ref":"relation/14706641"}
+    ],
+    "gn-1622318": [],
+    "gn-1622552": [
+      {"name":"Club House Jakarta Garden City","center":[106.956363,-6.177451],"radiusM":64,"source":"osm","ref":"way/415389259"},
+      {"name":"Hutan Kota Satria","center":[106.966702,-6.184252],"radiusM":29.5,"source":"osm","ref":"way/1558732211"}
+    ],
+    "gn-1622636": [
+      {"name":"Efrata Retreat & Camping Hill","center":[110.380574,-7.124494],"radiusM":60.2,"source":"osm","ref":"way/1354004120"},
+      {"name":"Wisata Watu Gunung","center":[110.388344,-7.130079],"radiusM":45.7,"source":"osm","ref":"way/1355115751"},
+      {"name":null,"center":[110.398188,-7.13294],"radiusM":29.5,"source":"osm","ref":"way/1411592882"},
+      {"name":null,"center":[110.395791,-7.110676],"radiusM":37.3,"source":"osm","ref":"way/1462021702"},
+      {"name":"Tourism Village Lerep","center":[110.38234,-7.134451],"radiusM":34.1,"source":"osm","ref":"way/1168914690"},
+      {"name":null,"center":[110.41409,-7.113941],"radiusM":40.3,"source":"osm","ref":"way/605152965"},
+      {"name":"The Fountain Waterpark","center":[110.395519,-7.115796],"radiusM":30.7,"source":"osm","ref":"way/1411254366"}
+    ],
+    "gn-1622786": [
+      {"name":null,"center":[119.396923,-5.153649],"radiusM":132.7,"source":"osm","ref":"way/820924566"},
+      {"name":"Benteng Somba Opu","center":[119.403194,-5.190447],"radiusM":65.6,"source":"osm","ref":"way/1507151882"},
+      {"name":null,"center":[119.499773,-5.200874],"radiusM":124.1,"source":"osm","ref":"way/818092176"},
+      {"name":null,"center":[119.402467,-5.154998],"radiusM":61.7,"source":"osm","ref":"way/819507756"},
+      {"name":"Pantai Akkarena","center":[119.387606,-5.173291],"radiusM":48.7,"source":"osm","ref":"way/1507152146"},
+      {"name":"Lapangan Karebosi","center":[119.412151,-5.1339],"radiusM":60.1,"source":"osm","ref":"way/818993772"},
+      {"name":null,"center":[119.447811,-5.185473],"radiusM":97,"source":"osm","ref":"way/186592989"},
+      {"name":"Pacuan Kuda Dg Tata (YOSS)","center":[119.42551,-5.184443],"radiusM":37.8,"source":"osm","ref":"way/886411212"},
+      {"name":null,"center":[119.493265,-5.208198],"radiusM":110.5,"source":"osm","ref":"way/818159969"},
+      {"name":null,"center":[119.458969,-5.191798],"radiusM":60.2,"source":"osm","ref":"way/221918182"}
+    ],
+    "gn-1622846": [
+      {"name":null,"center":[115.278348,-8.515817],"radiusM":33.8,"source":"osm","ref":"relation/9732593"}
+    ],
+    "gn-1623080": [
+      {"name":"Taman Aloon Aloon Tulungagung","center":[111.900646,-8.064803],"radiusM":45.2,"source":"osm","ref":"way/664579528"}
+    ],
+    "gn-1623096": [],
+    "gn-1623180": [
+      {"name":"Alun-Alun Kabupaten Tuban","center":[112.064855,-6.895446],"radiusM":42.1,"source":"osm","ref":"relation/21938982"},
+      {"name":null,"center":[112.057199,-6.896809],"radiusM":35.9,"source":"osm","ref":"relation/14368934"},
+      {"name":null,"center":[112.042575,-6.893914],"radiusM":30.9,"source":"osm","ref":"relation/14275479"},
+      {"name":"Taman Makam Pahlawan Ronggolawe Tuban","center":[112.069061,-6.903825],"radiusM":39.1,"source":"osm","ref":"relation/14453254"}
+    ],
+    "gn-1623197": [
+      {"name":null,"center":[132.750146,-5.63521],"radiusM":103.1,"source":"osm","ref":"way/1082249855"},
+      {"name":null,"center":[132.750743,-5.635857],"radiusM":45.2,"source":"osm","ref":"way/1082249851"},
+      {"name":null,"center":[132.749506,-5.6355],"radiusM":55.1,"source":"osm","ref":"way/1082249847"},
+      {"name":"RTP Pantai Kiom","center":[132.742309,-5.640812],"radiusM":28.4,"source":"osm","ref":"way/1082079034"}
+    ],
+    "gn-1623223": [],
+    "gn-1623251": [
+      {"name":"Stadion Menak Sopal Trenggalek","center":[111.704843,-8.072992],"radiusM":56.3,"source":"osm","ref":"way/522842378"},
+      {"name":"Trenggalek Agropark","center":[111.706383,-8.060887],"radiusM":39.8,"source":"osm","ref":"way/998580437"}
+    ],
+    "gn-1623424": [
+      {"name":"Benteng Moraya","center":[124.909961,1.290025],"radiusM":32,"source":"osm","ref":"way/1299818274"}
+    ],
+    "gn-1623446": [],
+    "gn-1623502": [
+      {"name":"Cagar Alam Gunung Dako","center":[120.842846,1.047896],"radiusM":96.3,"source":"osm","ref":"way/776893468"}
+    ],
+    "gn-1623651": [],
+    "gn-1623772": [],
+    "gn-1623834": [],
+    "gn-1624041": [
+      {"name":null,"center":[127.368624,0.763534],"radiusM":60.7,"source":"osm","ref":"way/386067734"},
+      {"name":null,"center":[127.372619,0.776357],"radiusM":28.6,"source":"osm","ref":"way/392474575"},
+      {"name":"Lapangan Salero","center":[127.385537,0.800282],"radiusM":32.2,"source":"osm","ref":"way/392335119"},
+      {"name":"Landmark Park Ternate City","center":[127.388927,0.785517],"radiusM":28.9,"source":"osm","ref":"way/683860486"}
+    ],
+    "gn-1624058": [],
+    "gn-1624196": [],
+    "gn-1624494": [
+      {"name":"PAI Park","center":[109.147345,-6.848593],"radiusM":62.5,"source":"osm","ref":"way/758468763"},
+      {"name":null,"center":[109.151864,-6.85383],"radiusM":51.2,"source":"osm","ref":"way/776727727"},
+      {"name":null,"center":[109.150904,-6.852142],"radiusM":47,"source":"osm","ref":"way/776727726"},
+      {"name":"Lapangan Sepak Bola Kecamatan Margadana, Kota Tegal","center":[109.101844,-6.866934],"radiusM":42.8,"source":"osm","ref":"way/1180735702"}
+    ],
+    "gn-1624545": [],
+    "gn-1624647": [
+      {"name":"Kompleks Olahraga Dadaha","center":[108.220427,-7.337779],"radiusM":68,"source":"osm","ref":"way/1527262362"},
+      {"name":"Alun-Alun Tasikmalaya","center":[108.224351,-7.326299],"radiusM":35.5,"source":"osm","ref":"way/301420345"}
+    ],
+    "gn-1624668": [
+      {"name":null,"center":[109.158354,-6.930562],"radiusM":37.3,"source":"osm","ref":"way/865135444"}
+    ],
+    "gn-1624725": [
+      {"name":null,"center":[117.573291,3.326894],"radiusM":31.1,"source":"osm","ref":"way/798812501"},
+      {"name":"Taman Berlabuh","center":[117.592096,3.286422],"radiusM":36.9,"source":"osm","ref":"way/894711892"}
+    ],
+    "gn-1624827": [
+      {"name":"Kebun Raya Bunda Hayati","center":[117.382193,2.844968],"radiusM":229.7,"source":"osm","ref":"way/1308395266"},
+      {"name":"Lapangan Agatish","center":[117.374524,2.840744],"radiusM":48.1,"source":"osm","ref":"way/1293613770"}
+    ],
+    "gn-1624863": [
+      {"name":"Alun Alun Tepi Laut","center":[104.438924,0.92966],"radiusM":54.7,"source":"osm","ref":"way/549363930"},
+      {"name":"lapangan aisyah sulaiman","center":[104.444255,0.916069],"radiusM":60.4,"source":"osm","ref":"way/773805553"},
+      {"name":"Taman Aisyah Sulaiman","center":[104.444255,0.916069],"radiusM":60.4,"source":"osm","ref":"way/545327180"},
+      {"name":null,"center":[104.453296,0.928279],"radiusM":31.6,"source":"osm","ref":"way/758438533"},
+      {"name":"Taman Masjid Dompak","center":[104.453918,0.884778],"radiusM":45.3,"source":"osm","ref":"way/758438540"},
+      {"name":"Anjung Cahaya","center":[104.437116,0.92584],"radiusM":30.6,"source":"osm","ref":"way/1131548079"},
+      {"name":"Lapangan Pamedan","center":[104.463496,0.90817],"radiusM":53,"source":"osm","ref":"way/1205893940"}
+    ],
+    "gn-1624877": [],
+    "gn-1624917": [
+      {"name":"PKOR Way Halim (way/564005420)","center":[105.279778,-5.381496],"radiusM":118.7,"source":"osm","ref":"way/564005420"},
+      {"name":"PKOR Way Halim (way/806283375)","center":[105.279544,-5.378809],"radiusM":102.7,"source":"osm","ref":"way/806283375"},
+      {"name":"Perum Taman Bukit Bakung Indah","center":[105.247428,-5.456582],"radiusM":49.7,"source":"osm","ref":"way/770580148"},
+      {"name":null,"center":[105.236023,-5.369024],"radiusM":34.8,"source":"osm","ref":"way/404897541"},
+      {"name":"Lapangan Sepak Bola Pinang Jaya","center":[105.194419,-5.397133],"radiusM":36.3,"source":"osm","ref":"way/1517279779"},
+      {"name":null,"center":[105.307285,-5.388805],"radiusM":29.7,"source":"osm","ref":"way/404322903"}
+    ],
+    "gn-1624974": [],
+    "gn-1624987": [],
+    "gn-1625014": [
+      {"name":"Tanjung Bersinar Park","center":[115.418097,-2.175102],"radiusM":62.9,"source":"osm","ref":"way/558097372"}
+    ],
+    "gn-1625067": [
+      {"name":"Taman PPLS","center":[112.703689,-7.517618],"radiusM":30.2,"source":"osm","ref":"way/1546554498"},
+      {"name":null,"center":[112.701191,-7.510979],"radiusM":63.9,"source":"osm","ref":"way/1062658011"}
+    ],
+    "gn-1625084": [
+      {"name":null,"center":[106.63492,-6.144082],"radiusM":161.3,"source":"osm","ref":"way/475892300"},
+      {"name":null,"center":[106.637613,-6.13868],"radiusM":101.9,"source":"osm","ref":"way/1144444891"},
+      {"name":null,"center":[106.690377,-6.098991],"radiusM":149.1,"source":"osm","ref":"way/509818641"},
+      {"name":null,"center":[106.692918,-6.100916],"radiusM":82.1,"source":"osm","ref":"way/509818631"},
+      {"name":null,"center":[106.675048,-6.127209],"radiusM":40.5,"source":"osm","ref":"way/742058646"},
+      {"name":null,"center":[106.667246,-6.105983],"radiusM":80.4,"source":"osm","ref":"way/747840884"},
+      {"name":null,"center":[106.665874,-6.121078],"radiusM":61.1,"source":"osm","ref":"way/297307349"}
+    ],
+    "gn-1625420": [],
+    "gn-1625585": [],
+    "gn-1625708": [
+      {"name":"Lapangan Umum Alit Saputra","center":[115.136074,-8.537157],"radiusM":51.6,"source":"osm","ref":"way/964645724"},
+      {"name":"Lapangan Umum Dan Olah Raga","center":[115.140202,-8.558188],"radiusM":40.1,"source":"osm","ref":"way/653512977"},
+      {"name":"Taman Jambe","center":[115.122459,-8.534267],"radiusM":29.6,"source":"osm","ref":"way/964645721"},
+      {"name":"Lapangan Jambe","center":[115.122459,-8.534267],"radiusM":29.6,"source":"osm","ref":"way/964645722"}
+    ],
+    "gn-1625812": [
+      {"name":"Taman Balekambang","center":[110.807242,-7.55229],"radiusM":53.4,"source":"osm","ref":"way/157057200"},
+      {"name":"Taman Sriwedari","center":[110.811621,-7.568554],"radiusM":62.3,"source":"osm","ref":"way/329885281"},
+      {"name":null,"center":[110.847568,-7.571876],"radiusM":30.4,"source":"osm","ref":"way/735402534"},
+      {"name":"Alun-alun utara","center":[110.829123,-7.575183],"radiusM":35.4,"source":"osm","ref":"way/316653597"},
+      {"name":null,"center":[110.8283,-7.576371],"radiusM":49.8,"source":"osm","ref":"way/964518235"},
+      {"name":null,"center":[110.80018,-7.580307],"radiusM":33.2,"source":"osm","ref":"way/735404195"},
+      {"name":"Lapangan Makamhaji","center":[110.783185,-7.569268],"radiusM":33.9,"source":"osm","ref":"way/329873397"},
+      {"name":"Lapangan Plumbon","center":[110.8564,-7.596866],"radiusM":32.1,"source":"osm","ref":"way/1214247256"},
+      {"name":"Lapangan Banyuanyar","center":[110.810018,-7.54124],"radiusM":31.5,"source":"osm","ref":"way/580013429"}
+    ],
+    "gn-1625822": [
+      {"name":"Kenjeran Park","center":[112.800371,-7.245677],"radiusM":89.2,"source":"osm","ref":"way/70220613"},
+      {"name":null,"center":[112.840446,-7.275342],"radiusM":86.6,"source":"osm","ref":"way/310686056"},
+      {"name":null,"center":[112.70067,-7.261363],"radiusM":173.7,"source":"osm","ref":"way/474835398"},
+      {"name":"UHT GZ","center":[112.793817,-7.291557],"radiusM":77,"source":"osm","ref":"way/1005588307"},
+      {"name":"Kebun Binatang Surabaya","center":[112.737464,-7.297067],"radiusM":76.6,"source":"osm","ref":"way/279576577"},
+      {"name":"Taman PUPR","center":[112.802399,-7.298807],"radiusM":85.2,"source":"osm","ref":"way/611248023"},
+      {"name":null,"center":[112.692243,-7.269984],"radiusM":102,"source":"osm","ref":"way/280308749"},
+      {"name":null,"center":[112.681095,-7.283216],"radiusM":112.9,"source":"osm","ref":"way/280306818"},
+      {"name":null,"center":[112.69008,-7.275316],"radiusM":99.5,"source":"osm","ref":"way/280307921"},
+      {"name":null,"center":[112.804962,-7.283575],"radiusM":70.2,"source":"osm","ref":"way/447130121"}
+    ],
+    "gn-1625908": [],
+    "gn-1625929": [
+      {"name":"Lapangan Merdeka","center":[101.395047,-2.063838],"radiusM":39.6,"source":"osm","ref":"way/501289213"}
+    ],
+    "gn-1625958": [],
+    "gn-1626099": [
+      {"name":"Alun-Alun Sumenep","center":[113.860254,-7.008176],"radiusM":57.5,"source":"osm","ref":"way/256668405"}
+    ],
+    "gn-1626103": [
+      {"name":"Gunung Kunci","center":[107.918001,-6.855615],"radiusM":79.1,"source":"osm","ref":"way/362008336"},
+      {"name":"Alun-Alun Sumedang","center":[107.920706,-6.859735],"radiusM":45.8,"source":"osm","ref":"way/255641083"}
+    ],
+    "gn-1626134": [],
+    "gn-1626183": [
+      {"name":"Taman Hutan Kota Sumber","center":[108.481134,-6.757431],"radiusM":76.3,"source":"osm","ref":"way/739882724"}
+    ],
+    "gn-1626185": [
+      {"name":"Taman Kerato","center":[117.410774,-8.497035],"radiusM":59,"source":"osm","ref":"way/255622668"}
+    ],
+    "gn-1626312": [
+      {"name":"Paddy Field (way/307899250)","center":[109.294139,-7.464044],"radiusM":252,"source":"osm","ref":"way/307899250"},
+      {"name":"Paddy Field (way/310793911)","center":[109.29834,-7.463803],"radiusM":30.8,"source":"osm","ref":"way/310793911"},
+      {"name":"Paddy Field (way/310794030)","center":[109.300218,-7.466186],"radiusM":56.1,"source":"osm","ref":"way/310794030"},
+      {"name":"Lapangan Sriwijaya","center":[109.30009,-7.4637],"radiusM":37.9,"source":"osm","ref":"way/220191935"},
+      {"name":null,"center":[109.299027,-7.466241],"radiusM":33.3,"source":"osm","ref":"way/218410818"},
+      {"name":null,"center":[109.292903,-7.460587],"radiusM":30.1,"source":"osm","ref":"way/310041050"}
+    ],
+    "gn-1626381": [],
+    "gn-1626444": [
+      {"name":null,"center":[107.732686,-6.56258],"radiusM":89.7,"source":"osm","ref":"way/605062404"},
+      {"name":"Alun-Alun Subang","center":[107.761139,-6.572081],"radiusM":45.4,"source":"osm","ref":"way/472428787"},
+      {"name":"Waterboom Subang","center":[107.748509,-6.558136],"radiusM":51.2,"source":"osm","ref":"way/472485116"}
+    ],
+    "gn-1626486": [],
+    "gn-1626493": [],
+    "gn-1626498": [
+      {"name":"Taman Sukowati Sragen","center":[111.007005,-7.422705],"radiusM":66.3,"source":"osm","ref":"way/1203412719"},
+      {"name":"Lapangan Panahan Sumengko","center":[111.02332,-7.422378],"radiusM":29.8,"source":"osm","ref":"way/1514407243"}
+    ],
+    "gn-1626542": [
+      {"name":"Lapangan Bank Exim","center":[131.270982,-0.882671],"radiusM":61.1,"source":"osm","ref":"way/666247185"},
+      {"name":"Kompleks Kantor Walikota","center":[131.287945,-0.881328],"radiusM":30,"source":"osm","ref":"way/666285204"},
+      {"name":"Lapangan Masjid Raya Al-Akbar","center":[131.281771,-0.882136],"radiusM":36.6,"source":"osm","ref":"way/667067489"},
+      {"name":"Lapangan GOR","center":[131.281455,-0.887576],"radiusM":45.7,"source":"osm","ref":"way/664849153"},
+      {"name":"Taman SPG","center":[131.288547,-0.883569],"radiusM":29.5,"source":"osm","ref":"way/664847619"}
+    ],
+    "gn-1626560": [
+      {"name":null,"center":[107.542762,-7.028068],"radiusM":29.5,"source":"osm","ref":"way/1151993611"}
+    ],
+    "gn-1626649": [],
+    "gn-1626673": [
+      {"name":"Taman Bahari Majapahit","center":[112.41286,-7.472819],"radiusM":39.8,"source":"osm","ref":"way/1583589049"},
+      {"name":"RTH Sooko","center":[112.423332,-7.496581],"radiusM":38.2,"source":"osm","ref":"way/1581803390"}
+    ],
+    "gn-1626698": [
+      {"name":null,"center":[127.571104,0.737001],"radiusM":39.7,"source":"osm","ref":"way/1147837534"},
+      {"name":null,"center":[127.570767,0.738644],"radiusM":42.6,"source":"osm","ref":"way/1147837537"},
+      {"name":null,"center":[127.570126,0.737661],"radiusM":44.2,"source":"osm","ref":"way/1147837535"},
+      {"name":"Taman","center":[127.571756,0.737969],"radiusM":40.8,"source":"osm","ref":"way/1147837536"}
+    ],
+    "gn-1626703": [],
+    "gn-1626754": [
+      {"name":"Puri Mataram","center":[110.349938,-7.719348],"radiusM":39.5,"source":"osm","ref":"way/745617571"}
+    ],
+    "gn-1626758": [],
+    "gn-1626801": [
+      {"name":"Alun-Alun Situbondo","center":[114.005425,-7.706831],"radiusM":67.6,"source":"osm","ref":"way/185229377"}
+    ],
+    "gn-1626887": [],
+    "gn-1626895": [
+      {"name":null,"center":[120.254609,-5.129977],"radiusM":48.4,"source":"osm","ref":"way/277179986"},
+      {"name":null,"center":[120.252722,-5.120882],"radiusM":36.9,"source":"osm","ref":"way/1057243155"},
+      {"name":null,"center":[120.254369,-5.130731],"radiusM":37.8,"source":"osm","ref":"way/277179640"},
+      {"name":null,"center":[120.236239,-5.120163],"radiusM":37,"source":"osm","ref":"way/1360656245"}
+    ],
+    "gn-1626899": [
+      {"name":null,"center":[112.690528,-7.888973],"radiusM":33,"source":"osm","ref":"way/1462760694"},
+      {"name":null,"center":[112.690933,-7.876683],"radiusM":30.2,"source":"osm","ref":"way/1263083736"}
+    ],
+    "gn-1626903": [],
+    "gn-1626916": [
+      {"name":"Taman Rekreasi Teratai Indah","center":[108.993364,0.893332],"radiusM":63.5,"source":"osm","ref":"way/1388462386"},
+      {"name":"Taman Burung","center":[108.990588,0.912045],"radiusM":35.9,"source":"osm","ref":"way/1069464739"},
+      {"name":"Taman Cahaya Madani Gayung Bersambut Singkawang","center":[108.976372,0.902479],"radiusM":34.1,"source":"osm","ref":"way/1388416203"}
+    ],
+    "gn-1626921": [],
+    "gn-1626932": [
+      {"name":"Taman Yuwana Asri","center":[115.077011,-8.115728],"radiusM":53.5,"source":"osm","ref":"way/734716738"},
+      {"name":"Taman Kota Singaraja","center":[115.091433,-8.117257],"radiusM":41.1,"source":"osm","ref":"way/648321757"}
+    ],
+    "gn-1626936": [],
+    "gn-1627035": [],
+    "gn-1627185": [],
+    "gn-1627253": [
+      {"name":"GOR Jogging Track","center":[112.70577,-7.447749],"radiusM":82.6,"source":"osm","ref":"way/751823559"},
+      {"name":"Alun-Alun Sidoarjo","center":[112.717947,-7.445984],"radiusM":62.8,"source":"osm","ref":"way/256685134"},
+      {"name":"Lapangan Sepakbola Kapasan","center":[112.707226,-7.460254],"radiusM":32.1,"source":"osm","ref":"way/307269981"},
+      {"name":null,"center":[112.718408,-7.469178],"radiusM":32.1,"source":"osm","ref":"way/307279186"}
+    ],
+    "gn-1627267": [],
+    "gn-1627357": [
+      {"name":null,"center":[110.380587,-7.877195],"radiusM":46,"source":"osm","ref":"way/1441840528"}
+    ],
+    "gn-1627459": [
+      {"name":"Jaletreng River Park","center":[106.682994,-6.329966],"radiusM":34.9,"source":"osm","ref":"way/559791890"},
+      {"name":"BSD Xtreme Park","center":[106.652996,-6.310475],"radiusM":53.2,"source":"osm","ref":"way/562014368"},
+      {"name":"Lapangan TransCity BSD","center":[106.667057,-6.30036],"radiusM":68.3,"source":"osm","ref":"way/682353564"},
+      {"name":"BSD Botanical Park","center":[106.64952,-6.305527],"radiusM":48.4,"source":"osm","ref":"way/562021796"},
+      {"name":"Icon Centro","center":[106.646428,-6.314226],"radiusM":44.9,"source":"osm","ref":"way/562500414"},
+      {"name":"Taman Kesehatan","center":[106.668182,-6.298813],"radiusM":39,"source":"osm","ref":"way/398181510"},
+      {"name":"BSD Sky House","center":[106.645688,-6.303979],"radiusM":37.7,"source":"osm","ref":"way/606469923"},
+      {"name":null,"center":[106.675944,-6.335559],"radiusM":46.7,"source":"osm","ref":"way/1510409050"},
+      {"name":null,"center":[106.673438,-6.332199],"radiusM":28.8,"source":"osm","ref":"way/1123222412"}
+    ],
+    "gn-1627549": [
+      {"name":null,"center":[106.175622,-6.118786],"radiusM":64.5,"source":"osm","ref":"way/534350222"},
+      {"name":"Alun-alun Kabupaten Serang","center":[106.151785,-6.116781],"radiusM":38.7,"source":"osm","ref":"way/250167346"},
+      {"name":"Taman hutan KP3B","center":[106.160693,-6.170618],"radiusM":35.9,"source":"osm","ref":"way/1238535056"}
+    ],
+    "gn-1627610": [],
+    "gn-1627896": [
+      {"name":null,"center":[110.36912,-6.964488],"radiusM":65,"source":"osm","ref":"way/1503564687"},
+      {"name":null,"center":[110.445382,-7.022955],"radiusM":131.6,"source":"osm","ref":"relation/19298588"},
+      {"name":null,"center":[110.384966,-6.952719],"radiusM":236.5,"source":"osm","ref":"relation/22448972"},
+      {"name":null,"center":[110.409573,-7.039869],"radiusM":37.9,"source":"osm","ref":"relation/19361676"},
+      {"name":null,"center":[110.447935,-7.030072],"radiusM":76.7,"source":"osm","ref":"relation/19369932"},
+      {"name":null,"center":[110.381734,-7.035232],"radiusM":124.9,"source":"osm","ref":"way/1355198055"},
+      {"name":null,"center":[110.329048,-7.004858],"radiusM":75.5,"source":"osm","ref":"relation/23132100"},
+      {"name":null,"center":[110.336069,-6.993826],"radiusM":93.5,"source":"osm","ref":"way/601543241"},
+      {"name":null,"center":[110.373888,-6.970406],"radiusM":40,"source":"osm","ref":"way/1503564712"},
+      {"name":null,"center":[110.430526,-7.020949],"radiusM":58.5,"source":"osm","ref":"way/575420896"}
+    ],
+    "gn-1627957": [
+      {"name":"Taman Kota Selong","center":[116.531012,-8.648302],"radiusM":65.2,"source":"osm","ref":"way/155402634"}
+    ],
+    "gn-1627969": [],
+    "gn-1628453": [
+      {"name":null,"center":[106.776802,-6.385472],"radiusM":56.4,"source":"osm","ref":"way/1572337592"},
+      {"name":null,"center":[106.770159,-6.384846],"radiusM":41.6,"source":"osm","ref":"way/500035178"},
+      {"name":null,"center":[106.747652,-6.387246],"radiusM":57.4,"source":"osm","ref":"way/1301853976"},
+      {"name":null,"center":[106.747379,-6.389067],"radiusM":41.7,"source":"osm","ref":"way/1301855911"}
+    ],
+    "gn-1628767": [],
+    "gn-1628858": [],
+    "gn-1628884": [
+      {"name":null,"center":[112.969514,-2.512847],"radiusM":68.7,"source":"osm","ref":"way/744387981"},
+      {"name":null,"center":[112.941345,-2.555358],"radiusM":82.6,"source":"osm","ref":"way/654180334"},
+      {"name":"Stadium 29 November","center":[112.954982,-2.513941],"radiusM":70.5,"source":"osm","ref":"way/319870455"},
+      {"name":null,"center":[112.968198,-2.515104],"radiusM":68.4,"source":"osm","ref":"way/744387982"},
+      {"name":"Taman Stadion","center":[112.953808,-2.51299],"radiusM":41.1,"source":"osm","ref":"way/654170483"},
+      {"name":"Taman Kota","center":[112.959934,-2.536992],"radiusM":31,"source":"osm","ref":"way/319660979"},
+      {"name":null,"center":[112.952297,-2.540054],"radiusM":37.9,"source":"osm","ref":"way/659818132"}
+    ],
+    "gn-1628899": [],
+    "gn-1629001": [
+      {"name":"a","center":[117.129497,-0.461836],"radiusM":72.2,"source":"osm","ref":"way/1330742834"},
+      {"name":null,"center":[117.107692,-0.508164],"radiusM":52.2,"source":"osm","ref":"way/1329252298"},
+      {"name":"Taman Samarendah","center":[117.144083,-0.496773],"radiusM":41.6,"source":"osm","ref":"way/561758832"},
+      {"name":null,"center":[117.140903,-0.515399],"radiusM":35.6,"source":"osm","ref":"way/627908756"},
+      {"name":null,"center":[117.175853,-0.464769],"radiusM":28.9,"source":"osm","ref":"way/1571911942"}
+    ],
+    "gn-1629131": [
+      {"name":null,"center":[110.502278,-7.305077],"radiusM":89.8,"source":"osm","ref":"way/1381992895"},
+      {"name":"Kampoeng Percik Salatiga","center":[110.512392,-7.315851],"radiusM":104,"source":"osm","ref":"way/162655292"},
+      {"name":"Taman Kota Salatiga","center":[110.482543,-7.353496],"radiusM":63.9,"source":"osm","ref":"way/469350100"},
+      {"name":"Taman Wisata Sejarah Kota Salatiga","center":[110.507301,-7.304434],"radiusM":54.4,"source":"osm","ref":"way/1338018597"},
+      {"name":"Lapangan Pancasila","center":[110.499775,-7.330415],"radiusM":37.4,"source":"osm","ref":"way/112937714"},
+      {"name":"Taman Tingkir Kota Salatiga","center":[110.517494,-7.33762],"radiusM":30.7,"source":"osm","ref":"way/469350076"},
+      {"name":null,"center":[110.503153,-7.348642],"radiusM":32.3,"source":"osm","ref":"way/113107857"},
+      {"name":null,"center":[110.51915,-7.338088],"radiusM":33.6,"source":"osm","ref":"way/360477080"}
+    ],
+    "gn-1629380": [],
+    "gn-1629710": [],
+    "gn-1629749": [
+      {"name":"TAMAN KARTINI REMBANG","center":[111.34107,-6.703306],"radiusM":51.9,"source":"osm","ref":"way/560221672"},
+      {"name":"Alun-Alun Rembang","center":[111.348649,-6.705834],"radiusM":38.2,"source":"osm","ref":"way/560222955"},
+      {"name":"Taman Borotugel","center":[111.355914,-6.708507],"radiusM":32.6,"source":"osm","ref":"way/1450176991"}
+    ],
+    "gn-1629974": [
+      {"name":"Lapangan Tagari","center":[119.909464,-2.966182],"radiusM":39.7,"source":"osm","ref":"way/1064069145"},
+      {"name":"Alun Alun Kota Rantepao","center":[119.897908,-2.96945],"radiusM":42.6,"source":"osm","ref":"way/1370893159"}
+    ],
+    "gn-1630034": [],
+    "gn-1630058": [
+      {"name":"Alun-Alun Rangkasbitung","center":[106.246359,-6.360053],"radiusM":51.9,"source":"osm","ref":"way/744243179"},
+      {"name":null,"center":[106.262978,-6.370657],"radiusM":37.3,"source":"osm","ref":"way/1431605999"}
+    ],
+    "gn-1630088": [
+      {"name":"Cagar Alam","center":[109.327284,-7.118074],"radiusM":76.2,"source":"osm","ref":"way/1350907310"},
+      {"name":null,"center":[109.334795,-7.086371],"radiusM":85.7,"source":"osm","ref":"way/947032035"}
+    ],
+    "gn-1630200": [],
+    "gn-1630238": [
+      {"name":"Taman","center":[122.726027,-4.839874],"radiusM":45.6,"source":"osm","ref":"way/481558627"}
+    ],
+    "gn-1630328": [
+      {"name":null,"center":[109.250691,-7.415636],"radiusM":59.6,"source":"osm","ref":"way/194911687"},
+      {"name":null,"center":[109.251055,-7.414227],"radiusM":32.5,"source":"osm","ref":"way/194859321"},
+      {"name":"Taman Kota Bale Kemambang","center":[109.237585,-7.411835],"radiusM":51,"source":"osm","ref":"way/297307073"},
+      {"name":"Taman Kota Andhang Pangrenan","center":[109.243806,-7.440548],"radiusM":45.8,"source":"osm","ref":"way/295950197"},
+      {"name":"Lapangan Porka","center":[109.218117,-7.422742],"radiusM":46.1,"source":"osm","ref":"way/190403445"},
+      {"name":"Alun Alun Purwokerto","center":[109.230112,-7.424435],"radiusM":47.6,"source":"osm","ref":"way/774902102"},
+      {"name":null,"center":[109.259195,-7.436273],"radiusM":43.4,"source":"osm","ref":"way/310796929"}
+    ],
+    "gn-1630333": [
+      {"name":"Alun-Alun Purwodadi","center":[110.91737,-7.080836],"radiusM":64.3,"source":"osm","ref":"way/434877508"},
+      {"name":"Taman Simpang Lima Purwodadi","center":[110.912797,-7.098213],"radiusM":28.6,"source":"osm","ref":"way/743695681"}
+    ],
+    "gn-1630341": [
+      {"name":null,"center":[107.442294,-6.555798],"radiusM":41.8,"source":"osm","ref":"way/356909428"}
+    ],
+    "gn-1630366": [
+      {"name":"Wasesa City Park","center":[109.348099,-7.401225],"radiusM":40.4,"source":"osm","ref":"way/628476537"},
+      {"name":"Taman Kota Usman Janatin","center":[109.356285,-7.389938],"radiusM":31.4,"source":"osm","ref":"way/287710488"},
+      {"name":"Alun-alun Purbalingga","center":[109.363286,-7.389456],"radiusM":49,"source":"osm","ref":"way/180245339"},
+      {"name":"HUTAN KOTA KARANG SENTUL","center":[109.343428,-7.38677],"radiusM":32.9,"source":"osm","ref":"way/302019715"}
+    ],
+    "gn-1630416": [],
+    "gn-1630634": [
+      {"name":"Alun-Alun Probolinggo","center":[113.215859,-7.744072],"radiusM":77.8,"source":"osm","ref":"way/145387761"},
+      {"name":"Educational Park Resources","center":[113.234873,-7.747553],"radiusM":58.3,"source":"osm","ref":"way/651126347"}
+    ],
+    "gn-1630649": [
+      {"name":"Taman Hutan Raya Raden Suryo","center":[112.598483,-7.703302],"radiusM":127.4,"source":"osm","ref":"relation/10755787"},
+      {"name":"Taman Wisata Alam Tretes","center":[112.629605,-7.700404],"radiusM":93.5,"source":"osm","ref":"way/696269601"}
+    ],
+    "gn-1630662": [
+      {"name":null,"center":[116.268119,-8.702542],"radiusM":85.9,"source":"osm","ref":"way/147851817"}
+    ],
+    "gn-1630681": [
+      {"name":null,"center":[110.495772,-7.760804],"radiusM":39.5,"source":"osm","ref":"way/1388765571"},
+      {"name":"Candi Plaosan Lor","center":[110.504548,-7.740015],"radiusM":47.1,"source":"osm","ref":"way/609459857"},
+      {"name":"Candi Plaosan Kidul","center":[110.504848,-7.742675],"radiusM":29.7,"source":"osm","ref":"way/1571652558"}
+    ],
+    "gn-1630723": [
+      {"name":"Taman Kota Poso","center":[120.751908,-1.392008],"radiusM":60.5,"source":"osm","ref":"way/533555144"}
+    ],
+    "gn-1630789": [
+      {"name":null,"center":[109.335368,-0.047846],"radiusM":80.8,"source":"osm","ref":"way/639515488"},
+      {"name":null,"center":[109.378377,-0.001504],"radiusM":151.9,"source":"osm","ref":"way/824910975"},
+      {"name":null,"center":[109.350573,-0.051909],"radiusM":99.5,"source":"osm","ref":"way/639515495"},
+      {"name":null,"center":[109.37294,-0.009411],"radiusM":89.6,"source":"osm","ref":"way/824910970"},
+      {"name":null,"center":[109.376658,-0.009162],"radiusM":108.1,"source":"osm","ref":"way/824910968"},
+      {"name":null,"center":[109.375756,-0.001104],"radiusM":111.3,"source":"osm","ref":"way/824910974"},
+      {"name":null,"center":[109.308799,0.004853],"radiusM":68.1,"source":"osm","ref":"way/808814275"},
+      {"name":null,"center":[109.378848,-0.009208],"radiusM":91.7,"source":"osm","ref":"way/824910969"},
+      {"name":null,"center":[109.350672,-0.05514],"radiusM":73.6,"source":"osm","ref":"way/639515493"},
+      {"name":null,"center":[109.301615,0.01029],"radiusM":72.3,"source":"osm","ref":"way/807271030"}
+    ],
+    "gn-1630798": [
+      {"name":"Alun-Alun Ponorogo","center":[111.462502,-7.871439],"radiusM":54.6,"source":"osm","ref":"way/301806479"},
+      {"name":null,"center":[111.479275,-7.864585],"radiusM":38.4,"source":"osm","ref":"way/1110438980"}
+    ],
+    "gn-1630935": [],
+    "gn-1630997": [
+      {"name":null,"center":[108.47636,-6.710327],"radiusM":34.8,"source":"osm","ref":"way/464636209"},
+      {"name":null,"center":[108.486245,-6.709293],"radiusM":30.4,"source":"osm","ref":"way/465070558"},
+      {"name":"Lapangan ASPEN","center":[108.485867,-6.717324],"radiusM":36.6,"source":"osm","ref":"way/464638445"}
+    ],
+    "gn-1631393": [
+      {"name":"Taman Kota Prabumulih","center":[104.246503,-3.418397],"radiusM":56.4,"source":"osm","ref":"way/582217379"},
+      {"name":null,"center":[104.231044,-3.43837],"radiusM":29.4,"source":"osm","ref":"way/592408703"}
+    ],
+    "gn-1631637": [],
+    "gn-1631648": [
+      {"name":"Alun-Alun Pemalang","center":[109.380649,-6.890267],"radiusM":45.4,"source":"osm","ref":"way/468680602"}
+    ],
+    "gn-1631733": [
+      {"name":"Taman Kota Cangehgar Palabuhanratu","center":[106.559389,-6.992404],"radiusM":44.3,"source":"osm","ref":"way/1390000366"}
+    ],
+    "gn-1631761": [
+      {"name":null,"center":[101.443347,0.553958],"radiusM":181.5,"source":"osm","ref":"way/312948507"},
+      {"name":"EcoEduPark","center":[101.38516,0.482589],"radiusM":113.1,"source":"osm","ref":"way/638603089"},
+      {"name":"Alam Mayang","center":[101.501391,0.493082],"radiusM":33,"source":"osm","ref":"way/242815283"},
+      {"name":"Taman MTQ Pekanbaru","center":[101.455137,0.478596],"radiusM":64.3,"source":"osm","ref":"way/1452329467"},
+      {"name":"Hutan Kota","center":[101.465933,0.521222],"radiusM":119.1,"source":"osm","ref":"way/1508657415"},
+      {"name":"Kompleks Masjid Raya An-Nur Provinsi Riau","center":[101.450914,0.526541],"radiusM":62.9,"source":"osm","ref":"way/1204061673"},
+      {"name":"Taman Olah Raga Chevron","center":[101.427697,0.569857],"radiusM":65.8,"source":"osm","ref":"way/207536498"},
+      {"name":"Taman Budaya Provinsi Riau","center":[101.454171,0.494371],"radiusM":36.5,"source":"osm","ref":"way/638603090"},
+      {"name":"Asia Farm","center":[101.509915,0.509578],"radiusM":51.3,"source":"osm","ref":"way/1375439988"},
+      {"name":"GOR Panahan UIR","center":[101.45851,0.446436],"radiusM":71.1,"source":"osm","ref":"way/751283347"}
+    ],
+    "gn-1631766": [
+      {"name":null,"center":[109.678661,-6.909717],"radiusM":61.1,"source":"osm","ref":"way/637652461"},
+      {"name":"PPNP BEAUTIFULLY SEA","center":[109.692498,-6.858854],"radiusM":33.5,"source":"osm","ref":"way/555599205"},
+      {"name":"TAMAN PPNP","center":[109.690293,-6.862094],"radiusM":30.1,"source":"osm","ref":"way/555904149"},
+      {"name":null,"center":[109.683237,-6.888961],"radiusM":38.8,"source":"osm","ref":"way/637652458"},
+      {"name":"Hutan Kota Sorogenen","center":[109.679233,-6.886917],"radiusM":59.7,"source":"osm","ref":"way/483418465"},
+      {"name":"Lapangan Mataram","center":[109.663542,-6.896813],"radiusM":49.6,"source":"osm","ref":"way/304512641"},
+      {"name":"Alun-Alun Pekalongan","center":[109.676148,-6.890663],"radiusM":42.8,"source":"osm","ref":"way/503475575"},
+      {"name":null,"center":[109.659148,-6.907515],"radiusM":40.9,"source":"osm","ref":"way/637652460"},
+      {"name":"Lapangan Tirto","center":[109.652256,-6.895713],"radiusM":37.2,"source":"osm","ref":"way/1346324242"},
+      {"name":"Lapangan Bola KUDA MAS","center":[109.698869,-6.907337],"radiusM":35.5,"source":"osm","ref":"way/792896055"}
+    ],
+    "gn-1631851": [
+      {"name":null,"center":[110.709558,-6.695665],"radiusM":48.4,"source":"osm","ref":"way/304632039"},
+      {"name":null,"center":[110.710106,-6.696381],"radiusM":39.1,"source":"osm","ref":"way/304632086"}
+    ],
+    "gn-1631905": [],
+    "gn-1631992": [
+      {"name":null,"center":[111.039893,-6.771398],"radiusM":50.6,"source":"osm","ref":"way/1594248890"},
+      {"name":"Hutan Taman Kota Pati","center":[111.020801,-6.756759],"radiusM":41.2,"source":"osm","ref":"way/737784734"},
+      {"name":"Taman Makam Pahlawan Pati","center":[111.0239,-6.745707],"radiusM":40.4,"source":"osm","ref":"way/738401132"},
+      {"name":null,"center":[111.046752,-6.73457],"radiusM":28.6,"source":"osm","ref":"way/1370657649"},
+      {"name":null,"center":[111.033592,-6.74248],"radiusM":31.2,"source":"osm","ref":"way/1364812652"},
+      {"name":null,"center":[111.045041,-6.738005],"radiusM":30.8,"source":"osm","ref":"way/1420203800"}
+    ],
+    "gn-1632033": [
+      {"name":null,"center":[112.900233,-7.649848],"radiusM":32,"source":"osm","ref":"way/319584055"},
+      {"name":"Taman Lansia","center":[112.898554,-7.665353],"radiusM":60.9,"source":"osm","ref":"way/326098515"},
+      {"name":"Taman Sekargadung","center":[112.904781,-7.670819],"radiusM":42.5,"source":"osm","ref":"way/1114785991"},
+      {"name":"Taman Kelirahan Panggungrejo","center":[112.913831,-7.630549],"radiusM":48.7,"source":"osm","ref":"way/1083862359"},
+      {"name":"Alun-Alun Kota Pasuruan","center":[112.906691,-7.641831],"radiusM":53.9,"source":"osm","ref":"way/228212296"},
+      {"name":"Taman Wisata Kampung Mebel","center":[112.884329,-7.654268],"radiusM":49.3,"source":"osm","ref":"way/1537848169"},
+      {"name":"Taman Pekuncen","center":[112.908241,-7.651412],"radiusM":28.9,"source":"osm","ref":"way/1536703522"},
+      {"name":null,"center":[112.905382,-7.660546],"radiusM":29.2,"source":"osm","ref":"way/319584117"},
+      {"name":null,"center":[112.882142,-7.637201],"radiusM":39.9,"source":"osm","ref":"way/319584118"},
+      {"name":null,"center":[112.903786,-7.651221],"radiusM":32.8,"source":"osm","ref":"way/319584124"}
+    ],
+    "gn-1632197": [],
+    "gn-1632228": [
+      {"name":null,"center":[106.565898,-6.165624],"radiusM":28.7,"source":"osm","ref":"way/1153012469"}
+    ],
+    "gn-1632276": [
+      {"name":null,"center":[106.733201,-6.408059],"radiusM":119.8,"source":"osm","ref":"way/194728090"},
+      {"name":null,"center":[106.755944,-6.422217],"radiusM":33.8,"source":"osm","ref":"way/376954058"},
+      {"name":null,"center":[106.73181,-6.421096],"radiusM":65.8,"source":"osm","ref":"way/333216075"}
+    ],
+    "gn-1632334": [
+      {"name":null,"center":[100.124862,-0.608689],"radiusM":75.9,"source":"osm","ref":"way/304754137"},
+      {"name":"UPT Konservasi Penyu","center":[100.109859,-0.601395],"radiusM":29,"source":"osm","ref":"way/1111653999"}
+    ],
+    "gn-1632353": [
+      {"name":"Kebun Raya Jompie","center":[119.640593,-3.997343],"radiusM":136.6,"source":"osm","ref":"relation/18461866"},
+      {"name":null,"center":[119.633968,-4.030348],"radiusM":33.9,"source":"osm","ref":"way/1585389605"}
+    ],
+    "gn-1632358": [
+      {"name":"Taman Makam Pahlawan Pare","center":[112.181505,-7.763148],"radiusM":31.5,"source":"osm","ref":"way/295946680"}
+    ],
+    "gn-1632566": [],
+    "gn-1632654": [
+      {"name":null,"center":[106.13831,-2.162165],"radiusM":47.7,"source":"osm","ref":"relation/7779810"},
+      {"name":"Taman Mandara","center":[106.102497,-2.128146],"radiusM":45.2,"source":"osm","ref":"way/575564371"},
+      {"name":"Taman Sari Pangkalpinang","center":[106.112406,-2.119955],"radiusM":58.7,"source":"osm","ref":"way/119498532"},
+      {"name":"Kampung Rasau","center":[106.103855,-2.129092],"radiusM":56.8,"source":"osm","ref":"way/575778732"},
+      {"name":null,"center":[106.105046,-2.112115],"radiusM":42,"source":"osm","ref":"way/121942958"},
+      {"name":"Taman Merdeka Pangkalpinang","center":[106.112808,-2.121065],"radiusM":35.4,"source":"osm","ref":"way/119497688"},
+      {"name":null,"center":[106.103893,-2.113165],"radiusM":32.7,"source":"osm","ref":"way/121942881"},
+      {"name":"Waka-Waka","center":[106.099051,-2.127989],"radiusM":36.7,"source":"osm","ref":"way/744679539"}
+    ],
+    "gn-1632694": [
+      {"name":null,"center":[111.632677,-2.675967],"radiusM":31.8,"source":"osm","ref":"way/1522574472"}
+    ],
+    "gn-1632823": [],
+    "gn-1632859": [
+      {"name":"Food Court & Playground Taman Dayu","center":[112.698582,-7.669953],"radiusM":40.9,"source":"osm","ref":"way/680869119"},
+      {"name":"Food Veranda + Playground Taman Dayu","center":[112.697703,-7.668963],"radiusM":49.8,"source":"osm","ref":"way/680869116"},
+      {"name":"Taman Griya Sakinah Pandaan","center":[112.676698,-7.637939],"radiusM":66.6,"source":"osm","ref":"way/749970948"},
+      {"name":"Taman Dukuh Asri","center":[112.707362,-7.655168],"radiusM":30,"source":"osm","ref":"way/749937975"}
+    ],
+    "gn-1632861": [],
+    "gn-1632903": [],
+    "gn-1632937": [
+      {"name":null,"center":[106.762936,-6.345758],"radiusM":93.4,"source":"osm","ref":"way/402381326"},
+      {"name":null,"center":[106.763926,-6.333114],"radiusM":77.6,"source":"osm","ref":"way/402381319"},
+      {"name":null,"center":[106.763382,-6.343343],"radiusM":62.9,"source":"osm","ref":"way/1212183703"},
+      {"name":null,"center":[106.763485,-6.33962],"radiusM":78.5,"source":"osm","ref":"way/402381317"},
+      {"name":"Jalur Pipa Pertamina","center":[106.736531,-6.339607],"radiusM":39.2,"source":"osm","ref":"way/301633089"},
+      {"name":null,"center":[106.763715,-6.33595],"radiusM":80.2,"source":"osm","ref":"way/402381315"},
+      {"name":null,"center":[106.760212,-6.342986],"radiusM":39.2,"source":"osm","ref":"way/402381322"},
+      {"name":null,"center":[106.764211,-6.331774],"radiusM":54.7,"source":"osm","ref":"way/402381313"},
+      {"name":null,"center":[106.764594,-6.329076],"radiusM":29.5,"source":"osm","ref":"way/402381316"}
+    ],
+    "gn-1632974": [],
+    "gn-1632978": [],
+    "gn-1632998": [],
+    "gn-1633034": [
+      {"name":"Lapangan Vatulemo Palu (Taman Kota)","center":[119.889607,-0.900189],"radiusM":44.2,"source":"osm","ref":"way/548484335"},
+      {"name":"Taman Kantor Pelayanan Pajak Pratama Palu","center":[119.889914,-0.913804],"radiusM":35.6,"source":"osm","ref":"way/739742201"},
+      {"name":"Taman GOR","center":[119.872384,-0.895977],"radiusM":36,"source":"osm","ref":"way/724213632"}
+    ],
+    "gn-1633037": [
+      {"name":null,"center":[120.200553,-3.008958],"radiusM":45.2,"source":"osm","ref":"way/914029825"},
+      {"name":"Taman Makam Pahlawan","center":[120.182924,-2.986198],"radiusM":51.4,"source":"osm","ref":"way/914364207"},
+      {"name":null,"center":[120.183283,-2.988086],"radiusM":47.5,"source":"osm","ref":"way/914335141"}
+    ],
+    "gn-1633056": [],
+    "gn-1633070": [
+      {"name":null,"center":[104.711082,-2.899861],"radiusM":117.5,"source":"osm","ref":"way/894684123"},
+      {"name":null,"center":[104.682084,-2.891418],"radiusM":76.5,"source":"osm","ref":"way/895036791"},
+      {"name":null,"center":[104.686959,-2.891697],"radiusM":83.9,"source":"osm","ref":"way/895036785"},
+      {"name":"Hutan Wisata Bukit Siguntang","center":[104.725391,-2.99744],"radiusM":142.6,"source":"osm","ref":"way/290618530"},
+      {"name":null,"center":[104.699237,-2.897058],"radiusM":63.2,"source":"osm","ref":"way/894684125"},
+      {"name":null,"center":[104.696823,-2.897842],"radiusM":55.8,"source":"osm","ref":"way/895036789"},
+      {"name":null,"center":[104.764884,-2.948606],"radiusM":56.4,"source":"osm","ref":"way/168986072"},
+      {"name":null,"center":[104.768672,-2.961668],"radiusM":36.4,"source":"osm","ref":"relation/19359200"},
+      {"name":null,"center":[104.801707,-2.989627],"radiusM":45.2,"source":"osm","ref":"relation/19354758"},
+      {"name":null,"center":[104.70972,-2.901476],"radiusM":64.4,"source":"osm","ref":"way/894684124"}
+    ],
+    "gn-1633118": [
+      {"name":null,"center":[113.948032,-2.239711],"radiusM":154,"source":"osm","ref":"way/1547822461"},
+      {"name":null,"center":[113.946363,-2.229355],"radiusM":58.4,"source":"osm","ref":"way/1547822459"},
+      {"name":null,"center":[113.943981,-2.225632],"radiusM":29.2,"source":"osm","ref":"way/1547822460"},
+      {"name":null,"center":[113.946062,-2.232183],"radiusM":55.5,"source":"osm","ref":"way/1547822458"},
+      {"name":"Taman Isen Mulang","center":[113.88647,-2.17975],"radiusM":41.4,"source":"osm","ref":"way/778201882"},
+      {"name":"Taman Budaya Palangkaraya","center":[113.913337,-2.228507],"radiusM":34.4,"source":"osm","ref":"way/1498780306"},
+      {"name":null,"center":[113.919336,-2.216055],"radiusM":54.9,"source":"osm","ref":"way/1513483313"},
+      {"name":null,"center":[113.91717,-2.212787],"radiusM":36.8,"source":"osm","ref":"way/548653020"},
+      {"name":null,"center":[113.912804,-2.202438],"radiusM":36.3,"source":"osm","ref":"way/782983119"}
+    ],
+    "gn-1633182": [
+      {"name":null,"center":[112.610148,-8.052495],"radiusM":43.2,"source":"osm","ref":"way/148698990"},
+      {"name":null,"center":[112.606158,-8.047966],"radiusM":39.7,"source":"osm","ref":"way/148704457"},
+      {"name":null,"center":[112.605294,-8.051202],"radiusM":29.4,"source":"osm","ref":"way/148669051"}
+    ],
+    "gn-1633308": [],
+    "gn-1633375": [
+      {"name":"Lapangan Kantin","center":[100.402415,-0.461884],"radiusM":36.5,"source":"osm","ref":"way/965662334"}
+    ],
+    "gn-1633419": [
+      {"name":"komplek gubernuran","center":[100.36049,-0.938456],"radiusM":41,"source":"osm","ref":"way/726092135"},
+      {"name":"RTH Tuanku Imam Bonjol","center":[100.362629,-0.952339],"radiusM":89.3,"source":"osm","ref":"way/163554122"},
+      {"name":"Taman Melati Padang","center":[100.355941,-0.956267],"radiusM":45.6,"source":"osm","ref":"way/149188542"},
+      {"name":"Taman Tugu Air Mancur Rumah Gub. Sumbar (way/558008068)","center":[100.361804,-0.938599],"radiusM":38.6,"source":"osm","ref":"way/558008068"},
+      {"name":"Taman Tugu Air Mancur Rumah Gub. Sumbar (way/558008069)","center":[100.361804,-0.938599],"radiusM":38.6,"source":"osm","ref":"way/558008069"},
+      {"name":null,"center":[100.363349,-0.925099],"radiusM":31.7,"source":"osm","ref":"way/1537610159"},
+      {"name":null,"center":[100.386622,-0.983271],"radiusM":28.3,"source":"osm","ref":"way/1565604208"}
+    ],
+    "gn-1633442": [
+      {"name":"Wisata Bahari Lamongan","center":[112.359029,-6.865717],"radiusM":45.4,"source":"osm","ref":"way/224177568"}
+    ],
+    "gn-1633811": [],
+    "gn-1633986": [],
+    "gn-1634010": [],
+    "gn-1634098": [
+      {"name":"Benteng Van den Bosch","center":[111.456249,-7.389286],"radiusM":79.9,"source":"osm","ref":"way/1282926582"},
+      {"name":"Alun-alun Merdeka Ngawi","center":[111.444174,-7.40234],"radiusM":46.1,"source":"osm","ref":"way/250081987"},
+      {"name":"Taman Candi","center":[111.447138,-7.420239],"radiusM":72.5,"source":"osm","ref":"way/1517953848"},
+      {"name":null,"center":[111.444169,-7.402468],"radiusM":39.6,"source":"osm","ref":"way/1484467810"},
+      {"name":null,"center":[111.448202,-7.399483],"radiusM":34,"source":"osm","ref":"way/1484827595"},
+      {"name":"Taman Dungus Ngawi","center":[111.450071,-7.406453],"radiusM":34,"source":"osm","ref":"way/1484444100"},
+      {"name":"Lapangan Desa Dumplengan","center":[111.436539,-7.386167],"radiusM":30.8,"source":"osm","ref":"way/566034689"}
+    ],
+    "gn-1634131": [
+      {"name":"Alun-Alun Nganjuk","center":[111.901019,-7.602405],"radiusM":48.3,"source":"osm","ref":"way/173113354"},
+      {"name":"Taman Pintar Nganjuk","center":[111.904116,-7.588677],"radiusM":34.6,"source":"osm","ref":"way/1333616693"},
+      {"name":"Taman Rekreasi Anjuk Ladang Kab. Nganjuk","center":[111.895544,-7.622022],"radiusM":41.7,"source":"osm","ref":"way/915348410"}
+    ],
+    "gn-1634266": [
+      {"name":"Kebun Raya Jagatnatha Jembrana","center":[114.639014,-8.357222],"radiusM":85.6,"source":"osm","ref":"way/1069995506"}
+    ],
+    "gn-1634511": [
+      {"name":null,"center":[126.734474,-3.836745],"radiusM":62.4,"source":"osm","ref":"way/1310640922"},
+      {"name":null,"center":[126.738295,-3.850535],"radiusM":28.2,"source":"osm","ref":"way/1310426535"},
+      {"name":null,"center":[126.731978,-3.844152],"radiusM":31.7,"source":"osm","ref":"way/1310642032"}
+    ],
+    "gn-1634519": [],
+    "gn-1634614": [],
+    "gn-1634678": [],
+    "gn-1634680": [
+      {"name":"Lapangan Pemda Muntilan","center":[110.292229,-7.580642],"radiusM":40.1,"source":"osm","ref":"way/1002487076"}
+    ],
+    "gn-1634718": [],
+    "gn-1634739": [
+      {"name":null,"center":[137.986417,-3.709856],"radiusM":134.4,"source":"osm","ref":"way/764093477"},
+      {"name":null,"center":[137.982327,-3.708662],"radiusM":67.6,"source":"osm","ref":"way/764093478"}
+    ],
+    "gn-1634788": [],
+    "gn-1634904": [],
+    "gn-1634954": [
+      {"name":null,"center":[110.498539,-7.01387],"radiusM":79.1,"source":"osm","ref":"way/594815899"},
+      {"name":null,"center":[110.504702,-7.017389],"radiusM":40.5,"source":"osm","ref":"way/594815804"}
+    ],
+    "gn-1635111": [],
+    "gn-1635116": [
+      {"name":"Alun-alun Mojoagung","center":[112.344929,-7.569989],"radiusM":51.2,"source":"osm","ref":"way/656122915"}
+    ],
+    "gn-1635164": [],
+    "gn-1635283": [
+      {"name":"Samber Park","center":[105.304617,-5.116901],"radiusM":44.5,"source":"osm","ref":"way/358585004"},
+      {"name":"Taman Merdeka Kota Metro","center":[105.308012,-5.114752],"radiusM":37.3,"source":"osm","ref":"way/358585003"}
+    ],
+    "gn-1635342": [
+      {"name":null,"center":[110.221448,-7.504717],"radiusM":30.3,"source":"osm","ref":"way/1571909381"}
+    ],
+    "gn-1635660": [
+      {"name":"Hyatt Regency Golf","center":[110.375282,-7.738927],"radiusM":46.7,"source":"osm","ref":"way/245570646"},
+      {"name":null,"center":[110.359737,-7.74538],"radiusM":31.7,"source":"osm","ref":"way/1021875138"},
+      {"name":null,"center":[110.383111,-7.743959],"radiusM":57.4,"source":"osm","ref":"way/372482062"},
+      {"name":"Lapangan sepak bola Sariharjo Tengah","center":[110.382723,-7.738877],"radiusM":30.5,"source":"osm","ref":"way/761391197"}
+    ],
+    "gn-1635815": [
+      {"name":null,"center":[122.221858,-8.62473],"radiusM":49.5,"source":"osm","ref":"way/116444982"}
+    ],
+    "gn-1635882": [
+      {"name":null,"center":[116.119991,-8.605656],"radiusM":226.9,"source":"osm","ref":"way/181769086"},
+      {"name":null,"center":[116.151127,-8.602991],"radiusM":84.9,"source":"osm","ref":"way/1454792749"},
+      {"name":"Taman Udayana (way/181974677)","center":[116.102246,-8.571679],"radiusM":48.3,"source":"osm","ref":"way/181974677"},
+      {"name":"Arboretum Litbang Kehutanan","center":[116.157087,-8.557463],"radiusM":51.4,"source":"osm","ref":"way/894766644"},
+      {"name":"Taman Sangkareang","center":[116.106997,-8.583667],"radiusM":40.8,"source":"osm","ref":"way/469252957"},
+      {"name":null,"center":[116.106997,-8.583667],"radiusM":40.8,"source":"osm","ref":"way/469253890"},
+      {"name":null,"center":[116.118858,-8.587674],"radiusM":34.9,"source":"osm","ref":"way/407185364"},
+      {"name":"Taman Selagalas","center":[116.144892,-8.578225],"radiusM":52.1,"source":"osm","ref":"way/167540500"},
+      {"name":null,"center":[116.116037,-8.594928],"radiusM":41.2,"source":"osm","ref":"way/173739115"},
+      {"name":null,"center":[116.097348,-8.586685],"radiusM":33,"source":"osm","ref":"way/1452799308"}
+    ],
+    "gn-1635984": [],
+    "gn-1636022": [
+      {"name":"Alun-alun Ratu Zaleha","center":[114.849632,-3.40983],"radiusM":39,"source":"osm","ref":"way/405410055"}
+    ],
+    "gn-1636029": [
+      {"name":null,"center":[119.575441,-5.016169],"radiusM":32.1,"source":"osm","ref":"way/223218377"}
+    ],
+    "gn-1636121": [],
+    "gn-1636125": [
+      {"name":null,"center":[107.569226,-6.980818],"radiusM":165.4,"source":"osm","ref":"way/163595979"},
+      {"name":null,"center":[107.577766,-6.990849],"radiusM":31.1,"source":"osm","ref":"way/520773141"},
+      {"name":null,"center":[107.551721,-6.983914],"radiusM":35.9,"source":"osm","ref":"way/1371728666"}
+    ],
+    "gn-1636308": [
+      {"name":"Taman Wisata Alam Gunung Meja","center":[134.082457,-0.853823],"radiusM":855,"source":"osm","ref":"way/543804366"}
+    ],
+    "gn-1636322": [],
+    "gn-1636426": [],
+    "gn-1636507": [
+      {"name":null,"center":[103.591365,-1.01729],"radiusM":30.1,"source":"osm","ref":"way/1266833922"}
+    ],
+    "gn-1636544": [
+      {"name":"KONI","center":[124.835214,1.47091],"radiusM":65.1,"source":"osm","ref":"way/248412587"},
+      {"name":"Taman Pohon Kasih Mega Mas","center":[124.83132,1.485003],"radiusM":55.8,"source":"osm","ref":"way/1299449523"},
+      {"name":"Sparta Tikala","center":[124.848405,1.484591],"radiusM":33.7,"source":"osm","ref":"way/28887659"},
+      {"name":null,"center":[124.878387,1.496363],"radiusM":30,"source":"osm","ref":"way/737748845"}
+    ],
+    "gn-1636556": [
+      {"name":"Pantai Manakarra","center":[118.88946,-2.670591],"radiusM":47.2,"source":"osm","ref":"way/1305767258"},
+      {"name":"Landscape Mamuju","center":[118.885706,-2.675008],"radiusM":43.6,"source":"osm","ref":"way/1305768610"},
+      {"name":"Ahmad Kirang Square","center":[118.890677,-2.677378],"radiusM":34.6,"source":"osm","ref":"way/350470833"}
+    ],
+    "gn-1636657": [],
+    "gn-1636722": [
+      {"name":"Taman Wisata Lembah Dieng","center":[112.593969,-7.963843],"radiusM":52.2,"source":"osm","ref":"way/1313320303"},
+      {"name":null,"center":[112.593253,-7.975779],"radiusM":80.1,"source":"osm","ref":"way/1181831233"},
+      {"name":"Lapangan Rampal","center":[112.64035,-7.973802],"radiusM":52.6,"source":"osm","ref":"way/295948065"},
+      {"name":"Panggung Terbuka Rampal","center":[112.639753,-7.971954],"radiusM":59.5,"source":"osm","ref":"way/295948066"},
+      {"name":null,"center":[112.666184,-7.9652],"radiusM":80,"source":"osm","ref":"way/1308453329"},
+      {"name":null,"center":[112.666266,-7.938857],"radiusM":31.1,"source":"osm","ref":"way/1489480969"},
+      {"name":"Alun-Alun Merdeka","center":[112.630466,-7.982737],"radiusM":29.5,"source":"osm","ref":"way/271994191"},
+      {"name":null,"center":[112.606894,-7.978577],"radiusM":52.2,"source":"osm","ref":"way/1181710262"},
+      {"name":null,"center":[112.59315,-7.975826],"radiusM":61,"source":"osm","ref":"way/1311346742"},
+      {"name":"Taman Merjosari","center":[112.603107,-7.945107],"radiusM":59.1,"source":"osm","ref":"way/493852851"}
+    ],
+    "gn-1636806": [],
+    "gn-1636808": [
+      {"name":"Taman Kreasi Majenang","center":[108.767594,-7.298449],"radiusM":28.9,"source":"osm","ref":"way/609674125"}
+    ],
+    "gn-1636816": [
+      {"name":"lapangan GGM Majalengka","center":[108.215712,-6.832935],"radiusM":43.9,"source":"osm","ref":"way/1283128991"}
+    ],
+    "gn-1636884": [
+      {"name":"Taman Kyai Langgeng","center":[110.208536,-7.483073],"radiusM":137.7,"source":"osm","ref":"way/211254164"},
+      {"name":"alun alun mgl","center":[110.218249,-7.477093],"radiusM":64.6,"source":"osm","ref":"way/1577803203"}
+    ],
+    "gn-1636930": [
+      {"name":"Alun-alun Madiun","center":[111.5167,-7.629008],"radiusM":58.2,"source":"osm","ref":"way/229636139"},
+      {"name":"Lapangan Demangan","center":[111.523069,-7.652593],"radiusM":49.3,"source":"osm","ref":"way/825869230"},
+      {"name":"Taman Hutan Kota Madiun","center":[111.533623,-7.610056],"radiusM":34.5,"source":"osm","ref":"way/1564296604"},
+      {"name":"Lapangan Kanigoro","center":[111.548759,-7.631177],"radiusM":50.1,"source":"osm","ref":"way/1024459735"}
+    ],
+    "gn-1637001": [
+      {"name":null,"center":[122.793134,-0.942008],"radiusM":37.7,"source":"osm","ref":"way/687961814"},
+      {"name":null,"center":[122.788602,-0.957187],"radiusM":39.1,"source":"osm","ref":"way/687961808"},
+      {"name":null,"center":[122.787043,-0.965614],"radiusM":40.4,"source":"osm","ref":"way/687961806"},
+      {"name":null,"center":[122.791508,-0.95626],"radiusM":33.1,"source":"osm","ref":"way/687977542"}
+    ],
+    "gn-1637090": [
+      {"name":"Alun-Alun Lumajang","center":[113.224345,-8.135176],"radiusM":83,"source":"osm","ref":"way/160469755"},
+      {"name":"Lapangan Suko Rogotrunan","center":[113.236468,-8.126588],"radiusM":40.5,"source":"osm","ref":"way/194956391"}
+    ],
+    "gn-1637158": [
+      {"name":"Taman Nasional Kerinci Seblat","center":[102.837853,-3.280876],"radiusM":1245.1,"source":"osm","ref":"relation/8465254"}
+    ],
+    "gn-1637510": [],
+    "gn-1637833": [
+      {"name":null,"center":[123.434627,-8.368052],"radiusM":95.2,"source":"osm","ref":"way/1062758580"}
+    ],
+    "gn-1638063": [
+      {"name":null,"center":[107.611172,-6.826478],"radiusM":62.9,"source":"osm","ref":"relation/19398984"},
+      {"name":null,"center":[107.611922,-6.824772],"radiusM":63.2,"source":"osm","ref":"way/167468193"},
+      {"name":null,"center":[107.611031,-6.828389],"radiusM":40.4,"source":"osm","ref":"relation/19398983"},
+      {"name":null,"center":[107.635187,-6.818481],"radiusM":32.5,"source":"osm","ref":"way/182987513"},
+      {"name":null,"center":[107.611763,-6.815043],"radiusM":41.1,"source":"osm","ref":"way/856236005"},
+      {"name":null,"center":[107.607997,-6.815035],"radiusM":34.9,"source":"osm","ref":"way/856603860"}
+    ],
+    "gn-1638217": [],
+    "gn-1638284": [],
+    "gn-1638352": [],
+    "gn-1638562": [
+      {"name":"Alun-Alun Lamongan","center":[112.415438,-7.120064],"radiusM":31.3,"source":"osm","ref":"way/244530808"}
+    ],
+    "gn-1638775": [],
+    "gn-1638868": [
+      {"name":null,"center":[119.888099,-8.485544],"radiusM":89.8,"source":"osm","ref":"relation/14090705"}
+    ],
+    "gn-1638870": [],
+    "gn-1638981": [
+      {"name":"Alun - Alun Kutoarjo","center":[109.91443,-7.719955],"radiusM":61.3,"source":"osm","ref":"way/700012710"}
+    ],
+    "gn-1639002": [
+      {"name":null,"center":[115.175121,-8.729008],"radiusM":38.5,"source":"osm","ref":"way/1363523542"},
+      {"name":null,"center":[115.174931,-8.736902],"radiusM":39.8,"source":"osm","ref":"way/716675980"},
+      {"name":null,"center":[115.167485,-8.74438],"radiusM":32.1,"source":"osm","ref":"way/1503479347"}
+    ],
+    "gn-1639094": [],
+    "gn-1639215": [
+      {"name":"Taman Ganesha","center":[110.82617,-6.805222],"radiusM":86.9,"source":"osm","ref":"way/587699235"},
+      {"name":"Museum Kretek","center":[110.837658,-6.825914],"radiusM":39.6,"source":"osm","ref":"way/628586670"},
+      {"name":"Taman Krida Wisata","center":[110.850187,-6.814331],"radiusM":36.5,"source":"osm","ref":"way/627817343"},
+      {"name":"Lapangan Rendeng","center":[110.856306,-6.800616],"radiusM":32.3,"source":"osm","ref":"way/667023962"},
+      {"name":"Alun Alun Simpang 7 Kudus","center":[110.841712,-6.807819],"radiusM":38.6,"source":"osm","ref":"way/307527744"}
+    ],
+    "gn-1639286": [
+      {"name":"klenteng kuala tungkal park","center":[103.4508,-0.83097],"radiusM":80,"source":"osm","ref":"way/751518421"},
+      {"name":"Taman Ancol Beach","center":[103.465585,-0.812126],"radiusM":32.9,"source":"osm","ref":"way/1043305391"},
+      {"name":"Perkantoran Pemda Tanjung Jabung Barat","center":[103.461247,-0.826485],"radiusM":31,"source":"osm","ref":"way/765631802"}
+    ],
+    "gn-1639304": [
+      {"name":"Taman Raja Bunu","center":[114.388352,-3.012723],"radiusM":35.6,"source":"osm","ref":"way/1118588604"}
+    ],
+    "gn-1639337": [
+      {"name":"Lapangan Karang mangu","center":[109.248194,-7.641165],"radiusM":41.5,"source":"osm","ref":"way/425461306"},
+      {"name":"Alun-Alun Kroya","center":[109.244662,-7.631787],"radiusM":30.1,"source":"osm","ref":"way/424866627"}
+    ],
+    "gn-1639356": [],
+    "gn-1639362": [],
+    "gn-1639431": [
+      {"name":"Alun-Alun Kraksaan","center":[113.416217,-7.760617],"radiusM":44.6,"source":"osm","ref":"way/782065617"}
+    ],
+    "gn-1639500": [
+      {"name":"Alun-alun Boki Hotinimbang","center":[124.313523,0.743196],"radiusM":33.9,"source":"osm","ref":"way/271670606"},
+      {"name":null,"center":[124.315821,0.735041],"radiusM":35.9,"source":"osm","ref":"way/1578116773"},
+      {"name":"Lap Mogolaing","center":[124.305337,0.733845],"radiusM":30.6,"source":"osm","ref":"way/271670607"}
+    ],
+    "gn-1639524": [],
+    "gn-1639850": [
+      {"name":"Aggron Master's Semarapura Park","center":[115.401613,-8.535566],"radiusM":39,"source":"osm","ref":"way/326344515"}
+    ],
+    "gn-1639900": [
+      {"name":"Hutan Gergunung","center":[110.603676,-7.681337],"radiusM":54.7,"source":"osm","ref":"way/1389854610"},
+      {"name":"Alun-alun Klaten","center":[110.601936,-7.705107],"radiusM":39.1,"source":"osm","ref":"way/170407480"},
+      {"name":null,"center":[110.585156,-7.71932],"radiusM":35.7,"source":"osm","ref":"way/723010557"}
+    ],
+    "gn-1639925": [],
+    "gn-1640138": [],
+    "gn-1640185": [],
+    "gn-1640296": [
+      {"name":null,"center":[112.587903,-8.134316],"radiusM":53.3,"source":"osm","ref":"way/942546230"},
+      {"name":null,"center":[112.58571,-8.144013],"radiusM":66.7,"source":"osm","ref":"way/989267220"},
+      {"name":null,"center":[112.59064,-8.133385],"radiusM":51.2,"source":"osm","ref":"way/942555201"},
+      {"name":null,"center":[112.573558,-8.152144],"radiusM":48.6,"source":"osm","ref":"way/1160241200"},
+      {"name":null,"center":[112.5826,-8.150204],"radiusM":53.9,"source":"osm","ref":"way/990627135"},
+      {"name":null,"center":[112.591076,-8.132605],"radiusM":46.6,"source":"osm","ref":"way/942555202"},
+      {"name":null,"center":[112.579213,-8.151625],"radiusM":48.8,"source":"osm","ref":"way/992179222"},
+      {"name":null,"center":[112.585919,-8.136411],"radiusM":40.1,"source":"osm","ref":"way/940906955"},
+      {"name":null,"center":[112.587463,-8.135739],"radiusM":47.2,"source":"osm","ref":"way/942153565"},
+      {"name":null,"center":[112.586604,-8.142094],"radiusM":30.4,"source":"osm","ref":"way/988928525"}
+    ],
+    "gn-1640344": [
+      {"name":"Taman Hutan Raya Murhum","center":[122.546517,-3.94652],"radiusM":1249,"source":"osm","ref":"way/1098640690"},
+      {"name":"Tugu MTQ Kendari","center":[122.519351,-3.976601],"radiusM":80.4,"source":"osm","ref":"way/659474439"},
+      {"name":"Taman Kota Kendari","center":[122.513243,-3.973763],"radiusM":85.1,"source":"osm","ref":"way/659474438"}
+    ],
+    "gn-1640354": [],
+    "gn-1640576": [
+      {"name":null,"center":[124.477119,-9.456832],"radiusM":67.8,"source":"osm","ref":"way/1531800111"}
+    ],
+    "gn-1640581": [
+      {"name":"Taman Gemek Bebekan","center":[109.640716,-6.960165],"radiusM":35.1,"source":"osm","ref":"way/569793933"},
+      {"name":"Lapangan Capgawen","center":[109.651339,-6.968177],"radiusM":45.1,"source":"osm","ref":"way/637429696"},
+      {"name":"Lapangan stadiun manggala krida","center":[109.641151,-6.957449],"radiusM":37.6,"source":"osm","ref":"way/608111476"},
+      {"name":"TAMAN PENDOPO GEMEK","center":[109.640784,-6.959167],"radiusM":35,"source":"osm","ref":"way/749977125"},
+      {"name":"TAMAN PURI","center":[109.655849,-6.966626],"radiusM":29.9,"source":"osm","ref":"way/735385992"}
+    ],
+    "gn-1640585": [],
+    "gn-1640660": [
+      {"name":"Taman Tirtoyoso","center":[112.026918,-7.815142],"radiusM":63.7,"source":"osm","ref":"way/1202329080"},
+      {"name":"Pagora","center":[112.031475,-7.816621],"radiusM":56.5,"source":"osm","ref":"way/1202329091"},
+      {"name":null,"center":[112.018936,-7.817438],"radiusM":48.8,"source":"osm","ref":"way/307396289"},
+      {"name":"Lapangan Ngronggo","center":[112.025798,-7.84525],"radiusM":53.6,"source":"osm","ref":"way/494051248"},
+      {"name":null,"center":[112.008383,-7.812912],"radiusM":29.4,"source":"osm","ref":"way/741247863"},
+      {"name":"Lapangan Dandangan","center":[112.01797,-7.808116],"radiusM":41.2,"source":"osm","ref":"way/297833534"},
+      {"name":"Taman Ngronggo","center":[112.011088,-7.838672],"radiusM":39,"source":"osm","ref":"way/488694098"},
+      {"name":null,"center":[112.004199,-7.794628],"radiusM":31.9,"source":"osm","ref":"way/1540131708"},
+      {"name":"Alun-Alun Kediri","center":[112.011023,-7.826709],"radiusM":39.6,"source":"osm","ref":"way/297494547"}
+    ],
+    "gn-1640755": [],
+    "gn-1640765": [
+      {"name":"Situs Giri Kedaton","center":[112.632939,-7.171976],"radiusM":49.1,"source":"osm","ref":"relation/13108186"},
+      {"name":"Taman Wisata Religi Sunan Giri","center":[112.631173,-7.168797],"radiusM":52.3,"source":"osm","ref":"way/819457075"},
+      {"name":"Taman Stadion Semen Gresik","center":[112.650018,-7.171131],"radiusM":55.3,"source":"osm","ref":"way/655630888"},
+      {"name":"Taman Pemakaman Desa Giri dan Sidomukti","center":[112.631009,-7.175228],"radiusM":58.8,"source":"osm","ref":"way/655646996"},
+      {"name":"Taman Wisata Religi Putri Cempo","center":[112.640934,-7.175516],"radiusM":38.3,"source":"osm","ref":"way/819880946"},
+      {"name":"Taman Wisata Telaga Pegat","center":[112.635881,-7.171144],"radiusM":46.6,"source":"osm","ref":"way/819882207"}
+    ],
+    "gn-1640889": [],
+    "gn-1640902": [],
+    "gn-1640972": [],
+    "gn-1641134": [
+      {"name":null,"center":[107.337405,-6.326209],"radiusM":64.4,"source":"osm","ref":"way/1219906128"},
+      {"name":null,"center":[107.290455,-6.320354],"radiusM":52.6,"source":"osm","ref":"way/1318768298"},
+      {"name":null,"center":[107.303943,-6.313106],"radiusM":53.9,"source":"osm","ref":"way/1220451517"},
+      {"name":null,"center":[107.291598,-6.316055],"radiusM":46.2,"source":"osm","ref":"way/1318768297"},
+      {"name":"Lapangan Karang Pawitan 2","center":[107.302334,-6.295438],"radiusM":41.9,"source":"osm","ref":"way/1225102467"},
+      {"name":"Lapangan Karangpawitan","center":[107.298768,-6.297746],"radiusM":32,"source":"osm","ref":"way/436091137"},
+      {"name":null,"center":[107.290821,-6.322556],"radiusM":28.1,"source":"osm","ref":"way/1318768293"},
+      {"name":null,"center":[107.298703,-6.297658],"radiusM":28.8,"source":"osm","ref":"way/436091138"}
+    ],
+    "gn-1641184": [
+      {"name":"Lapangan Sarajaya","center":[108.644156,-6.838351],"radiusM":36.4,"source":"osm","ref":"way/615554459"},
+      {"name":"Lapangan Sigong","center":[108.642523,-6.837888],"radiusM":32.8,"source":"osm","ref":"way/615554454"}
+    ],
+    "gn-1641301": [
+      {"name":"Taman Ujung Water Palace","center":[115.629685,-8.464047],"radiusM":35.7,"source":"osm","ref":"way/240066436"},
+      {"name":"Lapangan Candra Bhuana","center":[115.614049,-8.443588],"radiusM":40,"source":"osm","ref":"way/204904037"},
+      {"name":"Setra Karangasem","center":[115.617323,-8.45466],"radiusM":38.6,"source":"osm","ref":"way/429815654"}
+    ],
+    "gn-1641333": [],
+    "gn-1641342": [],
+    "gn-1641792": [],
+    "gn-1641977": [],
+    "gn-1642069": [],
+    "gn-1642317": [],
+    "gn-1642414": [
+      {"name":null,"center":[112.230377,-7.554828],"radiusM":31,"source":"osm","ref":"way/677199802"}
+    ],
+    "gn-1642437": [],
+    "gn-1642548": [
+      {"name":"Taman Selatan Stadion GBK","center":[110.664237,-6.584427],"radiusM":30.1,"source":"osm","ref":"way/737429182"},
+      {"name":"Taman Timur Stadion","center":[110.664971,-6.5834],"radiusM":28.4,"source":"osm","ref":"way/737429181"}
+    ],
+    "gn-1642588": [
+      {"name":"Politeknik Negeri Jember","center":[113.723635,-8.159633],"radiusM":76.4,"source":"osm","ref":"way/222844059"},
+      {"name":"Taman Botani Sukorambi Jember","center":[113.66179,-8.161334],"radiusM":58.9,"source":"osm","ref":"way/445337358"},
+      {"name":"Lapangan Universitas Jember","center":[113.71817,-8.165669],"radiusM":57.6,"source":"osm","ref":"way/220342348"},
+      {"name":"Alun alun Jember","center":[113.702294,-8.168494],"radiusM":36.8,"source":"osm","ref":"way/157804613"},
+      {"name":"Argotechno Park UNEJ","center":[113.718042,-8.162104],"radiusM":48.1,"source":"osm","ref":"way/769879472"},
+      {"name":null,"center":[113.701925,-8.153877],"radiusM":45.9,"source":"osm","ref":"way/160308550"},
+      {"name":"Taman Rektorat Unej","center":[113.715787,-8.164906],"radiusM":34,"source":"osm","ref":"way/770589675"},
+      {"name":"lapangan talangsari","center":[113.694455,-8.176697],"radiusM":43.2,"source":"osm","ref":"way/788119104"}
+    ],
+    "gn-1642628": [],
+    "gn-1642684": [
+      {"name":null,"center":[108.262364,-6.732783],"radiusM":29.3,"source":"osm","ref":"way/285515791"}
+    ],
+    "gn-1642692": [],
+    "gn-1642726": [],
+    "gn-1642754": [
+      {"name":"Lapangan Joho","center":[110.890714,-7.595562],"radiusM":32.1,"source":"osm","ref":"way/1206045995"},
+      {"name":null,"center":[110.882562,-7.574743],"radiusM":30.6,"source":"osm","ref":"way/1206316171"}
+    ],
+    "gn-1642858": [
+      {"name":null,"center":[103.655715,-1.64583],"radiusM":113.4,"source":"osm","ref":"way/708553178"},
+      {"name":"Eks Arena MTQ","center":[103.646171,-1.628812],"radiusM":105,"source":"osm","ref":"way/708546037"},
+      {"name":null,"center":[103.641471,-1.634318],"radiusM":88.6,"source":"osm","ref":"way/708553179"},
+      {"name":null,"center":[103.611304,-1.590496],"radiusM":82,"source":"osm","ref":"way/717943968"},
+      {"name":"GOR dan GOS Jambi","center":[103.612094,-1.632392],"radiusM":28.5,"source":"osm","ref":"way/564495267"},
+      {"name":"Arena Remaja Park","center":[103.612689,-1.633379],"radiusM":74.7,"source":"osm","ref":"way/563503568"},
+      {"name":null,"center":[103.639781,-1.632829],"radiusM":35.3,"source":"osm","ref":"way/708553177"},
+      {"name":"Garuda Putih Driving Range","center":[103.646028,-1.632986],"radiusM":28.1,"source":"osm","ref":"way/708546030"},
+      {"name":"Lapangan Kantor Gubernur","center":[103.583467,-1.604644],"radiusM":60.7,"source":"osm","ref":"way/561661636"},
+      {"name":null,"center":[103.573464,-1.610291],"radiusM":36.4,"source":"osm","ref":"way/1528949412"}
+    ],
+    "gn-1642911": [
+      {"name":"Taman Impian Jaya Ancol","center":[106.831479,-6.118839],"radiusM":221.6,"source":"osm","ref":"way/28845528"},
+      {"name":"Taman Mini Indonesia Indah","center":[106.887008,-6.299812],"radiusM":73.3,"source":"osm","ref":"way/28834489"},
+      {"name":"Suaka Margasatwa Muara Angke","center":[106.767654,-6.112599],"radiusM":223.2,"source":"osm","ref":"way/34229126"},
+      {"name":null,"center":[106.900312,-6.264012],"radiusM":150.2,"source":"osm","ref":"way/397125990"},
+      {"name":null,"center":[106.878343,-6.27289],"radiusM":80.3,"source":"osm","ref":"way/397125977"},
+      {"name":null,"center":[106.886769,-6.271414],"radiusM":107.7,"source":"osm","ref":"way/397125971"},
+      {"name":null,"center":[106.896685,-6.247066],"radiusM":120,"source":"osm","ref":"way/123422656"},
+      {"name":null,"center":[106.744275,-6.157058],"radiusM":148.1,"source":"osm","ref":"way/512497754"}
+    ],
+    "gn-1643078": [
+      {"name":"Alun-alun Indramayu","center":[108.322909,-6.326527],"radiusM":35,"source":"osm","ref":"way/234237061"}
+    ],
+    "gn-1643089": [],
+    "gn-1643761": [
+      {"name":"Alun-Alun Selatan Surakarta","center":[110.826513,-7.581941],"radiusM":66.7,"source":"osm","ref":"way/256692375"},
+      {"name":null,"center":[110.815893,-7.618926],"radiusM":62.5,"source":"osm","ref":"way/1211488040"},
+      {"name":null,"center":[110.812206,-7.608431],"radiusM":33.3,"source":"osm","ref":"way/347408015"}
+    ],
+    "gn-1643776": [
+      {"name":"alun-alun Gresik","center":[112.65618,-7.157188],"radiusM":41.6,"source":"osm","ref":"relation/9117118"}
+    ],
+    "gn-1643837": [],
+    "gn-1643898": [
+      {"name":null,"center":[112.652911,-8.165875],"radiusM":138.8,"source":"osm","ref":"way/1263424976"},
+      {"name":null,"center":[112.656221,-8.167667],"radiusM":39.5,"source":"osm","ref":"way/1263453916"}
+    ],
+    "gn-1643920": [
+      {"name":"Alun-Alun Manunggal Gombong","center":[109.519215,-7.61039],"radiusM":47,"source":"osm","ref":"way/634648714"}
+    ],
+    "gn-1643981": [
+      {"name":null,"center":[110.296851,-7.753806],"radiusM":92.5,"source":"osm","ref":"way/984846936"},
+      {"name":null,"center":[110.282238,-7.761745],"radiusM":95.9,"source":"osm","ref":"way/984847321"},
+      {"name":"Taman Bunga Kebon Sidoluhur","center":[110.283529,-7.776743],"radiusM":43.4,"source":"osm","ref":"way/700785621"},
+      {"name":null,"center":[110.290566,-7.766033],"radiusM":34.9,"source":"osm","ref":"way/984844246"},
+      {"name":null,"center":[110.286668,-7.764622],"radiusM":30.4,"source":"osm","ref":"way/701257585"},
+      {"name":null,"center":[110.29617,-7.756411],"radiusM":32.8,"source":"osm","ref":"way/984846937"},
+      {"name":"Kebun MitraTani","center":[110.301298,-7.770282],"radiusM":33.6,"source":"osm","ref":"way/701264011"}
+    ],
+    "gn-1644178": [
+      {"name":"Ruang Terbuka Hijau (RTH) Maron","center":[114.147269,-8.354958],"radiusM":71.5,"source":"osm","ref":"way/886359903"},
+      {"name":null,"center":[114.147325,-8.355037],"radiusM":64.2,"source":"osm","ref":"way/162640698"}
+    ],
+    "gn-1644349": [
+      {"name":"Tebel Timur Jogging Track","center":[112.73594,-7.406132],"radiusM":30,"source":"osm","ref":"way/1421091472"}
+    ],
+    "gn-1644360": [],
+    "gn-1644409": [
+      {"name":null,"center":[107.909765,-7.222841],"radiusM":49.2,"source":"osm","ref":"way/874072190"}
+    ],
+    "gn-1644522": [],
+    "gn-1644557": [],
+    "gn-1644605": [
+      {"name":null,"center":[119.369397,-5.307678],"radiusM":80.8,"source":"osm","ref":"way/1499208940"},
+      {"name":null,"center":[119.355579,-5.324851],"radiusM":32.6,"source":"osm","ref":"way/1316369739"}
+    ],
+    "gn-1644833": [
+      {"name":null,"center":[132.302038,-2.908662],"radiusM":122.8,"source":"osm","ref":"way/760152021"},
+      {"name":null,"center":[132.299666,-2.917729],"radiusM":64.7,"source":"osm","ref":"way/760152007"},
+      {"name":null,"center":[132.292355,-2.914048],"radiusM":76.1,"source":"osm","ref":"way/760152026"},
+      {"name":null,"center":[132.300306,-2.910453],"radiusM":45.3,"source":"osm","ref":"way/760152031"},
+      {"name":null,"center":[132.290599,-2.927902],"radiusM":28.6,"source":"osm","ref":"way/662594169"},
+      {"name":null,"center":[132.290359,-2.92408],"radiusM":34.3,"source":"osm","ref":"way/759524346"},
+      {"name":null,"center":[132.305228,-2.932631],"radiusM":28.2,"source":"osm","ref":"way/759544564"},
+      {"name":null,"center":[132.296597,-2.912816],"radiusM":29.8,"source":"osm","ref":"way/760151987"}
+    ],
+    "gn-1644932": [
+      {"name":"Taman Renungan Bung Karno","center":[121.643775,-8.843048],"radiusM":28.1,"source":"osm","ref":"way/378638895"}
+    ],
+    "gn-1645133": [
+      {"name":"Taman Telaga Tirta Patra","center":[101.410172,1.639668],"radiusM":66.1,"source":"osm","ref":"way/1359726682"},
+      {"name":"Taman Bukit Gelanggang","center":[101.445148,1.659542],"radiusM":55.2,"source":"osm","ref":"way/638606974"},
+      {"name":null,"center":[101.442678,1.625708],"radiusM":119.9,"source":"osm","ref":"way/638606971"}
+    ],
+    "gn-1645154": [],
+    "gn-1645220": [
+      {"name":null,"center":[112.610311,-7.353449],"radiusM":71.2,"source":"osm","ref":"way/1456408223"},
+      {"name":null,"center":[112.61147,-7.356595],"radiusM":46.8,"source":"osm","ref":"way/1456408222"},
+      {"name":null,"center":[112.606927,-7.354422],"radiusM":50.3,"source":"osm","ref":"way/1456408221"}
+    ],
+    "gn-1645343": [
+      {"name":null,"center":[118.456355,-8.549503],"radiusM":174.4,"source":"osm","ref":"way/159475327"}
+    ],
+    "gn-1645413": [],
+    "gn-1645428": [],
+    "gn-1645518": [
+      {"name":"Kolam Perikanan (way/354225622)","center":[110.445783,-7.755256],"radiusM":144.4,"source":"osm","ref":"way/354225622"},
+      {"name":"Kolam Perikanan (way/354225623)","center":[110.443892,-7.753768],"radiusM":65.7,"source":"osm","ref":"way/354225623"},
+      {"name":null,"center":[110.430174,-7.758603],"radiusM":74,"source":"osm","ref":"way/930470810"},
+      {"name":null,"center":[110.417721,-7.761878],"radiusM":63.3,"source":"osm","ref":"way/559217735"},
+      {"name":"Kebun Anggrek","center":[110.434612,-7.744921],"radiusM":38.7,"source":"osm","ref":"way/676053426"},
+      {"name":null,"center":[110.447028,-7.762427],"radiusM":58.7,"source":"osm","ref":"way/1388771136"},
+      {"name":null,"center":[110.42006,-7.745737],"radiusM":28.6,"source":"osm","ref":"way/537904215"},
+      {"name":"padang rumput","center":[110.418431,-7.743747],"radiusM":30.6,"source":"osm","ref":"way/557489375"}
+    ],
+    "gn-1645524": [
+      {"name":"Bumi Perkemahan Wiladatika","center":[106.900437,-6.355651],"radiusM":112.4,"source":"osm","ref":"way/221344718"},
+      {"name":"Kebun Binatang Ragunan","center":[106.82141,-6.312745],"radiusM":95.9,"source":"osm","ref":"way/29416354"},
+      {"name":"UI Park","center":[106.830509,-6.353304],"radiusM":115.8,"source":"osm","ref":"way/646464275"},
+      {"name":"eks Padang Golf Matoa Nasional","center":[106.796251,-6.359172],"radiusM":282.2,"source":"osm","ref":"way/31999732"},
+      {"name":"Agrowisata Cilangkap","center":[106.900771,-6.341333],"radiusM":80,"source":"osm","ref":"way/155948408"},
+      {"name":null,"center":[106.881,-6.324882],"radiusM":60.3,"source":"osm","ref":"way/517871427"}
+    ],
+    "gn-1645528": [
+      {"name":"Lapangan Puputan Margarana","center":[115.233153,-8.67016],"radiusM":76.6,"source":"osm","ref":"way/225169977"},
+      {"name":"Setra Badung","center":[115.206381,-8.661165],"radiusM":39,"source":"osm","ref":"way/734720140"},
+      {"name":"Setra","center":[115.206381,-8.661165],"radiusM":39,"source":"osm","ref":"way/241572600"},
+      {"name":null,"center":[115.259668,-8.677759],"radiusM":41.5,"source":"osm","ref":"way/1504735299"},
+      {"name":"gunung agung park","center":[115.206495,-8.655117],"radiusM":77.7,"source":"osm","ref":"way/750331131"},
+      {"name":null,"center":[115.172148,-8.679518],"radiusM":46.6,"source":"osm","ref":"relation/19778637"},
+      {"name":"park hayam wuruk","center":[115.22444,-8.65771],"radiusM":42.5,"source":"osm","ref":"way/750329943"},
+      {"name":"Lapangan Puputan Badung I Gusti Ngurah Made Agung","center":[115.217689,-8.65689],"radiusM":73.7,"source":"osm","ref":"way/37107816"},
+      {"name":"Setra Br. Pemecutan","center":[115.207762,-8.659641],"radiusM":35.9,"source":"osm","ref":"way/241572490"},
+      {"name":null,"center":[115.233785,-8.670262],"radiusM":67,"source":"osm","ref":"way/1499172288"}
+    ],
+    "gn-1645559": [],
+    "gn-1645565": [],
+    "gn-1645663": [
+      {"name":null,"center":[128.305298,2.043177],"radiusM":155.4,"source":"osm","ref":"relation/16337092"},
+      {"name":null,"center":[128.313803,2.054234],"radiusM":180.3,"source":"osm","ref":"relation/16339687"},
+      {"name":null,"center":[128.296394,2.039452],"radiusM":76.8,"source":"osm","ref":"way/1208099487"},
+      {"name":null,"center":[128.292434,2.030077],"radiusM":66.2,"source":"osm","ref":"way/1208708691"},
+      {"name":null,"center":[128.31308,2.044182],"radiusM":66.8,"source":"osm","ref":"way/1208708709"},
+      {"name":null,"center":[128.306986,2.053899],"radiusM":43.2,"source":"osm","ref":"way/1208440075"},
+      {"name":null,"center":[128.307636,2.067984],"radiusM":59.9,"source":"osm","ref":"way/1207698268"},
+      {"name":null,"center":[128.289201,2.036944],"radiusM":46.1,"source":"osm","ref":"way/1206243497"},
+      {"name":null,"center":[128.311643,2.041508],"radiusM":48.9,"source":"osm","ref":"way/1208708704"},
+      {"name":null,"center":[128.306428,2.061084],"radiusM":37,"source":"osm","ref":"way/1207698266"}
+    ],
+    "gn-1645749": [],
+    "gn-1645875": [],
+    "gn-1645895": [
+      {"name":null,"center":[106.576182,-6.288421],"radiusM":124.4,"source":"osm","ref":"way/1216288713"},
+      {"name":null,"center":[106.57264,-6.288214],"radiusM":124,"source":"osm","ref":"way/1216288714"},
+      {"name":null,"center":[106.565157,-6.289105],"radiusM":106.7,"source":"osm","ref":"way/1216288711"},
+      {"name":null,"center":[106.571297,-6.292933],"radiusM":74.2,"source":"osm","ref":"way/1216288712"},
+      {"name":null,"center":[106.568162,-6.293332],"radiusM":89.6,"source":"osm","ref":"way/1216288710"},
+      {"name":null,"center":[106.569632,-6.29199],"radiusM":73,"source":"osm","ref":"way/1216288708"},
+      {"name":null,"center":[106.567968,-6.291051],"radiusM":73,"source":"osm","ref":"way/1216288709"},
+      {"name":null,"center":[106.569764,-6.289804],"radiusM":35,"source":"osm","ref":"way/1216288715"}
+    ],
+    "gn-1645976": [],
+    "gn-1645978": [
+      {"name":null,"center":[110.75042,-7.516316],"radiusM":102.1,"source":"osm","ref":"way/794664051"},
+      {"name":null,"center":[110.749414,-7.525438],"radiusM":48.4,"source":"osm","ref":"way/317337366"},
+      {"name":"Lapangan Tohudan","center":[110.767789,-7.533348],"radiusM":28.7,"source":"osm","ref":"way/1196674672"}
+    ],
+    "gn-1646034": [
+      {"name":"fairway 1","center":[106.878602,-6.45537],"radiusM":52.3,"source":"osm","ref":"relation/9716822"},
+      {"name":"Jagorawi United FC","center":[106.881723,-6.459466],"radiusM":37.5,"source":"osm","ref":"relation/9720095"},
+      {"name":"fairway B7","center":[106.8747,-6.45489],"radiusM":44,"source":"osm","ref":"relation/9719133"},
+      {"name":"fairway 6","center":[106.874701,-6.455644],"radiusM":30.1,"source":"osm","ref":"relation/9718422"},
+      {"name":"Driving Range Jagorawi Golf","center":[106.875389,-6.456353],"radiusM":28.1,"source":"osm","ref":"relation/9719138"}
+    ],
+    "gn-1646170": [
+      {"name":null,"center":[108.53529,-6.727224],"radiusM":32.6,"source":"osm","ref":"way/1426031200"},
+      {"name":null,"center":[108.536625,-6.72704],"radiusM":34.9,"source":"osm","ref":"relation/19542896"},
+      {"name":null,"center":[108.571609,-6.738927],"radiusM":28.9,"source":"osm","ref":"way/1435368879"},
+      {"name":"Alun-Alun Sangkala Buana","center":[108.570755,-6.725145],"radiusM":32.7,"source":"osm","ref":"way/564833580"},
+      {"name":"Gunung Indrakila","center":[108.570949,-6.72872],"radiusM":31.8,"source":"osm","ref":"way/564833582"}
+    ],
+    "gn-1646194": [
+      {"name":"'","center":[106.69598,-6.212725],"radiusM":53.4,"source":"osm","ref":"way/488237929"}
+    ],
+    "gn-1646448": [
+      {"name":null,"center":[107.547221,-6.925366],"radiusM":183.2,"source":"osm","ref":"way/1467055800"},
+      {"name":null,"center":[107.572325,-6.898243],"radiusM":87.2,"source":"osm","ref":"way/163596771"},
+      {"name":null,"center":[107.519025,-6.92129],"radiusM":80.1,"source":"osm","ref":"way/1369000799"},
+      {"name":null,"center":[107.58631,-6.904427],"radiusM":59,"source":"osm","ref":"way/1409430029"},
+      {"name":null,"center":[107.566942,-6.913432],"radiusM":40.1,"source":"osm","ref":"way/411194479"},
+      {"name":null,"center":[107.577617,-6.901953],"radiusM":63.1,"source":"osm","ref":"way/163596772"},
+      {"name":null,"center":[107.576111,-6.901658],"radiusM":84.4,"source":"osm","ref":"way/163596770"},
+      {"name":null,"center":[107.506633,-6.885456],"radiusM":46.9,"source":"osm","ref":"relation/18860367"},
+      {"name":"Alun-Alun Bandung Barat","center":[107.508835,-6.84362],"radiusM":57.8,"source":"osm","ref":"way/782290549"}
+    ],
+    "gn-1646492": [
+      {"name":"Jatinangor National Flower Park","center":[107.768411,-6.917983],"radiusM":75.5,"source":"osm","ref":"way/1231068720"},
+      {"name":null,"center":[107.757629,-6.954822],"radiusM":34.4,"source":"osm","ref":"way/856881192"},
+      {"name":null,"center":[107.751388,-6.942925],"radiusM":31.6,"source":"osm","ref":"way/1538483712"},
+      {"name":null,"center":[107.73834,-6.950537],"radiusM":35.5,"source":"osm","ref":"way/859821079"}
+    ],
+    "gn-1646494": [
+      {"name":"Taman Buah Mekarsari","center":[106.990477,-6.412705],"radiusM":201.2,"source":"osm","ref":"way/437339684"},
+      {"name":"Hutan Kota Metland Transyogi","center":[106.975258,-6.400509],"radiusM":34.9,"source":"osm","ref":"way/1488611240"},
+      {"name":null,"center":[106.97463,-6.378992],"radiusM":49.6,"source":"osm","ref":"way/492329097"},
+      {"name":null,"center":[106.956919,-6.377648],"radiusM":33.2,"source":"osm","ref":"way/1478732139"},
+      {"name":null,"center":[106.965829,-6.361827],"radiusM":30.6,"source":"osm","ref":"way/1478732172"},
+      {"name":null,"center":[106.95566,-6.3743],"radiusM":28.1,"source":"osm","ref":"way/1478732145"}
+    ],
+    "gn-1646511": [
+      {"name":"Krakatau Junction Park","center":[106.03841,-5.997625],"radiusM":87,"source":"osm","ref":"way/374187828"},
+      {"name":null,"center":[106.035847,-5.996059],"radiusM":64.8,"source":"osm","ref":"way/374721635"},
+      {"name":"Alun Alun Cilegon","center":[106.040232,-6.009745],"radiusM":42.8,"source":"osm","ref":"way/630326830"},
+      {"name":null,"center":[106.017203,-6.010653],"radiusM":54.8,"source":"osm","ref":"way/1342388128"},
+      {"name":null,"center":[106.041685,-6.004888],"radiusM":46.1,"source":"osm","ref":"way/630326831"},
+      {"name":null,"center":[106.058858,-6.013565],"radiusM":41,"source":"osm","ref":"way/630326832"},
+      {"name":null,"center":[106.042128,-6.0112],"radiusM":32.5,"source":"osm","ref":"way/630326821"},
+      {"name":null,"center":[106.039604,-5.996339],"radiusM":38.5,"source":"osm","ref":"way/374161328"},
+      {"name":null,"center":[106.048724,-5.996802],"radiusM":34.1,"source":"osm","ref":"way/630326822"},
+      {"name":null,"center":[106.049985,-6.033307],"radiusM":33.9,"source":"osm","ref":"way/630326819"}
+    ],
+    "gn-1646559": [
+      {"name":null,"center":[109.021593,-7.717696],"radiusM":53.2,"source":"osm","ref":"way/215289559"},
+      {"name":"Taman Rinjani","center":[109.015159,-7.69996],"radiusM":29.8,"source":"osm","ref":"way/734476403"},
+      {"name":null,"center":[109.034443,-7.711888],"radiusM":40.8,"source":"osm","ref":"way/213941659"},
+      {"name":null,"center":[109.023486,-7.710492],"radiusM":36.2,"source":"osm","ref":"way/215684596"},
+      {"name":"Taman Hiburan Rakyat Teluk penyu (way/737765747)","center":[109.020325,-7.733428],"radiusM":53.9,"source":"osm","ref":"way/737765747"},
+      {"name":null,"center":[109.021032,-7.731791],"radiusM":41.4,"source":"osm","ref":"way/215311162"},
+      {"name":null,"center":[109.032111,-7.714336],"radiusM":43.9,"source":"osm","ref":"way/213931832"},
+      {"name":null,"center":[109.032662,-7.713776],"radiusM":39.9,"source":"osm","ref":"way/213931831"}
+    ],
+    "gn-1646678": [
+      {"name":null,"center":[107.149941,-6.279463],"radiusM":116.2,"source":"osm","ref":"way/549604087"},
+      {"name":null,"center":[107.169246,-6.271676],"radiusM":57.7,"source":"osm","ref":"way/549604311"},
+      {"name":null,"center":[107.161214,-6.254129],"radiusM":62.1,"source":"osm","ref":"way/1488742878"},
+      {"name":null,"center":[107.152794,-6.281755],"radiusM":47.1,"source":"osm","ref":"way/549604089"}
+    ],
+    "gn-1646698": [],
+    "gn-1646893": [
+      {"name":null,"center":[106.776921,-6.778128],"radiusM":168.8,"source":"osm","ref":"way/166429105"},
+      {"name":null,"center":[106.784389,-6.769783],"radiusM":118.3,"source":"osm","ref":"way/166429109"},
+      {"name":null,"center":[106.76438,-6.769014],"radiusM":145.8,"source":"osm","ref":"way/166429086"},
+      {"name":null,"center":[106.771302,-6.767651],"radiusM":112.3,"source":"osm","ref":"way/164502061"},
+      {"name":null,"center":[106.768019,-6.773663],"radiusM":145.3,"source":"osm","ref":"way/166429085"},
+      {"name":null,"center":[106.7804,-6.773832],"radiusM":123.9,"source":"osm","ref":"way/164502097"},
+      {"name":null,"center":[106.79033,-6.770778],"radiusM":41.9,"source":"osm","ref":"way/164965807"},
+      {"name":null,"center":[106.794927,-6.771768],"radiusM":66.3,"source":"osm","ref":"way/164968028"},
+      {"name":null,"center":[106.78544,-6.760999],"radiusM":69.8,"source":"osm","ref":"way/166429101"},
+      {"name":null,"center":[106.764991,-6.766061],"radiusM":97.5,"source":"osm","ref":"way/166429090"}
+    ],
+    "gn-1647003": [
+      {"name":"Kebun Raya Cibinong","center":[106.855247,-6.486671],"radiusM":105.1,"source":"osm","ref":"way/1060376783"},
+      {"name":"Nusantara Polo Club","center":[106.863914,-6.459334],"radiusM":70.4,"source":"osm","ref":"way/698913371"},
+      {"name":"fairway B4","center":[106.866274,-6.458574],"radiusM":53.1,"source":"osm","ref":"relation/9713175"},
+      {"name":null,"center":[106.822346,-6.481989],"radiusM":43,"source":"osm","ref":"way/1427440915"},
+      {"name":"fairway C8","center":[106.872191,-6.452519],"radiusM":34.6,"source":"osm","ref":"relation/9719992"}
+    ],
+    "gn-1647142": [
+      {"name":"Taman Alun-Alun Cianjur","center":[107.140059,-6.821314],"radiusM":33.1,"source":"osm","ref":"way/692591214"}
+    ],
+    "gn-1647149": [
+      {"name":"Alun-Alun Ciamis (way/354709487)","center":[108.352989,-7.326692],"radiusM":43.2,"source":"osm","ref":"way/354709487"},
+      {"name":"Alun-Alun Ciamis (way/354709479)","center":[108.352013,-7.326733],"radiusM":41.8,"source":"osm","ref":"way/354709479"}
+    ],
+    "gn-1647179": [],
+    "gn-1647187": [
+      {"name":"Marsudi Utomo","center":[110.696438,-7.685485],"radiusM":29.4,"source":"osm","ref":"relation/19233254"}
+    ],
+    "gn-1647298": [
+      {"name":null,"center":[106.838719,-6.705005],"radiusM":81.8,"source":"osm","ref":"way/165030453"},
+      {"name":null,"center":[106.84013,-6.696529],"radiusM":79.5,"source":"osm","ref":"way/165051389"},
+      {"name":null,"center":[106.829609,-6.699159],"radiusM":34.3,"source":"osm","ref":"way/165030452"},
+      {"name":null,"center":[106.83708,-6.698652],"radiusM":51.4,"source":"osm","ref":"way/165030448"},
+      {"name":null,"center":[106.826001,-6.712016],"radiusM":46.8,"source":"osm","ref":"way/164961633"},
+      {"name":null,"center":[106.831581,-6.700053],"radiusM":47.5,"source":"osm","ref":"way/165030447"},
+      {"name":null,"center":[106.843086,-6.697597],"radiusM":31.9,"source":"osm","ref":"way/165051371"},
+      {"name":null,"center":[106.820301,-6.685965],"radiusM":46.4,"source":"osm","ref":"way/164961642"},
+      {"name":null,"center":[106.808626,-6.688871],"radiusM":28.2,"source":"osm","ref":"way/159070150"}
+    ],
+    "gn-1647383": [
+      {"name":null,"center":[106.703353,-6.574437],"radiusM":306.8,"source":"osm","ref":"way/166658633"},
+      {"name":null,"center":[106.688466,-6.579675],"radiusM":164.9,"source":"osm","ref":"way/166658780"},
+      {"name":null,"center":[106.678942,-6.579862],"radiusM":201.6,"source":"osm","ref":"way/166654015"},
+      {"name":null,"center":[106.68813,-6.564459],"radiusM":96.8,"source":"osm","ref":"way/166658776"},
+      {"name":null,"center":[106.697475,-6.58166],"radiusM":160.5,"source":"osm","ref":"way/166658630"},
+      {"name":null,"center":[106.67514,-6.581424],"radiusM":147.2,"source":"osm","ref":"way/166650834"},
+      {"name":null,"center":[106.696211,-6.543267],"radiusM":116.3,"source":"osm","ref":"way/166662901"},
+      {"name":null,"center":[106.708443,-6.5605],"radiusM":98.4,"source":"osm","ref":"way/166658775"},
+      {"name":null,"center":[106.727553,-6.563418],"radiusM":36.9,"source":"osm","ref":"way/1535112825"}
+    ],
+    "gn-1647638": [],
+    "gn-1647834": [],
+    "gn-1647866": [
+      {"name":"Ngarai Sianok (Ngarai Sianok)","center":[100.346776,-0.300091],"radiusM":129.4,"source":"osm","ref":"way/639482209"},
+      {"name":"Bukittinggi Kinantan Zoo","center":[100.369633,-0.300388],"radiusM":67.2,"source":"osm","ref":"relation/4050211"},
+      {"name":null,"center":[100.373544,-0.31295],"radiusM":44.3,"source":"osm","ref":"way/639482208"}
+    ],
+    "gn-1647936": [
+      {"name":"Taman Sepeda Polygon","center":[112.734295,-7.41621],"radiusM":34.8,"source":"osm","ref":"way/1566427135"}
+    ],
+    "gn-1647991": [],
+    "gn-1648082": [],
+    "gn-1648084": [
+      {"name":"Kabupaten Lama Park","center":[110.597032,-7.530816],"radiusM":31.9,"source":"osm","ref":"way/754448217"},
+      {"name":null,"center":[110.588864,-7.519055],"radiusM":31.4,"source":"osm","ref":"way/1000626202"},
+      {"name":"Lestarindo Sport Garden","center":[110.586624,-7.530557],"radiusM":34.6,"source":"osm","ref":"way/1026462672"}
+    ],
+    "gn-1648186": [
+      {"name":null,"center":[117.472139,0.11639],"radiusM":54.2,"source":"osm","ref":"way/420335398"},
+      {"name":null,"center":[117.476836,0.124298],"radiusM":94,"source":"osm","ref":"way/420335396"},
+      {"name":null,"center":[117.460737,0.147351],"radiusM":48.2,"source":"osm","ref":"way/1053267528"},
+      {"name":"Lapangan Lang Lang","center":[117.500165,0.12925],"radiusM":50.7,"source":"osm","ref":"way/608833772"},
+      {"name":"Cibodas","center":[117.46448,0.150671],"radiusM":41.3,"source":"osm","ref":"way/1053267527"},
+      {"name":"Lapangan Kampung Baru","center":[117.474034,0.116241],"radiusM":44.2,"source":"osm","ref":"way/852593546"},
+      {"name":null,"center":[117.480824,0.127124],"radiusM":45,"source":"osm","ref":"way/420335397"},
+      {"name":null,"center":[117.464587,0.148289],"radiusM":29.9,"source":"osm","ref":"way/1262409250"},
+      {"name":"Taman Tanjung Laut","center":[117.485568,0.121961],"radiusM":37.5,"source":"osm","ref":"way/557186310"},
+      {"name":"Bundaran Perumahan BSD","center":[117.476154,0.149453],"radiusM":31.8,"source":"osm","ref":"way/1052695151"}
+    ],
+    "gn-1648266": [
+      {"name":"Alun-alun Bondowoso","center":[113.822655,-7.913149],"radiusM":88.4,"source":"osm","ref":"way/150908488"}
+    ],
+    "gn-1648451": [
+      {"name":"Alun-Alun Bojonegoro","center":[111.880057,-7.150089],"radiusM":32.3,"source":"osm","ref":"way/371909910"},
+      {"name":"Taman Lokomotif","center":[111.883633,-7.153119],"radiusM":39.6,"source":"osm","ref":"way/1102269426"}
+    ],
+    "gn-1648473": [
+      {"name":null,"center":[106.717471,-6.608229],"radiusM":307.7,"source":"osm","ref":"way/166658631"},
+      {"name":null,"center":[106.736504,-6.591911],"radiusM":242.5,"source":"osm","ref":"way/166658626"},
+      {"name":"Kebun Raya Bogor","center":[106.801621,-6.594076],"radiusM":56.5,"source":"osm","ref":"way/142680266"},
+      {"name":null,"center":[106.795563,-6.651454],"radiusM":276,"source":"osm","ref":"way/158461380"},
+      {"name":null,"center":[106.715425,-6.600483],"radiusM":136.5,"source":"osm","ref":"way/159864079"},
+      {"name":null,"center":[106.725396,-6.596326],"radiusM":165.7,"source":"osm","ref":"way/166658629"},
+      {"name":null,"center":[106.814184,-6.662765],"radiusM":142.6,"source":"osm","ref":"way/166664170"},
+      {"name":null,"center":[106.717907,-6.59027],"radiusM":137.9,"source":"osm","ref":"way/166658778"},
+      {"name":null,"center":[106.730504,-6.642979],"radiusM":139.5,"source":"osm","ref":"way/166646584"},
+      {"name":"Balai Penelitian Tanaman Obat dan Aromatik","center":[106.786344,-6.574924],"radiusM":49.1,"source":"osm","ref":"way/142919036"}
+    ],
+    "gn-1648568": [
+      {"name":"Alun-Alun Blora","center":[111.413137,-6.969124],"radiusM":34.5,"source":"osm","ref":"way/256668185"}
+    ],
+    "gn-1648580": [
+      {"name":"Alun-Alun Blitar","center":[112.165197,-8.098069],"radiusM":71,"source":"osm","ref":"way/96322130"},
+      {"name":"Taman Kebonrojo","center":[112.175023,-8.095855],"radiusM":29.3,"source":"osm","ref":"way/96322138"}
+    ],
+    "gn-1648637": [],
+    "gn-1648691": [],
+    "gn-1648759": [
+      {"name":"Tegalan","center":[118.755368,-8.454847],"radiusM":94,"source":"osm","ref":"way/914429893"},
+      {"name":null,"center":[118.723921,-8.462997],"radiusM":52.1,"source":"osm","ref":"way/891178478"},
+      {"name":null,"center":[118.727644,-8.453596],"radiusM":50.1,"source":"osm","ref":"way/125514149"},
+      {"name":null,"center":[118.752533,-8.453525],"radiusM":36.9,"source":"osm","ref":"way/907984383"},
+      {"name":null,"center":[118.726389,-8.453927],"radiusM":48.5,"source":"osm","ref":"way/122086456"},
+      {"name":"Situs La Wata","center":[118.711098,-8.471082],"radiusM":28.7,"source":"osm","ref":"way/196887656"}
+    ],
+    "gn-1648844": [
+      {"name":"Taman Lapangan Hockey Mandala","center":[136.098664,-1.189611],"radiusM":46,"source":"osm","ref":"way/1149027719"}
+    ],
+    "gn-1648918": [
+      {"name":"Alun-alun Besuki","center":[113.690236,-7.734434],"radiusM":55.4,"source":"osm","ref":"way/203322006"}
+    ],
+    "gn-1649125": [
+      {"name":"Taman Segara Kerthi","center":[115.202956,-8.739704],"radiusM":87.9,"source":"osm","ref":"way/1146848174"}
+    ],
+    "gn-1649150": [
+      {"name":"TWA Pantai Panjang dan Pulau Baai","center":[102.300365,-3.843337],"radiusM":173,"source":"osm","ref":"way/759462096"},
+      {"name":"TWA Danau Dusun Besar","center":[102.307048,-3.798202],"radiusM":152.8,"source":"osm","ref":"way/704429552"},
+      {"name":"Taman Remaja","center":[102.302499,-3.82061],"radiusM":83.4,"source":"osm","ref":"way/302557621"},
+      {"name":null,"center":[102.256669,-3.802104],"radiusM":52.1,"source":"osm","ref":"relation/3178707"},
+      {"name":"BKN Park","center":[102.287983,-3.761969],"radiusM":75.3,"source":"osm","ref":"way/1110422881"},
+      {"name":"Pantai Jakat","center":[102.261483,-3.780692],"radiusM":60.8,"source":"osm","ref":"way/707194453"},
+      {"name":null,"center":[102.259482,-3.803661],"radiusM":67.5,"source":"osm","ref":"way/236186840"},
+      {"name":"Taman Pantai Berkas","center":[102.254949,-3.799886],"radiusM":52.8,"source":"osm","ref":"way/235998517"},
+      {"name":"Fort Marlborough","center":[102.251759,-3.787306],"radiusM":57.4,"source":"osm","ref":"way/704450078"},
+      {"name":"Taman Inspirasi","center":[102.273546,-3.759947],"radiusM":28.2,"source":"osm","ref":"way/1146138779"}
+    ],
+    "gn-1649163": [],
+    "gn-1649378": [
+      {"name":null,"center":[106.891574,-6.263784],"radiusM":120.9,"source":"osm","ref":"way/397125957"},
+      {"name":null,"center":[106.910031,-6.292127],"radiusM":51,"source":"osm","ref":"way/158667991"},
+      {"name":null,"center":[106.911042,-6.201165],"radiusM":30.2,"source":"osm","ref":"way/29564171"},
+      {"name":"Klub Eksekutif Persada","center":[106.886252,-6.258091],"radiusM":63.1,"source":"osm","ref":"way/491739757"},
+      {"name":"Hutan Kota Patriot Bina Bangsa Kota Bekasi","center":[106.992085,-6.235533],"radiusM":92.9,"source":"osm","ref":"relation/18545333"}
+    ],
+    "gn-1649541": [
+      {"name":"Pantai Kamali","center":[122.6067,-5.454676],"radiusM":32.4,"source":"osm","ref":"way/105542765"},
+      {"name":"Pelataran Kotamara","center":[122.600595,-5.455746],"radiusM":67,"source":"osm","ref":"way/311056676"},
+      {"name":null,"center":[122.606999,-5.457893],"radiusM":38,"source":"osm","ref":"way/235118299"}
+    ],
+    "gn-1649593": [
+      {"name":"Taman","center":[104.168001,-4.124033],"radiusM":43.1,"source":"osm","ref":"way/306086711"}
+    ],
+    "gn-1649595": [
+      {"name":"Taman Botani Baturraden","center":[109.228018,-7.307467],"radiusM":86.2,"source":"osm","ref":"way/297126827"},
+      {"name":null,"center":[109.236433,-7.303897],"radiusM":111.6,"source":"osm","ref":"way/1187432982"},
+      {"name":"Kebun Raya Baturraden","center":[109.232168,-7.305926],"radiusM":64.4,"source":"osm","ref":"way/916796106"},
+      {"name":"Lokawisata Baturraden","center":[109.228656,-7.312781],"radiusM":55.1,"source":"osm","ref":"way/988461595"},
+      {"name":null,"center":[109.225728,-7.310722],"radiusM":65.8,"source":"osm","ref":"way/1186022798"},
+      {"name":null,"center":[109.227669,-7.314348],"radiusM":74.6,"source":"osm","ref":"way/1186022800"},
+      {"name":null,"center":[109.231619,-7.314207],"radiusM":60,"source":"osm","ref":"way/1186022801"},
+      {"name":null,"center":[109.237295,-7.30672],"radiusM":53.7,"source":"osm","ref":"way/1187432981"}
+    ],
+    "gn-1649824": [
+      {"name":null,"center":[112.517599,-7.87147],"radiusM":46.4,"source":"osm","ref":"way/307317001"},
+      {"name":null,"center":[112.532534,-7.87106],"radiusM":44.5,"source":"osm","ref":"way/403254201"},
+      {"name":"Taman Hutan Kota","center":[112.525112,-7.878594],"radiusM":37,"source":"osm","ref":"way/720394234"},
+      {"name":null,"center":[112.513501,-7.859831],"radiusM":38.4,"source":"osm","ref":"way/1530869433"},
+      {"name":null,"center":[112.513678,-7.861994],"radiusM":39.2,"source":"osm","ref":"way/1530869434"},
+      {"name":"Paragliding Landing Area","center":[112.503382,-7.861083],"radiusM":29.4,"source":"osm","ref":"way/321771592"}
+    ],
+    "gn-1649881": [],
+    "gn-1650064": [
+      {"name":"Komplek Masjid Agung Riyadushalihin","center":[115.382636,-2.582051],"radiusM":56.4,"source":"osm","ref":"way/625259340"},
+      {"name":"Lapangan Dwiwarna","center":[115.385488,-2.584869],"radiusM":36.6,"source":"osm","ref":"way/359052623"}
+    ],
+    "gn-1650077": [
+      {"name":null,"center":[114.358953,-8.233427],"radiusM":54.9,"source":"osm","ref":"way/1300916316"},
+      {"name":"perumahan pakis jalio","center":[114.352412,-8.239081],"radiusM":69.8,"source":"osm","ref":"way/724608635"},
+      {"name":"paskis sutri indah","center":[114.346778,-8.240104],"radiusM":100.5,"source":"osm","ref":"way/1204186923"},
+      {"name":null,"center":[114.363426,-8.242171],"radiusM":52.8,"source":"osm","ref":"way/1004825773"},
+      {"name":null,"center":[114.358218,-8.237464],"radiusM":44.1,"source":"osm","ref":"way/1004825772"},
+      {"name":null,"center":[114.368579,-8.22758],"radiusM":28.9,"source":"osm","ref":"way/641917256"},
+      {"name":"taman untag banyuwangi","center":[114.363276,-8.229519],"radiusM":32.2,"source":"osm","ref":"way/1297690807"}
+    ],
+    "gn-1650095": [
+      {"name":"Alun-Alun Banyumas","center":[109.29383,-7.516661],"radiusM":58.5,"source":"osm","ref":"way/301189437"}
+    ],
+    "gn-1650119": [
+      {"name":"Taman Bermain Anak Manunggal","center":[110.331849,-7.880449],"radiusM":72.9,"source":"osm","ref":"way/702796651"},
+      {"name":null,"center":[110.32705,-7.88165],"radiusM":39.1,"source":"osm","ref":"way/1513289036"}
+    ],
+    "gn-1650213": [
+      {"name":"Kompleks Masjid Raya Sabilal Muhtadin","center":[114.591223,-3.319181],"radiusM":38.5,"source":"osm","ref":"way/221685526"},
+      {"name":"Taman Kamboja","center":[114.587504,-3.322166],"radiusM":49.1,"source":"osm","ref":"way/552778600"},
+      {"name":null,"center":[114.592401,-3.288557],"radiusM":38.8,"source":"osm","ref":"way/708005327"},
+      {"name":null,"center":[114.570599,-3.325936],"radiusM":33.5,"source":"osm","ref":"way/705655516"}
+    ],
+    "gn-1650217": [
+      {"name":null,"center":[114.844636,-3.438153],"radiusM":61.3,"source":"osm","ref":"way/547363597"},
+      {"name":null,"center":[114.840024,-3.446494],"radiusM":32.4,"source":"osm","ref":"way/547363617"},
+      {"name":"RTH Al-Munawarah","center":[114.826075,-3.46123],"radiusM":40.2,"source":"osm","ref":"way/973921338"},
+      {"name":null,"center":[114.840088,-3.446508],"radiusM":30.9,"source":"osm","ref":"way/547363635"}
+    ],
+    "gn-1650227": [
+      {"name":null,"center":[107.594557,-7.040817],"radiusM":35.1,"source":"osm","ref":"way/892362556"}
+    ],
+    "gn-1650232": [],
+    "gn-1650234": [
+      {"name":null,"center":[107.430477,-7.171647],"radiusM":75.7,"source":"osm","ref":"way/1164450953"},
+      {"name":null,"center":[107.433777,-7.177985],"radiusM":38.9,"source":"osm","ref":"way/1341864020"},
+      {"name":null,"center":[107.410836,-7.18419],"radiusM":32,"source":"osm","ref":"relation/18975404"},
+      {"name":null,"center":[107.403254,-7.200644],"radiusM":55.6,"source":"osm","ref":"way/1342834550"},
+      {"name":null,"center":[107.416289,-7.189099],"radiusM":29.5,"source":"osm","ref":"way/1342834531"},
+      {"name":null,"center":[107.402343,-7.209314],"radiusM":28.9,"source":"osm","ref":"way/1342834552"}
+    ],
+    "gn-1650298": [
+      {"name":null,"center":[112.748347,-7.030839],"radiusM":34.6,"source":"osm","ref":"way/680202602"},
+      {"name":"Taman Paseban","center":[112.747808,-7.029604],"radiusM":37.8,"source":"osm","ref":"relation/10006954"},
+      {"name":null,"center":[112.748542,-7.029963],"radiusM":36,"source":"osm","ref":"way/198693561"},
+      {"name":"Taman Makam Pahlawan","center":[112.733841,-7.048526],"radiusM":30.7,"source":"osm","ref":"way/544492506"}
+    ],
+    "gn-1650319": [],
+    "gn-1650357": [
+      {"name":"Taman Prabuwangi","center":[107.673778,-6.915162],"radiusM":152,"source":"osm","ref":"way/27807705"},
+      {"name":"Taman Tegalega","center":[107.604944,-6.933852],"radiusM":51.4,"source":"osm","ref":"way/990640380"},
+      {"name":null,"center":[107.619706,-6.99293],"radiusM":132.7,"source":"osm","ref":"way/1371597871"},
+      {"name":"Kiara Artha Park","center":[107.643091,-6.914514],"radiusM":56.3,"source":"osm","ref":"way/750190780"},
+      {"name":null,"center":[107.639693,-6.921858],"radiusM":53.3,"source":"osm","ref":"way/1370734371"},
+      {"name":null,"center":[107.577491,-6.900147],"radiusM":73.1,"source":"osm","ref":"way/1409430028"}
+    ],
+    "gn-1650434": [],
+    "gn-1650460": [],
+    "gn-1650527": [
+      {"name":"Telkom Driving Range","center":[116.865388,-1.257434],"radiusM":49.2,"source":"osm","ref":"way/824500785"},
+      {"name":"Lapangan Merdeka II","center":[116.8149,-1.279525],"radiusM":41,"source":"osm","ref":"way/134194405"},
+      {"name":"Lapangan Merdeka III","center":[116.813331,-1.27986],"radiusM":37.4,"source":"osm","ref":"way/134194406"},
+      {"name":"Lapangan Merdeka I","center":[116.815974,-1.279347],"radiusM":48.4,"source":"osm","ref":"way/134194404"},
+      {"name":"Lingkungan Monumen Perjuangan Rakyat Balikpapan","center":[116.822145,-1.279276],"radiusM":41.5,"source":"osm","ref":"way/375755601"},
+      {"name":"Padang Rerumputan","center":[116.838216,-1.209879],"radiusM":30.4,"source":"osm","ref":"way/373553950"}
+    ],
+    "gn-1650572": [],
+    "gn-1650600": [],
+    "gn-1650670": [],
+    "gn-1650815": [],
+    "gn-1650888": [
+      {"name":"lapangan ZIPUR","center":[112.164691,-7.121529],"radiusM":30.2,"source":"osm","ref":"way/219743815"}
+    ],
+    "gn-1651103": [
+      {"name":"Lapangan Umum Atambua","center":[124.897897,-9.104292],"radiusM":55.4,"source":"osm","ref":"way/579796904"}
+    ],
+    "gn-1651112": [],
+    "gn-1651226": [],
+    "gn-1651461": [],
+    "gn-1651531": [
+      {"name":null,"center":[128.181753,-3.69002],"radiusM":54.7,"source":"osm","ref":"way/205695475"},
+      {"name":null,"center":[128.18309,-3.693198],"radiusM":33.2,"source":"osm","ref":"way/112965080"}
+    ],
+    "gn-1651555": [
+      {"name":"Lapangan Turangga Ceta / Pangsar Jend. Soedirman","center":[110.405006,-7.267014],"radiusM":49,"source":"osm","ref":"way/196818100"},
+      {"name":"TAMAN DOA GOA MARIA KEREP","center":[110.399607,-7.254645],"radiusM":47.4,"source":"osm","ref":"way/582713182"},
+      {"name":"Pesarean Penggung","center":[110.381615,-7.266098],"radiusM":28.2,"source":"osm","ref":"way/195527662"},
+      {"name":"Lapangan Mulo","center":[110.398739,-7.259246],"radiusM":28.3,"source":"osm","ref":"way/195527676"}
+    ],
+    "gn-1651591": [],
+    "gn-1651763": [
+      {"name":null,"center":[124.990342,1.419405],"radiusM":60,"source":"osm","ref":"way/1004738886"}
+    ],
+    "gn-1651852": [],
+    "gn-1651887": [
+      {"name":null,"center":[109.143432,-6.938873],"radiusM":95.5,"source":"osm","ref":"way/1162124884"},
+      {"name":"Lapangan Ekoproyo","center":[109.139421,-6.920015],"radiusM":36.1,"source":"osm","ref":"way/1408708099"}
+    ],
+    "gn-1963770": [
+      {"name":null,"center":[107.496989,-6.832573],"radiusM":54.3,"source":"osm","ref":"way/1369230214"},
+      {"name":null,"center":[107.497814,-6.834483],"radiusM":40.4,"source":"osm","ref":"way/1369230215"},
+      {"name":null,"center":[107.493986,-6.852258],"radiusM":39.2,"source":"osm","ref":"way/162108527"},
+      {"name":null,"center":[107.48436,-6.85969],"radiusM":37.8,"source":"osm","ref":"way/1449899627"},
+      {"name":null,"center":[107.48115,-6.847369],"radiusM":29.6,"source":"osm","ref":"way/858087204"}
+    ],
+    "gn-1964032": [],
+    "gn-1966184": [
+      {"name":"Barusen Hills","center":[107.500454,-7.119005],"radiusM":45.7,"source":"osm","ref":"way/1273977480"}
+    ],
+    "gn-1985663": [
+      {"name":"Taman Ciputra","center":[106.523264,-6.2414],"radiusM":57,"source":"osm","ref":"way/664663661"}
+    ],
+    "gn-1990589": [
+      {"name":null,"center":[106.637718,-6.127646],"radiusM":146.9,"source":"osm","ref":"way/715637885"},
+      {"name":null,"center":[106.661785,-6.108157],"radiusM":80.1,"source":"osm","ref":"way/747840885"},
+      {"name":null,"center":[106.667896,-6.1038],"radiusM":42.5,"source":"osm","ref":"way/747840886"},
+      {"name":null,"center":[106.663524,-6.112159],"radiusM":65.6,"source":"osm","ref":"way/543006566"},
+      {"name":null,"center":[106.655175,-6.113752],"radiusM":37.9,"source":"osm","ref":"way/747840881"},
+      {"name":null,"center":[106.640239,-6.121447],"radiusM":65.9,"source":"osm","ref":"way/297305133"},
+      {"name":null,"center":[106.64563,-6.122471],"radiusM":59.2,"source":"osm","ref":"way/431895580"},
+      {"name":null,"center":[106.64614,-6.114479],"radiusM":68.8,"source":"osm","ref":"way/767385058"},
+      {"name":null,"center":[106.660591,-6.113332],"radiusM":65.6,"source":"osm","ref":"way/297305129"},
+      {"name":null,"center":[106.666596,-6.113512],"radiusM":46.2,"source":"osm","ref":"relation/15010895"}
+    ],
+    "gn-1999251": [
+      {"name":null,"center":[110.574581,-7.804834],"radiusM":47,"source":"osm","ref":"way/1267913932"},
+      {"name":null,"center":[110.568879,-7.78834],"radiusM":42.6,"source":"osm","ref":"way/1267935190"},
+      {"name":null,"center":[110.575038,-7.807454],"radiusM":32,"source":"osm","ref":"way/1267913933"}
+    ],
+    "gn-2005057": [
+      {"name":null,"center":[110.314331,-7.796505],"radiusM":36.3,"source":"osm","ref":"way/350002454"},
+      {"name":null,"center":[110.328264,-7.783827],"radiusM":39.5,"source":"osm","ref":"way/930467910"},
+      {"name":"Lapangan Banyuraden","center":[110.33455,-7.787276],"radiusM":51,"source":"osm","ref":"way/312841189"},
+      {"name":null,"center":[110.326399,-7.780754],"radiusM":28.8,"source":"osm","ref":"way/930468698"},
+      {"name":"Lapangan Gamping","center":[110.320933,-7.800007],"radiusM":36,"source":"osm","ref":"way/208677976"},
+      {"name":null,"center":[110.332065,-7.779993],"radiusM":35.9,"source":"osm","ref":"way/351846801"},
+      {"name":"Lapangan Kadipiro","center":[110.347624,-7.798692],"radiusM":29.3,"source":"osm","ref":"way/1517004865"},
+      {"name":"Lapangan Sepak Bola","center":[110.342625,-7.783604],"radiusM":29.3,"source":"osm","ref":"way/273403338"}
+    ],
+    "gn-2005237": [
+      {"name":"Naga Mas Park","center":[110.307106,-7.833925],"radiusM":38.7,"source":"osm","ref":"way/834936554"}
+    ],
+    "gn-2010971": [],
+    "gn-2010985": [],
+    "gn-2011457": [
+      {"name":null,"center":[110.713701,-7.588981],"radiusM":164.9,"source":"osm","ref":"way/1305099064"},
+      {"name":"Jalan toll KM 5 Yogya Solo Park","center":[110.694215,-7.596928],"radiusM":69.1,"source":"osm","ref":"way/1057854530"},
+      {"name":"area hijau tegalgondo","center":[110.703934,-7.594861],"radiusM":42.9,"source":"osm","ref":"way/1057853658"},
+      {"name":null,"center":[110.709175,-7.58866],"radiusM":31.5,"source":"osm","ref":"way/1305101322"}
+    ],
+    "gn-2057087": [
+      {"name":"Taman Nasional Perairan Laut Sawu","center":[123.575232,-10.139757],"radiusM":2040.1,"source":"osm","ref":"relation/10505872"},
+      {"name":null,"center":[123.628522,-10.159766],"radiusM":156.1,"source":"osm","ref":"way/1065559565"},
+      {"name":null,"center":[123.63835,-10.209756],"radiusM":100.1,"source":"osm","ref":"way/732426677"},
+      {"name":null,"center":[123.635307,-10.206989],"radiusM":96.6,"source":"osm","ref":"way/732426671"},
+      {"name":"Taman Nostalgia","center":[123.618489,-10.158035],"radiusM":36.1,"source":"osm","ref":"way/181550882"},
+      {"name":null,"center":[123.640917,-10.206764],"radiusM":31.4,"source":"osm","ref":"way/732426678"},
+      {"name":null,"center":[123.619886,-10.144995],"radiusM":32,"source":"osm","ref":"way/181556345"},
+      {"name":null,"center":[123.623084,-10.155029],"radiusM":31.1,"source":"osm","ref":"way/138282799"},
+      {"name":null,"center":[123.61355,-10.169524],"radiusM":32.8,"source":"osm","ref":"way/121786509"},
+      {"name":null,"center":[123.63991,-10.205968],"radiusM":34.1,"source":"osm","ref":"way/732426676"}
+    ],
+    "gn-2082460": [
+      {"name":null,"center":[140.514308,-2.565017],"radiusM":28.1,"source":"osm","ref":"way/161923273"}
+    ],
+    "gn-2082539": [],
+    "gn-2082600": [
+      {"name":null,"center":[140.701946,-2.519618],"radiusM":270.5,"source":"osm","ref":"relation/15046010"},
+      {"name":"Udepouya Park","center":[140.722154,-2.519636],"radiusM":43,"source":"osm","ref":"way/989902973"},
+      {"name":null,"center":[140.714295,-2.562387],"radiusM":28.3,"source":"osm","ref":"way/1064541352"}
+    ],
+    "gn-2082727": [],
+    "gn-6295587": [
+      {"name":null,"center":[104.02722,1.127201],"radiusM":61.4,"source":"osm","ref":"way/611233216"},
+      {"name":"lahan kosong","center":[104.031874,1.11334],"radiusM":100,"source":"osm","ref":"way/733832313"},
+      {"name":"Citraland Megah","center":[104.059126,1.122458],"radiusM":59.9,"source":"osm","ref":"way/739471887"},
+      {"name":null,"center":[104.025487,1.115565],"radiusM":152.1,"source":"osm","ref":"way/1242733547"},
+      {"name":null,"center":[104.057358,1.153885],"radiusM":54.9,"source":"osm","ref":"way/542871489"},
+      {"name":null,"center":[104.024372,1.068335],"radiusM":38.3,"source":"osm","ref":"way/509927882"},
+      {"name":null,"center":[103.952515,1.137521],"radiusM":55.4,"source":"osm","ref":"way/1467626485"},
+      {"name":"Taman Pantai Ciptaland","center":[103.978006,1.134948],"radiusM":75.2,"source":"osm","ref":"relation/20128474"},
+      {"name":null,"center":[104.041336,1.161397],"radiusM":33.4,"source":"osm","ref":"way/543255920"},
+      {"name":null,"center":[104.054415,1.121331],"radiusM":88.8,"source":"osm","ref":"way/543255918"}
+    ],
+    "gn-6713355": [],
+    "gn-7084521": [],
+    "gn-7087175": [],
+    "gn-7334948": [],
+    "gn-7336548": [
+      {"name":"AREAL SDM PUU UPO","center":[119.253034,-9.428491],"radiusM":32.8,"source":"osm","ref":"way/180560524"}
+    ],
+    "gn-7529299": [
+      {"name":null,"center":[115.17567,-8.748623],"radiusM":29,"source":"osm","ref":"way/1505388012"},
+      {"name":null,"center":[115.170217,-8.749037],"radiusM":51.3,"source":"osm","ref":"way/325328288"},
+      {"name":null,"center":[115.166269,-8.747802],"radiusM":41.1,"source":"osm","ref":"way/325328289"},
+      {"name":null,"center":[115.177195,-8.747366],"radiusM":41.5,"source":"osm","ref":"way/325328290"},
+      {"name":null,"center":[115.169186,-8.747685],"radiusM":41.4,"source":"osm","ref":"way/325328293"},
+      {"name":null,"center":[115.161662,-8.749646],"radiusM":79.9,"source":"osm","ref":"way/1505388000"},
+      {"name":null,"center":[115.153032,-8.749677],"radiusM":54.9,"source":"osm","ref":"way/1505388002"},
+      {"name":null,"center":[115.160012,-8.749465],"radiusM":53,"source":"osm","ref":"way/1505388001"},
+      {"name":null,"center":[115.163435,-8.750865],"radiusM":89.8,"source":"osm","ref":"way/1505387997"},
+      {"name":null,"center":[115.178471,-8.747316],"radiusM":41.4,"source":"osm","ref":"way/325328287"}
+    ],
+    "gn-8224233": [
+      {"name":"Bali Orchid Garden","center":[115.25717,-8.644285],"radiusM":38.7,"source":"osm","ref":"way/132377687"}
+    ],
+    "gn-8449493": [],
+    "gn-8581443": [
+      {"name":"Pondok Indah Golf Course","center":[106.790826,-6.275248],"radiusM":57.2,"source":"osm","ref":"way/28420725"},
+      {"name":"Aviary Park","center":[106.739575,-6.279462],"radiusM":34.8,"source":"osm","ref":"way/1249077073"},
+      {"name":null,"center":[106.749087,-6.241091],"radiusM":37.7,"source":"osm","ref":"way/1144700005"}
+    ],
+    "gn-8667930": [
+      {"name":"lapangan Letwaru","center":[128.964913,-3.295914],"radiusM":29.2,"source":"osm","ref":"way/507991294"}
+    ]
+  }
+}

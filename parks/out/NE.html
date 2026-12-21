@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - NE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Niger (NE)</h1>
+ <div>42 cities, 31 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-2437731","lat":13.0817,"lon":2.911,"parks":[{"name":"Réserve Naturelle Nationale des Giraffes","ref":"way/1579982347","center":[2.922981,13.073945],"radiusM":1199.6},{"name":null,"ref":"way/379238548","center":[2.908034,13.08277],"radiusM":60.2}]},{"id":"gn-2437732","lat":13.796,"lon":5.2503,"parks":[{"name":null,"ref":"way/326815541","center":[5.24947,13.800052],"radiusM":95.5}]},{"id":"gn-2437798","lat":13.8072,"lon":8.9881,"parks":[]},{"id":"gn-2437934","lat":13.3342,"lon":2.2475,"parks":[]},{"id":"gn-2438409","lat":13.1192,"lon":1.7987,"parks":[]},{"id":"gn-2438678","lat":14.2071,"lon":1.4542,"parks":[{"name":"Plateau de Feri Feri","ref":"way/1116936492","center":[1.457398,14.222152],"radiusM":202.3},{"name":"Jardin Public","ref":"way/442059946","center":[1.455306,14.205529],"radiusM":32.5}]},{"id":"gn-2438774","lat":13.5627,"lon":7.0485,"parks":[]},{"id":"gn-2438823","lat":13.7574,"lon":7.9874,"parks":[]},{"id":"gn-2438855","lat":14.0078,"lon":0.7531,"parks":[{"name":null,"ref":"way/675500351","center":[0.748444,14.020956],"radiusM":93.3},{"name":null,"ref":"way/675493952","center":[0.743085,14.013476],"radiusM":79.6},{"name":null,"ref":"way/675493951","center":[0.734399,14.01681],"radiusM":77.4},{"name":null,"ref":"way/675500353","center":[0.742114,14.027104],"radiusM":41.8}]},{"id":"gn-2438974","lat":15.8969,"lon":5.7985,"parks":[]},{"id":"gn-2439155","lat":14.9709,"lon":8.8879,"parks":[]},{"id":"gn-2439376","lat":14.8888,"lon":5.2692,"parks":[{"name":null,"ref":"way/548549618","center":[5.244137,14.90555],"radiusM":227},{"name":null,"ref":"way/277458421","center":[5.25636,14.889938],"radiusM":42.6},{"name":null,"ref":"way/277529965","center":[5.253614,14.896321],"radiusM":57.7},{"name":null,"ref":"way/1033863714","center":[5.284791,14.885069],"radiusM":44.8},{"name":null,"ref":"way/1344551591","center":[5.284568,14.880076],"radiusM":51.6}]},{"id":"gn-2439812","lat":13.1007,"lon":2.3689,"parks":[]},{"id":"gn-2440485","lat":13.5137,"lon":2.1098,"parks":[{"name":"Ceinture Verte","ref":"relation/8840816","center":[2.166392,13.520624],"radiusM":482.2},{"name":null,"ref":"way/502426989","center":[2.13383,13.479753],"radiusM":129.2},{"name":null,"ref":"way/326079421","center":[2.090308,13.509772],"radiusM":100.6},{"name":"Centre Aéré de la Bceao","ref":"way/267206692","center":[2.090353,13.566796],"radiusM":78.5},{"name":null,"ref":"way/1488001411","center":[2.087971,13.436018],"radiusM":125.9},{"name":null,"ref":"way/732216674","center":[2.159039,13.556856],"radiusM":87.2},{"name":"Parc de l'Amitié Nigéro-Turque","ref":"way/1035019927","center":[2.151835,13.524652],"radiusM":71.6},{"name":"Bois de la Nation","ref":"way/38653159","center":[2.124445,13.538963],"radiusM":83.5},{"name":"Jardin botanique de la FAC des Sciences","ref":"way/1238273783","center":[2.099097,13.502816],"radiusM":84.4},{"name":null,"ref":"way/1267503593","center":[2.151528,13.577586],"radiusM":90.6}]},{"id":"gn-2440495","lat":14.2495,"lon":13.1092,"parks":[]},{"id":"gn-2440921","lat":13.7073,"lon":9.1501,"parks":[]},{"id":"gn-2440977","lat":14.3939,"lon":1.1338,"parks":[]},{"id":"gn-2441194","lat":13.9553,"lon":7.6712,"parks":[]},{"id":"gn-2441217","lat":13.4231,"lon":8.4749,"parks":[]},{"id":"gn-2441291","lat":13.5,"lon":7.1017,"parks":[{"name":null,"ref":"way/302154503","center":[7.11297,13.525874],"radiusM":290.7},{"name":null,"ref":"way/525154440","center":[7.117821,13.524205],"radiusM":83.1}]},{"id":"gn-2441447","lat":13.2114,"lon":12.0241,"parks":[]},{"id":"gn-2441482","lat":12.9983,"lon":8.9099,"parks":[]},{"id":"gn-2441526","lat":13.3087,"lon":7.156,"parks":[{"name":null,"ref":"way/308428238","center":[7.154604,13.28812],"radiusM":34}]},{"id":"gn-2441530","lat":14.073,"lon":5.96,"parks":[]},{"id":"gn-2442248","lat":13.3043,"lon":2.339,"parks":[]},{"id":"gn-2443304","lat":14.4605,"lon":5.2437,"parks":[]},{"id":"gn-2443623","lat":13.6576,"lon":6.6957,"parks":[]},{"id":"gn-2444219","lat":13.9835,"lon":10.2704,"parks":[{"name":null,"ref":"way/1327224687","center":[10.258258,13.978353],"radiusM":50.2}]},{"id":"gn-2444479","lat":13.5258,"lon":7.914,"parks":[]},{"id":"gn-2444489","lat":11.8844,"lon":3.4492,"parks":[]},{"id":"gn-2444995","lat":14.3521,"lon":3.3168,"parks":[]},{"id":"gn-2445488","lat":13.049,"lon":3.1937,"parks":[]},{"id":"gn-2445553","lat":13.6403,"lon":4.0265,"parks":[{"name":null,"ref":"way/264763982","center":[4.022971,13.648231],"radiusM":52.1},{"name":null,"ref":"way/310235584","center":[4.022941,13.632496],"radiusM":28.8}]},{"id":"gn-2445704","lat":13.3154,"lon":12.6114,"parks":[{"name":null,"ref":"way/330111391","center":[12.615067,13.337211],"radiusM":71.4}]},{"id":"gn-2446267","lat":14.5106,"lon":6.765,"parks":[]},{"id":"gn-2447223","lat":13.7838,"lon":2.9523,"parks":[]},{"id":"gn-2447416","lat":14.7308,"lon":0.9174,"parks":[]},{"id":"gn-2447513","lat":18.7369,"lon":7.3853,"parks":[]},{"id":"gn-2447938","lat":17.0187,"lon":8.0168,"parks":[]},{"id":"gn-2448024","lat":13.506,"lon":7.7786,"parks":[]},{"id":"gn-2448085","lat":16.9733,"lon":7.9911,"parks":[]},{"id":"gn-2448245","lat":15.4509,"lon":6.2793,"parks":[]}],"spot":[{"cityId":"gn-2445553","name":null,"ref":"way/310235584","radiusM":28.8,"clearanceM":15,"label":"way/310235584","why":"smallest radius"},{"cityId":"gn-2438678","name":"Jardin Public","ref":"way/442059946","radiusM":32.5,"clearanceM":15,"label":"Jardin Public","why":"smallest radius"},{"cityId":"gn-2441526","name":null,"ref":"way/308428238","radiusM":34,"clearanceM":null,"label":"way/308428238","why":"smallest radius"},{"cityId":"gn-2438855","name":null,"ref":"way/675500353","radiusM":41.8,"clearanceM":119.1,"label":"way/675500353","why":"smallest radius"},{"cityId":"gn-2439376","name":null,"ref":"way/277458421","radiusM":42.6,"clearanceM":15,"label":"way/277458421","why":"smallest radius"},{"cityId":"gn-2437732","name":null,"ref":"way/326815541","radiusM":95.5,"clearanceM":15,"label":"way/326815541","why":"closest to an excluded feature"},{"cityId":"gn-2438678","name":"Plateau de Feri Feri","ref":"way/1116936492","radiusM":202.3,"clearanceM":15,"label":"Plateau de Feri Feri","why":"closest to an excluded feature"},{"cityId":"gn-2439376","name":null,"ref":"way/1033863714","radiusM":44.8,"clearanceM":15,"label":"way/1033863714","why":"closest to an excluded feature"},{"cityId":"gn-2439376","name":null,"ref":"way/1344551591","radiusM":51.6,"clearanceM":15,"label":"way/1344551591","why":"closest to an excluded feature"},{"cityId":"gn-2439376","name":null,"ref":"way/277529965","radiusM":57.7,"clearanceM":15,"label":"way/277529965","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "country": "SB",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-13527001": [],
+    "gn-13527002": [],
+    "gn-2108502": []
+  }
+}

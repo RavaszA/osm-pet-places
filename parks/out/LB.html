@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - LB</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Lebanon (LB)</h1>
+ <div>17 cities, 33 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-266045","lat":33.8468,"lon":35.902,"parks":[{"name":"Jardin Public Joseph Skaf","ref":"way/301882886","center":[35.904929,33.842765],"radiusM":49.6}]},{"id":"gn-266826","lat":34.4335,"lon":35.8442,"parks":[{"name":null,"ref":"way/108258141","center":[35.822331,34.435807],"radiusM":146.8},{"name":null,"ref":"way/1214830117","center":[35.822357,34.435869],"radiusM":110.6},{"name":null,"ref":"relation/13404233","center":[35.819149,34.443562],"radiusM":59.6},{"name":null,"ref":"way/685047777","center":[35.823527,34.43871],"radiusM":45.6},{"name":null,"ref":"way/685047778","center":[35.824873,34.437736],"radiusM":52.2},{"name":null,"ref":"way/185774419","center":[35.827667,34.437546],"radiusM":47.3},{"name":"حديقة المنشية","ref":"way/999013474","center":[35.838354,34.437349],"radiusM":41.7},{"name":null,"ref":"relation/13404236","center":[35.813875,34.446768],"radiusM":39.1},{"name":null,"ref":"way/108246970","center":[35.836744,34.445151],"radiusM":34.1}]},{"id":"gn-267008","lat":33.2733,"lon":35.1939,"parks":[{"name":"الآثار الرومانية البص","ref":"way/94665744","center":[35.209735,33.26754],"radiusM":188.5},{"name":"محمية ساحل صور الطبيعية","ref":"relation/12930487","center":[35.214862,33.248062],"radiusM":131.6},{"name":null,"ref":"way/94648862","center":[35.210286,33.264227],"radiusM":121.3},{"name":null,"ref":"way/962538460","center":[35.215846,33.262183],"radiusM":36.4}]},{"id":"gn-267305","lat":33.9647,"lon":36.0175,"parks":[]},{"id":"gn-268064","lat":33.5575,"lon":35.3715,"parks":[{"name":"حديقة المهندس محمد السعودي","ref":"way/975044805","center":[35.363941,33.549904],"radiusM":52},{"name":"حديقة محمد زيدان","ref":"way/988632570","center":[35.384305,33.577034],"radiusM":50},{"name":null,"ref":"way/1456980899","center":[35.37686,33.551477],"radiusM":39.4}]},{"id":"gn-273140","lat":33.9808,"lon":35.6178,"parks":[{"name":null,"ref":"way/556286131","center":[35.618152,33.986309],"radiusM":32.1}]},{"id":"gn-273203","lat":34.1211,"lon":35.6481,"parks":[{"name":null,"ref":"way/569014106","center":[35.645748,34.123464],"radiusM":37.5}]},{"id":"gn-273675","lat":34.1794,"lon":36.4208,"parks":[]},{"id":"gn-274874","lat":33.4075,"lon":35.4818,"parks":[]},{"id":"gn-276359","lat":34.2508,"lon":36.0106,"parks":[]},{"id":"gn-276781","lat":33.8933,"lon":35.5016,"parks":[{"name":null,"ref":"relation/13270431","center":[35.479842,33.795726],"radiusM":108.4},{"name":"نادي الغولف بيروت","ref":"way/5054304","center":[35.490419,33.847671],"radiusM":198.4},{"name":"حرش بيروت","ref":"way/5037938","center":[35.508466,33.870636],"radiusM":48.8},{"name":null,"ref":"way/987680198","center":[35.487227,33.822927],"radiusM":36.1},{"name":null,"ref":"way/987680215","center":[35.492311,33.815217],"radiusM":103.5},{"name":null,"ref":"way/987680199","center":[35.488712,33.830455],"radiusM":80.7},{"name":null,"ref":"way/987680217","center":[35.486531,33.808481],"radiusM":102.7},{"name":null,"ref":"way/987680214","center":[35.497537,33.821704],"radiusM":87.4},{"name":null,"ref":"way/987680204","center":[35.486931,33.816552],"radiusM":102.9},{"name":null,"ref":"way/515937157","center":[35.520568,33.826589],"radiusM":92.3}]},{"id":"gn-277130","lat":34.0058,"lon":36.2181,"parks":[{"name":"قلعة بعلبك","ref":"relation/3310874","center":[36.204723,34.007547],"radiusM":76},{"name":"حديقة رأس العين","ref":"way/170949806","center":[36.216165,34.000305],"radiusM":46.6}]},{"id":"gn-278832","lat":33.1181,"lon":35.1397,"parks":[{"name":null,"ref":"way/963678187","center":[35.135758,33.121381],"radiusM":61.7}]},{"id":"gn-278913","lat":33.3789,"lon":35.4839,"parks":[]},{"id":"gn-279997","lat":34.3942,"lon":36.3847,"parks":[]},{"id":"gn-280155","lat":33.5175,"lon":35.3689,"parks":[]},{"id":"gn-280425","lat":33.8053,"lon":35.6,"parks":[{"name":null,"ref":"way/1049390095","center":[35.591108,33.819299],"radiusM":40.9}]}],"spot":[{"cityId":"gn-273140","name":null,"ref":"way/556286131","radiusM":32.1,"clearanceM":15,"label":"way/556286131","why":"smallest radius"},{"cityId":"gn-266826","name":null,"ref":"way/108246970","radiusM":34.1,"clearanceM":55.6,"label":"way/108246970","why":"smallest radius"},{"cityId":"gn-276781","name":null,"ref":"way/987680198","radiusM":36.1,"clearanceM":15,"label":"way/987680198","why":"smallest radius"},{"cityId":"gn-267008","name":null,"ref":"way/962538460","radiusM":36.4,"clearanceM":15,"label":"way/962538460","why":"smallest radius"},{"cityId":"gn-273203","name":null,"ref":"way/569014106","radiusM":37.5,"clearanceM":15,"label":"way/569014106","why":"smallest radius"},{"cityId":"gn-277130","name":"قلعة بعلبك","ref":"relation/3310874","radiusM":76,"clearanceM":14.9,"label":"قلعة بعلبك","why":"closest to an excluded feature"},{"cityId":"gn-266045","name":"Jardin Public Joseph Skaf","ref":"way/301882886","radiusM":49.6,"clearanceM":15,"label":"Jardin Public Joseph Skaf","why":"closest to an excluded feature"},{"cityId":"gn-266826","name":null,"ref":"relation/13404233","radiusM":59.6,"clearanceM":15,"label":"relation/13404233","why":"closest to an excluded feature"},{"cityId":"gn-266826","name":null,"ref":"way/108258141","radiusM":146.8,"clearanceM":15,"label":"way/108258141","why":"closest to an excluded feature"},{"cityId":"gn-266826","name":"حديقة المنشية","ref":"way/999013474","radiusM":41.7,"clearanceM":15,"label":"حديقة المنشية","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

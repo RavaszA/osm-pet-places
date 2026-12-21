@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - LA</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Laos (LA)</h1>
+ <div>19 cities, 50 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-11244752","lat":20.3501,"lon":100.0902,"parks":[{"name":null,"ref":"way/1350378840","center":[100.095841,20.341385],"radiusM":40.3}]},{"id":"gn-1651944","lat":17.9667,"lon":102.6,"parks":[{"name":null,"ref":"way/745475349","center":[102.553543,17.99505],"radiusM":177.2},{"name":null,"ref":"relation/10298423","center":[102.553543,17.99505],"radiusM":177.2},{"name":null,"ref":"way/747854823","center":[102.550097,18.001883],"radiusM":55.6},{"name":null,"ref":"relation/20046437","center":[102.602658,17.960493],"radiusM":157.3},{"name":null,"ref":"relation/10322491","center":[102.550097,18.001883],"radiusM":55.6},{"name":"ສວນເຈົ້າອະນຸວົງ","ref":"relation/1376580","center":[102.608494,17.961326],"radiusM":65.4},{"name":null,"ref":"relation/19988635","center":[102.585078,17.965745],"radiusM":80.1},{"name":null,"ref":"way/745475367","center":[102.571993,17.977221],"radiusM":67.9},{"name":null,"ref":"relation/10305456","center":[102.571993,17.977221],"radiusM":67.9},{"name":null,"ref":"way/745475350","center":[102.563883,17.984964],"radiusM":60.8}]},{"id":"gn-1652203","lat":20.4164,"lon":104.045,"parks":[{"name":null,"ref":"way/264101019","center":[104.045026,20.416707],"radiusM":65.2}]},{"id":"gn-1653316","lat":16.5703,"lon":104.7622,"parks":[{"name":null,"ref":"way/1292358815","center":[104.766117,16.56955],"radiusM":39.6},{"name":"ສວນສາທາລະນະ ທ່ານໜູຮັກ ພູມສະຫວັນ","ref":"way/36328552","center":[104.746029,16.566901],"radiusM":65.3},{"name":null,"ref":"way/1291983638","center":[104.747661,16.578888],"radiusM":32.4},{"name":null,"ref":"relation/17698230","center":[104.758333,16.558235],"radiusM":43.7},{"name":null,"ref":"way/1292358808","center":[104.766471,16.571592],"radiusM":33.9},{"name":null,"ref":"way/1291998540","center":[104.762498,16.570055],"radiusM":36.1},{"name":"ສວນສາທາລະນະ ທ່ານໄກສອນ ພົມວິຫານ","ref":"way/238987182","center":[104.744814,16.56631],"radiusM":40.6},{"name":null,"ref":"way/1298348878","center":[104.761296,16.571118],"radiusM":28.7},{"name":null,"ref":"way/1291983641","center":[104.753536,16.57343],"radiusM":39.5},{"name":null,"ref":"way/1298495797","center":[104.752017,16.56812],"radiusM":28.6}]},{"id":"gn-1654379","lat":15.1202,"lon":105.799,"parks":[{"name":null,"ref":"way/969692532","center":[105.810649,15.117317],"radiusM":100.7},{"name":null,"ref":"way/1308807167","center":[105.799091,15.114669],"radiusM":40.1}]},{"id":"gn-1655078","lat":20.6923,"lon":101.9837,"parks":[{"name":null,"ref":"way/817782561","center":[101.983174,20.691707],"radiusM":36.5},{"name":null,"ref":"way/817782559","center":[101.987558,20.697906],"radiusM":33.2}]},{"id":"gn-1655087","lat":18.9235,"lon":102.4478,"parks":[{"name":null,"ref":"way/1287049299","center":[102.445989,18.910174],"radiusM":56.7},{"name":null,"ref":"way/1313225971","center":[102.447304,18.93049],"radiusM":35.5}]},{"id":"gn-1655107","lat":21.1921,"lon":101.1479,"parks":[]},{"id":"gn-1655123","lat":19.4494,"lon":103.1917,"parks":[{"name":null,"ref":"way/1125306549","center":[103.181059,19.455964],"radiusM":51.2},{"name":null,"ref":"way/150783665","center":[103.194751,19.444141],"radiusM":30.3},{"name":null,"ref":"way/872158026","center":[103.211005,19.445956],"radiusM":39}]},{"id":"gn-1655140","lat":18.3942,"lon":103.6611,"parks":[{"name":null,"ref":"way/1311198406","center":[103.664017,18.401067],"radiusM":55.9},{"name":null,"ref":"way/1311198344","center":[103.658175,18.390283],"radiusM":40.4},{"name":null,"ref":"way/1311236260","center":[103.659117,18.395448],"radiusM":30.8},{"name":null,"ref":"way/1311235218","center":[103.657235,18.388191],"radiusM":34.9},{"name":null,"ref":"way/1311236259","center":[103.659061,18.394152],"radiusM":28.4},{"name":null,"ref":"way/1311473418","center":[103.662174,18.387162],"radiusM":34.7},{"name":null,"ref":"way/1311198343","center":[103.657462,18.39404],"radiusM":30.1}]},{"id":"gn-1655192","lat":14.1179,"lon":105.8547,"parks":[]},{"id":"gn-1655199","lat":17.4103,"lon":104.8307,"parks":[{"name":null,"ref":"way/1312173734","center":[104.830455,17.41136],"radiusM":32.6},{"name":null,"ref":"way/1309327964","center":[104.831632,17.388687],"radiusM":36.9}]},{"id":"gn-1655559","lat":19.8933,"lon":102.1525,"parks":[{"name":null,"ref":"relation/16158944","center":[102.175768,19.912854],"radiusM":63.5},{"name":null,"ref":"way/1194711648","center":[102.169881,19.905349],"radiusM":95.4},{"name":null,"ref":"way/1194709233","center":[102.156679,19.895753],"radiusM":47},{"name":null,"ref":"way/1194709235","center":[102.165676,19.900427],"radiusM":80},{"name":null,"ref":"way/1314760493","center":[102.14959,19.892264],"radiusM":65.4},{"name":null,"ref":"way/1352299707","center":[102.151621,19.892336],"radiusM":54.8},{"name":null,"ref":"way/1333781782","center":[102.160917,19.897248],"radiusM":41.5},{"name":null,"ref":"way/1194709243","center":[102.166462,19.903078],"radiusM":53.1},{"name":null,"ref":"relation/18406182","center":[102.135662,19.892743],"radiusM":28.3},{"name":null,"ref":"way/1194709244","center":[102.167278,19.903748],"radiusM":52.9}]},{"id":"gn-1657897","lat":18.5629,"lon":103.7267,"parks":[]},{"id":"gn-1658073","lat":16.6759,"lon":104.988,"parks":[]},{"id":"gn-1662589","lat":15.4655,"lon":106.1668,"parks":[]},{"id":"gn-1663246","lat":16.4437,"lon":105.198,"parks":[]},{"id":"gn-1904391","lat":20.2467,"lon":100.454,"parks":[]},{"id":"gn-9948272","lat":15.3458,"lon":106.7237,"parks":[]}],"spot":[{"cityId":"gn-1655559","name":null,"ref":"relation/18406182","radiusM":28.3,"clearanceM":15,"label":"relation/18406182","why":"smallest radius"},{"cityId":"gn-1655140","name":null,"ref":"way/1311236259","radiusM":28.4,"clearanceM":15,"label":"way/1311236259","why":"smallest radius"},{"cityId":"gn-1653316","name":null,"ref":"way/1298495797","radiusM":28.6,"clearanceM":15,"label":"way/1298495797","why":"smallest radius"},{"cityId":"gn-1653316","name":null,"ref":"way/1298348878","radiusM":28.7,"clearanceM":15,"label":"way/1298348878","why":"smallest radius"},{"cityId":"gn-1655140","name":null,"ref":"way/1311198343","radiusM":30.1,"clearanceM":15,"label":"way/1311198343","why":"smallest radius"},{"cityId":"gn-1655559","name":null,"ref":"way/1194711648","radiusM":95.4,"clearanceM":14.9,"label":"way/1194711648","why":"closest to an excluded feature"},{"cityId":"gn-11244752","name":null,"ref":"way/1350378840","radiusM":40.3,"clearanceM":15,"label":"way/1350378840","why":"closest to an excluded feature"},{"cityId":"gn-1651944","name":null,"ref":"relation/10322491","radiusM":55.6,"clearanceM":15,"label":"relation/10322491","why":"closest to an excluded feature"},{"cityId":"gn-1651944","name":"ສວນເຈົ້າອະນຸວົງ","ref":"relation/1376580","radiusM":65.4,"clearanceM":15,"label":"ສວນເຈົ້າອະນຸວົງ","why":"closest to an excluded feature"},{"cityId":"gn-1651944","name":null,"ref":"relation/19988635","radiusM":80.1,"clearanceM":15,"label":"relation/19988635","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

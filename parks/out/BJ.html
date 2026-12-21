@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - BJ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Benin (BJ)</h1>
+ <div>66 cities, 42 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-10339095","lat":10.4922,"lon":0.9997,"parks":[]},{"id":"gn-10339148","lat":6.9803,"lon":1.8422,"parks":[]},{"id":"gn-11427410","lat":7.2287,"lon":2.2132,"parks":[]},{"id":"gn-2390731","lat":6.6174,"lon":2.3578,"parks":[]},{"id":"gn-2390740","lat":6.7833,"lon":2.3,"parks":[]},{"id":"gn-2391034","lat":6.8894,"lon":1.8372,"parks":[]},{"id":"gn-2391067","lat":10.5028,"lon":1.3744,"parks":[{"name":null,"ref":"way/376895188","center":[1.392109,10.494636],"radiusM":35}]},{"id":"gn-2391170","lat":10.195,"lon":2.13,"parks":[]},{"id":"gn-2391377","lat":8.8865,"lon":2.5975,"parks":[{"name":"Palais Royal","ref":"relation/10375860","center":[2.594935,8.889227],"radiusM":43.9}]},{"id":"gn-2391455","lat":10.6212,"lon":1.2665,"parks":[{"name":null,"ref":"way/216932748","center":[1.264979,10.625579],"radiusM":88.2}]},{"id":"gn-2391739","lat":10.3496,"lon":2.3791,"parks":[{"name":"Colline","ref":"way/410266732","center":[2.397826,10.362676],"radiusM":127.9}]},{"id":"gn-2391833","lat":6.3667,"lon":2.6167,"parks":[]},{"id":"gn-2391871","lat":10.9282,"lon":3.6943,"parks":[]},{"id":"gn-2391881","lat":6.5112,"lon":1.8283,"parks":[]},{"id":"gn-2391893","lat":8.0342,"lon":2.4866,"parks":[]},{"id":"gn-2391895","lat":7.9281,"lon":1.9756,"parks":[]},{"id":"gn-2392009","lat":6.7362,"lon":2.6587,"parks":[]},{"id":"gn-2392087","lat":6.4965,"lon":2.6036,"parks":[{"name":"Place de l'Unité","ref":"way/379586648","center":[2.600001,6.51708],"radiusM":55.1},{"name":"Le Jardin des Plantes et de la Nature (way/300750037)","ref":"way/300750037","center":[2.615264,6.474434],"radiusM":59.2},{"name":"Le Jardin des Plantes et de la Nature (way/426083858)","ref":"way/426083858","center":[2.615565,6.473137],"radiusM":50.6},{"name":null,"ref":"way/821926194","center":[2.636423,6.505127],"radiusM":49.7},{"name":null,"ref":"way/821876146","center":[2.622698,6.524344],"radiusM":43.9},{"name":null,"ref":"way/819348758","center":[2.590141,6.489742],"radiusM":34.5},{"name":"Place de Tofá","ref":"way/821791370","center":[2.619864,6.473183],"radiusM":28.4}]},{"id":"gn-2392108","lat":6.9801,"lon":2.6649,"parks":[]},{"id":"gn-2392134","lat":9.7972,"lon":2.984,"parks":[]},{"id":"gn-2392164","lat":10.2275,"lon":2.0019,"parks":[]},{"id":"gn-2392204","lat":9.3372,"lon":2.6303,"parks":[{"name":null,"ref":"way/385767061","center":[2.628128,9.358845],"radiusM":150},{"name":null,"ref":"way/1577484445","center":[2.643004,9.332319],"radiusM":28.2}]},{"id":"gn-2392303","lat":7.0841,"lon":2.4834,"parks":[]},{"id":"gn-2392308","lat":6.3631,"lon":2.0851,"parks":[{"name":null,"ref":"way/866213180","center":[2.09012,6.359041],"radiusM":50.4},{"name":null,"ref":"way/389352216","center":[2.07213,6.357081],"radiusM":34.4}]},{"id":"gn-2392319","lat":8.4864,"lon":2.4287,"parks":[]},{"id":"gn-2392505","lat":9.9401,"lon":3.2108,"parks":[]},{"id":"gn-2392595","lat":9.8636,"lon":2.7209,"parks":[]},{"id":"gn-2392601","lat":10.3042,"lon":1.3796,"parks":[{"name":null,"ref":"way/195088983","center":[1.374284,10.309101],"radiusM":51.5}]},{"id":"gn-2392746","lat":6.5587,"lon":2.5906,"parks":[]},{"id":"gn-2392781","lat":10.6962,"lon":1.0631,"parks":[{"name":null,"ref":"way/384260699","center":[1.059781,10.694421],"radiusM":28.1}]},{"id":"gn-2392837","lat":11.8682,"lon":3.3833,"parks":[{"name":null,"ref":"way/710515283","center":[3.382464,11.863294],"radiusM":69.6},{"name":null,"ref":"way/711626399","center":[3.389427,11.860099],"radiusM":62.2}]},{"id":"gn-2392897","lat":6.6387,"lon":1.7167,"parks":[{"name":null,"ref":"way/1595976249","center":[1.719034,6.648229],"radiusM":82.6}]},{"id":"gn-2393287","lat":6.4,"lon":2.0667,"parks":[]},{"id":"gn-2393551","lat":7.3633,"lon":2.5998,"parks":[{"name":"Place du Centenaire","ref":"way/1314896053","center":[2.605575,7.360303],"radiusM":47.9}]},{"id":"gn-2393561","lat":10.8258,"lon":2.1048,"parks":[]},{"id":"gn-2393693","lat":11.1342,"lon":2.9386,"parks":[]},{"id":"gn-2393722","lat":10.2928,"lon":3.3837,"parks":[]},{"id":"gn-2394092","lat":6.3895,"lon":2.3458,"parks":[{"name":null,"ref":"way/1012721607","center":[2.331436,6.411094],"radiusM":69.8},{"name":null,"ref":"way/1012721605","center":[2.332994,6.409198],"radiusM":61.7},{"name":null,"ref":"way/1012721606","center":[2.334568,6.410899],"radiusM":62.6},{"name":null,"ref":"way/528954540","center":[2.340017,6.404242],"radiusM":31.4}]},{"id":"gn-2394111","lat":7.9725,"lon":2.2218,"parks":[{"name":null,"ref":"way/321407318","center":[2.239643,7.97301],"radiusM":42.6},{"name":null,"ref":"way/321408512","center":[2.239163,7.974262],"radiusM":36.7},{"name":null,"ref":"way/321407319","center":[2.240478,7.97422],"radiusM":30.3}]},{"id":"gn-2394227","lat":6.4644,"lon":2.3929,"parks":[]},{"id":"gn-2394427","lat":6.3921,"lon":2.5372,"parks":[{"name":"Air de jeu","ref":"way/384989003","center":[2.55014,6.39009],"radiusM":39.2}]},{"id":"gn-2394545","lat":6.7991,"lon":1.7807,"parks":[]},{"id":"gn-2394560","lat":9.7085,"lon":1.666,"parks":[]},{"id":"gn-2394576","lat":7.3444,"lon":1.9345,"parks":[]},{"id":"gn-2394597","lat":6.8991,"lon":1.7162,"parks":[]},{"id":"gn-2394711","lat":7.75,"lon":2.1833,"parks":[]},{"id":"gn-2394814","lat":7.221,"lon":2.3402,"parks":[]},{"id":"gn-2394819","lat":6.3654,"lon":2.4183,"parks":[{"name":null,"ref":"way/1475569350","center":[2.407436,6.350766],"radiusM":56.3},{"name":null,"ref":"way/1475569346","center":[2.407483,6.347649],"radiusM":54.2},{"name":null,"ref":"way/1356957383","center":[2.413064,6.351047],"radiusM":60.5},{"name":null,"ref":"way/822900699","center":[2.429495,6.352014],"radiusM":60.5},{"name":null,"ref":"way/1147325439","center":[2.452584,6.358658],"radiusM":41.6},{"name":null,"ref":"way/1356957384","center":[2.414247,6.350912],"radiusM":45.4},{"name":"Africa Land","ref":"way/832159926","center":[2.404766,6.387155],"radiusM":59.8},{"name":"Jardin de la présidence","ref":"way/1356956458","center":[2.408826,6.352707],"radiusM":38.7},{"name":"Place des Martyrs","ref":"way/241123185","center":[2.404403,6.353807],"radiusM":28.4}]},{"id":"gn-2394822","lat":9.8411,"lon":1.5423,"parks":[]},{"id":"gn-2394824","lat":6.4076,"lon":1.882,"parks":[]},{"id":"gn-2394914","lat":10.1771,"lon":1.1062,"parks":[]},{"id":"gn-2395049","lat":7.1783,"lon":2.0667,"parks":[]},{"id":"gn-2395182","lat":10.2283,"lon":2.6634,"parks":[]},{"id":"gn-2395261","lat":9.0081,"lon":1.6654,"parks":[]},{"id":"gn-2395301","lat":8.4122,"lon":1.8897,"parks":[]},{"id":"gn-2395317","lat":11.2985,"lon":2.4386,"parks":[]},{"id":"gn-2395325","lat":6.6476,"lon":2.707,"parks":[]},{"id":"gn-2395477","lat":6.5559,"lon":2.6512,"parks":[]},{"id":"gn-2395510","lat":6.5808,"lon":1.6696,"parks":[]},{"id":"gn-2395568","lat":6.9333,"lon":1.6833,"parks":[]},{"id":"gn-2395635","lat":6.6655,"lon":2.1514,"parks":[]},{"id":"gn-2395870","lat":6.5345,"lon":2.6683,"parks":[{"name":null,"ref":"way/428810937","center":[2.681203,6.517007],"radiusM":35.5}]},{"id":"gn-2395874","lat":7.0023,"lon":2.6059,"parks":[]},{"id":"gn-2395914","lat":6.4485,"lon":2.3557,"parks":[{"name":null,"ref":"way/421896467","center":[2.346006,6.492325],"radiusM":89.6}]},{"id":"gn-2395915","lat":7.1829,"lon":1.9912,"parks":[{"name":null,"ref":"way/379231563","center":[2.00719,7.184359],"radiusM":75.3}]},{"id":"gn-2596746","lat":9.6617,"lon":1.3847,"parks":[{"name":null,"ref":"relation/10067384","center":[1.389834,9.681833],"radiusM":47.6}]}],"spot":[{"cityId":"gn-2392781","name":null,"ref":"way/384260699","radiusM":28.1,"clearanceM":15,"label":"way/384260699","why":"smallest radius"},{"cityId":"gn-2392204","name":null,"ref":"way/1577484445","radiusM":28.2,"clearanceM":15,"label":"way/1577484445","why":"smallest radius"},{"cityId":"gn-2392087","name":"Place de Tofá","ref":"way/821791370","radiusM":28.4,"clearanceM":15,"label":"Place de Tofá","why":"smallest radius"},{"cityId":"gn-2394819","name":"Place des Martyrs","ref":"way/241123185","radiusM":28.4,"clearanceM":15,"label":"Place des Martyrs","why":"smallest radius"},{"cityId":"gn-2394111","name":null,"ref":"way/321407319","radiusM":30.3,"clearanceM":19.5,"label":"way/321407319","why":"smallest radius"},{"cityId":"gn-2394092","name":null,"ref":"way/528954540","radiusM":31.4,"clearanceM":14.9,"label":"way/528954540","why":"closest to an excluded feature"},{"cityId":"gn-2391067","name":null,"ref":"way/376895188","radiusM":35,"clearanceM":15,"label":"way/376895188","why":"closest to an excluded feature"},{"cityId":"gn-2391455","name":null,"ref":"way/216932748","radiusM":88.2,"clearanceM":15,"label":"way/216932748","why":"closest to an excluded feature"},{"cityId":"gn-2392087","name":"Le Jardin des Plantes et de la Nature (way/300750037)","ref":"way/300750037","radiusM":59.2,"clearanceM":15,"label":"Le Jardin des Plantes et de la Nature (way/300750037)","why":"closest to an excluded feature"},{"cityId":"gn-2392087","name":"Place de l'Unité","ref":"way/379586648","radiusM":55.1,"clearanceM":15,"label":"Place de l'Unité","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

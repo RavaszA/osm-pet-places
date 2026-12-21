@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - TM</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Turkmenistan (TM)</h1>
+ <div>38 cities, 57 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-1218021","lat":37.2989,"lon":62.3598,"parks":[{"name":null,"ref":"way/566002579","center":[62.360759,37.299232],"radiusM":46.1}]},{"id":"gn-1218195","lat":37.4247,"lon":62.3382,"parks":[]},{"id":"gn-1218239","lat":37.3834,"lon":60.5055,"parks":[{"name":"Dynç alyş seýilgähi","ref":"way/438540651","center":[60.510514,37.385706],"radiusM":79.9}]},{"id":"gn-1218420","lat":39.4816,"lon":62.9137,"parks":[{"name":null,"ref":"way/316798352","center":[62.917452,39.481691],"radiusM":31.7}]},{"id":"gn-1218436","lat":38.7839,"lon":63.8804,"parks":[]},{"id":"gn-1218456","lat":36.5238,"lon":61.2148,"parks":[{"name":null,"ref":"way/250743342","center":[61.22196,36.528829],"radiusM":158},{"name":null,"ref":"way/253161549","center":[61.19875,36.528393],"radiusM":49.6}]},{"id":"gn-1218667","lat":37.5938,"lon":61.8303,"parks":[{"name":null,"ref":"way/667547596","center":[61.850075,37.594508],"radiusM":138.2},{"name":null,"ref":"way/667547646","center":[61.827596,37.592625],"radiusM":56.5},{"name":"Bagtyýarlyk seýilgähi","ref":"way/355908715","center":[61.840597,37.594381],"radiusM":94.2},{"name":null,"ref":"way/355789122","center":[61.85315,37.589359],"radiusM":101.7},{"name":null,"ref":"way/667547603","center":[61.830304,37.595014],"radiusM":64},{"name":"Mary Seýilgähi","ref":"way/248615042","center":[61.846865,37.58971],"radiusM":51.2},{"name":null,"ref":"way/667547591","center":[61.837643,37.591856],"radiusM":49.6},{"name":null,"ref":"way/667547593","center":[61.839112,37.59318],"radiusM":31.8},{"name":null,"ref":"way/667547592","center":[61.839943,37.591268],"radiusM":42.5},{"name":null,"ref":"way/667827452","center":[61.83286,37.596856],"radiusM":34.2}]},{"id":"gn-1218987","lat":38.072,"lon":64.8794,"parks":[]},{"id":"gn-1219002","lat":37.8408,"lon":65.2064,"parks":[]},{"id":"gn-1219392","lat":37.8073,"lon":66.0569,"parks":[]},{"id":"gn-1219525","lat":39.2628,"lon":63.1843,"parks":[{"name":null,"ref":"way/316674670","center":[63.180642,39.266144],"radiusM":33.8}]},{"id":"gn-1219638","lat":37.7973,"lon":61.5491,"parks":[]},{"id":"gn-1219649","lat":39.0733,"lon":63.5786,"parks":[{"name":null,"ref":"way/229442661","center":[63.614134,39.06038],"radiusM":239.8},{"name":null,"ref":"way/229442629","center":[63.618634,39.052084],"radiusM":301},{"name":null,"ref":"way/229442601","center":[63.604746,39.055524],"radiusM":231.8},{"name":null,"ref":"way/227467769","center":[63.599381,39.052038],"radiusM":171.7},{"name":null,"ref":"way/229442602","center":[63.603765,39.051292],"radiusM":204.9},{"name":null,"ref":"way/229442663","center":[63.620923,39.057029],"radiusM":186.2},{"name":"Dostluk seýilgähi","ref":"way/228035071","center":[63.579674,39.074086],"radiusM":154.2},{"name":null,"ref":"way/227467768","center":[63.600117,39.055102],"radiusM":151.7},{"name":null,"ref":"way/227467766","center":[63.597186,39.056979],"radiusM":104.3},{"name":null,"ref":"way/229442664","center":[63.621693,39.060737],"radiusM":119.8}]},{"id":"gn-1219762","lat":37.6185,"lon":62.1672,"parks":[{"name":null,"ref":"way/294267216","center":[62.167727,37.612988],"radiusM":52.2},{"name":"Seýilgäh","ref":"way/294267213","center":[62.169633,37.610273],"radiusM":51.3},{"name":"Şäher seýilgähi","ref":"way/294267985","center":[62.163142,37.621532],"radiusM":48.4}]},{"id":"gn-1514792","lat":41.1875,"lon":61.4036,"parks":[{"name":null,"ref":"way/763076852","center":[61.408285,41.194288],"radiusM":80.3}]},{"id":"gn-161616","lat":39.5108,"lon":54.3671,"parks":[{"name":null,"ref":"way/305509137","center":[54.36016,39.518412],"radiusM":133.6},{"name":null,"ref":"way/305509138","center":[54.367693,39.502805],"radiusM":88.4},{"name":"Magtymguly","ref":"way/316972804","center":[54.356692,39.510852],"radiusM":37.2}]},{"id":"gn-161901","lat":37.3482,"lon":59.6143,"parks":[{"name":null,"ref":"way/358371327","center":[59.616129,37.348578],"radiusM":56.9}]},{"id":"gn-161931","lat":38.9772,"lon":56.2778,"parks":[]},{"id":"gn-161940","lat":37.9074,"lon":58.4704,"parks":[{"name":null,"ref":"way/1553963607","center":[58.492703,37.906534],"radiusM":50.1}]},{"id":"gn-161943","lat":39.2024,"lon":54.5875,"parks":[]},{"id":"gn-161950","lat":38.1586,"lon":57.9607,"parks":[{"name":null,"ref":"way/301785203","center":[57.967696,38.161879],"radiusM":190.5},{"name":null,"ref":"way/310496943","center":[57.963657,38.157583],"radiusM":63.1}]},{"id":"gn-161974","lat":39.2446,"lon":55.5154,"parks":[]},{"id":"gn-161980","lat":38.4364,"lon":56.284,"parks":[{"name":null,"ref":"way/475926108","center":[56.288719,38.434519],"radiusM":56}]},{"id":"gn-161997","lat":39.631,"lon":54.2376,"parks":[]},{"id":"gn-162099","lat":38.0542,"lon":58.1972,"parks":[{"name":null,"ref":"way/1463189909","center":[58.195912,38.04746],"radiusM":29.5}]},{"id":"gn-162121","lat":38.2198,"lon":58.0161,"parks":[]},{"id":"gn-162158","lat":38.4362,"lon":57.4316,"parks":[]},{"id":"gn-162183","lat":37.95,"lon":58.3833,"parks":[{"name":null,"ref":"way/490229388","center":[58.359089,37.932794],"radiusM":42.4},{"name":"Garaşsyzlyk seýilgähi","ref":"way/259602655","center":[58.382846,37.880115],"radiusM":43.2},{"name":null,"ref":"way/490229389","center":[58.343272,37.921127],"radiusM":34.4},{"name":"Parahat Dynç Alyş Zolagy","ref":"way/977104873","center":[58.311093,37.898333],"radiusM":244.9},{"name":"Garaşsyzlygyň 15 ýyllygy","ref":"way/90493853","center":[58.395941,37.929894],"radiusM":232.1},{"name":null,"ref":"way/490229390","center":[58.331452,37.917106],"radiusM":36},{"name":"Botanika bagy","ref":"way/207329467","center":[58.34712,37.953837],"radiusM":143.9},{"name":"Türkmenistanyň Garaşsyzlygynyň 10 ýyllygy seýilgähi","ref":"way/91302868","center":[58.376158,37.929501],"radiusM":125.8},{"name":null,"ref":"way/1419726584","center":[58.437039,37.932388],"radiusM":148.9},{"name":"Ýeňiş seýilgähi","ref":"way/207329458","center":[58.36324,37.95049],"radiusM":65.1}]},{"id":"gn-162199","lat":37.8875,"lon":58.516,"parks":[]},{"id":"gn-601432","lat":41.8333,"lon":59.65,"parks":[]},{"id":"gn-601460","lat":42.0795,"lon":59.9496,"parks":[]},{"id":"gn-601475","lat":41.6504,"lon":59.9164,"parks":[]},{"id":"gn-601532","lat":42.3799,"lon":58.814,"parks":[]},{"id":"gn-601534","lat":41.9458,"lon":59.9089,"parks":[]},{"id":"gn-601594","lat":40.0222,"lon":52.9552,"parks":[{"name":null,"ref":"way/1302867723","center":[52.957951,40.000707],"radiusM":28.6},{"name":null,"ref":"way/1302855257","center":[52.954031,40.004211],"radiusM":28.9}]},{"id":"gn-601608","lat":42.3261,"lon":59.1531,"parks":[{"name":"Baýdak Meýdançasy","ref":"way/327393096","center":[59.151971,42.322035],"radiusM":55.6}]},{"id":"gn-601661","lat":42.1276,"lon":59.6723,"parks":[]},{"id":"gn-601734","lat":41.8363,"lon":59.9666,"parks":[{"name":"Новруз","ref":"way/441781370","center":[59.933644,41.845616],"radiusM":62.6},{"name":null,"ref":"way/593077428","center":[59.977872,41.837499],"radiusM":88.4},{"name":null,"ref":"way/593068129","center":[59.965589,41.833412],"radiusM":60.5},{"name":null,"ref":"way/441662994","center":[59.97078,41.834351],"radiusM":82.3},{"name":null,"ref":"way/440954180","center":[59.960802,41.824467],"radiusM":37.2}]}],"spot":[{"cityId":"gn-601594","name":null,"ref":"way/1302867723","radiusM":28.6,"clearanceM":15,"label":"way/1302867723","why":"smallest radius"},{"cityId":"gn-601594","name":null,"ref":"way/1302855257","radiusM":28.9,"clearanceM":14.9,"label":"way/1302855257","why":"smallest radius"},{"cityId":"gn-162099","name":null,"ref":"way/1463189909","radiusM":29.5,"clearanceM":15,"label":"way/1463189909","why":"smallest radius"},{"cityId":"gn-1218420","name":null,"ref":"way/316798352","radiusM":31.7,"clearanceM":15,"label":"way/316798352","why":"smallest radius"},{"cityId":"gn-1218667","name":null,"ref":"way/667547593","radiusM":31.8,"clearanceM":15,"label":"way/667547593","why":"smallest radius"},{"cityId":"gn-162183","name":null,"ref":"way/490229390","radiusM":36,"clearanceM":14.9,"label":"way/490229390","why":"closest to an excluded feature"},{"cityId":"gn-162183","name":"Türkmenistanyň Garaşsyzlygynyň 10 ýyllygy seýilgähi","ref":"way/91302868","radiusM":125.8,"clearanceM":14.9,"label":"Türkmenistanyň Garaşsyzlygynyň 10 ýyllygy seýilgähi","why":"closest to an excluded feature"},{"cityId":"gn-162183","name":"Parahat Dynç Alyş Zolagy","ref":"way/977104873","radiusM":244.9,"clearanceM":14.9,"label":"Parahat Dynç Alyş Zolagy","why":"closest to an excluded feature"},{"cityId":"gn-1218021","name":null,"ref":"way/566002579","radiusM":46.1,"clearanceM":15,"label":"way/566002579","why":"closest to an excluded feature"},{"cityId":"gn-1218239","name":"Dynç alyş seýilgähi","ref":"way/438540651","radiusM":79.9,"clearanceM":15,"label":"Dynç alyş seýilgähi","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

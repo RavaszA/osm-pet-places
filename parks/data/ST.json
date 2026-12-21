@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "country": "ST",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2410763": [
+      {"name":null,"center":[6.716423,0.35223],"radiusM":38.3,"source":"osm","ref":"way/206539561"},
+      {"name":"Parque Popular","center":[6.736647,0.341836],"radiusM":38.7,"source":"osm","ref":"way/206543431"}
+    ]
+  }
+}

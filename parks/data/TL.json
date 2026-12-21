@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "country": "TL",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1626459": [],
+    "gn-1635826": [],
+    "gn-1636670": [],
+    "gn-1637730": [],
+    "gn-1645457": [
+      {"name":"Area Protegida Cristo Rei","center":[125.600514,-8.552048],"radiusM":135,"source":"osm","ref":"way/1243107878"},
+      {"name":null,"center":[125.563534,-8.571949],"radiusM":43.1,"source":"osm","ref":"way/1203373486"},
+      {"name":"Praça da Diocese de Díli","center":[125.56907,-8.54997],"radiusM":41.8,"source":"osm","ref":"way/268786067"},
+      {"name":"Jardim 5 de Maio","center":[125.572614,-8.553548],"radiusM":44.8,"source":"osm","ref":"way/166656282"}
+    ],
+    "gn-1649539": [],
+    "gn-1651079": [],
+    "gn-1651816": [],
+    "gn-1937274": [],
+    "gn-1943235": []
+  }
+}

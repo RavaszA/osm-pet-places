@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "country": "JO",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-10861986": [],
+    "gn-11428685": [],
+    "gn-13286467": [
+      {"name":null,"center":[35.853511,32.032987],"radiusM":47.4,"source":"osm","ref":"way/1460029165"}
+    ],
+    "gn-13308287": [],
+    "gn-246013": [
+      {"name":"Royal Automobile Club","center":[35.848771,31.962958],"radiusM":42,"source":"osm","ref":"way/247038629"},
+      {"name":"حديقة الوحدة","center":[35.83911,31.962651],"radiusM":38.3,"source":"osm","ref":"way/676172392"}
+    ],
+    "gn-246314": [],
+    "gn-247105": [],
+    "gn-248299": [],
+    "gn-248370": [],
+    "gn-248382": [
+      {"name":"حدائق الملك عبد الله الأول","center":[35.73999,30.192138],"radiusM":53.7,"source":"osm","ref":"way/707879917"},
+      {"name":"حديقة معان النموذجية","center":[35.725176,30.206181],"radiusM":60,"source":"osm","ref":"way/1377874159"},
+      {"name":null,"center":[35.72931,30.199039],"radiusM":51.4,"source":"osm","ref":"way/119162525"}
+    ],
+    "gn-248414": [],
+    "gn-248460": [
+      {"name":"حديقة الملك عبدالله الثاني","center":[35.929223,31.907448],"radiusM":71.2,"source":"osm","ref":"way/483730363"},
+      {"name":"منتزه يعقوب السلطي","center":[35.914972,31.887253],"radiusM":59.2,"source":"osm","ref":"way/1218639840"},
+      {"name":"Abu Baker Community Park","center":[35.924453,31.885588],"radiusM":42.7,"source":"osm","ref":"way/332326632"},
+      {"name":"حديقة الحرية","center":[35.931595,31.897961],"radiusM":32.4,"source":"osm","ref":"way/1496672632"}
+    ],
+    "gn-248803": [],
+    "gn-248875": [
+      {"name":null,"center":[35.895691,32.27385],"radiusM":34.3,"source":"osm","ref":"way/1057633538"}
+    ],
+    "gn-248923": [
+      {"name":null,"center":[35.706614,31.160514],"radiusM":34.9,"source":"osm","ref":"way/1118731291"}
+    ],
+    "gn-248946": [
+      {"name":"King Abdullah II Park","center":[35.883336,32.530847],"radiusM":173.4,"source":"osm","ref":"way/706369062"},
+      {"name":null,"center":[35.848284,32.580348],"radiusM":55.5,"source":"osm","ref":"way/607957357"},
+      {"name":"Emaar Irbid Park","center":[35.841033,32.538229],"radiusM":37.2,"source":"osm","ref":"way/468735683"},
+      {"name":"Alashrafeyyeh Park","center":[35.827848,32.573136],"radiusM":39,"source":"osm","ref":"way/1223151495"}
+    ],
+    "gn-250090": [
+      {"name":"القرية الحضرية الملكية","center":[36.086493,32.076765],"radiusM":84.5,"source":"osm","ref":"way/343653322"}
+    ],
+    "gn-250198": [],
+    "gn-250258": [
+      {"name":"park","center":[35.743768,32.038764],"radiusM":28.1,"source":"osm","ref":"way/1505292740"},
+      {"name":null,"center":[35.728576,32.038576],"radiusM":34.8,"source":"osm","ref":"way/1116089056"},
+      {"name":"متنزه الربيع","center":[35.700838,32.047895],"radiusM":31.2,"source":"osm","ref":"way/1340858804"}
+    ],
+    "gn-250267": [],
+    "gn-250336": [
+      {"name":null,"center":[36.01757,32.562758],"radiusM":32.4,"source":"osm","ref":"way/1004749976"}
+    ],
+    "gn-250420": [],
+    "gn-250441": [
+      {"name":"حديقة المدينة الرياضية","center":[35.908713,31.983043],"radiusM":81.5,"source":"osm","ref":"way/972338370"},
+      {"name":null,"center":[35.973629,31.964643],"radiusM":60.2,"source":"osm","ref":"way/915827925"},
+      {"name":null,"center":[36.005711,31.977576],"radiusM":65.1,"source":"osm","ref":"way/915827918"},
+      {"name":null,"center":[35.985667,31.971121],"radiusM":56.3,"source":"osm","ref":"way/179084571"},
+      {"name":null,"center":[35.97764,31.967808],"radiusM":56.6,"source":"osm","ref":"way/179084570"},
+      {"name":null,"center":[36.008925,31.980476],"radiusM":68.3,"source":"osm","ref":"way/915827908"},
+      {"name":"Al Raya Park","center":[35.935571,31.970388],"radiusM":75.4,"source":"osm","ref":"way/487905982"},
+      {"name":"حديقة عمر الفيصل المرورية","center":[35.997994,31.978682],"radiusM":68,"source":"osm","ref":"way/325285394"},
+      {"name":null,"center":[36.010191,31.979651],"radiusM":39.7,"source":"osm","ref":"way/915827911"}
+    ],
+    "gn-250582": [
+      {"name":null,"center":[36.226334,32.332047],"radiusM":33.2,"source":"osm","ref":"way/1594891593"}
+    ],
+    "gn-250624": [
+      {"name":null,"center":[35.694662,31.181777],"radiusM":60,"source":"osm","ref":"way/1288042396"},
+      {"name":"منتزه الشهيد حابس المجالي","center":[35.70468,31.180049],"radiusM":34.9,"source":"osm","ref":"way/1107981371"}
+    ],
+    "gn-250637": [],
+    "gn-250718": [
+      {"name":"kherba aldair park","center":[35.794672,31.995724],"radiusM":76.9,"source":"osm","ref":"way/866258917"},
+      {"name":"fuhais Park","center":[35.765886,32.006277],"radiusM":28.1,"source":"osm","ref":"way/793240623"}
+    ],
+    "gn-250774": [
+      {"name":null,"center":[35.014259,29.540238],"radiusM":66.1,"source":"osm","ref":"relation/10020617"},
+      {"name":null,"center":[35.00147,29.5241],"radiusM":38.5,"source":"osm","ref":"way/50548248"},
+      {"name":null,"center":[35.005857,29.544817],"radiusM":38.9,"source":"osm","ref":"way/722236366"},
+      {"name":null,"center":[35.004581,29.545182],"radiusM":52.6,"source":"osm","ref":"way/722236364"},
+      {"name":"حديقة المدينة","center":[35.006131,29.548359],"radiusM":69.7,"source":"osm","ref":"way/721410704"},
+      {"name":"AL Darb Park","center":[35.005989,29.535874],"radiusM":54,"source":"osm","ref":"way/228755091"},
+      {"name":null,"center":[35.014034,29.541621],"radiusM":56.8,"source":"osm","ref":"way/722004344"},
+      {"name":null,"center":[35.005883,29.541417],"radiusM":37,"source":"osm","ref":"way/722244437"},
+      {"name":null,"center":[35.019145,29.546138],"radiusM":53.6,"source":"osm","ref":"way/722004343"},
+      {"name":null,"center":[35.009215,29.538253],"radiusM":39.2,"source":"osm","ref":"way/725384936"}
+    ],
+    "gn-250799": [],
+    "gn-6946409": [],
+    "gn-7838895": []
+  }
+}

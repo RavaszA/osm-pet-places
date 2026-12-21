@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "country": "CF",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-235826": [
+      {"name":"Zone d'Interêt Cynégetique de Ouarra-sud / secteur N°51","center":[25.11545,5.038401],"radiusM":209.8,"source":"osm","ref":"relation/17709571"}
+    ],
+    "gn-237379": [
+      {"name":null,"center":[20.639792,8.408545],"radiusM":37.4,"source":"osm","ref":"way/801513004"}
+    ],
+    "gn-2382505": [
+      {"name":null,"center":[17.088294,5.322221],"radiusM":41.6,"source":"osm","ref":"way/458846713"}
+    ],
+    "gn-2383119": [],
+    "gn-2383523": [],
+    "gn-2383827": [],
+    "gn-2384770": [
+      {"name":null,"center":[17.986826,3.873718],"radiusM":37.7,"source":"osm","ref":"way/441916085"}
+    ],
+    "gn-2385535": [],
+    "gn-238566": [],
+    "gn-2386012": [],
+    "gn-2386042": [
+      {"name":null,"center":[18.626481,7.683228],"radiusM":31.6,"source":"osm","ref":"way/1043581041"}
+    ],
+    "gn-2387319": [],
+    "gn-2387495": [
+      {"name":null,"center":[15.879711,4.94518],"radiusM":56.6,"source":"osm","ref":"way/260645199"}
+    ],
+    "gn-2387546": [],
+    "gn-2387890": [],
+    "gn-2387926": [
+      {"name":null,"center":[15.592578,5.937523],"radiusM":37.7,"source":"osm","ref":"way/920866541"}
+    ],
+    "gn-2388025": [
+      {"name":null,"center":[17.642121,5.267833],"radiusM":53.5,"source":"osm","ref":"way/430651152"}
+    ],
+    "gn-2388036": [
+      {"name":null,"center":[17.465172,6.511738],"radiusM":39.7,"source":"osm","ref":"way/248431967"}
+    ],
+    "gn-2388625": [
+      {"name":null,"center":[15.641239,6.983253],"radiusM":32.8,"source":"osm","ref":"way/260943068"}
+    ],
+    "gn-2388693": [
+      {"name":null,"center":[18.105849,4.066965],"radiusM":194.5,"source":"osm","ref":"way/964555246"},
+      {"name":null,"center":[18.131056,4.063256],"radiusM":261.4,"source":"osm","ref":"way/964555256"},
+      {"name":null,"center":[18.117799,4.070284],"radiusM":240.2,"source":"osm","ref":"way/964555257"},
+      {"name":null,"center":[18.125425,4.067104],"radiusM":166.2,"source":"osm","ref":"way/964555255"}
+    ],
+    "gn-2388720": [],
+    "gn-2388873": [],
+    "gn-2389086": [],
+    "gn-2389422": [],
+    "gn-2389691": [
+      {"name":null,"center":[18.273617,7.279456],"radiusM":96.7,"source":"osm","ref":"relation/11695303"},
+      {"name":null,"center":[18.27225,7.282237],"radiusM":84.8,"source":"osm","ref":"relation/11695304"},
+      {"name":null,"center":[18.292806,7.279118],"radiusM":85.4,"source":"osm","ref":"relation/11695381"},
+      {"name":null,"center":[18.26386,7.307689],"radiusM":49,"source":"osm","ref":"relation/11687525"},
+      {"name":null,"center":[18.270591,7.289774],"radiusM":65.3,"source":"osm","ref":"relation/11695165"},
+      {"name":null,"center":[18.268944,7.286967],"radiusM":80.9,"source":"osm","ref":"relation/11694774"},
+      {"name":null,"center":[18.262634,7.304303],"radiusM":51.1,"source":"osm","ref":"relation/11687508"},
+      {"name":null,"center":[18.271761,7.28374],"radiusM":72.8,"source":"osm","ref":"way/853258806"}
+    ],
+    "gn-2389804": [],
+    "gn-2389853": [
+      {"name":null,"center":[18.525628,4.399194],"radiusM":42,"source":"osm","ref":"way/227638353"}
+    ],
+    "gn-2390513": [],
+    "gn-2390694": [],
+    "gn-239899": [],
+    "gn-240498": [],
+    "gn-240604": [],
+    "gn-240999": []
+  }
+}

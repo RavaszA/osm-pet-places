@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "country": "MW",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-235715": [],
+    "gn-235751": [],
+    "gn-923295": [
+      {"name":"Botanical Garden","center":[35.328071,-15.37201],"radiusM":113.9,"source":"osm","ref":"way/289463579"},
+      {"name":null,"center":[35.339582,-15.383315],"radiusM":49.3,"source":"osm","ref":"way/300785456"},
+      {"name":null,"center":[35.321992,-15.384578],"radiusM":38,"source":"osm","ref":"way/289596328"},
+      {"name":null,"center":[35.312824,-15.387211],"radiusM":65.6,"source":"osm","ref":"way/300901611"},
+      {"name":null,"center":[35.327843,-15.376052],"radiusM":50.8,"source":"osm","ref":"way/300479322"},
+      {"name":null,"center":[35.302021,-15.387919],"radiusM":84.5,"source":"osm","ref":"way/300797397"},
+      {"name":null,"center":[35.320985,-15.378374],"radiusM":65.2,"source":"osm","ref":"way/300950117"},
+      {"name":null,"center":[35.326092,-15.386277],"radiusM":37.7,"source":"osm","ref":"way/301093832"},
+      {"name":null,"center":[35.318955,-15.390566],"radiusM":62,"source":"osm","ref":"way/300222034"},
+      {"name":null,"center":[35.316081,-15.390644],"radiusM":44.4,"source":"osm","ref":"way/301302000"}
+    ],
+    "gn-924055": [],
+    "gn-924102": [],
+    "gn-924492": [
+      {"name":"Mvai Forest Reserve","center":[34.619733,-14.837588],"radiusM":570,"source":"osm","ref":"relation/19386149"}
+    ],
+    "gn-924572": [],
+    "gn-924705": [],
+    "gn-924732": [],
+    "gn-925475": [],
+    "gn-925498": [],
+    "gn-925596": [],
+    "gn-925789": [],
+    "gn-926087": [],
+    "gn-926308": [
+      {"name":"Lake Malawi National Park","center":[34.925236,-14.062827],"radiusM":133.1,"source":"osm","ref":"relation/19308857"},
+      {"name":"East Thumbi Island","center":[34.925236,-14.062827],"radiusM":133.1,"source":"osm","ref":"relation/19309442"}
+    ],
+    "gn-926747": [],
+    "gn-927246": [],
+    "gn-927834": [],
+    "gn-927967": [
+      {"name":null,"center":[33.773827,-13.950802],"radiusM":60.5,"source":"osm","ref":"way/875461176"},
+      {"name":null,"center":[33.768197,-13.995404],"radiusM":64.9,"source":"osm","ref":"way/899855212"}
+    ],
+    "gn-928534": [
+      {"name":null,"center":[33.48973,-13.034635],"radiusM":70.7,"source":"osm","ref":"way/461042324"}
+    ],
+    "gn-930025": [],
+    "gn-931755": [
+      {"name":"Mount Soche","center":[35.029437,-15.843936],"radiusM":529.6,"source":"osm","ref":"way/306522937"},
+      {"name":null,"center":[35.060417,-15.757056],"radiusM":402.2,"source":"osm","ref":"way/368849133"},
+      {"name":"Mjamba Park","center":[35.0321,-15.812987],"radiusM":178.2,"source":"osm","ref":"way/338303965"},
+      {"name":null,"center":[34.990623,-15.753611],"radiusM":117.1,"source":"osm","ref":"way/452297205"},
+      {"name":null,"center":[35.066548,-15.821546],"radiusM":70.1,"source":"osm","ref":"way/476354323"},
+      {"name":null,"center":[34.986489,-15.752064],"radiusM":110.2,"source":"osm","ref":"way/1181584916"},
+      {"name":null,"center":[34.987466,-15.754655],"radiusM":73.8,"source":"osm","ref":"way/452297176"},
+      {"name":null,"center":[35.035359,-15.800822],"radiusM":67.4,"source":"osm","ref":"way/463210003"},
+      {"name":null,"center":[34.989179,-15.756091],"radiusM":59.9,"source":"osm","ref":"way/452297204"},
+      {"name":"Rangely Gardens","center":[35.003208,-15.793671],"radiusM":63.2,"source":"osm","ref":"way/417826929"}
+    ],
+    "gn-931865": []
+  }
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - TG</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Togo (TG)</h1>
+ <div>20 cities, 24 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-2363490","lat":6.3333,"lon":1.5333,"parks":[{"name":null,"ref":"way/314042133","center":[1.535713,6.340305],"radiusM":99.5},{"name":null,"ref":"way/383093913","center":[1.534558,6.340966],"radiusM":40.1}]},{"id":"gn-2363534","lat":6.4261,"lon":1.2133,"parks":[{"name":null,"ref":"way/997065348","center":[1.223113,6.429432],"radiusM":50.2},{"name":"attikoume","ref":"way/617488186","center":[1.212715,6.416154],"radiusM":33.8}]},{"id":"gn-2363908","lat":9.0333,"lon":1.4167,"parks":[]},{"id":"gn-2364041","lat":6.5833,"lon":1.5,"parks":[]},{"id":"gn-2364079","lat":8.5634,"lon":0.984,"parks":[]},{"id":"gn-2364104","lat":8.9833,"lon":1.1333,"parks":[{"name":null,"ref":"way/422876358","center":[1.137721,8.987159],"radiusM":35.6},{"name":null,"ref":"way/380066266","center":[1.150266,8.967833],"radiusM":38.2}]},{"id":"gn-2364752","lat":6.95,"lon":1.1667,"parks":[]},{"id":"gn-2364812","lat":9.7681,"lon":1.1053,"parks":[]},{"id":"gn-2365190","lat":10.3592,"lon":0.4708,"parks":[]},{"id":"gn-2365267","lat":6.1287,"lon":1.2215,"parks":[{"name":null,"ref":"relation/14930260","center":[1.26582,6.184633],"radiusM":239.7},{"name":null,"ref":"way/245419544","center":[1.234027,6.184233],"radiusM":89.8},{"name":null,"ref":"way/245419543","center":[1.229816,6.180273],"radiusM":211.6},{"name":null,"ref":"relation/5140461","center":[1.262954,6.135699],"radiusM":92.9},{"name":null,"ref":"way/243727280","center":[1.251057,6.163462],"radiusM":75.8},{"name":null,"ref":"way/243727310","center":[1.258004,6.172042],"radiusM":68.7},{"name":"Jardin Botanique","ref":"way/377328809","center":[1.219526,6.168567],"radiusM":121.7},{"name":"Palais de Lomé (Ancien Palais des Gouverneurs)","ref":"way/271450670","center":[1.211587,6.121078],"radiusM":80.7},{"name":null,"ref":"way/243727279","center":[1.24495,6.154358],"radiusM":55.5},{"name":null,"ref":"way/310675379","center":[1.307045,6.17746],"radiusM":72.2}]},{"id":"gn-2365560","lat":6.9,"lon":0.6333,"parks":[{"name":null,"ref":"way/317747421","center":[0.625991,6.911213],"radiusM":30.1}]},{"id":"gn-2366152","lat":9.5511,"lon":1.1861,"parks":[{"name":null,"ref":"way/1592932867","center":[1.172575,9.553538],"radiusM":72.9},{"name":"CHU de Kara","ref":"way/519014864","center":[1.181375,9.55496],"radiusM":48.1},{"name":null,"ref":"way/368079190","center":[1.175506,9.552148],"radiusM":73.6},{"name":null,"ref":"way/1592928616","center":[1.179023,9.551644],"radiusM":39.5},{"name":null,"ref":"way/114135477","center":[1.20341,9.550861],"radiusM":82.2},{"name":null,"ref":"way/1592928610","center":[1.17703,9.552054],"radiusM":83.5},{"name":null,"ref":"way/1393779283","center":[1.195157,9.566152],"radiusM":51.4}]},{"id":"gn-2367164","lat":10.8623,"lon":0.2076,"parks":[]},{"id":"gn-2367226","lat":11.1039,"lon":0.0094,"parks":[]},{"id":"gn-2367568","lat":9.2503,"lon":0.7821,"parks":[]},{"id":"gn-2367656","lat":9.35,"lon":1.2667,"parks":[]},{"id":"gn-2367660","lat":7.5833,"lon":0.6,"parks":[]},{"id":"gn-2367886","lat":7.5333,"lon":1.1333,"parks":[]},{"id":"gn-2367981","lat":7.75,"lon":1.2,"parks":[]},{"id":"gn-2367990","lat":6.228,"lon":1.5919,"parks":[]}],"spot":[{"cityId":"gn-2365560","name":null,"ref":"way/317747421","radiusM":30.1,"clearanceM":15.1,"label":"way/317747421","why":"smallest radius"},{"cityId":"gn-2363534","name":"attikoume","ref":"way/617488186","radiusM":33.8,"clearanceM":15,"label":"attikoume","why":"smallest radius"},{"cityId":"gn-2364104","name":null,"ref":"way/422876358","radiusM":35.6,"clearanceM":16.9,"label":"way/422876358","why":"smallest radius"},{"cityId":"gn-2364104","name":null,"ref":"way/380066266","radiusM":38.2,"clearanceM":15,"label":"way/380066266","why":"smallest radius"},{"cityId":"gn-2366152","name":null,"ref":"way/1592928616","radiusM":39.5,"clearanceM":15,"label":"way/1592928616","why":"smallest radius"},{"cityId":"gn-2365267","name":null,"ref":"relation/14930260","radiusM":239.7,"clearanceM":15,"label":"relation/14930260","why":"closest to an excluded feature"},{"cityId":"gn-2365267","name":null,"ref":"way/243727279","radiusM":55.5,"clearanceM":15,"label":"way/243727279","why":"closest to an excluded feature"},{"cityId":"gn-2365267","name":null,"ref":"way/245419543","radiusM":211.6,"clearanceM":15,"label":"way/245419543","why":"closest to an excluded feature"},{"cityId":"gn-2365267","name":null,"ref":"way/245419544","radiusM":89.8,"clearanceM":15,"label":"way/245419544","why":"closest to an excluded feature"},{"cityId":"gn-2365267","name":"Palais de Lomé (Ancien Palais des Gouverneurs)","ref":"way/271450670","radiusM":80.7,"clearanceM":15,"label":"Palais de Lomé (Ancien Palais des Gouverneurs)","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "country": "GH",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11205476": [],
+    "gn-11428216": [],
+    "gn-11467879": [],
+    "gn-11808941": [],
+    "gn-12640505": [],
+    "gn-12640506": [],
+    "gn-12640508": [],
+    "gn-13275281": [],
+    "gn-2293801": [],
+    "gn-2293805": [],
+    "gn-2294034": [
+      {"name":"Advance Park","center":[-0.630573,5.340634],"radiusM":67,"source":"osm","ref":"way/791972980"}
+    ],
+    "gn-2294086": [],
+    "gn-2294206": [
+      {"name":null,"center":[-2.514006,10.058973],"radiusM":82.1,"source":"osm","ref":"way/884292954"},
+      {"name":null,"center":[-2.522768,10.070668],"radiusM":74.9,"source":"osm","ref":"way/884292957"}
+    ],
+    "gn-2294308": [],
+    "gn-2294676": [],
+    "gn-2294700": [
+      {"name":"Kwame Nkrumah Park","center":[-0.006131,5.645336],"radiusM":33.5,"source":"osm","ref":"way/764483086"}
+    ],
+    "gn-2294727": [],
+    "gn-2294768": [
+      {"name":"TNA Park","center":[-1.992356,5.300962],"radiusM":37.3,"source":"osm","ref":"way/169419161"}
+    ],
+    "gn-2294877": [
+      {"name":"Jubilee Park","center":[-0.838213,9.403599],"radiusM":36.9,"source":"osm","ref":"way/245054957"}
+    ],
+    "gn-2294915": [
+      {"name":null,"center":[-1.766585,4.896077],"radiusM":45.9,"source":"osm","ref":"way/656587425"}
+    ],
+    "gn-2294938": [],
+    "gn-2294962": [],
+    "gn-2295021": [
+      {"name":"Parks And Gardens","center":[-2.331707,7.337016],"radiusM":75.4,"source":"osm","ref":"way/692236486"}
+    ],
+    "gn-2295065": [],
+    "gn-2295385": [],
+    "gn-2295458": [
+      {"name":null,"center":[-1.744682,4.943471],"radiusM":28.6,"source":"osm","ref":"way/1545460350"}
+    ],
+    "gn-2295517": [],
+    "gn-2295672": [],
+    "gn-2295684": [],
+    "gn-2295692": [],
+    "gn-2295840": [],
+    "gn-2296458": [],
+    "gn-2296564": [],
+    "gn-2296606": [],
+    "gn-2297126": [],
+    "gn-2297141": [],
+    "gn-2297289": [],
+    "gn-2297432": [
+      {"name":null,"center":[-1.590504,6.708819],"radiusM":75.3,"source":"osm","ref":"way/1409335972"},
+      {"name":null,"center":[-1.58974,6.724305],"radiusM":49.8,"source":"osm","ref":"way/1409335975"},
+      {"name":null,"center":[-1.619844,6.714529],"radiusM":68,"source":"osm","ref":"way/1379080469"},
+      {"name":null,"center":[-1.591451,6.714151],"radiusM":32.1,"source":"osm","ref":"way/1409335971"},
+      {"name":null,"center":[-1.592342,6.717238],"radiusM":44.4,"source":"osm","ref":"way/1409335968"},
+      {"name":null,"center":[-1.62667,6.713959],"radiusM":44.8,"source":"osm","ref":"way/1162877088"},
+      {"name":null,"center":[-1.615886,6.702974],"radiusM":29.1,"source":"osm","ref":"way/496501783"},
+      {"name":null,"center":[-1.624026,6.713797],"radiusM":28.2,"source":"osm","ref":"way/1262709915"}
+    ],
+    "gn-2297505": [],
+    "gn-2297661": [],
+    "gn-2298005": [],
+    "gn-2298205": [],
+    "gn-2298264": [
+      {"name":null,"center":[-1.404528,7.048332],"radiusM":37.2,"source":"osm","ref":"way/1207763180"}
+    ],
+    "gn-2298330": [
+      {"name":"University of Ghana Botanical Gardens","center":[-0.184388,5.663536],"radiusM":186.6,"source":"osm","ref":"way/335456879"},
+      {"name":null,"center":[-0.181954,5.677002],"radiusM":34.2,"source":"osm","ref":"way/1124627614"}
+    ],
+    "gn-2298890": [
+      {"name":null,"center":[-1.560126,6.67962],"radiusM":61.2,"source":"osm","ref":"way/1132191904"},
+      {"name":null,"center":[-1.52073,6.691612],"radiusM":79.8,"source":"osm","ref":"way/1566790459"},
+      {"name":null,"center":[-1.569662,6.676168],"radiusM":62.7,"source":"osm","ref":"relation/18971192"},
+      {"name":null,"center":[-1.546807,6.688993],"radiusM":44.2,"source":"osm","ref":"relation/15505085"},
+      {"name":"Rattray Park","center":[-1.624124,6.680203],"radiusM":53.1,"source":"osm","ref":"way/616296753"},
+      {"name":null,"center":[-1.667876,6.710094],"radiusM":55.5,"source":"osm","ref":"way/1254815145"}
+    ],
+    "gn-2299233": [],
+    "gn-2299349": [],
+    "gn-2299522": [
+      {"name":"Jackson's Park","center":[-0.258425,6.08962],"radiusM":63.7,"source":"osm","ref":"way/275434170"},
+      {"name":"Jubile Park,Koforidua","center":[-0.252248,6.079044],"radiusM":44.5,"source":"osm","ref":"way/615303397"}
+    ],
+    "gn-2299625": [],
+    "gn-2299645": [],
+    "gn-2299945": [],
+    "gn-2300068": [],
+    "gn-2300182": [],
+    "gn-2300372": [],
+    "gn-2300379": [],
+    "gn-2300721": [],
+    "gn-2300749": [],
+    "gn-2300883": [],
+    "gn-2301184": [],
+    "gn-2301190": [
+      {"name":null,"center":[-1.350369,5.085204],"radiusM":35.3,"source":"osm","ref":"relation/7743967"}
+    ],
+    "gn-2301217": [],
+    "gn-2301245": [],
+    "gn-2301367": [],
+    "gn-2301400": [],
+    "gn-2301424": [],
+    "gn-2301464": [],
+    "gn-2301529": [],
+    "gn-2301639": [],
+    "gn-2302002": [],
+    "gn-2302357": [],
+    "gn-2302541": [],
+    "gn-2302821": [
+      {"name":null,"center":[-0.839049,10.782717],"radiusM":200.7,"source":"osm","ref":"way/731791227"},
+      {"name":null,"center":[-0.849707,10.76985],"radiusM":214.5,"source":"osm","ref":"way/731791231"},
+      {"name":null,"center":[-0.842663,10.776462],"radiusM":179.5,"source":"osm","ref":"way/731791528"},
+      {"name":null,"center":[-0.844818,10.772445],"radiusM":96.1,"source":"osm","ref":"way/731791527"},
+      {"name":null,"center":[-0.854565,10.799322],"radiusM":39.4,"source":"osm","ref":"way/755411570"},
+      {"name":null,"center":[-0.84372,10.798055],"radiusM":36.8,"source":"osm","ref":"way/759113309"}
+    ],
+    "gn-2303026": [],
+    "gn-2303060": [
+      {"name":"SDA Park","center":[-2.322042,6.457824],"radiusM":38.7,"source":"osm","ref":"way/666661488"}
+    ],
+    "gn-2303125": [],
+    "gn-2303224": [
+      {"name":"Gyamfi's Park","center":[-1.567706,6.45493],"radiusM":63.9,"source":"osm","ref":"way/518901466"}
+    ],
+    "gn-2303236": [],
+    "gn-2303258": [],
+    "gn-2303287": [],
+    "gn-2303611": [],
+    "gn-2303789": [],
+    "gn-2303878": [
+      {"name":null,"center":[-0.979354,7.747196],"radiusM":68.7,"source":"osm","ref":"way/1354160738"}
+    ],
+    "gn-2304121": [],
+    "gn-2304220": [],
+    "gn-2304389": [],
+    "gn-2304421": [],
+    "gn-2304548": [
+      {"name":"Keta Lagoon Ramsar Site","center":[0.911737,5.803089],"radiusM":433.5,"source":"osm","ref":"relation/6270736"}
+    ],
+    "gn-2304848": [],
+    "gn-2304931": [],
+    "gn-2305191": [],
+    "gn-2305537": [],
+    "gn-2305677": [],
+    "gn-2306079": [
+      {"name":null,"center":[-0.29857,5.703245],"radiusM":35.2,"source":"osm","ref":"way/529212310"}
+    ],
+    "gn-2306104": [
+      {"name":null,"center":[-0.170083,5.61625],"radiusM":181.6,"source":"osm","ref":"relation/18318894"},
+      {"name":null,"center":[-0.165599,5.606807],"radiusM":67.8,"source":"osm","ref":"way/1466699759"},
+      {"name":null,"center":[-0.173665,5.588884],"radiusM":90.7,"source":"osm","ref":"way/1466699757"},
+      {"name":null,"center":[-0.166552,5.609348],"radiusM":76.5,"source":"osm","ref":"way/1466699766"},
+      {"name":null,"center":[-0.174011,5.608698],"radiusM":111.4,"source":"osm","ref":"way/1336965158"},
+      {"name":null,"center":[-0.169939,5.601112],"radiusM":76.8,"source":"osm","ref":"way/1466699767"},
+      {"name":null,"center":[-0.17192,5.596301],"radiusM":76.6,"source":"osm","ref":"way/1466699765"},
+      {"name":null,"center":[-0.154978,5.634688],"radiusM":73.1,"source":"osm","ref":"relation/17219956"},
+      {"name":"Efua Sutherland Children's Park","center":[-0.198382,5.556762],"radiusM":58.4,"source":"osm","ref":"way/320093191"},
+      {"name":null,"center":[-0.166482,5.601766],"radiusM":84.5,"source":"osm","ref":"way/1466699762"}
+    ],
+    "gn-2306119": [
+      {"name":"Aburi Botanic Gardens","center":[-0.180161,5.855304],"radiusM":235.3,"source":"osm","ref":"way/334386186"}
+    ],
+    "gn-7281088": [
+      {"name":null,"center":[-1.407452,6.848985],"radiusM":39,"source":"osm","ref":"way/290559841"},
+      {"name":null,"center":[-1.389199,6.848153],"radiusM":35.6,"source":"osm","ref":"way/290556077"},
+      {"name":null,"center":[-1.393655,6.852408],"radiusM":28.7,"source":"osm","ref":"way/290557376"},
+      {"name":null,"center":[-1.397042,6.856432],"radiusM":33.2,"source":"osm","ref":"way/290570761"}
+    ],
+    "gn-7648641": [
+      {"name":"Lakeside park","center":[-0.136367,5.698979],"radiusM":78.5,"source":"osm","ref":"way/470171914"},
+      {"name":"Adenta Community Park","center":[-0.160169,5.708026],"radiusM":36.3,"source":"osm","ref":"way/746432060"}
+    ],
+    "gn-8457205": []
+  }
+}

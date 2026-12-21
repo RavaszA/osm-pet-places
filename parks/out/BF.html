@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - BF</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Burkina Faso (BF)</h1>
+ <div>74 cities, 49 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-10342754","lat":13.2583,"lon":-0.2131,"parks":[]},{"id":"gn-12217144","lat":11.7375,"lon":1.7772,"parks":[]},{"id":"gn-12640343","lat":11.1186,"lon":0.0099,"parks":[{"name":null,"ref":"way/567465018","center":[-0.006819,11.121327],"radiusM":36.8}]},{"id":"gn-12640344","lat":11.0817,"lon":0.7237,"parks":[]},{"id":"gn-2353197","lat":12.2492,"lon":-0.6153,"parks":[]},{"id":"gn-2353257","lat":12.5824,"lon":-1.2975,"parks":[{"name":null,"ref":"way/309205712","center":[-1.278886,12.56749],"radiusM":122.2}]},{"id":"gn-2353332","lat":12.2466,"lon":-1.584,"parks":[]},{"id":"gn-2353436","lat":11.1825,"lon":-0.6322,"parks":[]},{"id":"gn-2353670","lat":12.9333,"lon":-0.85,"parks":[]},{"id":"gn-2353688","lat":12.9591,"lon":-2.2607,"parks":[]},{"id":"gn-2354176","lat":13.0724,"lon":-3.0694,"parks":[]},{"id":"gn-2354265","lat":12.7584,"lon":-2.8988,"parks":[{"name":null,"ref":"way/394230449","center":[-2.886805,12.764468],"radiusM":140.6},{"name":null,"ref":"way/375802637","center":[-2.895518,12.760496],"radiusM":32.5}]},{"id":"gn-2354340","lat":11.4438,"lon":-2.2255,"parks":[]},{"id":"gn-2354349","lat":13.7667,"lon":-2.0667,"parks":[]},{"id":"gn-2354351","lat":11.9209,"lon":-2.5154,"parks":[]},{"id":"gn-2354675","lat":11.7844,"lon":-0.3718,"parks":[]},{"id":"gn-2355404","lat":12.1808,"lon":-4.0783,"parks":[]},{"id":"gn-2355869","lat":11.5544,"lon":-1.7736,"parks":[]},{"id":"gn-2355886","lat":12.2751,"lon":-1.5769,"parks":[]},{"id":"gn-2356136","lat":12.0667,"lon":-2.2333,"parks":[]},{"id":"gn-2356157","lat":12.3714,"lon":-1.4147,"parks":[]},{"id":"gn-2356228","lat":12.3196,"lon":-2.4709,"parks":[]},{"id":"gn-2356300","lat":12.2516,"lon":-0.4256,"parks":[{"name":null,"ref":"way/442029138","center":[-0.407605,12.262326],"radiusM":74.3}]},{"id":"gn-2356454","lat":11.1697,"lon":-1.145,"parks":[{"name":"Place Nemaro","ref":"way/616341150","center":[-1.146907,11.168304],"radiusM":41.7},{"name":null,"ref":"way/313518361","center":[-1.163147,11.164178],"radiusM":30.5}]},{"id":"gn-2356467","lat":13.1642,"lon":-0.8225,"parks":[]},{"id":"gn-2356765","lat":12.6667,"lon":-3.95,"parks":[]},{"id":"gn-2357043","lat":13.5769,"lon":-2.4179,"parks":[{"name":"Place de la Nation","ref":"way/241542548","center":[-2.417056,13.576284],"radiusM":66.9}]},{"id":"gn-2357048","lat":12.3657,"lon":-1.5339,"parks":[{"name":"Complexe Présidentiel de Kosyam","ref":"relation/14442504","center":[-1.505869,12.28927],"radiusM":117.7},{"name":null,"ref":"relation/14428755","center":[-1.501019,12.311954],"radiusM":83.2},{"name":null,"ref":"way/157393571","center":[-1.595451,12.314396],"radiusM":91.9},{"name":null,"ref":"way/157157182","center":[-1.57758,12.416182],"radiusM":87.3},{"name":null,"ref":"way/803841282","center":[-1.592426,12.404093],"radiusM":118.7},{"name":null,"ref":"relation/4276929","center":[-1.562077,12.380288],"radiusM":44.5},{"name":null,"ref":"way/317365262","center":[-1.566315,12.38349],"radiusM":62.6},{"name":"ASECNA-DGAC","ref":"way/30745825","center":[-1.523524,12.349127],"radiusM":46.6},{"name":null,"ref":"way/30714354","center":[-1.581885,12.349873],"radiusM":70},{"name":null,"ref":"way/317373077","center":[-1.570126,12.393264],"radiusM":64.1}]},{"id":"gn-2357062","lat":10.9812,"lon":-4.9188,"parks":[]},{"id":"gn-2357109","lat":12.395,"lon":-1.4386,"parks":[]},{"id":"gn-2357163","lat":12.7294,"lon":-3.863,"parks":[{"name":null,"ref":"way/942254436","center":[-3.875298,12.73491],"radiusM":28.1}]},{"id":"gn-2357371","lat":10.2833,"lon":-4.9167,"parks":[{"name":null,"ref":"way/924545480","center":[-4.915584,10.26986],"radiusM":39.2}]},{"id":"gn-2357487","lat":11.6992,"lon":0.5061,"parks":[]},{"id":"gn-2357931","lat":12.2844,"lon":-0.8372,"parks":[]},{"id":"gn-2358100","lat":11.665,"lon":-1.0698,"parks":[{"name":null,"ref":"way/655143623","center":[-1.074614,11.676807],"radiusM":36.2}]},{"id":"gn-2358382","lat":11.1003,"lon":-2.1065,"parks":[{"name":null,"ref":"way/344277834","center":[-2.089389,11.106157],"radiusM":66.2},{"name":null,"ref":"way/565577494","center":[-2.087602,11.110382],"radiusM":30.4}]},{"id":"gn-2358738","lat":12.1786,"lon":-0.351,"parks":[]},{"id":"gn-2358898","lat":13.4345,"lon":-1.6136,"parks":[]},{"id":"gn-2358946","lat":12.2519,"lon":-2.3669,"parks":[{"name":null,"ref":"way/269247714","center":[-2.382977,12.252406],"radiusM":64.1},{"name":null,"ref":"way/343432704","center":[-2.368815,12.252536],"radiusM":40.8},{"name":null,"ref":"way/1007417448","center":[-2.346739,12.272746],"radiusM":53.6},{"name":null,"ref":"way/286108058","center":[-2.384377,12.255053],"radiusM":40.6}]},{"id":"gn-2359042","lat":12.8251,"lon":-1.0674,"parks":[]},{"id":"gn-2359142","lat":13.3258,"lon":-1.5347,"parks":[]},{"id":"gn-2359227","lat":12.0688,"lon":-1.3364,"parks":[]},{"id":"gn-2359317","lat":12.1939,"lon":-1.8769,"parks":[]},{"id":"gn-2359495","lat":12.4386,"lon":-2.0328,"parks":[]},{"id":"gn-2359608","lat":13.0883,"lon":-1.0837,"parks":[]},{"id":"gn-2359695","lat":11.2219,"lon":-4.6442,"parks":[]},{"id":"gn-2360073","lat":11.5,"lon":-3.5167,"parks":[]},{"id":"gn-2360238","lat":13.2078,"lon":-2.3589,"parks":[]},{"id":"gn-2360541","lat":12.6482,"lon":0.4931,"parks":[]},{"id":"gn-2360615","lat":11.8,"lon":-0.5506,"parks":[]},{"id":"gn-2360620","lat":10.3314,"lon":-3.182,"parks":[{"name":null,"ref":"way/1079622389","center":[-3.166299,10.328411],"radiusM":75.2},{"name":null,"ref":"way/1079838818","center":[-3.171344,10.348894],"radiusM":83.2},{"name":null,"ref":"way/1135989521","center":[-3.170447,10.345342],"radiusM":96.9},{"name":null,"ref":"way/1079837974","center":[-3.179142,10.342104],"radiusM":87.9},{"name":null,"ref":"way/1081933869","center":[-3.165016,10.335492],"radiusM":66.8},{"name":null,"ref":"way/1080996749","center":[-3.170343,10.319454],"radiusM":41.1},{"name":null,"ref":"way/1086178057","center":[-3.179625,10.345303],"radiusM":35},{"name":null,"ref":"way/1080996748","center":[-3.170081,10.320724],"radiusM":45.2},{"name":null,"ref":"way/1082249517","center":[-3.171092,10.342292],"radiusM":49},{"name":null,"ref":"way/1079674830","center":[-3.169597,10.322596],"radiusM":36.7}]},{"id":"gn-2360626","lat":11.6497,"lon":-2.1778,"parks":[]},{"id":"gn-2360855","lat":11.5294,"lon":-2.768,"parks":[]},{"id":"gn-2360886","lat":12.0616,"lon":0.3584,"parks":[]},{"id":"gn-2361082","lat":14.0333,"lon":-0.0333,"parks":[]},{"id":"gn-2361177","lat":14.0986,"lon":-1.6266,"parks":[{"name":null,"ref":"way/756179165","center":[-1.640314,14.081496],"radiusM":43}]},{"id":"gn-2361342","lat":10.9621,"lon":-3.2497,"parks":[]},{"id":"gn-2361373","lat":12.0729,"lon":1.7884,"parks":[]},{"id":"gn-2361477","lat":12.4636,"lon":-3.4607,"parks":[]},{"id":"gn-2361586","lat":11.1464,"lon":-3.0578,"parks":[{"name":null,"ref":"way/334104425","center":[-3.064352,11.143549],"radiusM":59},{"name":null,"ref":"way/348711684","center":[-3.061232,11.15297],"radiusM":55.8}]},{"id":"gn-2361778","lat":11.4261,"lon":-0.7728,"parks":[]},{"id":"gn-2361845","lat":12.6612,"lon":-1.8951,"parks":[]},{"id":"gn-2361853","lat":13.6781,"lon":-1.5461,"parks":[]},{"id":"gn-2361946","lat":12.6666,"lon":-0.5747,"parks":[]},{"id":"gn-2362150","lat":11.7454,"lon":-2.9301,"parks":[]},{"id":"gn-2362323","lat":12.9771,"lon":-0.1466,"parks":[{"name":null,"ref":"way/381178482","center":[-0.139261,12.976239],"radiusM":99.7},{"name":null,"ref":"way/381178528","center":[-0.139413,12.974757],"radiusM":52.3}]},{"id":"gn-2362344","lat":11.1806,"lon":-4.2949,"parks":[{"name":null,"ref":"way/284314843","center":[-4.29737,11.156943],"radiusM":257},{"name":null,"ref":"way/973191445","center":[-4.33129,11.190716],"radiusM":72.5},{"name":null,"ref":"way/361627542","center":[-4.339661,11.183484],"radiusM":77.3},{"name":null,"ref":"way/343175566","center":[-4.271149,11.160407],"radiusM":42.2},{"name":null,"ref":"way/975398462","center":[-4.359221,11.189768],"radiusM":56.2},{"name":null,"ref":"way/977880111","center":[-4.358986,11.172457],"radiusM":48},{"name":null,"ref":"way/975401366","center":[-4.347667,11.178346],"radiusM":48.1}]},{"id":"gn-2362376","lat":11.2581,"lon":-0.3061,"parks":[]},{"id":"gn-2362626","lat":11.7808,"lon":-0.7339,"parks":[]},{"id":"gn-2362669","lat":9.8833,"lon":-2.9167,"parks":[]},{"id":"gn-2362740","lat":12.55,"lon":-0.9667,"parks":[]},{"id":"gn-2362909","lat":10.6406,"lon":-4.7528,"parks":[]},{"id":"gn-2362970","lat":12.0395,"lon":-4.4018,"parks":[]},{"id":"gn-2363174","lat":14.2296,"lon":-0.8654,"parks":[]}],"spot":[{"cityId":"gn-2357163","name":null,"ref":"way/942254436","radiusM":28.1,"clearanceM":15,"label":"way/942254436","why":"smallest radius"},{"cityId":"gn-2358382","name":null,"ref":"way/565577494","radiusM":30.4,"clearanceM":15.1,"label":"way/565577494","why":"smallest radius"},{"cityId":"gn-2356454","name":null,"ref":"way/313518361","radiusM":30.5,"clearanceM":70.7,"label":"way/313518361","why":"smallest radius"},{"cityId":"gn-2354265","name":null,"ref":"way/375802637","radiusM":32.5,"clearanceM":15,"label":"way/375802637","why":"smallest radius"},{"cityId":"gn-2360620","name":null,"ref":"way/1086178057","radiusM":35,"clearanceM":14.9,"label":"way/1086178057","why":"smallest radius"},{"cityId":"gn-12640343","name":null,"ref":"way/567465018","radiusM":36.8,"clearanceM":15,"label":"way/567465018","why":"closest to an excluded feature"},{"cityId":"gn-2354265","name":null,"ref":"way/394230449","radiusM":140.6,"clearanceM":15,"label":"way/394230449","why":"closest to an excluded feature"},{"cityId":"gn-2356454","name":"Place Nemaro","ref":"way/616341150","radiusM":41.7,"clearanceM":15,"label":"Place Nemaro","why":"closest to an excluded feature"},{"cityId":"gn-2357043","name":"Place de la Nation","ref":"way/241542548","radiusM":66.9,"clearanceM":15,"label":"Place de la Nation","why":"closest to an excluded feature"},{"cityId":"gn-2357048","name":null,"ref":"relation/14428755","radiusM":83.2,"clearanceM":15,"label":"relation/14428755","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

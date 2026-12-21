@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - FJ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Fiji (FJ)</h1>
+ <div>7 cities, 19 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-2198148","lat":-18.1368,"lon":178.4253,"parks":[{"name":"Thurston Gardens","ref":"way/23706912","center":[178.423939,-18.148719],"radiusM":53.9},{"name":"Komo Park","ref":"way/486730418","center":[178.442623,-18.120612],"radiusM":54.3},{"name":"Ram Lakhan Park","ref":"way/24236117","center":[178.445721,-18.127216],"radiusM":62.1},{"name":null,"ref":"way/23946471","center":[178.426722,-18.148957],"radiusM":29.9},{"name":"Sukuna Park","ref":"way/469404284","center":[178.422813,-18.139905],"radiusM":46.3},{"name":null,"ref":"way/519997126","center":[178.430966,-18.136671],"radiusM":29},{"name":"Yat Sen School Grounds","ref":"way/624905638","center":[178.437466,-18.147376],"radiusM":30.7}]},{"id":"gn-2198365","lat":-18.1431,"lon":177.5069,"parks":[{"name":"Nahigatoka Sports Ground","ref":"way/727991745","center":[177.504763,-18.145771],"radiusM":31.5}]},{"id":"gn-2202064","lat":-17.8031,"lon":177.4162,"parks":[]},{"id":"gn-2204506","lat":-17.6169,"lon":177.4505,"parks":[{"name":"Nadovu Park","ref":"relation/6004434","center":[177.444772,-17.614715],"radiusM":98},{"name":"Botanical Gardens","ref":"way/94069061","center":[177.451322,-17.614821],"radiusM":71.7},{"name":"Churchill Park - Ground No: 2","ref":"way/30776747","center":[177.453714,-17.607082],"radiusM":86.8},{"name":"Fenner Park","ref":"way/469232578","center":[177.452601,-17.613654],"radiusM":52.6},{"name":"Shirley Park","ref":"way/469232577","center":[177.448895,-17.603607],"radiusM":57.5},{"name":null,"ref":"way/36960143","center":[177.453467,-17.629461],"radiusM":46.6},{"name":null,"ref":"way/35681881","center":[177.466138,-17.621732],"radiusM":46.7},{"name":"Simla Park","ref":"way/36958925","center":[177.456735,-17.615205],"radiusM":36.6},{"name":null,"ref":"way/94068243","center":[177.454936,-17.6175],"radiusM":30.2}]},{"id":"gn-2204575","lat":-18.1109,"lon":178.4094,"parks":[{"name":"Qauia Sports Field","ref":"way/468560284","center":[178.407186,-18.109425],"radiusM":53.2}]},{"id":"gn-2204582","lat":-16.4332,"lon":179.3645,"parks":[{"name":"Labasa Botanical Gardens","ref":"way/176338372","center":[179.379376,-16.429471],"radiusM":67.1}]},{"id":"gn-8740209","lat":-18.0705,"lon":178.5131,"parks":[]}],"spot":[{"cityId":"gn-2198148","name":null,"ref":"way/519997126","radiusM":29,"clearanceM":48,"label":"way/519997126","why":"smallest radius"},{"cityId":"gn-2198148","name":null,"ref":"way/23946471","radiusM":29.9,"clearanceM":15,"label":"way/23946471","why":"smallest radius"},{"cityId":"gn-2204506","name":null,"ref":"way/94068243","radiusM":30.2,"clearanceM":15,"label":"way/94068243","why":"smallest radius"},{"cityId":"gn-2198148","name":"Yat Sen School Grounds","ref":"way/624905638","radiusM":30.7,"clearanceM":25.3,"label":"Yat Sen School Grounds","why":"smallest radius"},{"cityId":"gn-2198365","name":"Nahigatoka Sports Ground","ref":"way/727991745","radiusM":31.5,"clearanceM":23.9,"label":"Nahigatoka Sports Ground","why":"smallest radius"},{"cityId":"gn-2198148","name":"Thurston Gardens","ref":"way/23706912","radiusM":53.9,"clearanceM":15,"label":"Thurston Gardens","why":"closest to an excluded feature"},{"cityId":"gn-2198148","name":"Ram Lakhan Park","ref":"way/24236117","radiusM":62.1,"clearanceM":15,"label":"Ram Lakhan Park","why":"closest to an excluded feature"},{"cityId":"gn-2198148","name":"Sukuna Park","ref":"way/469404284","radiusM":46.3,"clearanceM":15,"label":"Sukuna Park","why":"closest to an excluded feature"},{"cityId":"gn-2198148","name":"Komo Park","ref":"way/486730418","radiusM":54.3,"clearanceM":15,"label":"Komo Park","why":"closest to an excluded feature"},{"cityId":"gn-2204506","name":"Nadovu Park","ref":"relation/6004434","radiusM":98,"clearanceM":15,"label":"Nadovu Park","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

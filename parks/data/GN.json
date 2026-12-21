@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "country": "GN",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-13562331": [],
+    "gn-13562381": [],
+    "gn-13562531": [],
+    "gn-2414170": [],
+    "gn-2414341": [],
+    "gn-2414545": [],
+    "gn-2414926": [
+      {"name":null,"center":[-13.037999,10.918969],"radiusM":31.5,"source":"osm","ref":"way/296157102"}
+    ],
+    "gn-2415703": [],
+    "gn-2416085": [],
+    "gn-2416402": [
+      {"name":"Le Gazon","center":[-14.607562,10.665093],"radiusM":92.1,"source":"osm","ref":"way/534409832"}
+    ],
+    "gn-2416443": [],
+    "gn-2416969": [
+      {"name":null,"center":[-8.813771,7.748038],"radiusM":39.4,"source":"osm","ref":"way/209707991"},
+      {"name":null,"center":[-8.807211,7.74639],"radiusM":43.9,"source":"osm","ref":"way/223820854"},
+      {"name":null,"center":[-8.827734,7.759182],"radiusM":31.4,"source":"osm","ref":"way/269874148"}
+    ],
+    "gn-2417394": [],
+    "gn-2417786": [
+      {"name":null,"center":[-13.434896,9.706956],"radiusM":76.2,"source":"osm","ref":"way/270447183"}
+    ],
+    "gn-2417795": [
+      {"name":null,"center":[-8.685551,10.630095],"radiusM":60.6,"source":"osm","ref":"way/658893728"}
+    ],
+    "gn-2417833": [],
+    "gn-2417988": [],
+    "gn-2418092": [
+      {"name":null,"center":[-8.529566,7.79037],"radiusM":67.2,"source":"osm","ref":"way/312170553"}
+    ],
+    "gn-2418362": [
+      {"name":"Jardin Koto Alpha","center":[-12.279752,11.30558],"radiusM":32.4,"source":"osm","ref":"way/291719622"},
+      {"name":null,"center":[-12.281201,11.307317],"radiusM":49.2,"source":"osm","ref":"way/417779526"},
+      {"name":"Mosque","center":[-12.277379,11.318473],"radiusM":39.6,"source":"osm","ref":"way/210983012"}
+    ],
+    "gn-2418437": [],
+    "gn-2418596": [],
+    "gn-2418623": [],
+    "gn-2419472": [
+      {"name":null,"center":[-10.07693,9.17886],"radiusM":200.5,"source":"osm","ref":"relation/3610835"},
+      {"name":null,"center":[-10.102454,9.178636],"radiusM":98.2,"source":"osm","ref":"way/176524897"},
+      {"name":null,"center":[-10.114638,9.19325],"radiusM":63.4,"source":"osm","ref":"way/176526870"},
+      {"name":null,"center":[-10.108739,9.190587],"radiusM":76.9,"source":"osm","ref":"way/176525867"},
+      {"name":null,"center":[-10.093827,9.19358],"radiusM":41.7,"source":"osm","ref":"way/176481215"},
+      {"name":null,"center":[-10.103339,9.185643],"radiusM":81.1,"source":"osm","ref":"way/176525865"},
+      {"name":null,"center":[-10.113815,9.202767],"radiusM":52,"source":"osm","ref":"way/176527517"},
+      {"name":null,"center":[-10.113158,9.199515],"radiusM":34.4,"source":"osm","ref":"way/176527223"},
+      {"name":null,"center":[-10.106678,9.181483],"radiusM":31.9,"source":"osm","ref":"way/176525480"},
+      {"name":null,"center":[-10.112422,9.183261],"radiusM":30.9,"source":"osm","ref":"way/176525481"}
+    ],
+    "gn-2419498": [],
+    "gn-2419533": [
+      {"name":"Place des Martyrs","center":[-12.861506,10.047599],"radiusM":42.1,"source":"osm","ref":"way/338973397"},
+      {"name":null,"center":[-12.88218,10.048503],"radiusM":30.6,"source":"osm","ref":"way/339466307"}
+    ],
+    "gn-2419622": [
+      {"name":null,"center":[-9.009426,9.272993],"radiusM":36.4,"source":"osm","ref":"way/270511890"},
+      {"name":null,"center":[-9.013532,9.271976],"radiusM":28.5,"source":"osm","ref":"way/270513048"}
+    ],
+    "gn-2419992": [],
+    "gn-2420139": [],
+    "gn-2420562": [
+      {"name":null,"center":[-10.139877,8.581769],"radiusM":77.7,"source":"osm","ref":"way/269295624"},
+      {"name":null,"center":[-10.135332,8.58331],"radiusM":53.2,"source":"osm","ref":"relation/3607666"},
+      {"name":null,"center":[-10.1373,8.583282],"radiusM":39,"source":"osm","ref":"relation/3607697"}
+    ],
+    "gn-2420884": [],
+    "gn-2420985": [],
+    "gn-2421273": [
+      {"name":null,"center":[-10.750022,10.038638],"radiusM":135,"source":"osm","ref":"way/208493895"}
+    ],
+    "gn-2421535": [],
+    "gn-2421690": [],
+    "gn-2421820": [
+      {"name":"Case de la Belle-Vue","center":[-13.665385,9.560266],"radiusM":38.5,"source":"osm","ref":"way/584804536"}
+    ],
+    "gn-2421903": [],
+    "gn-2422442": [],
+    "gn-2422457": [
+      {"name":null,"center":[-13.38377,9.726717],"radiusM":236.3,"source":"osm","ref":"way/270897297"},
+      {"name":null,"center":[-13.401537,9.718155],"radiusM":159.8,"source":"osm","ref":"relation/6202901"},
+      {"name":null,"center":[-13.374701,9.726224],"radiusM":137.5,"source":"osm","ref":"way/270900571"},
+      {"name":null,"center":[-13.391001,9.722926],"radiusM":84.5,"source":"osm","ref":"way/270897296"},
+      {"name":null,"center":[-13.392111,9.718697],"radiusM":83.7,"source":"osm","ref":"relation/6202902"},
+      {"name":null,"center":[-13.37675,9.727828],"radiusM":74.9,"source":"osm","ref":"way/270900570"},
+      {"name":null,"center":[-13.390679,9.720898],"radiusM":45.8,"source":"osm","ref":"way/270897299"},
+      {"name":null,"center":[-13.374207,9.717403],"radiusM":35.4,"source":"osm","ref":"way/271225558"},
+      {"name":null,"center":[-13.376425,9.722671],"radiusM":41.3,"source":"osm","ref":"way/270900572"},
+      {"name":null,"center":[-13.404999,9.703281],"radiusM":31.3,"source":"osm","ref":"way/270470473"}
+    ],
+    "gn-2422465": [],
+    "gn-2422488": [],
+    "gn-2422924": [
+      {"name":null,"center":[-14.302077,10.940719],"radiusM":111.3,"source":"osm","ref":"way/671301912"},
+      {"name":null,"center":[-14.292203,10.916863],"radiusM":42.4,"source":"osm","ref":"way/671648065"}
+    ],
+    "gn-2423018": [],
+    "gn-2423126": [
+      {"name":null,"center":[-8.654781,8.688273],"radiusM":35.8,"source":"osm","ref":"way/312135469"},
+      {"name":null,"center":[-8.646444,8.684529],"radiusM":39,"source":"osm","ref":"way/310759046"}
+    ],
+    "gn-2423459": [],
+    "gn-2423919": [],
+    "gn-2423969": [],
+    "gn-7669271": []
+  }
+}

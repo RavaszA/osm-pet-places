@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "country": "LR",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2272491": [],
+    "gn-2272790": [
+      {"name":null,"center":[-8.547948,7.573887],"radiusM":30.5,"source":"osm","ref":"way/312635059"}
+    ],
+    "gn-2273312": [],
+    "gn-2273435": [],
+    "gn-2274129": [],
+    "gn-2274222": [],
+    "gn-2274372": [],
+    "gn-2274895": [
+      {"name":null,"center":[-10.801503,6.304592],"radiusM":89.5,"source":"osm","ref":"way/134903093"},
+      {"name":null,"center":[-10.75852,6.356257],"radiusM":87.2,"source":"osm","ref":"way/297321223"},
+      {"name":"Invincible Sports Park","center":[-10.76443,6.281279],"radiusM":65.3,"source":"osm","ref":"way/1173357548"},
+      {"name":"BTC Parade Deck","center":[-10.803897,6.307139],"radiusM":39.3,"source":"osm","ref":"way/134903086"},
+      {"name":null,"center":[-10.796952,6.296797],"radiusM":56.9,"source":"osm","ref":"way/299567739"},
+      {"name":null,"center":[-10.796283,6.300909],"radiusM":36.9,"source":"osm","ref":"way/299567738"},
+      {"name":null,"center":[-10.772699,6.285264],"radiusM":47.1,"source":"osm","ref":"way/299565974"},
+      {"name":null,"center":[-10.773271,6.288149],"radiusM":41.6,"source":"osm","ref":"way/299565971"},
+      {"name":null,"center":[-10.804222,6.305931],"radiusM":35.7,"source":"osm","ref":"way/134903091"},
+      {"name":null,"center":[-10.799903,6.385945],"radiusM":44.1,"source":"osm","ref":"way/299865195"}
+    ],
+    "gn-2276086": [
+      {"name":"Open area","center":[-10.34919,6.530095],"radiusM":35.9,"source":"osm","ref":"way/299088344"}
+    ],
+    "gn-2276492": [],
+    "gn-2276506": [
+      {"name":null,"center":[-10.362351,6.248074],"radiusM":38.9,"source":"osm","ref":"way/299574441"},
+      {"name":null,"center":[-10.363791,6.245337],"radiusM":33.1,"source":"osm","ref":"way/312139762"}
+    ],
+    "gn-2276600": [],
+    "gn-2277060": [],
+    "gn-2277241": [],
+    "gn-2277301": [],
+    "gn-2278158": [
+      {"name":"Common Area","center":[-10.044202,5.877394],"radiusM":37.7,"source":"osm","ref":"way/297584709"}
+    ]
+  }
+}

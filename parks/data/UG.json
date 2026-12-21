@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "country": "UG",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-10858926": [
+      {"name":null,"center":[32.49317,0.32086],"radiusM":69.2,"source":"osm","ref":"way/1417582564"},
+      {"name":null,"center":[32.477703,0.28595],"radiusM":58.2,"source":"osm","ref":"way/1528240418"},
+      {"name":null,"center":[32.529433,0.316788],"radiusM":33.3,"source":"osm","ref":"way/571115258"},
+      {"name":null,"center":[32.517282,0.295484],"radiusM":36.8,"source":"osm","ref":"way/1526517511"},
+      {"name":"area verde","center":[32.518844,0.280971],"radiusM":35.2,"source":"osm","ref":"way/1531998102"},
+      {"name":null,"center":[32.538399,0.302448],"radiusM":35.3,"source":"osm","ref":"way/571116207"},
+      {"name":null,"center":[32.486698,0.271185],"radiusM":35.4,"source":"osm","ref":"way/582892082"}
+    ],
+    "gn-10943053": [
+      {"name":null,"center":[32.55764,0.384642],"radiusM":31.9,"source":"osm","ref":"way/970243222"},
+      {"name":null,"center":[32.556685,0.386733],"radiusM":35.6,"source":"osm","ref":"way/970248944"},
+      {"name":null,"center":[32.564983,0.363884],"radiusM":45.1,"source":"osm","ref":"way/757305908"},
+      {"name":null,"center":[32.53073,0.321756],"radiusM":37.2,"source":"osm","ref":"way/571107076"},
+      {"name":"Freedom Square (way/297693794)","center":[32.568164,0.333786],"radiusM":32.4,"source":"osm","ref":"way/297693794"},
+      {"name":"Nsibirwa Grounds","center":[32.570272,0.336299],"radiusM":34.2,"source":"osm","ref":"way/313233890"},
+      {"name":null,"center":[32.57163,0.357086],"radiusM":30.9,"source":"osm","ref":"way/377060935"},
+      {"name":null,"center":[32.558706,0.385726],"radiusM":35.9,"source":"osm","ref":"way/970248943"}
+    ],
+    "gn-11259341": [],
+    "gn-11496345": [],
+    "gn-13132713": [],
+    "gn-13132714": [],
+    "gn-13132715": [],
+    "gn-13132716": [],
+    "gn-13132717": [],
+    "gn-13132719": [],
+    "gn-225835": [],
+    "gn-225858": [
+      {"name":null,"center":[32.527192,0.712554],"radiusM":62.1,"source":"osm","ref":"way/1415177217"},
+      {"name":null,"center":[32.527066,0.713741],"radiusM":60.9,"source":"osm","ref":"way/1415176828"},
+      {"name":null,"center":[32.526077,0.712578],"radiusM":57.1,"source":"osm","ref":"way/1415181988"},
+      {"name":null,"center":[32.523905,0.710833],"radiusM":55.6,"source":"osm","ref":"way/1415185205"},
+      {"name":null,"center":[32.525557,0.7116],"radiusM":33.2,"source":"osm","ref":"way/1415183048"},
+      {"name":null,"center":[32.526423,0.711525],"radiusM":29.8,"source":"osm","ref":"way/1415182497"},
+      {"name":null,"center":[32.525358,0.712163],"radiusM":31.7,"source":"osm","ref":"way/1415178842"}
+    ],
+    "gn-225964": [],
+    "gn-226110": [
+      {"name":null,"center":[34.183154,0.685343],"radiusM":264,"source":"osm","ref":"way/46343663"},
+      {"name":null,"center":[34.184004,0.692553],"radiusM":75.2,"source":"osm","ref":"way/328940560"},
+      {"name":"Childrens Lion Park","center":[34.179987,0.691694],"radiusM":65.1,"source":"osm","ref":"way/129437655"},
+      {"name":null,"center":[34.195609,0.694015],"radiusM":41.9,"source":"osm","ref":"way/129322463"}
+    ],
+    "gn-226234": [
+      {"name":"East African Civil Aviation Academy Open Ground","center":[33.616055,1.724752],"radiusM":240.2,"source":"osm","ref":"way/303512306"},
+      {"name":null,"center":[33.612294,1.710405],"radiusM":135.1,"source":"osm","ref":"way/152792755"},
+      {"name":"soroti cricket oval","center":[33.612041,1.709525],"radiusM":65.3,"source":"osm","ref":"way/1340844737"},
+      {"name":null,"center":[33.613209,1.710975],"radiusM":52.4,"source":"osm","ref":"way/333959836"},
+      {"name":"soroti arrow square","center":[33.617815,1.716651],"radiusM":30.1,"source":"osm","ref":"way/303447489"},
+      {"name":"Soroti Independence Garden","center":[33.615882,1.714881],"radiusM":42.7,"source":"osm","ref":"way/313549279"}
+    ],
+    "gn-226267": [
+      {"name":null,"center":[34.249162,1.231709],"radiusM":44.4,"source":"osm","ref":"way/382335967"}
+    ],
+    "gn-226554": [],
+    "gn-226600": [],
+    "gn-226690": [],
+    "gn-226823": [],
+    "gn-226835": [
+      {"name":"Murchison Falls National Park","center":[31.506894,2.445248],"radiusM":475.8,"source":"osm","ref":"relation/2316689"},
+      {"name":"Murchison Aswa Falls Conservancy (relation/19609051)","center":[31.514029,2.455663],"radiusM":435.9,"source":"osm","ref":"relation/19609051"},
+      {"name":"Murchison Aswa Falls Conservancy (relation/19747531)","center":[31.514029,2.455663],"radiusM":435.9,"source":"osm","ref":"relation/19747531"},
+      {"name":null,"center":[31.518135,2.448942],"radiusM":126.7,"source":"osm","ref":"way/398847963"},
+      {"name":null,"center":[31.512652,2.451109],"radiusM":41.4,"source":"osm","ref":"way/398847962"},
+      {"name":null,"center":[31.51028,2.445463],"radiusM":76.9,"source":"osm","ref":"way/398627280"},
+      {"name":null,"center":[31.506114,2.455694],"radiusM":53.3,"source":"osm","ref":"way/399269974"},
+      {"name":null,"center":[31.509499,2.451664],"radiusM":46.7,"source":"osm","ref":"way/399269977"},
+      {"name":null,"center":[31.507492,2.451164],"radiusM":32,"source":"osm","ref":"way/399269970"},
+      {"name":null,"center":[31.505334,2.452154],"radiusM":31.6,"source":"osm","ref":"way/399269949"}
+    ],
+    "gn-226853": [],
+    "gn-227525": [],
+    "gn-227528": [],
+    "gn-227592": [],
+    "gn-227593": [
+      {"name":null,"center":[30.280875,-0.873422],"radiusM":44.3,"source":"osm","ref":"way/501477154"}
+    ],
+    "gn-227812": [],
+    "gn-227843": [],
+    "gn-227904": [
+      {"name":"Mayors Garden","center":[31.088747,2.479658],"radiusM":44.1,"source":"osm","ref":"way/609397439"}
+    ],
+    "gn-228094": [
+      {"name":null,"center":[33.685676,0.833972],"radiusM":64.4,"source":"osm","ref":"way/304214254"}
+    ],
+    "gn-228214": [],
+    "gn-228227": [],
+    "gn-228448": [],
+    "gn-228853": [
+      {"name":"free green land","center":[32.7411,0.352717],"radiusM":45,"source":"osm","ref":"way/130520136"},
+      {"name":null,"center":[32.742651,0.360626],"radiusM":29.1,"source":"osm","ref":"way/149888425"},
+      {"name":null,"center":[32.739153,0.35253],"radiusM":29.4,"source":"osm","ref":"way/150446171"}
+    ],
+    "gn-228971": [],
+    "gn-229006": [],
+    "gn-229024": [],
+    "gn-229059": [],
+    "gn-229112": [
+      {"name":null,"center":[34.658399,2.532488],"radiusM":31.8,"source":"osm","ref":"way/450233824"},
+      {"name":null,"center":[34.652851,2.53048],"radiusM":30,"source":"osm","ref":"way/450228881"}
+    ],
+    "gn-229139": [],
+    "gn-229268": [
+      {"name":"Mbarara High School Playground","center":[30.63501,-0.612804],"radiusM":40.1,"source":"osm","ref":"way/1030632724"},
+      {"name":"Graduation Grounds, MUST PITCH","center":[30.658069,-0.615004],"radiusM":42.3,"source":"osm","ref":"way/181587649"}
+    ],
+    "gn-229278": [
+      {"name":null,"center":[34.186043,1.083025],"radiusM":73.5,"source":"osm","ref":"way/1083495772"},
+      {"name":"cricket ground","center":[34.184001,1.069206],"radiusM":64.8,"source":"osm","ref":"way/227328568"},
+      {"name":"Uganda Wildlife Authority, Mbale","center":[34.192681,1.067414],"radiusM":33.4,"source":"osm","ref":"way/422790925"},
+      {"name":null,"center":[34.177406,1.083083],"radiusM":31.8,"source":"osm","ref":"way/302794435"},
+      {"name":"Mayor's Gardens","center":[34.182301,1.069634],"radiusM":34.7,"source":"osm","ref":"way/311121779"},
+      {"name":null,"center":[34.195988,1.072081],"radiusM":30,"source":"osm","ref":"way/450605471"}
+    ],
+    "gn-229292": [],
+    "gn-229362": [],
+    "gn-229380": [
+      {"name":null,"center":[31.738718,-0.33159],"radiusM":73,"source":"osm","ref":"way/1410952463"},
+      {"name":null,"center":[31.733045,-0.347951],"radiusM":43,"source":"osm","ref":"way/431130433"}
+    ],
+    "gn-229530": [
+      {"name":null,"center":[33.330956,0.511013],"radiusM":58.6,"source":"osm","ref":"way/900217427"},
+      {"name":"wabulungu primary school play ground","center":[33.346714,0.526051],"radiusM":57.6,"source":"osm","ref":"way/283738447"}
+    ],
+    "gn-229580": [],
+    "gn-229599": [],
+    "gn-229630": [],
+    "gn-229708": [],
+    "gn-229746": [
+      {"name":"Luweero Diocese Guesthouse","center":[32.493826,0.838315],"radiusM":34.7,"source":"osm","ref":"way/329016260"}
+    ],
+    "gn-229872": [
+      {"name":null,"center":[31.869163,-0.111302],"radiusM":158,"source":"osm","ref":"way/1057249631"}
+    ],
+    "gn-229911": [
+      {"name":null,"center":[32.939276,0.370321],"radiusM":43.4,"source":"osm","ref":"way/931094301"}
+    ],
+    "gn-230166": [
+      {"name":"Lira Central Forest Reserve","center":[32.905068,2.251332],"radiusM":113.9,"source":"osm","ref":"way/711261767"},
+      {"name":"Mayors Garden","center":[32.899343,2.247557],"radiusM":63,"source":"osm","ref":"way/515833625"},
+      {"name":null,"center":[32.896802,2.23974],"radiusM":66.3,"source":"osm","ref":"way/237230640"},
+      {"name":null,"center":[32.899004,2.240031],"radiusM":68.5,"source":"osm","ref":"way/176512541"}
+    ],
+    "gn-230299": [],
+    "gn-230331": [],
+    "gn-230348": [],
+    "gn-230370": [],
+    "gn-230476": [],
+    "gn-230584": [],
+    "gn-230617": [],
+    "gn-230725": [
+      {"name":"SANCIRO STADIUM","center":[30.958076,3.421386],"radiusM":46.4,"source":"osm","ref":"way/1509659432"}
+    ],
+    "gn-230753": [],
+    "gn-230893": [
+      {"name":null,"center":[32.869989,3.292876],"radiusM":89.9,"source":"osm","ref":"way/193072477"},
+      {"name":null,"center":[32.885392,3.285979],"radiusM":29,"source":"osm","ref":"way/193950900"},
+      {"name":null,"center":[32.882309,3.29572],"radiusM":53.6,"source":"osm","ref":"way/192272364"},
+      {"name":null,"center":[32.877405,3.294664],"radiusM":66.6,"source":"osm","ref":"way/192651360"},
+      {"name":null,"center":[32.879493,3.29491],"radiusM":44.4,"source":"osm","ref":"way/192651359"}
+    ],
+    "gn-230993": [
+      {"name":null,"center":[29.692813,-1.282121],"radiusM":36.7,"source":"osm","ref":"way/370680103"}
+    ],
+    "gn-231139": [
+      {"name":"Min Forest","center":[32.627468,0.346206],"radiusM":73.9,"source":"osm","ref":"way/374258464"},
+      {"name":"Peace Park","center":[32.629572,0.349721],"radiusM":40.7,"source":"osm","ref":"way/374258176"}
+    ],
+    "gn-231165": [
+      {"name":"Kiwatule Recreation Center","center":[32.631495,0.375595],"radiusM":50.9,"source":"osm","ref":"way/49774890"},
+      {"name":null,"center":[32.611936,0.372481],"radiusM":55,"source":"osm","ref":"way/381162961"},
+      {"name":"Ruth Gardens","center":[32.59684,0.36782],"radiusM":29.5,"source":"osm","ref":"way/281808651"}
+    ],
+    "gn-231197": [],
+    "gn-231280": [],
+    "gn-231383": [],
+    "gn-231406": [],
+    "gn-231550": [],
+    "gn-231667": [],
+    "gn-231670": [
+      {"name":null,"center":[30.770192,-0.087279],"radiusM":84.7,"source":"osm","ref":"way/390356949"}
+    ],
+    "gn-231696": [],
+    "gn-231848": [],
+    "gn-231954": [
+      {"name":null,"center":[32.472313,0.106015],"radiusM":39.9,"source":"osm","ref":"way/376287880"},
+      {"name":null,"center":[32.481377,0.091468],"radiusM":48.8,"source":"osm","ref":"way/881617554"},
+      {"name":null,"center":[32.473772,0.104233],"radiusM":31.5,"source":"osm","ref":"way/376032610"},
+      {"name":"Namate Atletic Field","center":[32.475246,0.071241],"radiusM":32.4,"source":"osm","ref":"way/377923791"}
+    ],
+    "gn-231990": [],
+    "gn-232066": [
+      {"name":"Kilembe Mines Golf Course","center":[30.061432,0.182327],"radiusM":160.1,"source":"osm","ref":"way/277935609"},
+      {"name":null,"center":[30.072304,0.161022],"radiusM":53.6,"source":"osm","ref":"way/455848566"},
+      {"name":null,"center":[30.068206,0.169492],"radiusM":44,"source":"osm","ref":"way/457551216"},
+      {"name":null,"center":[30.059302,0.184187],"radiusM":46.3,"source":"osm","ref":"way/452059099"},
+      {"name":null,"center":[30.075212,0.17467],"radiusM":29.8,"source":"osm","ref":"way/491897641"},
+      {"name":null,"center":[30.069465,0.173543],"radiusM":28.1,"source":"osm","ref":"way/461736423"}
+    ],
+    "gn-232107": [],
+    "gn-232110": [
+      {"name":null,"center":[32.566416,0.434604],"radiusM":34.3,"source":"osm","ref":"way/394199342"},
+      {"name":null,"center":[32.566745,0.43167],"radiusM":33.9,"source":"osm","ref":"way/394199330"}
+    ],
+    "gn-232115": [],
+    "gn-232137": [],
+    "gn-232146": [],
+    "gn-232235": [],
+    "gn-232287": [],
+    "gn-232371": [],
+    "gn-232397": [],
+    "gn-232422": [
+      {"name":null,"center":[32.555291,0.328444],"radiusM":240.7,"source":"osm","ref":"way/652355703"},
+      {"name":"Speke Resort Munyonyo","center":[32.624567,0.239672],"radiusM":54.2,"source":"osm","ref":"way/50474010"},
+      {"name":"Bahai","center":[32.588611,0.365176],"radiusM":105.4,"source":"osm","ref":"way/933302852"},
+      {"name":"Independence Park","center":[32.591295,0.326637],"radiusM":58.7,"source":"osm","ref":"way/344662149"},
+      {"name":null,"center":[32.581869,0.305685],"radiusM":116.1,"source":"osm","ref":"way/930695575"},
+      {"name":null,"center":[32.621921,0.313861],"radiusM":132.6,"source":"osm","ref":"way/394932665"},
+      {"name":null,"center":[32.635894,0.264805],"radiusM":58.2,"source":"osm","ref":"way/1337787645"},
+      {"name":null,"center":[32.627988,0.239005],"radiusM":66.4,"source":"osm","ref":"way/380896557"}
+    ],
+    "gn-232522": [
+      {"name":"Nabisere Gardens","center":[31.62787,-0.531786],"radiusM":37.2,"source":"osm","ref":"way/859847227"}
+    ],
+    "gn-232526": [],
+    "gn-232619": [],
+    "gn-232652": [],
+    "gn-232661": [],
+    "gn-232713": [
+      {"name":null,"center":[32.516844,0.226905],"radiusM":65.5,"source":"osm","ref":"way/396484508"},
+      {"name":"Uganda Clays playground","center":[32.537404,0.211062],"radiusM":46.9,"source":"osm","ref":"way/396002737"},
+      {"name":null,"center":[32.512033,0.216172],"radiusM":38.4,"source":"osm","ref":"way/396484478"},
+      {"name":null,"center":[32.513139,0.215883],"radiusM":32.3,"source":"osm","ref":"way/396484481"}
+    ],
+    "gn-232834": [],
+    "gn-233070": [
+      {"name":null,"center":[29.992684,-1.25276],"radiusM":68.5,"source":"osm","ref":"way/380401366"},
+      {"name":null,"center":[29.992364,-1.256396],"radiusM":40.7,"source":"osm","ref":"way/380439492"},
+      {"name":"Kigezi high School Primary Playground","center":[29.985013,-1.244296],"radiusM":60.4,"source":"osm","ref":"way/1553511883"},
+      {"name":null,"center":[30.004049,-1.267581],"radiusM":41.3,"source":"osm","ref":"way/1068945366"},
+      {"name":null,"center":[29.994052,-1.252706],"radiusM":37.6,"source":"osm","ref":"way/380417435"},
+      {"name":null,"center":[29.986714,-1.262607],"radiusM":33.3,"source":"osm","ref":"way/1069225083"}
+    ],
+    "gn-233114": [
+      {"name":"Coronation Park","center":[33.19664,0.427083],"radiusM":30.3,"source":"osm","ref":"way/330214902"},
+      {"name":"Source of the Nile Gardens","center":[33.193875,0.422583],"radiusM":37,"source":"osm","ref":"way/321993716"},
+      {"name":null,"center":[33.213215,0.420406],"radiusM":46.6,"source":"osm","ref":"way/302251516"},
+      {"name":null,"center":[33.200979,0.436872],"radiusM":33.6,"source":"osm","ref":"way/304210091"},
+      {"name":null,"center":[33.200621,0.437691],"radiusM":37,"source":"osm","ref":"way/304210111"}
+    ],
+    "gn-233194": [],
+    "gn-233275": [
+      {"name":null,"center":[33.459183,0.595879],"radiusM":99.3,"source":"osm","ref":"way/302036609"},
+      {"name":null,"center":[33.462847,0.592316],"radiusM":43.5,"source":"osm","ref":"way/302031901"}
+    ],
+    "gn-233299": [
+      {"name":null,"center":[30.488257,-0.137319],"radiusM":36.5,"source":"osm","ref":"way/767849138"}
+    ],
+    "gn-233312": [
+      {"name":null,"center":[31.345326,1.408965],"radiusM":33.5,"source":"osm","ref":"way/594342173"},
+      {"name":null,"center":[31.352064,1.456355],"radiusM":33.9,"source":"osm","ref":"way/592757350"}
+    ],
+    "gn-233346": [
+      {"name":null,"center":[32.306129,2.777721],"radiusM":78.2,"source":"osm","ref":"way/176568698"},
+      {"name":"Gulu University Sports Complex","center":[32.311756,2.784167],"radiusM":73.5,"source":"osm","ref":"way/190561714"},
+      {"name":null,"center":[32.302653,2.798848],"radiusM":29.3,"source":"osm","ref":"way/176378181"},
+      {"name":null,"center":[32.312328,2.795044],"radiusM":40.2,"source":"osm","ref":"way/178212990"},
+      {"name":null,"center":[32.30398,2.768406],"radiusM":38.8,"source":"osm","ref":"way/176057913"}
+    ],
+    "gn-233382": [],
+    "gn-233476": [
+      {"name":"Toro Botanical Gardens","center":[30.285355,0.665208],"radiusM":218.1,"source":"osm","ref":"way/376133470"},
+      {"name":null,"center":[30.267342,0.646744],"radiusM":93.5,"source":"osm","ref":"way/375313619"},
+      {"name":null,"center":[30.264713,0.664063],"radiusM":64.2,"source":"osm","ref":"way/381156724"},
+      {"name":null,"center":[30.262143,0.675713],"radiusM":49,"source":"osm","ref":"relation/7087508"},
+      {"name":null,"center":[30.287637,0.676978],"radiusM":66.2,"source":"osm","ref":"way/376168934"},
+      {"name":null,"center":[30.293426,0.651271],"radiusM":75.3,"source":"osm","ref":"way/376099529"},
+      {"name":null,"center":[30.287266,0.675425],"radiusM":58.9,"source":"osm","ref":"way/376168941"},
+      {"name":null,"center":[30.275149,0.670548],"radiusM":46.3,"source":"osm","ref":"way/380185974"},
+      {"name":null,"center":[30.280068,0.658584],"radiusM":51.3,"source":"osm","ref":"way/375135407"},
+      {"name":null,"center":[30.276412,0.644298],"radiusM":81.9,"source":"osm","ref":"way/375261299"}
+    ],
+    "gn-233508": [
+      {"name":"Entebbe Botanical Gardens","center":[32.47816,0.060994],"radiusM":79.6,"source":"osm","ref":"way/183107239"},
+      {"name":null,"center":[32.475344,0.068232],"radiusM":39.6,"source":"osm","ref":"way/377708855"},
+      {"name":"Entebbe Police Playground","center":[32.472688,0.065846],"radiusM":34.8,"source":"osm","ref":"way/488255642"},
+      {"name":null,"center":[32.467743,0.05376],"radiusM":28.8,"source":"osm","ref":"way/928164490"}
+    ],
+    "gn-233563": [],
+    "gn-233730": [],
+    "gn-233840": [],
+    "gn-233886": [],
+    "gn-233975": [],
+    "gn-234004": [],
+    "gn-234043": [],
+    "gn-234077": [],
+    "gn-234088": [],
+    "gn-234092": [],
+    "gn-234178": [],
+    "gn-234179": [
+      {"name":null,"center":[32.56349,0.237871],"radiusM":106.9,"source":"osm","ref":"way/389633532"},
+      {"name":null,"center":[32.55665,0.293782],"radiusM":31.4,"source":"osm","ref":"way/265149986"},
+      {"name":null,"center":[32.522659,0.262851],"radiusM":40.8,"source":"osm","ref":"way/390927329"},
+      {"name":null,"center":[32.546302,0.276915],"radiusM":29.5,"source":"osm","ref":"way/565688729"}
+    ],
+    "gn-234329": [],
+    "gn-234368": [],
+    "gn-234480": [],
+    "gn-234496": [],
+    "gn-234497": [],
+    "gn-234565": [],
+    "gn-234578": [],
+    "gn-234658": [],
+    "gn-234660": [],
+    "gn-234717": [],
+    "gn-235039": [
+      {"name":null,"center":[30.905711,3.022858],"radiusM":84.6,"source":"osm","ref":"way/189467778"}
+    ],
+    "gn-235130": [],
+    "gn-235178": [],
+    "gn-235191": [],
+    "gn-235489": [],
+    "gn-235574": [],
+    "gn-448001": [],
+    "gn-7911405": [],
+    "gn-7911406": [],
+    "gn-8198328": [],
+    "gn-8261621": [],
+    "gn-8581615": [],
+    "gn-8629023": [],
+    "gn-8629414": [],
+    "gn-8642874": []
+  }
+}

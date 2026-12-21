@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - PF</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - French Polynesia (PF)</h1>
+ <div>3 cities, 17 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-4033779","lat":-17.6333,"lon":-149.6,"parks":[{"name":null,"ref":"relation/17418436","center":[-149.60522,-17.631437],"radiusM":53.2},{"name":"Parc public Vaiparaoa","ref":"way/1280697083","center":[-149.61325,-17.63048],"radiusM":39.1},{"name":null,"ref":"way/743394233","center":[-149.605179,-17.631383],"radiusM":37.1}]},{"id":"gn-4033936","lat":-17.5347,"lon":-149.5684,"parks":[{"name":"Les Jardins de Pā'ōfa'i","ref":"way/299285177","center":[-149.575612,-17.542973],"radiusM":45.9},{"name":"Jardin municipal de Pirae","ref":"way/121298300","center":[-149.547465,-17.535135],"radiusM":37.6},{"name":"Parc Aorai Tini Hau","ref":"way/911398510","center":[-149.550025,-17.526602],"radiusM":33.6},{"name":"Stade Willy Bambridge","ref":"way/734086262","center":[-149.580171,-17.545397],"radiusM":41.6}]},{"id":"gn-4034561","lat":-17.5593,"lon":-149.6035,"parks":[{"name":null,"ref":"way/734303272","center":[-149.61014,-17.55283],"radiusM":94.9},{"name":null,"ref":"way/263090549","center":[-149.619248,-17.563007],"radiusM":60.6},{"name":"Parc Vairai","ref":"way/740863520","center":[-149.616048,-17.574438],"radiusM":80.1},{"name":null,"ref":"way/734308572","center":[-149.61515,-17.557849],"radiusM":88.2},{"name":"Motu 'Ōvini","ref":"way/134097336","center":[-149.618459,-17.565529],"radiusM":44.6},{"name":null,"ref":"way/263090564","center":[-149.609952,-17.55651],"radiusM":53.1},{"name":null,"ref":"way/734308571","center":[-149.6126,-17.556405],"radiusM":60.3},{"name":null,"ref":"relation/17423995","center":[-149.582891,-17.569914],"radiusM":35.4},{"name":null,"ref":"way/311902397","center":[-149.600202,-17.556238],"radiusM":39.6},{"name":null,"ref":"way/263090555","center":[-149.611413,-17.555625],"radiusM":48.5}]}],"spot":[{"cityId":"gn-4033936","name":"Parc Aorai Tini Hau","ref":"way/911398510","radiusM":33.6,"clearanceM":15,"label":"Parc Aorai Tini Hau","why":"smallest radius"},{"cityId":"gn-4034561","name":null,"ref":"relation/17423995","radiusM":35.4,"clearanceM":15,"label":"relation/17423995","why":"smallest radius"},{"cityId":"gn-4033779","name":null,"ref":"way/743394233","radiusM":37.1,"clearanceM":24.1,"label":"way/743394233","why":"smallest radius"},{"cityId":"gn-4033936","name":"Jardin municipal de Pirae","ref":"way/121298300","radiusM":37.6,"clearanceM":15,"label":"Jardin municipal de Pirae","why":"smallest radius"},{"cityId":"gn-4033779","name":"Parc public Vaiparaoa","ref":"way/1280697083","radiusM":39.1,"clearanceM":15.4,"label":"Parc public Vaiparaoa","why":"smallest radius"},{"cityId":"gn-4033936","name":"Stade Willy Bambridge","ref":"way/734086262","radiusM":41.6,"clearanceM":14.9,"label":"Stade Willy Bambridge","why":"closest to an excluded feature"},{"cityId":"gn-4033779","name":null,"ref":"relation/17418436","radiusM":53.2,"clearanceM":15,"label":"relation/17418436","why":"closest to an excluded feature"},{"cityId":"gn-4033936","name":"Les Jardins de Pā'ōfa'i","ref":"way/299285177","radiusM":45.9,"clearanceM":15,"label":"Les Jardins de Pā'ōfa'i","why":"closest to an excluded feature"},{"cityId":"gn-4034561","name":"Motu 'Ōvini","ref":"way/134097336","radiusM":44.6,"clearanceM":15,"label":"Motu 'Ōvini","why":"closest to an excluded feature"},{"cityId":"gn-4034561","name":null,"ref":"way/263090549","radiusM":60.6,"clearanceM":15,"label":"way/263090549","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "country": "CD",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11905965": [
+      {"name":null,"center":[29.326393,0.591199],"radiusM":30.1,"source":"osm","ref":"way/614073594"}
+    ],
+    "gn-203717": [],
+    "gn-204283": [],
+    "gn-204318": [
+      {"name":null,"center":[27.992412,2.147083],"radiusM":34.9,"source":"osm","ref":"way/609456923"},
+      {"name":null,"center":[27.995061,2.139798],"radiusM":35.2,"source":"osm","ref":"way/609665955"}
+    ],
+    "gn-204405": [
+      {"name":null,"center":[29.135258,-3.396132],"radiusM":52.2,"source":"osm","ref":"way/197393827"},
+      {"name":null,"center":[29.133113,-3.400246],"radiusM":35.7,"source":"osm","ref":"way/196925329"},
+      {"name":null,"center":[29.139165,-3.404716],"radiusM":37.9,"source":"osm","ref":"way/196466283"},
+      {"name":null,"center":[29.134328,-3.406155],"radiusM":35.4,"source":"osm","ref":"way/197411503"}
+    ],
+    "gn-204953": [],
+    "gn-205970": [],
+    "gn-206047": [],
+    "gn-206113": [],
+    "gn-206289": [],
+    "gn-206847": [],
+    "gn-207570": [],
+    "gn-207596": [],
+    "gn-208182": [],
+    "gn-208725": [],
+    "gn-209000": [],
+    "gn-209161": [],
+    "gn-209228": [],
+    "gn-209598": [
+      {"name":null,"center":[27.418094,-7.299699],"radiusM":51.7,"source":"osm","ref":"way/399799219"}
+    ],
+    "gn-209856": [],
+    "gn-210379": [],
+    "gn-210399": [],
+    "gn-210674": [],
+    "gn-210939": [],
+    "gn-211069": [
+      {"name":null,"center":[29.218791,-0.171525],"radiusM":242.8,"source":"osm","ref":"relation/11027423"},
+      {"name":null,"center":[29.2348,-0.176333],"radiusM":85.9,"source":"osm","ref":"relation/11028026"}
+    ],
+    "gn-211098": [],
+    "gn-211647": [],
+    "gn-211734": [],
+    "gn-212360": [],
+    "gn-212730": [
+      {"name":null,"center":[25.211204,0.522514],"radiusM":45.6,"source":"osm","ref":"way/437678303"},
+      {"name":null,"center":[25.194616,0.516748],"radiusM":28.1,"source":"osm","ref":"way/1318067877"},
+      {"name":null,"center":[25.187205,0.517182],"radiusM":32.9,"source":"osm","ref":"way/1314712355"}
+    ],
+    "gn-212760": [],
+    "gn-212795": [],
+    "gn-212902": [
+      {"name":null,"center":[25.907638,-2.946662],"radiusM":37.1,"source":"osm","ref":"way/246552586"}
+    ],
+    "gn-213576": [],
+    "gn-213666": [
+      {"name":"Réserve naturelle de l'ITAV (Ngengere","center":[29.306668,0.087145],"radiusM":112.8,"source":"osm","ref":"relation/10724150"},
+      {"name":null,"center":[29.288509,0.091271],"radiusM":28.5,"source":"osm","ref":"way/1036587456"}
+    ],
+    "gn-213851": [],
+    "gn-213940": [
+      {"name":null,"center":[26.662149,-4.446575],"radiusM":38.2,"source":"osm","ref":"way/683810059"}
+    ],
+    "gn-214297": [],
+    "gn-214390": [],
+    "gn-214481": [
+      {"name":null,"center":[22.447111,-5.91615],"radiusM":32.5,"source":"osm","ref":"way/481286793"}
+    ],
+    "gn-214575": [],
+    "gn-214614": [
+      {"name":"Country Club","center":[25.002822,-8.751403],"radiusM":54.6,"source":"osm","ref":"way/618267253"}
+    ],
+    "gn-214925": [],
+    "gn-214974": [
+      {"name":null,"center":[29.192592,-5.923198],"radiusM":41.9,"source":"osm","ref":"way/195865929"}
+    ],
+    "gn-215527": [],
+    "gn-215558": [],
+    "gn-215605": [
+      {"name":null,"center":[28.809114,-2.50989],"radiusM":66.3,"source":"osm","ref":"relation/13086477"},
+      {"name":null,"center":[28.795092,-2.507934],"radiusM":123.2,"source":"osm","ref":"relation/13079048"}
+    ],
+    "gn-215668": [],
+    "gn-215771": [
+      {"name":"Parc CVC","center":[27.619199,2.776651],"radiusM":61.5,"source":"osm","ref":"way/51567643"},
+      {"name":null,"center":[27.608965,2.788567],"radiusM":39.7,"source":"osm","ref":"way/612577906"},
+      {"name":null,"center":[27.624459,2.782515],"radiusM":36.8,"source":"osm","ref":"way/612244980"}
+    ],
+    "gn-215976": [],
+    "gn-216281": [
+      {"name":null,"center":[29.206676,-1.673056],"radiusM":70.9,"source":"osm","ref":"way/193103783"},
+      {"name":null,"center":[29.210268,-1.678252],"radiusM":45.3,"source":"osm","ref":"way/193103732"},
+      {"name":null,"center":[29.236739,-1.694066],"radiusM":32.6,"source":"osm","ref":"way/668118189"}
+    ],
+    "gn-216404": [
+      {"name":null,"center":[20.980936,4.273404],"radiusM":72.6,"source":"osm","ref":"relation/14505317"}
+    ],
+    "gn-216449": [],
+    "gn-217100": [],
+    "gn-217389": [],
+    "gn-217562": [
+      {"name":null,"center":[29.295373,0.132132],"radiusM":52.4,"source":"osm","ref":"relation/11211020"},
+      {"name":null,"center":[29.284889,0.128205],"radiusM":63.4,"source":"osm","ref":"way/831359938"},
+      {"name":null,"center":[29.303996,0.125885],"radiusM":32.9,"source":"osm","ref":"way/1085344800"},
+      {"name":null,"center":[29.298744,0.13823],"radiusM":39.9,"source":"osm","ref":"relation/11211024"}
+    ],
+    "gn-217570": [],
+    "gn-217637": [],
+    "gn-217695": [
+      {"name":null,"center":[30.22952,1.566028],"radiusM":39,"source":"osm","ref":"way/1355276492"}
+    ],
+    "gn-217745": [],
+    "gn-217831": [
+      {"name":null,"center":[28.820647,-2.550951],"radiusM":134.8,"source":"osm","ref":"relation/13059091"},
+      {"name":null,"center":[28.795562,-2.531797],"radiusM":58,"source":"osm","ref":"relation/13059102"},
+      {"name":null,"center":[28.856502,-2.512035],"radiusM":38.7,"source":"osm","ref":"way/360583667"},
+      {"name":null,"center":[28.818624,-2.521627],"radiusM":38.1,"source":"osm","ref":"relation/13058106"},
+      {"name":null,"center":[28.867489,-2.54497],"radiusM":39.6,"source":"osm","ref":"way/369645309"},
+      {"name":null,"center":[28.797337,-2.5333],"radiusM":36.4,"source":"osm","ref":"way/970675887"},
+      {"name":null,"center":[28.866439,-2.54383],"radiusM":36.9,"source":"osm","ref":"way/369645310"},
+      {"name":null,"center":[28.836034,-2.539944],"radiusM":28.8,"source":"osm","ref":"way/1003168515"}
+    ],
+    "gn-217834": [],
+    "gn-218253": [],
+    "gn-218680": [
+      {"name":null,"center":[20.875621,-0.276943],"radiusM":46,"source":"osm","ref":"way/306059604"},
+      {"name":null,"center":[20.881152,-0.282154],"radiusM":37.2,"source":"osm","ref":"way/301123385"}
+    ],
+    "gn-218855": [],
+    "gn-219057": [
+      {"name":null,"center":[29.465629,0.505948],"radiusM":35.8,"source":"osm","ref":"way/312273846"},
+      {"name":null,"center":[29.49276,0.489487],"radiusM":35.8,"source":"osm","ref":"way/785812909"},
+      {"name":null,"center":[29.478732,0.479123],"radiusM":36.2,"source":"osm","ref":"relation/10918694"}
+    ],
+    "gn-219414": [],
+    "gn-220075": [],
+    "gn-220121": [],
+    "gn-220223": [],
+    "gn-220448": [
+      {"name":null,"center":[23.792118,2.738375],"radiusM":93.2,"source":"osm","ref":"way/52078156"}
+    ],
+    "gn-2310763": [
+      {"name":null,"center":[18.595685,4.349465],"radiusM":49.1,"source":"osm","ref":"way/407887848"}
+    ],
+    "gn-2311127": [],
+    "gn-2311968": [],
+    "gn-2312249": [],
+    "gn-2312393": [],
+    "gn-2312888": [
+      {"name":null,"center":[14.858499,-5.246191],"radiusM":59.7,"source":"osm","ref":"way/777548149"},
+      {"name":"espace vert","center":[14.856225,-5.238527],"radiusM":38.1,"source":"osm","ref":"way/777548150"}
+    ],
+    "gn-2312895": [
+      {"name":"Jardin botanique d'Eala","center":[18.307228,0.05396],"radiusM":171.7,"source":"osm","ref":"way/48471281"}
+    ],
+    "gn-2313002": [
+      {"name":null,"center":[13.502174,-5.834668],"radiusM":60.3,"source":"osm","ref":"way/1101688621"},
+      {"name":"Mpozo (way/1101688619)","center":[13.495332,-5.832855],"radiusM":39.9,"source":"osm","ref":"way/1101688619"}
+    ],
+    "gn-2313011": [],
+    "gn-2313084": [],
+    "gn-2313371": [],
+    "gn-2313762": [
+      {"name":null,"center":[18.640317,3.664792],"radiusM":41.7,"source":"osm","ref":"way/317343538"}
+    ],
+    "gn-2313874": [],
+    "gn-2314302": [
+      {"name":"Symphonies naturelles","center":[15.227188,-4.373683],"radiusM":191.5,"source":"osm","ref":"way/57930499"},
+      {"name":null,"center":[15.323904,-4.326852],"radiusM":78.9,"source":"osm","ref":"way/1595269327"},
+      {"name":"Jardin botanique de Kinshasa","center":[15.310166,-4.310057],"radiusM":66.3,"source":"osm","ref":"way/4421355"},
+      {"name":null,"center":[15.313698,-4.441566],"radiusM":86,"source":"osm","ref":"way/951713618"},
+      {"name":null,"center":[15.321345,-4.327751],"radiusM":79.8,"source":"osm","ref":"way/1595269328"},
+      {"name":null,"center":[15.334807,-4.323788],"radiusM":45.9,"source":"osm","ref":"way/1595266300"},
+      {"name":null,"center":[15.325928,-4.328045],"radiusM":67.7,"source":"osm","ref":"way/1595269331"},
+      {"name":null,"center":[15.330486,-4.326358],"radiusM":59.9,"source":"osm","ref":"way/1595913828"}
+    ],
+    "gn-2314523": [],
+    "gn-2314705": [
+      {"name":null,"center":[18.829361,-5.065474],"radiusM":34,"source":"osm","ref":"way/334004033"},
+      {"name":null,"center":[18.809667,-5.018742],"radiusM":38.2,"source":"osm","ref":"way/334926856"},
+      {"name":null,"center":[18.799246,-5.022215],"radiusM":36.2,"source":"osm","ref":"way/334599273"}
+    ],
+    "gn-2314935": [],
+    "gn-2315026": [
+      {"name":"Terrain de Football","center":[16.817891,-6.478031],"radiusM":40.7,"source":"osm","ref":"way/1384345782"}
+    ],
+    "gn-2315057": [],
+    "gn-2315417": [],
+    "gn-2315419": [
+      {"name":"Jardin Botanique de Kisantu","center":[15.069806,-5.135409],"radiusM":511.7,"source":"osm","ref":"way/351119374"}
+    ],
+    "gn-2315579": [
+      {"name":null,"center":[19.590907,-4.963453],"radiusM":37.4,"source":"osm","ref":"way/614136443"}
+    ],
+    "gn-2315728": [],
+    "gn-2315961": [],
+    "gn-2316091": [
+      {"name":null,"center":[19.861851,-4.153792],"radiusM":36.7,"source":"osm","ref":"way/1147850673"}
+    ],
+    "gn-2316259": [
+      {"name":null,"center":[18.611585,-4.539016],"radiusM":72.1,"source":"osm","ref":"way/1119751734"}
+    ],
+    "gn-2316702": [],
+    "gn-2316748": [
+      {"name":null,"center":[16.234127,-2.163794],"radiusM":90.8,"source":"osm","ref":"way/1435784216"},
+      {"name":null,"center":[16.227717,-2.160233],"radiusM":33.9,"source":"osm","ref":"way/1435784210"}
+    ],
+    "gn-2316770": [],
+    "gn-2317285": [],
+    "gn-2317397": [
+      {"name":"Stade du 6 Mai","center":[17.389925,-3.326782],"radiusM":70.6,"source":"osm","ref":"way/667868887"}
+    ],
+    "gn-2593460": [
+      {"name":"Place Echangeur","center":[15.346555,-4.375826],"radiusM":75.5,"source":"osm","ref":"relation/16690497"},
+      {"name":null,"center":[15.426697,-4.410275],"radiusM":116,"source":"osm","ref":"way/386702291"},
+      {"name":null,"center":[15.413328,-4.390211],"radiusM":37.8,"source":"osm","ref":"way/388730884"},
+      {"name":null,"center":[15.400644,-4.427593],"radiusM":49.3,"source":"osm","ref":"way/435268061"},
+      {"name":null,"center":[15.36112,-4.397754],"radiusM":74.8,"source":"osm","ref":"way/1380234692"},
+      {"name":"Institut Lumumba","center":[15.347559,-4.374668],"radiusM":32.7,"source":"osm","ref":"way/60658740"},
+      {"name":"Place de l'Échangeur","center":[15.34481,-4.372963],"radiusM":29.5,"source":"osm","ref":"way/57890363"},
+      {"name":null,"center":[15.360974,-4.39553],"radiusM":40.6,"source":"osm","ref":"way/1380234691"},
+      {"name":null,"center":[15.405911,-4.420898],"radiusM":55.8,"source":"osm","ref":"way/367610980"},
+      {"name":null,"center":[15.349612,-4.380915],"radiusM":31.9,"source":"osm","ref":"way/598138949"}
+    ],
+    "gn-8329635": [
+      {"name":null,"center":[29.518817,0.703371],"radiusM":79.5,"source":"osm","ref":"relation/11240486"},
+      {"name":null,"center":[29.524523,0.702164],"radiusM":115.4,"source":"osm","ref":"way/619369201"},
+      {"name":null,"center":[29.507432,0.714726],"radiusM":53,"source":"osm","ref":"way/618594009"},
+      {"name":null,"center":[29.521925,0.679756],"radiusM":75.6,"source":"osm","ref":"way/618607855"},
+      {"name":null,"center":[29.508245,0.696048],"radiusM":37.5,"source":"osm","ref":"way/620253233"},
+      {"name":null,"center":[29.507696,0.707229],"radiusM":42.4,"source":"osm","ref":"way/618594008"},
+      {"name":null,"center":[29.502127,0.715241],"radiusM":47.6,"source":"osm","ref":"way/618970069"},
+      {"name":null,"center":[29.50542,0.69247],"radiusM":75.5,"source":"osm","ref":"way/620253240"},
+      {"name":null,"center":[29.509361,0.703379],"radiusM":40.5,"source":"osm","ref":"way/618594010"},
+      {"name":null,"center":[29.515675,0.683669],"radiusM":41.9,"source":"osm","ref":"way/618607857"}
+    ],
+    "gn-8461573": [],
+    "gn-922083": [],
+    "gn-922559": [],
+    "gn-922597": [],
+    "gn-922704": [
+      {"name":null,"center":[27.496846,-11.694389],"radiusM":54.6,"source":"osm","ref":"way/381876410"},
+      {"name":"Terrain Saint Abraham","center":[27.520629,-11.678507],"radiusM":71.8,"source":"osm","ref":"way/425762071"},
+      {"name":null,"center":[27.532231,-11.589866],"radiusM":50.9,"source":"osm","ref":"way/692428038"},
+      {"name":"Terrain Eau Vive","center":[27.539188,-11.65415],"radiusM":41.6,"source":"osm","ref":"way/425777375"}
+    ],
+    "gn-922741": [
+      {"name":"Likasi parc","center":[26.741786,-10.982073],"radiusM":58.9,"source":"osm","ref":"way/168117403"}
+    ],
+    "gn-922773": [
+      {"name":null,"center":[25.419567,-10.756038],"radiusM":88.7,"source":"osm","ref":"way/757521153"},
+      {"name":null,"center":[25.422058,-10.75633],"radiusM":64.5,"source":"osm","ref":"way/757521177"},
+      {"name":null,"center":[25.423398,-10.757247],"radiusM":51.8,"source":"osm","ref":"way/757521180"},
+      {"name":"Place de l'Indépendance","center":[25.499089,-10.709278],"radiusM":30.6,"source":"osm","ref":"way/475079905"}
+    ],
+    "gn-922806": [],
+    "gn-923058": [
+      {"name":null,"center":[26.594063,-10.86081],"radiusM":33.3,"source":"osm","ref":"way/404042543"}
+    ],
+    "gn-923186": [],
+    "gn-9946557": []
+  }
+}

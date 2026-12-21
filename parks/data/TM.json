@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "country": "TM",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1218021": [
+      {"name":null,"center":[62.360759,37.299232],"radiusM":46.1,"source":"osm","ref":"way/566002579"}
+    ],
+    "gn-1218195": [],
+    "gn-1218239": [
+      {"name":"Dynç alyş seýilgähi","center":[60.510514,37.385706],"radiusM":79.9,"source":"osm","ref":"way/438540651"}
+    ],
+    "gn-1218420": [
+      {"name":null,"center":[62.917452,39.481691],"radiusM":31.7,"source":"osm","ref":"way/316798352"}
+    ],
+    "gn-1218436": [],
+    "gn-1218456": [
+      {"name":null,"center":[61.22196,36.528829],"radiusM":158,"source":"osm","ref":"way/250743342"},
+      {"name":null,"center":[61.19875,36.528393],"radiusM":49.6,"source":"osm","ref":"way/253161549"}
+    ],
+    "gn-1218667": [
+      {"name":null,"center":[61.850075,37.594508],"radiusM":138.2,"source":"osm","ref":"way/667547596"},
+      {"name":null,"center":[61.827596,37.592625],"radiusM":56.5,"source":"osm","ref":"way/667547646"},
+      {"name":"Bagtyýarlyk seýilgähi","center":[61.840597,37.594381],"radiusM":94.2,"source":"osm","ref":"way/355908715"},
+      {"name":null,"center":[61.85315,37.589359],"radiusM":101.7,"source":"osm","ref":"way/355789122"},
+      {"name":null,"center":[61.830304,37.595014],"radiusM":64,"source":"osm","ref":"way/667547603"},
+      {"name":"Mary Seýilgähi","center":[61.846865,37.58971],"radiusM":51.2,"source":"osm","ref":"way/248615042"},
+      {"name":null,"center":[61.837643,37.591856],"radiusM":49.6,"source":"osm","ref":"way/667547591"},
+      {"name":null,"center":[61.839112,37.59318],"radiusM":31.8,"source":"osm","ref":"way/667547593"},
+      {"name":null,"center":[61.839943,37.591268],"radiusM":42.5,"source":"osm","ref":"way/667547592"},
+      {"name":null,"center":[61.83286,37.596856],"radiusM":34.2,"source":"osm","ref":"way/667827452"}
+    ],
+    "gn-1218987": [],
+    "gn-1219002": [],
+    "gn-1219392": [],
+    "gn-1219525": [
+      {"name":null,"center":[63.180642,39.266144],"radiusM":33.8,"source":"osm","ref":"way/316674670"}
+    ],
+    "gn-1219638": [],
+    "gn-1219649": [
+      {"name":null,"center":[63.614134,39.06038],"radiusM":239.8,"source":"osm","ref":"way/229442661"},
+      {"name":null,"center":[63.618634,39.052084],"radiusM":301,"source":"osm","ref":"way/229442629"},
+      {"name":null,"center":[63.604746,39.055524],"radiusM":231.8,"source":"osm","ref":"way/229442601"},
+      {"name":null,"center":[63.599381,39.052038],"radiusM":171.7,"source":"osm","ref":"way/227467769"},
+      {"name":null,"center":[63.603765,39.051292],"radiusM":204.9,"source":"osm","ref":"way/229442602"},
+      {"name":null,"center":[63.620923,39.057029],"radiusM":186.2,"source":"osm","ref":"way/229442663"},
+      {"name":"Dostluk seýilgähi","center":[63.579674,39.074086],"radiusM":154.2,"source":"osm","ref":"way/228035071"},
+      {"name":null,"center":[63.600117,39.055102],"radiusM":151.7,"source":"osm","ref":"way/227467768"},
+      {"name":null,"center":[63.597186,39.056979],"radiusM":104.3,"source":"osm","ref":"way/227467766"},
+      {"name":null,"center":[63.621693,39.060737],"radiusM":119.8,"source":"osm","ref":"way/229442664"}
+    ],
+    "gn-1219762": [
+      {"name":null,"center":[62.167727,37.612988],"radiusM":52.2,"source":"osm","ref":"way/294267216"},
+      {"name":"Seýilgäh","center":[62.169633,37.610273],"radiusM":51.3,"source":"osm","ref":"way/294267213"},
+      {"name":"Şäher seýilgähi","center":[62.163142,37.621532],"radiusM":48.4,"source":"osm","ref":"way/294267985"}
+    ],
+    "gn-1514792": [
+      {"name":null,"center":[61.408285,41.194288],"radiusM":80.3,"source":"osm","ref":"way/763076852"}
+    ],
+    "gn-161616": [
+      {"name":null,"center":[54.36016,39.518412],"radiusM":133.6,"source":"osm","ref":"way/305509137"},
+      {"name":null,"center":[54.367693,39.502805],"radiusM":88.4,"source":"osm","ref":"way/305509138"},
+      {"name":"Magtymguly","center":[54.356692,39.510852],"radiusM":37.2,"source":"osm","ref":"way/316972804"}
+    ],
+    "gn-161901": [
+      {"name":null,"center":[59.616129,37.348578],"radiusM":56.9,"source":"osm","ref":"way/358371327"}
+    ],
+    "gn-161931": [],
+    "gn-161940": [
+      {"name":null,"center":[58.492703,37.906534],"radiusM":50.1,"source":"osm","ref":"way/1553963607"}
+    ],
+    "gn-161943": [],
+    "gn-161950": [
+      {"name":null,"center":[57.967696,38.161879],"radiusM":190.5,"source":"osm","ref":"way/301785203"},
+      {"name":null,"center":[57.963657,38.157583],"radiusM":63.1,"source":"osm","ref":"way/310496943"}
+    ],
+    "gn-161974": [],
+    "gn-161980": [
+      {"name":null,"center":[56.288719,38.434519],"radiusM":56,"source":"osm","ref":"way/475926108"}
+    ],
+    "gn-161997": [],
+    "gn-162099": [
+      {"name":null,"center":[58.195912,38.04746],"radiusM":29.5,"source":"osm","ref":"way/1463189909"}
+    ],
+    "gn-162121": [],
+    "gn-162158": [],
+    "gn-162183": [
+      {"name":null,"center":[58.359089,37.932794],"radiusM":42.4,"source":"osm","ref":"way/490229388"},
+      {"name":"Garaşsyzlyk seýilgähi","center":[58.382846,37.880115],"radiusM":43.2,"source":"osm","ref":"way/259602655"},
+      {"name":null,"center":[58.343272,37.921127],"radiusM":34.4,"source":"osm","ref":"way/490229389"},
+      {"name":"Parahat Dynç Alyş Zolagy","center":[58.311093,37.898333],"radiusM":244.9,"source":"osm","ref":"way/977104873"},
+      {"name":"Garaşsyzlygyň 15 ýyllygy","center":[58.395941,37.929894],"radiusM":232.1,"source":"osm","ref":"way/90493853"},
+      {"name":null,"center":[58.331452,37.917106],"radiusM":36,"source":"osm","ref":"way/490229390"},
+      {"name":"Botanika bagy","center":[58.34712,37.953837],"radiusM":143.9,"source":"osm","ref":"way/207329467"},
+      {"name":"Türkmenistanyň Garaşsyzlygynyň 10 ýyllygy seýilgähi","center":[58.376158,37.929501],"radiusM":125.8,"source":"osm","ref":"way/91302868"},
+      {"name":null,"center":[58.437039,37.932388],"radiusM":148.9,"source":"osm","ref":"way/1419726584"},
+      {"name":"Ýeňiş seýilgähi","center":[58.36324,37.95049],"radiusM":65.1,"source":"osm","ref":"way/207329458"}
+    ],
+    "gn-162199": [],
+    "gn-601432": [],
+    "gn-601460": [],
+    "gn-601475": [],
+    "gn-601532": [],
+    "gn-601534": [],
+    "gn-601594": [
+      {"name":null,"center":[52.957951,40.000707],"radiusM":28.6,"source":"osm","ref":"way/1302867723"},
+      {"name":null,"center":[52.954031,40.004211],"radiusM":28.9,"source":"osm","ref":"way/1302855257"}
+    ],
+    "gn-601608": [
+      {"name":"Baýdak Meýdançasy","center":[59.151971,42.322035],"radiusM":55.6,"source":"osm","ref":"way/327393096"}
+    ],
+    "gn-601661": [],
+    "gn-601734": [
+      {"name":"Новруз","center":[59.933644,41.845616],"radiusM":62.6,"source":"osm","ref":"way/441781370"},
+      {"name":null,"center":[59.977872,41.837499],"radiusM":88.4,"source":"osm","ref":"way/593077428"},
+      {"name":null,"center":[59.965589,41.833412],"radiusM":60.5,"source":"osm","ref":"way/593068129"},
+      {"name":null,"center":[59.97078,41.834351],"radiusM":82.3,"source":"osm","ref":"way/441662994"},
+      {"name":null,"center":[59.960802,41.824467],"radiusM":37.2,"source":"osm","ref":"way/440954180"}
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "country": "MH",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2113779": [],
+    "gn-7304467": [],
+    "gn-8347657": []
+  }
+}

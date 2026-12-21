@@ -1,0 +1,418 @@
+{
+  "version": 1,
+  "country": "AZ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-147059": [],
+    "gn-147105": [
+      {"name":null,"center":[46.744166,39.762178],"radiusM":29.9,"source":"osm","ref":"way/464784233"},
+      {"name":null,"center":[46.742761,39.762836],"radiusM":33.2,"source":"osm","ref":"way/463476699"},
+      {"name":"Bayraq Meydanı","center":[46.743463,39.757058],"radiusM":34.7,"source":"osm","ref":"way/641828152"}
+    ],
+    "gn-147271": [
+      {"name":null,"center":[48.963702,39.607135],"radiusM":71.6,"source":"osm","ref":"way/1460818331"},
+      {"name":null,"center":[48.957018,39.604808],"radiusM":49.4,"source":"osm","ref":"way/1460828043"},
+      {"name":"Heydər Əliyev parkı","center":[48.983055,39.599147],"radiusM":54.1,"source":"osm","ref":"way/1467116592"},
+      {"name":null,"center":[48.974151,39.614965],"radiusM":34.9,"source":"osm","ref":"way/1460138684"},
+      {"name":null,"center":[48.968974,39.577646],"radiusM":36.9,"source":"osm","ref":"way/1470355166"},
+      {"name":null,"center":[48.960447,39.608293],"radiusM":29.4,"source":"osm","ref":"way/1460818357"},
+      {"name":null,"center":[48.960926,39.602198],"radiusM":32.4,"source":"osm","ref":"way/1468044750"},
+      {"name":null,"center":[48.985556,39.596086],"radiusM":30.7,"source":"osm","ref":"way/1467868795"}
+    ],
+    "gn-147288": [],
+    "gn-147420": [],
+    "gn-147425": [
+      {"name":null,"center":[49.246417,39.367478],"radiusM":59.2,"source":"osm","ref":"way/1585883351"},
+      {"name":"Neftçala Bayraq Meydanı","center":[49.247475,39.398869],"radiusM":39.1,"source":"osm","ref":"way/1576405447"},
+      {"name":"Neftçala Mədəniyyət və İstirahət Parkı","center":[49.246748,39.37792],"radiusM":50.3,"source":"osm","ref":"way/1590388173"},
+      {"name":null,"center":[49.248384,39.3863],"radiusM":72.5,"source":"osm","ref":"way/729985029"},
+      {"name":null,"center":[49.242293,39.36056],"radiusM":35.4,"source":"osm","ref":"way/1589180083"},
+      {"name":null,"center":[49.243632,39.368907],"radiusM":32.9,"source":"osm","ref":"way/1576411482"},
+      {"name":null,"center":[49.247993,39.384868],"radiusM":35.9,"source":"osm","ref":"way/1576405272"},
+      {"name":"Dostluq Parkı","center":[49.244966,39.369373],"radiusM":30.4,"source":"osm","ref":"way/1585883350"},
+      {"name":null,"center":[49.246185,39.391848],"radiusM":33.8,"source":"osm","ref":"way/1576405096"},
+      {"name":null,"center":[49.246506,39.388723],"radiusM":29.1,"source":"osm","ref":"way/1576828930"}
+    ],
+    "gn-147429": [
+      {"name":null,"center":[45.432109,39.200727],"radiusM":95.5,"source":"osm","ref":"way/922964498"},
+      {"name":"Bayraq meydanı","center":[45.402064,39.221093],"radiusM":143.1,"source":"osm","ref":"way/294789377"},
+      {"name":"İstirahət parkı","center":[45.406541,39.20586],"radiusM":89.1,"source":"osm","ref":"way/294523124"},
+      {"name":"Əyləncə Adası Parkı","center":[45.430919,39.192422],"radiusM":96,"source":"osm","ref":"way/323004102"},
+      {"name":null,"center":[45.409199,39.191145],"radiusM":43.4,"source":"osm","ref":"way/323004071"},
+      {"name":"Heydər Əliyev parkı","center":[45.412036,39.218535],"radiusM":53.8,"source":"osm","ref":"way/294518214"},
+      {"name":null,"center":[45.408034,39.207033],"radiusM":31.7,"source":"osm","ref":"way/299123535"},
+      {"name":null,"center":[45.412017,39.214982],"radiusM":30.9,"source":"osm","ref":"way/923792123"}
+    ],
+    "gn-147611": [],
+    "gn-147622": [
+      {"name":null,"center":[48.844486,38.772588],"radiusM":77.8,"source":"osm","ref":"way/1432769919"},
+      {"name":"Heydər Əliyev Parkı","center":[48.85383,38.754045],"radiusM":72.7,"source":"osm","ref":"way/367058915"},
+      {"name":null,"center":[48.853721,38.754041],"radiusM":55.2,"source":"osm","ref":"way/815841526"},
+      {"name":null,"center":[48.856126,38.754819],"radiusM":37.5,"source":"osm","ref":"way/399926322"}
+    ],
+    "gn-147982": [
+      {"name":"Heydər Əliyev adına park","center":[48.058702,39.872445],"radiusM":64.4,"source":"osm","ref":"way/195391422"}
+    ],
+    "gn-148106": [],
+    "gn-148290": [
+      {"name":null,"center":[48.507323,39.209165],"radiusM":35.3,"source":"osm","ref":"way/293863328"},
+      {"name":"Heydər Əliyev Seyrəngahı","center":[48.505287,39.210499],"radiusM":29.3,"source":"osm","ref":"way/293863312"}
+    ],
+    "gn-148340": [
+      {"name":null,"center":[48.548824,39.440982],"radiusM":51.5,"source":"osm","ref":"way/963272982"}
+    ],
+    "gn-148354": [],
+    "gn-148445": [
+      {"name":null,"center":[48.880639,38.448467],"radiusM":76.4,"source":"osm","ref":"way/791183458"}
+    ],
+    "gn-148565": [
+      {"name":null,"center":[48.901868,39.938829],"radiusM":67.4,"source":"osm","ref":"way/1416609552"},
+      {"name":"20 Yanvar Parkı","center":[48.937236,39.958644],"radiusM":38.2,"source":"osm","ref":"way/1408436273"},
+      {"name":"Füzulu Parkı","center":[48.935393,39.955892],"radiusM":40.7,"source":"osm","ref":"way/1415257085"},
+      {"name":"İsmət Qayıbov Parkı","center":[48.906327,39.933311],"radiusM":66.3,"source":"osm","ref":"way/607298822"},
+      {"name":null,"center":[48.946916,39.956085],"radiusM":29.6,"source":"osm","ref":"way/1410703278"},
+      {"name":null,"center":[48.930044,39.936437],"radiusM":34.1,"source":"osm","ref":"way/1414139021"},
+      {"name":null,"center":[48.938934,39.954538],"radiusM":28.9,"source":"osm","ref":"way/1408910499"},
+      {"name":null,"center":[48.940322,39.955105],"radiusM":29.7,"source":"osm","ref":"way/1408910512"}
+    ],
+    "gn-148619": [],
+    "gn-584596": [
+      {"name":"Heydər Əliyev Parkı","center":[46.655787,41.639176],"radiusM":117,"source":"osm","ref":"way/281611340"},
+      {"name":null,"center":[46.647677,41.636266],"radiusM":43.2,"source":"osm","ref":"way/873140352"},
+      {"name":"Tala Çay İstirahət Mərkəzi","center":[46.65372,41.626052],"radiusM":35.9,"source":"osm","ref":"way/876210386"},
+      {"name":"Ümud Gölü İstirahət","center":[46.616679,41.639962],"radiusM":36.6,"source":"osm","ref":"way/878246508"},
+      {"name":"Zərifə Əliyeva Parkı","center":[46.642762,41.628341],"radiusM":53.5,"source":"osm","ref":"way/876240526"},
+      {"name":null,"center":[46.650784,41.637878],"radiusM":33.1,"source":"osm","ref":"way/873140353"},
+      {"name":"Heydər Əliyev Mərkəzi","center":[46.653862,41.639859],"radiusM":29.8,"source":"osm","ref":"way/873173697"}
+    ],
+    "gn-584614": [],
+    "gn-584649": [
+      {"name":null,"center":[47.166078,40.601866],"radiusM":51.4,"source":"osm","ref":"way/1212819472"},
+      {"name":"Bulvar Yevlax","center":[47.172475,40.602296],"radiusM":37.2,"source":"osm","ref":"way/481438287"},
+      {"name":"Şəhidlər Xiyabanı Yevlax","center":[47.165763,40.596699],"radiusM":73.5,"source":"osm","ref":"way/1011307742"},
+      {"name":"Mərkəzi Park","center":[47.145919,40.611968],"radiusM":41.4,"source":"osm","ref":"way/285194409"},
+      {"name":"Heydar Aliyev Parki","center":[47.149401,40.614936],"radiusM":53.9,"source":"osm","ref":"way/481436724"},
+      {"name":null,"center":[47.163107,40.597121],"radiusM":41.4,"source":"osm","ref":"way/880290704"},
+      {"name":"Savalan Parkı","center":[47.135132,40.611521],"radiusM":30.7,"source":"osm","ref":"way/1012187584"},
+      {"name":null,"center":[47.168002,40.596686],"radiusM":34,"source":"osm","ref":"way/880290706"},
+      {"name":"Kainat Restoran","center":[47.133259,40.618067],"radiusM":29,"source":"osm","ref":"way/1011855243"}
+    ],
+    "gn-584716": [
+      {"name":null,"center":[46.328104,40.579964],"radiusM":57,"source":"osm","ref":"way/355747736"},
+      {"name":"Bayraq Meydanı Göygöl ş.","center":[46.32907,40.578941],"radiusM":50.8,"source":"osm","ref":"way/1365067101"},
+      {"name":"Heydər Əliyev Parkı","center":[46.317334,40.590804],"radiusM":31.3,"source":"osm","ref":"way/1364338623"},
+      {"name":null,"center":[46.3175,40.581893],"radiusM":34.6,"source":"osm","ref":"way/1365405050"},
+      {"name":null,"center":[46.325633,40.605476],"radiusM":32.7,"source":"osm","ref":"way/919310540"}
+    ],
+    "gn-584717": [
+      {"name":null,"center":[48.781898,41.457825],"radiusM":59.6,"source":"osm","ref":"way/827135175"},
+      {"name":null,"center":[48.782324,41.457913],"radiusM":57.9,"source":"osm","ref":"way/827135171"},
+      {"name":"Heydər Əliyev Parkı","center":[48.794686,41.458295],"radiusM":29.9,"source":"osm","ref":"way/320364352"},
+      {"name":"Yolqırağı Park Xaçmaz","center":[48.798868,41.442677],"radiusM":39,"source":"osm","ref":"way/827621724"},
+      {"name":"Mədəniyyət və İstirahət Parkı","center":[48.795938,41.462851],"radiusM":31.7,"source":"osm","ref":"way/320365074"}
+    ],
+    "gn-584791": [
+      {"name":null,"center":[47.662017,40.517842],"radiusM":29.7,"source":"osm","ref":"way/990137367"},
+      {"name":null,"center":[47.649135,40.527519],"radiusM":30.5,"source":"osm","ref":"way/989719926"},
+      {"name":null,"center":[47.66347,40.518183],"radiusM":28.3,"source":"osm","ref":"way/267371709"}
+    ],
+    "gn-584871": [],
+    "gn-584923": [
+      {"name":"Yeni Bulvar","center":[49.680267,40.602061],"radiusM":149.8,"source":"osm","ref":"way/444570637"},
+      {"name":"Sumqayıt Dənizkənarı parkı","center":[49.68338,40.590022],"radiusM":42.8,"source":"osm","ref":"relation/21321281"},
+      {"name":null,"center":[49.678074,40.598443],"radiusM":67.9,"source":"osm","ref":"way/234544092"},
+      {"name":"Nəsimi Parkı (way/234544085)","center":[49.677094,40.596355],"radiusM":70.5,"source":"osm","ref":"way/234544085"},
+      {"name":"Nəsimi Parkı (way/234544084)","center":[49.674831,40.599046],"radiusM":48,"source":"osm","ref":"way/234544084"},
+      {"name":null,"center":[49.678666,40.595651],"radiusM":31.7,"source":"osm","ref":"way/234544097"},
+      {"name":null,"center":[49.68338,40.590022],"radiusM":42.8,"source":"osm","ref":"way/234544091"},
+      {"name":null,"center":[49.676797,40.599362],"radiusM":44.8,"source":"osm","ref":"way/892439282"},
+      {"name":null,"center":[49.63387,40.606273],"radiusM":33.7,"source":"osm","ref":"way/1227447527"},
+      {"name":null,"center":[49.630384,40.608404],"radiusM":36.6,"source":"osm","ref":"way/661155468"}
+    ],
+    "gn-584954": [
+      {"name":"Alazaqan Resort","center":[49.12925,41.088293],"radiusM":32.8,"source":"osm","ref":"way/814009656"},
+      {"name":"Siyəzən Bayraq Meydanı","center":[49.11175,41.07495],"radiusM":41.3,"source":"osm","ref":"way/1214416591"},
+      {"name":null,"center":[49.113037,41.078952],"radiusM":40.9,"source":"osm","ref":"way/1214416570"},
+      {"name":null,"center":[49.120883,41.067409],"radiusM":30.4,"source":"osm","ref":"way/814342312"}
+    ],
+    "gn-585103": [
+      {"name":"Anbarlar \\ Babək prospekti","center":[49.962565,40.399721],"radiusM":155.7,"source":"osm","ref":"way/354480860"},
+      {"name":"Heydər Əliyev Parkı","center":[49.956355,40.378539],"radiusM":76.8,"source":"osm","ref":"way/154685746"},
+      {"name":null,"center":[49.95746,40.377107],"radiusM":42.4,"source":"osm","ref":"way/1187425505"},
+      {"name":"Neftçilər Parkı","center":[49.974241,40.393756],"radiusM":54.6,"source":"osm","ref":"way/95164643"},
+      {"name":null,"center":[49.971648,40.397824],"radiusM":55.4,"source":"osm","ref":"way/190981097"},
+      {"name":null,"center":[49.974825,40.392911],"radiusM":36.8,"source":"osm","ref":"way/190955155"},
+      {"name":null,"center":[49.975546,40.396803],"radiusM":35.2,"source":"osm","ref":"way/1100707475"}
+    ],
+    "gn-585145": [],
+    "gn-585152": [
+      {"name":null,"center":[46.029588,40.844837],"radiusM":89.3,"source":"osm","ref":"way/1235628255"},
+      {"name":"Şəhidlər Xiyabanı","center":[46.033074,40.839063],"radiusM":84.4,"source":"osm","ref":"way/423708799"},
+      {"name":null,"center":[46.028482,40.835973],"radiusM":36.2,"source":"osm","ref":"way/1236435817"},
+      {"name":"İstiqlal parkı","center":[46.023419,40.829863],"radiusM":32,"source":"osm","ref":"way/255705155"},
+      {"name":"Aşıq Teymur Bağı","center":[46.038366,40.840475],"radiusM":33.5,"source":"osm","ref":"way/423708895"},
+      {"name":null,"center":[46.030657,40.835322],"radiusM":33.1,"source":"osm","ref":"way/1236435823"},
+      {"name":null,"center":[46.023611,40.833376],"radiusM":32.5,"source":"osm","ref":"way/764583897"},
+      {"name":null,"center":[46.027962,40.840844],"radiusM":30.3,"source":"osm","ref":"way/1237361575"}
+    ],
+    "gn-585156": [
+      {"name":"Heydər Əliyev parkı","center":[48.636201,40.634434],"radiusM":63,"source":"osm","ref":"way/804083629"},
+      {"name":"Şəhidlər Xiyabanı","center":[48.657319,40.621382],"radiusM":71.4,"source":"osm","ref":"way/343869749"},
+      {"name":null,"center":[48.657948,40.618981],"radiusM":28.7,"source":"osm","ref":"way/828527154"},
+      {"name":"20 Yanvar Meydanı","center":[48.641919,40.635275],"radiusM":35.7,"source":"osm","ref":"way/834256562"}
+    ],
+    "gn-585170": [
+      {"name":"Axundov Parkı","center":[47.166194,41.203785],"radiusM":77.6,"source":"osm","ref":"way/604886715"},
+      {"name":"Şəki Bayraq Meydanı","center":[47.158562,41.210948],"radiusM":60.2,"source":"osm","ref":"way/857889164"},
+      {"name":null,"center":[47.163389,41.201478],"radiusM":58,"source":"osm","ref":"way/1528567808"},
+      {"name":null,"center":[47.192961,41.201389],"radiusM":42.1,"source":"osm","ref":"way/855347681"},
+      {"name":"Füzuli Parkı","center":[47.17573,41.201587],"radiusM":35.3,"source":"osm","ref":"way/855928005"},
+      {"name":null,"center":[47.174002,41.174912],"radiusM":34.1,"source":"osm","ref":"way/1529199749"},
+      {"name":null,"center":[47.156297,41.208101],"radiusM":29.1,"source":"osm","ref":"way/1518975320"}
+    ],
+    "gn-585184": [
+      {"name":null,"center":[49.923641,40.429687],"radiusM":80.9,"source":"osm","ref":"way/379699467"},
+      {"name":null,"center":[49.966395,40.44533],"radiusM":66.8,"source":"osm","ref":"way/589153119"},
+      {"name":null,"center":[49.961501,40.44275],"radiusM":81.2,"source":"osm","ref":"way/339784236"},
+      {"name":null,"center":[49.946306,40.44091],"radiusM":46.6,"source":"osm","ref":"way/330842073"},
+      {"name":null,"center":[49.922452,40.431716],"radiusM":53.8,"source":"osm","ref":"way/379699466"},
+      {"name":"Bakıxanov Parkı Yeni","center":[49.955187,40.433305],"radiusM":38,"source":"osm","ref":"way/340679769"},
+      {"name":null,"center":[49.932144,40.436384],"radiusM":36.2,"source":"osm","ref":"way/272399471"},
+      {"name":null,"center":[49.933186,40.437062],"radiusM":40.1,"source":"osm","ref":"way/272399469"},
+      {"name":null,"center":[49.933411,40.447491],"radiusM":28.8,"source":"osm","ref":"way/1160571258"}
+    ],
+    "gn-585187": [
+      {"name":null,"center":[48.462511,39.991322],"radiusM":51.1,"source":"osm","ref":"way/1384296876"}
+    ],
+    "gn-585220": [
+      {"name":"Nərimanov Parkı","center":[48.429545,41.426722],"radiusM":68.4,"source":"osm","ref":"way/364991230"},
+      {"name":null,"center":[48.446422,41.420675],"radiusM":51.6,"source":"osm","ref":"way/799479997"},
+      {"name":null,"center":[48.421133,41.411528],"radiusM":43.7,"source":"osm","ref":"way/801762623"},
+      {"name":null,"center":[48.420349,41.419141],"radiusM":52.8,"source":"osm","ref":"way/1193401932"},
+      {"name":"Heydər Əliyev parkı","center":[48.437607,41.437174],"radiusM":52.2,"source":"osm","ref":"way/799492277"},
+      {"name":"Mərkəzi Park","center":[48.422031,41.421071],"radiusM":41.8,"source":"osm","ref":"way/364991199"},
+      {"name":null,"center":[48.409049,41.41556],"radiusM":31.3,"source":"osm","ref":"way/801754807"},
+      {"name":null,"center":[48.444075,41.431997],"radiusM":28.1,"source":"osm","ref":"way/1193241809"},
+      {"name":null,"center":[48.416268,41.419227],"radiusM":31.6,"source":"osm","ref":"way/1193016960"}
+    ],
+    "gn-585221": [
+      {"name":"Nizami Parki","center":[48.505071,41.363242],"radiusM":50.5,"source":"osm","ref":"way/639309010"},
+      {"name":null,"center":[48.506568,41.364664],"radiusM":29.6,"source":"osm","ref":"way/1192154844"},
+      {"name":null,"center":[48.521266,41.363868],"radiusM":39.2,"source":"osm","ref":"way/795199165"},
+      {"name":null,"center":[48.520764,41.36505],"radiusM":28.3,"source":"osm","ref":"way/1192184837"}
+    ],
+    "gn-585225": [
+      {"name":"Heydər Parkı Hacıqabul","center":[48.935428,40.028909],"radiusM":52.8,"source":"osm","ref":"way/921951667"},
+      {"name":null,"center":[48.954409,40.018152],"radiusM":28.6,"source":"osm","ref":"way/900465484"}
+    ],
+    "gn-585226": [
+      {"name":"Heydər Əliyev Parkı","center":[45.347842,41.090326],"radiusM":46.9,"source":"osm","ref":"way/619416218"},
+      {"name":"İsmayıl Şıxlı Parkı","center":[45.358131,41.090571],"radiusM":50.6,"source":"osm","ref":"way/619454696"},
+      {"name":"Mütəfəkkirlər Parkı","center":[45.361126,41.091258],"radiusM":28.2,"source":"osm","ref":"way/619454710"},
+      {"name":"Olimpiya Otel Qazax","center":[45.34249,41.106962],"radiusM":51.5,"source":"osm","ref":"way/619730345"},
+      {"name":null,"center":[45.378465,41.09461],"radiusM":32.2,"source":"osm","ref":"way/1304919573"},
+      {"name":"Şəhidlər Xiyabanı Qazax","center":[45.346326,41.092097],"radiusM":38.8,"source":"osm","ref":"way/1305301704"},
+      {"name":null,"center":[45.368295,41.098158],"radiusM":37.4,"source":"osm","ref":"way/1310658920"}
+    ],
+    "gn-585379": [
+      {"name":"Tağıyev Parkı","center":[49.55644,40.6172],"radiusM":40.1,"source":"osm","ref":"way/1193622611"},
+      {"name":null,"center":[49.563192,40.618556],"radiusM":36,"source":"osm","ref":"way/1226254725"},
+      {"name":null,"center":[49.571888,40.622987],"radiusM":28.6,"source":"osm","ref":"way/1227018050"}
+    ],
+    "gn-585514": [
+      {"name":"Tusi Serangahı parkı","center":[47.052914,40.764018],"radiusM":86.2,"source":"osm","ref":"way/318067528"},
+      {"name":"Çayqırağı Park","center":[47.0386,40.765983],"radiusM":34,"source":"osm","ref":"way/1025617776"},
+      {"name":"Heydər Əliyev Parkı","center":[47.045698,40.772647],"radiusM":52.7,"source":"osm","ref":"way/266357588"},
+      {"name":"Şəhidlər Xiyabanı","center":[47.048566,40.761613],"radiusM":51.9,"source":"osm","ref":"way/1025306297"},
+      {"name":"1941-1945 Parkı","center":[47.059171,40.760519],"radiusM":28.9,"source":"osm","ref":"way/266986846"},
+      {"name":"Xəzan Bağı","center":[47.052942,40.761611],"radiusM":36.7,"source":"osm","ref":"way/1024976601"},
+      {"name":null,"center":[47.042143,40.766224],"radiusM":30.8,"source":"osm","ref":"way/1025627453"}
+    ],
+    "gn-585557": [
+      {"name":"Şəhidlər Xiyabanı","center":[49.992514,40.536117],"radiusM":28.7,"source":"osm","ref":"way/1133181805"},
+      {"name":"İstirahət Mərkəzi","center":[50.006575,40.538003],"radiusM":37.8,"source":"osm","ref":"way/1134963249"}
+    ],
+    "gn-585568": [
+      {"name":"Yesenin Bağı \\ Dendrari Mərdəkan","center":[50.163665,40.488728],"radiusM":57.6,"source":"osm","ref":"way/314909254"},
+      {"name":"İqamətgah","center":[50.140487,40.499621],"radiusM":89.3,"source":"osm","ref":"way/314140186"},
+      {"name":null,"center":[50.152362,40.490373],"radiusM":85.5,"source":"osm","ref":"way/316969677"},
+      {"name":"Heydər Əliyev Parkı","center":[50.162928,40.484772],"radiusM":44.4,"source":"osm","ref":"way/316973886"},
+      {"name":null,"center":[50.157592,40.49121],"radiusM":68,"source":"osm","ref":"way/1153586485"},
+      {"name":null,"center":[50.152632,40.482969],"radiusM":50.1,"source":"osm","ref":"way/1150796851"},
+      {"name":null,"center":[50.149485,40.491305],"radiusM":66.7,"source":"osm","ref":"way/316980104"},
+      {"name":"Elm Uşaq İstirahət Düşərgəsi","center":[50.165691,40.49556],"radiusM":52,"source":"osm","ref":"way/1148924104"},
+      {"name":"Köhnə Burevestnik Pioner Düşərgəsi","center":[50.160532,40.494162],"radiusM":34.9,"source":"osm","ref":"way/1148924094"},
+      {"name":null,"center":[50.119531,40.495604],"radiusM":48.5,"source":"osm","ref":"way/1147717434"}
+    ],
+    "gn-585630": [
+      {"name":"Heydər Parkı","center":[49.727906,40.323931],"radiusM":40.8,"source":"osm","ref":"way/672688651"},
+      {"name":null,"center":[49.72527,40.326039],"radiusM":41.9,"source":"osm","ref":"way/1216077452"},
+      {"name":null,"center":[49.741578,40.316659],"radiusM":29.5,"source":"osm","ref":"way/1207543725"},
+      {"name":"Cırtdan Parkı","center":[49.738726,40.322468],"radiusM":34.2,"source":"osm","ref":"way/361757357"}
+    ],
+    "gn-585763": [
+      {"name":"Heydər Əliyev Parkı","center":[48.15467,40.332459],"radiusM":68.9,"source":"osm","ref":"way/888482174"},
+      {"name":"Heydərçilər Parkı","center":[48.155216,40.348463],"radiusM":35.1,"source":"osm","ref":"way/962036970"},
+      {"name":"Şəhidlər Xiyabanı","center":[48.13241,40.342701],"radiusM":36.2,"source":"osm","ref":"way/962695333"}
+    ],
+    "gn-585802": [
+      {"name":"Heyder Eliyev Parki","center":[45.734242,40.948255],"radiusM":78.3,"source":"osm","ref":"way/621673376"},
+      {"name":null,"center":[45.732907,40.942038],"radiusM":57,"source":"osm","ref":"way/1317695652"},
+      {"name":null,"center":[45.721902,40.955352],"radiusM":56.1,"source":"osm","ref":"way/715173812"},
+      {"name":null,"center":[45.757399,40.951218],"radiusM":63,"source":"osm","ref":"way/1249249377"},
+      {"name":null,"center":[45.732327,40.949103],"radiusM":33.9,"source":"osm","ref":"way/1317695644"},
+      {"name":null,"center":[45.756804,40.949942],"radiusM":33.5,"source":"osm","ref":"way/1249249376"}
+    ],
+    "gn-585838": [
+      {"name":null,"center":[49.702458,40.41799],"radiusM":52.4,"source":"osm","ref":"way/594125950"},
+      {"name":null,"center":[49.691227,40.394977],"radiusM":35.4,"source":"osm","ref":"way/1363864467"}
+    ],
+    "gn-585915": [
+      {"name":"Heydər Əliyev Parkı","center":[49.745205,40.452368],"radiusM":125,"source":"osm","ref":"way/174749642"},
+      {"name":null,"center":[49.774063,40.443709],"radiusM":57.5,"source":"osm","ref":"way/295851891"},
+      {"name":null,"center":[49.773148,40.44647],"radiusM":34.8,"source":"osm","ref":"way/273453956"},
+      {"name":null,"center":[49.7587,40.454351],"radiusM":32.3,"source":"osm","ref":"way/1176386551"},
+      {"name":null,"center":[49.778111,40.438213],"radiusM":37.3,"source":"osm","ref":"way/273333020"}
+    ],
+    "gn-586318": [
+      {"name":"Olimpiya Mərkəzi","center":[48.175491,40.784766],"radiusM":84.3,"source":"osm","ref":"way/835353068"},
+      {"name":null,"center":[48.169552,40.789088],"radiusM":44.3,"source":"osm","ref":"way/1529907254"},
+      {"name":"Heydər Əliyev Parkı","center":[48.146553,40.780186],"radiusM":54.4,"source":"osm","ref":"way/401713137"},
+      {"name":"Mərkəzi Park","center":[48.148379,40.788014],"radiusM":28.6,"source":"osm","ref":"way/835779133"},
+      {"name":"İsmayıllı Şəhidlər Xiyabanı","center":[48.13204,40.774917],"radiusM":48.3,"source":"osm","ref":"way/1514832146"},
+      {"name":null,"center":[48.16536,40.790935],"radiusM":45.9,"source":"osm","ref":"way/1515590320"},
+      {"name":null,"center":[48.136527,40.781294],"radiusM":32.5,"source":"osm","ref":"way/1514828925"},
+      {"name":null,"center":[48.150062,40.791167],"radiusM":34.9,"source":"osm","ref":"way/1515460383"},
+      {"name":"Məhsul İstirahət Mərkəzi","center":[48.13681,40.774729],"radiusM":29.6,"source":"osm","ref":"way/1514828973"}
+    ],
+    "gn-586340": [
+      {"name":null,"center":[50.019031,40.438338],"radiusM":33.9,"source":"osm","ref":"way/300996671"},
+      {"name":null,"center":[50.054876,40.445751],"radiusM":32.1,"source":"osm","ref":"way/333134088"},
+      {"name":null,"center":[50.017306,40.437369],"radiusM":57.4,"source":"osm","ref":"way/300996681"},
+      {"name":null,"center":[50.017886,40.438681],"radiusM":31.4,"source":"osm","ref":"way/300996662"},
+      {"name":null,"center":[50.051682,40.445799],"radiusM":29.2,"source":"osm","ref":"way/333134087"},
+      {"name":null,"center":[50.05252,40.447859],"radiusM":61.2,"source":"osm","ref":"way/268096819"},
+      {"name":null,"center":[50.05479,40.447062],"radiusM":59.1,"source":"osm","ref":"way/268096815"},
+      {"name":null,"center":[50.05444,40.448887],"radiusM":55.3,"source":"osm","ref":"way/268096818"},
+      {"name":null,"center":[50.052978,40.446073],"radiusM":53.6,"source":"osm","ref":"way/268096816"},
+      {"name":null,"center":[50.015136,40.440093],"radiusM":46.3,"source":"osm","ref":"way/300996659"}
+    ],
+    "gn-586427": [
+      {"name":null,"center":[47.722,40.634052],"radiusM":187.3,"source":"osm","ref":"way/197478845"},
+      {"name":"Əli Kərim Parkı","center":[47.742667,40.664778],"radiusM":91.5,"source":"osm","ref":"way/925967307"},
+      {"name":null,"center":[47.758053,40.667761],"radiusM":28.9,"source":"osm","ref":"way/926321889"}
+    ],
+    "gn-586429": [
+      {"name":null,"center":[50.081925,40.395328],"radiusM":52.3,"source":"osm","ref":"way/354044202"},
+      {"name":null,"center":[50.084175,40.396301],"radiusM":62,"source":"osm","ref":"way/1517121939"},
+      {"name":null,"center":[50.079154,40.364778],"radiusM":31.1,"source":"osm","ref":"way/1442198566"},
+      {"name":"Gənclər Parkı","center":[50.079276,40.359977],"radiusM":37.6,"source":"osm","ref":"way/332933807"},
+      {"name":null,"center":[50.077057,40.367984],"radiusM":31.9,"source":"osm","ref":"way/1092192838"},
+      {"name":null,"center":[50.090825,40.393846],"radiusM":32.1,"source":"osm","ref":"way/1083616981"},
+      {"name":null,"center":[50.088945,40.394009],"radiusM":32.7,"source":"osm","ref":"way/1083616983"}
+    ],
+    "gn-586481": [],
+    "gn-586523": [
+      {"name":"Heydər Əliyev Parkı","center":[46.324639,40.680838],"radiusM":167.4,"source":"osm","ref":"relation/18200789"},
+      {"name":"Xan bağı","center":[46.353913,40.676231],"radiusM":92.9,"source":"osm","ref":"way/590900869"},
+      {"name":null,"center":[46.351577,40.662536],"radiusM":33.4,"source":"osm","ref":"way/1341840096"},
+      {"name":"Qələbə parkı","center":[46.368128,40.700405],"radiusM":65.8,"source":"osm","ref":"way/1217752370"},
+      {"name":"Dəmiryolçular parkı","center":[46.365261,40.712811],"radiusM":42.2,"source":"osm","ref":"way/1014334413"},
+      {"name":null,"center":[46.359147,40.678387],"radiusM":40.7,"source":"osm","ref":"way/1179700037"},
+      {"name":"Əziz Əliyev parkı","center":[46.347159,40.647554],"radiusM":46.4,"source":"osm","ref":"way/1068393021"},
+      {"name":null,"center":[46.356669,40.675997],"radiusM":42.6,"source":"osm","ref":"way/1068535691"},
+      {"name":null,"center":[46.360281,40.68072],"radiusM":41,"source":"osm","ref":"way/418347509"},
+      {"name":"Gənclər parkı","center":[46.374078,40.676236],"radiusM":35,"source":"osm","ref":"way/1034497832"}
+    ],
+    "gn-586631": [
+      {"name":null,"center":[49.73422,40.569876],"radiusM":29.5,"source":"osm","ref":"way/1506835817"},
+      {"name":null,"center":[49.680531,40.579106],"radiusM":30,"source":"osm","ref":"way/234067259"}
+    ],
+    "gn-586763": [
+      {"name":"Heydər Parkı","center":[48.995686,41.208405],"radiusM":71.7,"source":"osm","ref":"way/813278179"},
+      {"name":null,"center":[48.994265,41.191801],"radiusM":40.5,"source":"osm","ref":"way/813290846"},
+      {"name":null,"center":[48.995121,41.21028],"radiusM":35.9,"source":"osm","ref":"way/813278180"},
+      {"name":null,"center":[48.979503,41.202215],"radiusM":41.6,"source":"osm","ref":"way/813195742"},
+      {"name":null,"center":[48.986567,41.204596],"radiusM":37.6,"source":"osm","ref":"way/813453699"}
+    ],
+    "gn-586925": [
+      {"name":"Zağulba Hökümət bağları","center":[50.095412,40.53842],"radiusM":334.8,"source":"osm","ref":"way/271432344"},
+      {"name":null,"center":[50.12084,40.519685],"radiusM":77.9,"source":"osm","ref":"way/1138980454"},
+      {"name":null,"center":[50.09699,40.532376],"radiusM":36.5,"source":"osm","ref":"way/1072833451"},
+      {"name":null,"center":[50.09611,40.524022],"radiusM":58.5,"source":"osm","ref":"way/1144936309"},
+      {"name":null,"center":[50.106744,40.518889],"radiusM":57.3,"source":"osm","ref":"way/805579010"},
+      {"name":null,"center":[50.13314,40.510486],"radiusM":36.3,"source":"osm","ref":"way/1155106379"},
+      {"name":null,"center":[50.118366,40.518466],"radiusM":28.4,"source":"osm","ref":"way/1141589276"},
+      {"name":null,"center":[50.118826,40.521003],"radiusM":32,"source":"osm","ref":"way/1141594656"},
+      {"name":null,"center":[50.103643,40.528666],"radiusM":29.1,"source":"osm","ref":"way/1144493536"}
+    ],
+    "gn-586968": [
+      {"name":null,"center":[50.062499,40.454635],"radiusM":129.2,"source":"osm","ref":"way/1346410095"},
+      {"name":"Ekoloji Park","center":[50.114479,40.452181],"radiusM":87.2,"source":"osm","ref":"way/342933439"},
+      {"name":null,"center":[50.059395,40.452894],"radiusM":94.2,"source":"osm","ref":"way/1346410098"},
+      {"name":null,"center":[50.062061,40.460599],"radiusM":65.3,"source":"osm","ref":"way/333132511"},
+      {"name":null,"center":[50.064238,40.460001],"radiusM":60.6,"source":"osm","ref":"way/1346410096"},
+      {"name":null,"center":[50.071675,40.458471],"radiusM":56.7,"source":"osm","ref":"way/333134086"},
+      {"name":null,"center":[50.062115,40.457626],"radiusM":62.9,"source":"osm","ref":"way/1414170627"},
+      {"name":null,"center":[50.060356,40.459949],"radiusM":36.6,"source":"osm","ref":"way/1414170632"},
+      {"name":null,"center":[50.058748,40.454613],"radiusM":39.7,"source":"osm","ref":"way/1414964798"},
+      {"name":null,"center":[50.065692,40.459875],"radiusM":28.9,"source":"osm","ref":"way/1346410097"}
+    ],
+    "gn-587057": [
+      {"name":null,"center":[47.127964,40.372972],"radiusM":79.7,"source":"osm","ref":"way/787786359"},
+      {"name":null,"center":[47.11524,40.376888],"radiusM":49,"source":"osm","ref":"way/627967966"},
+      {"name":null,"center":[47.128151,40.383124],"radiusM":49.9,"source":"osm","ref":"way/1017364325"}
+    ],
+    "gn-587078": [
+      {"name":"Zeytun bağı","center":[49.819887,40.424331],"radiusM":91.2,"source":"osm","ref":"relation/10763560"},
+      {"name":"Dəmiryolçular Parkı","center":[49.80757,40.429495],"radiusM":67.1,"source":"osm","ref":"way/169736766"},
+      {"name":null,"center":[49.802676,40.423291],"radiusM":35.2,"source":"osm","ref":"way/378621811"},
+      {"name":"Çinarlı Otel \\ Xocəsən Dairəsi","center":[49.787013,40.429825],"radiusM":37,"source":"osm","ref":"way/301786015"}
+    ],
+    "gn-587084": [
+      {"name":"Dənizkənarı Milli Park","center":[49.839367,40.366222],"radiusM":79.8,"source":"osm","ref":"way/249016043"},
+      {"name":"Nəbabət Bağı / Botanika Bağı","center":[49.812322,40.354608],"radiusM":85.7,"source":"osm","ref":"way/152322861"},
+      {"name":"Velopark","center":[49.80812,40.309869],"radiusM":92.7,"source":"osm","ref":"way/265910124"},
+      {"name":"Gənclik Parkı / Zığ şossesi","center":[49.952041,40.359641],"radiusM":133.7,"source":"osm","ref":"way/1063926862"},
+      {"name":"Ağ Şəhər Bulvarı Bakı","center":[49.880837,40.374989],"radiusM":94.2,"source":"osm","ref":"way/355301699"},
+      {"name":"Baku City Villas","center":[49.831495,40.40471],"radiusM":44.6,"source":"osm","ref":"way/164547483"},
+      {"name":null,"center":[49.846679,40.395973],"radiusM":120.6,"source":"osm","ref":"way/307032116"},
+      {"name":null,"center":[49.840193,40.333264],"radiusM":143.3,"source":"osm","ref":"way/1363849042"}
+    ],
+    "gn-587261": [
+      {"name":"Heydər Əliyev Parkı (way/218823686)","center":[49.995314,40.424322],"radiusM":72.2,"source":"osm","ref":"way/218823686"},
+      {"name":"Təbiət Parkı","center":[50.00209,40.4432],"radiusM":54.4,"source":"osm","ref":"way/643295230"},
+      {"name":null,"center":[49.986705,40.441563],"radiusM":31.1,"source":"osm","ref":"way/336991350"}
+    ],
+    "gn-587361": [
+      {"name":"Heydər Əliyev Parkı \\ Ağsu","center":[48.399102,40.567822],"radiusM":56.5,"source":"osm","ref":"way/946149610"},
+      {"name":"İstiqlaliyyat Parkı Ağsu","center":[48.391608,40.565609],"radiusM":48,"source":"osm","ref":"way/946148613"},
+      {"name":"Bayraq Meydanı \\ Ağsu","center":[48.375255,40.578449],"radiusM":37.2,"source":"osm","ref":"way/1075586771"},
+      {"name":null,"center":[48.394531,40.583376],"radiusM":39.9,"source":"osm","ref":"way/1516635982"},
+      {"name":"Şəhidlər Xiyabanı Ağsu","center":[48.390766,40.581123],"radiusM":39.3,"source":"osm","ref":"way/945873249"}
+    ],
+    "gn-587378": [
+      {"name":"Heydər Əliyev Parkı Ağdaş","center":[47.474939,40.647232],"radiusM":64.5,"source":"osm","ref":"way/997770594"},
+      {"name":null,"center":[47.494169,40.641428],"radiusM":45.4,"source":"osm","ref":"way/924453609"},
+      {"name":null,"center":[47.499279,40.64621],"radiusM":46.8,"source":"osm","ref":"way/554094023"}
+    ],
+    "gn-587384": [
+      {"name":"Ağcabədi Olimpiya Kompleksi","center":[47.474241,40.062502],"radiusM":90.8,"source":"osm","ref":"way/797135789"},
+      {"name":null,"center":[47.437436,40.039583],"radiusM":81.1,"source":"osm","ref":"way/798530483"},
+      {"name":"Heydər Əliyev parkı","center":[47.430853,40.055736],"radiusM":67.2,"source":"osm","ref":"way/355903759"},
+      {"name":null,"center":[47.461717,40.053913],"radiusM":66.1,"source":"osm","ref":"way/1352409136"},
+      {"name":"Şəhidlər Xiyabanı Ağcabədi","center":[47.437477,40.052996],"radiusM":60,"source":"osm","ref":"way/631192280"},
+      {"name":null,"center":[47.439222,40.035539],"radiusM":41.9,"source":"osm","ref":"way/797522606"},
+      {"name":null,"center":[47.444779,40.040915],"radiusM":46.1,"source":"osm","ref":"way/798530506"},
+      {"name":null,"center":[47.479668,40.052471],"radiusM":48.7,"source":"osm","ref":"way/797570089"},
+      {"name":null,"center":[47.458581,40.029882],"radiusM":34.4,"source":"osm","ref":"way/1355237483"}
+    ],
+    "gn-824003": [
+      {"name":null,"center":[49.950815,40.421096],"radiusM":32.1,"source":"osm","ref":"way/1101565133"},
+      {"name":"Heydər Əliyev Parkı (way/154653952)","center":[49.964513,40.418956],"radiusM":57.7,"source":"osm","ref":"way/154653952"}
+    ],
+    "gn-8572256": [
+      {"name":"20 Yanvar Abidəsi","center":[49.853222,40.496059],"radiusM":38.9,"source":"osm","ref":"way/1119466065"}
+    ]
+  }
+}

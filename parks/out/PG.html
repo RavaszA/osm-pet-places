@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - PG</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Papua New Guinea (PG)</h1>
+ <div>13 cities, 70 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-2083537","lat":-3.5496,"lon":143.6323,"parks":[]},{"id":"gn-2088122","lat":-9.4772,"lon":147.1509,"parks":[{"name":null,"ref":"way/25601438","center":[147.176054,-9.452021],"radiusM":100.5},{"name":null,"ref":"way/969452983","center":[147.156826,-9.464999],"radiusM":69.4},{"name":null,"ref":"way/547578706","center":[147.186786,-9.469878],"radiusM":75.8},{"name":null,"ref":"way/25158959","center":[147.151791,-9.47983],"radiusM":30.9},{"name":null,"ref":"way/547578701","center":[147.185535,-9.468999],"radiusM":64.4},{"name":null,"ref":"way/974552632","center":[147.179417,-9.463849],"radiusM":41.5},{"name":null,"ref":"way/974556628","center":[147.183667,-9.467688],"radiusM":28.1},{"name":null,"ref":"way/985673422","center":[147.155014,-9.469641],"radiusM":38},{"name":null,"ref":"way/812671579","center":[147.146653,-9.442042],"radiusM":34.9}]},{"id":"gn-2088163","lat":-8.7654,"lon":148.2325,"parks":[{"name":"Doreen Park","ref":"way/1381144473","center":[148.238165,-8.762213],"radiusM":56.2},{"name":"Memorial Park","ref":"way/1381144475","center":[148.23706,-8.765351],"radiusM":28.4}]},{"id":"gn-2090409","lat":-5.8575,"lon":144.2306,"parks":[{"name":"Pope Pauls Park","ref":"way/331634141","center":[144.232249,-5.861776],"radiusM":105.8},{"name":null,"ref":"way/998035739","center":[144.222786,-5.860371],"radiusM":37.2},{"name":"Queen's Park","ref":"way/281240235","center":[144.230418,-5.862543],"radiusM":80.8},{"name":null,"ref":"way/1085242400","center":[144.219956,-5.861948],"radiusM":77.8},{"name":null,"ref":"way/331967468","center":[144.226204,-5.860985],"radiusM":54.6},{"name":null,"ref":"way/1077559305","center":[144.233167,-5.861825],"radiusM":32.1},{"name":null,"ref":"way/1077559306","center":[144.2323,-5.861741],"radiusM":39.5},{"name":null,"ref":"way/1085456760","center":[144.237565,-5.855186],"radiusM":30.1},{"name":null,"ref":"way/1085013086","center":[144.221932,-5.863281],"radiusM":32},{"name":null,"ref":"way/1085239559","center":[144.223414,-5.859568],"radiusM":33.1}]},{"id":"gn-2090990","lat":-6.1475,"lon":143.6563,"parks":[{"name":null,"ref":"way/971065181","center":[143.662759,-6.165749],"radiusM":81.4},{"name":null,"ref":"way/985636947","center":[143.654358,-6.146231],"radiusM":35.3},{"name":null,"ref":"way/985636948","center":[143.654659,-6.143186],"radiusM":32.5},{"name":null,"ref":"way/984619245","center":[143.656762,-6.158398],"radiusM":57.9},{"name":null,"ref":"way/1007846051","center":[143.656545,-6.140665],"radiusM":30.1},{"name":null,"ref":"way/1007846052","center":[143.656938,-6.142575],"radiusM":28.5},{"name":null,"ref":"way/1076206450","center":[143.652701,-6.135964],"radiusM":31.6},{"name":null,"ref":"way/984551852","center":[143.657825,-6.141013],"radiusM":28.8},{"name":null,"ref":"way/984619246","center":[143.659112,-6.158265],"radiusM":34.1},{"name":null,"ref":"way/1008217532","center":[143.652454,-6.126874],"radiusM":30.5}]},{"id":"gn-2091996","lat":-5.2215,"lon":145.787,"parks":[{"name":"Sir Donald Cleland Park","ref":"way/897606339","center":[145.806197,-5.216336],"radiusM":42.7},{"name":null,"ref":"way/1037502709","center":[145.791257,-5.228392],"radiusM":85.3},{"name":"Laiwaden Oval","ref":"way/264473991","center":[145.800114,-5.225152],"radiusM":86.3},{"name":"Yabong Park","ref":"way/897570436","center":[145.808249,-5.222221],"radiusM":52.9},{"name":"Bates Memorial Park","ref":"way/245476783","center":[145.805936,-5.210062],"radiusM":52.3},{"name":null,"ref":"way/1037502707","center":[145.785701,-5.238471],"radiusM":59},{"name":null,"ref":"way/1037502708","center":[145.780101,-5.240225],"radiusM":33.8}]},{"id":"gn-2092740","lat":-6.7233,"lon":146.9961,"parks":[{"name":"Lae Botanical Gardens","ref":"way/169538010","center":[146.997111,-6.719443],"radiusM":180},{"name":"Lae Showgrounds","ref":"way/169537371","center":[146.985508,-6.721986],"radiusM":79.7},{"name":null,"ref":"way/169538011","center":[146.991679,-6.715814],"radiusM":100.9},{"name":null,"ref":"way/897166864","center":[146.992205,-6.709199],"radiusM":64.8},{"name":"LFA Soccer Field","ref":"way/673251257","center":[146.997265,-6.714713],"radiusM":75.5},{"name":"Omili Oval","ref":"way/896926514","center":[147.004727,-6.703684],"radiusM":72.9},{"name":null,"ref":"way/896926516","center":[146.998618,-6.709935],"radiusM":61.9},{"name":null,"ref":"way/128229678","center":[147.007992,-6.728161],"radiusM":40.1},{"name":null,"ref":"way/1373600717","center":[146.994472,-6.733708],"radiusM":45.7},{"name":null,"ref":"way/673347935","center":[146.99651,-6.70923],"radiusM":35}]},{"id":"gn-2093685","lat":-4.3432,"lon":152.2687,"parks":[]},{"id":"gn-2093967","lat":-5.5508,"lon":150.1377,"parks":[{"name":"Independance Park","ref":"way/198750887","center":[150.154889,-5.556866],"radiusM":81.8}]},{"id":"gn-2096742","lat":-6.085,"lon":145.3867,"parks":[{"name":null,"ref":"way/638682161","center":[145.392966,-6.092147],"radiusM":78.2},{"name":null,"ref":"way/208411009","center":[145.392483,-6.094385],"radiusM":110.8},{"name":null,"ref":"way/638682166","center":[145.391174,-6.075152],"radiusM":49.4},{"name":"Goroka National Day Park","ref":"way/208388297","center":[145.390254,-6.071285],"radiusM":75},{"name":"Independence Park","ref":"way/207861479","center":[145.391349,-6.073783],"radiusM":37.8},{"name":"Rotary Park","ref":"way/208388296","center":[145.387768,-6.078898],"radiusM":32.1}]},{"id":"gn-2098329","lat":-9.0779,"lon":143.2089,"parks":[{"name":null,"ref":"way/1483366524","center":[143.207618,-9.08138],"radiusM":50.3},{"name":null,"ref":"way/1483366553","center":[143.207374,-9.082555],"radiusM":50.1},{"name":null,"ref":"way/1483366525","center":[143.208106,-9.079067],"radiusM":49.2},{"name":null,"ref":"way/1483354166","center":[143.213451,-9.081581],"radiusM":40.3},{"name":null,"ref":"way/1483366526","center":[143.206331,-9.082611],"radiusM":30.5},{"name":null,"ref":"way/1483366511","center":[143.208325,-9.077218],"radiusM":29.1},{"name":null,"ref":"way/1483366512","center":[143.208497,-9.078066],"radiusM":28.9}]},{"id":"gn-2098869","lat":-7.2036,"lon":146.6401,"parks":[]},{"id":"gn-2100633","lat":-6.2298,"lon":155.566,"parks":[{"name":null,"ref":"way/748987259","center":[155.558734,-6.221223],"radiusM":110.4},{"name":null,"ref":"relation/21582707","center":[155.562892,-6.225452],"radiusM":78.4},{"name":null,"ref":"relation/21477584","center":[155.570091,-6.226521],"radiusM":35.9},{"name":null,"ref":"way/1565471887","center":[155.57364,-6.222486],"radiusM":53.5},{"name":null,"ref":"way/1565472104","center":[155.571283,-6.222182],"radiusM":35.7},{"name":null,"ref":"way/1566524716","center":[155.572038,-6.223971],"radiusM":53.5},{"name":null,"ref":"way/1565548472","center":[155.579555,-6.222874],"radiusM":34.6},{"name":null,"ref":"way/751267110","center":[155.568404,-6.229286],"radiusM":30.3}]}],"spot":[{"cityId":"gn-2088122","name":null,"ref":"way/974556628","radiusM":28.1,"clearanceM":15,"label":"way/974556628","why":"smallest radius"},{"cityId":"gn-2088163","name":"Memorial Park","ref":"way/1381144475","radiusM":28.4,"clearanceM":15,"label":"Memorial Park","why":"smallest radius"},{"cityId":"gn-2090990","name":null,"ref":"way/1007846052","radiusM":28.5,"clearanceM":15,"label":"way/1007846052","why":"smallest radius"},{"cityId":"gn-2090990","name":null,"ref":"way/984551852","radiusM":28.8,"clearanceM":15,"label":"way/984551852","why":"smallest radius"},{"cityId":"gn-2098329","name":null,"ref":"way/1483366512","radiusM":28.9,"clearanceM":15,"label":"way/1483366512","why":"smallest radius"},{"cityId":"gn-2088122","name":null,"ref":"way/25158959","radiusM":30.9,"clearanceM":15,"label":"way/25158959","why":"closest to an excluded feature"},{"cityId":"gn-2088122","name":null,"ref":"way/812671579","radiusM":34.9,"clearanceM":15,"label":"way/812671579","why":"closest to an excluded feature"},{"cityId":"gn-2088122","name":null,"ref":"way/969452983","radiusM":69.4,"clearanceM":15,"label":"way/969452983","why":"closest to an excluded feature"},{"cityId":"gn-2088122","name":null,"ref":"way/974552632","radiusM":41.5,"clearanceM":15,"label":"way/974552632","why":"closest to an excluded feature"},{"cityId":"gn-2088163","name":"Doreen Park","ref":"way/1381144473","radiusM":56.2,"clearanceM":15,"label":"Doreen Park","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

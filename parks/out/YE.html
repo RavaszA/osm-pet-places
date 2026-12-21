@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - YE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Yemen (YE)</h1>
+ <div>25 cities, 36 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-415189","lat":12.7796,"lon":45.0385,"parks":[{"name":null,"ref":"way/1258225430","center":[45.039557,12.7899],"radiusM":65.1},{"name":"دوار خورماكسار","ref":"way/1560616513","center":[45.028167,12.804968],"radiusM":34.4}]},{"id":"gn-69426","lat":13.1287,"lon":45.3807,"parks":[]},{"id":"gn-69500","lat":14.1951,"lon":43.3152,"parks":[]},{"id":"gn-69559","lat":14.298,"lon":44.378,"parks":[]},{"id":"gn-70225","lat":13.5795,"lon":44.0209,"parks":[]},{"id":"gn-70979","lat":15.1718,"lon":44.3244,"parks":[]},{"id":"gn-71137","lat":15.3545,"lon":44.2065,"parks":[{"name":"حديقة السبعين","ref":"way/24465422","center":[44.201873,15.32543],"radiusM":157.8},{"name":"حديقة الثورة","ref":"way/237752925","center":[44.211338,15.386228],"radiusM":118.9},{"name":"منتزه عطان","ref":"way/235748432","center":[44.176397,15.332817],"radiusM":83.5},{"name":"منتجع فرح لاند","ref":"way/237755720","center":[44.155292,15.338646],"radiusM":92.5},{"name":null,"ref":"way/205594977","center":[44.190314,15.374942],"radiusM":52.7},{"name":null,"ref":"way/554686171","center":[44.206193,15.323883],"radiusM":57.6},{"name":null,"ref":"way/333920407","center":[44.213725,15.348428],"radiusM":50.4},{"name":null,"ref":"way/45399235","center":[44.211099,15.358352],"radiusM":63.1},{"name":"حديقة الوحدة","ref":"way/118740644","center":[44.178026,15.334704],"radiusM":62.7},{"name":null,"ref":"way/45399240","center":[44.213008,15.357726],"radiusM":44.9}]},{"id":"gn-71273","lat":15.3164,"lon":44.3088,"parks":[]},{"id":"gn-71334","lat":16.9402,"lon":43.7639,"parks":[{"name":"حفرنجوم","ref":"relation/17177821","center":[43.76039,16.942767],"radiusM":58.4},{"name":null,"ref":"way/1248086694","center":[43.748607,16.933991],"radiusM":47.3}]},{"id":"gn-72968","lat":15.4625,"lon":45.3258,"parks":[{"name":"حديقة ماريب","ref":"way/904901041","center":[45.321384,15.458991],"radiusM":39.1}]},{"id":"gn-73560","lat":13.0567,"lon":44.8819,"parks":[{"name":null,"ref":"way/791482528","center":[44.86324,13.064151],"radiusM":53.8},{"name":null,"ref":"way/790187496","center":[44.867582,13.06583],"radiusM":62},{"name":null,"ref":"way/791482497","center":[44.867943,13.066925],"radiusM":51},{"name":null,"ref":"way/791482501","center":[44.866371,13.063708],"radiusM":32.4},{"name":null,"ref":"way/790202570","center":[44.865946,13.065236],"radiusM":33.6}]},{"id":"gn-74477","lat":13.9667,"lon":44.1833,"parks":[]},{"id":"gn-75337","lat":15.6943,"lon":43.6058,"parks":[]},{"id":"gn-75618","lat":14.7761,"lon":49.3661,"parks":[{"name":"منتزه الحسينيه","ref":"way/708033114","center":[49.373906,14.782056],"radiusM":39.8}]},{"id":"gn-76154","lat":13.8345,"lon":44.1147,"parks":[]},{"id":"gn-76184","lat":14.5427,"lon":44.4051,"parks":[{"name":null,"ref":"way/784123163","center":[44.390713,14.568146],"radiusM":70},{"name":null,"ref":"way/776435680","center":[44.399375,14.546011],"radiusM":40.1}]},{"id":"gn-76991","lat":14.5164,"lon":43.3245,"parks":[]},{"id":"gn-77408","lat":15.059,"lon":43.2873,"parks":[]},{"id":"gn-77726","lat":14.5377,"lon":46.8319,"parks":[]},{"id":"gn-78428","lat":15.6594,"lon":43.9439,"parks":[{"name":"محمية عمران الطبيعيه","ref":"way/1410847325","center":[43.926494,15.64308],"radiusM":634.2}]},{"id":"gn-78751","lat":13.3181,"lon":43.2499,"parks":[{"name":"منتزه الاكحلي","ref":"way/1431812013","center":[43.24188,13.312904],"radiusM":118},{"name":"منتزه العين","ref":"way/1441523457","center":[43.244364,13.329176],"radiusM":63.3}]},{"id":"gn-78754","lat":14.5425,"lon":49.1242,"parks":[]},{"id":"gn-79415","lat":14.7978,"lon":42.9545,"parks":[{"name":"الحديقة العامة","ref":"way/1192694958","center":[42.975948,14.784125],"radiusM":80.6},{"name":"حديقة الشعب","ref":"way/172716646","center":[42.943359,14.801392],"radiusM":41},{"name":"ملاهي أرض الأحلام","ref":"way/1192675212","center":[42.93055,14.810433],"radiusM":75.7},{"name":null,"ref":"way/172716282","center":[42.959717,14.816344],"radiusM":35.2},{"name":null,"ref":"way/486400420","center":[42.956402,14.739624],"radiusM":30.5},{"name":null,"ref":"way/172716648","center":[42.930905,14.806836],"radiusM":33.8},{"name":null,"ref":"way/172716647","center":[42.932968,14.808762],"radiusM":35.9},{"name":null,"ref":"way/486400425","center":[42.956413,14.736906],"radiusM":29.7},{"name":null,"ref":"way/1560852243","center":[42.979529,14.77584],"radiusM":47.2},{"name":"دوار الجمال","ref":"way/1560852242","center":[42.958071,14.753144],"radiusM":46.1}]},{"id":"gn-79455","lat":16.1641,"lon":44.7769,"parks":[]},{"id":"gn-79836","lat":13.9852,"lon":45.5727,"parks":[]}],"spot":[{"cityId":"gn-79415","name":null,"ref":"way/486400425","radiusM":29.7,"clearanceM":15,"label":"way/486400425","why":"smallest radius"},{"cityId":"gn-79415","name":null,"ref":"way/486400420","radiusM":30.5,"clearanceM":15,"label":"way/486400420","why":"smallest radius"},{"cityId":"gn-73560","name":null,"ref":"way/791482501","radiusM":32.4,"clearanceM":15,"label":"way/791482501","why":"smallest radius"},{"cityId":"gn-73560","name":null,"ref":"way/790202570","radiusM":33.6,"clearanceM":48.9,"label":"way/790202570","why":"smallest radius"},{"cityId":"gn-79415","name":null,"ref":"way/172716648","radiusM":33.8,"clearanceM":15,"label":"way/172716648","why":"smallest radius"},{"cityId":"gn-415189","name":null,"ref":"way/1258225430","radiusM":65.1,"clearanceM":15,"label":"way/1258225430","why":"closest to an excluded feature"},{"cityId":"gn-415189","name":"دوار خورماكسار","ref":"way/1560616513","radiusM":34.4,"clearanceM":15,"label":"دوار خورماكسار","why":"closest to an excluded feature"},{"cityId":"gn-71137","name":null,"ref":"way/205594977","radiusM":52.7,"clearanceM":15,"label":"way/205594977","why":"closest to an excluded feature"},{"cityId":"gn-71137","name":"منتزه عطان","ref":"way/235748432","radiusM":83.5,"clearanceM":15,"label":"منتزه عطان","why":"closest to an excluded feature"},{"cityId":"gn-71137","name":"حديقة الثورة","ref":"way/237752925","radiusM":118.9,"clearanceM":15,"label":"حديقة الثورة","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

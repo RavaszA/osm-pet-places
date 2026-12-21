@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "country": "NP",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1282616": [
+      {"name":null,"center":[83.75635,27.963855],"radiusM":183.7,"source":"osm","ref":"way/905018684"},
+      {"name":null,"center":[83.744677,27.977812],"radiusM":59.3,"source":"osm","ref":"way/902224760"},
+      {"name":null,"center":[83.74691,27.976549],"radiusM":59.9,"source":"osm","ref":"way/902236336"}
+    ],
+    "gn-1282635": [
+      {"name":null,"center":[82.299358,28.115137],"radiusM":113.6,"source":"osm","ref":"way/835490681"},
+      {"name":null,"center":[82.303351,28.121634],"radiusM":62.7,"source":"osm","ref":"way/897362402"},
+      {"name":"राप्ति शान्ति पार्क","center":[82.317856,28.145991],"radiusM":33.1,"source":"osm","ref":"way/806469680"},
+      {"name":null,"center":[82.296159,28.147211],"radiusM":83.6,"source":"osm","ref":"way/888394980"},
+      {"name":null,"center":[82.300048,28.150365],"radiusM":56.1,"source":"osm","ref":"way/888394981"},
+      {"name":null,"center":[82.291185,28.144077],"radiusM":28.3,"source":"osm","ref":"way/888394979"},
+      {"name":null,"center":[82.305848,28.130866],"radiusM":88.5,"source":"osm","ref":"way/899956440"},
+      {"name":null,"center":[82.314974,28.128591],"radiusM":57.6,"source":"osm","ref":"way/890127837"},
+      {"name":null,"center":[82.291453,28.114729],"radiusM":30.7,"source":"osm","ref":"way/816750595"}
+    ],
+    "gn-1282666": [
+      {"name":null,"center":[81.099232,28.526896],"radiusM":69.7,"source":"osm","ref":"way/951929747"},
+      {"name":null,"center":[81.120938,28.525983],"radiusM":65.9,"source":"osm","ref":"way/951932507"},
+      {"name":null,"center":[81.122694,28.5251],"radiusM":63.4,"source":"osm","ref":"way/951932506"},
+      {"name":null,"center":[81.119754,28.536914],"radiusM":36.8,"source":"osm","ref":"way/1062313316"}
+    ],
+    "gn-1282714": [
+      {"name":null,"center":[83.522368,27.853053],"radiusM":154.5,"source":"osm","ref":"way/1286784316"},
+      {"name":null,"center":[83.532011,27.861726],"radiusM":196.5,"source":"osm","ref":"way/1288645873"},
+      {"name":null,"center":[83.568949,27.875372],"radiusM":113.3,"source":"osm","ref":"way/1284881069"},
+      {"name":null,"center":[83.553612,27.863889],"radiusM":97.2,"source":"osm","ref":"way/1286865946"},
+      {"name":null,"center":[83.525464,27.865813],"radiusM":156.9,"source":"osm","ref":"way/1286791858"},
+      {"name":null,"center":[83.52192,27.869692],"radiusM":98,"source":"osm","ref":"way/1286046204"},
+      {"name":null,"center":[83.566411,27.866888],"radiusM":65.7,"source":"osm","ref":"way/1284863040"},
+      {"name":null,"center":[83.529153,27.86205],"radiusM":84.2,"source":"osm","ref":"way/1286791856"},
+      {"name":null,"center":[83.553016,27.849037],"radiusM":51.6,"source":"osm","ref":"way/1286873287"},
+      {"name":null,"center":[83.536811,27.868954],"radiusM":43.9,"source":"osm","ref":"way/1286877021"}
+    ],
+    "gn-1282770": [
+      {"name":null,"center":[86.183689,26.647883],"radiusM":80.7,"source":"osm","ref":"way/949978521"},
+      {"name":null,"center":[86.192834,26.644631],"radiusM":52.1,"source":"osm","ref":"way/957841052"},
+      {"name":null,"center":[86.201304,26.675428],"radiusM":28.3,"source":"osm","ref":"way/1016785769"},
+      {"name":null,"center":[86.190356,26.646804],"radiusM":33.1,"source":"osm","ref":"way/958104534"}
+    ],
+    "gn-1282884": [
+      {"name":null,"center":[86.733225,26.546345],"radiusM":60.4,"source":"osm","ref":"way/496407110"},
+      {"name":null,"center":[86.765349,26.554816],"radiusM":68.9,"source":"osm","ref":"way/496407131"},
+      {"name":null,"center":[86.762568,26.549522],"radiusM":49.3,"source":"osm","ref":"way/496407136"},
+      {"name":null,"center":[86.767927,26.536569],"radiusM":31.6,"source":"osm","ref":"way/496407107"},
+      {"name":null,"center":[86.765941,26.550032],"radiusM":43,"source":"osm","ref":"way/496407099"},
+      {"name":null,"center":[86.769238,26.537074],"radiusM":43.1,"source":"osm","ref":"way/496407082"},
+      {"name":null,"center":[86.744505,26.549252],"radiusM":41.3,"source":"osm","ref":"way/496407135"},
+      {"name":null,"center":[86.744499,26.55104],"radiusM":30.9,"source":"osm","ref":"way/496407091"}
+    ],
+    "gn-1282898": [
+      {"name":"अन्‍नपूर्ण संरक्षण क्षेत्र","center":[83.934776,28.302145],"radiusM":278.8,"source":"osm","ref":"relation/4497739"},
+      {"name":null,"center":[84.009108,28.275383],"radiusM":116.1,"source":"osm","ref":"way/1039806616"},
+      {"name":null,"center":[83.984861,28.294864],"radiusM":106.9,"source":"osm","ref":"way/1030312260"},
+      {"name":null,"center":[83.977996,28.228372],"radiusM":61.2,"source":"osm","ref":"way/25375502"},
+      {"name":null,"center":[83.953967,28.274827],"radiusM":42.4,"source":"osm","ref":"way/1040756392"},
+      {"name":null,"center":[83.96999,28.300253],"radiusM":64.3,"source":"osm","ref":"way/1030852853"},
+      {"name":null,"center":[84.021667,28.278893],"radiusM":65.3,"source":"osm","ref":"way/1039809453"},
+      {"name":null,"center":[83.974465,28.305206],"radiusM":71.1,"source":"osm","ref":"way/1029225387"},
+      {"name":null,"center":[83.985762,28.271516],"radiusM":54.8,"source":"osm","ref":"way/1040451189"},
+      {"name":null,"center":[83.985808,28.268792],"radiusM":38.5,"source":"osm","ref":"way/1040451186"}
+    ],
+    "gn-1282931": [
+      {"name":"Mal Pokhari","center":[85.2962,27.671216],"radiusM":121.3,"source":"osm","ref":"way/201246935"},
+      {"name":null,"center":[85.289073,27.647868],"radiusM":66.1,"source":"osm","ref":"way/347186785"},
+      {"name":null,"center":[85.350669,27.679813],"radiusM":46.2,"source":"osm","ref":"way/757110789"},
+      {"name":"balkumari dhal plan","center":[85.33727,27.674387],"radiusM":92.2,"source":"osm","ref":"way/185941762"},
+      {"name":null,"center":[85.35257,27.683683],"radiusM":36,"source":"osm","ref":"way/1557496094"},
+      {"name":"UN Park (way/301887470)","center":[85.325768,27.685656],"radiusM":50.2,"source":"osm","ref":"way/301887470"},
+      {"name":"Tinkune","center":[85.348741,27.68531],"radiusM":58.8,"source":"osm","ref":"way/120031045"}
+    ],
+    "gn-1282950": [],
+    "gn-1283082": [
+      {"name":null,"center":[85.546662,26.865319],"radiusM":67.3,"source":"osm","ref":"relation/19868551"},
+      {"name":null,"center":[85.547807,26.849313],"radiusM":50.9,"source":"osm","ref":"way/1452589138"},
+      {"name":null,"center":[85.547911,26.838036],"radiusM":52.6,"source":"osm","ref":"way/1452378458"},
+      {"name":null,"center":[85.536401,26.863529],"radiusM":28.8,"source":"osm","ref":"way/1452812048"},
+      {"name":null,"center":[85.550656,26.846761],"radiusM":49.3,"source":"osm","ref":"way/1452589131"},
+      {"name":null,"center":[85.536488,26.859475],"radiusM":42.1,"source":"osm","ref":"way/1451903175"},
+      {"name":null,"center":[85.545872,26.868578],"radiusM":38.4,"source":"osm","ref":"way/1452671428"},
+      {"name":null,"center":[85.545907,26.838708],"radiusM":40.9,"source":"osm","ref":"way/1452378457"},
+      {"name":null,"center":[85.549983,26.848167],"radiusM":43.5,"source":"osm","ref":"way/1452589136"}
+    ],
+    "gn-1283095": [
+      {"name":null,"center":[80.186839,28.975443],"radiusM":51.8,"source":"osm","ref":"way/1310982344"},
+      {"name":null,"center":[80.185881,28.969506],"radiusM":64.3,"source":"osm","ref":"way/1310982342"},
+      {"name":"Mahendranagar Park","center":[80.178165,28.963221],"radiusM":53.1,"source":"osm","ref":"way/249854445"},
+      {"name":null,"center":[80.182805,28.979371],"radiusM":44.8,"source":"osm","ref":"way/1310986103"},
+      {"name":null,"center":[80.17526,28.982677],"radiusM":30.7,"source":"osm","ref":"way/1311149671"},
+      {"name":null,"center":[80.177168,28.982769],"radiusM":40.2,"source":"osm","ref":"way/1311163179"},
+      {"name":null,"center":[80.186057,28.97252],"radiusM":29.8,"source":"osm","ref":"way/1310982343"},
+      {"name":null,"center":[80.178887,28.982073],"radiusM":30.3,"source":"osm","ref":"way/1311163774"}
+    ],
+    "gn-1283161": [],
+    "gn-1283190": [
+      {"name":null,"center":[85.27389,27.660853],"radiusM":147.7,"source":"osm","ref":"way/1053826222"},
+      {"name":"Play Ground or Common land","center":[85.273276,27.687198],"radiusM":43.5,"source":"osm","ref":"way/435254338"},
+      {"name":null,"center":[85.296962,27.667019],"radiusM":48.5,"source":"osm","ref":"way/322204031"},
+      {"name":null,"center":[85.273252,27.688168],"radiusM":41.8,"source":"osm","ref":"way/303571455"},
+      {"name":null,"center":[85.270331,27.689237],"radiusM":33,"source":"osm","ref":"way/1276158475"}
+    ],
+    "gn-1283217": [],
+    "gn-1283240": [
+      {"name":"Yagyadol (Jagdol) Community Forest","center":[85.38247,27.742501],"radiusM":66,"source":"osm","ref":"way/311542207"},
+      {"name":null,"center":[85.36516,27.707733],"radiusM":55.7,"source":"osm","ref":"way/736369693"},
+      {"name":"Tundikhel","center":[85.315453,27.701204],"radiusM":90.2,"source":"osm","ref":"way/184884797"},
+      {"name":null,"center":[85.283669,27.705708],"radiusM":93.2,"source":"osm","ref":"way/207269335"}
+    ],
+    "gn-1283318": [
+      {"name":"Barah Bigah","center":[85.923773,26.737748],"radiusM":81.1,"source":"osm","ref":"way/312542749"},
+      {"name":null,"center":[85.916681,26.710458],"radiusM":62.5,"source":"osm","ref":"way/966097346"},
+      {"name":null,"center":[85.911174,26.738292],"radiusM":54.9,"source":"osm","ref":"way/964494227"},
+      {"name":null,"center":[85.911129,26.718949],"radiusM":79.3,"source":"osm","ref":"relation/12978580"},
+      {"name":null,"center":[85.906964,26.727295],"radiusM":93.1,"source":"osm","ref":"way/964905821"},
+      {"name":null,"center":[85.917801,26.755373],"radiusM":70.4,"source":"osm","ref":"relation/12948864"},
+      {"name":null,"center":[85.908355,26.71964],"radiusM":66.5,"source":"osm","ref":"way/964873521"},
+      {"name":null,"center":[85.916616,26.752635],"radiusM":63.6,"source":"osm","ref":"way/969573074"},
+      {"name":null,"center":[85.908357,26.721479],"radiusM":59.7,"source":"osm","ref":"way/964873522"},
+      {"name":null,"center":[85.929671,26.723946],"radiusM":57.4,"source":"osm","ref":"way/965578602"}
+    ],
+    "gn-1283323": [
+      {"name":null,"center":[85.789668,26.627338],"radiusM":61.3,"source":"osm","ref":"way/902569261"}
+    ],
+    "gn-1283329": [
+      {"name":null,"center":[87.292787,26.657117],"radiusM":47.7,"source":"osm","ref":"way/596935683"},
+      {"name":null,"center":[87.296877,26.654263],"radiusM":37.5,"source":"osm","ref":"way/596935691"},
+      {"name":null,"center":[87.28619,26.660683],"radiusM":38,"source":"osm","ref":"way/597486848"}
+    ],
+    "gn-1283333": [],
+    "gn-1283339": [
+      {"name":"Hupra Chaur","center":[85.033679,27.423069],"radiusM":80.7,"source":"osm","ref":"way/235776262"}
+    ],
+    "gn-1283368": [
+      {"name":null,"center":[81.361746,28.196107],"radiusM":198,"source":"osm","ref":"way/938530317"},
+      {"name":null,"center":[81.368837,28.202945],"radiusM":117.9,"source":"osm","ref":"way/940936039"},
+      {"name":null,"center":[81.366785,28.195535],"radiusM":191.9,"source":"osm","ref":"way/940942048"},
+      {"name":null,"center":[81.367706,28.21081],"radiusM":159.3,"source":"osm","ref":"way/940929695"},
+      {"name":null,"center":[81.365229,28.218128],"radiusM":123.6,"source":"osm","ref":"way/940931020"}
+    ],
+    "gn-1283401": [
+      {"name":"Cricket Park","center":[85.275003,26.766485],"radiusM":31.1,"source":"osm","ref":"way/990181448"}
+    ],
+    "gn-1283448": [
+      {"name":null,"center":[85.552562,27.63211],"radiusM":60.7,"source":"osm","ref":"way/930467357"},
+      {"name":null,"center":[85.551255,27.633507],"radiusM":64.3,"source":"osm","ref":"way/930467358"}
+    ],
+    "gn-1283460": [
+      {"name":"Base Camp","center":[87.298401,26.834715],"radiusM":77.7,"source":"osm","ref":"way/342557294"},
+      {"name":null,"center":[87.284392,26.803931],"radiusM":28.7,"source":"osm","ref":"way/528563327"},
+      {"name":null,"center":[87.282817,26.826243],"radiusM":35,"source":"osm","ref":"way/517630843"}
+    ],
+    "gn-1283465": [
+      {"name":null,"center":[87.356124,26.970068],"radiusM":137.9,"source":"osm","ref":"way/1040738917"},
+      {"name":null,"center":[87.357744,26.975365],"radiusM":74.7,"source":"osm","ref":"way/1040738908"}
+    ],
+    "gn-1283467": [
+      {"name":null,"center":[80.593673,28.719033],"radiusM":52.7,"source":"osm","ref":"way/532226311"},
+      {"name":"Devariya Banaspati Udhyan","center":[80.619512,28.707276],"radiusM":64.9,"source":"osm","ref":"way/525598306"},
+      {"name":"Dhasharath Bhim Park (दशरथ भीम उद्यान)","center":[80.586005,28.706539],"radiusM":55.1,"source":"osm","ref":"way/428474743"}
+    ],
+    "gn-1283484": [
+      {"name":"अपि नम्पा संरक्षण क्षेत्र","center":[80.568509,29.846576],"radiusM":651.8,"source":"osm","ref":"way/1124671305"}
+    ],
+    "gn-1283496": [
+      {"name":null,"center":[81.721055,28.846285],"radiusM":44.7,"source":"osm","ref":"way/1534504989"},
+      {"name":null,"center":[81.719533,28.847305],"radiusM":44.3,"source":"osm","ref":"way/1534505200"}
+    ],
+    "gn-1283499": [],
+    "gn-1283539": [],
+    "gn-1283546": [],
+    "gn-1283562": [
+      {"name":null,"center":[83.456045,27.706315],"radiusM":89.4,"source":"osm","ref":"way/984206785"},
+      {"name":null,"center":[83.444019,27.665689],"radiusM":66.5,"source":"osm","ref":"way/981910841"},
+      {"name":null,"center":[83.445043,27.685584],"radiusM":28.8,"source":"osm","ref":"way/983202228"},
+      {"name":null,"center":[83.469958,27.68182],"radiusM":38.3,"source":"osm","ref":"way/986156868"},
+      {"name":null,"center":[83.421926,27.679082],"radiusM":38.5,"source":"osm","ref":"way/982189415"},
+      {"name":null,"center":[83.468191,27.679317],"radiusM":40.3,"source":"osm","ref":"way/983499314"},
+      {"name":null,"center":[83.482565,27.681078],"radiusM":41.5,"source":"osm","ref":"way/980667363"},
+      {"name":null,"center":[83.445353,27.667978],"radiusM":40.2,"source":"osm","ref":"way/1458938089"},
+      {"name":null,"center":[83.467355,27.682351],"radiusM":29.6,"source":"osm","ref":"way/1455397378"},
+      {"name":null,"center":[83.45385,27.669847],"radiusM":41,"source":"osm","ref":"way/1458009008"}
+    ],
+    "gn-1283581": [
+      {"name":null,"center":[84.85396,26.990027],"radiusM":60.7,"source":"osm","ref":"way/364967132"},
+      {"name":null,"center":[84.880561,27.015965],"radiusM":30.2,"source":"osm","ref":"way/222646027"}
+    ],
+    "gn-1283582": [
+      {"name":null,"center":[87.248354,26.460565],"radiusM":107.1,"source":"osm","ref":"way/520970182"},
+      {"name":null,"center":[87.256132,26.45725],"radiusM":44.8,"source":"osm","ref":"way/520970205"},
+      {"name":null,"center":[87.285366,26.467214],"radiusM":35,"source":"osm","ref":"way/969859735"},
+      {"name":null,"center":[87.280832,26.466065],"radiusM":40.1,"source":"osm","ref":"way/1531718080"},
+      {"name":"hathkhola filed","center":[87.293426,26.459396],"radiusM":34.2,"source":"osm","ref":"way/341390638"},
+      {"name":null,"center":[87.280252,26.470019],"radiusM":29.5,"source":"osm","ref":"way/969859733"},
+      {"name":null,"center":[87.280244,26.461664],"radiusM":32.1,"source":"osm","ref":"way/332261262"},
+      {"name":null,"center":[87.2887,26.464132],"radiusM":31.2,"source":"osm","ref":"way/969859736"},
+      {"name":"Degree Campus Playing Ground","center":[87.281376,26.435757],"radiusM":33.6,"source":"osm","ref":"way/912698807"}
+    ],
+    "gn-1283613": [
+      {"name":null,"center":[84.425381,27.680789],"radiusM":30.2,"source":"osm","ref":"way/827366497"},
+      {"name":"Narayani River Park","center":[84.423523,27.700353],"radiusM":49,"source":"osm","ref":"way/913456563"},
+      {"name":"Narayani Park","center":[84.424699,27.701019],"radiusM":50.7,"source":"osm","ref":"way/913458504"},
+      {"name":null,"center":[84.459319,27.656162],"radiusM":36.3,"source":"osm","ref":"way/1492169859"},
+      {"name":null,"center":[84.437048,27.676575],"radiusM":50.2,"source":"osm","ref":"way/329730378"},
+      {"name":"Guest House Ground","center":[84.435527,27.679643],"radiusM":65.5,"source":"osm","ref":"way/867751874"},
+      {"name":null,"center":[84.432598,27.704171],"radiusM":33.5,"source":"osm","ref":"way/813115773"},
+      {"name":null,"center":[84.405532,27.664348],"radiusM":41.6,"source":"osm","ref":"way/822327135"},
+      {"name":null,"center":[84.414067,27.689078],"radiusM":35.8,"source":"osm","ref":"way/812505136"},
+      {"name":null,"center":[84.436775,27.709449],"radiusM":44.8,"source":"osm","ref":"way/795222118"}
+    ],
+    "gn-1283621": [
+      {"name":null,"center":[83.427568,27.503401],"radiusM":150.7,"source":"osm","ref":"way/1543210951"},
+      {"name":"Aalu Bari","center":[83.451791,27.483015],"radiusM":41.8,"source":"osm","ref":"way/1137985434"},
+      {"name":"Lumbini Amusement Park & Resort","center":[83.46391,27.486823],"radiusM":72.6,"source":"osm","ref":"way/1274568519"},
+      {"name":null,"center":[83.425093,27.50352],"radiusM":40.4,"source":"osm","ref":"way/1543210928"}
+    ],
+    "gn-1283628": [],
+    "gn-1283679": [
+      {"name":null,"center":[85.523448,27.63952],"radiusM":29.5,"source":"osm","ref":"way/1083967716"}
+    ],
+    "gn-1283711": [
+      {"name":null,"center":[83.579129,28.272408],"radiusM":60.6,"source":"osm","ref":"way/1016500175"},
+      {"name":null,"center":[83.580327,28.276501],"radiusM":85,"source":"osm","ref":"way/1009559108"},
+      {"name":null,"center":[83.603362,28.277074],"radiusM":81.9,"source":"osm","ref":"way/1012762271"},
+      {"name":null,"center":[83.599952,28.284001],"radiusM":43.6,"source":"osm","ref":"way/1012753172"},
+      {"name":null,"center":[83.606497,28.284297],"radiusM":77,"source":"osm","ref":"way/1012757324"},
+      {"name":null,"center":[83.597928,28.279872],"radiusM":65.6,"source":"osm","ref":"way/1012754344"}
+    ],
+    "gn-6254843": [
+      {"name":"बुलबुले ताल पार्क","center":[81.620695,28.583826],"radiusM":82.8,"source":"osm","ref":"relation/17605551"},
+      {"name":null,"center":[81.591254,28.604942],"radiusM":154.9,"source":"osm","ref":"way/1016177836"},
+      {"name":null,"center":[81.628292,28.595348],"radiusM":77.3,"source":"osm","ref":"way/1173858273"},
+      {"name":"Khulamanch - openspace","center":[81.622363,28.59644],"radiusM":77.3,"source":"osm","ref":"way/210195517"},
+      {"name":"खुल्ला मैदान","center":[81.623521,28.593827],"radiusM":82.8,"source":"osm","ref":"way/1053938090"},
+      {"name":null,"center":[81.622489,28.59143],"radiusM":31.6,"source":"osm","ref":"way/1053938088"},
+      {"name":null,"center":[81.620051,28.59949],"radiusM":70.8,"source":"osm","ref":"way/1173852430"},
+      {"name":"Open Space-Mitra tole","center":[81.61765,28.606364],"radiusM":57.4,"source":"osm","ref":"way/1003872062"},
+      {"name":null,"center":[81.58582,28.604777],"radiusM":50.2,"source":"osm","ref":"way/1176085529"},
+      {"name":null,"center":[81.623696,28.598475],"radiusM":50.5,"source":"osm","ref":"way/837594666"}
+    ],
+    "gn-6254845": [],
+    "gn-6941099": [
+      {"name":"Mero Planet","center":[81.619513,28.032616],"radiusM":30.5,"source":"osm","ref":"way/1118925567"},
+      {"name":null,"center":[81.603939,28.027362],"radiusM":36.8,"source":"osm","ref":"way/1236029929"},
+      {"name":"Hadiya baba area","center":[81.63882,28.057576],"radiusM":36.6,"source":"osm","ref":"way/965346522"},
+      {"name":"Aap Bageya","center":[81.616715,28.060109],"radiusM":38.2,"source":"osm","ref":"way/555753289"},
+      {"name":null,"center":[81.630345,28.075855],"radiusM":30.3,"source":"osm","ref":"way/1500999585"}
+    ],
+    "gn-7963596": [],
+    "gn-7997918": [],
+    "gn-8410807": [
+      {"name":"Picnic Spot","center":[86.68874,26.773588],"radiusM":93.2,"source":"osm","ref":"way/776923269"},
+      {"name":"Swamik park","center":[86.697103,26.793162],"radiusM":37.4,"source":"osm","ref":"way/276184474"}
+    ],
+    "gn-8411054": [
+      {"name":null,"center":[85.407218,27.673269],"radiusM":84.9,"source":"osm","ref":"way/203686192"},
+      {"name":null,"center":[85.385761,27.674226],"radiusM":29,"source":"osm","ref":"way/1221378496"},
+      {"name":null,"center":[85.377559,27.682646],"radiusM":31.7,"source":"osm","ref":"way/215097636"}
+    ]
+  }
+}

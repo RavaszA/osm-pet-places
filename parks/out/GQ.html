@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - GQ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Equatorial Guinea (GQ)</h1>
+ <div>5 cities, 13 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-2309332","lat":2.1522,"lon":11.3301,"parks":[]},{"id":"gn-2309527","lat":3.7558,"lon":8.7817,"parks":[{"name":null,"ref":"way/1361673659","center":[8.78892,3.730132],"radiusM":61.9},{"name":null,"ref":"way/1361218621","center":[8.756666,3.758175],"radiusM":37.1},{"name":null,"ref":"way/1360210778","center":[8.759254,3.754294],"radiusM":49.5},{"name":null,"ref":"way/1360210808","center":[8.759694,3.756817],"radiusM":33.4},{"name":null,"ref":"way/1361673657","center":[8.787277,3.728333],"radiusM":29.5},{"name":null,"ref":"way/1360210777","center":[8.763382,3.752085],"radiusM":61},{"name":null,"ref":"way/1361673648","center":[8.801054,3.740727],"radiusM":31.2},{"name":null,"ref":"way/995921939","center":[8.768373,3.733542],"radiusM":56.4},{"name":null,"ref":"way/1360210797","center":[8.775327,3.75509],"radiusM":30.1},{"name":"Parque de Alcaide","ref":"way/638398364","center":[8.788995,3.744402],"radiusM":47.7}]},{"id":"gn-2310046","lat":1.8639,"lon":9.7658,"parks":[{"name":"Bata Park","ref":"way/1371880443","center":[9.76964,1.870443],"radiusM":42.1},{"name":null,"ref":"way/1371880444","center":[9.77066,1.870409],"radiusM":40.6},{"name":null,"ref":"way/867145635","center":[9.783721,1.867243],"radiusM":39.3}]},{"id":"gn-2310309","lat":1.8658,"lon":10.7689,"parks":[]},{"id":"gn-2310547","lat":1.2968,"lon":10.9369,"parks":[]}],"spot":[{"cityId":"gn-2309527","name":null,"ref":"way/1361673657","radiusM":29.5,"clearanceM":15,"label":"way/1361673657","why":"smallest radius"},{"cityId":"gn-2309527","name":null,"ref":"way/1360210797","radiusM":30.1,"clearanceM":15,"label":"way/1360210797","why":"smallest radius"},{"cityId":"gn-2309527","name":null,"ref":"way/1361673648","radiusM":31.2,"clearanceM":15,"label":"way/1361673648","why":"smallest radius"},{"cityId":"gn-2309527","name":null,"ref":"way/1360210808","radiusM":33.4,"clearanceM":15,"label":"way/1360210808","why":"smallest radius"},{"cityId":"gn-2309527","name":null,"ref":"way/1361218621","radiusM":37.1,"clearanceM":15,"label":"way/1361218621","why":"smallest radius"},{"cityId":"gn-2309527","name":null,"ref":"way/1360210777","radiusM":61,"clearanceM":15,"label":"way/1360210777","why":"closest to an excluded feature"},{"cityId":"gn-2309527","name":"Parque de Alcaide","ref":"way/638398364","radiusM":47.7,"clearanceM":15,"label":"Parque de Alcaide","why":"closest to an excluded feature"},{"cityId":"gn-2309527","name":null,"ref":"way/995921939","radiusM":56.4,"clearanceM":15,"label":"way/995921939","why":"closest to an excluded feature"},{"cityId":"gn-2310046","name":"Bata Park","ref":"way/1371880443","radiusM":42.1,"clearanceM":15,"label":"Bata Park","why":"closest to an excluded feature"},{"cityId":"gn-2310046","name":null,"ref":"way/1371880444","radiusM":40.6,"clearanceM":15,"label":"way/1371880444","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

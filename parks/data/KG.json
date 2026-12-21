@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "country": "KG",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1222562": [],
+    "gn-1222662": [
+      {"name":null,"center":[69.552545,39.828831],"radiusM":192,"source":"osm","ref":"way/175050562"},
+      {"name":"Садыков Самат","center":[69.528582,39.837037],"radiusM":34.7,"source":"osm","ref":"way/909468756"}
+    ],
+    "gn-1527004": [
+      {"name":null,"center":[76.171958,42.442829],"radiusM":377.9,"source":"osm","ref":"relation/15623566"},
+      {"name":"Ысык-Көл мамлекеттик коругу","center":[76.189333,42.44245],"radiusM":146.8,"source":"osm","ref":"relation/20999537"},
+      {"name":null,"center":[76.182376,42.448757],"radiusM":81.1,"source":"osm","ref":"relation/16108954"},
+      {"name":null,"center":[76.176412,42.458913],"radiusM":46,"source":"osm","ref":"way/182080704"},
+      {"name":null,"center":[76.163523,42.454267],"radiusM":42,"source":"osm","ref":"way/182080676"},
+      {"name":null,"center":[76.19616,42.458225],"radiusM":29,"source":"osm","ref":"way/182080677"},
+      {"name":null,"center":[76.206707,42.459318],"radiusM":39.1,"source":"osm","ref":"way/182080705"},
+      {"name":null,"center":[76.190009,42.455903],"radiusM":31.2,"source":"osm","ref":"way/784277482"}
+    ],
+    "gn-1527030": [
+      {"name":null,"center":[74.437349,42.884956],"radiusM":276.3,"source":"osm","ref":"way/168542051"},
+      {"name":null,"center":[74.422234,42.881801],"radiusM":139,"source":"osm","ref":"way/168542074"},
+      {"name":null,"center":[74.424653,42.890337],"radiusM":63.8,"source":"osm","ref":"way/168542086"},
+      {"name":null,"center":[74.422398,42.889759],"radiusM":40.6,"source":"osm","ref":"way/168542007"}
+    ],
+    "gn-1527199": [
+      {"name":"Алижан Ибрагимов атындагы парк","center":[75.310563,42.831056],"radiusM":182.2,"source":"osm","ref":"way/1103141438"},
+      {"name":null,"center":[75.285085,42.847446],"radiusM":47.4,"source":"osm","ref":"way/156898539"},
+      {"name":"Городской парк","center":[75.295872,42.838056],"radiusM":64.8,"source":"osm","ref":"way/156897880"},
+      {"name":null,"center":[75.289207,42.828424],"radiusM":69.2,"source":"osm","ref":"way/163960818"},
+      {"name":null,"center":[75.317813,42.822859],"radiusM":36.3,"source":"osm","ref":"way/163525517"},
+      {"name":null,"center":[75.312549,42.844112],"radiusM":38.2,"source":"osm","ref":"way/163525596"},
+      {"name":null,"center":[75.3007,42.837803],"radiusM":32.4,"source":"osm","ref":"way/170833860"}
+    ],
+    "gn-1527260": [
+      {"name":null,"center":[72.224909,41.345081],"radiusM":87.5,"source":"osm","ref":"way/218049143"}
+    ],
+    "gn-1527299": [
+      {"name":null,"center":[72.254827,42.530065],"radiusM":175.6,"source":"osm","ref":"way/1530948877"},
+      {"name":"Баатырлар чейил багы","center":[72.248007,42.523424],"radiusM":85.1,"source":"osm","ref":"way/423886730"}
+    ],
+    "gn-1527317": [
+      {"name":null,"center":[72.925335,40.908161],"radiusM":74.3,"source":"osm","ref":"way/1026064305"},
+      {"name":null,"center":[72.911151,40.901467],"radiusM":52.4,"source":"osm","ref":"way/996593528"}
+    ],
+    "gn-1527497": [
+      {"name":null,"center":[78.016181,42.358296],"radiusM":189.8,"source":"osm","ref":"way/345649109"}
+    ],
+    "gn-1527513": [
+      {"name":"Ясси заказниги","center":[73.326686,40.783662],"radiusM":110.8,"source":"osm","ref":"way/1530896329"},
+      {"name":null,"center":[73.289105,40.764144],"radiusM":54.6,"source":"osm","ref":"way/442453278"},
+      {"name":"Парк Орто-Коргон","center":[73.291455,40.764139],"radiusM":37.1,"source":"osm","ref":"way/442453277"}
+    ],
+    "gn-1527534": [
+      {"name":"Священная гора Сулайман-Тоо","center":[72.783236,40.53111],"radiusM":266.3,"source":"osm","ref":"relation/18716358"},
+      {"name":null,"center":[72.823064,40.516291],"radiusM":114.1,"source":"osm","ref":"way/168151013"},
+      {"name":"Алишер Набайы сейил багы","center":[72.797692,40.533831],"radiusM":65.6,"source":"osm","ref":"way/70884811"},
+      {"name":null,"center":[72.822591,40.517996],"radiusM":69.1,"source":"osm","ref":"way/429226666"},
+      {"name":"Токтогул Сатылганов багы","center":[72.806785,40.518565],"radiusM":75.9,"source":"osm","ref":"way/440066771"},
+      {"name":null,"center":[72.813278,40.532167],"radiusM":68.3,"source":"osm","ref":"way/168148838"},
+      {"name":"Ак-Буура үй-бүлөлүк паркы","center":[72.820961,40.501525],"radiusM":39.4,"source":"osm","ref":"way/1419376361"},
+      {"name":null,"center":[72.779675,40.509941],"radiusM":50.7,"source":"osm","ref":"way/194936449"},
+      {"name":null,"center":[72.802169,40.5197],"radiusM":36.9,"source":"osm","ref":"way/439788944"},
+      {"name":"Сквер Алымбека Датка","center":[72.793739,40.530171],"radiusM":53.6,"source":"osm","ref":"way/1186456955"}
+    ],
+    "gn-1527592": [
+      {"name":"Парк Победы","center":[76.019602,41.431036],"radiusM":37.3,"source":"osm","ref":"way/169444338"},
+      {"name":null,"center":[76.017325,41.428675],"radiusM":44,"source":"osm","ref":"way/216809165"},
+      {"name":null,"center":[76.003814,41.426233],"radiusM":54.6,"source":"osm","ref":"way/169433185"},
+      {"name":"территория гостиницы \"Ала-Тоо\"","center":[76.002394,41.428489],"radiusM":29.1,"source":"osm","ref":"way/411006453"},
+      {"name":null,"center":[76.005518,41.423666],"radiusM":35.5,"source":"osm","ref":"way/169439340"}
+    ],
+    "gn-1527689": [
+      {"name":null,"center":[72.640696,41.065155],"radiusM":96,"source":"osm","ref":"way/223238839"}
+    ],
+    "gn-1527690": [],
+    "gn-1527719": [],
+    "gn-1527903": [
+      {"name":null,"center":[72.483148,41.038795],"radiusM":54.5,"source":"osm","ref":"way/222136363"},
+      {"name":"сквер им.Айтматова","center":[72.483664,41.036091],"radiusM":30.4,"source":"osm","ref":"way/222131749"}
+    ],
+    "gn-1528091": [
+      {"name":null,"center":[72.870713,40.704629],"radiusM":125.6,"source":"osm","ref":"way/439785032"}
+    ],
+    "gn-1528121": [
+      {"name":null,"center":[78.411023,42.506088],"radiusM":117.9,"source":"osm","ref":"way/1546366263"},
+      {"name":null,"center":[78.419015,42.504917],"radiusM":94.7,"source":"osm","ref":"way/1546366264"},
+      {"name":null,"center":[78.414378,42.505667],"radiusM":126.4,"source":"osm","ref":"way/1546366269"},
+      {"name":"Парк победы","center":[78.408173,42.484451],"radiusM":80.1,"source":"osm","ref":"way/27427439"},
+      {"name":"парк Пушкина","center":[78.39148,42.485472],"radiusM":117.6,"source":"osm","ref":"way/27427376"},
+      {"name":"Центральный сквер имени Омукена Сейлакунова","center":[78.397076,42.492866],"radiusM":68.4,"source":"osm","ref":"way/27427463"},
+      {"name":"парк Афганцев","center":[78.385412,42.485441],"radiusM":62.6,"source":"osm","ref":"way/27412153"},
+      {"name":null,"center":[78.39435,42.491415],"radiusM":37.9,"source":"osm","ref":"way/366317652"},
+      {"name":null,"center":[78.393535,42.495908],"radiusM":33.2,"source":"osm","ref":"way/1102651693"}
+    ],
+    "gn-1528124": [
+      {"name":"Энергетик паркы","center":[72.675993,41.63213],"radiusM":119.4,"source":"osm","ref":"relation/5761423"},
+      {"name":null,"center":[72.66898,41.632339],"radiusM":43.7,"source":"osm","ref":"way/193065531"}
+    ],
+    "gn-1528182": [
+      {"name":"Парк Победы","center":[73.842764,42.819024],"radiusM":71.1,"source":"osm","ref":"way/174630355"},
+      {"name":"парк Имени Ленина","center":[73.85262,42.797694],"radiusM":88.9,"source":"osm","ref":"way/174630017"},
+      {"name":null,"center":[73.852417,42.800058],"radiusM":75.6,"source":"osm","ref":"way/174630085"},
+      {"name":null,"center":[73.8418,42.793273],"radiusM":70.9,"source":"osm","ref":"way/231453493"},
+      {"name":null,"center":[73.850709,42.795599],"radiusM":39.3,"source":"osm","ref":"way/231451098"},
+      {"name":"Парк Любви","center":[73.855395,42.799119],"radiusM":40.8,"source":"osm","ref":"way/252714690"}
+    ],
+    "gn-1528193": [
+      {"name":null,"center":[74.877123,42.88802],"radiusM":35.9,"source":"osm","ref":"relation/16019893"},
+      {"name":null,"center":[74.832485,42.885788],"radiusM":43.2,"source":"osm","ref":"way/1158208558"},
+      {"name":null,"center":[74.844117,42.907561],"radiusM":49.2,"source":"osm","ref":"way/1236074660"}
+    ],
+    "gn-1528249": [
+      {"name":"ВЛКСМ","center":[72.993737,40.939737],"radiusM":86.1,"source":"osm","ref":"way/169187194"},
+      {"name":null,"center":[72.971857,40.938118],"radiusM":67.3,"source":"osm","ref":"way/175052970"},
+      {"name":"Токтогул паркы","center":[73.00869,40.929698],"radiusM":85.1,"source":"osm","ref":"way/169187192"},
+      {"name":null,"center":[73.00851,40.948548],"radiusM":35,"source":"osm","ref":"way/374828771"}
+    ],
+    "gn-1528252": [],
+    "gn-1528283": [
+      {"name":"Парк отдыха им. Молдо Гульмата","center":[72.103766,40.259482],"radiusM":96.5,"source":"osm","ref":"way/242880266"}
+    ],
+    "gn-1528339": [
+      {"name":"парк","center":[72.615823,40.264197],"radiusM":33.1,"source":"osm","ref":"way/182798421"}
+    ],
+    "gn-1528675": [
+      {"name":"Э.З. Гареев атындагы ботаникалык багы","center":[74.63776,42.825293],"radiusM":228.3,"source":"osm","ref":"relation/15667711"},
+      {"name":"Кара-Жыгач багы","center":[74.616987,42.903422],"radiusM":47.2,"source":"osm","ref":"way/165833844"},
+      {"name":null,"center":[74.620107,42.807424],"radiusM":181,"source":"osm","ref":"way/144343369"},
+      {"name":null,"center":[74.605492,42.813205],"radiusM":225.5,"source":"osm","ref":"way/144501381"},
+      {"name":"Ататүрк атындагы сейил бак","center":[74.595818,42.838912],"radiusM":150.1,"source":"osm","ref":"way/50743214"},
+      {"name":"Дайыр Асанов атындагы Жеңиш сейил багы","center":[74.605001,42.82411],"radiusM":102.6,"source":"osm","ref":"way/155050449"},
+      {"name":null,"center":[74.555053,42.921681],"radiusM":236.6,"source":"osm","ref":"way/162954055"},
+      {"name":null,"center":[74.591349,42.908478],"radiusM":187.5,"source":"osm","ref":"way/163807458"},
+      {"name":"Адинай сейил багы","center":[74.587565,42.835418],"radiusM":114.1,"source":"osm","ref":"way/154994850"},
+      {"name":"Байтик баатыр Канай уулу атындагы сейил бак","center":[74.609649,42.824765],"radiusM":102.4,"source":"osm","ref":"way/765387433"}
+    ],
+    "gn-1528702": [
+      {"name":null,"center":[74.09562,42.838438],"radiusM":193.8,"source":"osm","ref":"way/191107478"},
+      {"name":null,"center":[74.112401,42.839585],"radiusM":141.7,"source":"osm","ref":"way/211322885"}
+    ],
+    "gn-1528717": [
+      {"name":null,"center":[72.736194,41.025663],"radiusM":29.7,"source":"osm","ref":"way/71274644"},
+      {"name":null,"center":[72.74285,41.028671],"radiusM":32.1,"source":"osm","ref":"way/71274637"}
+    ],
+    "gn-1528735": [
+      {"name":null,"center":[70.82283,40.060763],"radiusM":40.4,"source":"osm","ref":"way/268589297"},
+      {"name":null,"center":[70.827454,40.053351],"radiusM":34.7,"source":"osm","ref":"way/825877460"}
+    ],
+    "gn-1528875": [
+      {"name":null,"center":[71.493538,41.424854],"radiusM":410.9,"source":"osm","ref":"way/262736560"},
+      {"name":null,"center":[71.484605,41.410967],"radiusM":95.4,"source":"osm","ref":"way/262810491"},
+      {"name":null,"center":[71.480578,41.416389],"radiusM":45.2,"source":"osm","ref":"way/262810478"}
+    ],
+    "gn-1538648": [
+      {"name":null,"center":[72.93186,41.889969],"radiusM":83.9,"source":"osm","ref":"way/191183441"},
+      {"name":null,"center":[72.93548,41.869409],"radiusM":142.1,"source":"osm","ref":"way/394583036"},
+      {"name":null,"center":[72.971424,41.873587],"radiusM":52.6,"source":"osm","ref":"way/191183435"},
+      {"name":null,"center":[72.946596,41.861874],"radiusM":63.9,"source":"osm","ref":"way/191269443"},
+      {"name":null,"center":[72.962217,41.873046],"radiusM":64.1,"source":"osm","ref":"way/191202682"},
+      {"name":null,"center":[72.971593,41.872655],"radiusM":38.4,"source":"osm","ref":"way/191183431"}
+    ],
+    "gn-8145969": []
+  }
+}

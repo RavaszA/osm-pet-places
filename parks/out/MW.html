@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - MW</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Malawi (MW)</h1>
+ <div>23 cities, 26 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-235715","lat":-9.9333,"lon":33.9333,"parks":[]},{"id":"gn-235751","lat":-9.7024,"lon":33.2697,"parks":[]},{"id":"gn-923295","lat":-15.386,"lon":35.3188,"parks":[{"name":"Botanical Garden","ref":"way/289463579","center":[35.328071,-15.37201],"radiusM":113.9},{"name":null,"ref":"way/300785456","center":[35.339582,-15.383315],"radiusM":49.3},{"name":null,"ref":"way/289596328","center":[35.321992,-15.384578],"radiusM":38},{"name":null,"ref":"way/300901611","center":[35.312824,-15.387211],"radiusM":65.6},{"name":null,"ref":"way/300479322","center":[35.327843,-15.376052],"radiusM":50.8},{"name":null,"ref":"way/300797397","center":[35.302021,-15.387919],"radiusM":84.5},{"name":null,"ref":"way/300950117","center":[35.320985,-15.378374],"radiusM":65.2},{"name":null,"ref":"way/301093832","center":[35.326092,-15.386277],"radiusM":37.7},{"name":null,"ref":"way/300222034","center":[35.318955,-15.390566],"radiusM":62},{"name":null,"ref":"way/301302000","center":[35.316081,-15.390644],"radiusM":44.4}]},{"id":"gn-924055","lat":-13.7804,"lon":34.4587,"parks":[]},{"id":"gn-924102","lat":-11.0186,"lon":33.8575,"parks":[]},{"id":"gn-924492","lat":-14.8203,"lon":34.6359,"parks":[{"name":"Mvai Forest Reserve","ref":"relation/19386149","center":[34.619733,-14.837588],"radiusM":570}]},{"id":"gn-924572","lat":-16.9199,"lon":35.262,"parks":[]},{"id":"gn-924705","lat":-12.9274,"lon":34.2961,"parks":[]},{"id":"gn-924732","lat":-11.6066,"lon":34.2907,"parks":[]},{"id":"gn-925475","lat":-11.4656,"lon":34.0207,"parks":[]},{"id":"gn-925498","lat":-11.9,"lon":33.6,"parks":[]},{"id":"gn-925596","lat":-15.6026,"lon":34.5248,"parks":[]},{"id":"gn-925789","lat":-16.0316,"lon":35.5,"parks":[]},{"id":"gn-926087","lat":-13.531,"lon":33.7393,"parks":[]},{"id":"gn-926308","lat":-14.0824,"lon":34.9165,"parks":[{"name":"Lake Malawi National Park","ref":"relation/19308857","center":[34.925236,-14.062827],"radiusM":133.1},{"name":"East Thumbi Island","ref":"relation/19309442","center":[34.925236,-14.062827],"radiusM":133.1}]},{"id":"gn-926747","lat":-13.7984,"lon":32.8802,"parks":[]},{"id":"gn-927246","lat":-14.4781,"lon":35.2645,"parks":[]},{"id":"gn-927834","lat":-15.0666,"lon":35.2254,"parks":[]},{"id":"gn-927967","lat":-13.9669,"lon":33.7873,"parks":[{"name":null,"ref":"way/875461176","center":[33.773827,-13.950802],"radiusM":60.5},{"name":null,"ref":"way/899855212","center":[33.768197,-13.995404],"radiusM":64.9}]},{"id":"gn-928534","lat":-13.0333,"lon":33.4833,"parks":[{"name":null,"ref":"way/461042324","center":[33.48973,-13.034635],"radiusM":70.7}]},{"id":"gn-930025","lat":-14.3779,"lon":34.3332,"parks":[]},{"id":"gn-931755","lat":-15.785,"lon":35.0085,"parks":[{"name":"Mount Soche","ref":"way/306522937","center":[35.029437,-15.843936],"radiusM":529.6},{"name":null,"ref":"way/368849133","center":[35.060417,-15.757056],"radiusM":402.2},{"name":"Mjamba Park","ref":"way/338303965","center":[35.0321,-15.812987],"radiusM":178.2},{"name":null,"ref":"way/452297205","center":[34.990623,-15.753611],"radiusM":117.1},{"name":null,"ref":"way/476354323","center":[35.066548,-15.821546],"radiusM":70.1},{"name":null,"ref":"way/1181584916","center":[34.986489,-15.752064],"radiusM":110.2},{"name":null,"ref":"way/452297176","center":[34.987466,-15.754655],"radiusM":73.8},{"name":null,"ref":"way/463210003","center":[35.035359,-15.800822],"radiusM":67.4},{"name":null,"ref":"way/452297204","center":[34.989179,-15.756091],"radiusM":59.9},{"name":"Rangely Gardens","ref":"way/417826929","center":[35.003208,-15.793671],"radiusM":63.2}]},{"id":"gn-931865","lat":-14.9793,"lon":34.9558,"parks":[]}],"spot":[{"cityId":"gn-923295","name":null,"ref":"way/301093832","radiusM":37.7,"clearanceM":15,"label":"way/301093832","why":"smallest radius"},{"cityId":"gn-923295","name":null,"ref":"way/289596328","radiusM":38,"clearanceM":15,"label":"way/289596328","why":"smallest radius"},{"cityId":"gn-923295","name":null,"ref":"way/301302000","radiusM":44.4,"clearanceM":15,"label":"way/301302000","why":"smallest radius"},{"cityId":"gn-923295","name":null,"ref":"way/300785456","radiusM":49.3,"clearanceM":15,"label":"way/300785456","why":"smallest radius"},{"cityId":"gn-923295","name":null,"ref":"way/300479322","radiusM":50.8,"clearanceM":15,"label":"way/300479322","why":"smallest radius"},{"cityId":"gn-923295","name":null,"ref":"way/300901611","radiusM":65.6,"clearanceM":14.9,"label":"way/300901611","why":"closest to an excluded feature"},{"cityId":"gn-926308","name":"Lake Malawi National Park","ref":"relation/19308857","radiusM":133.1,"clearanceM":14.9,"label":"Lake Malawi National Park","why":"closest to an excluded feature"},{"cityId":"gn-926308","name":"East Thumbi Island","ref":"relation/19309442","radiusM":133.1,"clearanceM":14.9,"label":"East Thumbi Island","why":"closest to an excluded feature"},{"cityId":"gn-931755","name":null,"ref":"way/452297176","radiusM":73.8,"clearanceM":14.9,"label":"way/452297176","why":"closest to an excluded feature"},{"cityId":"gn-927967","name":null,"ref":"way/875461176","radiusM":60.5,"clearanceM":15,"label":"way/875461176","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

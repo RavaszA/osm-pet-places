@@ -1,0 +1,1067 @@
+{
+  "version": 1,
+  "country": "TH",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-10128831": [
+      {"name":null,"center":[100.492686,13.753748],"radiusM":73.7,"source":"osm","ref":"way/1191859894"},
+      {"name":"สวนหลวงพระราม 8","center":[100.495127,13.769204],"radiusM":43.8,"source":"osm","ref":"way/203011799"},
+      {"name":"วังเทเวศร์","center":[100.500795,13.770817],"radiusM":74.9,"source":"osm","ref":"way/347980908"},
+      {"name":null,"center":[100.494524,13.75373],"radiusM":31.3,"source":"osm","ref":"way/1567930857"}
+    ],
+    "gn-1117652": [],
+    "gn-1117656": [
+      {"name":"สวนสาธารณะเฉลิมพระเกียรติ","center":[98.376769,7.877612],"radiusM":100.1,"source":"osm","ref":"way/553699623"},
+      {"name":null,"center":[98.370049,7.885331],"radiusM":130.6,"source":"osm","ref":"way/410994008"},
+      {"name":null,"center":[98.36699,7.885321],"radiusM":47.6,"source":"osm","ref":"way/1226551820"},
+      {"name":null,"center":[98.368172,7.884936],"radiusM":50.2,"source":"osm","ref":"way/1226551821"}
+    ],
+    "gn-1117823": [],
+    "gn-1149698": [
+      {"name":null,"center":[99.938464,13.100194],"radiusM":71,"source":"osm","ref":"way/307929092"},
+      {"name":null,"center":[99.935892,13.097779],"radiusM":68.6,"source":"osm","ref":"way/308526777"},
+      {"name":null,"center":[99.947802,13.092446],"radiusM":35,"source":"osm","ref":"way/1290456092"},
+      {"name":null,"center":[99.938458,13.098438],"radiusM":38.8,"source":"osm","ref":"way/307929115"},
+      {"name":null,"center":[99.936507,13.115644],"radiusM":76.3,"source":"osm","ref":"way/308245530"},
+      {"name":"อุทยานเฉลิมพระเกียรติพระบาทสมเด็จพระจอมเกล้าเจ้าอยู่หัว พระนครคีรี","center":[99.93921,13.112707],"radiusM":55,"source":"osm","ref":"way/1450219427"},
+      {"name":null,"center":[99.949927,13.094719],"radiusM":38,"source":"osm","ref":"way/308117437"},
+      {"name":null,"center":[99.935571,13.100385],"radiusM":32.6,"source":"osm","ref":"way/307934607"},
+      {"name":null,"center":[99.945272,13.102202],"radiusM":34.2,"source":"osm","ref":"way/308107432"},
+      {"name":null,"center":[99.953201,13.111069],"radiusM":31.1,"source":"osm","ref":"way/308420786"}
+    ],
+    "gn-1150007": [
+      {"name":"สวนสาธารณะสมเด็จพระศรีนครินทร์","center":[99.599648,7.577283],"radiusM":74,"source":"osm","ref":"way/1442946045"},
+      {"name":null,"center":[99.601477,7.555156],"radiusM":49.1,"source":"osm","ref":"way/1442951751"},
+      {"name":"สวนสาธารณะเทศบาลเมืองตรัง","center":[99.622728,7.564825],"radiusM":76.6,"source":"osm","ref":"way/271061497"},
+      {"name":"สวนสาธารณะนาหมื่นราษฎร์","center":[99.629492,7.545031],"radiusM":47.7,"source":"osm","ref":"way/1442949879"},
+      {"name":"ลานโล่ง","center":[99.624039,7.565314],"radiusM":34,"source":"osm","ref":"way/556689083"},
+      {"name":"ตลาดศรีตรัง","center":[99.622493,7.555379],"radiusM":32.5,"source":"osm","ref":"way/1443204204"}
+    ],
+    "gn-1150085": [
+      {"name":"สวนพฤกษาสิรินธร","center":[99.697901,8.149367],"radiusM":53.2,"source":"osm","ref":"relation/19735666"},
+      {"name":null,"center":[99.672182,8.149693],"radiusM":78.1,"source":"osm","ref":"way/776700010"},
+      {"name":"สวนธรรมถ้ำทอหูก","center":[99.686132,8.150506],"radiusM":47.7,"source":"osm","ref":"way/1145065525"},
+      {"name":"สวนสาธารณะเฉลิมพระเกียรติ (สวน ร.5)","center":[99.683183,8.166117],"radiusM":42.9,"source":"osm","ref":"way/757791391"},
+      {"name":"วัดท่าแพ","center":[99.702627,8.165136],"radiusM":50.4,"source":"osm","ref":"way/1443189829"},
+      {"name":"บ้านคอกม้า","center":[99.694816,8.151052],"radiusM":38.5,"source":"osm","ref":"way/1145067118"},
+      {"name":"คริสตจักรกิตติคุณทุ่งสง","center":[99.689689,8.152355],"radiusM":37.3,"source":"osm","ref":"way/1145063612"}
+    ],
+    "gn-1150154": [],
+    "gn-1150210": [],
+    "gn-1150246": [
+      {"name":null,"center":[99.631438,13.973799],"radiusM":111,"source":"osm","ref":"way/574962804"},
+      {"name":null,"center":[99.641638,13.960283],"radiusM":34.3,"source":"osm","ref":"way/1155155905"}
+    ],
+    "gn-1150275": [],
+    "gn-1150452": [
+      {"name":null,"center":[98.335911,8.86225],"radiusM":59.3,"source":"osm","ref":"way/1555015481"},
+      {"name":"อุทยานพระนารายณ์","center":[98.340786,8.867667],"radiusM":51,"source":"osm","ref":"way/338906084"},
+      {"name":null,"center":[98.342379,8.866566],"radiusM":58.7,"source":"osm","ref":"way/981982489"}
+    ],
+    "gn-1150490": [],
+    "gn-1150515": [
+      {"name":"สวนสาธารณะเกาะลำพู","center":[99.314005,9.136789],"radiusM":70,"source":"osm","ref":"way/242787629"},
+      {"name":"สวนหลวง ร.9","center":[99.349032,9.137823],"radiusM":34.9,"source":"osm","ref":"way/559287889"},
+      {"name":null,"center":[99.321789,9.138963],"radiusM":35.7,"source":"osm","ref":"way/242788986"},
+      {"name":null,"center":[99.340412,9.137213],"radiusM":30.9,"source":"osm","ref":"way/199382902"}
+    ],
+    "gn-1150533": [],
+    "gn-1150624": [],
+    "gn-1150681": [],
+    "gn-1150728": [],
+    "gn-1150732": [],
+    "gn-1150921": [
+      {"name":"สนามกีฬาองค์การบริหารส่วนจังหวัดนครศรีธรรมราช","center":[99.868916,8.20058],"radiusM":48,"source":"osm","ref":"way/1443893069"},
+      {"name":"สนามกีฬากลางอำเภอร่อนพิบูลย์","center":[99.841371,8.18353],"radiusM":37.6,"source":"osm","ref":"way/1443891949"},
+      {"name":null,"center":[99.858398,8.182196],"radiusM":42.8,"source":"osm","ref":"way/1443890145"},
+      {"name":null,"center":[99.85351,8.179126],"radiusM":55.7,"source":"osm","ref":"way/1443890106"},
+      {"name":null,"center":[99.835549,8.182472],"radiusM":41.1,"source":"osm","ref":"way/1443891977"},
+      {"name":null,"center":[99.872859,8.168812],"radiusM":32.6,"source":"osm","ref":"way/1443893609"},
+      {"name":"อบต.ร่อนพิบูลย์","center":[99.868828,8.165245],"radiusM":30.8,"source":"osm","ref":"way/1443893612"},
+      {"name":null,"center":[99.846834,8.175902],"radiusM":29.2,"source":"osm","ref":"way/1443890087"}
+    ],
+    "gn-1150954": [
+      {"name":null,"center":[99.81065,13.516103],"radiusM":44.4,"source":"osm","ref":"way/934503642"}
+    ],
+    "gn-1150965": [
+      {"name":"พระราชวังรัตนรังสรรค์","center":[98.636238,9.96524],"radiusM":39.6,"source":"osm","ref":"way/761931780"}
+    ],
+    "gn-1151063": [],
+    "gn-1151074": [
+      {"name":"สวนสาธารณะรวมใจเกาะหลัก","center":[99.789689,11.816414],"radiusM":66.8,"source":"osm","ref":"way/1469829753"},
+      {"name":null,"center":[99.787817,11.808219],"radiusM":34.3,"source":"osm","ref":"way/254104310"},
+      {"name":null,"center":[99.796723,11.811159],"radiusM":37.3,"source":"osm","ref":"way/242679055"}
+    ],
+    "gn-1151211": [],
+    "gn-1151254": [
+      {"name":"ศาลาประชาคม","center":[98.402545,7.890865],"radiusM":28.9,"source":"osm","ref":"way/753631725"}
+    ],
+    "gn-1151340": [],
+    "gn-1151426": [],
+    "gn-1151528": [
+      {"name":null,"center":[98.932039,18.542492],"radiusM":58.3,"source":"osm","ref":"relation/13516727"}
+    ],
+    "gn-1151933": [
+      {"name":null,"center":[99.952801,8.450225],"radiusM":57.6,"source":"osm","ref":"way/779267532"},
+      {"name":null,"center":[99.960822,8.41591],"radiusM":33,"source":"osm","ref":"way/792929159"},
+      {"name":"สนามกีฬาองค์การบริหารส่วนจังหวัดนครศรีธรรมราช","center":[99.958525,8.454948],"radiusM":67.4,"source":"osm","ref":"way/1159796944"},
+      {"name":"วัดหัวอิฐ","center":[99.95459,8.431591],"radiusM":40.2,"source":"osm","ref":"way/779267505"},
+      {"name":"สนามหน้าเมือง","center":[99.962531,8.429315],"radiusM":58.3,"source":"osm","ref":"way/555248885"},
+      {"name":null,"center":[99.963945,8.427217],"radiusM":29.3,"source":"osm","ref":"way/1442798997"}
+    ],
+    "gn-1152188": [
+      {"name":"สวนสมเด็จพระนเรศวร","center":[98.568515,16.722923],"radiusM":32.3,"source":"osm","ref":"way/1298280296"}
+    ],
+    "gn-1152194": [
+      {"name":"สวนชาน้ำมันพืชน้ำมัน","center":[99.882639,20.42073],"radiusM":62.6,"source":"osm","ref":"way/371063627"},
+      {"name":"สวนสาธารณะพรหมมหาราช","center":[99.880561,20.428449],"radiusM":65.5,"source":"osm","ref":"way/371215802"}
+    ],
+    "gn-1152202": [],
+    "gn-1152227": [],
+    "gn-1152377": [],
+    "gn-1152432": [
+      {"name":null,"center":[99.078761,9.947424],"radiusM":75.6,"source":"osm","ref":"way/976969586"},
+      {"name":"สวนเทิดพระเกียรติ 12 สิงหา","center":[99.083175,9.951143],"radiusM":42.8,"source":"osm","ref":"way/693937283"}
+    ],
+    "gn-1152468": [],
+    "gn-1152473": [
+      {"name":"สวนสาธารณะหนองกระทิง","center":[99.469908,18.300822],"radiusM":61.3,"source":"osm","ref":"way/387071643"},
+      {"name":"สวนสาธารณะนครลำปาง","center":[99.488297,18.268842],"radiusM":55,"source":"osm","ref":"way/577206616"},
+      {"name":null,"center":[99.487295,18.291429],"radiusM":48.3,"source":"osm","ref":"way/463033403"},
+      {"name":"สวนเฉลิมพระเกียรติพระบาทสมเด็จพระเจ้าอยู่หัวเฉลิมพระชนมพรรษา 80 พรรษา","center":[99.515078,18.287441],"radiusM":32.2,"source":"osm","ref":"way/311853380"},
+      {"name":null,"center":[99.514442,18.294486],"radiusM":28.9,"source":"osm","ref":"way/1566977025"},
+      {"name":"สวนสาธารณะเฉลิมพระเกียรติ 84 พรรษา นครลำปาง","center":[99.499721,18.297863],"radiusM":32.4,"source":"osm","ref":"way/387071642"},
+      {"name":null,"center":[99.502644,18.289909],"radiusM":29.7,"source":"osm","ref":"way/1576507795"},
+      {"name":null,"center":[99.504117,18.27748],"radiusM":29.1,"source":"osm","ref":"way/1459346805"}
+    ],
+    "gn-1152562": [],
+    "gn-1152633": [
+      {"name":"สวนสาธารณะธารา","center":[98.918714,8.051321],"radiusM":66.7,"source":"osm","ref":"way/278488824"},
+      {"name":null,"center":[98.919774,8.055835],"radiusM":42.8,"source":"osm","ref":"way/278488892"}
+    ],
+    "gn-1152919": [
+      {"name":null,"center":[99.830671,13.234116],"radiusM":42.6,"source":"osm","ref":"way/1480019850"},
+      {"name":null,"center":[99.824596,13.25327],"radiusM":28.4,"source":"osm","ref":"way/1540207210"}
+    ],
+    "gn-1152953": [],
+    "gn-1153035": [
+      {"name":"Loch Palm Golf Club","center":[98.335991,7.936053],"radiusM":128.3,"source":"osm","ref":"way/989815025"},
+      {"name":null,"center":[98.341298,7.897004],"radiusM":40.7,"source":"osm","ref":"way/982149190"},
+      {"name":"สวนสาธารณะลานกีฬาอำเภอกะทู้","center":[98.351651,7.903691],"radiusM":32.7,"source":"osm","ref":"way/507767694"},
+      {"name":null,"center":[98.349888,7.934114],"radiusM":34.1,"source":"osm","ref":"way/1044722333"}
+    ],
+    "gn-1153081": [
+      {"name":null,"center":[99.531094,14.017357],"radiusM":41.5,"source":"osm","ref":"way/1433517593"}
+    ],
+    "gn-1153090": [
+      {"name":"อุทยานประวัติศาสตร์กำแพงเพชร","center":[99.508922,16.499234],"radiusM":212.6,"source":"osm","ref":"relation/5956677"},
+      {"name":"สิริจิตอุทยาน","center":[99.526117,16.473822],"radiusM":83.2,"source":"osm","ref":"relation/21139040"},
+      {"name":"สนามหน้าเมือง","center":[99.522805,16.485585],"radiusM":50.9,"source":"osm","ref":"way/1544019985"},
+      {"name":null,"center":[99.502612,16.473602],"radiusM":51.5,"source":"osm","ref":"way/558615262"},
+      {"name":null,"center":[99.511083,16.468088],"radiusM":43.4,"source":"osm","ref":"way/396662113"},
+      {"name":null,"center":[99.522785,16.494669],"radiusM":38.4,"source":"osm","ref":"way/396662108"},
+      {"name":null,"center":[99.531229,16.483668],"radiusM":32.4,"source":"osm","ref":"way/396662116"}
+    ],
+    "gn-1153241": [
+      {"name":null,"center":[99.633447,7.779701],"radiusM":40.5,"source":"osm","ref":"way/1444275588"},
+      {"name":"Ruenrom Palace Public Park","center":[99.629597,7.789747],"radiusM":61.1,"source":"osm","ref":"way/617841463"}
+    ],
+    "gn-1153269": [
+      {"name":"พระราชวังไกลกังวล","center":[99.954002,12.589282],"radiusM":61.8,"source":"osm","ref":"way/541459072"},
+      {"name":null,"center":[99.960069,12.560123],"radiusM":29.9,"source":"osm","ref":"way/340902358"}
+    ],
+    "gn-1153386": [],
+    "gn-1153464": [
+      {"name":null,"center":[99.992588,19.163635],"radiusM":39.5,"source":"osm","ref":"way/558136208"}
+    ],
+    "gn-1153513": [],
+    "gn-1153557": [
+      {"name":"สวนอาภากรเกียรติวงศ์","center":[99.189597,10.498194],"radiusM":54.7,"source":"osm","ref":"way/675153733"}
+    ],
+    "gn-1153646": [
+      {"name":"สวนรุกขชาติถ้ำจอมพล","center":[99.588948,13.627053],"radiusM":57,"source":"osm","ref":"way/1160795256"},
+      {"name":"เทศบาลตำบลจอมบึง","center":[99.583108,13.625394],"radiusM":34,"source":"osm","ref":"way/1160795734"}
+    ],
+    "gn-1153669": [
+      {"name":null,"center":[99.827512,19.889125],"radiusM":55.4,"source":"osm","ref":"way/967066742"},
+      {"name":"สวนสาธารณะเฉลิมพระเกียรติ","center":[99.815638,19.921145],"radiusM":90.7,"source":"osm","ref":"way/968950271"},
+      {"name":null,"center":[99.826663,19.921961],"radiusM":40.9,"source":"osm","ref":"way/965914676"},
+      {"name":"สวนสาธารณะเกาะแม่ฟ้าฯ","center":[99.824957,19.921361],"radiusM":45.9,"source":"osm","ref":"way/410746805"},
+      {"name":null,"center":[99.809838,19.92149],"radiusM":38.1,"source":"osm","ref":"way/969694714"},
+      {"name":null,"center":[99.821538,19.922328],"radiusM":59.8,"source":"osm","ref":"way/968950256"},
+      {"name":null,"center":[99.820254,19.914609],"radiusM":41.7,"source":"osm","ref":"way/969699509"},
+      {"name":null,"center":[99.85435,19.912107],"radiusM":42.4,"source":"osm","ref":"way/557200007"},
+      {"name":null,"center":[99.810016,19.905929],"radiusM":56.9,"source":"osm","ref":"way/965131810"},
+      {"name":null,"center":[99.827196,19.915805],"radiusM":29,"source":"osm","ref":"way/963893839"}
+    ],
+    "gn-1153671": [
+      {"name":null,"center":[98.962777,18.784949],"radiusM":99.1,"source":"osm","ref":"way/550359839"},
+      {"name":null,"center":[98.996506,18.813322],"radiusM":96.1,"source":"osm","ref":"way/1270780929"},
+      {"name":"สำนักส่งเสริมศิลปวัฒนธรรม มหาวิทยาลัยเชียงใหม่","center":[98.962973,18.793264],"radiusM":114.1,"source":"osm","ref":"way/200619567"},
+      {"name":null,"center":[98.964063,18.77349],"radiusM":94.5,"source":"osm","ref":"way/550163311"},
+      {"name":null,"center":[98.964079,18.778483],"radiusM":91.7,"source":"osm","ref":"way/550163310"},
+      {"name":null,"center":[98.969981,18.781885],"radiusM":50.1,"source":"osm","ref":"way/848395868"},
+      {"name":null,"center":[98.989965,18.815505],"radiusM":58.5,"source":"osm","ref":"way/1270780931"},
+      {"name":null,"center":[98.963845,18.781672],"radiusM":67,"source":"osm","ref":"way/550163308"},
+      {"name":null,"center":[98.965861,18.777601],"radiusM":50.2,"source":"osm","ref":"way/550359837"},
+      {"name":null,"center":[98.963858,18.780211],"radiusM":54,"source":"osm","ref":"way/550163309"}
+    ],
+    "gn-1153807": [],
+    "gn-1153850": [],
+    "gn-1154677": [],
+    "gn-1154689": [],
+    "gn-1154770": [],
+    "gn-1155139": [],
+    "gn-1155656": [],
+    "gn-1156046": [],
+    "gn-1156257": [
+      {"name":null,"center":[99.719498,17.020117],"radiusM":62.2,"source":"osm","ref":"way/493898584"}
+    ],
+    "gn-1157266": [
+      {"name":null,"center":[98.284258,7.95897],"radiusM":51.3,"source":"osm","ref":"way/242305664"},
+      {"name":"Park Garden","center":[98.27894,7.977143],"radiusM":45.7,"source":"osm","ref":"way/195407248"}
+    ],
+    "gn-1157290": [],
+    "gn-1157662": [],
+    "gn-1157683": [],
+    "gn-13494061": [
+      {"name":null,"center":[100.552895,13.776149],"radiusM":43.7,"source":"osm","ref":"way/1364008007"},
+      {"name":null,"center":[100.54503,13.772088],"radiusM":47.4,"source":"osm","ref":"way/1369621018"},
+      {"name":null,"center":[100.554405,13.780144],"radiusM":44.9,"source":"osm","ref":"way/1364008008"},
+      {"name":null,"center":[100.544269,13.771654],"radiusM":43.2,"source":"osm","ref":"way/1369621013"},
+      {"name":null,"center":[100.553838,13.770948],"radiusM":35,"source":"osm","ref":"way/1319861848"},
+      {"name":null,"center":[100.554717,13.769093],"radiusM":35.3,"source":"osm","ref":"way/1319861833"},
+      {"name":null,"center":[100.549882,13.792776],"radiusM":30.9,"source":"osm","ref":"way/1376408402"},
+      {"name":null,"center":[100.551468,13.777682],"radiusM":35.7,"source":"osm","ref":"relation/18861463"}
+    ],
+    "gn-13494069": [
+      {"name":null,"center":[100.722895,13.858304],"radiusM":50.3,"source":"osm","ref":"way/1446015977"}
+    ],
+    "gn-13494094": [
+      {"name":"สวนวชิรเบญจทัศ","center":[100.556432,13.814291],"radiusM":103.9,"source":"osm","ref":"way/23487550"},
+      {"name":"สวนจตุจักร","center":[100.555018,13.807203],"radiusM":39.6,"source":"osm","ref":"way/23486417"},
+      {"name":"สวนจากภูผาสู่มหานที","center":[100.552161,13.806603],"radiusM":41.9,"source":"osm","ref":"way/1182846804"},
+      {"name":null,"center":[100.545069,13.819447],"radiusM":33.5,"source":"osm","ref":"way/1334153580"},
+      {"name":"สวนสมเด็จย่า ๘๔","center":[100.560029,13.814809],"radiusM":34.9,"source":"osm","ref":"way/168687083"}
+    ],
+    "gn-1595679": [],
+    "gn-1599640": [],
+    "gn-1601579": [],
+    "gn-1602708": [
+      {"name":null,"center":[100.38222,13.626136],"radiusM":80.7,"source":"osm","ref":"way/1561894433"},
+      {"name":null,"center":[100.374288,13.621425],"radiusM":82.4,"source":"osm","ref":"way/1556686009"},
+      {"name":null,"center":[100.39215,13.618555],"radiusM":67.9,"source":"osm","ref":"way/1579736735"},
+      {"name":null,"center":[100.383065,13.621257],"radiusM":44.3,"source":"osm","ref":"relation/20256900"},
+      {"name":null,"center":[100.390135,13.619106],"radiusM":28.9,"source":"osm","ref":"way/1579736732"},
+      {"name":null,"center":[100.372455,13.622603],"radiusM":52.4,"source":"osm","ref":"way/1556686010"},
+      {"name":null,"center":[100.373257,13.62298],"radiusM":38.5,"source":"osm","ref":"way/1556686011"}
+    ],
+    "gn-1603235": [],
+    "gn-1604452": [],
+    "gn-1604654": [],
+    "gn-1604769": [
+      {"name":"สวนสาธารณะริมชี","center":[104.140309,15.788798],"radiusM":70.8,"source":"osm","ref":"way/913060396"},
+      {"name":"สวนสาธารณะพญาแถน","center":[104.151932,15.782888],"radiusM":85.2,"source":"osm","ref":"way/737512386"},
+      {"name":"สวนสาธารณะยโสธร","center":[104.157094,15.783453],"radiusM":64.6,"source":"osm","ref":"way/936970336"},
+      {"name":"สวนสาธารณะพิพิธภัณฑ์พญาคันคาก","center":[104.154994,15.791483],"radiusM":38,"source":"osm","ref":"way/737517482"},
+      {"name":null,"center":[104.141023,15.795537],"radiusM":35.5,"source":"osm","ref":"way/1309209373"}
+    ],
+    "gn-1604771": [],
+    "gn-1604792": [
+      {"name":null,"center":[100.547848,13.695905],"radiusM":44.2,"source":"osm","ref":"way/1498959727"},
+      {"name":null,"center":[100.543474,13.699933],"radiusM":32.1,"source":"osm","ref":"way/1020533577"}
+    ],
+    "gn-1604870": [
+      {"name":"สวนขวัญเมือง","center":[101.274654,6.538514],"radiusM":56.3,"source":"osm","ref":"way/1544864915"},
+      {"name":null,"center":[101.281253,6.546953],"radiusM":33.8,"source":"osm","ref":"way/403833594"}
+    ],
+    "gn-1605018": [],
+    "gn-1605024": [],
+    "gn-1605069": [],
+    "gn-1605070": [],
+    "gn-1605102": [],
+    "gn-1605118": [],
+    "gn-1605119": [],
+    "gn-1605215": [
+      {"name":null,"center":[100.110742,17.609509],"radiusM":68.1,"source":"osm","ref":"way/1263249318"},
+      {"name":"สวนมหามงคล","center":[100.098704,17.631124],"radiusM":28.7,"source":"osm","ref":"way/556014477"},
+      {"name":null,"center":[100.093514,17.635124],"radiusM":45.9,"source":"osm","ref":"way/1265702877"},
+      {"name":"สวนสาธารณะเทศบาลเมืองอุตรดิตถ์","center":[100.1,17.620273],"radiusM":33.5,"source":"osm","ref":"way/556014476"},
+      {"name":null,"center":[100.092918,17.628981],"radiusM":39.2,"source":"osm","ref":"way/1254653554"},
+      {"name":null,"center":[100.094667,17.621724],"radiusM":31.6,"source":"osm","ref":"way/780537350"}
+    ],
+    "gn-1605221": [],
+    "gn-1605239": [
+      {"name":"สวนสาธารณะหนองประจักษ์","center":[102.780761,17.419069],"radiusM":72.5,"source":"osm","ref":"way/733906215"},
+      {"name":null,"center":[102.773169,17.394585],"radiusM":44,"source":"osm","ref":"way/1344069408"},
+      {"name":null,"center":[102.776143,17.391043],"radiusM":99,"source":"osm","ref":"way/1344069400"},
+      {"name":"ทุ่งศรีเมือง","center":[102.786218,17.411733],"radiusM":71.6,"source":"osm","ref":"way/1344565720"},
+      {"name":null,"center":[102.777849,17.423206],"radiusM":32.8,"source":"osm","ref":"way/1344569851"}
+    ],
+    "gn-1605245": [
+      {"name":"สวนสาธารณะห้วยม่วง","center":[104.841246,15.246961],"radiusM":45.1,"source":"osm","ref":"way/1562170540"},
+      {"name":"สวนสาธารณะหนองบัว","center":[104.841959,15.260598],"radiusM":29.9,"source":"osm","ref":"way/834924330"},
+      {"name":"ทุ่งศรีเมือง","center":[104.857529,15.229894],"radiusM":97.9,"source":"osm","ref":"way/545744561"}
+    ],
+    "gn-1605279": [
+      {"name":null,"center":[102.517708,12.257457],"radiusM":62.9,"source":"osm","ref":"relation/4102935"},
+      {"name":null,"center":[102.516549,12.238794],"radiusM":31.7,"source":"osm","ref":"way/733468475"},
+      {"name":null,"center":[102.51697,12.24245],"radiusM":43.9,"source":"osm","ref":"way/214613745"}
+    ],
+    "gn-1605403": [
+      {"name":null,"center":[100.490591,13.737663],"radiusM":35.9,"source":"osm","ref":"way/1334156652"}
+    ],
+    "gn-1605467": [],
+    "gn-1605509": [],
+    "gn-1605538": [],
+    "gn-1605601": [],
+    "gn-1605677": [],
+    "gn-1605754": [],
+    "gn-1605843": [
+      {"name":null,"center":[100.456651,13.763072],"radiusM":39.9,"source":"osm","ref":"way/1429030839"},
+      {"name":null,"center":[100.438632,13.795108],"radiusM":43.2,"source":"osm","ref":"way/1331253648"},
+      {"name":null,"center":[100.458197,13.769003],"radiusM":40.1,"source":"osm","ref":"way/1429030829"},
+      {"name":null,"center":[100.445262,13.788861],"radiusM":34.5,"source":"osm","ref":"way/1331253644"}
+    ],
+    "gn-1605957": [],
+    "gn-1606030": [
+      {"name":"สวนใหม่ (สวนเฉลิมพระเกียรติ)","center":[103.500067,14.871733],"radiusM":70.1,"source":"osm","ref":"way/553268586"}
+    ],
+    "gn-1606033": [
+      {"name":"สวนเฉลิมภัทรราชินี","center":[100.117953,14.47099],"radiusM":56.9,"source":"osm","ref":"way/201372035"},
+      {"name":null,"center":[100.117745,14.471106],"radiusM":35.1,"source":"osm","ref":"way/905343415"}
+    ],
+    "gn-1606050": [
+      {"name":null,"center":[101.967253,6.028575],"radiusM":34.6,"source":"osm","ref":"way/1295251568"}
+    ],
+    "gn-1606147": [
+      {"name":"สวนสาธารณะเมืองสงขลา​","center":[100.597838,7.209618],"radiusM":130,"source":"osm","ref":"way/243244848"},
+      {"name":null,"center":[100.5919,7.21156],"radiusM":51.5,"source":"osm","ref":"relation/4471391"},
+      {"name":null,"center":[100.61356,7.180798],"radiusM":79.6,"source":"osm","ref":"way/993471142"},
+      {"name":null,"center":[100.604384,7.188309],"radiusM":111.6,"source":"osm","ref":"way/993471144"},
+      {"name":null,"center":[100.609443,7.183517],"radiusM":94.7,"source":"osm","ref":"way/993471141"},
+      {"name":null,"center":[100.60799,7.185425],"radiusM":56.3,"source":"osm","ref":"way/993471139"},
+      {"name":"Sculpture Park","center":[100.588684,7.213497],"radiusM":34.1,"source":"osm","ref":"relation/4471334"},
+      {"name":null,"center":[100.607076,7.191377],"radiusM":41.4,"source":"osm","ref":"relation/13365141"},
+      {"name":null,"center":[100.61196,7.183883],"radiusM":34,"source":"osm","ref":"relation/13359368"},
+      {"name":null,"center":[100.593117,7.214204],"radiusM":34.1,"source":"osm","ref":"way/281984516"}
+    ],
+    "gn-1606239": [
+      {"name":"สวนสมเด็จพระศรีนครินทร์ (สวนสมเด็จย่า)","center":[104.306719,15.104233],"radiusM":37.2,"source":"osm","ref":"way/558784330"},
+      {"name":"สวนเฉลิมพระเกียรติ 80 พรรษา","center":[104.329995,15.093822],"radiusM":53.4,"source":"osm","ref":"way/394164947"},
+      {"name":null,"center":[104.316558,15.104856],"radiusM":72.7,"source":"osm","ref":"way/593435186"},
+      {"name":null,"center":[104.324904,15.124287],"radiusM":61.5,"source":"osm","ref":"way/1272075689"},
+      {"name":null,"center":[104.33836,15.125363],"radiusM":71.1,"source":"osm","ref":"way/1426624552"},
+      {"name":null,"center":[104.327733,15.127453],"radiusM":41,"source":"osm","ref":"way/1272075676"},
+      {"name":null,"center":[104.329125,15.128068],"radiusM":50.8,"source":"osm","ref":"way/1272075675"},
+      {"name":null,"center":[104.329121,15.129825],"radiusM":44.7,"source":"osm","ref":"way/1272075680"},
+      {"name":"สนามหน้าศาลากลาง จังหวัดศรีสะเกษ","center":[104.321371,15.119132],"radiusM":37.1,"source":"osm","ref":"way/561241013"},
+      {"name":null,"center":[104.321396,15.123379],"radiusM":32.5,"source":"osm","ref":"way/1426875660"}
+    ],
+    "gn-1606250": [
+      {"name":"สวนสุรศักดิ์มนตรี","center":[100.925591,13.172609],"radiusM":53,"source":"osm","ref":"way/296528242"},
+      {"name":null,"center":[100.92592,13.174096],"radiusM":33.5,"source":"osm","ref":"way/547571722"}
+    ],
+    "gn-1606270": [],
+    "gn-1606291": [],
+    "gn-1606343": [],
+    "gn-1606350": [],
+    "gn-1606376": [],
+    "gn-1606386": [
+      {"name":"สวนสาธารณะหนองตะเคียน","center":[100.896887,12.667854],"radiusM":55.3,"source":"osm","ref":"way/734099599"},
+      {"name":"สวนแฮปปี้","center":[100.922013,12.660498],"radiusM":54,"source":"osm","ref":"way/734099600"},
+      {"name":"สวนสาธารณะ นาวิกโยธิน","center":[100.888858,12.674035],"radiusM":92.1,"source":"osm","ref":"way/734168059"}
+    ],
+    "gn-1606418": [],
+    "gn-1606586": [
+      {"name":null,"center":[100.008414,13.399417],"radiusM":54.9,"source":"osm","ref":"way/835742663"},
+      {"name":null,"center":[100.009779,13.420116],"radiusM":36.4,"source":"osm","ref":"way/830679907"}
+    ],
+    "gn-1606588": [
+      {"name":null,"center":[100.254199,13.549506],"radiusM":40.6,"source":"osm","ref":"way/1264750398"}
+    ],
+    "gn-1606590": [
+      {"name":null,"center":[100.624758,13.577926],"radiusM":35.6,"source":"osm","ref":"way/1544567740"},
+      {"name":"สวนบางโปรง","center":[100.558154,13.622879],"radiusM":29.7,"source":"osm","ref":"way/1258388324"},
+      {"name":"ป้อมผีเสื้อสมุทร","center":[100.58753,13.595368],"radiusM":49.2,"source":"osm","ref":"way/1224439620"},
+      {"name":"อุทยานการเรียนรู้สมุทรปราการ","center":[100.599307,13.598328],"radiusM":60.3,"source":"osm","ref":"way/544931900"},
+      {"name":"Tippawan Park","center":[100.604652,13.626725],"radiusM":40.2,"source":"osm","ref":"way/544106505"},
+      {"name":null,"center":[100.614748,13.566992],"radiusM":30.1,"source":"osm","ref":"way/1392392957"}
+    ],
+    "gn-1606638": [
+      {"name":"สวนสุขภาพ 300 ไร่","center":[100.222142,13.728418],"radiusM":74.6,"source":"osm","ref":"way/560501964"}
+    ],
+    "gn-1606640": [
+      {"name":null,"center":[100.528953,13.740167],"radiusM":34,"source":"osm","ref":"way/1151034428"},
+      {"name":"ลานประชุมกร","center":[100.53242,13.737828],"radiusM":29.6,"source":"osm","ref":"way/930031083"},
+      {"name":"Park @ Siam","center":[100.532374,13.743473],"radiusM":39.4,"source":"osm","ref":"way/159378469"}
+    ],
+    "gn-1606790": [
+      {"name":"สวนสมเด็จพระศรีนครินทร์","center":[104.156487,17.165566],"radiusM":30.6,"source":"osm","ref":"way/556777688"},
+      {"name":"สวนสาธารณะเฉลิมพระเกียรติ ๘๐ พรรษา","center":[104.145844,17.173209],"radiusM":51.3,"source":"osm","ref":"way/556787252"},
+      {"name":"สวนสมเด็จเจ้าฟ้ากัลยาณิวัฒนา (สวนแม่ สวนลูก)","center":[104.161734,17.166883],"radiusM":34.9,"source":"osm","ref":"way/556776025"},
+      {"name":"สนามมิ่งเมือง","center":[104.150482,17.169624],"radiusM":48.5,"source":"osm","ref":"way/1329398631"},
+      {"name":"ลานอนุสาวรีย์รัชกาลที่ ๕ (King Rama V Monument Public Ground)","center":[104.138681,17.154514],"radiusM":58.5,"source":"osm","ref":"way/556780895"}
+    ],
+    "gn-1606807": [
+      {"name":"สวนสาธารณะสระแก้วสระขวัญ","center":[102.0575,13.820792],"radiusM":35.5,"source":"osm","ref":"way/675373156"},
+      {"name":"สวนป่าวัดสระแก้ว","center":[102.06744,13.818528],"radiusM":29.5,"source":"osm","ref":"way/838874628"}
+    ],
+    "gn-1606939": [],
+    "gn-1607001": [
+      {"name":"สวนสมเด็จพระศรีนครินทร์","center":[103.652459,16.055083],"radiusM":42.7,"source":"osm","ref":"way/259464829"}
+    ],
+    "gn-1607017": [
+      {"name":"สวนศรีเมือง","center":[101.276466,12.676213],"radiusM":45.4,"source":"osm","ref":"way/168875940"},
+      {"name":"สวนสาธารณะโขดปอ ชุมชนเนินพระ","center":[101.245374,12.673866],"radiusM":34.8,"source":"osm","ref":"way/768834214"}
+    ],
+    "gn-1607055": [
+      {"name":"สวนสาธารณะเฉลิมพระเกียรติ 6 รอบ พระชนมพรรษา","center":[100.51699,13.686168],"radiusM":54,"source":"osm","ref":"way/198802034"},
+      {"name":null,"center":[100.506862,13.688025],"radiusM":42.1,"source":"osm","ref":"way/156468984"}
+    ],
+    "gn-1607068": [],
+    "gn-1607083": [
+      {"name":null,"center":[101.712931,6.297633],"radiusM":46.4,"source":"osm","ref":"way/1530799322"},
+      {"name":null,"center":[101.716681,6.287085],"radiusM":40.8,"source":"osm","ref":"way/1531059646"},
+      {"name":null,"center":[101.720818,6.292295],"radiusM":58.4,"source":"osm","ref":"way/1530799320"},
+      {"name":null,"center":[101.718031,6.293621],"radiusM":42.5,"source":"osm","ref":"way/1530799319"}
+    ],
+    "gn-1607257": [],
+    "gn-1607280": [],
+    "gn-1607284": [],
+    "gn-1607327": [
+      {"name":"อุทยานเฉลิมพระเกียรติ รัชกาลที่ ๙","center":[100.519183,13.759334],"radiusM":47,"source":"osm","ref":"way/37906413"},
+      {"name":"บ้านพิษณุโลก","center":[100.517017,13.759148],"radiusM":32.4,"source":"osm","ref":"way/176820826"},
+      {"name":"สวนรมณีนาถ","center":[100.502832,13.748836],"radiusM":47,"source":"osm","ref":"relation/10904051"}
+    ],
+    "gn-1607435": [],
+    "gn-1607439": [],
+    "gn-1607508": [
+      {"name":"สวนสุขภาพลัดโพธิ์","center":[100.537379,13.665724],"radiusM":46,"source":"osm","ref":"relation/11743600"},
+      {"name":null,"center":[100.540524,13.647631],"radiusM":77.7,"source":"osm","ref":"way/1241150600"},
+      {"name":null,"center":[100.538598,13.640205],"radiusM":69.9,"source":"osm","ref":"way/1258378834"},
+      {"name":"ลานซันไรซ์","center":[100.549807,13.670814],"radiusM":31.4,"source":"osm","ref":"way/1390424934"},
+      {"name":null,"center":[100.560997,13.676347],"radiusM":47.1,"source":"osm","ref":"way/1390475049"},
+      {"name":null,"center":[100.532935,13.656889],"radiusM":39.1,"source":"osm","ref":"way/1476236810"},
+      {"name":null,"center":[100.530325,13.669209],"radiusM":30.5,"source":"osm","ref":"way/1476250740"}
+    ],
+    "gn-1607512": [],
+    "gn-1607532": [
+      {"name":"อุทยานประวัติศาสตร์พระนครศรีอยุธยา","center":[100.55904,14.358806],"radiusM":186.4,"source":"osm","ref":"way/79265090"},
+      {"name":"สวนสมเด็จพระศรีนครินทร์","center":[100.555853,14.341895],"radiusM":67.7,"source":"osm","ref":"relation/10015597"},
+      {"name":null,"center":[100.59526,14.361413],"radiusM":47.1,"source":"osm","ref":"relation/11156409"},
+      {"name":"พิพิธภัณฑสถานแห่งชาติ เจ้าสามพระยา","center":[100.561667,14.351222],"radiusM":31.8,"source":"osm","ref":"way/722877932"},
+      {"name":"สนามราษฎร์","center":[100.55851,14.351134],"radiusM":67.1,"source":"osm","ref":"way/724700846"},
+      {"name":null,"center":[100.590273,14.340734],"radiusM":36,"source":"osm","ref":"way/749840357"},
+      {"name":null,"center":[100.574396,14.365101],"radiusM":49.6,"source":"osm","ref":"relation/13629548"},
+      {"name":null,"center":[100.564295,14.33794],"radiusM":39.8,"source":"osm","ref":"way/749840255"},
+      {"name":"โตโยต้าเมืองสีเขียว อยุธยา","center":[100.573338,14.36527],"radiusM":34.5,"source":"osm","ref":"way/694526495"},
+      {"name":"หมู่บ้านญี่ปุ่น","center":[100.577334,14.332759],"radiusM":36.3,"source":"osm","ref":"way/616919604"}
+    ],
+    "gn-1607542": [],
+    "gn-1607552": [],
+    "gn-1607615": [],
+    "gn-1607708": [
+      {"name":null,"center":[100.261316,16.830968],"radiusM":82.2,"source":"osm","ref":"way/1557305309"},
+      {"name":"สวนกลางเมืองพิษณุโลก","center":[100.26238,16.815611],"radiusM":38.6,"source":"osm","ref":"way/1324449165"}
+    ],
+    "gn-1607725": [],
+    "gn-1607730": [],
+    "gn-1607737": [],
+    "gn-1607779": [
+      {"name":"สวนสาธารณะเมืองพัทลุง","center":[100.077596,7.619617],"radiusM":40.8,"source":"osm","ref":"way/1310830534"}
+    ],
+    "gn-1607782": [
+      {"name":null,"center":[100.44217,13.698403],"radiusM":54.8,"source":"osm","ref":"way/1509458409"},
+      {"name":null,"center":[100.446179,13.704827],"radiusM":41.9,"source":"osm","ref":"way/1333674729"}
+    ],
+    "gn-1607793": [],
+    "gn-1607801": [
+      {"name":null,"center":[101.351047,13.750533],"radiusM":91.6,"source":"osm","ref":"way/1337314487"},
+      {"name":null,"center":[101.350473,13.745831],"radiusM":39.6,"source":"osm","ref":"way/1337314491"}
+    ],
+    "gn-1607838": [
+      {"name":"สวนสาธารณะพนัสนิคม","center":[101.178088,13.446021],"radiusM":40.8,"source":"osm","ref":"way/115752729"}
+    ],
+    "gn-1607865": [],
+    "gn-1607978": [
+      {"name":"Bird Watching Center, Pattani","center":[101.231508,6.882549],"radiusM":76.1,"source":"osm","ref":"way/1337724730"}
+    ],
+    "gn-1607983": [
+      {"name":"สวนสุขภาพ ปทุมธานี","center":[100.532424,14.019177],"radiusM":60.9,"source":"osm","ref":"way/544325883"}
+    ],
+    "gn-1608033": [],
+    "gn-1608048": [],
+    "gn-1608057": [
+      {"name":"สวนสาธารณะ เขาแคน","center":[101.408701,14.702006],"radiusM":30.9,"source":"osm","ref":"way/752176445"}
+    ],
+    "gn-1608133": [
+      {"name":"อุทยานเฉลิมกาญจนาภิเษก","center":[100.480081,13.851338],"radiusM":48.7,"source":"osm","ref":"way/164588367"},
+      {"name":"อุทยานมกุฎรมยสราญ","center":[100.514302,13.861754],"radiusM":37.5,"source":"osm","ref":"way/94669639"},
+      {"name":"สวนกีฬากระทรวงสาธารณสุข","center":[100.531712,13.849719],"radiusM":55.5,"source":"osm","ref":"way/544275352"},
+      {"name":"สวนสุขภาพ","center":[100.519129,13.847664],"radiusM":37.6,"source":"osm","ref":"way/1459510105"},
+      {"name":null,"center":[100.496558,13.870031],"radiusM":42.8,"source":"osm","ref":"way/1364029937"},
+      {"name":"สวนสมุนไพรไทย หลังกรมการแพทย์","center":[100.529259,13.847935],"radiusM":37.8,"source":"osm","ref":"way/544275357"},
+      {"name":null,"center":[100.516629,13.828025],"radiusM":38.5,"source":"osm","ref":"way/1433798330"}
+    ],
+    "gn-1608136": [],
+    "gn-1608191": [],
+    "gn-1608232": [
+      {"name":"สวนสาธารณะหนองถิ่น","center":[102.721191,17.875293],"radiusM":42.9,"source":"osm","ref":"way/476935069"},
+      {"name":null,"center":[102.730181,17.876281],"radiusM":73.3,"source":"osm","ref":"way/1413416162"}
+    ],
+    "gn-1608236": [
+      {"name":null,"center":[100.357536,13.710837],"radiusM":101,"source":"osm","ref":"way/1482579416"},
+      {"name":null,"center":[100.33852,13.702066],"radiusM":63.1,"source":"osm","ref":"way/1527716175"},
+      {"name":null,"center":[100.362531,13.719244],"radiusM":45,"source":"osm","ref":"relation/18031275"},
+      {"name":null,"center":[100.363086,13.704479],"radiusM":49.9,"source":"osm","ref":"way/1561276930"},
+      {"name":null,"center":[100.333547,13.703407],"radiusM":40,"source":"osm","ref":"way/1527716166"},
+      {"name":null,"center":[100.357641,13.723512],"radiusM":51.5,"source":"osm","ref":"way/1520473663"},
+      {"name":null,"center":[100.333133,13.705543],"radiusM":45.2,"source":"osm","ref":"way/1527716158"},
+      {"name":null,"center":[100.348488,13.724081],"radiusM":37.8,"source":"osm","ref":"way/1520473653"},
+      {"name":null,"center":[100.341685,13.715748],"radiusM":41.4,"source":"osm","ref":"way/1552768116"},
+      {"name":null,"center":[100.368465,13.687881],"radiusM":39,"source":"osm","ref":"way/1561308200"}
+    ],
+    "gn-1608239": [
+      {"name":"สนามกีฬาเทศบาลตำบลหนองแค","center":[100.875558,14.329263],"radiusM":91.2,"source":"osm","ref":"way/720088404"},
+      {"name":"สวนสาธารณะวัดเกาะกลาง","center":[100.861211,14.349002],"radiusM":52,"source":"osm","ref":"way/1490956591"},
+      {"name":"สวนสุขภาพ","center":[100.874917,14.331363],"radiusM":36,"source":"osm","ref":"way/720088281"}
+    ],
+    "gn-1608258": [
+      {"name":null,"center":[100.839022,13.845719],"radiusM":32.1,"source":"osm","ref":"way/1530955598"},
+      {"name":null,"center":[100.833574,13.848268],"radiusM":39.5,"source":"osm","ref":"relation/21017236"},
+      {"name":"สวนหนองจอก","center":[100.859287,13.853642],"radiusM":51.3,"source":"osm","ref":"way/191550091"},
+      {"name":null,"center":[100.836053,13.838582],"radiusM":29.8,"source":"osm","ref":"way/1530955641"},
+      {"name":"สวนบ่อน้ำ ม.มหานคร","center":[100.857268,13.845839],"radiusM":32,"source":"osm","ref":"way/552484619"}
+    ],
+    "gn-1608269": [
+      {"name":"สนามนเรศวร","center":[102.442662,17.204013],"radiusM":40.1,"source":"osm","ref":"way/34843785"}
+    ],
+    "gn-1608409": [
+      {"name":"สวนหลวงรัชกาลที่ ๕","center":[101.809967,6.420741],"radiusM":67.8,"source":"osm","ref":"way/585508415"},
+      {"name":null,"center":[101.808522,6.444523],"radiusM":77.5,"source":"osm","ref":"way/585568776"},
+      {"name":"Narathiwat City Pillar Shrine","center":[101.802685,6.429207],"radiusM":54.8,"source":"osm","ref":"way/1447994233"},
+      {"name":"สวนกรมหลวงนราธิวาสราชนครินทร์","center":[101.824144,6.425812],"radiusM":37.3,"source":"osm","ref":"way/585491760"}
+    ],
+    "gn-1608424": [],
+    "gn-1608452": [
+      {"name":null,"center":[100.781217,18.76652],"radiusM":65.2,"source":"osm","ref":"way/1227438203"},
+      {"name":null,"center":[100.7705,18.791179],"radiusM":43.5,"source":"osm","ref":"way/1217665553"},
+      {"name":"สวนสาธารณะศรีเมือง","center":[100.775574,18.776299],"radiusM":31.7,"source":"osm","ref":"way/246677200"}
+    ],
+    "gn-1608462": [],
+    "gn-1608527": [
+      {"name":"อุทยานสวรรค์","center":[100.129783,15.704824],"radiusM":58.3,"source":"osm","ref":"way/374805050"}
+    ],
+    "gn-1608529": [
+      {"name":null,"center":[102.101616,14.94691],"radiusM":68.8,"source":"osm","ref":"way/336035805"}
+    ],
+    "gn-1608531": [],
+    "gn-1608534": [
+      {"name":"พระราชวังสนามจันทร์","center":[100.045447,13.819594],"radiusM":54.4,"source":"osm","ref":"way/96936815"},
+      {"name":null,"center":[100.041512,13.817152],"radiusM":28.5,"source":"osm","ref":"way/556000836"},
+      {"name":null,"center":[100.064836,13.818783],"radiusM":69.5,"source":"osm","ref":"way/911154890"},
+      {"name":null,"center":[100.047104,13.820063],"radiusM":49.8,"source":"osm","ref":"way/1496519115"},
+      {"name":null,"center":[100.048531,13.82009],"radiusM":35,"source":"osm","ref":"way/1496519104"}
+    ],
+    "gn-1608539": [
+      {"name":"สวนเฉลิมพระเกีรยติ ร.9","center":[101.215393,14.202591],"radiusM":33.1,"source":"osm","ref":"way/743646328"}
+    ],
+    "gn-1608541": [],
+    "gn-1608597": [
+      {"name":"สวนสาธารณะเฉลิมพระเกียรติกาญจนาภิเษกเทศบาลเมืองมุกดาหาร","center":[104.720637,16.541842],"radiusM":52.8,"source":"osm","ref":"way/549357012"},
+      {"name":null,"center":[104.726209,16.545156],"radiusM":28.8,"source":"osm","ref":"way/1452138398"}
+    ],
+    "gn-1608900": [
+      {"name":"สวนสุขภาพ","center":[103.299698,16.188207],"radiusM":53.1,"source":"osm","ref":"way/544353292"}
+    ],
+    "gn-1609032": [
+      {"name":"สวนสัตว์ลพบุรี","center":[100.636315,14.803613],"radiusM":148.3,"source":"osm","ref":"way/555934404"},
+      {"name":"สนามกีฬาพระราเมศวร","center":[100.648167,14.800877],"radiusM":99.2,"source":"osm","ref":"way/40666877"},
+      {"name":"สวนวงเวียนพระนารายณ์","center":[100.653075,14.799506],"radiusM":61,"source":"osm","ref":"way/586958773"},
+      {"name":null,"center":[100.631182,14.798041],"radiusM":29,"source":"osm","ref":"way/1307637860"},
+      {"name":null,"center":[100.633081,14.796387],"radiusM":30.3,"source":"osm","ref":"way/1307631171"}
+    ],
+    "gn-1609043": [],
+    "gn-1609071": [
+      {"name":null,"center":[101.717271,17.493429],"radiusM":95.5,"source":"osm","ref":"way/317905671"},
+      {"name":"สวนสาธารณะเฉลิมพระเกียรติ 80 พรรษาฯ (กุดป่อง)","center":[101.729195,17.485059],"radiusM":79.9,"source":"osm","ref":"way/106747603"}
+    ],
+    "gn-1609278": [],
+    "gn-1609283": [
+      {"name":null,"center":[102.393248,12.173605],"radiusM":29,"source":"osm","ref":"way/1242416395"},
+      {"name":null,"center":[102.388645,12.179302],"radiusM":28.1,"source":"osm","ref":"way/1128091315"},
+      {"name":null,"center":[102.389539,12.177419],"radiusM":32.8,"source":"osm","ref":"way/1128091303"}
+    ],
+    "gn-1609324": [],
+    "gn-1609345": [],
+    "gn-1609350": [
+      {"name":"สนามหลวง","center":[100.492792,13.75406],"radiusM":94.7,"source":"osm","ref":"way/23630232"}
+    ],
+    "gn-1609395": [
+      {"name":null,"center":[100.238402,13.660356],"radiusM":80.5,"source":"osm","ref":"way/1265017355"},
+      {"name":null,"center":[100.252602,13.641966],"radiusM":55.5,"source":"osm","ref":"way/1265423702"},
+      {"name":null,"center":[100.259622,13.649904],"radiusM":39.6,"source":"osm","ref":"way/1267323148"}
+    ],
+    "gn-1609610": [
+      {"name":"สวนสาธารณะอำเภอแกลง","center":[101.657182,12.796516],"radiusM":82.5,"source":"osm","ref":"way/753797113"}
+    ],
+    "gn-1609776": [
+      {"name":"สวนสาธารณะบึงสีฐาน","center":[102.816655,16.447794],"radiusM":114.2,"source":"osm","ref":"way/479733659"},
+      {"name":"สวนสุขภาพ บึงทุ่งสร้าง","center":[102.849681,16.445385],"radiusM":64,"source":"osm","ref":"relation/812277"},
+      {"name":"สวนประตูเมือง","center":[102.824408,16.429976],"radiusM":35.7,"source":"osm","ref":"way/57016873"}
+    ],
+    "gn-1609795": [],
+    "gn-1609863": [],
+    "gn-1609879": [
+      {"name":"สนามเทนนิส จุฬาฯ","center":[100.526179,13.740461],"radiusM":29.7,"source":"osm","ref":"way/159378476"}
+    ],
+    "gn-1609899": [],
+    "gn-1609990": [],
+    "gn-1609997": [],
+    "gn-1610185": [],
+    "gn-1610187": [],
+    "gn-1610227": [
+      {"name":null,"center":[104.648392,14.638481],"radiusM":90.5,"source":"osm","ref":"way/909194066"},
+      {"name":null,"center":[104.649487,14.641215],"radiusM":40.4,"source":"osm","ref":"way/934425833"},
+      {"name":null,"center":[104.64124,14.646306],"radiusM":28.7,"source":"osm","ref":"way/111313372"}
+    ],
+    "gn-1610459": [],
+    "gn-1610469": [
+      {"name":"สวนสาธรณะแก่งดอนกลาง","center":[103.512103,16.453438],"radiusM":175.6,"source":"osm","ref":"way/1174014752"}
+    ],
+    "gn-1610503": [],
+    "gn-1610505": [],
+    "gn-1610538": [],
+    "gn-1610780": [
+      {"name":null,"center":[100.497723,7.010403],"radiusM":31,"source":"osm","ref":"way/1051517042"},
+      {"name":null,"center":[100.477405,7.027324],"radiusM":29.6,"source":"osm","ref":"way/1458112701"},
+      {"name":null,"center":[100.500992,7.008408],"radiusM":30.9,"source":"osm","ref":"way/999036444"},
+      {"name":null,"center":[100.486595,7.012319],"radiusM":35.6,"source":"osm","ref":"way/1455519497"},
+      {"name":null,"center":[100.495931,7.008982],"radiusM":28.8,"source":"osm","ref":"way/1201577720"}
+    ],
+    "gn-1610858": [
+      {"name":null,"center":[100.519402,13.76966],"radiusM":65.7,"source":"osm","ref":"way/1003480965"},
+      {"name":null,"center":[100.529987,13.774748],"radiusM":50.7,"source":"osm","ref":"way/1486968326"},
+      {"name":"สนามเสือป่า","center":[100.513411,13.768884],"radiusM":57.2,"source":"osm","ref":"way/348357849"},
+      {"name":null,"center":[100.52729,13.790386],"radiusM":38.5,"source":"osm","ref":"way/1373388616"},
+      {"name":null,"center":[100.532432,13.761931],"radiusM":38.4,"source":"osm","ref":"way/863287258"}
+    ],
+    "gn-1610940": [],
+    "gn-1610943": [
+      {"name":null,"center":[100.044908,17.979539],"radiusM":41.1,"source":"osm","ref":"way/311061879"}
+    ],
+    "gn-1610963": [
+      {"name":"สวนเฉลิมพระเกียรติ 72 พรรษา","center":[101.771753,15.207269],"radiusM":29.2,"source":"osm","ref":"way/1568302746"}
+    ],
+    "gn-1611026": [
+      {"name":null,"center":[102.110134,16.541124],"radiusM":39.7,"source":"osm","ref":"way/1460273225"}
+    ],
+    "gn-1611106": [],
+    "gn-1611110": [
+      {"name":"สวนตำหนักน้ำ","center":[100.979278,13.36415],"radiusM":41.9,"source":"osm","ref":"way/479666633"},
+      {"name":"สวนท่านนารถ","center":[100.96435,13.338065],"radiusM":60.2,"source":"osm","ref":"way/479832896"},
+      {"name":null,"center":[100.976031,13.362617],"radiusM":50.4,"source":"osm","ref":"relation/17324455"},
+      {"name":"สวนเฉลิมพระเกียรติ ร.๙","center":[100.983548,13.36286],"radiusM":29.6,"source":"osm","ref":"way/762204186"},
+      {"name":null,"center":[100.969268,13.334099],"radiusM":32.4,"source":"osm","ref":"way/1469713195"},
+      {"name":null,"center":[100.984645,13.384668],"radiusM":42,"source":"osm","ref":"way/1442267916"}
+    ],
+    "gn-1611135": [],
+    "gn-1611269": [
+      {"name":"สวนสาธารณะเฉลิมพระเกียรติ ร.9 จังหวัดจันทบุรี","center":[102.087471,12.591764],"radiusM":42.4,"source":"osm","ref":"way/516323232"},
+      {"name":null,"center":[102.126766,12.604323],"radiusM":69.6,"source":"osm","ref":"way/557062412"},
+      {"name":"ทุ่งนาเชย","center":[102.10596,12.605196],"radiusM":42.7,"source":"osm","ref":"way/27163537"},
+      {"name":null,"center":[102.126836,12.608075],"radiusM":34.2,"source":"osm","ref":"way/564262926"},
+      {"name":null,"center":[102.102919,12.617133],"radiusM":44.5,"source":"osm","ref":"way/558429615"},
+      {"name":null,"center":[102.124756,12.608027],"radiusM":51,"source":"osm","ref":"way/564262924"},
+      {"name":null,"center":[102.126341,12.608643],"radiusM":47.8,"source":"osm","ref":"way/564262927"},
+      {"name":null,"center":[102.108862,12.594351],"radiusM":38.8,"source":"osm","ref":"way/554761461"},
+      {"name":null,"center":[102.106478,12.616706],"radiusM":36.6,"source":"osm","ref":"way/554859119"}
+    ],
+    "gn-1611407": [
+      {"name":"สวนสาธารณะหนองปลาเฒ่า","center":[102.012538,15.80256],"radiusM":48.9,"source":"osm","ref":"relation/5128698"}
+    ],
+    "gn-1611416": [
+      {"name":"สวนสาธารณะหนองระแหง","center":[100.13347,15.172757],"radiusM":61,"source":"osm","ref":"way/1011926312"},
+      {"name":null,"center":[100.13347,15.172757],"radiusM":61,"source":"osm","ref":"relation/13548142"}
+    ],
+    "gn-1611424": [
+      {"name":null,"center":[101.140696,15.213633],"radiusM":57.6,"source":"osm","ref":"way/833092011"},
+      {"name":null,"center":[101.151829,15.198125],"radiusM":89.3,"source":"osm","ref":"way/833092157"},
+      {"name":null,"center":[101.139647,15.218633],"radiusM":61.2,"source":"osm","ref":"way/833405952"},
+      {"name":null,"center":[101.134711,15.204097],"radiusM":60,"source":"osm","ref":"way/833091846"},
+      {"name":null,"center":[101.136786,15.205522],"radiusM":42.4,"source":"osm","ref":"way/833093383"}
+    ],
+    "gn-1611439": [
+      {"name":"สวนสมเด็จย่า","center":[101.066813,13.687661],"radiusM":41.6,"source":"osm","ref":"relation/17061415"},
+      {"name":null,"center":[101.057535,13.679497],"radiusM":37.7,"source":"osm","ref":"way/1339065618"},
+      {"name":null,"center":[101.072845,13.673524],"radiusM":36.8,"source":"osm","ref":"relation/18324878"}
+    ],
+    "gn-1611453": [],
+    "gn-1611492": [
+      {"name":null,"center":[102.435746,15.579272],"radiusM":110.5,"source":"osm","ref":"way/574906597"}
+    ],
+    "gn-1611635": [
+      {"name":"สวนสุดสยาม","center":[101.070434,5.76515],"radiusM":107.2,"source":"osm","ref":"way/937114158"}
+    ],
+    "gn-1612696": [
+      {"name":"สวนเทียนทะเลพัฒนาพฤกษาภิรมย์","center":[100.43958,13.620352],"radiusM":35.4,"source":"osm","ref":"way/1316235972"},
+      {"name":null,"center":[100.437108,13.618442],"radiusM":90.2,"source":"osm","ref":"way/1316241610"},
+      {"name":null,"center":[100.450323,13.633341],"radiusM":52.1,"source":"osm","ref":"way/1292602415"}
+    ],
+    "gn-1613284": [],
+    "gn-1613409": [],
+    "gn-1613549": [
+      {"name":null,"center":[100.395378,13.606199],"radiusM":75.6,"source":"osm","ref":"way/1359387649"},
+      {"name":null,"center":[100.379242,13.59921],"radiusM":60.3,"source":"osm","ref":"way/1565703740"},
+      {"name":null,"center":[100.387749,13.586469],"radiusM":39.6,"source":"osm","ref":"way/1359369048"},
+      {"name":null,"center":[100.380655,13.614433],"radiusM":30.7,"source":"osm","ref":"way/1450425180"}
+    ],
+    "gn-1614115": [],
+    "gn-1614288": [
+      {"name":"สวนสาธารณะ สถานีรายงานบ้านเพ","center":[101.422995,12.617451],"radiusM":107,"source":"osm","ref":"way/770225369"}
+    ],
+    "gn-1614295": [
+      {"name":"สวนเฉลิมพระเกียรติ","center":[100.868545,12.913831],"radiusM":46.7,"source":"osm","ref":"way/329818676"}
+    ],
+    "gn-1614336": [],
+    "gn-1614455": [],
+    "gn-1614465": [
+      {"name":"สวนสุขภาพบ้านแพ้ว","center":[100.10442,13.587168],"radiusM":28.1,"source":"osm","ref":"way/1107637971"}
+    ],
+    "gn-1616222": [],
+    "gn-1616464": [],
+    "gn-1616658": [
+      {"name":null,"center":[100.72465,14.628745],"radiusM":62.8,"source":"osm","ref":"way/40607229"}
+    ],
+    "gn-1617111": [],
+    "gn-1618177": [
+      {"name":null,"center":[100.664892,13.71235],"radiusM":39.9,"source":"osm","ref":"way/1359826494"},
+      {"name":null,"center":[100.696941,13.720181],"radiusM":42.9,"source":"osm","ref":"way/1431983345"},
+      {"name":null,"center":[100.68943,13.718352],"radiusM":40.9,"source":"osm","ref":"way/1431983340"},
+      {"name":"สวนสุขภาพหัวหมาก","center":[100.694032,13.742515],"radiusM":29.7,"source":"osm","ref":"way/1286295744"},
+      {"name":null,"center":[100.691008,13.718763],"radiusM":58.5,"source":"osm","ref":"way/1431985878"},
+      {"name":null,"center":[100.660045,13.736787],"radiusM":30.9,"source":"osm","ref":"way/1120593058"},
+      {"name":null,"center":[100.661148,13.736686],"radiusM":33.4,"source":"osm","ref":"way/1120593053"}
+    ],
+    "gn-1618363": [
+      {"name":null,"center":[100.443239,13.763365],"radiusM":65.5,"source":"osm","ref":"way/1340964409"},
+      {"name":null,"center":[100.42759,13.78324],"radiusM":38.3,"source":"osm","ref":"way/1333673112"},
+      {"name":"สวนน้ำตลิ่งชัน","center":[100.4266,13.755133],"radiusM":34,"source":"osm","ref":"way/1333681587"},
+      {"name":null,"center":[100.427214,13.785971],"radiusM":52.5,"source":"osm","ref":"way/1333673109"},
+      {"name":null,"center":[100.444035,13.760474],"radiusM":36.5,"source":"osm","ref":"way/1340964410"},
+      {"name":null,"center":[100.424108,13.764184],"radiusM":28.7,"source":"osm","ref":"way/1547436209"},
+      {"name":null,"center":[100.412328,13.774361],"radiusM":28.2,"source":"osm","ref":"way/1483518181"}
+    ],
+    "gn-1619276": [],
+    "gn-1619278": [
+      {"name":"สวนลุมพินี","center":[100.543525,13.730618],"radiusM":44,"source":"osm","ref":"way/23483299"},
+      {"name":"สถานเอกอัครราชทูตญี่ปุ่น","center":[100.546343,13.729306],"radiusM":30.6,"source":"osm","ref":"way/332658487"},
+      {"name":null,"center":[100.543019,13.734962],"radiusM":61.7,"source":"osm","ref":"way/1064768823"},
+      {"name":"ลานบันเทิง","center":[100.543444,13.730609],"radiusM":41.1,"source":"osm","ref":"way/1125557409"}
+    ],
+    "gn-1619281": [],
+    "gn-1619363": [
+      {"name":null,"center":[100.993927,13.524395],"radiusM":60.6,"source":"osm","ref":"way/1410299018"},
+      {"name":null,"center":[101.012439,13.543397],"radiusM":53.4,"source":"osm","ref":"way/1305276942"}
+    ],
+    "gn-1619369": [
+      {"name":null,"center":[100.579507,14.230783],"radiusM":38.2,"source":"osm","ref":"way/761226276"}
+    ],
+    "gn-1619400": [
+      {"name":"สวนเฉลิมพระเกียรติ 72 พรรษา","center":[100.379084,16.026482],"radiusM":45.7,"source":"osm","ref":"way/399157543"}
+    ],
+    "gn-1619415": [],
+    "gn-1619423": [
+      {"name":"Taksin nation park","center":[100.928268,13.045458],"radiusM":35.2,"source":"osm","ref":"way/753197093"},
+      {"name":"Banglamung park","center":[100.929516,13.044988],"radiusM":33.4,"source":"osm","ref":"way/753197298"}
+    ],
+    "gn-1619434": [],
+    "gn-1619437": [],
+    "gn-1619457": [
+      {"name":null,"center":[100.457193,13.718928],"radiusM":48.7,"source":"osm","ref":"way/1333675196"}
+    ],
+    "gn-1619460": [
+      {"name":"สวนเฉลิมพระเกียรติ 72 พรรษา","center":[100.487034,13.760295],"radiusM":31,"source":"osm","ref":"way/1487708687"},
+      {"name":"สวนศิวาลัย","center":[100.492778,13.749747],"radiusM":32,"source":"osm","ref":"way/1223261190"}
+    ],
+    "gn-1619485": [
+      {"name":null,"center":[100.455536,13.681783],"radiusM":28.1,"source":"osm","ref":"way/1302730955"}
+    ],
+    "gn-1619496": [
+      {"name":null,"center":[100.521319,13.691083],"radiusM":48,"source":"osm","ref":"way/1239295157"}
+    ],
+    "gn-1619532": [
+      {"name":null,"center":[100.662897,13.750401],"radiusM":97.2,"source":"osm","ref":"way/1260434509"},
+      {"name":"สวนพฤกษชาติคลองจั่น","center":[100.647444,13.776293],"radiusM":66.9,"source":"osm","ref":"way/31579129"},
+      {"name":"สวนสุขภาพ กกท.","center":[100.627772,13.75628],"radiusM":45.1,"source":"osm","ref":"way/485683457"},
+      {"name":null,"center":[100.660852,13.772574],"radiusM":28.3,"source":"osm","ref":"way/1122286383"},
+      {"name":null,"center":[100.660713,13.768554],"radiusM":48.6,"source":"osm","ref":"way/1122302741"},
+      {"name":"ลานกีฬาพัฒน์","center":[100.651062,13.775255],"radiusM":33.7,"source":"osm","ref":"way/766507129"},
+      {"name":null,"center":[100.624035,13.759203],"radiusM":28.9,"source":"osm","ref":"way/232643402"},
+      {"name":null,"center":[100.66394,13.780389],"radiusM":31.8,"source":"osm","ref":"way/1122824056"}
+    ],
+    "gn-1619602": [],
+    "gn-1619616": [],
+    "gn-1619650": [
+      {"name":null,"center":[103.260424,17.698637],"radiusM":50.2,"source":"osm","ref":"way/1449951734"}
+    ],
+    "gn-1620254": [],
+    "gn-1620371": [],
+    "gn-1620442": [],
+    "gn-1620706": [
+      {"name":null,"center":[100.519268,13.796404],"radiusM":47.9,"source":"osm","ref":"relation/11891120"},
+      {"name":"สวนน้ำพระทัย","center":[100.505254,13.814888],"radiusM":28.6,"source":"osm","ref":"way/545151742"}
+    ],
+    "gn-1620755": [
+      {"name":"สวนหลวง ร.๙","center":[100.66357,13.685602],"radiusM":64.9,"source":"osm","ref":"way/33042465"},
+      {"name":null,"center":[100.639366,13.672266],"radiusM":58,"source":"osm","ref":"way/1411364167"},
+      {"name":null,"center":[100.625543,13.658392],"radiusM":52.8,"source":"osm","ref":"relation/19216758"},
+      {"name":null,"center":[100.621325,13.682037],"radiusM":44,"source":"osm","ref":"way/436014031"},
+      {"name":null,"center":[100.648795,13.676457],"radiusM":47.2,"source":"osm","ref":"way/156407398"},
+      {"name":"สนามราษฎร์","center":[100.66101,13.681463],"radiusM":63.5,"source":"osm","ref":"way/1242765736"},
+      {"name":null,"center":[100.644886,13.671118],"radiusM":28.7,"source":"osm","ref":"way/156407401"},
+      {"name":null,"center":[100.622702,13.658038],"radiusM":38,"source":"osm","ref":"way/1392537760"},
+      {"name":null,"center":[100.625347,13.657226],"radiusM":45.6,"source":"osm","ref":"way/1420663962"},
+      {"name":null,"center":[100.648,13.677254],"radiusM":31.1,"source":"osm","ref":"way/156407397"}
+    ],
+    "gn-1620875": [
+      {"name":null,"center":[100.558061,13.98472],"radiusM":76.1,"source":"osm","ref":"way/910987668"},
+      {"name":null,"center":[100.562975,13.985134],"radiusM":72.8,"source":"osm","ref":"way/910987686"},
+      {"name":null,"center":[100.552921,13.983454],"radiusM":32.4,"source":"osm","ref":"way/910987672"},
+      {"name":null,"center":[100.553623,13.980035],"radiusM":59.1,"source":"osm","ref":"way/910987673"},
+      {"name":null,"center":[100.567614,13.98603],"radiusM":47.5,"source":"osm","ref":"way/910987688"},
+      {"name":null,"center":[100.559211,14.004807],"radiusM":54.4,"source":"osm","ref":"way/1472934468"},
+      {"name":null,"center":[100.553912,13.984086],"radiusM":28.4,"source":"osm","ref":"way/910987671"}
+    ],
+    "gn-1620919": [],
+    "gn-1620924": [],
+    "gn-1620954": [
+      {"name":null,"center":[100.950173,13.336684],"radiusM":58.5,"source":"osm","ref":"way/770547039"},
+      {"name":null,"center":[100.945648,13.339288],"radiusM":29.8,"source":"osm","ref":"way/770556783"},
+      {"name":"ลานคนเมือง สวนสาธารณะจังหวัดชลบุรี","center":[100.948042,13.331287],"radiusM":35.3,"source":"osm","ref":"way/479830042"}
+    ],
+    "gn-1621020": [
+      {"name":"สวนกาญจนาภิเษก ร.9 อรัญประเทศ","center":[102.510998,13.695934],"radiusM":131.9,"source":"osm","ref":"way/566101011"}
+    ],
+    "gn-1621060": [
+      {"name":null,"center":[104.636416,15.851356],"radiusM":124.4,"source":"osm","ref":"way/853629292"},
+      {"name":null,"center":[104.616778,15.837259],"radiusM":134.3,"source":"osm","ref":"way/850467056"},
+      {"name":"สวนมิ่งเมืองเฉลิมพระเกียรติ ฉลองครองสิริราชย์สมบัติครบ ๕๐ ปี","center":[104.623968,15.86836],"radiusM":43.4,"source":"osm","ref":"way/479077505"},
+      {"name":null,"center":[104.645001,15.846039],"radiusM":83.3,"source":"osm","ref":"way/845279093"},
+      {"name":null,"center":[104.625601,15.842779],"radiusM":32.9,"source":"osm","ref":"way/852322468"},
+      {"name":"สนามกีฬาเทศบาลอำนาจเจริญ","center":[104.636549,15.851697],"radiusM":83.7,"source":"osm","ref":"way/913051438"},
+      {"name":null,"center":[104.637955,15.842843],"radiusM":41.5,"source":"osm","ref":"way/843946959"},
+      {"name":null,"center":[104.644106,15.849748],"radiusM":33.2,"source":"osm","ref":"way/856393430"},
+      {"name":null,"center":[104.631604,15.837668],"radiusM":41.7,"source":"osm","ref":"way/842564494"},
+      {"name":null,"center":[104.63477,15.844132],"radiusM":39.2,"source":"osm","ref":"way/844928254"}
+    ],
+    "gn-1897926": [],
+    "gn-1948015": [
+      {"name":"สวนสาธารณะบึงสีคิ้ว","center":[101.731155,14.893238],"radiusM":40.9,"source":"osm","ref":"way/1388936065"}
+    ],
+    "gn-6694101": [],
+    "gn-6696291": [
+      {"name":null,"center":[98.363256,7.886611],"radiusM":41.1,"source":"osm","ref":"way/1226551822"}
+    ],
+    "gn-6845329": [
+      {"name":"สวนสมเด็จพระนางเจ้าสิริกิติ์ฯ","center":[100.550974,13.804199],"radiusM":90.3,"source":"osm","ref":"way/23487332"},
+      {"name":null,"center":[100.539335,13.798678],"radiusM":28.4,"source":"osm","ref":"way/1364470946"},
+      {"name":null,"center":[100.544537,13.80812],"radiusM":36.8,"source":"osm","ref":"way/964992989"},
+      {"name":null,"center":[100.539255,13.800893],"radiusM":31.7,"source":"osm","ref":"way/1364470945"}
+    ],
+    "gn-6908641": [
+      {"name":"สวนศรีนครเขื่อนขันธ์","center":[100.568964,13.696021],"radiusM":112.8,"source":"osm","ref":"way/40348145"},
+      {"name":"ศูนย์เยาวชนคลองเตย","center":[100.568919,13.710983],"radiusM":37.9,"source":"osm","ref":"relation/20448552"},
+      {"name":null,"center":[100.561997,13.714992],"radiusM":40.1,"source":"osm","ref":"way/613460004"},
+      {"name":null,"center":[100.574751,13.691151],"radiusM":33.1,"source":"osm","ref":"way/1258988274"}
+    ],
+    "gn-6957690": [
+      {"name":null,"center":[100.763052,13.696188],"radiusM":154.8,"source":"osm","ref":"way/1196687861"},
+      {"name":null,"center":[100.763863,13.707572],"radiusM":104.8,"source":"osm","ref":"way/1254575760"},
+      {"name":null,"center":[100.804351,13.712978],"radiusM":140.5,"source":"osm","ref":"way/1496188149"},
+      {"name":null,"center":[100.790639,13.734634],"radiusM":76.4,"source":"osm","ref":"way/1251609808"},
+      {"name":"สวนพระนคร","center":[100.781206,13.718737],"radiusM":60.1,"source":"osm","ref":"way/59283338"},
+      {"name":null,"center":[100.804508,13.730369],"radiusM":95.6,"source":"osm","ref":"way/1253120143"},
+      {"name":null,"center":[100.76589,13.709227],"radiusM":58,"source":"osm","ref":"way/1254575768"},
+      {"name":null,"center":[100.758345,13.730815],"radiusM":39.6,"source":"osm","ref":"way/1251921011"},
+      {"name":"ลานพระจอม","center":[100.778532,13.730505],"radiusM":36.1,"source":"osm","ref":"way/516308736"},
+      {"name":null,"center":[100.785015,13.708122],"radiusM":42.6,"source":"osm","ref":"way/1256786656"}
+    ],
+    "gn-7026720": [],
+    "gn-7026735": [
+      {"name":null,"center":[100.498106,13.689786],"radiusM":46.8,"source":"osm","ref":"relation/20423024"},
+      {"name":null,"center":[100.491956,13.70452],"radiusM":37.2,"source":"osm","ref":"way/1563409189"}
+    ],
+    "gn-7026776": [
+      {"name":"สวนเสรีไทย","center":[100.673061,13.785873],"radiusM":31.2,"source":"osm","ref":"way/56297939"},
+      {"name":null,"center":[100.658485,13.804137],"radiusM":75.6,"source":"osm","ref":"way/1453304968"},
+      {"name":null,"center":[100.682228,13.803682],"radiusM":47.1,"source":"osm","ref":"way/1355643993"},
+      {"name":null,"center":[100.662315,13.795789],"radiusM":60.6,"source":"osm","ref":"way/1453319544"},
+      {"name":null,"center":[100.668856,13.778273],"radiusM":39.9,"source":"osm","ref":"way/626560426"},
+      {"name":null,"center":[100.687255,13.799022],"radiusM":38.1,"source":"osm","ref":"way/1120695671"}
+    ],
+    "gn-7026785": [
+      {"name":"สวนวรุณาวัน","center":[100.563516,13.847325],"radiusM":32.5,"source":"osm","ref":"way/707574625"},
+      {"name":"Water Bank รัชวิภา","center":[100.558441,13.83134],"radiusM":30.4,"source":"osm","ref":"way/32095973"},
+      {"name":"สวนเปรมประชาวนารักษ์","center":[100.564614,13.856066],"radiusM":48.3,"source":"osm","ref":"way/1411094633"},
+      {"name":null,"center":[100.577532,13.819838],"radiusM":38.4,"source":"osm","ref":"way/556263910"}
+    ],
+    "gn-7026787": [
+      {"name":"สวนธนบุรีรมย์","center":[100.492422,13.6532],"radiusM":43.8,"source":"osm","ref":"way/26576748"},
+      {"name":null,"center":[100.492492,13.650479],"radiusM":38.7,"source":"osm","ref":"way/29976746"}
+    ],
+    "gn-7026800": [
+      {"name":null,"center":[100.586341,13.75652],"radiusM":79,"source":"osm","ref":"way/1225158541"},
+      {"name":"สวนสุขภาพ รฟม.","center":[100.577332,13.7583],"radiusM":28.7,"source":"osm","ref":"way/1189689545"},
+      {"name":null,"center":[100.59323,13.766016],"radiusM":65.5,"source":"osm","ref":"way/1332647519"},
+      {"name":null,"center":[100.574094,13.764015],"radiusM":74.5,"source":"osm","ref":"way/1331925606"},
+      {"name":null,"center":[100.58647,13.764415],"radiusM":39.2,"source":"osm","ref":"way/1568508577"},
+      {"name":null,"center":[100.57547,13.769323],"radiusM":32.6,"source":"osm","ref":"way/1332698438"},
+      {"name":null,"center":[100.577959,13.760677],"radiusM":39.5,"source":"osm","ref":"way/1331925640"},
+      {"name":null,"center":[100.57538,13.766212],"radiusM":38.1,"source":"osm","ref":"way/1331925688"},
+      {"name":null,"center":[100.572153,13.757963],"radiusM":31.9,"source":"osm","ref":"way/1331925638"},
+      {"name":null,"center":[100.595803,13.771875],"radiusM":33,"source":"osm","ref":"way/1331977667"}
+    ],
+    "gn-7026817": [
+      {"name":null,"center":[100.68019,13.811969],"radiusM":118.2,"source":"osm","ref":"way/1355643958"},
+      {"name":null,"center":[100.682578,13.846527],"radiusM":123.9,"source":"osm","ref":"way/1448415933"},
+      {"name":null,"center":[100.683911,13.843947],"radiusM":117.4,"source":"osm","ref":"way/1448415931"},
+      {"name":null,"center":[100.675846,13.811873],"radiusM":101.7,"source":"osm","ref":"way/1355621914"},
+      {"name":null,"center":[100.678267,13.80619],"radiusM":43.1,"source":"osm","ref":"way/1355621920"},
+      {"name":null,"center":[100.688711,13.814665],"radiusM":54.9,"source":"osm","ref":"way/1376759561"},
+      {"name":null,"center":[100.677866,13.834194],"radiusM":45.2,"source":"osm","ref":"way/1448419087"},
+      {"name":null,"center":[100.676543,13.823797],"radiusM":28.5,"source":"osm","ref":"way/1355621963"},
+      {"name":null,"center":[100.680602,13.804051],"radiusM":28.1,"source":"osm","ref":"way/1355644036"}
+    ],
+    "gn-7026833": [
+      {"name":null,"center":[100.599567,13.901811],"radiusM":49.5,"source":"osm","ref":"way/587745083"},
+      {"name":null,"center":[100.600907,13.897959],"radiusM":83.3,"source":"osm","ref":"way/587745154"},
+      {"name":null,"center":[100.597822,13.901685],"radiusM":40.3,"source":"osm","ref":"way/587745122"},
+      {"name":null,"center":[100.587431,13.892324],"radiusM":73,"source":"osm","ref":"relation/20391228"},
+      {"name":null,"center":[100.567929,13.867616],"radiusM":64.2,"source":"osm","ref":"way/1356142591"},
+      {"name":null,"center":[100.568606,13.87582],"radiusM":59.7,"source":"osm","ref":"way/1466079225"},
+      {"name":null,"center":[100.562983,13.875194],"radiusM":39.2,"source":"osm","ref":"way/1452842921"},
+      {"name":null,"center":[100.562941,13.878101],"radiusM":50.9,"source":"osm","ref":"way/1452842923"},
+      {"name":null,"center":[100.566651,13.883226],"radiusM":30.8,"source":"osm","ref":"way/1464314062"},
+      {"name":null,"center":[100.567131,13.880588],"radiusM":29.3,"source":"osm","ref":"way/1464314061"}
+    ],
+    "gn-7026837": [],
+    "gn-7026842": [
+      {"name":null,"center":[100.545541,13.739309],"radiusM":55.1,"source":"osm","ref":"way/1320630974"},
+      {"name":null,"center":[100.526465,13.738835],"radiusM":35,"source":"osm","ref":"way/1151339462"},
+      {"name":"ลานหน้าพระบรมรูปสองรัชกาล","center":[100.531041,13.738761],"radiusM":49.3,"source":"osm","ref":"way/31973504"}
+    ],
+    "gn-7026870": [
+      {"name":null,"center":[100.539635,13.791061],"radiusM":33.3,"source":"osm","ref":"way/1442162254"}
+    ],
+    "gn-7026885": [
+      {"name":null,"center":[100.546587,13.741041],"radiusM":31,"source":"osm","ref":"way/243728698"},
+      {"name":"ปาร์คนายเลิศ","center":[100.546579,13.746356],"radiusM":28.8,"source":"osm","ref":"way/538798649"},
+      {"name":null,"center":[100.536784,13.746749],"radiusM":37.6,"source":"osm","ref":"way/243728440"}
+    ],
+    "gn-7026886": [
+      {"name":"สวนสุขภาพ ทอ.เฉลิมพระเกียรติ","center":[100.623209,13.925245],"radiusM":41.2,"source":"osm","ref":"way/553449403"},
+      {"name":null,"center":[100.617746,13.928031],"radiusM":31.3,"source":"osm","ref":"way/587746041"},
+      {"name":"สวนสาธารณะกองทัพอากาศ","center":[100.624248,13.908035],"radiusM":35.8,"source":"osm","ref":"way/583512012"},
+      {"name":null,"center":[100.616202,13.924315],"radiusM":40.4,"source":"osm","ref":"way/587745396"},
+      {"name":null,"center":[100.614176,13.928169],"radiusM":85.2,"source":"osm","ref":"way/587745140"},
+      {"name":null,"center":[100.613949,13.920284],"radiusM":41,"source":"osm","ref":"way/587745395"},
+      {"name":null,"center":[100.614473,13.92527],"radiusM":29.2,"source":"osm","ref":"way/587745144"},
+      {"name":null,"center":[100.613784,13.924302],"radiusM":42.8,"source":"osm","ref":"way/587745145"},
+      {"name":null,"center":[100.674024,13.905069],"radiusM":37.3,"source":"osm","ref":"way/568549772"},
+      {"name":null,"center":[100.625785,13.900359],"radiusM":28.2,"source":"osm","ref":"way/1465524849"}
+    ],
+    "gn-7026889": [
+      {"name":null,"center":[100.675602,13.751165],"radiusM":44.6,"source":"osm","ref":"relation/19248948"},
+      {"name":null,"center":[100.684755,13.781012],"radiusM":31.3,"source":"osm","ref":"way/1123878727"},
+      {"name":null,"center":[100.682515,13.766259],"radiusM":39.1,"source":"osm","ref":"way/1394902664"},
+      {"name":null,"center":[100.665069,13.776616],"radiusM":28.4,"source":"osm","ref":"way/1125306520"},
+      {"name":null,"center":[100.677731,13.751287],"radiusM":32,"source":"osm","ref":"way/1394926814"}
+    ],
+    "gn-7026897": [
+      {"name":null,"center":[100.541145,13.712907],"radiusM":42.8,"source":"osm","ref":"way/1222479372"},
+      {"name":null,"center":[100.545779,13.718132],"radiusM":28.8,"source":"osm","ref":"way/1227968266"},
+      {"name":"บ้าน ม.ร.ว.คึกฤทธิ์ ปราโมช","center":[100.533533,13.719505],"radiusM":30.3,"source":"osm","ref":"way/241865727"},
+      {"name":null,"center":[100.539425,13.71392],"radiusM":33.3,"source":"osm","ref":"way/1330417814"},
+      {"name":null,"center":[100.543353,13.715171],"radiusM":34,"source":"osm","ref":"way/1222479338"},
+      {"name":"สวนดุสิตอรุณ","center":[100.537318,13.728571],"radiusM":28.4,"source":"osm","ref":"way/1427083286"}
+    ],
+    "gn-7026898": [
+      {"name":"พัฒนาภิรมย์","center":[100.661478,13.716759],"radiusM":35.1,"source":"osm","ref":"way/1111750241"},
+      {"name":null,"center":[100.641286,13.740407],"radiusM":54.9,"source":"osm","ref":"way/563091152"},
+      {"name":null,"center":[100.62985,13.723287],"radiusM":32.1,"source":"osm","ref":"relation/19257837"},
+      {"name":null,"center":[100.649109,13.730616],"radiusM":38.1,"source":"osm","ref":"way/1359059650"},
+      {"name":null,"center":[100.658416,13.749303],"radiusM":29.9,"source":"osm","ref":"way/1447715538"},
+      {"name":null,"center":[100.670068,13.735798],"radiusM":31.8,"source":"osm","ref":"way/1426872756"},
+      {"name":null,"center":[100.668526,13.748147],"radiusM":36.1,"source":"osm","ref":"way/1448557228"},
+      {"name":null,"center":[100.662379,13.736569],"radiusM":35.7,"source":"osm","ref":"way/1120593052"}
+    ],
+    "gn-7026994": [
+      {"name":null,"center":[100.364489,13.789438],"radiusM":50.9,"source":"osm","ref":"way/1486501272"},
+      {"name":null,"center":[100.392254,13.785624],"radiusM":60.2,"source":"osm","ref":"way/1483332817"},
+      {"name":null,"center":[100.364619,13.792286],"radiusM":57.8,"source":"osm","ref":"way/1523947292"},
+      {"name":null,"center":[100.366639,13.761858],"radiusM":28.6,"source":"osm","ref":"way/1554594507"},
+      {"name":null,"center":[100.38849,13.785833],"radiusM":41.7,"source":"osm","ref":"way/1229625917"},
+      {"name":null,"center":[100.372709,13.76473],"radiusM":34.5,"source":"osm","ref":"way/1554594534"},
+      {"name":null,"center":[100.385162,13.794477],"radiusM":31.1,"source":"osm","ref":"way/1530111587"},
+      {"name":null,"center":[100.390983,13.793116],"radiusM":28.6,"source":"osm","ref":"way/1573600467"},
+      {"name":null,"center":[100.391327,13.797937],"radiusM":34.1,"source":"osm","ref":"way/1530111541"},
+      {"name":null,"center":[100.357017,13.773895],"radiusM":31.3,"source":"osm","ref":"way/1273249679"}
+    ],
+    "gn-7026999": [
+      {"name":null,"center":[100.489863,13.623983],"radiusM":72,"source":"osm","ref":"way/1292893506"},
+      {"name":null,"center":[100.511496,13.608956],"radiusM":48.5,"source":"osm","ref":"way/1292669608"},
+      {"name":null,"center":[100.491552,13.616266],"radiusM":42.5,"source":"osm","ref":"way/1292819192"},
+      {"name":null,"center":[100.500161,13.610218],"radiusM":28.5,"source":"osm","ref":"way/1292903605"},
+      {"name":null,"center":[100.502117,13.637332],"radiusM":36.7,"source":"osm","ref":"way/1292885014"},
+      {"name":null,"center":[100.492822,13.646827],"radiusM":35,"source":"osm","ref":"way/30014204"}
+    ],
+    "gn-7027001": [
+      {"name":null,"center":[100.633084,13.78812],"radiusM":36.1,"source":"osm","ref":"way/1479125141"}
+    ],
+    "gn-7027003": [
+      {"name":"สวนป่าเบญจกิติ","center":[100.556358,13.72674],"radiusM":97.9,"source":"osm","ref":"way/864170465"},
+      {"name":null,"center":[100.565802,13.744216],"radiusM":44.1,"source":"osm","ref":"way/329745995"},
+      {"name":"สวนพรรณภิรมย์","center":[100.592546,13.750939],"radiusM":31.4,"source":"osm","ref":"way/207659121"},
+      {"name":"สวนสมเด็จสราญราษฎร์มณีรมย์","center":[100.590919,13.742723],"radiusM":32.3,"source":"osm","ref":"way/210643846"},
+      {"name":null,"center":[100.5566,13.726871],"radiusM":30.7,"source":"osm","ref":"relation/15628415"},
+      {"name":null,"center":[100.555355,13.724088],"radiusM":30.1,"source":"osm","ref":"way/1087630146"}
+    ],
+    "gn-7091861": [
+      {"name":"elephant pasture","center":[98.32179,7.858989],"radiusM":68,"source":"osm","ref":"way/754765881"},
+      {"name":null,"center":[98.346003,7.845655],"radiusM":44.9,"source":"osm","ref":"way/1126135187"},
+      {"name":"Phuket Botanic Garden","center":[98.346197,7.848232],"radiusM":42.3,"source":"osm","ref":"way/651555931"},
+      {"name":null,"center":[98.341625,7.838921],"radiusM":30.7,"source":"osm","ref":"way/1365347183"},
+      {"name":null,"center":[98.341825,7.840401],"radiusM":28.4,"source":"osm","ref":"way/1365347184"}
+    ],
+    "gn-7091912": [
+      {"name":null,"center":[98.386858,7.909685],"radiusM":30.7,"source":"osm","ref":"way/206125638"}
+    ],
+    "gn-7503760": [
+      {"name":"สวนบางแคภิรมย์","center":[100.387689,13.687034],"radiusM":42.4,"source":"osm","ref":"way/1370279246"},
+      {"name":null,"center":[100.381681,13.704119],"radiusM":52.1,"source":"osm","ref":"relation/18078204"},
+      {"name":null,"center":[100.386173,13.687793],"radiusM":69.9,"source":"osm","ref":"way/1472658767"},
+      {"name":null,"center":[100.387616,13.687057],"radiusM":36.9,"source":"osm","ref":"way/1370279265"}
+    ],
+    "gn-7504194": [
+      {"name":null,"center":[100.404397,13.683426],"radiusM":54,"source":"osm","ref":"way/1562806531"},
+      {"name":"สวนสาธารณะกัลปพฤกษ์","center":[100.40758,13.68373],"radiusM":28.1,"source":"osm","ref":"way/142576745"},
+      {"name":null,"center":[100.405558,13.680171],"radiusM":48.9,"source":"osm","ref":"way/1460095544"}
+    ],
+    "gn-7510923": [],
+    "gn-7510940": [
+      {"name":null,"center":[101.964371,17.312872],"radiusM":39.9,"source":"osm","ref":"way/1019693858"}
+    ],
+    "gn-8205089": [
+      {"name":null,"center":[100.290731,16.822453],"radiusM":43.8,"source":"osm","ref":"way/253810238"},
+      {"name":null,"center":[100.277847,16.82624],"radiusM":40.3,"source":"osm","ref":"way/1257258422"}
+    ],
+    "gn-8355932": [
+      {"name":null,"center":[100.397735,13.642823],"radiusM":67.3,"source":"osm","ref":"relation/18894085"},
+      {"name":null,"center":[100.404559,13.641077],"radiusM":51.1,"source":"osm","ref":"way/1563012082"},
+      {"name":null,"center":[100.395649,13.645372],"radiusM":33.9,"source":"osm","ref":"way/1371214804"},
+      {"name":null,"center":[100.396239,13.648581],"radiusM":46.5,"source":"osm","ref":"way/1371214807"}
+    ]
+  }
+}

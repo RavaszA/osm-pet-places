@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "country": "BJ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-10339095": [],
+    "gn-10339148": [],
+    "gn-11427410": [],
+    "gn-2390731": [],
+    "gn-2390740": [],
+    "gn-2391034": [],
+    "gn-2391067": [
+      {"name":null,"center":[1.392109,10.494636],"radiusM":35,"source":"osm","ref":"way/376895188"}
+    ],
+    "gn-2391170": [],
+    "gn-2391377": [
+      {"name":"Palais Royal","center":[2.594935,8.889227],"radiusM":43.9,"source":"osm","ref":"relation/10375860"}
+    ],
+    "gn-2391455": [
+      {"name":null,"center":[1.264979,10.625579],"radiusM":88.2,"source":"osm","ref":"way/216932748"}
+    ],
+    "gn-2391739": [
+      {"name":"Colline","center":[2.397826,10.362676],"radiusM":127.9,"source":"osm","ref":"way/410266732"}
+    ],
+    "gn-2391833": [],
+    "gn-2391871": [],
+    "gn-2391881": [],
+    "gn-2391893": [],
+    "gn-2391895": [],
+    "gn-2392009": [],
+    "gn-2392087": [
+      {"name":"Place de l'Unité","center":[2.600001,6.51708],"radiusM":55.1,"source":"osm","ref":"way/379586648"},
+      {"name":"Le Jardin des Plantes et de la Nature (way/300750037)","center":[2.615264,6.474434],"radiusM":59.2,"source":"osm","ref":"way/300750037"},
+      {"name":"Le Jardin des Plantes et de la Nature (way/426083858)","center":[2.615565,6.473137],"radiusM":50.6,"source":"osm","ref":"way/426083858"},
+      {"name":null,"center":[2.636423,6.505127],"radiusM":49.7,"source":"osm","ref":"way/821926194"},
+      {"name":null,"center":[2.622698,6.524344],"radiusM":43.9,"source":"osm","ref":"way/821876146"},
+      {"name":null,"center":[2.590141,6.489742],"radiusM":34.5,"source":"osm","ref":"way/819348758"},
+      {"name":"Place de Tofá","center":[2.619864,6.473183],"radiusM":28.4,"source":"osm","ref":"way/821791370"}
+    ],
+    "gn-2392108": [],
+    "gn-2392134": [],
+    "gn-2392164": [],
+    "gn-2392204": [
+      {"name":null,"center":[2.628128,9.358845],"radiusM":150,"source":"osm","ref":"way/385767061"},
+      {"name":null,"center":[2.643004,9.332319],"radiusM":28.2,"source":"osm","ref":"way/1577484445"}
+    ],
+    "gn-2392303": [],
+    "gn-2392308": [
+      {"name":null,"center":[2.09012,6.359041],"radiusM":50.4,"source":"osm","ref":"way/866213180"},
+      {"name":null,"center":[2.07213,6.357081],"radiusM":34.4,"source":"osm","ref":"way/389352216"}
+    ],
+    "gn-2392319": [],
+    "gn-2392505": [],
+    "gn-2392595": [],
+    "gn-2392601": [
+      {"name":null,"center":[1.374284,10.309101],"radiusM":51.5,"source":"osm","ref":"way/195088983"}
+    ],
+    "gn-2392746": [],
+    "gn-2392781": [
+      {"name":null,"center":[1.059781,10.694421],"radiusM":28.1,"source":"osm","ref":"way/384260699"}
+    ],
+    "gn-2392837": [
+      {"name":null,"center":[3.382464,11.863294],"radiusM":69.6,"source":"osm","ref":"way/710515283"},
+      {"name":null,"center":[3.389427,11.860099],"radiusM":62.2,"source":"osm","ref":"way/711626399"}
+    ],
+    "gn-2392897": [
+      {"name":null,"center":[1.719034,6.648229],"radiusM":82.6,"source":"osm","ref":"way/1595976249"}
+    ],
+    "gn-2393287": [],
+    "gn-2393551": [
+      {"name":"Place du Centenaire","center":[2.605575,7.360303],"radiusM":47.9,"source":"osm","ref":"way/1314896053"}
+    ],
+    "gn-2393561": [],
+    "gn-2393693": [],
+    "gn-2393722": [],
+    "gn-2394092": [
+      {"name":null,"center":[2.331436,6.411094],"radiusM":69.8,"source":"osm","ref":"way/1012721607"},
+      {"name":null,"center":[2.332994,6.409198],"radiusM":61.7,"source":"osm","ref":"way/1012721605"},
+      {"name":null,"center":[2.334568,6.410899],"radiusM":62.6,"source":"osm","ref":"way/1012721606"},
+      {"name":null,"center":[2.340017,6.404242],"radiusM":31.4,"source":"osm","ref":"way/528954540"}
+    ],
+    "gn-2394111": [
+      {"name":null,"center":[2.239643,7.97301],"radiusM":42.6,"source":"osm","ref":"way/321407318"},
+      {"name":null,"center":[2.239163,7.974262],"radiusM":36.7,"source":"osm","ref":"way/321408512"},
+      {"name":null,"center":[2.240478,7.97422],"radiusM":30.3,"source":"osm","ref":"way/321407319"}
+    ],
+    "gn-2394227": [],
+    "gn-2394427": [
+      {"name":"Air de jeu","center":[2.55014,6.39009],"radiusM":39.2,"source":"osm","ref":"way/384989003"}
+    ],
+    "gn-2394545": [],
+    "gn-2394560": [],
+    "gn-2394576": [],
+    "gn-2394597": [],
+    "gn-2394711": [],
+    "gn-2394814": [],
+    "gn-2394819": [
+      {"name":null,"center":[2.407436,6.350766],"radiusM":56.3,"source":"osm","ref":"way/1475569350"},
+      {"name":null,"center":[2.407483,6.347649],"radiusM":54.2,"source":"osm","ref":"way/1475569346"},
+      {"name":null,"center":[2.413064,6.351047],"radiusM":60.5,"source":"osm","ref":"way/1356957383"},
+      {"name":null,"center":[2.429495,6.352014],"radiusM":60.5,"source":"osm","ref":"way/822900699"},
+      {"name":null,"center":[2.452584,6.358658],"radiusM":41.6,"source":"osm","ref":"way/1147325439"},
+      {"name":null,"center":[2.414247,6.350912],"radiusM":45.4,"source":"osm","ref":"way/1356957384"},
+      {"name":"Africa Land","center":[2.404766,6.387155],"radiusM":59.8,"source":"osm","ref":"way/832159926"},
+      {"name":"Jardin de la présidence","center":[2.408826,6.352707],"radiusM":38.7,"source":"osm","ref":"way/1356956458"},
+      {"name":"Place des Martyrs","center":[2.404403,6.353807],"radiusM":28.4,"source":"osm","ref":"way/241123185"}
+    ],
+    "gn-2394822": [],
+    "gn-2394824": [],
+    "gn-2394914": [],
+    "gn-2395049": [],
+    "gn-2395182": [],
+    "gn-2395261": [],
+    "gn-2395301": [],
+    "gn-2395317": [],
+    "gn-2395325": [],
+    "gn-2395477": [],
+    "gn-2395510": [],
+    "gn-2395568": [],
+    "gn-2395635": [],
+    "gn-2395870": [
+      {"name":null,"center":[2.681203,6.517007],"radiusM":35.5,"source":"osm","ref":"way/428810937"}
+    ],
+    "gn-2395874": [],
+    "gn-2395914": [
+      {"name":null,"center":[2.346006,6.492325],"radiusM":89.6,"source":"osm","ref":"way/421896467"}
+    ],
+    "gn-2395915": [
+      {"name":null,"center":[2.00719,7.184359],"radiusM":75.3,"source":"osm","ref":"way/379231563"}
+    ],
+    "gn-2596746": [
+      {"name":null,"center":[1.389834,9.681833],"radiusM":47.6,"source":"osm","ref":"relation/10067384"}
+    ]
+  }
+}

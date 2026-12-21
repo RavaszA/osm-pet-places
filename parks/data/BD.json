@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "country": "BD",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1185092": [],
+    "gn-1185095": [],
+    "gn-1185098": [
+      {"name":"বিশ্ব ইজতেমা ময়দান","center":[90.397204,23.891295],"radiusM":146.2,"source":"osm","ref":"way/285880646"},
+      {"name":"সেক্টর ৪ পার্ক","center":[90.403858,23.861341],"radiusM":42.6,"source":"osm","ref":"way/381000286"},
+      {"name":"সেক্টর ৭ পার্ক","center":[90.397184,23.870274],"radiusM":37.9,"source":"osm","ref":"way/138574324"},
+      {"name":null,"center":[90.387402,23.871584],"radiusM":28.4,"source":"osm","ref":"way/1020268351"}
+    ],
+    "gn-1185099": [
+      {"name":"টিলাগড় ইকোপার্ক","center":[91.908132,24.920644],"radiusM":177,"source":"osm","ref":"way/1012210596"},
+      {"name":"পুরানো কারাগার উদ্যান","center":[91.874397,24.892986],"radiusM":62.8,"source":"osm","ref":"way/672444035"},
+      {"name":null,"center":[91.867808,24.892919],"radiusM":69.8,"source":"osm","ref":"way/1073380166"},
+      {"name":"Sheikh Hasina Shishu Park","center":[91.893954,24.875298],"radiusM":50.8,"source":"osm","ref":"way/1289809515"}
+    ],
+    "gn-1185100": [
+      {"name":null,"center":[90.123194,23.597913],"radiusM":245.4,"source":"osm","ref":"way/1068115527"},
+      {"name":null,"center":[90.160311,23.585023],"radiusM":227.3,"source":"osm","ref":"way/1074688332"},
+      {"name":null,"center":[90.15209,23.600699],"radiusM":255,"source":"osm","ref":"way/1068103775"},
+      {"name":null,"center":[90.153586,23.609368],"radiusM":216.2,"source":"osm","ref":"way/1068103774"},
+      {"name":null,"center":[90.142504,23.606615],"radiusM":177.1,"source":"osm","ref":"way/1103091151"},
+      {"name":null,"center":[90.165041,23.580787],"radiusM":200.4,"source":"osm","ref":"way/1074688333"},
+      {"name":null,"center":[90.154942,23.596213],"radiusM":189.4,"source":"osm","ref":"way/1103091149"},
+      {"name":null,"center":[90.128838,23.607082],"radiusM":187.5,"source":"osm","ref":"way/1075718387"},
+      {"name":null,"center":[90.123706,23.588576],"radiusM":95.1,"source":"osm","ref":"way/1074690023"},
+      {"name":null,"center":[90.146569,23.6142],"radiusM":68.3,"source":"osm","ref":"way/1103091150"}
+    ],
+    "gn-1185105": [
+      {"name":null,"center":[91.413893,25.07219],"radiusM":72,"source":"osm","ref":"way/1077761390"}
+    ],
+    "gn-1185106": [],
+    "gn-1185107": [
+      {"name":"Mahastahan garh park","center":[89.347074,24.960702],"radiusM":72.7,"source":"osm","ref":"way/1131519609"},
+      {"name":"Mohastan Museum Park","center":[89.34449,24.962465],"radiusM":65.2,"source":"osm","ref":"way/1131519106"}
+    ],
+    "gn-1185108": [
+      {"name":null,"center":[88.170915,24.667912],"radiusM":594.2,"source":"osm","ref":"way/1074501168"}
+    ],
+    "gn-1185111": [],
+    "gn-1185115": [
+      {"name":"China Badh-3","center":[89.728578,24.444703],"radiusM":28.9,"source":"osm","ref":"way/1231037598"},
+      {"name":"হার্ড পয়েন্ট","center":[89.71324,24.478862],"radiusM":31.9,"source":"osm","ref":"way/1231038052"}
+    ],
+    "gn-1185116": [],
+    "gn-1185117": [],
+    "gn-1185120": [],
+    "gn-1185121": [],
+    "gn-1185127": [],
+    "gn-1185128": [
+      {"name":null,"center":[88.617091,24.373781],"radiusM":107.4,"source":"osm","ref":"way/205756713"},
+      {"name":null,"center":[88.645873,24.374607],"radiusM":68.1,"source":"osm","ref":"way/205212304"},
+      {"name":"Shahid Zia Sishu Park","center":[88.611032,24.398312],"radiusM":44.8,"source":"osm","ref":"way/498589198"},
+      {"name":"Padma Garden","center":[88.597989,24.361821],"radiusM":29.1,"source":"osm","ref":"way/654077231"},
+      {"name":"Jubery Playground","center":[88.633171,24.36552],"radiusM":80.3,"source":"osm","ref":"way/204883372"},
+      {"name":"Boy and girl refresh here particularly couple","center":[88.634639,24.374732],"radiusM":53.3,"source":"osm","ref":"way/1320123005"},
+      {"name":null,"center":[88.619831,24.393908],"radiusM":43.7,"source":"osm","ref":"way/1197739860"},
+      {"name":null,"center":[88.616651,24.395396],"radiusM":40.8,"source":"osm","ref":"way/1198124330"},
+      {"name":null,"center":[88.621239,24.393438],"radiusM":33.6,"source":"osm","ref":"way/1197739861"},
+      {"name":"Shaheed Minar Chattor","center":[88.639323,24.368178],"radiusM":28.4,"source":"osm","ref":"way/628485104"}
+    ],
+    "gn-1185138": [
+      {"name":null,"center":[89.966988,22.57756],"radiusM":40.5,"source":"osm","ref":"way/332992811"}
+    ],
+    "gn-1185141": [],
+    "gn-1185148": [],
+    "gn-1185149": [],
+    "gn-1185155": [
+      {"name":"নারায়ণগঞ্জ সিটি পার্ক","center":[90.501104,23.612389],"radiusM":29.9,"source":"osm","ref":"way/706356309"},
+      {"name":"Osmani pouro cricket stadium","center":[90.492912,23.626736],"radiusM":53.9,"source":"osm","ref":"way/1028684711"}
+    ],
+    "gn-1185156": [],
+    "gn-1185159": [
+      {"name":"kazi park","center":[89.868475,24.04717],"radiusM":36.6,"source":"osm","ref":"way/456703088"}
+    ],
+    "gn-1185160": [],
+    "gn-1185162": [],
+    "gn-1185164": [],
+    "gn-1185165": [
+      {"name":"parque  de  alejandro","center":[90.103217,24.109132],"radiusM":33.1,"source":"osm","ref":"way/568474945"}
+    ],
+    "gn-1185166": [
+      {"name":"বরশীজোড়া ইকোপার্ক","center":[91.774355,24.471869],"radiusM":95.4,"source":"osm","ref":"way/1012210568"}
+    ],
+    "gn-1185167": [],
+    "gn-1185171": [],
+    "gn-1185173": [],
+    "gn-1185181": [
+      {"name":"Sohora Oaraddi Uddan","center":[89.441868,25.911384],"radiusM":44.3,"source":"osm","ref":"way/509351155"}
+    ],
+    "gn-1185183": [],
+    "gn-1185186": [
+      {"name":"কুমিল্লা নগর পার্ক","center":[91.179416,23.467089],"radiusM":35.8,"source":"osm","ref":"relation/9138892"},
+      {"name":"Comilla Fun Town","center":[91.191117,23.446503],"radiusM":55.4,"source":"osm","ref":"way/655137418"},
+      {"name":"Housing Estate Park Playground","center":[91.197804,23.452882],"radiusM":38.5,"source":"osm","ref":"way/629386089"}
+    ],
+    "gn-1185188": [
+      {"name":"Surovi Uddan","center":[89.247214,25.755256],"radiusM":55.6,"source":"osm","ref":"way/180085020"},
+      {"name":"Collectorate Eid Gah Field","center":[89.246018,25.757645],"radiusM":46,"source":"osm","ref":"way/180096908"},
+      {"name":null,"center":[89.280766,25.725491],"radiusM":36.3,"source":"osm","ref":"way/1041069016"}
+    ],
+    "gn-1185191": [
+      {"name":"Zia Park","center":[89.120913,23.902703],"radiusM":47.6,"source":"osm","ref":"way/228200161"}
+    ],
+    "gn-1185199": [],
+    "gn-1185204": [],
+    "gn-1185206": [
+      {"name":null,"center":[89.004196,25.096181],"radiusM":32.6,"source":"osm","ref":"way/392457233"}
+    ],
+    "gn-1185207": [
+      {"name":"সারা মারওয়ারি কলেজ মাঠ","center":[89.057767,24.133612],"radiusM":42.9,"source":"osm","ref":"way/531644135"}
+    ],
+    "gn-1185209": [],
+    "gn-1185210": [],
+    "gn-1185218": [],
+    "gn-1185224": [],
+    "gn-1185236": [],
+    "gn-1185239": [
+      {"name":"সুন্দরবন সংরক্ষিত বনাঞ্চল","center":[89.776205,22.290773],"radiusM":346.3,"source":"osm","ref":"relation/13256795"}
+    ],
+    "gn-1185241": [
+      {"name":null,"center":[90.333266,23.836112],"radiusM":411,"source":"osm","ref":"way/1074691251"}
+    ],
+    "gn-1185247": [],
+    "gn-1185249": [],
+    "gn-1185251": [],
+    "gn-1185252": [
+      {"name":"খাগড়াছড়ি পার্বত্য জেলা পরিষদ পার্ক","center":[91.972699,23.097681],"radiusM":81.6,"source":"osm","ref":"way/531423559"},
+      {"name":"Heritage Park","center":[91.970812,23.102017],"radiusM":47.2,"source":"osm","ref":"way/531424098"}
+    ],
+    "gn-1185254": [],
+    "gn-1185260": [],
+    "gn-1185262": [],
+    "gn-1185263": [],
+    "gn-1185270": [],
+    "gn-1185272": [],
+    "gn-1185274": [],
+    "gn-1185276": [],
+    "gn-1185281": [
+      {"name":"Municipality Park, Dasani Bagerhat","center":[89.776698,22.654],"radiusM":53.6,"source":"osm","ref":"way/473259980"},
+      {"name":"Bagerhat Pouro Park","center":[89.804141,22.65172],"radiusM":33.5,"source":"osm","ref":"way/600439312"}
+    ],
+    "gn-1185283": [
+      {"name":"Shahapur Play Ground","center":[89.050521,25.675271],"radiusM":30.8,"source":"osm","ref":"way/1161159266"}
+    ],
+    "gn-1185293": [],
+    "gn-1185920": [],
+    "gn-1187530": [
+      {"name":"Sonargaon Museum Park","center":[90.603721,23.649307],"radiusM":110.2,"source":"osm","ref":"way/35081136"}
+    ],
+    "gn-11876505": [
+      {"name":"গুলশান ইয়ুথ ক্লাব","center":[90.417549,23.791691],"radiusM":51.2,"source":"osm","ref":"way/24338329"},
+      {"name":"Shahid Dr Fazle Rabbi Park","center":[90.415178,23.77367],"radiusM":57.4,"source":"osm","ref":"way/35213808"},
+      {"name":null,"center":[90.41643,23.791562],"radiusM":53.5,"source":"osm","ref":"way/24338550"},
+      {"name":null,"center":[90.392471,23.80769],"radiusM":40.6,"source":"osm","ref":"way/1056399852"},
+      {"name":null,"center":[90.39023,23.798469],"radiusM":45.6,"source":"osm","ref":"way/318201067"},
+      {"name":"Mohakhali D.O.H.S. Park","center":[90.397171,23.781877],"radiusM":39,"source":"osm","ref":"way/366205723"},
+      {"name":null,"center":[90.398809,23.789974],"radiusM":40.8,"source":"osm","ref":"way/366205716"},
+      {"name":"ডিওএইচএস বনানী পার্ক ফুটবল ও ক্রিকেট মাঠ","center":[90.39856,23.792812],"radiusM":39,"source":"osm","ref":"way/366177449"},
+      {"name":null,"center":[90.391173,23.792341],"radiusM":37.1,"source":"osm","ref":"way/869766337"},
+      {"name":"Baridhara Play Ground","center":[90.420449,23.805847],"radiusM":37.4,"source":"osm","ref":"way/10263606"}
+    ],
+    "gn-1188204": [],
+    "gn-1188569": [],
+    "gn-1189056": [],
+    "gn-1189638": [],
+    "gn-1190284": [],
+    "gn-1190723": [],
+    "gn-1191139": [],
+    "gn-1191368": [],
+    "gn-1192366": [],
+    "gn-1193745": [],
+    "gn-1193823": [],
+    "gn-1194041": [],
+    "gn-1194575": [
+      {"name":null,"center":[90.44702,23.713432],"radiusM":31.1,"source":"osm","ref":"way/50524663"},
+      {"name":"Kajla Park","center":[90.443998,23.711772],"radiusM":48.2,"source":"osm","ref":"way/50524665"},
+      {"name":"Chan Mia Park","center":[90.444496,23.709399],"radiusM":29.3,"source":"osm","ref":"way/50523925"}
+    ],
+    "gn-1195434": [],
+    "gn-1196292": [],
+    "gn-1197895": [],
+    "gn-1198385": [],
+    "gn-1199503": [
+      {"name":"জাতীয় উদ্ভিদ উদ্যান","center":[90.34797,23.821565],"radiusM":170.3,"source":"osm","ref":"relation/13551522"},
+      {"name":"জিয়া উদ্যান","center":[90.381157,23.766886],"radiusM":160.7,"source":"osm","ref":"way/24448418"},
+      {"name":"Parliament Lawn","center":[90.381341,23.760101],"radiusM":130.8,"source":"osm","ref":"relation/18085268"},
+      {"name":null,"center":[90.376463,23.759904],"radiusM":107.1,"source":"osm","ref":"relation/22182125"},
+      {"name":null,"center":[90.381341,23.760101],"radiusM":130.8,"source":"osm","ref":"relation/22182126"},
+      {"name":null,"center":[90.3864,23.77014],"radiusM":88.7,"source":"osm","ref":"way/447841820"},
+      {"name":"সংসদ ভবন পার্ক","center":[90.377107,23.763779],"radiusM":71.5,"source":"osm","ref":"way/24462930"},
+      {"name":null,"center":[90.384422,23.76718],"radiusM":85.9,"source":"osm","ref":"way/223104556"},
+      {"name":"শহীদ সরণি নিসর্গ পার্ক","center":[90.39592,23.822078],"radiusM":32.3,"source":"osm","ref":"way/733697236"},
+      {"name":null,"center":[90.383452,23.770924],"radiusM":64.1,"source":"osm","ref":"way/223104640"}
+    ],
+    "gn-1199862": [],
+    "gn-1200109": [
+      {"name":"ভাওয়াল জাতীয় উদ্যান","center":[90.384977,24.044915],"radiusM":418.4,"source":"osm","ref":"way/1012210649"},
+      {"name":"মেঘের ছায়া রিসোর্ট এন্ড পিকনিক স্পট","center":[90.338029,24.009317],"radiusM":41.1,"source":"osm","ref":"way/730171849"},
+      {"name":"BOF Muktibahini Square Ground","center":[90.417146,24.038167],"radiusM":41.7,"source":"osm","ref":"way/1066380227"},
+      {"name":"Baikali Park","center":[90.419841,24.039808],"radiusM":40.9,"source":"osm","ref":"way/1066666773"},
+      {"name":null,"center":[90.415105,24.041373],"radiusM":40.5,"source":"osm","ref":"way/1066666784"},
+      {"name":"MODC Field","center":[90.419952,24.038563],"radiusM":35.5,"source":"osm","ref":"way/1066666774"},
+      {"name":"BOF 14 No. Field","center":[90.417145,24.040366],"radiusM":31.9,"source":"osm","ref":"way/1066380235"}
+    ],
+    "gn-1200303": [],
+    "gn-1201753": [],
+    "gn-1201792": [],
+    "gn-1202120": [],
+    "gn-1202702": [],
+    "gn-1203344": [
+      {"name":null,"center":[89.838957,23.588392],"radiusM":30.4,"source":"osm","ref":"way/1056382963"}
+    ],
+    "gn-1203762": [
+      {"name":null,"center":[90.369518,23.712016],"radiusM":35.5,"source":"osm","ref":"way/321038241"},
+      {"name":null,"center":[90.3541,23.699776],"radiusM":46.2,"source":"osm","ref":"way/672464389"},
+      {"name":"Iraqi Math","center":[90.381027,23.729202],"radiusM":31,"source":"osm","ref":"way/344941819"},
+      {"name":null,"center":[90.378085,23.733056],"radiusM":44.5,"source":"osm","ref":"way/1411163499"},
+      {"name":null,"center":[90.392424,23.714362],"radiusM":34.2,"source":"osm","ref":"way/313582889"},
+      {"name":"CORAIL","center":[90.390988,23.696716],"radiusM":40.5,"source":"osm","ref":"way/627185777"},
+      {"name":"kalindi playground","center":[90.37893,23.699005],"radiusM":31.7,"source":"osm","ref":"way/626954693"}
+    ],
+    "gn-1203878": [],
+    "gn-1203891": [
+      {"name":"Gore Shahid Boro Math (way/457039926)","center":[88.633034,25.621677],"radiusM":149.4,"source":"osm","ref":"way/457039926"},
+      {"name":"Gore Shahid Boro Math (way/533866677)","center":[88.632697,25.61833],"radiusM":123.8,"source":"osm","ref":"way/533866677"},
+      {"name":"Dinajpur Sishu Park","center":[88.632598,25.615408],"radiusM":99.2,"source":"osm","ref":"way/457042104"},
+      {"name":"8 No. Newtown park","center":[88.65706,25.612509],"radiusM":35.8,"source":"osm","ref":"way/1165381048"}
+    ],
+    "gn-1205481": [],
+    "gn-1205733": [
+      {"name":"CRB","center":[91.820005,22.341664],"radiusM":105.3,"source":"osm","ref":"way/469334221"},
+      {"name":"DC Hill","center":[91.83201,22.342253],"radiusM":112.3,"source":"osm","ref":"way/156280091"},
+      {"name":"Zia Complex & Mini Bangladesh","center":[91.848206,22.375858],"radiusM":109.1,"source":"osm","ref":"way/105231904"},
+      {"name":"কর্ণফুলী মেরিনার্স পার্ক","center":[91.845499,22.327934],"radiusM":60.6,"source":"osm","ref":"way/557031625"},
+      {"name":null,"center":[91.792566,22.281891],"radiusM":64.8,"source":"osm","ref":"relation/7451209"},
+      {"name":null,"center":[91.842502,22.231859],"radiusM":57.8,"source":"osm","ref":"way/1489703171"},
+      {"name":"Chittagong Zoo","center":[91.795769,22.367076],"radiusM":50.1,"source":"osm","ref":"way/843540015"},
+      {"name":"Outer Stadium","center":[91.825388,22.346942],"radiusM":33,"source":"osm","ref":"way/252243192"},
+      {"name":"Chattogram Shishu Park","center":[91.823872,22.34747],"radiusM":42.3,"source":"osm","ref":"way/1489351024"}
+    ],
+    "gn-1207047": [],
+    "gn-1207144": [],
+    "gn-1207337": [],
+    "gn-1208011": [],
+    "gn-1209106": [
+      {"name":null,"center":[90.461642,23.770744],"radiusM":30.7,"source":"osm","ref":"way/1190805642"},
+      {"name":"সাফওয়ান পার্ক","center":[90.435148,23.82681],"radiusM":30.2,"source":"osm","ref":"way/666300948"}
+    ],
+    "gn-1209562": [
+      {"name":"Bera Port","center":[89.630524,24.08382],"radiusM":42.2,"source":"osm","ref":"way/793425870"}
+    ],
+    "gn-1210565": [],
+    "gn-1212221": [
+      {"name":null,"center":[90.204011,22.215297],"radiusM":262.5,"source":"osm","ref":"way/445287735"},
+      {"name":null,"center":[90.195055,22.214108],"radiusM":144.5,"source":"osm","ref":"way/445535132"},
+      {"name":"s","center":[90.195137,22.211117],"radiusM":186.4,"source":"osm","ref":"way/445286381"},
+      {"name":null,"center":[90.197608,22.206382],"radiusM":121.2,"source":"osm","ref":"way/445289504"},
+      {"name":"Cropes","center":[90.202273,22.227163],"radiusM":67.1,"source":"osm","ref":"way/445285202"},
+      {"name":null,"center":[90.197691,22.225863],"radiusM":61.3,"source":"osm","ref":"way/445293267"}
+    ],
+    "gn-1212405": [],
+    "gn-1336133": [],
+    "gn-1336134": [
+      {"name":"হিমছড়ি জাতীয় উদ্যান","center":[92.002504,21.412662],"radiusM":490.1,"source":"osm","ref":"way/1012210642"},
+      {"name":"Police Lines Ground","center":[91.992443,21.420861],"radiusM":34,"source":"osm","ref":"way/383937735"},
+      {"name":"College Ground","center":[92.019368,21.423583],"radiusM":34.4,"source":"osm","ref":"way/383941479"}
+    ],
+    "gn-1336135": [
+      {"name":"Mojgunni Park","center":[89.531218,22.845891],"radiusM":36.5,"source":"osm","ref":"way/306094754"},
+      {"name":"KU Central Field","center":[89.536777,22.803658],"radiusM":70.5,"source":"osm","ref":"way/306070760"},
+      {"name":"Liniar Park","center":[89.539288,22.801375],"radiusM":50,"source":"osm","ref":"way/547425902"},
+      {"name":"Khalishpur Wonderland Park","center":[89.541618,22.857746],"radiusM":50.6,"source":"osm","ref":"way/293510367"},
+      {"name":null,"center":[89.529304,22.801543],"radiusM":45.6,"source":"osm","ref":"way/335126568"}
+    ],
+    "gn-1336136": [],
+    "gn-1336137": [
+      {"name":"30 Godown","center":[90.363461,22.678443],"radiusM":36.7,"source":"osm","ref":"way/513966196"},
+      {"name":"বেলস পার্ক","center":[90.36885,22.692514],"radiusM":61.1,"source":"osm","ref":"way/231987491"},
+      {"name":null,"center":[90.360147,22.7173],"radiusM":35.1,"source":"osm","ref":"way/585713755"}
+    ],
+    "gn-1336139": [],
+    "gn-1336140": [
+      {"name":"Upasahar Park","center":[89.211647,23.181694],"radiusM":57.7,"source":"osm","ref":"way/367206915"},
+      {"name":"Jashore Town Hall Maydan","center":[89.209032,23.164615],"radiusM":32.9,"source":"osm","ref":"way/1184829905"}
+    ],
+    "gn-1336142": [
+      {"name":null,"center":[91.106448,23.980568],"radiusM":38.9,"source":"osm","ref":"way/935748056"},
+      {"name":"Brahmanbaria Shishu Park","center":[91.112543,23.963094],"radiusM":31.9,"source":"osm","ref":"way/232197399"}
+    ],
+    "gn-1336143": [
+      {"name":"Rupkotha Eco Resort","center":[89.238913,23.992119],"radiusM":68.4,"source":"osm","ref":"way/1415855846"}
+    ],
+    "gn-1336144": [
+      {"name":null,"center":[89.89141,24.239584],"radiusM":30.3,"source":"osm","ref":"way/1309055691"}
+    ],
+    "gn-1337233": [
+      {"name":"Bogra Edward Pouro Park","center":[89.369901,24.846888],"radiusM":52.7,"source":"osm","ref":"way/243671473"},
+      {"name":"Wonderland","center":[89.367297,24.839509],"radiusM":38.8,"source":"osm","ref":"way/243671382"},
+      {"name":null,"center":[89.374978,24.846281],"radiusM":31.6,"source":"osm","ref":"way/243663575"},
+      {"name":null,"center":[89.38024,24.843676],"radiusM":40.5,"source":"osm","ref":"way/1284297649"},
+      {"name":"Mohammad Ali Place Muesum And Park","center":[89.376502,24.848316],"radiusM":34.1,"source":"osm","ref":"way/626210391"}
+    ],
+    "gn-1337239": [],
+    "gn-1337240": [
+      {"name":"Mango orchard","center":[88.279293,24.593248],"radiusM":70.2,"source":"osm","ref":"way/528313760"}
+    ],
+    "gn-1337245": [],
+    "gn-1337248": [
+      {"name":"Orchid Parjatan Kendra & Resort","center":[90.021762,25.040048],"radiusM":63.2,"source":"osm","ref":"way/971944911"}
+    ],
+    "gn-1337249": [],
+    "gn-1348441": [
+      {"name":"Manikganj Govt High School Playground","center":[90.000386,23.858691],"radiusM":41.7,"source":"osm","ref":"way/656385814"},
+      {"name":"Devendra College Field","center":[90.002479,23.862031],"radiusM":28.2,"source":"osm","ref":"way/432050240"}
+    ],
+    "gn-1349452": [
+      {"name":null,"center":[90.276969,23.875522],"radiusM":280.9,"source":"osm","ref":"way/1076138475"},
+      {"name":null,"center":[90.273851,23.873918],"radiusM":29.7,"source":"osm","ref":"way/1498234357"}
+    ],
+    "gn-13589478": [
+      {"name":"ওসমানী উদ্যান","center":[90.409016,23.725797],"radiusM":93.7,"source":"osm","ref":"way/295461022"},
+      {"name":"গুলিস্তান পার্ক","center":[90.414082,23.724462],"radiusM":31.1,"source":"osm","ref":"way/295455798"},
+      {"name":null,"center":[90.417105,23.724099],"radiusM":40.4,"source":"osm","ref":"way/295455300"}
+    ],
+    "gn-13715450": [
+      {"name":"Binodia Family Park বিনোদিয়া ফ্যামিলি পার্ক","center":[89.17766,23.202439],"radiusM":168.5,"source":"osm","ref":"way/533132527"},
+      {"name":null,"center":[89.180836,23.194093],"radiusM":41.5,"source":"osm","ref":"way/1185254929"},
+      {"name":null,"center":[89.1793,23.196079],"radiusM":34.3,"source":"osm","ref":"way/1185254928"},
+      {"name":null,"center":[89.172223,23.186967],"radiusM":28.8,"source":"osm","ref":"way/1056372681"}
+    ],
+    "gn-13731988": [
+      {"name":"Savar Park","center":[90.246698,23.837691],"radiusM":56.3,"source":"osm","ref":"way/337831172"}
+    ],
+    "gn-1462674": [
+      {"name":"Botanical Garden","center":[91.790558,22.460518],"radiusM":42.7,"source":"osm","ref":"way/231676951"},
+      {"name":"Palm garden","center":[91.78547,22.465474],"radiusM":28.7,"source":"osm","ref":"way/1247322393"}
+    ],
+    "gn-1462681": [],
+    "gn-1477498": [],
+    "gn-6414184": [],
+    "gn-6415294": [],
+    "gn-6545349": [
+      {"name":null,"center":[88.914973,25.765788],"radiusM":43.9,"source":"osm","ref":"way/398163335"},
+      {"name":"Bangla High School Field","center":[88.901167,25.777615],"radiusM":47.1,"source":"osm","ref":"way/536851510"}
+    ],
+    "gn-7475889": [],
+    "gn-7476237": [],
+    "gn-7483743": [],
+    "gn-7483813": [
+      {"name":null,"center":[88.99841,24.419537],"radiusM":54.7,"source":"osm","ref":"way/1496451493"},
+      {"name":null,"center":[88.956223,24.398952],"radiusM":32.6,"source":"osm","ref":"way/1498516992"}
+    ],
+    "gn-7646709": [],
+    "gn-7646711": [
+      {"name":"Police Line Playground","center":[90.329749,22.357875],"radiusM":67.3,"source":"osm","ref":"way/309160413"},
+      {"name":"Sheikh Rasel Shishu Park","center":[90.338382,22.35771],"radiusM":44.6,"source":"osm","ref":"way/1064499136"},
+      {"name":"পি ডি এস মাঠ","center":[90.337508,22.362977],"radiusM":37.8,"source":"osm","ref":"way/537333657"}
+    ],
+    "gn-7701354": [
+      {"name":"সোহরাওয়ার্দী উদ্যান","center":[90.399957,23.731868],"radiusM":107.1,"source":"osm","ref":"way/259718467"},
+      {"name":"শিশু পার্ক","center":[90.397487,23.736855],"radiusM":109.8,"source":"osm","ref":"way/31664637"},
+      {"name":"ধানমন্ডি লেক পার্ক (way/170196037)","center":[90.377171,23.75044],"radiusM":34,"source":"osm","ref":"way/170196037"},
+      {"name":"ধানমন্ডি লেক পার্ক (way/467543169)","center":[90.37879,23.74415],"radiusM":34.1,"source":"osm","ref":"way/467543169"},
+      {"name":"পান্থকুঞ্জ","center":[90.39351,23.747872],"radiusM":29.1,"source":"osm","ref":"way/235430031"},
+      {"name":null,"center":[90.397248,23.720796],"radiusM":47.2,"source":"osm","ref":"way/228932525"}
+    ],
+    "gn-7926419": [],
+    "gn-8299875": [],
+    "gn-8740356": [],
+    "gn-9171969": [
+      {"name":null,"center":[90.228007,24.071598],"radiusM":31.2,"source":"osm","ref":"way/1487031463"}
+    ],
+    "gn-9827976": [
+      {"name":"রমনা পার্ক","center":[90.402035,23.737944],"radiusM":138.2,"source":"osm","ref":"way/236956073"},
+      {"name":null,"center":[90.404093,23.729699],"radiusM":65.3,"source":"osm","ref":"way/967270334"},
+      {"name":"বাসাবো বালুর মাঠ","center":[90.430506,23.737982],"radiusM":28.3,"source":"osm","ref":"relation/4790846"}
+    ]
+  }
+}

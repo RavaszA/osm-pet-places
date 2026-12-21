@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "country": "KH",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11338545": [],
+    "gn-11475247": [],
+    "gn-11475280": [
+      {"name":null,"center":[104.886059,11.570956],"radiusM":81.6,"source":"osm","ref":"way/508231522"},
+      {"name":null,"center":[104.887881,11.592868],"radiusM":63.9,"source":"osm","ref":"way/471862780"},
+      {"name":null,"center":[104.881594,11.559093],"radiusM":50.9,"source":"osm","ref":"way/479745529"},
+      {"name":null,"center":[104.884389,11.559495],"radiusM":52.2,"source":"osm","ref":"way/479745530"},
+      {"name":null,"center":[104.902411,11.58834],"radiusM":73.2,"source":"osm","ref":"way/1058073099"},
+      {"name":null,"center":[104.907654,11.571391],"radiusM":36,"source":"osm","ref":"way/376285313"},
+      {"name":null,"center":[104.898736,11.581548],"radiusM":39.3,"source":"osm","ref":"way/685938058"},
+      {"name":null,"center":[104.895454,11.570314],"radiusM":29.2,"source":"osm","ref":"way/1288644566"}
+    ],
+    "gn-1821306": [
+      {"name":"Pong Peay City","center":[104.879347,11.596252],"radiusM":208,"source":"osm","ref":"way/471865038"},
+      {"name":null,"center":[104.916871,11.607196],"radiusM":120.8,"source":"osm","ref":"way/768733017"},
+      {"name":null,"center":[104.896297,11.534506],"radiusM":142.8,"source":"osm","ref":"way/527560144"},
+      {"name":null,"center":[104.966736,11.529386],"radiusM":135.2,"source":"osm","ref":"way/1217562189"},
+      {"name":null,"center":[104.868726,11.544923],"radiusM":89.8,"source":"osm","ref":"way/1209643449"},
+      {"name":null,"center":[104.829108,11.538293],"radiusM":86.6,"source":"osm","ref":"way/784553232"},
+      {"name":null,"center":[104.842228,11.579678],"radiusM":89.8,"source":"osm","ref":"way/958353655"}
+    ],
+    "gn-1821935": [],
+    "gn-1821940": [],
+    "gn-1821993": [],
+    "gn-1822019": [
+      {"name":null,"center":[105.657688,11.914376],"radiusM":39.5,"source":"osm","ref":"way/390449708"}
+    ],
+    "gn-1822029": [],
+    "gn-1822158": [],
+    "gn-1822207": [
+      {"name":null,"center":[102.971807,13.589186],"radiusM":62.2,"source":"osm","ref":"way/310793329"}
+    ],
+    "gn-1822214": [
+      {"name":"Angkor Botanical Garden","center":[103.861571,13.384225],"radiusM":45.2,"source":"osm","ref":"way/1165569951"},
+      {"name":null,"center":[103.861374,13.378464],"radiusM":66.4,"source":"osm","ref":"way/527278078"},
+      {"name":"Red Cross Millenium Park","center":[103.864703,13.384874],"radiusM":114.2,"source":"osm","ref":"way/1165569952"},
+      {"name":"Royal Gardens","center":[103.85969,13.363054],"radiusM":30.7,"source":"osm","ref":"way/457433263"},
+      {"name":null,"center":[103.863436,13.378539],"radiusM":83.1,"source":"osm","ref":"way/527278741"},
+      {"name":null,"center":[103.859714,13.368876],"radiusM":74,"source":"osm","ref":"way/322700732"},
+      {"name":null,"center":[103.865682,13.351799],"radiusM":28.9,"source":"osm","ref":"way/1257129138"},
+      {"name":null,"center":[103.8585,13.366507],"radiusM":39,"source":"osm","ref":"way/1214145588"},
+      {"name":null,"center":[103.847009,13.362551],"radiusM":30.1,"source":"osm","ref":"way/1214145611"},
+      {"name":null,"center":[103.859246,13.350895],"radiusM":30.1,"source":"osm","ref":"way/1207351801"}
+    ],
+    "gn-1822610": [],
+    "gn-1822768": [],
+    "gn-1822827": [],
+    "gn-1822842": [],
+    "gn-1822895": [],
+    "gn-1822906": [],
+    "gn-1823687": [],
+    "gn-1825093": [],
+    "gn-1825978": [],
+    "gn-1828090": [],
+    "gn-1829516": [],
+    "gn-1829773": [],
+    "gn-1830040": [],
+    "gn-1830098": [],
+    "gn-1830194": [
+      {"name":"វត្តម៉ុងចិន","center":[102.57508,13.640804],"radiusM":62,"source":"osm","ref":"way/785091441"},
+      {"name":"ចំការស្វាយ ខេអ៊ិន","center":[102.572972,13.636776],"radiusM":63.4,"source":"osm","ref":"way/785091439"},
+      {"name":"ចំការស្វាយខេអ៊ិន","center":[102.572313,13.637955],"radiusM":43.5,"source":"osm","ref":"way/785091440"}
+    ],
+    "gn-1830205": [],
+    "gn-1830338": [],
+    "gn-1830377": [
+      {"name":"ដែនជំរកសត្វព្រៃ លំផាត់","center":[106.964736,13.476512],"radiusM":826,"source":"osm","ref":"relation/6243738"}
+    ],
+    "gn-1830467": [
+      {"name":null,"center":[104.310174,10.483619],"radiusM":207.7,"source":"osm","ref":"way/935023550"},
+      {"name":null,"center":[104.30125,10.476989],"radiusM":75,"source":"osm","ref":"way/934773264"},
+      {"name":null,"center":[104.304716,10.478874],"radiusM":60.3,"source":"osm","ref":"way/934988063"}
+    ],
+    "gn-1830468": [
+      {"name":null,"center":[102.979434,11.618787],"radiusM":36.9,"source":"osm","ref":"way/386112268"}
+    ],
+    "gn-1830564": [],
+    "gn-1830783": [],
+    "gn-1830784": [
+      {"name":null,"center":[104.875522,11.513834],"radiusM":31.1,"source":"osm","ref":"way/347404880"}
+    ],
+    "gn-1831112": [],
+    "gn-1831125": [],
+    "gn-1831133": [],
+    "gn-1831142": [
+      {"name":null,"center":[103.522728,10.60712],"radiusM":45.1,"source":"osm","ref":"way/932715832"}
+    ],
+    "gn-1831167": [
+      {"name":null,"center":[104.666312,12.253411],"radiusM":41.4,"source":"osm","ref":"way/512886712"},
+      {"name":null,"center":[104.660231,12.245737],"radiusM":53.4,"source":"osm","ref":"way/1219439363"}
+    ],
+    "gn-1831173": [],
+    "gn-1831732": [
+      {"name":null,"center":[106.983696,13.745019],"radiusM":37.1,"source":"osm","ref":"way/278798230"}
+    ],
+    "gn-1831797": [],
+    "gn-1831898": [
+      {"name":"ដែនជំរកសត្វព្រៃ គូលេនព្រហ្មទេព","center":[104.102446,14.22243],"radiusM":195.7,"source":"osm","ref":"relation/6243759"}
+    ],
+    "gn-1831940": [],
+    "gn-8740221": [
+      {"name":"ដែនជំរកសត្វព្រៃ ពាមក្រសោប","center":[103.049882,11.544504],"radiusM":953.1,"source":"osm","ref":"relation/6243785"},
+      {"name":"ដែនជម្រកសត្វព្រៃ តាតៃ","center":[103.049882,11.544504],"radiusM":953.1,"source":"osm","ref":"relation/6243786"}
+    ]
+  }
+}

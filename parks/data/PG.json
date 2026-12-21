@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "country": "PG",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2083537": [],
+    "gn-2088122": [
+      {"name":null,"center":[147.176054,-9.452021],"radiusM":100.5,"source":"osm","ref":"way/25601438"},
+      {"name":null,"center":[147.156826,-9.464999],"radiusM":69.4,"source":"osm","ref":"way/969452983"},
+      {"name":null,"center":[147.186786,-9.469878],"radiusM":75.8,"source":"osm","ref":"way/547578706"},
+      {"name":null,"center":[147.151791,-9.47983],"radiusM":30.9,"source":"osm","ref":"way/25158959"},
+      {"name":null,"center":[147.185535,-9.468999],"radiusM":64.4,"source":"osm","ref":"way/547578701"},
+      {"name":null,"center":[147.179417,-9.463849],"radiusM":41.5,"source":"osm","ref":"way/974552632"},
+      {"name":null,"center":[147.183667,-9.467688],"radiusM":28.1,"source":"osm","ref":"way/974556628"},
+      {"name":null,"center":[147.155014,-9.469641],"radiusM":38,"source":"osm","ref":"way/985673422"},
+      {"name":null,"center":[147.146653,-9.442042],"radiusM":34.9,"source":"osm","ref":"way/812671579"}
+    ],
+    "gn-2088163": [
+      {"name":"Doreen Park","center":[148.238165,-8.762213],"radiusM":56.2,"source":"osm","ref":"way/1381144473"},
+      {"name":"Memorial Park","center":[148.23706,-8.765351],"radiusM":28.4,"source":"osm","ref":"way/1381144475"}
+    ],
+    "gn-2090409": [
+      {"name":"Pope Pauls Park","center":[144.232249,-5.861776],"radiusM":105.8,"source":"osm","ref":"way/331634141"},
+      {"name":null,"center":[144.222786,-5.860371],"radiusM":37.2,"source":"osm","ref":"way/998035739"},
+      {"name":"Queen's Park","center":[144.230418,-5.862543],"radiusM":80.8,"source":"osm","ref":"way/281240235"},
+      {"name":null,"center":[144.219956,-5.861948],"radiusM":77.8,"source":"osm","ref":"way/1085242400"},
+      {"name":null,"center":[144.226204,-5.860985],"radiusM":54.6,"source":"osm","ref":"way/331967468"},
+      {"name":null,"center":[144.233167,-5.861825],"radiusM":32.1,"source":"osm","ref":"way/1077559305"},
+      {"name":null,"center":[144.2323,-5.861741],"radiusM":39.5,"source":"osm","ref":"way/1077559306"},
+      {"name":null,"center":[144.237565,-5.855186],"radiusM":30.1,"source":"osm","ref":"way/1085456760"},
+      {"name":null,"center":[144.221932,-5.863281],"radiusM":32,"source":"osm","ref":"way/1085013086"},
+      {"name":null,"center":[144.223414,-5.859568],"radiusM":33.1,"source":"osm","ref":"way/1085239559"}
+    ],
+    "gn-2090990": [
+      {"name":null,"center":[143.662759,-6.165749],"radiusM":81.4,"source":"osm","ref":"way/971065181"},
+      {"name":null,"center":[143.654358,-6.146231],"radiusM":35.3,"source":"osm","ref":"way/985636947"},
+      {"name":null,"center":[143.654659,-6.143186],"radiusM":32.5,"source":"osm","ref":"way/985636948"},
+      {"name":null,"center":[143.656762,-6.158398],"radiusM":57.9,"source":"osm","ref":"way/984619245"},
+      {"name":null,"center":[143.656545,-6.140665],"radiusM":30.1,"source":"osm","ref":"way/1007846051"},
+      {"name":null,"center":[143.656938,-6.142575],"radiusM":28.5,"source":"osm","ref":"way/1007846052"},
+      {"name":null,"center":[143.652701,-6.135964],"radiusM":31.6,"source":"osm","ref":"way/1076206450"},
+      {"name":null,"center":[143.657825,-6.141013],"radiusM":28.8,"source":"osm","ref":"way/984551852"},
+      {"name":null,"center":[143.659112,-6.158265],"radiusM":34.1,"source":"osm","ref":"way/984619246"},
+      {"name":null,"center":[143.652454,-6.126874],"radiusM":30.5,"source":"osm","ref":"way/1008217532"}
+    ],
+    "gn-2091996": [
+      {"name":"Sir Donald Cleland Park","center":[145.806197,-5.216336],"radiusM":42.7,"source":"osm","ref":"way/897606339"},
+      {"name":null,"center":[145.791257,-5.228392],"radiusM":85.3,"source":"osm","ref":"way/1037502709"},
+      {"name":"Laiwaden Oval","center":[145.800114,-5.225152],"radiusM":86.3,"source":"osm","ref":"way/264473991"},
+      {"name":"Yabong Park","center":[145.808249,-5.222221],"radiusM":52.9,"source":"osm","ref":"way/897570436"},
+      {"name":"Bates Memorial Park","center":[145.805936,-5.210062],"radiusM":52.3,"source":"osm","ref":"way/245476783"},
+      {"name":null,"center":[145.785701,-5.238471],"radiusM":59,"source":"osm","ref":"way/1037502707"},
+      {"name":null,"center":[145.780101,-5.240225],"radiusM":33.8,"source":"osm","ref":"way/1037502708"}
+    ],
+    "gn-2092740": [
+      {"name":"Lae Botanical Gardens","center":[146.997111,-6.719443],"radiusM":180,"source":"osm","ref":"way/169538010"},
+      {"name":"Lae Showgrounds","center":[146.985508,-6.721986],"radiusM":79.7,"source":"osm","ref":"way/169537371"},
+      {"name":null,"center":[146.991679,-6.715814],"radiusM":100.9,"source":"osm","ref":"way/169538011"},
+      {"name":null,"center":[146.992205,-6.709199],"radiusM":64.8,"source":"osm","ref":"way/897166864"},
+      {"name":"LFA Soccer Field","center":[146.997265,-6.714713],"radiusM":75.5,"source":"osm","ref":"way/673251257"},
+      {"name":"Omili Oval","center":[147.004727,-6.703684],"radiusM":72.9,"source":"osm","ref":"way/896926514"},
+      {"name":null,"center":[146.998618,-6.709935],"radiusM":61.9,"source":"osm","ref":"way/896926516"},
+      {"name":null,"center":[147.007992,-6.728161],"radiusM":40.1,"source":"osm","ref":"way/128229678"},
+      {"name":null,"center":[146.994472,-6.733708],"radiusM":45.7,"source":"osm","ref":"way/1373600717"},
+      {"name":null,"center":[146.99651,-6.70923],"radiusM":35,"source":"osm","ref":"way/673347935"}
+    ],
+    "gn-2093685": [],
+    "gn-2093967": [
+      {"name":"Independance Park","center":[150.154889,-5.556866],"radiusM":81.8,"source":"osm","ref":"way/198750887"}
+    ],
+    "gn-2096742": [
+      {"name":null,"center":[145.392966,-6.092147],"radiusM":78.2,"source":"osm","ref":"way/638682161"},
+      {"name":null,"center":[145.392483,-6.094385],"radiusM":110.8,"source":"osm","ref":"way/208411009"},
+      {"name":null,"center":[145.391174,-6.075152],"radiusM":49.4,"source":"osm","ref":"way/638682166"},
+      {"name":"Goroka National Day Park","center":[145.390254,-6.071285],"radiusM":75,"source":"osm","ref":"way/208388297"},
+      {"name":"Independence Park","center":[145.391349,-6.073783],"radiusM":37.8,"source":"osm","ref":"way/207861479"},
+      {"name":"Rotary Park","center":[145.387768,-6.078898],"radiusM":32.1,"source":"osm","ref":"way/208388296"}
+    ],
+    "gn-2098329": [
+      {"name":null,"center":[143.207618,-9.08138],"radiusM":50.3,"source":"osm","ref":"way/1483366524"},
+      {"name":null,"center":[143.207374,-9.082555],"radiusM":50.1,"source":"osm","ref":"way/1483366553"},
+      {"name":null,"center":[143.208106,-9.079067],"radiusM":49.2,"source":"osm","ref":"way/1483366525"},
+      {"name":null,"center":[143.213451,-9.081581],"radiusM":40.3,"source":"osm","ref":"way/1483354166"},
+      {"name":null,"center":[143.206331,-9.082611],"radiusM":30.5,"source":"osm","ref":"way/1483366526"},
+      {"name":null,"center":[143.208325,-9.077218],"radiusM":29.1,"source":"osm","ref":"way/1483366511"},
+      {"name":null,"center":[143.208497,-9.078066],"radiusM":28.9,"source":"osm","ref":"way/1483366512"}
+    ],
+    "gn-2098869": [],
+    "gn-2100633": [
+      {"name":null,"center":[155.558734,-6.221223],"radiusM":110.4,"source":"osm","ref":"way/748987259"},
+      {"name":null,"center":[155.562892,-6.225452],"radiusM":78.4,"source":"osm","ref":"relation/21582707"},
+      {"name":null,"center":[155.570091,-6.226521],"radiusM":35.9,"source":"osm","ref":"relation/21477584"},
+      {"name":null,"center":[155.57364,-6.222486],"radiusM":53.5,"source":"osm","ref":"way/1565471887"},
+      {"name":null,"center":[155.571283,-6.222182],"radiusM":35.7,"source":"osm","ref":"way/1565472104"},
+      {"name":null,"center":[155.572038,-6.223971],"radiusM":53.5,"source":"osm","ref":"way/1566524716"},
+      {"name":null,"center":[155.579555,-6.222874],"radiusM":34.6,"source":"osm","ref":"way/1565548472"},
+      {"name":null,"center":[155.568404,-6.229286],"radiusM":30.3,"source":"osm","ref":"way/751267110"}
+    ]
+  }
+}

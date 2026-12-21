@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - MN</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Mongolia (MN)</h1>
+ <div>24 cities, 52 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-1515007","lat":47.7417,"lon":96.8444,"parks":[]},{"id":"gn-1515029","lat":49.9811,"lon":92.0667,"parks":[{"name":"Цэргийн анги","ref":"way/388617023","center":[92.077141,49.98213],"radiusM":61.9},{"name":null,"ref":"way/1011008106","center":[92.077724,49.976735],"radiusM":47.5},{"name":null,"ref":"way/934963629","center":[92.061982,49.991403],"radiusM":35.9},{"name":null,"ref":"way/388621428","center":[92.068857,49.980066],"radiusM":37.4}]},{"id":"gn-1515436","lat":48.9683,"lon":89.9625,"parks":[]},{"id":"gn-1516048","lat":48.0056,"lon":91.6419,"parks":[{"name":null,"ref":"way/1314246169","center":[91.629889,47.993733],"radiusM":70.7},{"name":null,"ref":"way/1313351574","center":[91.637438,48.012509],"radiusM":35},{"name":null,"ref":"way/1314225780","center":[91.619714,47.993608],"radiusM":35.4},{"name":null,"ref":"way/1314273114","center":[91.628042,47.994882],"radiusM":33.8}]},{"id":"gn-1516393","lat":46.3722,"lon":96.2583,"parks":[{"name":null,"ref":"way/210609582","center":[96.242514,46.371679],"radiusM":176.1}]},{"id":"gn-2028462","lat":47.9077,"lon":106.8832,"parks":[{"name":"Богдхан уулын дархан цаазат газар ᠪᠣᠭᠳᠠ ᠬᠠᠭᠠᠨ ᠠᠭᠤᠯᠠ ᠶᠢᠨ ᠳᠠᠷᠬᠠᠨ ᠴᠠᠭᠠᠵᠠᠲᠤ ᠭᠠᠵᠠᠷ","ref":"way/1305423893","center":[106.853739,47.864533],"radiusM":616.3},{"name":"Үндэсний Цэцэрлэгт Хүрээлэн ᠦᠨᠳᠦᠰᠦᠨ ᠦ ᠴᠡᠴᠡᠷᠯᠢᠭ᠍ᠲᠤ ᠬᠦᠷᠢᠶᠡᠯᠡᠩ","ref":"way/669481264","center":[106.974736,47.896478],"radiusM":523.1},{"name":"Ulaanbaatar Park","ref":"way/1495767145","center":[106.917588,47.912184],"radiusM":58.8},{"name":null,"ref":"way/1059455311","center":[106.94621,47.943616],"radiusM":80.1},{"name":"SocialPay Park","ref":"way/1529364678","center":[106.919263,47.912061],"radiusM":66.1},{"name":null,"ref":"relation/12145892","center":[106.906869,47.894819],"radiusM":42.5},{"name":null,"ref":"way/107957505","center":[106.914041,47.901661],"radiusM":43},{"name":"Будда парк","ref":"way/220523979","center":[106.912082,47.886175],"radiusM":35.3},{"name":null,"ref":"way/290783003","center":[106.913806,47.916259],"radiusM":29.8},{"name":null,"ref":"way/438314434","center":[106.938934,47.881305],"radiusM":44.7}]},{"id":"gn-2028606","lat":47.475,"lon":101.4542,"parks":[{"name":"Бөх Билэгтийн саад","ref":"way/422769798","center":[101.455835,47.479335],"radiusM":42.3},{"name":null,"ref":"way/1079777802","center":[101.433461,47.477861],"radiusM":49.6}]},{"id":"gn-2029156","lat":50.2314,"lon":106.2078,"parks":[{"name":"Гэрэлт хөшөө","ref":"way/386179342","center":[106.180883,50.241224],"radiusM":33.7},{"name":null,"ref":"way/911252510","center":[106.1945,50.23951],"radiusM":32.2}]},{"id":"gn-2029656","lat":47.3194,"lon":110.6556,"parks":[{"name":"Цэцэрлэгт хүрээлэн","ref":"way/386672506","center":[110.663203,47.333319],"radiusM":106.6},{"name":"1р сургуулийн парк","ref":"way/386664916","center":[110.667013,47.3242],"radiusM":92.9},{"name":null,"ref":"way/220525605","center":[110.656956,47.322587],"radiusM":29.6},{"name":"4р сургуулийн парк","ref":"way/798215283","center":[110.651884,47.322359],"radiusM":49.5},{"name":null,"ref":"way/796373415","center":[110.686696,47.324941],"radiusM":42.8},{"name":null,"ref":"way/796373414","center":[110.686358,47.325678],"radiusM":39.9},{"name":null,"ref":"way/796374971","center":[110.68684,47.327101],"radiusM":38.7},{"name":null,"ref":"way/796373416","center":[110.685608,47.327303],"radiusM":37.6},{"name":null,"ref":"way/796374970","center":[110.687165,47.326379],"radiusM":37.4},{"name":null,"ref":"way/796374969","center":[110.687723,47.325222],"radiusM":34.9}]},{"id":"gn-2029901","lat":47.7667,"lon":107.2833,"parks":[]},{"id":"gn-2029945","lat":49.6342,"lon":100.1625,"parks":[]},{"id":"gn-2030474","lat":44.6702,"lon":102.1749,"parks":[]},{"id":"gn-2031405","lat":49.0333,"lon":104.0833,"parks":[{"name":"хүүхдийн парк","ref":"way/451160678","center":[104.053274,49.022676],"radiusM":82}]},{"id":"gn-2031517","lat":47.7069,"lon":106.9528,"parks":[{"name":"Цэцэрлэгт хүрээлэн","ref":"way/303153379","center":[106.949341,47.707013],"radiusM":59.1}]},{"id":"gn-2031533","lat":48.8523,"lon":106.4579,"parks":[]},{"id":"gn-2031964","lat":49.4867,"lon":105.9228,"parks":[{"name":"Миний Монгол цогцолбор","ref":"relation/11698001","center":[105.95211,49.467255],"radiusM":110.1},{"name":"хараа голын ногоон бүс","ref":"way/673809297","center":[105.932062,49.476423],"radiusM":121.7},{"name":"Морин хуур цогцолбор","ref":"way/241262811","center":[105.948149,49.475525],"radiusM":39.6}]},{"id":"gn-2032007","lat":43.5708,"lon":104.425,"parks":[{"name":"Өмнөговь аймгийн Соёл амралтын хүрээлэн","ref":"way/760821037","center":[104.40656,43.586913],"radiusM":104.5},{"name":null,"ref":"way/441616758","center":[104.39866,43.561123],"radiusM":33.9}]},{"id":"gn-2032054","lat":48.0726,"lon":114.5326,"parks":[]},{"id":"gn-2032081","lat":44.8824,"lon":110.1163,"parks":[{"name":"Цэцэрлэгт хүрээлэн","ref":"way/887054450","center":[110.138859,44.892875],"radiusM":42.7},{"name":null,"ref":"way/802809875","center":[110.135562,44.8895],"radiusM":32.3}]},{"id":"gn-2032201","lat":48.8125,"lon":103.5347,"parks":[{"name":null,"ref":"way/385702078","center":[103.534902,48.811227],"radiusM":43.5},{"name":null,"ref":"way/385702436","center":[103.530092,48.813363],"radiusM":40},{"name":null,"ref":"way/385833448","center":[103.539427,48.803681],"radiusM":39.1},{"name":"Цогт-Хунтайжын талбай","ref":"way/222485773","center":[103.534045,48.811631],"radiusM":32.1}]},{"id":"gn-2032533","lat":46.1944,"lon":100.7181,"parks":[{"name":null,"ref":"way/802615336","center":[100.732588,46.195164],"radiusM":158.4},{"name":"Мазаалай","ref":"way/230567050","center":[100.720687,46.196068],"radiusM":81.5},{"name":"диназавртай  парк","ref":"way/802599821","center":[100.713503,46.19537],"radiusM":56.6},{"name":"Мазаалай парк","ref":"way/230567053","center":[100.723702,46.19499],"radiusM":50.3}]},{"id":"gn-2032614","lat":46.6806,"lon":113.2792,"parks":[{"name":"Амралт зугаалын цэцэрглэгт хүрээлэн /Цайрт 2006/","ref":"way/740859233","center":[113.28832,46.685584],"radiusM":127}]},{"id":"gn-2032814","lat":46.2639,"lon":102.775,"parks":[{"name":"Цэцэрлэгт хүрээлэн","ref":"way/278010331","center":[102.78771,46.261088],"radiusM":70}]},{"id":"gn-7648817","lat":47.7069,"lon":106.9528,"parks":[]}],"spot":[{"cityId":"gn-2029656","name":null,"ref":"way/220525605","radiusM":29.6,"clearanceM":15,"label":"way/220525605","why":"smallest radius"},{"cityId":"gn-2028462","name":null,"ref":"way/290783003","radiusM":29.8,"clearanceM":14.9,"label":"way/290783003","why":"smallest radius"},{"cityId":"gn-2032201","name":"Цогт-Хунтайжын талбай","ref":"way/222485773","radiusM":32.1,"clearanceM":15,"label":"Цогт-Хунтайжын талбай","why":"smallest radius"},{"cityId":"gn-2029156","name":null,"ref":"way/911252510","radiusM":32.2,"clearanceM":15,"label":"way/911252510","why":"smallest radius"},{"cityId":"gn-2032081","name":null,"ref":"way/802809875","radiusM":32.3,"clearanceM":15,"label":"way/802809875","why":"smallest radius"},{"cityId":"gn-2031405","name":"хүүхдийн парк","ref":"way/451160678","radiusM":82,"clearanceM":14.9,"label":"хүүхдийн парк","why":"closest to an excluded feature"},{"cityId":"gn-1515029","name":null,"ref":"way/1011008106","radiusM":47.5,"clearanceM":15,"label":"way/1011008106","why":"closest to an excluded feature"},{"cityId":"gn-1515029","name":"Цэргийн анги","ref":"way/388617023","radiusM":61.9,"clearanceM":15,"label":"Цэргийн анги","why":"closest to an excluded feature"},{"cityId":"gn-1516048","name":null,"ref":"way/1314225780","radiusM":35.4,"clearanceM":15,"label":"way/1314225780","why":"closest to an excluded feature"},{"cityId":"gn-2028462","name":null,"ref":"relation/12145892","radiusM":42.5,"clearanceM":15,"label":"relation/12145892","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

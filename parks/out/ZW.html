@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - ZW</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Zimbabwe (ZW)</h1>
+ <div>29 cities, 37 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-1106542","lat":-18.0127,"lon":31.0756,"parks":[]},{"id":"gn-13132735","lat":-17.8415,"lon":30.8767,"parks":[]},{"id":"gn-878549","lat":-20.3267,"lon":30.0665,"parks":[]},{"id":"gn-879431","lat":-17.9328,"lon":25.8307,"parks":[{"name":"Victoria Falls National Park","ref":"relation/9387766","center":[25.841991,-17.945053],"radiusM":362.6},{"name":"Mosi-oa-Tunya National Park","ref":"relation/9387624","center":[25.850784,-17.940166],"radiusM":372.7},{"name":"CHOGM PARK","ref":"way/1582406005","center":[25.830787,-17.930382],"radiusM":85.4},{"name":null,"ref":"way/203488440","center":[25.829356,-17.930766],"radiusM":39.3},{"name":null,"ref":"way/129421142","center":[25.841176,-17.928174],"radiusM":64.9},{"name":null,"ref":"way/219018595","center":[25.836835,-17.925725],"radiusM":33},{"name":null,"ref":"way/616306348","center":[25.835163,-17.931831],"radiusM":32}]},{"id":"gn-881164","lat":-19.6702,"lon":30.0059,"parks":[]},{"id":"gn-882009","lat":-17.8897,"lon":31.2447,"parks":[]},{"id":"gn-882100","lat":-18.5278,"lon":32.1284,"parks":[]},{"id":"gn-882599","lat":-19.0333,"lon":29.7833,"parks":[]},{"id":"gn-884141","lat":-17.8833,"lon":30.7,"parks":[]},{"id":"gn-884798","lat":-17.0333,"lon":30.85,"parks":[]},{"id":"gn-884979","lat":-18.9707,"lon":32.6709,"parks":[{"name":null,"ref":"way/387705945","center":[32.664173,-18.970737],"radiusM":41.6}]},{"id":"gn-886763","lat":-20.0637,"lon":30.8277,"parks":[]},{"id":"gn-886990","lat":-18.1853,"lon":31.5519,"parks":[]},{"id":"gn-888710","lat":-18.9281,"lon":29.8149,"parks":[]},{"id":"gn-889191","lat":-16.8099,"lon":29.6925,"parks":[]},{"id":"gn-889215","lat":-16.5167,"lon":28.8,"parks":[{"name":"Hurungwe Safari Area","ref":"relation/14385536","center":[28.805848,-16.510155],"radiusM":858}]},{"id":"gn-889453","lat":-18.3333,"lon":29.9153,"parks":[]},{"id":"gn-889942","lat":-18.3645,"lon":26.4988,"parks":[]},{"id":"gn-890299","lat":-17.8277,"lon":31.0534,"parks":[{"name":"Haka Game Park","ref":"way/404270027","center":[31.145401,-17.819009],"radiusM":184.2},{"name":"Mukuvisi Woodlands","ref":"way/335753309","center":[31.0901,-17.840245],"radiusM":237.1},{"name":"Chapman Golf Club","ref":"way/27213313","center":[31.0684,-17.826564],"radiusM":199.9},{"name":"Botanical garden","ref":"relation/6086879","center":[31.052074,-17.801426],"radiusM":74.9},{"name":"Epworth Balancing Rocks","ref":"relation/5130480","center":[31.126023,-17.883147],"radiusM":222.4},{"name":null,"ref":"way/353925811","center":[31.045524,-17.823907],"radiusM":133.6},{"name":null,"ref":"way/289486680","center":[31.071504,-17.810688],"radiusM":104.7},{"name":"Ballantyne Park","ref":"way/376347492","center":[31.099891,-17.771368],"radiusM":113.1},{"name":"Greenwood Park","ref":"way/25512063","center":[31.057862,-17.818729],"radiusM":67.3},{"name":"Royal Rose Garden","ref":"way/1052024523","center":[31.116435,-17.887385],"radiusM":87.6}]},{"id":"gn-890422","lat":-19.45,"lon":29.8167,"parks":[]},{"id":"gn-890516","lat":-20.9362,"lon":29.007,"parks":[{"name":"Jahunda Park","ref":"way/1472095752","center":[29.018248,-20.9406],"radiusM":51.2},{"name":"Gwanda Park","ref":"way/1471712274","center":[29.003603,-20.941401],"radiusM":46.5}]},{"id":"gn-890983","lat":-18.2048,"lon":28.9349,"parks":[]},{"id":"gn-893485","lat":-21.05,"lon":31.6667,"parks":[{"name":"Lowveld Show Ground","ref":"way/558038195","center":[31.667956,-21.059009],"radiusM":129.8},{"name":null,"ref":"way/558251768","center":[31.670157,-21.048651],"radiusM":40.7}]},{"id":"gn-893549","lat":-20.1883,"lon":32.6237,"parks":[]},{"id":"gn-893697","lat":-17.3667,"lon":30.2,"parks":[{"name":"Chinhoyi Motorcross","ref":"way/1299897099","center":[30.191472,-17.35384],"radiusM":81.6},{"name":null,"ref":"way/1298620051","center":[30.195102,-17.359512],"radiusM":45},{"name":"Chirorordziva grounds","ref":"way/1097220197","center":[30.207827,-17.370924],"radiusM":31.6}]},{"id":"gn-894239","lat":-18.1302,"lon":30.1407,"parks":[{"name":"Pfupajena Stadium","ref":"way/587489781","center":[30.132858,-18.126597],"radiusM":97.1}]},{"id":"gn-894701","lat":-20.15,"lon":28.5833,"parks":[{"name":null,"ref":"way/1413869280","center":[28.614437,-20.134691],"radiusM":471.4},{"name":"Hillside Dams Conservation","ref":"way/762462028","center":[28.619991,-20.197819],"radiusM":206.3},{"name":null,"ref":"way/1395901829","center":[28.58431,-20.139105],"radiusM":152.9},{"name":"Hume Park","ref":"way/79802385","center":[28.59222,-20.150256],"radiusM":90.2},{"name":null,"ref":"way/1347771903","center":[28.631692,-20.163436],"radiusM":71.2},{"name":"Centenary Park (way/79801961)","ref":"way/79801961","center":[28.594333,-20.15733],"radiusM":90.5},{"name":null,"ref":"way/1389542859","center":[28.633943,-20.112065],"radiusM":78},{"name":null,"ref":"way/1417127991","center":[28.631207,-20.1644],"radiusM":32.6},{"name":"Centenary Park (way/370325744)","ref":"way/370325744","center":[28.593451,-20.155197],"radiusM":61.7},{"name":null,"ref":"way/1417127990","center":[28.629046,-20.163606],"radiusM":59.8}]},{"id":"gn-895061","lat":-17.3019,"lon":31.3306,"parks":[]},{"id":"gn-895269","lat":-22.2167,"lon":30,"parks":[]}],"spot":[{"cityId":"gn-893697","name":"Chirorordziva grounds","ref":"way/1097220197","radiusM":31.6,"clearanceM":15.3,"label":"Chirorordziva grounds","why":"smallest radius"},{"cityId":"gn-879431","name":null,"ref":"way/616306348","radiusM":32,"clearanceM":15,"label":"way/616306348","why":"smallest radius"},{"cityId":"gn-894701","name":null,"ref":"way/1417127991","radiusM":32.6,"clearanceM":15,"label":"way/1417127991","why":"smallest radius"},{"cityId":"gn-879431","name":null,"ref":"way/219018595","radiusM":33,"clearanceM":15,"label":"way/219018595","why":"smallest radius"},{"cityId":"gn-879431","name":null,"ref":"way/203488440","radiusM":39.3,"clearanceM":15,"label":"way/203488440","why":"smallest radius"},{"cityId":"gn-894701","name":"Hillside Dams Conservation","ref":"way/762462028","radiusM":206.3,"clearanceM":14.9,"label":"Hillside Dams Conservation","why":"closest to an excluded feature"},{"cityId":"gn-879431","name":null,"ref":"way/129421142","radiusM":64.9,"clearanceM":15,"label":"way/129421142","why":"closest to an excluded feature"},{"cityId":"gn-879431","name":"CHOGM PARK","ref":"way/1582406005","radiusM":85.4,"clearanceM":15,"label":"CHOGM PARK","why":"closest to an excluded feature"},{"cityId":"gn-884979","name":null,"ref":"way/387705945","radiusM":41.6,"clearanceM":15,"label":"way/387705945","why":"closest to an excluded feature"},{"cityId":"gn-890299","name":"Botanical garden","ref":"relation/6086879","radiusM":74.9,"clearanceM":15,"label":"Botanical garden","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

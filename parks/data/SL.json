@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "country": "SL",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-12718740": [],
+    "gn-2403094": [
+      {"name":null,"center":[-13.080356,8.345785],"radiusM":36.3,"source":"osm","ref":"way/300542426"},
+      {"name":null,"center":[-13.0777,8.325518],"radiusM":29,"source":"osm","ref":"way/308395331"}
+    ],
+    "gn-2404041": [
+      {"name":null,"center":[-10.948564,8.001004],"radiusM":36,"source":"osm","ref":"way/288971131"}
+    ],
+    "gn-2404433": [
+      {"name":null,"center":[-12.784564,8.761109],"radiusM":33.1,"source":"osm","ref":"way/308736400"},
+      {"name":null,"center":[-12.79192,8.775914],"radiusM":66.8,"source":"osm","ref":"way/314955777"},
+      {"name":null,"center":[-12.778213,8.76906],"radiusM":33.1,"source":"osm","ref":"way/308736481"},
+      {"name":null,"center":[-12.772281,8.751476],"radiusM":31.5,"source":"osm","ref":"way/308725459"}
+    ],
+    "gn-2404837": [],
+    "gn-2406407": [
+      {"name":null,"center":[-12.058587,8.900431],"radiusM":103.2,"source":"osm","ref":"way/224652793"},
+      {"name":null,"center":[-12.036249,8.898768],"radiusM":53.6,"source":"osm","ref":"way/309137385"},
+      {"name":null,"center":[-12.051261,8.891938],"radiusM":40.1,"source":"osm","ref":"way/308684421"},
+      {"name":null,"center":[-12.047318,8.866489],"radiusM":42.7,"source":"osm","ref":"way/309766333"},
+      {"name":null,"center":[-12.051242,8.871548],"radiusM":35.8,"source":"osm","ref":"way/309754082"},
+      {"name":null,"center":[-12.045872,8.87749],"radiusM":30.4,"source":"osm","ref":"way/309754125"}
+    ],
+    "gn-2406916": [
+      {"name":"Lunsar Town Football Field","center":[-12.529951,8.685447],"radiusM":45.5,"source":"osm","ref":"way/1238848832"},
+      {"name":"School Praying Field","center":[-12.527977,8.685848],"radiusM":38.6,"source":"osm","ref":"way/1238848833"},
+      {"name":null,"center":[-12.528227,8.686508],"radiusM":29.5,"source":"osm","ref":"way/1238848834"}
+    ],
+    "gn-2407656": [],
+    "gn-2407790": [
+      {"name":null,"center":[-11.163481,7.874591],"radiusM":66.7,"source":"osm","ref":"way/292806571"},
+      {"name":null,"center":[-11.162183,7.888744],"radiusM":35.2,"source":"osm","ref":"way/292809606"},
+      {"name":null,"center":[-11.171698,7.865054],"radiusM":32.7,"source":"osm","ref":"way/292807652"}
+    ],
+    "gn-2408329": [],
+    "gn-2409306": [
+      {"name":"Western Area Peninsula National Park","center":[-13.223639,8.428561],"radiusM":117.2,"source":"osm","ref":"way/1185074002"},
+      {"name":null,"center":[-13.193033,8.452042],"radiusM":121.5,"source":"osm","ref":"relation/4111681"},
+      {"name":null,"center":[-13.222245,8.449314],"radiusM":76.7,"source":"osm","ref":"way/1185080784"},
+      {"name":null,"center":[-13.223584,8.475395],"radiusM":123.5,"source":"osm","ref":"way/308090710"},
+      {"name":null,"center":[-13.190945,8.443693],"radiusM":73.3,"source":"osm","ref":"way/1557264941"},
+      {"name":null,"center":[-13.190571,8.447177],"radiusM":75.1,"source":"osm","ref":"way/1557264940"},
+      {"name":null,"center":[-13.233183,8.480289],"radiusM":43.1,"source":"osm","ref":"way/307253401"},
+      {"name":null,"center":[-13.191174,8.441976],"radiusM":55,"source":"osm","ref":"way/1557264942"},
+      {"name":null,"center":[-13.221012,8.479563],"radiusM":45,"source":"osm","ref":"way/308090707"},
+      {"name":null,"center":[-13.223459,8.482739],"radiusM":44.8,"source":"osm","ref":"way/308090711"}
+    ],
+    "gn-2409823": [],
+    "gn-2410048": [
+      {"name":"Coronation Field","center":[-11.741743,7.955947],"radiusM":64.1,"source":"osm","ref":"way/295448092"},
+      {"name":null,"center":[-11.7445,7.953244],"radiusM":35.1,"source":"osm","ref":"way/295448087"},
+      {"name":null,"center":[-11.737464,7.982771],"radiusM":33.1,"source":"osm","ref":"way/119933245"},
+      {"name":null,"center":[-11.720701,7.971592],"radiusM":43.1,"source":"osm","ref":"way/295515802"},
+      {"name":null,"center":[-11.725245,7.971262],"radiusM":43.3,"source":"osm","ref":"way/295515801"},
+      {"name":null,"center":[-11.73755,7.981965],"radiusM":43,"source":"osm","ref":"way/119933251"},
+      {"name":null,"center":[-11.729892,7.962992],"radiusM":35.8,"source":"osm","ref":"way/295515805"},
+      {"name":null,"center":[-11.741733,7.974517],"radiusM":34,"source":"osm","ref":"way/295323176"},
+      {"name":null,"center":[-11.721323,7.952169],"radiusM":43.4,"source":"osm","ref":"way/295515659"},
+      {"name":null,"center":[-11.735345,7.971687],"radiusM":33.1,"source":"osm","ref":"way/295805441"}
+    ]
+  }
+}

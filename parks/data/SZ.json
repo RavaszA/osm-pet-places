@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "country": "SZ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-934985": [
+      {"name":"Coronation Park","center":[31.140417,-26.319857],"radiusM":115.7,"source":"osm","ref":"way/162207260"},
+      {"name":null,"center":[31.135603,-26.305782],"radiusM":42.6,"source":"osm","ref":"way/162448040"},
+      {"name":null,"center":[31.135551,-26.337062],"radiusM":68.7,"source":"osm","ref":"way/1187340648"},
+      {"name":null,"center":[31.144467,-26.318482],"radiusM":69.2,"source":"osm","ref":"way/1449642501"},
+      {"name":null,"center":[31.143459,-26.329985],"radiusM":54.5,"source":"osm","ref":"way/1186517590"},
+      {"name":null,"center":[31.146292,-26.302244],"radiusM":38.9,"source":"osm","ref":"way/1305051732"}
+    ],
+    "gn-934995": [
+      {"name":"Millennium Park","center":[31.374129,-26.498013],"radiusM":48.6,"source":"osm","ref":"way/1334511005"}
+    ]
+  }
+}

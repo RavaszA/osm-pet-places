@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "country": "ML",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-12718650": [],
+    "gn-12718651": [
+      {"name":null,"center":[-7.916629,12.693583],"radiusM":60.4,"source":"osm","ref":"way/671800831"}
+    ],
+    "gn-2448322": [],
+    "gn-2448442": [],
+    "gn-2448518": [
+      {"name":null,"center":[-8.147301,11.168654],"radiusM":48.3,"source":"osm","ref":"way/1160641253"},
+      {"name":null,"center":[-8.164159,11.169354],"radiusM":102,"source":"osm","ref":"way/1160651152"},
+      {"name":null,"center":[-8.159463,11.182982],"radiusM":97.6,"source":"osm","ref":"relation/15696610"},
+      {"name":null,"center":[-8.159581,11.178903],"radiusM":39,"source":"osm","ref":"way/1160293042"}
+    ],
+    "gn-2448955": [],
+    "gn-2449067": [],
+    "gn-2450972": [],
+    "gn-2451029": [
+      {"name":null,"center":[-7.915102,12.571994],"radiusM":54.3,"source":"osm","ref":"way/313946371"},
+      {"name":null,"center":[-7.930985,12.563613],"radiusM":47.3,"source":"osm","ref":"way/315142730"},
+      {"name":null,"center":[-7.904216,12.565313],"radiusM":28.4,"source":"osm","ref":"way/605420920"},
+      {"name":null,"center":[-7.902042,12.567549],"radiusM":29.5,"source":"osm","ref":"way/605420919"},
+      {"name":null,"center":[-7.908618,12.565148],"radiusM":31.5,"source":"osm","ref":"way/605420924"},
+      {"name":null,"center":[-7.904271,12.567478],"radiusM":28.8,"source":"osm","ref":"way/605420925"},
+      {"name":null,"center":[-7.902112,12.569747],"radiusM":30.1,"source":"osm","ref":"way/605421526"},
+      {"name":null,"center":[-7.904322,12.569676],"radiusM":29.2,"source":"osm","ref":"way/605421527"}
+    ],
+    "gn-2451185": [
+      {"name":null,"center":[-5.682777,11.31584],"radiusM":74.9,"source":"osm","ref":"way/1099634165"},
+      {"name":null,"center":[-5.674125,11.323041],"radiusM":43.1,"source":"osm","ref":"way/1163442196"},
+      {"name":null,"center":[-5.651931,11.335602],"radiusM":50.9,"source":"osm","ref":"way/1163673547"}
+    ],
+    "gn-2451241": [
+      {"name":null,"center":[-8.341426,12.377966],"radiusM":36.2,"source":"osm","ref":"way/313323789"}
+    ],
+    "gn-2451478": [
+      {"name":null,"center":[-6.272837,13.43055],"radiusM":38,"source":"osm","ref":"way/473096084"},
+      {"name":null,"center":[-6.288219,13.425795],"radiusM":36.9,"source":"osm","ref":"way/473096063"},
+      {"name":null,"center":[-6.269495,13.422987],"radiusM":29.3,"source":"osm","ref":"way/473096087"},
+      {"name":null,"center":[-6.26648,13.428288],"radiusM":28.6,"source":"osm","ref":"way/473096086"},
+      {"name":null,"center":[-6.270705,13.427074],"radiusM":28.6,"source":"osm","ref":"way/473096085"}
+    ],
+    "gn-2451778": [],
+    "gn-2451935": [],
+    "gn-2452651": [
+      {"name":null,"center":[-9.58825,15.233513],"radiusM":29.1,"source":"osm","ref":"way/417906404"}
+    ],
+    "gn-2452655": [],
+    "gn-2453079": [
+      {"name":null,"center":[-7.290715,15.157332],"radiusM":52.6,"source":"osm","ref":"way/1518644230"}
+    ],
+    "gn-2453348": [
+      {"name":null,"center":[-4.194884,14.505703],"radiusM":43.7,"source":"osm","ref":"way/1119344658"}
+    ],
+    "gn-2453662": [
+      {"name":null,"center":[-6.069297,13.698823],"radiusM":59.3,"source":"osm","ref":"way/1304736709"},
+      {"name":null,"center":[-6.073753,13.67874],"radiusM":40.2,"source":"osm","ref":"way/497955122"}
+    ],
+    "gn-2453681": [],
+    "gn-2453776": [],
+    "gn-2453927": [],
+    "gn-2454268": [
+      {"name":null,"center":[-5.459301,12.394993],"radiusM":48.3,"source":"osm","ref":"way/655180394"}
+    ],
+    "gn-2454285": [],
+    "gn-2454530": [
+      {"name":null,"center":[-7.538521,12.87122],"radiusM":28.1,"source":"osm","ref":"way/1178566479"}
+    ],
+    "gn-2454674": [
+      {"name":null,"center":[-3.088148,14.069874],"radiusM":118.7,"source":"osm","ref":"way/885793940"}
+    ],
+    "gn-2454955": [],
+    "gn-2455216": [],
+    "gn-2455290": [],
+    "gn-2455465": [],
+    "gn-2455518": [
+      {"name":null,"center":[-11.441013,14.434822],"radiusM":45.4,"source":"osm","ref":"way/310521601"},
+      {"name":null,"center":[-11.438018,14.465612],"radiusM":34.3,"source":"osm","ref":"way/310385600"}
+    ],
+    "gn-2455558": [
+      {"name":"Aire Protégé de Joseph Mara","center":[-8.069814,12.749649],"radiusM":53.5,"source":"osm","ref":"way/436876793"}
+    ],
+    "gn-2455735": [],
+    "gn-2455974": [],
+    "gn-2456917": [
+      {"name":null,"center":[-3.658232,16.412901],"radiusM":46.6,"source":"osm","ref":"way/1281408174"}
+    ],
+    "gn-2457163": [
+      {"name":null,"center":[-0.045324,16.267554],"radiusM":94.6,"source":"osm","ref":"way/169631131"}
+    ],
+    "gn-2457410": [
+      {"name":null,"center":[-6.238589,13.438279],"radiusM":28.5,"source":"osm","ref":"way/920702407"}
+    ],
+    "gn-2457430": [],
+    "gn-2457763": [],
+    "gn-2458334": [],
+    "gn-2458359": [],
+    "gn-2458589": [
+      {"name":"Stade Koïkoumboro","center":[-4.54411,13.905611],"radiusM":78,"source":"osm","ref":"way/870511343"}
+    ],
+    "gn-2458623": [
+      {"name":"Place d'Independance","center":[-3.394224,16.261891],"radiusM":36.1,"source":"osm","ref":"way/347633567"}
+    ],
+    "gn-2458634": [],
+    "gn-2458747": [],
+    "gn-2458881": [],
+    "gn-2459657": [],
+    "gn-2459775": [],
+    "gn-2460013": [],
+    "gn-2460401": [],
+    "gn-2460489": [],
+    "gn-2460546": [],
+    "gn-2460584": [],
+    "gn-2460596": [
+      {"name":null,"center":[-8.047543,12.531762],"radiusM":131.6,"source":"osm","ref":"way/152079031"},
+      {"name":"Parc de Bamako","center":[-7.998719,12.661676],"radiusM":149.5,"source":"osm","ref":"way/149904333"},
+      {"name":null,"center":[-7.923446,12.665851],"radiusM":193.9,"source":"osm","ref":"way/315402230"},
+      {"name":null,"center":[-8.047602,12.530713],"radiusM":127.3,"source":"osm","ref":"way/330523380"},
+      {"name":null,"center":[-7.915218,12.515592],"radiusM":130.5,"source":"osm","ref":"way/315165287"},
+      {"name":null,"center":[-7.912005,12.663316],"radiusM":29.7,"source":"osm","ref":"way/673511742"},
+      {"name":null,"center":[-7.86976,12.65272],"radiusM":75.9,"source":"osm","ref":"way/315023665"},
+      {"name":null,"center":[-7.863123,12.597396],"radiusM":93.4,"source":"osm","ref":"way/313907890"},
+      {"name":null,"center":[-7.991462,12.605432],"radiusM":74,"source":"osm","ref":"way/313818079"}
+    ],
+    "gn-2460755": [],
+    "gn-2461034": [],
+    "gn-2594078": [],
+    "gn-2596484": []
+  }
+}

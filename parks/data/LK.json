@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "country": "LK",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1223648": [
+      {"name":"Muthuraja Wela","center":[79.914548,7.012165],"radiusM":144.9,"source":"osm","ref":"way/352311045"},
+      {"name":"Nawaloka","center":[79.900801,7.024966],"radiusM":53.4,"source":"osm","ref":"way/50177568"},
+      {"name":"Linton","center":[79.907422,7.036414],"radiusM":31.9,"source":"osm","ref":"way/179755438"},
+      {"name":null,"center":[79.919547,7.014058],"radiusM":36.3,"source":"osm","ref":"way/1556796192"}
+    ],
+    "gn-1223738": [],
+    "gn-1224085": [
+      {"name":null,"center":[79.906239,6.997099],"radiusM":95.2,"source":"osm","ref":"relation/5359485"},
+      {"name":null,"center":[79.894305,7.00649],"radiusM":63.1,"source":"osm","ref":"way/360023749"},
+      {"name":null,"center":[79.901306,6.992343],"radiusM":38.2,"source":"osm","ref":"relation/5359487"}
+    ],
+    "gn-1225018": [
+      {"name":null,"center":[80.501158,8.768461],"radiusM":226,"source":"osm","ref":"way/388401801"},
+      {"name":null,"center":[80.502938,8.76278],"radiusM":154.2,"source":"osm","ref":"way/388397622"},
+      {"name":null,"center":[80.482557,8.770069],"radiusM":114.2,"source":"osm","ref":"way/372840070"},
+      {"name":null,"center":[80.48844,8.756366],"radiusM":118.7,"source":"osm","ref":"way/702978814"},
+      {"name":null,"center":[80.505797,8.747769],"radiusM":88.3,"source":"osm","ref":"way/372984368"},
+      {"name":null,"center":[80.48783,8.758793],"radiusM":78.3,"source":"osm","ref":"way/702978813"},
+      {"name":"Vavuniya Tamil Maha Vidyalaya Play Ground","center":[80.498116,8.749148],"radiusM":58.1,"source":"osm","ref":"way/371816375"},
+      {"name":"Vavuniya Park","center":[80.496104,8.758082],"radiusM":55,"source":"osm","ref":"way/233479635"},
+      {"name":null,"center":[80.509072,8.734767],"radiusM":41.8,"source":"osm","ref":"way/390930478"},
+      {"name":"Play Grounds","center":[80.495883,8.762058],"radiusM":43.2,"source":"osm","ref":"way/388391422"}
+    ],
+    "gn-1225142": [
+      {"name":null,"center":[80.16086,9.799731],"radiusM":120.2,"source":"osm","ref":"way/452887374"}
+    ],
+    "gn-1225187": [],
+    "gn-1226260": [
+      {"name":null,"center":[81.240142,8.575377],"radiusM":40.3,"source":"osm","ref":"way/439566026"},
+      {"name":null,"center":[81.237997,8.57608],"radiusM":34.7,"source":"osm","ref":"way/1172315163"},
+      {"name":"Play Grounds","center":[81.209779,8.588007],"radiusM":29,"source":"osm","ref":"way/403985613"}
+    ],
+    "gn-1228730": [
+      {"name":null,"center":[80.398765,6.704679],"radiusM":76.5,"source":"osm","ref":"way/539200169"},
+      {"name":null,"center":[80.411843,6.679748],"radiusM":28.7,"source":"osm","ref":"way/530760056"},
+      {"name":null,"center":[80.395782,6.665221],"radiusM":33.9,"source":"osm","ref":"way/555634725"},
+      {"name":null,"center":[80.405493,6.68163],"radiusM":29.4,"source":"osm","ref":"way/529947123"},
+      {"name":null,"center":[80.404339,6.681066],"radiusM":28.9,"source":"osm","ref":"way/529947137"},
+      {"name":null,"center":[80.394493,6.668934],"radiusM":32.3,"source":"osm","ref":"way/555634731"}
+    ],
+    "gn-1229293": [
+      {"name":null,"center":[79.830062,8.03943],"radiusM":55.1,"source":"osm","ref":"way/1458269073"}
+    ],
+    "gn-1229724": [
+      {"name":null,"center":[81.835554,6.861581],"radiusM":30.8,"source":"osm","ref":"way/1308302349"}
+    ],
+    "gn-1229989": [],
+    "gn-1230089": [
+      {"name":"Beddagana Wetland park","center":[79.908676,6.890107],"radiusM":68.4,"source":"osm","ref":"way/669628774"},
+      {"name":"Urban Wetland Park","center":[79.891884,6.882015],"radiusM":40.2,"source":"osm","ref":"way/236372130"},
+      {"name":null,"center":[79.908077,6.871887],"radiusM":30.6,"source":"osm","ref":"way/580282167"}
+    ],
+    "gn-1230613": [
+      {"name":"Crow Island Beach Park","center":[79.868625,6.970627],"radiusM":58.5,"source":"osm","ref":"way/741823188"},
+      {"name":null,"center":[79.87243,6.958134],"radiusM":70.2,"source":"osm","ref":"way/419700658"},
+      {"name":null,"center":[79.892114,6.967362],"radiusM":53.1,"source":"osm","ref":"way/1029515974"},
+      {"name":"Elie House Park","center":[79.86467,6.960677],"radiusM":43.9,"source":"osm","ref":"way/392160939"},
+      {"name":null,"center":[79.892842,6.968647],"radiusM":44,"source":"osm","ref":"way/1029518259"},
+      {"name":null,"center":[79.893677,6.967617],"radiusM":43.9,"source":"osm","ref":"way/1029533188"},
+      {"name":null,"center":[79.890026,6.970916],"radiusM":37.8,"source":"osm","ref":"way/419812480"},
+      {"name":"Vystwyke Park","center":[79.873575,6.971084],"radiusM":31.1,"source":"osm","ref":"way/232552306"},
+      {"name":null,"center":[79.874815,6.96221],"radiusM":33.3,"source":"osm","ref":"way/626347683"},
+      {"name":null,"center":[79.894073,6.96884],"radiusM":35.6,"source":"osm","ref":"way/1029518262"}
+    ],
+    "gn-1231410": [
+      {"name":"urban park","center":[79.906161,6.711648],"radiusM":51.3,"source":"osm","ref":"way/1395774406"},
+      {"name":"Panadura Municipal Council Park","center":[79.906316,6.720027],"radiusM":58.9,"source":"osm","ref":"way/98391466"},
+      {"name":null,"center":[79.914806,6.722909],"radiusM":44.3,"source":"osm","ref":"way/322223791"}
+    ],
+    "gn-1232783": [
+      {"name":null,"center":[80.773329,6.953371],"radiusM":106.2,"source":"osm","ref":"way/506369897"},
+      {"name":"Victoria Park","center":[80.7686,6.969431],"radiusM":68.2,"source":"osm","ref":"relation/16186319"},
+      {"name":"Victory Park","center":[80.77352,6.958554],"radiusM":34.5,"source":"osm","ref":"way/1196874437"}
+    ],
+    "gn-1233369": [
+      {"name":"Rukmani Devi Park","center":[79.846188,7.209908],"radiusM":36.9,"source":"osm","ref":"way/204200066"}
+    ],
+    "gn-1234378": [
+      {"name":null,"center":[79.946876,6.917712],"radiusM":51.7,"source":"osm","ref":"way/256809834"},
+      {"name":null,"center":[79.943426,6.915306],"radiusM":56.5,"source":"osm","ref":"way/420045363"}
+    ],
+    "gn-1234393": [],
+    "gn-1234569": [
+      {"name":null,"center":[79.888892,6.823545],"radiusM":137.4,"source":"osm","ref":"way/1027456258"},
+      {"name":null,"center":[79.87734,6.834227],"radiusM":32.7,"source":"osm","ref":"way/587519828"},
+      {"name":null,"center":[79.882377,6.835361],"radiusM":39.5,"source":"osm","ref":"way/587519829"},
+      {"name":null,"center":[79.886797,6.824169],"radiusM":47.6,"source":"osm","ref":"way/1027456259"},
+      {"name":"Attidiya Bird Sanctuary","center":[79.885858,6.843749],"radiusM":37.5,"source":"osm","ref":"way/547013201"},
+      {"name":"Rudra Play Ground","center":[79.860798,6.864341],"radiusM":41.1,"source":"osm","ref":"way/173015636"},
+      {"name":null,"center":[79.886186,6.823367],"radiusM":37.3,"source":"osm","ref":"way/1027456260"},
+      {"name":"Frazer Ground","center":[79.860689,6.860366],"radiusM":28.9,"source":"osm","ref":"way/1182905033"}
+    ],
+    "gn-1234633": [],
+    "gn-1235846": [
+      {"name":null,"center":[80.539782,5.966298],"radiusM":125.1,"source":"osm","ref":"relation/5322798"},
+      {"name":"Beach Park","center":[80.557253,5.94187],"radiusM":29.2,"source":"osm","ref":"way/170062618"}
+    ],
+    "gn-1235855": [],
+    "gn-1236150": [],
+    "gn-1236854": [
+      {"name":null,"center":[79.910929,6.845147],"radiusM":98.2,"source":"osm","ref":"way/95074204"},
+      {"name":null,"center":[79.929718,6.852264],"radiusM":61.4,"source":"osm","ref":"way/588478808"},
+      {"name":null,"center":[79.907891,6.834531],"radiusM":59.2,"source":"osm","ref":"way/582950922"},
+      {"name":null,"center":[79.921062,6.854083],"radiusM":46.4,"source":"osm","ref":"way/539477870"},
+      {"name":null,"center":[79.924431,6.854544],"radiusM":28.2,"source":"osm","ref":"way/577890679"},
+      {"name":"Sri Wijerama Raja maha viharaya","center":[79.910737,6.858343],"radiusM":49.9,"source":"osm","ref":"way/488672946"},
+      {"name":null,"center":[79.936046,6.834557],"radiusM":37.2,"source":"osm","ref":"way/586346753"},
+      {"name":"Erewwala Play Ground","center":[79.94296,6.837407],"radiusM":35.7,"source":"osm","ref":"way/236376632"}
+    ],
+    "gn-1237980": [
+      {"name":null,"center":[80.359155,7.500076],"radiusM":48.4,"source":"osm","ref":"way/514088744"},
+      {"name":null,"center":[80.354402,7.489459],"radiusM":33.8,"source":"osm","ref":"way/540887599"},
+      {"name":"Rajapihilla Park","center":[80.365884,7.485201],"radiusM":33,"source":"osm","ref":"way/302206235"},
+      {"name":"update building","center":[80.365856,7.485195],"radiusM":31.9,"source":"osm","ref":"way/1207928722"},
+      {"name":"Mowao","center":[80.3489,7.482791],"radiusM":33.9,"source":"osm","ref":"way/540220449"}
+    ],
+    "gn-1238992": [
+      {"name":null,"center":[79.906702,6.87619],"radiusM":47.9,"source":"osm","ref":"way/580282173"},
+      {"name":null,"center":[79.904229,6.876585],"radiusM":45.5,"source":"osm","ref":"way/580282174"},
+      {"name":null,"center":[79.919264,6.878036],"radiusM":38.8,"source":"osm","ref":"way/584518471"}
+    ],
+    "gn-1239047": [
+      {"name":"G L P Bird Park","center":[79.9099,6.917816],"radiusM":29.2,"source":"osm","ref":"way/999318938"}
+    ],
+    "gn-1239593": [
+      {"name":null,"center":[79.887317,6.918825],"radiusM":45.3,"source":"osm","ref":"way/330088482"},
+      {"name":"Play Ground","center":[79.868741,6.935322],"radiusM":45.4,"source":"osm","ref":"way/312911261"},
+      {"name":"Demtogoda","center":[79.881118,6.933885],"radiusM":36.1,"source":"osm","ref":"way/419592604"}
+    ],
+    "gn-1240622": [
+      {"name":null,"center":[79.934407,6.966344],"radiusM":63.4,"source":"osm","ref":"way/419501938"}
+    ],
+    "gn-1240723": [],
+    "gn-1240935": [
+      {"name":null,"center":[79.873517,7.167879],"radiusM":71.4,"source":"osm","ref":"way/1027359238"},
+      {"name":null,"center":[79.894761,7.192053],"radiusM":33.1,"source":"osm","ref":"way/1027350870"},
+      {"name":null,"center":[79.879756,7.178542],"radiusM":57.5,"source":"osm","ref":"way/1027359237"},
+      {"name":null,"center":[79.889165,7.187277],"radiusM":29.3,"source":"osm","ref":"way/1027344387"},
+      {"name":null,"center":[79.879767,7.173712],"radiusM":28.1,"source":"osm","ref":"way/1027344384"},
+      {"name":null,"center":[79.892395,7.186476],"radiusM":75.8,"source":"osm","ref":"way/1222687827"},
+      {"name":null,"center":[79.880005,7.175329],"radiusM":29.5,"source":"osm","ref":"way/1027344383"},
+      {"name":null,"center":[79.890849,7.191828],"radiusM":58.4,"source":"osm","ref":"way/1029084494"},
+      {"name":null,"center":[79.893438,7.181101],"radiusM":39.6,"source":"osm","ref":"way/1490347204"},
+      {"name":null,"center":[79.895896,7.190779],"radiusM":32.4,"source":"osm","ref":"way/1490386825"}
+    ],
+    "gn-1241076": [
+      {"name":null,"center":[81.330673,6.409366],"radiusM":278.4,"source":"osm","ref":"way/258905865"}
+    ],
+    "gn-1241622": [
+      {"name":null,"center":[80.629782,7.313856],"radiusM":36.4,"source":"osm","ref":"way/494087284"},
+      {"name":null,"center":[80.637363,7.306745],"radiusM":51.2,"source":"osm","ref":"way/549923351"}
+    ],
+    "gn-1241750": [],
+    "gn-1241964": [
+      {"name":null,"center":[79.967356,6.569455],"radiusM":31.3,"source":"osm","ref":"way/1180966637"}
+    ],
+    "gn-1242110": [
+      {"name":null,"center":[81.826845,7.390894],"radiusM":69.8,"source":"osm","ref":"way/1231311994"},
+      {"name":null,"center":[81.825613,7.39213],"radiusM":55.1,"source":"osm","ref":"way/1231313371"}
+    ],
+    "gn-1242833": [
+      {"name":null,"center":[80.028552,9.659114],"radiusM":48.7,"source":"osm","ref":"way/572293450"},
+      {"name":"Subramaniyam park","center":[80.012676,9.66106],"radiusM":48,"source":"osm","ref":"way/99837956"},
+      {"name":"Old Park","center":[80.028697,9.65993],"radiusM":42.3,"source":"osm","ref":"way/384187321"},
+      {"name":null,"center":[80.020483,9.652686],"radiusM":32.6,"source":"osm","ref":"way/542246608"}
+    ],
+    "gn-1242835": [
+      {"name":null,"center":[79.87154,7.084813],"radiusM":39.1,"source":"osm","ref":"way/1529028055"}
+    ],
+    "gn-1243936": [
+      {"name":null,"center":[79.990555,6.844582],"radiusM":32.8,"source":"osm","ref":"way/531941163"},
+      {"name":null,"center":[79.987045,6.843369],"radiusM":50.9,"source":"osm","ref":"way/531941164"},
+      {"name":null,"center":[79.982834,6.83698],"radiusM":35.1,"source":"osm","ref":"way/377738731"},
+      {"name":null,"center":[80.003562,6.834943],"radiusM":29.2,"source":"osm","ref":"way/665508625"},
+      {"name":null,"center":[80.007974,6.843671],"radiusM":42.3,"source":"osm","ref":"way/536833873"},
+      {"name":"Galawilawatte Cemetery","center":[79.992482,6.83761],"radiusM":32.1,"source":"osm","ref":"way/76823332"}
+    ],
+    "gn-1244397": [],
+    "gn-1244596": [],
+    "gn-1244773": [
+      {"name":null,"center":[80.066841,6.896245],"radiusM":42.8,"source":"osm","ref":"way/420278316"},
+      {"name":null,"center":[80.064428,6.902743],"radiusM":38.2,"source":"osm","ref":"way/420279139"}
+    ],
+    "gn-1244926": [],
+    "gn-1246000": [
+      {"name":null,"center":[80.566515,7.161205],"radiusM":29.5,"source":"osm","ref":"way/658389399"}
+    ],
+    "gn-1246294": [
+      {"name":"Rampart Grass (way/1575947907)","center":[80.214596,6.027458],"radiusM":39.6,"source":"osm","ref":"way/1575947907"},
+      {"name":"Dharmapala Park","center":[80.213488,6.032276],"radiusM":57.8,"source":"osm","ref":"way/28239769"}
+    ],
+    "gn-1246924": [
+      {"name":"Borad Mylampavely","center":[81.623373,7.764217],"radiusM":171.6,"source":"osm","ref":"way/519823713"}
+    ],
+    "gn-1248158": [],
+    "gn-1248749": [],
+    "gn-1248991": [
+      {"name":"Vihara Maha Devi Park","center":[79.860066,6.913632],"radiusM":94.9,"source":"osm","ref":"way/22323428"},
+      {"name":"Central Emerald Green","center":[79.832608,6.933987],"radiusM":90.9,"source":"osm","ref":"way/1357151283"},
+      {"name":"Galle Face Green","center":[79.845406,6.922079],"radiusM":43.1,"source":"osm","ref":"way/27712165"},
+      {"name":"Independence Square Park","center":[79.866379,6.904876],"radiusM":47.6,"source":"osm","ref":"way/492704218"},
+      {"name":null,"center":[79.845474,6.922037],"radiusM":32.2,"source":"osm","ref":"way/1489623869"},
+      {"name":null,"center":[79.839896,6.937292],"radiusM":37.4,"source":"osm","ref":"way/1357180614"},
+      {"name":"Villa Garden","center":[79.826551,6.932235],"radiusM":52.4,"source":"osm","ref":"way/1357180618"}
+    ],
+    "gn-1249145": [],
+    "gn-1249931": [
+      {"name":null,"center":[79.987479,6.468308],"radiusM":51.1,"source":"osm","ref":"way/1198664683"},
+      {"name":null,"center":[79.978611,6.461406],"radiusM":35.2,"source":"osm","ref":"way/1214658068"},
+      {"name":"Beach Park","center":[79.982205,6.476963],"radiusM":38.7,"source":"osm","ref":"way/171745039"},
+      {"name":null,"center":[79.978548,6.464594],"radiusM":28.1,"source":"osm","ref":"way/1214658069"}
+    ],
+    "gn-1249978": [],
+    "gn-1250066": [
+      {"name":null,"center":[80.740318,6.041686],"radiusM":94.6,"source":"osm","ref":"relation/5867076"}
+    ],
+    "gn-1250161": [
+      {"name":"Buffalo Island","center":[81.69756,7.694249],"radiusM":719.3,"source":"osm","ref":"way/177959504"},
+      {"name":"public Play Ground","center":[81.672499,7.715172],"radiusM":33.8,"source":"osm","ref":"way/1216168157"}
+    ],
+    "gn-1250164": [
+      {"name":"Parliament Ground","center":[79.918974,6.893065],"radiusM":57.5,"source":"osm","ref":"way/83334963"},
+      {"name":"Apé Gama","center":[79.921508,6.890506],"radiusM":60.8,"source":"osm","ref":"way/258883902"},
+      {"name":"National Sandalwood Garden","center":[79.923858,6.888583],"radiusM":46.7,"source":"osm","ref":"way/577299168"},
+      {"name":"Wetland park","center":[79.910035,6.895858],"radiusM":65.1,"source":"osm","ref":"way/1230436188"},
+      {"name":"Diyasaru Park","center":[79.929163,6.880141],"radiusM":50.7,"source":"osm","ref":"way/963176277"},
+      {"name":null,"center":[79.911665,6.906653],"radiusM":29.5,"source":"osm","ref":"way/948376128"}
+    ],
+    "gn-1250615": [
+      {"name":"Badulla Botanical Garden","center":[81.063974,6.991301],"radiusM":69.4,"source":"osm","ref":"way/258998970"},
+      {"name":null,"center":[81.057304,6.990276],"radiusM":30.3,"source":"osm","ref":"way/287230249"}
+    ],
+    "gn-1251081": [
+      {"name":null,"center":[80.434463,8.318378],"radiusM":106.7,"source":"osm","ref":"way/549266622"},
+      {"name":null,"center":[80.39468,8.303353],"radiusM":66.2,"source":"osm","ref":"way/554129164"},
+      {"name":null,"center":[80.423967,8.296141],"radiusM":65.5,"source":"osm","ref":"way/1225830832"},
+      {"name":null,"center":[80.434778,8.307141],"radiusM":53.1,"source":"osm","ref":"way/1225830836"},
+      {"name":null,"center":[80.427812,8.299027],"radiusM":58.3,"source":"osm","ref":"way/1256470839"},
+      {"name":"Help Green Park","center":[80.412563,8.328997],"radiusM":90.8,"source":"osm","ref":"way/102371583"},
+      {"name":null,"center":[80.392392,8.317957],"radiusM":38.3,"source":"osm","ref":"way/556094545"},
+      {"name":null,"center":[80.431568,8.305268],"radiusM":36,"source":"osm","ref":"way/1225830837"},
+      {"name":"Prathibha","center":[80.401841,8.307374],"radiusM":40.5,"source":"osm","ref":"way/374951983"},
+      {"name":null,"center":[80.404233,8.303863],"radiusM":42.5,"source":"osm","ref":"way/337589815"}
+    ],
+    "gn-1251459": [],
+    "gn-1251568": [],
+    "gn-1251574": []
+  }
+}

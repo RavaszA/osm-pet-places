@@ -1,0 +1,796 @@
+{
+  "version": 1,
+  "country": "PK",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1106880": [],
+    "gn-1108161": [],
+    "gn-11124382": [],
+    "gn-11179544": [
+      {"name":null,"center":[69.688939,28.036826],"radiusM":41.8,"source":"osm","ref":"way/1444403251"}
+    ],
+    "gn-11250625": [],
+    "gn-11467709": [],
+    "gn-11535259": [],
+    "gn-1161983": [],
+    "gn-1161991": [
+      {"name":null,"center":[68.614815,27.612589],"radiusM":32.7,"source":"osm","ref":"way/553329978"}
+    ],
+    "gn-1162004": [
+      {"name":"Bilawal Park","center":[68.760134,27.515422],"radiusM":39.2,"source":"osm","ref":"way/553623390"}
+    ],
+    "gn-1162105": [],
+    "gn-1162261": [],
+    "gn-1162275": [],
+    "gn-1162285": [],
+    "gn-1162316": [
+      {"name":null,"center":[71.748875,29.125749],"radiusM":41.2,"source":"osm","ref":"way/445840646"}
+    ],
+    "gn-1162456": [
+      {"name":null,"center":[74.119541,32.452561],"radiusM":82.3,"source":"osm","ref":"way/709057116"}
+    ],
+    "gn-1162500": [
+      {"name":null,"center":[64.799901,27.733544],"radiusM":370.9,"source":"osm","ref":"way/422540898"}
+    ],
+    "gn-1162572": [],
+    "gn-1162589": [],
+    "gn-1162813": [
+      {"name":"Quide e Azam Park","center":[72.357558,30.037527],"radiusM":54.3,"source":"osm","ref":"way/431794220"},
+      {"name":"Faisal Park","center":[72.343089,30.038607],"radiusM":39,"source":"osm","ref":"way/431792073"},
+      {"name":"Andhere Wala Park","center":[72.357578,30.040392],"radiusM":36.8,"source":"osm","ref":"way/1115458417"}
+    ],
+    "gn-1162855": [],
+    "gn-1162862": [],
+    "gn-1162868": [],
+    "gn-1162959": [],
+    "gn-1163021": [],
+    "gn-1163054": [],
+    "gn-1163198": [],
+    "gn-1163224": [],
+    "gn-1163272": [
+      {"name":"Forrest Park Toba Tek Singh","center":[72.476185,30.995041],"radiusM":96,"source":"osm","ref":"way/906501724"},
+      {"name":"Akal Wala Park","center":[72.472084,30.980586],"radiusM":72.6,"source":"osm","ref":"way/451582218"}
+    ],
+    "gn-1163414": [],
+    "gn-1163582": [
+      {"name":"Shahjahan Mosque Garden","center":[67.928922,24.747324],"radiusM":45.7,"source":"osm","ref":"way/1036798041"}
+    ],
+    "gn-1163595": [],
+    "gn-1163724": [
+      {"name":null,"center":[70.634097,30.690207],"radiusM":58.8,"source":"osm","ref":"way/286385602"},
+      {"name":"Shah Suleman Park","center":[70.648477,30.70317],"radiusM":38.3,"source":"osm","ref":"way/286342312"}
+    ],
+    "gn-1163905": [],
+    "gn-1163927": [],
+    "gn-1163952": [],
+    "gn-1163958": [],
+    "gn-1163964": [],
+    "gn-1163965": [],
+    "gn-1163967": [],
+    "gn-1163968": [
+      {"name":"Bilal Shaheed Park","center":[73.137375,31.035921],"radiusM":87.2,"source":"osm","ref":"way/1252365119"},
+      {"name":null,"center":[73.140042,31.035857],"radiusM":32.8,"source":"osm","ref":"way/1252365123"}
+    ],
+    "gn-1164045": [],
+    "gn-1164064": [],
+    "gn-1164069": [
+      {"name":null,"center":[72.415198,32.929072],"radiusM":35,"source":"osm","ref":"way/709025156"}
+    ],
+    "gn-1164076": [],
+    "gn-1164216": [],
+    "gn-1164245": [],
+    "gn-1164408": [
+      {"name":"Lab e Mehran","center":[68.85038,27.686803],"radiusM":42.5,"source":"osm","ref":"way/830417074"},
+      {"name":null,"center":[68.857049,27.704504],"radiusM":42,"source":"osm","ref":"way/81988334"},
+      {"name":"Muhammad Bin Qasim Park","center":[68.871523,27.695102],"radiusM":41.6,"source":"osm","ref":"way/396997256"},
+      {"name":"Benazir Park Sukkur","center":[68.846833,27.693642],"radiusM":31,"source":"osm","ref":"way/552373064"}
+    ],
+    "gn-1164419": [],
+    "gn-1164679": [],
+    "gn-1164709": [
+      {"name":"سٹی پارک","center":[75.643183,35.276741],"radiusM":97,"source":"osm","ref":"way/345557072"},
+      {"name":"شاہین گراؤنڈ","center":[75.636056,35.299133],"radiusM":39.6,"source":"osm","ref":"way/677846495"}
+    ],
+    "gn-1164716": [],
+    "gn-1164776": [],
+    "gn-1164825": [],
+    "gn-1164896": [
+      {"name":"Sibi Public Parc","center":[67.884192,29.549585],"radiusM":118.1,"source":"osm","ref":"way/197438075"}
+    ],
+    "gn-1164909": [
+      {"name":null,"center":[74.590759,32.489766],"radiusM":297.9,"source":"osm","ref":"way/241153717"},
+      {"name":"Fatima Jinnah Park","center":[74.52909,32.511877],"radiusM":179.7,"source":"osm","ref":"way/305356185"},
+      {"name":"Company Bagh","center":[74.543573,32.525638],"radiusM":152.5,"source":"osm","ref":"way/902074503"},
+      {"name":"Gulshen-e-Iqbal","center":[74.552215,32.475063],"radiusM":108.9,"source":"osm","ref":"way/246460271"},
+      {"name":"Rachna Polo Ground","center":[74.553663,32.528431],"radiusM":112.5,"source":"osm","ref":"way/902139872"},
+      {"name":"Chawinda Ground","center":[74.552887,32.521822],"radiusM":90.3,"source":"osm","ref":"way/902074507"},
+      {"name":"Kashmir Park","center":[74.542619,32.50822],"radiusM":83,"source":"osm","ref":"way/902074495"},
+      {"name":"Lady Garden","center":[74.561823,32.517465],"radiusM":48.3,"source":"osm","ref":"way/902074502"}
+    ],
+    "gn-1164970": [],
+    "gn-1164987": [],
+    "gn-1165108": [
+      {"name":"شاہی باغ","center":[68.62959,27.944878],"radiusM":63.4,"source":"osm","ref":"way/1092244843"},
+      {"name":"Ganesh Bagh","center":[68.636889,27.951298],"radiusM":34.8,"source":"osm","ref":"way/1548582326"}
+    ],
+    "gn-1165221": [
+      {"name":"Aysha Park","center":[73.964037,31.716514],"radiusM":59.3,"source":"osm","ref":"way/499876889"}
+    ],
+    "gn-1165260": [],
+    "gn-1165388": [],
+    "gn-1165486": [],
+    "gn-1165507": [],
+    "gn-1165569": [
+      {"name":null,"center":[73.486593,31.575456],"radiusM":68.6,"source":"osm","ref":"way/1107407915"},
+      {"name":"Quaid e Azam Sports Complex","center":[73.486593,31.575456],"radiusM":68.6,"source":"osm","ref":"way/1107407916"},
+      {"name":null,"center":[73.471617,31.572629],"radiusM":53.7,"source":"osm","ref":"way/1107945068"},
+      {"name":null,"center":[73.469209,31.575136],"radiusM":28.8,"source":"osm","ref":"way/1107944602"}
+    ],
+    "gn-1165635": [],
+    "gn-1165638": [],
+    "gn-1165744": [],
+    "gn-1165789": [],
+    "gn-1166000": [
+      {"name":"کمپنی باغ","center":[72.667304,32.083259],"radiusM":119.9,"source":"osm","ref":"way/433217764"},
+      {"name":"UoS main ground","center":[72.684831,32.072503],"radiusM":45,"source":"osm","ref":"way/1012002419"},
+      {"name":"Eid Gah","center":[72.673734,32.089316],"radiusM":64.7,"source":"osm","ref":"way/188086516"},
+      {"name":null,"center":[72.686656,32.050736],"radiusM":61.5,"source":"osm","ref":"way/1012012511"},
+      {"name":"Rehmatul lil Almin Park","center":[72.687764,32.078764],"radiusM":58.2,"source":"osm","ref":"way/432984895"},
+      {"name":"Galaxy Ground","center":[72.694139,32.08918],"radiusM":55.4,"source":"osm","ref":"way/1570387533"}
+    ],
+    "gn-1166062": [],
+    "gn-1166066": [
+      {"name":"Parade Ground","center":[70.784573,32.827783],"radiusM":85.8,"source":"osm","ref":"way/432736291"}
+    ],
+    "gn-1166073": [],
+    "gn-1166146": [
+      {"name":"Hill Park","center":[73.384543,31.7108],"radiusM":163.8,"source":"osm","ref":"way/1220220015"}
+    ],
+    "gn-1166164": [],
+    "gn-1166265": [],
+    "gn-1166381": [
+      {"name":null,"center":[68.277598,26.137997],"radiusM":29.3,"source":"osm","ref":"way/1030324101"}
+    ],
+    "gn-1166480": [
+      {"name":null,"center":[73.062825,33.723802],"radiusM":30,"source":"osm","ref":"way/1385376701"},
+      {"name":null,"center":[73.081339,33.736975],"radiusM":46.4,"source":"osm","ref":"way/556425986"},
+      {"name":"Swiss Avenue F-7/4 Park","center":[73.066862,33.721652],"radiusM":55.1,"source":"osm","ref":"way/506886701"},
+      {"name":null,"center":[73.057992,33.726147],"radiusM":48.9,"source":"osm","ref":"way/558775613"},
+      {"name":"F-7 Markaz Park","center":[73.061545,33.72277],"radiusM":42,"source":"osm","ref":"way/472394058"},
+      {"name":"سی ڈی اے پارک","center":[73.073294,33.733945],"radiusM":43.7,"source":"osm","ref":"way/505860018"},
+      {"name":"E-7 Park","center":[73.051618,33.727703],"radiusM":52.1,"source":"osm","ref":"way/506731155"},
+      {"name":"Punjab House Park","center":[73.08783,33.743753],"radiusM":28.2,"source":"osm","ref":"way/505852940"}
+    ],
+    "gn-1166547": [],
+    "gn-1166548": [
+      {"name":null,"center":[73.08505,30.675209],"radiusM":51.5,"source":"osm","ref":"way/368545731"},
+      {"name":null,"center":[73.104036,30.680434],"radiusM":39.2,"source":"osm","ref":"way/368548118"},
+      {"name":"Tanki Wala Park","center":[73.079946,30.674104],"radiusM":47.8,"source":"osm","ref":"way/368545732"},
+      {"name":null,"center":[73.101362,30.679506],"radiusM":28.5,"source":"osm","ref":"way/368548116"},
+      {"name":null,"center":[73.104605,30.663511],"radiusM":37.9,"source":"osm","ref":"way/368013819"},
+      {"name":null,"center":[73.132623,30.649181],"radiusM":35.4,"source":"osm","ref":"way/241740793"},
+      {"name":null,"center":[73.104041,30.662944],"radiusM":34.3,"source":"osm","ref":"way/368013820"},
+      {"name":null,"center":[73.082466,30.676558],"radiusM":30.7,"source":"osm","ref":"way/368545734"}
+    ],
+    "gn-1166652": [
+      {"name":"Askari Family Park","center":[70.12608,28.29838],"radiusM":86.1,"source":"osm","ref":"way/404490589"}
+    ],
+    "gn-1166827": [],
+    "gn-1166933": [],
+    "gn-1166993": [
+      {"name":"Lake View Park (way/264603396)","center":[73.123259,33.71472],"radiusM":174.4,"source":"osm","ref":"way/264603396"},
+      {"name":"ایوب پارک","center":[73.082715,33.570336],"radiusM":217.6,"source":"osm","ref":"relation/3120409"},
+      {"name":null,"center":[73.125593,33.604302],"radiusM":252.8,"source":"osm","ref":"way/899740821"},
+      {"name":null,"center":[73.14694,33.596302],"radiusM":167.8,"source":"osm","ref":"way/899740822"},
+      {"name":"Rawalpindi Race Course","center":[73.035332,33.603008],"radiusM":148.5,"source":"osm","ref":"way/13049975"}
+    ],
+    "gn-1167031": [],
+    "gn-1167142": [],
+    "gn-1167380": [
+      {"name":null,"center":[70.329312,29.106059],"radiusM":85,"source":"osm","ref":"way/1291235772"},
+      {"name":"Fakhr E Jahan Park","center":[70.330799,29.105473],"radiusM":61.6,"source":"osm","ref":"way/810858149"},
+      {"name":null,"center":[70.333417,29.107166],"radiusM":36.9,"source":"osm","ref":"way/1291235779"},
+      {"name":null,"center":[70.324145,29.097617],"radiusM":42,"source":"osm","ref":"way/1291231430"},
+      {"name":null,"center":[70.328244,29.108548],"radiusM":29.8,"source":"osm","ref":"way/1291235782"}
+    ],
+    "gn-1167386": [],
+    "gn-1167398": [],
+    "gn-1167460": [
+      {"name":null,"center":[70.303086,28.411297],"radiusM":92.6,"source":"osm","ref":"way/327896361"},
+      {"name":"Govt Tameer-e-Millat High School Park","center":[70.297774,28.416461],"radiusM":52.9,"source":"osm","ref":"way/1383771653"},
+      {"name":"RYK Town Park","center":[70.311627,28.422678],"radiusM":53,"source":"osm","ref":"way/1384350076"},
+      {"name":"سٹی پارک","center":[70.313808,28.422708],"radiusM":52.7,"source":"osm","ref":"way/327522352"}
+    ],
+    "gn-1167501": [],
+    "gn-1167507": [
+      {"name":null,"center":[72.89588,31.771399],"radiusM":367.6,"source":"osm","ref":"way/236220841"},
+      {"name":null,"center":[72.894069,31.751369],"radiusM":117.8,"source":"osm","ref":"way/1455896582"},
+      {"name":null,"center":[72.932484,31.751217],"radiusM":44.6,"source":"osm","ref":"way/1419736666"},
+      {"name":null,"center":[72.918296,31.74865],"radiusM":30,"source":"osm","ref":"way/230446590"}
+    ],
+    "gn-1167528": [
+      {"name":"Askari Park","center":[67.006074,30.221561],"radiusM":91.7,"source":"osm","ref":"way/463545562"},
+      {"name":"Jogging Track","center":[67.038087,30.191326],"radiusM":105.1,"source":"osm","ref":"way/588383384"},
+      {"name":"Ziarat Park","center":[67.010019,30.218931],"radiusM":52.8,"source":"osm","ref":"way/463545277"},
+      {"name":null,"center":[66.99235,30.211663],"radiusM":44.8,"source":"osm","ref":"way/1245870305"},
+      {"name":"Park Outside of Musa Stadium","center":[67.023995,30.210086],"radiusM":43.5,"source":"osm","ref":"way/588383380"},
+      {"name":"QDA Park","center":[66.999531,30.169032],"radiusM":39.4,"source":"osm","ref":"way/653789234"},
+      {"name":"Liaqat Park","center":[67.010073,30.199555],"radiusM":40.1,"source":"osm","ref":"way/436809881"}
+    ],
+    "gn-1167534": [],
+    "gn-1167622": [],
+    "gn-1167648": [],
+    "gn-1167669": [],
+    "gn-1167821": [],
+    "gn-1167873": [
+      {"name":"Iqbal Park","center":[72.43731,30.765708],"radiusM":88,"source":"osm","ref":"way/288142596"},
+      {"name":"Benazir Bhutto Shaheed Park","center":[72.436652,30.771375],"radiusM":59.7,"source":"osm","ref":"way/943081577"}
+    ],
+    "gn-1168015": [],
+    "gn-1168021": [],
+    "gn-1168036": [],
+    "gn-1168166": [],
+    "gn-1168197": [
+      {"name":null,"center":[71.599441,34.019742],"radiusM":151.5,"source":"osm","ref":"way/905999739"},
+      {"name":"Garrison Park","center":[71.54643,34.018803],"radiusM":106.4,"source":"osm","ref":"way/106371716"},
+      {"name":"Sher Khan Stadium","center":[71.55101,34.016785],"radiusM":132.1,"source":"osm","ref":"way/225784165"},
+      {"name":"شاہی باغ","center":[71.57386,34.019275],"radiusM":139.2,"source":"osm","ref":"way/75206644"},
+      {"name":null,"center":[71.437233,34.038043],"radiusM":127.8,"source":"osm","ref":"way/502770328"},
+      {"name":"Wazir Bagh","center":[71.574576,33.995937],"radiusM":119.8,"source":"osm","ref":"way/320995262"},
+      {"name":"Bagh-e-Naran","center":[71.444641,33.977495],"radiusM":118.4,"source":"osm","ref":"way/106474426"},
+      {"name":"Tatara Park","center":[71.444141,33.981175],"radiusM":91.8,"source":"osm","ref":"way/106474423"},
+      {"name":"Tatara Park Hayatabad","center":[71.444141,33.981175],"radiusM":91.8,"source":"osm","ref":"way/273254970"},
+      {"name":"ڈیفنس کالونی پارک","center":[71.535688,34.010933],"radiusM":55.6,"source":"osm","ref":"way/106370292"}
+    ],
+    "gn-1168226": [],
+    "gn-1168307": [
+      {"name":"Pasrur Muncipal Park","center":[74.657315,32.256975],"radiusM":71.2,"source":"osm","ref":"way/765402864"}
+    ],
+    "gn-1168312": [
+      {"name":"Pasni Cricket Grount Ward  no 6","center":[63.47127,25.258007],"radiusM":50.8,"source":"osm","ref":"way/255915769"}
+    ],
+    "gn-1168412": [],
+    "gn-1168544": [],
+    "gn-1168555": [
+      {"name":null,"center":[73.380769,30.360793],"radiusM":56.1,"source":"osm","ref":"way/447277146"}
+    ],
+    "gn-1168633": [],
+    "gn-1168652": [],
+    "gn-1168680": [],
+    "gn-1168718": [
+      {"name":null,"center":[73.446522,30.812523],"radiusM":55.2,"source":"osm","ref":"way/246845221"},
+      {"name":"Iqbal Park","center":[73.424556,30.802221],"radiusM":42.8,"source":"osm","ref":"way/1323030540"},
+      {"name":"Jinnah Park Okara","center":[73.430914,30.801189],"radiusM":38,"source":"osm","ref":"way/791274772"},
+      {"name":"Ladies Park","center":[73.427418,30.801563],"radiusM":37.4,"source":"osm","ref":"way/1324528801"}
+    ],
+    "gn-1168749": [],
+    "gn-1168889": [],
+    "gn-1169027": [
+      {"name":"View Point","center":[73.74969,33.146542],"radiusM":92.1,"source":"osm","ref":"way/214761565"},
+      {"name":null,"center":[73.725736,33.161297],"radiusM":33.3,"source":"osm","ref":"relation/21194825"},
+      {"name":null,"center":[73.744986,33.150747],"radiusM":44.5,"source":"osm","ref":"way/606976140"},
+      {"name":"C4 Cricket Club","center":[73.75794,33.151108],"radiusM":35.1,"source":"osm","ref":"way/215293415"}
+    ],
+    "gn-1169116": [],
+    "gn-1169143": [],
+    "gn-1169145": [],
+    "gn-1169187": [],
+    "gn-1169254": [],
+    "gn-1169278": [
+      {"name":"Faiz Ahmad Faiz Park","center":[74.89412,32.095259],"radiusM":40.5,"source":"osm","ref":"way/519685072"}
+    ],
+    "gn-1169334": [],
+    "gn-1169367": [],
+    "gn-1169372": [
+      {"name":null,"center":[73.702293,31.454775],"radiusM":29.5,"source":"osm","ref":"way/647876328"},
+      {"name":null,"center":[73.700519,31.450771],"radiusM":30.7,"source":"osm","ref":"way/647876300"}
+    ],
+    "gn-1169605": [
+      {"name":"Nawab Muzaffar Khan Park","center":[71.211614,30.064895],"radiusM":127,"source":"osm","ref":"way/1462997394"},
+      {"name":"Fayyaz Park","center":[71.191562,30.073155],"radiusM":51.4,"source":"osm","ref":"way/441873333"}
+    ],
+    "gn-1169607": [
+      {"name":"Jalalabad Garden","center":[73.476636,34.360547],"radiusM":68.4,"source":"osm","ref":"way/235279653"},
+      {"name":null,"center":[73.416452,34.345464],"radiusM":45.7,"source":"osm","ref":"way/858712860"},
+      {"name":null,"center":[73.462671,34.380694],"radiusM":29.8,"source":"osm","ref":"way/1162931765"}
+    ],
+    "gn-1169620": [],
+    "gn-1169684": [],
+    "gn-1169692": [
+      {"name":"Military Ground","center":[74.255931,31.807561],"radiusM":181.4,"source":"osm","ref":"way/499437892"},
+      {"name":null,"center":[74.256507,31.793589],"radiusM":28.8,"source":"osm","ref":"way/499437890"}
+    ],
+    "gn-1169825": [
+      {"name":"Shah Shams Park","center":[71.482984,30.204885],"radiusM":112.6,"source":"osm","ref":"way/28021009"},
+      {"name":"Jinnah Park","center":[71.51014,30.189171],"radiusM":117.3,"source":"osm","ref":"way/38074343"},
+      {"name":"Company Bagh","center":[71.422189,30.182477],"radiusM":95.5,"source":"osm","ref":"way/182024682"},
+      {"name":"Joyland Water Park","center":[71.532199,30.230772],"radiusM":34.6,"source":"osm","ref":"way/182024730"},
+      {"name":null,"center":[71.411292,30.176994],"radiusM":90.6,"source":"osm","ref":"way/182024816"},
+      {"name":"قاسم باغ","center":[71.475554,30.199217],"radiusM":84.9,"source":"osm","ref":"way/182024836"},
+      {"name":null,"center":[71.455678,30.202979],"radiusM":92.7,"source":"osm","ref":"way/73897666"},
+      {"name":null,"center":[71.434047,30.193028],"radiusM":86.8,"source":"osm","ref":"way/545945688"},
+      {"name":null,"center":[71.44435,30.204654],"radiusM":72.3,"source":"osm","ref":"way/182024851"},
+      {"name":"Aam Khas Bagh","center":[71.481804,30.197443],"radiusM":72.1,"source":"osm","ref":"way/48460756"}
+    ],
+    "gn-1170013": [],
+    "gn-1170157": [
+      {"name":"Model Town Park","center":[74.324915,31.483033],"radiusM":146.2,"source":"osm","ref":"way/173961470"},
+      {"name":null,"center":[74.305013,31.490077],"radiusM":180.2,"source":"osm","ref":"way/352417132"},
+      {"name":null,"center":[74.340401,31.479848],"radiusM":82.5,"source":"osm","ref":"way/173961331"},
+      {"name":null,"center":[74.311851,31.49626],"radiusM":85.3,"source":"osm","ref":"way/352416940"},
+      {"name":"East Garden (way/291840754)","center":[74.334694,31.487224],"radiusM":53.8,"source":"osm","ref":"way/291840754"},
+      {"name":null,"center":[74.329708,31.476219],"radiusM":53.9,"source":"osm","ref":"way/283424596"},
+      {"name":null,"center":[74.313246,31.497733],"radiusM":83,"source":"osm","ref":"way/352416939"},
+      {"name":"East Garden (way/291840753)","center":[74.333286,31.486796],"radiusM":53.4,"source":"osm","ref":"way/291840753"},
+      {"name":null,"center":[74.320767,31.497361],"radiusM":68.9,"source":"osm","ref":"way/283328557"},
+      {"name":null,"center":[74.309912,31.496572],"radiusM":75.8,"source":"osm","ref":"way/352417133"}
+    ],
+    "gn-1170219": [
+      {"name":"رن کچھ جنگلی حیات پناہ گاہ","center":[69.780328,24.718505],"radiusM":438.6,"source":"osm","ref":"relation/17250361"}
+    ],
+    "gn-1170222": [],
+    "gn-1170294": [],
+    "gn-1170295": [
+      {"name":null,"center":[69.017221,25.510323],"radiusM":37.1,"source":"osm","ref":"way/344050054"},
+      {"name":"Colony ground","center":[69.010532,25.536773],"radiusM":35.7,"source":"osm","ref":"way/506022056"}
+    ],
+    "gn-1170395": [
+      {"name":null,"center":[72.354262,34.756338],"radiusM":45.3,"source":"osm","ref":"way/454013493"},
+      {"name":null,"center":[72.359938,34.757011],"radiusM":37.6,"source":"osm","ref":"way/450094917"}
+    ],
+    "gn-1170398": [],
+    "gn-1170425": [
+      {"name":"چشمہ بیراج ڈولفن کی پناہ گاہ","center":[71.504437,32.557354],"radiusM":622.3,"source":"osm","ref":"relation/17846100"},
+      {"name":null,"center":[71.545524,32.585124],"radiusM":35.7,"source":"osm","ref":"way/294054595"}
+    ],
+    "gn-1170436": [],
+    "gn-1170486": [
+      {"name":"Municiple Stadium","center":[72.35256,30.44462],"radiusM":60.5,"source":"osm","ref":"way/389902081"},
+      {"name":"Municipal Park","center":[72.354244,30.443457],"radiusM":52.5,"source":"osm","ref":"way/389902082"}
+    ],
+    "gn-1170584": [],
+    "gn-1170667": [],
+    "gn-1170677": [],
+    "gn-1170706": [],
+    "gn-1170880": [
+      {"name":null,"center":[72.023861,34.194444],"radiusM":106.4,"source":"osm","ref":"way/1167544987"},
+      {"name":"Company Park","center":[72.042079,34.197454],"radiusM":51.3,"source":"osm","ref":"way/72663742"},
+      {"name":"Memorial Park","center":[72.040926,34.198281],"radiusM":33.3,"source":"osm","ref":"way/338587093"}
+    ],
+    "gn-1170951": [],
+    "gn-1170989": [],
+    "gn-1171006": [
+      {"name":null,"center":[74.535338,31.536531],"radiusM":43.8,"source":"osm","ref":"way/1469709063"},
+      {"name":null,"center":[74.545337,31.532449],"radiusM":33.6,"source":"osm","ref":"way/1474691447"}
+    ],
+    "gn-1171050": [],
+    "gn-1171123": [
+      {"name":"Mian Waheed-ud-Din Park","center":[73.49475,32.585089],"radiusM":46.4,"source":"osm","ref":"way/292192325"}
+    ],
+    "gn-1171165": [],
+    "gn-1171198": [],
+    "gn-1171376": [],
+    "gn-1171502": [
+      {"name":"Garrison Park","center":[72.177022,29.79134],"radiusM":84.8,"source":"osm","ref":"way/947741709"},
+      {"name":"Commitee Bagh","center":[72.174247,29.80294],"radiusM":71.5,"source":"osm","ref":"way/947744216"},
+      {"name":"Ladies and Children Park","center":[72.182383,29.800802],"radiusM":32.7,"source":"osm","ref":"way/947743396"}
+    ],
+    "gn-1171757": [],
+    "gn-1171868": [],
+    "gn-1171965": [
+      {"name":"باغ","center":[71.633977,29.51035],"radiusM":76.1,"source":"osm","ref":"way/405387131"},
+      {"name":"Lodhran Ground","center":[71.631788,29.540094],"radiusM":44.9,"source":"osm","ref":"way/405376437"},
+      {"name":"Municipal Park","center":[71.63039,29.533004],"radiusM":57.7,"source":"osm","ref":"way/405383066"}
+    ],
+    "gn-1172035": [
+      {"name":null,"center":[70.961389,30.970706],"radiusM":53.1,"source":"osm","ref":"way/1246019196"}
+    ],
+    "gn-1172059": [],
+    "gn-1172128": [],
+    "gn-1172295": [],
+    "gn-1172318": [
+      {"name":"Tanki Ground","center":[73.960035,32.705882],"radiusM":41.1,"source":"osm","ref":"way/308548606"},
+      {"name":"پرکت پارک","center":[73.958321,32.707776],"radiusM":42.8,"source":"osm","ref":"way/286866385"}
+    ],
+    "gn-1172339": [],
+    "gn-1172451": [
+      {"name":null,"center":[74.419152,31.512717],"radiusM":398.6,"source":"osm","ref":"way/232146491"},
+      {"name":"Jinnah Gardens","center":[74.328007,31.556523],"radiusM":87.7,"source":"osm","ref":"way/290937635"},
+      {"name":"Race Course Park","center":[74.338111,31.541273],"radiusM":163.4,"source":"osm","ref":"way/246128683"},
+      {"name":"اقبال پارک","center":[74.312344,31.592842],"radiusM":193.5,"source":"osm","ref":"way/232401428"},
+      {"name":"Bagh-e-Dilkhusha (way/26528290)","center":[74.303059,31.622512],"radiusM":228,"source":"osm","ref":"way/26528290"},
+      {"name":null,"center":[74.403624,31.524841],"radiusM":65.1,"source":"osm","ref":"way/478731072"},
+      {"name":"Botanical Garden Jallo","center":[74.490245,31.570773],"radiusM":184.3,"source":"osm","ref":"way/862809327"}
+    ],
+    "gn-1172513": [],
+    "gn-1172595": [],
+    "gn-1172657": [
+      {"name":"Khalid Colony Park","center":[69.566223,25.17791],"radiusM":43.2,"source":"osm","ref":"way/1368118482"}
+    ],
+    "gn-1172663": [
+      {"name":"Arain Family","center":[73.984254,32.51592],"radiusM":72.1,"source":"osm","ref":"way/363644630"}
+    ],
+    "gn-1172682": [],
+    "gn-1172779": [],
+    "gn-1172888": [],
+    "gn-1172904": [
+      {"name":"Giddu Park","center":[68.321629,25.371351],"radiusM":50.5,"source":"osm","ref":"way/491130285"},
+      {"name":null,"center":[68.308092,25.368148],"radiusM":42.5,"source":"osm","ref":"way/94499708"}
+    ],
+    "gn-1172915": [],
+    "gn-1172964": [],
+    "gn-1173025": [],
+    "gn-1173055": [],
+    "gn-1173176": [],
+    "gn-1173272": [],
+    "gn-1173302": [],
+    "gn-1173378": [],
+    "gn-1173491": [
+      {"name":"باغونہ","center":[71.437307,33.580435],"radiusM":106,"source":"osm","ref":"way/264590271"},
+      {"name":null,"center":[71.425833,33.587576],"radiusM":35.4,"source":"osm","ref":"way/1315482059"},
+      {"name":null,"center":[71.424501,33.587765],"radiusM":30.3,"source":"osm","ref":"way/1315482682"}
+    ],
+    "gn-1173664": [],
+    "gn-1173687": [],
+    "gn-1173692": [],
+    "gn-1173920": [],
+    "gn-1174042": [
+      {"name":null,"center":[73.894671,32.802632],"radiusM":193.6,"source":"osm","ref":"way/1460171992"},
+      {"name":null,"center":[73.88078,32.797783],"radiusM":35.4,"source":"osm","ref":"way/1460171995"},
+      {"name":null,"center":[73.88632,32.823904],"radiusM":29,"source":"osm","ref":"way/1460172000"}
+    ],
+    "gn-1174062": [],
+    "gn-1174167": [
+      {"name":null,"center":[70.66486,28.644152],"radiusM":73.2,"source":"osm","ref":"way/327172338"}
+    ],
+    "gn-1174171": [],
+    "gn-1174211": [],
+    "gn-1174217": [],
+    "gn-1174344": [],
+    "gn-1174355": [],
+    "gn-1174357": [],
+    "gn-1174376": [],
+    "gn-1174625": [
+      {"name":"Ground complex kasur","center":[74.477236,31.121723],"radiusM":86.8,"source":"osm","ref":"way/1555148602"},
+      {"name":"Kasur Garden","center":[74.457731,31.132036],"radiusM":104.3,"source":"osm","ref":"way/389061962"}
+    ],
+    "gn-1174653": [
+      {"name":null,"center":[69.586913,28.438263],"radiusM":65.6,"source":"osm","ref":"way/393024465"}
+    ],
+    "gn-1174720": [],
+    "gn-1174872": [
+      {"name":"سفاری باغ","center":[67.114467,24.919671],"radiusM":148.3,"source":"osm","ref":"way/26635428"},
+      {"name":"پرانا ریس کورس","center":[67.041745,24.837107],"radiusM":184.5,"source":"osm","ref":"way/369792429"},
+      {"name":"Bagh Ibne Qasim","center":[67.025017,24.809544],"radiusM":308.6,"source":"osm","ref":"way/483404664"},
+      {"name":"Kidney Hill Park","center":[67.077242,24.880241],"radiusM":153.7,"source":"osm","ref":"way/687247796"},
+      {"name":"باغ قائد اعظم","center":[67.040531,24.874799],"radiusM":220.3,"source":"osm","ref":"way/687678645"},
+      {"name":"Hill Park","center":[67.071597,24.867343],"radiusM":116.9,"source":"osm","ref":"way/26633897"},
+      {"name":"Bagh e Karachi","center":[67.10647,24.913512],"radiusM":108.1,"source":"osm","ref":"way/26581277"},
+      {"name":"Pakistan Air Force Museum Park","center":[67.096081,24.870821],"radiusM":162.9,"source":"osm","ref":"way/484255789"},
+      {"name":"Thornbush Park","center":[67.007904,24.900094],"radiusM":188,"source":"osm","ref":"way/1332798481"},
+      {"name":"Shaheed Benazir Bhutto Park","center":[67.019631,24.817328],"radiusM":76.2,"source":"osm","ref":"way/1284307830"}
+    ],
+    "gn-1174984": [],
+    "gn-1175010": [],
+    "gn-1175021": [
+      {"name":"City Park Kandhkot","center":[69.17642,28.250158],"radiusM":41.6,"source":"osm","ref":"way/279287891"}
+    ],
+    "gn-1175082": [],
+    "gn-1175088": [],
+    "gn-1175098": [],
+    "gn-1175125": [],
+    "gn-1175156": [
+      {"name":"Jinnah Park","center":[72.676093,30.712006],"radiusM":101.1,"source":"osm","ref":"way/1553624998"},
+      {"name":"Fazal Dewaan Park","center":[72.648206,30.723082],"radiusM":53.9,"source":"osm","ref":"way/1395925909"}
+    ],
+    "gn-1175180": [],
+    "gn-1175232": [],
+    "gn-1175283": [],
+    "gn-1175296": [],
+    "gn-1175365": [],
+    "gn-1175436": [],
+    "gn-1175446": [],
+    "gn-1175453": [],
+    "gn-1175560": [],
+    "gn-1175678": [],
+    "gn-1175712": [],
+    "gn-1175748": [
+      {"name":"Jinnah Park","center":[73.183371,31.565141],"radiusM":56.2,"source":"osm","ref":"way/1417594230"}
+    ],
+    "gn-1175762": [],
+    "gn-1175864": [
+      {"name":null,"center":[73.763341,32.944001],"radiusM":261.5,"source":"osm","ref":"way/278509376"},
+      {"name":"Altaf Park","center":[73.726964,32.921934],"radiusM":52.2,"source":"osm","ref":"way/793565470"},
+      {"name":"Cantt Park","center":[73.715507,32.92195],"radiusM":39.6,"source":"osm","ref":"way/793547233"}
+    ],
+    "gn-1175870": [],
+    "gn-1175892": [
+      {"name":null,"center":[72.322928,31.271612],"radiusM":84.1,"source":"osm","ref":"way/306036000"}
+    ],
+    "gn-1176022": [],
+    "gn-1176035": [],
+    "gn-1176106": [
+      {"name":null,"center":[73.42747,31.337831],"radiusM":47.9,"source":"osm","ref":"way/1253176815"},
+      {"name":"Lady Park","center":[73.419997,31.339311],"radiusM":50.3,"source":"osm","ref":"way/1058531455"}
+    ],
+    "gn-1176218": [],
+    "gn-1176233": [],
+    "gn-1176241": [
+      {"name":"Jampur City Park","center":[70.593518,29.639788],"radiusM":35.1,"source":"osm","ref":"way/827689968"},
+      {"name":null,"center":[70.592593,29.642199],"radiusM":32.6,"source":"osm","ref":"way/827689970"}
+    ],
+    "gn-1176358": [],
+    "gn-1176368": [
+      {"name":"Ch Zahoor Illahi Park","center":[74.19233,32.635805],"radiusM":36,"source":"osm","ref":"way/907648960"},
+      {"name":null,"center":[74.188595,32.628886],"radiusM":29.8,"source":"osm","ref":"way/1232385504"}
+    ],
+    "gn-1176444": [],
+    "gn-1176445": [
+      {"name":null,"center":[71.809793,30.032545],"radiusM":38.5,"source":"osm","ref":"way/531479838"}
+    ],
+    "gn-1176452": [],
+    "gn-1176470": [],
+    "gn-1176515": [],
+    "gn-1176615": [
+      {"name":null,"center":[72.994599,33.705398],"radiusM":376.6,"source":"osm","ref":"way/545019373"},
+      {"name":"فاطمہ جناح پارک","center":[73.025676,33.710489],"radiusM":172.6,"source":"osm","ref":"way/8058334"},
+      {"name":"F9 Park","center":[73.015428,33.699482],"radiusM":171.1,"source":"osm","ref":"way/1064091664"},
+      {"name":"Kachnar Park","center":[73.068894,33.686532],"radiusM":108.5,"source":"osm","ref":"way/22328902"},
+      {"name":"National Industrial Exhibition Site","center":[73.085529,33.672844],"radiusM":168.5,"source":"osm","ref":"way/270275307"},
+      {"name":"Jogging Park","center":[73.009403,33.670248],"radiusM":54,"source":"osm","ref":"way/19094984"},
+      {"name":"PAF Golf Course","center":[73.008769,33.718365],"radiusM":97.1,"source":"osm","ref":"way/158581154"},
+      {"name":null,"center":[73.064747,33.692306],"radiusM":77.9,"source":"osm","ref":"way/721263194"},
+      {"name":null,"center":[72.997854,33.685631],"radiusM":57.8,"source":"osm","ref":"way/804141327"},
+      {"name":null,"center":[73.068277,33.681752],"radiusM":70.3,"source":"osm","ref":"way/1453917089"}
+    ],
+    "gn-1176734": [
+      {"name":"Rani Bagh","center":[68.341883,25.384099],"radiusM":165.5,"source":"osm","ref":"way/93838595"},
+      {"name":"city park","center":[68.404149,25.423728],"radiusM":63.9,"source":"osm","ref":"way/95494170"},
+      {"name":"Cantonment Park","center":[68.354889,25.39239],"radiusM":64.2,"source":"osm","ref":"way/492141986"},
+      {"name":null,"center":[68.371807,25.368564],"radiusM":56.1,"source":"osm","ref":"way/490940621"},
+      {"name":null,"center":[68.357117,25.391583],"radiusM":70.3,"source":"osm","ref":"way/544862981"},
+      {"name":"WAPDA Ground","center":[68.336823,25.383362],"radiusM":40.3,"source":"osm","ref":"way/94700793"},
+      {"name":null,"center":[68.371138,25.444128],"radiusM":39.9,"source":"osm","ref":"way/1035019371"},
+      {"name":"Nursery Park","center":[68.350858,25.368868],"radiusM":48.9,"source":"osm","ref":"way/94345367"},
+      {"name":null,"center":[68.385726,25.368998],"radiusM":35.2,"source":"osm","ref":"way/1118954232"}
+    ],
+    "gn-1176800": [],
+    "gn-1176889": [],
+    "gn-1176948": [],
+    "gn-1176995": [
+      {"name":null,"center":[73.175406,34.074152],"radiusM":199.6,"source":"osm","ref":"relation/19620715"}
+    ],
+    "gn-1176997": [],
+    "gn-1177042": [
+      {"name":"صحرائے چولستان پناہ گاہ","center":[72.542282,29.671089],"radiusM":922.3,"source":"osm","ref":"relation/17846772"},
+      {"name":"Iqbal Park","center":[72.554745,29.692198],"radiusM":60,"source":"osm","ref":"way/371683032"}
+    ],
+    "gn-1177064": [],
+    "gn-1177073": [
+      {"name":"Fatima Jinnah Park","center":[73.138351,29.608225],"radiusM":32.8,"source":"osm","ref":"way/375036373"}
+    ],
+    "gn-1177089": [],
+    "gn-1177107": [
+      {"name":null,"center":[72.934222,33.994656],"radiusM":30.1,"source":"osm","ref":"way/27283053"}
+    ],
+    "gn-1177169": [],
+    "gn-1177203": [],
+    "gn-1177278": [],
+    "gn-1177303": [],
+    "gn-1177308": [],
+    "gn-1177384": [
+      {"name":"Misri Khan Park","center":[73.695509,32.074678],"radiusM":43.3,"source":"osm","ref":"way/1378257836"},
+      {"name":"Municipal Park","center":[73.678243,32.061464],"radiusM":36.5,"source":"osm","ref":"way/1378257615"},
+      {"name":"Adventure Valley Family Park","center":[73.694897,32.051437],"radiusM":41.4,"source":"osm","ref":"way/1378258405"}
+    ],
+    "gn-1177397": [],
+    "gn-1177446": [],
+    "gn-1177654": [
+      {"name":"Nawaz Sharif Park","center":[74.075589,32.560976],"radiusM":52.9,"source":"osm","ref":"way/235302496"},
+      {"name":"warda joyland","center":[74.048148,32.58418],"radiusM":54.8,"source":"osm","ref":"way/1029256695"},
+      {"name":null,"center":[74.075457,32.611618],"radiusM":28.9,"source":"osm","ref":"way/1210791555"}
+    ],
+    "gn-1177662": [
+      {"name":null,"center":[74.139352,32.245505],"radiusM":32.1,"source":"osm","ref":"way/796674826"},
+      {"name":"Gulshan Iqbal Park","center":[74.178676,32.190185],"radiusM":92.3,"source":"osm","ref":"way/285935896"},
+      {"name":null,"center":[74.112988,32.247467],"radiusM":51.9,"source":"osm","ref":"way/796674827"},
+      {"name":null,"center":[74.173549,32.201274],"radiusM":92,"source":"osm","ref":"way/290257910"},
+      {"name":"Jinnah Park","center":[74.194157,32.124579],"radiusM":76,"source":"osm","ref":"way/287525148"},
+      {"name":null,"center":[74.20709,32.139166],"radiusM":63.4,"source":"osm","ref":"way/292816327"},
+      {"name":null,"center":[74.183274,32.093247],"radiusM":63.3,"source":"osm","ref":"way/287525150"},
+      {"name":"Hathi Park","center":[74.105324,32.244083],"radiusM":43.1,"source":"osm","ref":"way/288637082"},
+      {"name":"شیرانوالہ باغ","center":[74.189133,32.155855],"radiusM":71.1,"source":"osm","ref":"way/286098724"},
+      {"name":"عائشہ بی بی پارک","center":[74.193917,32.149874],"radiusM":54.8,"source":"osm","ref":"way/1042084035"}
+    ],
+    "gn-1177682": [],
+    "gn-1178231": [
+      {"name":"Jinnah Park Gojra","center":[72.682043,31.147823],"radiusM":61.8,"source":"osm","ref":"way/306047609"},
+      {"name":null,"center":[72.688697,31.148941],"radiusM":61.1,"source":"osm","ref":"way/397507731"},
+      {"name":"Play Ground","center":[72.686983,31.152272],"radiusM":30.1,"source":"osm","ref":"way/397683921"},
+      {"name":null,"center":[72.687678,31.149684],"radiusM":35,"source":"osm","ref":"way/306047612"}
+    ],
+    "gn-1178338": [
+      {"name":"City Park","center":[74.321024,35.915228],"radiusM":67.6,"source":"osm","ref":"way/438496066"},
+      {"name":"Dadi Juwari Park","center":[74.318057,35.914179],"radiusM":44.4,"source":"osm","ref":"way/1060132848"}
+    ],
+    "gn-1178456": [],
+    "gn-1178560": [],
+    "gn-1178587": [],
+    "gn-1178841": [
+      {"name":"Dera Foji Iqbal Khokhar","center":[71.892955,30.832971],"radiusM":191.2,"source":"osm","ref":"way/952097711"}
+    ],
+    "gn-1179038": [],
+    "gn-1179061": [],
+    "gn-1179185": [],
+    "gn-1179223": [],
+    "gn-1179255": [],
+    "gn-1179305": [],
+    "gn-1179331": [],
+    "gn-1179346": [],
+    "gn-1179377": [],
+    "gn-1179400": [
+      {"name":"Gatwala Park","center":[73.208644,31.478816],"radiusM":99.1,"source":"osm","ref":"way/287817056"},
+      {"name":"Jinnah Garden","center":[73.086634,31.425636],"radiusM":101.5,"source":"osm","ref":"way/72521304"},
+      {"name":"Kaleem Shaheed Park","center":[73.035081,31.433996],"radiusM":131.9,"source":"osm","ref":"way/72561235"},
+      {"name":"Civil Lines Park","center":[73.088214,31.43116],"radiusM":77.8,"source":"osm","ref":"way/883355633"},
+      {"name":"Kashmir Park","center":[73.097379,31.39598],"radiusM":86.3,"source":"osm","ref":"way/75793239"},
+      {"name":"D Ground","center":[73.110468,31.407237],"radiusM":77.7,"source":"osm","ref":"way/78067149"},
+      {"name":"Dakkan Park","center":[73.070098,31.383346],"radiusM":54.2,"source":"osm","ref":"way/72896888"},
+      {"name":null,"center":[73.066858,31.414529],"radiusM":76.2,"source":"osm","ref":"way/73312862"},
+      {"name":"Iqbal Stadium","center":[73.085802,31.433827],"radiusM":90.8,"source":"osm","ref":"way/883351701"},
+      {"name":"Klash Park","center":[73.10601,31.490186],"radiusM":58.2,"source":"osm","ref":"way/854502772"}
+    ],
+    "gn-1179406": [],
+    "gn-1179423": [],
+    "gn-1179450": [],
+    "gn-1179463": [],
+    "gn-1179496": [
+      {"name":"Family Park","center":[71.418445,31.824098],"radiusM":36.1,"source":"osm","ref":"way/432947643"}
+    ],
+    "gn-1179660": [],
+    "gn-1179757": [],
+    "gn-1179760": [],
+    "gn-1179790": [],
+    "gn-1179834": [],
+    "gn-1179837": [],
+    "gn-1179902": [],
+    "gn-1180071": [],
+    "gn-1180133": [],
+    "gn-1180281": [
+      {"name":null,"center":[70.910761,31.825089],"radiusM":35.4,"source":"osm","ref":"way/300997150"}
+    ],
+    "gn-1180289": [
+      {"name":"Ghazi Park","center":[70.625708,30.062342],"radiusM":87.3,"source":"osm","ref":"way/182384229"},
+      {"name":"CPC Park","center":[70.60785,30.01344],"radiusM":99.6,"source":"osm","ref":"way/440546946"},
+      {"name":"Company Bagh","center":[70.64193,30.056093],"radiusM":89.9,"source":"osm","ref":"way/182384225"}
+    ],
+    "gn-1180295": [
+      {"name":null,"center":[69.158352,29.031373],"radiusM":126.1,"source":"osm","ref":"way/807840458"}
+    ],
+    "gn-1180374": [],
+    "gn-1180419": [],
+    "gn-1180454": [],
+    "gn-1180752": [],
+    "gn-1180809": [],
+    "gn-1180825": [],
+    "gn-1180942": [],
+    "gn-1180983": [],
+    "gn-1181022": [],
+    "gn-1181053": [],
+    "gn-1181065": [
+      {"name":null,"center":[71.793183,35.853987],"radiusM":110.5,"source":"osm","ref":"way/637154904"}
+    ],
+    "gn-1181073": [
+      {"name":"Muncipal Committee Park","center":[72.856499,29.795462],"radiusM":72.8,"source":"osm","ref":"way/371747434"},
+      {"name":"Khwateen Park","center":[72.864915,29.797499],"radiusM":32,"source":"osm","ref":"way/371747433"}
+    ],
+    "gn-1181096": [],
+    "gn-1181163": [
+      {"name":null,"center":[72.684176,30.520539],"radiusM":110.3,"source":"osm","ref":"way/487541073"},
+      {"name":null,"center":[72.699338,30.531664],"radiusM":79.7,"source":"osm","ref":"way/487508265"}
+    ],
+    "gn-1181352": [],
+    "gn-1181439": [],
+    "gn-1181611": [],
+    "gn-1181636": [
+      {"name":null,"center":[72.84565,32.931883],"radiusM":44.5,"source":"osm","ref":"way/1409597178"}
+    ],
+    "gn-1181887": [],
+    "gn-1181910": [],
+    "gn-1182092": [],
+    "gn-1182122": [],
+    "gn-1182577": [],
+    "gn-1182607": [],
+    "gn-1182637": [],
+    "gn-1182665": [],
+    "gn-1182682": [],
+    "gn-1182688": [],
+    "gn-1182775": [],
+    "gn-1182787": [],
+    "gn-1182815": [],
+    "gn-1182829": [],
+    "gn-1182998": [],
+    "gn-1183090": [],
+    "gn-1183105": [],
+    "gn-1183224": [],
+    "gn-1183460": [
+      {"name":"Bannu Public Ground","center":[70.607096,32.992068],"radiusM":82.7,"source":"osm","ref":"way/1595367837"},
+      {"name":"shaheed Fazal Qadir park","center":[70.61045,32.988814],"radiusM":60.7,"source":"osm","ref":"way/686799772"}
+    ],
+    "gn-1183614": [],
+    "gn-1183880": [
+      {"name":null,"center":[71.698264,29.395561],"radiusM":69.4,"source":"osm","ref":"way/1481930652"},
+      {"name":"Gulzar-e-Sadiq","center":[71.667002,29.391645],"radiusM":104.7,"source":"osm","ref":"way/23211375"},
+      {"name":"Bahawalgarh Palace Complex","center":[71.702033,29.397323],"radiusM":93.6,"source":"osm","ref":"way/794645008"},
+      {"name":null,"center":[71.677813,29.370696],"radiusM":75.8,"source":"osm","ref":"way/596132929"},
+      {"name":"Bahawalpur Cantt Polo Ground","center":[71.669964,29.379221],"radiusM":107.8,"source":"osm","ref":"way/545092995"},
+      {"name":null,"center":[71.662377,29.403555],"radiusM":73.8,"source":"osm","ref":"way/1347563027"},
+      {"name":null,"center":[71.668038,29.378552],"radiusM":52.1,"source":"osm","ref":"way/182208564"},
+      {"name":"Fatimah Jinnah Park","center":[71.711806,29.388572],"radiusM":65.5,"source":"osm","ref":"way/182208462"},
+      {"name":"Rose Garden QMC","center":[71.678086,29.389949],"radiusM":51,"source":"osm","ref":"way/501641345"},
+      {"name":null,"center":[71.748702,29.378924],"radiusM":78.5,"source":"osm","ref":"way/1499815828"}
+    ],
+    "gn-1183883": [
+      {"name":"Satluj Park","center":[73.259789,30.001653],"radiusM":80.4,"source":"osm","ref":"way/431102283"},
+      {"name":null,"center":[73.258463,30.00981],"radiusM":42,"source":"osm","ref":"way/431102285"}
+    ],
+    "gn-1183992": [],
+    "gn-1183994": [],
+    "gn-1184020": [],
+    "gn-1184055": [],
+    "gn-1184075": [],
+    "gn-1184249": [
+      {"name":"Jinnah Park","center":[72.367452,33.76891],"radiusM":93.3,"source":"osm","ref":"way/288676801"},
+      {"name":null,"center":[72.352655,33.772698],"radiusM":55.7,"source":"osm","ref":"way/288809474"},
+      {"name":"Army park","center":[72.378644,33.773381],"radiusM":63.1,"source":"osm","ref":"way/331631416"},
+      {"name":null,"center":[72.390896,33.763141],"radiusM":29.5,"source":"osm","ref":"way/1206856088"},
+      {"name":null,"center":[72.366255,33.766148],"radiusM":33.9,"source":"osm","ref":"way/368781199"},
+      {"name":"Ziarat Public Park / زیارت پارک","center":[72.362443,33.770738],"radiusM":33.4,"source":"osm","ref":"way/331635648"},
+      {"name":"Peoples Colony Ground","center":[72.358064,33.79108],"radiusM":33.9,"source":"osm","ref":"way/331627234"}
+    ],
+    "gn-1184370": [
+      {"name":null,"center":[73.088269,30.296584],"radiusM":54.2,"source":"osm","ref":"way/243624053"},
+      {"name":null,"center":[73.069073,30.287698],"radiusM":58.6,"source":"osm","ref":"way/233625326"}
+    ],
+    "gn-1184569": [],
+    "gn-1184644": [
+      {"name":"ریڈیو پاکستان","center":[73.178022,33.639251],"radiusM":241.7,"source":"osm","ref":"way/154431135"},
+      {"name":"CS LAWN","center":[73.154627,33.65012],"radiusM":34.3,"source":"osm","ref":"way/1584424983"},
+      {"name":"Qadeer Hocky Ground","center":[73.204484,33.643386],"radiusM":36.3,"source":"osm","ref":"way/154857506"}
+    ],
+    "gn-1184655": [],
+    "gn-1184752": [],
+    "gn-1184845": [
+      {"name":null,"center":[71.258314,29.1426],"radiusM":79.6,"source":"osm","ref":"way/405040597"}
+    ],
+    "gn-1185056": [
+      {"name":null,"center":[73.253237,34.117217],"radiusM":311.2,"source":"osm","ref":"relation/19625717"},
+      {"name":"Company Bagh","center":[73.212644,34.144284],"radiusM":42.6,"source":"osm","ref":"way/303975498"}
+    ],
+    "gn-12524485": [
+      {"name":null,"center":[66.891802,25.056694],"radiusM":68.3,"source":"osm","ref":"way/403525081"},
+      {"name":null,"center":[66.875392,25.036828],"radiusM":79.9,"source":"osm","ref":"way/311391924"}
+    ],
+    "gn-1332083": [],
+    "gn-1340665": [],
+    "gn-1341204": [],
+    "gn-1356491": [],
+    "gn-1357699": [],
+    "gn-1359673": [],
+    "gn-13732115": [],
+    "gn-1385128": [],
+    "gn-1386114": [],
+    "gn-1386329": [],
+    "gn-1397479": [
+      {"name":null,"center":[68.205232,28.551985],"radiusM":74.9,"source":"osm","ref":"way/1120622921"},
+      {"name":null,"center":[68.204119,28.553216],"radiusM":57.3,"source":"osm","ref":"way/1120623007"}
+    ],
+    "gn-1412008": [],
+    "gn-1412851": [],
+    "gn-1448637": [],
+    "gn-6457378": [],
+    "gn-7091688": [],
+    "gn-8986037": [],
+    "gn-9969716": []
+  }
+}

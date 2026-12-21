@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "country": "MM",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-10793787": [
+      {"name":"ဟူးကောင်းချိုင့်ဝှမ်း တောရိုင်းတိရစ္ဆာန်ဘေးမဲ့တော","center":[96.72346,26.379046],"radiusM":300.4,"source":"osm","ref":"relation/21878905"}
+    ],
+    "gn-11778166": [
+      {"name":null,"center":[98.389134,15.301857],"radiusM":30.9,"source":"osm","ref":"way/1424325521"}
+    ],
+    "gn-1283878": [],
+    "gn-1284225": [],
+    "gn-1285002": [],
+    "gn-1285094": [],
+    "gn-1285173": [
+      {"name":"အနောက်မြောက် ဒေါင်းနေ အပူပိုင်း သဘာဝတော","center":[94.893175,20.444755],"radiusM":367.6,"source":"osm","ref":"relation/18142510"}
+    ],
+    "gn-1285457": [],
+    "gn-1285606": [],
+    "gn-1285693": [
+      {"name":"အင်းလေးကန် တောရိုင်းတိရစ္ဆာန်ဘေးမဲ့တော","center":[96.929751,20.641559],"radiusM":708.6,"source":"osm","ref":"way/1575253590"}
+    ],
+    "gn-1285871": [
+      {"name":null,"center":[95.6259,17.049083],"radiusM":273.4,"source":"osm","ref":"way/724338518"},
+      {"name":null,"center":[95.621116,17.043208],"radiusM":156.1,"source":"osm","ref":"way/724338874"}
+    ],
+    "gn-1285899": [],
+    "gn-1286026": [],
+    "gn-1286591": [],
+    "gn-1288322": [
+      {"name":"人民广场","center":[99.172567,22.173536],"radiusM":74.5,"source":"osm","ref":"way/1093167553"},
+      {"name":null,"center":[99.168007,22.17028],"radiusM":28.4,"source":"osm","ref":"way/1093150886"}
+    ],
+    "gn-1289828": [],
+    "gn-1290374": [
+      {"name":null,"center":[95.946259,16.704974],"radiusM":30.6,"source":"osm","ref":"way/1560971274"},
+      {"name":null,"center":[95.944545,16.71159],"radiusM":29.8,"source":"osm","ref":"way/1560971288"}
+    ],
+    "gn-1290596": [
+      {"name":"Monument Park","center":[96.446541,18.931237],"radiusM":170.2,"source":"osm","ref":"way/417339590"},
+      {"name":null,"center":[96.447478,18.932543],"radiusM":40.5,"source":"osm","ref":"way/418626447"}
+    ],
+    "gn-1291193": [],
+    "gn-1291451": [],
+    "gn-1292037": [
+      {"name":"ဗိုလ်ချုပ်ပန်းခြံ","center":[95.182404,19.319142],"radiusM":40.4,"source":"osm","ref":"way/1303198229"}
+    ],
+    "gn-1292288": [],
+    "gn-1292313": [],
+    "gn-1292443": [
+      {"name":"National Races Village","center":[96.230883,16.800381],"radiusM":79.6,"source":"osm","ref":"way/401113670"}
+    ],
+    "gn-1292507": [],
+    "gn-1292579": [],
+    "gn-1293625": [
+      {"name":null,"center":[98.209065,14.100137],"radiusM":36.8,"source":"osm","ref":"way/506074271"}
+    ],
+    "gn-1293696": [],
+    "gn-1293960": [
+      {"name":"တောင်ကြီး ငှက်ဘေးမဲ့တော","center":[97.050228,20.771715],"radiusM":502.4,"source":"osm","ref":"way/1575253591"},
+      {"name":"ရှုခင်းသာပန်းခြံ","center":[97.033902,20.81517],"radiusM":49.5,"source":"osm","ref":"way/1225125467"},
+      {"name":null,"center":[97.05771,20.798676],"radiusM":73.7,"source":"osm","ref":"way/235829750"},
+      {"name":null,"center":[97.041681,20.769234],"radiusM":74.7,"source":"osm","ref":"way/1225123169"},
+      {"name":"Bogyoke Park","center":[97.037721,20.776211],"radiusM":28.4,"source":"osm","ref":"way/525696249"}
+    ],
+    "gn-1294041": [
+      {"name":"အာဇာနည်ပန်းခြံ","center":[95.545219,20.006594],"radiusM":29.2,"source":"osm","ref":"way/1291360648"}
+    ],
+    "gn-1294250": [],
+    "gn-1294547": [],
+    "gn-1294761": [],
+    "gn-1294974": [],
+    "gn-1295087": [],
+    "gn-1295301": [
+      {"name":"สวนสาธารณะพรหมมหาราช","center":[99.880561,20.428449],"radiusM":65.5,"source":"osm","ref":"way/371215802"}
+    ],
+    "gn-1295395": [],
+    "gn-1295765": [],
+    "gn-1296536": [],
+    "gn-1296614": [],
+    "gn-1296645": [],
+    "gn-1296736": [
+      {"name":"Shwe Bon Yadana Mingala palace","center":[95.693235,22.565279],"radiusM":51.8,"source":"osm","ref":"way/542926148"}
+    ],
+    "gn-1298073": [],
+    "gn-1298482": [
+      {"name":"မင်းဝံတောင် တောရိုင်းတိရစ္ဆာန်ဘေးမဲ့တော","center":[95.977087,21.898247],"radiusM":126.6,"source":"osm","ref":"way/1575253672"},
+      {"name":"စစ်ကိုင်းမင်းဝံတောင်တန်းသာသနာ့နယ်မြေ","center":[95.993054,21.896021],"radiusM":84.9,"source":"osm","ref":"relation/18087590"},
+      {"name":"ရွှေမင်းဝံပန်းခြံ","center":[95.97619,21.89043],"radiusM":56.5,"source":"osm","ref":"way/1236779090"}
+    ],
+    "gn-1298824": [
+      {"name":"Thein Gottara Park","center":[96.148308,16.79636],"radiusM":116.1,"source":"osm","ref":"relation/6611830"},
+      {"name":null,"center":[96.144082,16.921313],"radiusM":83.3,"source":"osm","ref":"way/548090490"},
+      {"name":"Memorial park","center":[96.148402,16.803786],"radiusM":116.3,"source":"osm","ref":"way/987303181"},
+      {"name":null,"center":[96.137267,16.911296],"radiusM":83.3,"source":"osm","ref":"way/548090492"},
+      {"name":"သုဝဏ္ဏပန်းခြံ","center":[96.202517,16.819809],"radiusM":91.8,"source":"osm","ref":"way/390145156"}
+    ],
+    "gn-1298911": [],
+    "gn-1298987": [
+      {"name":"Paann Myaine Laal Park","center":[96.229127,19.759595],"radiusM":64.4,"source":"osm","ref":"way/442001639"},
+      {"name":"PaungLaung Park","center":[96.203947,19.73379],"radiusM":52.6,"source":"osm","ref":"way/441554479"}
+    ],
+    "gn-1299154": [],
+    "gn-1299182": [],
+    "gn-1299237": [],
+    "gn-1300310": [],
+    "gn-1300466": [],
+    "gn-1300969": [
+      {"name":null,"center":[95.509937,18.486799],"radiusM":49.9,"source":"osm","ref":"way/1362548216"}
+    ],
+    "gn-1301005": [],
+    "gn-1301614": [],
+    "gn-1301804": [],
+    "gn-1302439": [
+      {"name":"General Aung San Park","center":[95.07065,21.331833],"radiusM":54.1,"source":"osm","ref":"way/539499899"},
+      {"name":"လြတ္လပ္ေရး ပန္းျခံ","center":[95.088298,21.333928],"radiusM":32.7,"source":"osm","ref":"way/318528848"}
+    ],
+    "gn-1302849": [
+      {"name":null,"center":[97.628505,16.876341],"radiusM":102.1,"source":"osm","ref":"way/537178401"}
+    ],
+    "gn-1303351": [
+      {"name":null,"center":[94.899281,21.195843],"radiusM":30.4,"source":"osm","ref":"way/314696622"}
+    ],
+    "gn-1303406": [],
+    "gn-1306443": [],
+    "gn-1307101": [],
+    "gn-1307658": [],
+    "gn-1307741": [
+      {"name":null,"center":[97.395163,25.388424],"radiusM":63.4,"source":"osm","ref":"way/1465335181"},
+      {"name":null,"center":[97.386235,25.399762],"radiusM":48.9,"source":"osm","ref":"way/1465335188"},
+      {"name":null,"center":[97.397847,25.392586],"radiusM":31.6,"source":"osm","ref":"way/1465335182"}
+    ],
+    "gn-1307835": [],
+    "gn-1308052": [
+      {"name":null,"center":[98.503125,16.68501],"radiusM":125.4,"source":"osm","ref":"way/560993511"},
+      {"name":null,"center":[98.507434,16.6863],"radiusM":30.5,"source":"osm","ref":"way/560993036"}
+    ],
+    "gn-1308078": [],
+    "gn-1308204": [],
+    "gn-1308318": [
+      {"name":"瑞丽市广贺罕傣王宫遗址公园","center":[97.912431,24.023299],"radiusM":140.2,"source":"osm","ref":"way/1334965318"},
+      {"name":"南卯湖公园","center":[97.872486,24.011348],"radiusM":35.9,"source":"osm","ref":"way/823026340"},
+      {"name":null,"center":[97.877808,23.993373],"radiusM":76.1,"source":"osm","ref":"way/294213540"},
+      {"name":null,"center":[97.882294,23.978198],"radiusM":60.6,"source":"osm","ref":"way/823026331"},
+      {"name":"姐告文化广场","center":[97.891247,23.982521],"radiusM":42,"source":"osm","ref":"way/693142658"}
+    ],
+    "gn-1308415": [],
+    "gn-1308464": [],
+    "gn-1308465": [
+      {"name":"Than Lwin Garden","center":[97.627791,16.466567],"radiusM":50.7,"source":"osm","ref":"way/1545957687"},
+      {"name":"မောရဝတီ ပန်းခြံ","center":[97.620832,16.483581],"radiusM":44.8,"source":"osm","ref":"way/229246287"},
+      {"name":null,"center":[97.631946,16.488181],"radiusM":34.2,"source":"osm","ref":"way/555286453"}
+    ],
+    "gn-1308522": [],
+    "gn-1308567": [],
+    "gn-1308910": [
+      {"name":"စိမ်းလဲ့သာယာပန်းခြံ","center":[96.356885,24.761809],"radiusM":39.2,"source":"osm","ref":"way/869740049"}
+    ],
+    "gn-1308937": [
+      {"name":"ပတ္တမြားမြေဂေါက်ကလပ်","center":[96.488325,22.918487],"radiusM":139,"source":"osm","ref":"way/256121904"}
+    ],
+    "gn-1308946": [],
+    "gn-1309233": [],
+    "gn-1309289": [
+      {"name":"ပြည်သူ့ပန်းခြံ","center":[94.878332,20.169199],"radiusM":47.1,"source":"osm","ref":"way/1296306251"}
+    ],
+    "gn-1309611": [],
+    "gn-1309793": [
+      {"name":null,"center":[95.858223,20.874882],"radiusM":30.2,"source":"osm","ref":"way/337358478"}
+    ],
+    "gn-1309937": [
+      {"name":"ေ႐ႊစံအိမ္","center":[96.456148,22.020583],"radiusM":43.7,"source":"osm","ref":"way/840123680"},
+      {"name":null,"center":[96.451255,22.015854],"radiusM":43.8,"source":"osm","ref":"way/840187615"},
+      {"name":null,"center":[96.463762,22.012553],"radiusM":29.2,"source":"osm","ref":"way/836484175"},
+      {"name":null,"center":[96.464794,22.014376],"radiusM":29.2,"source":"osm","ref":"way/836484176"},
+      {"name":null,"center":[96.461324,22.012143],"radiusM":37.1,"source":"osm","ref":"way/836462370"},
+      {"name":null,"center":[96.463156,22.018991],"radiusM":53.8,"source":"osm","ref":"way/1297319521"},
+      {"name":null,"center":[96.462247,22.011811],"radiusM":34,"source":"osm","ref":"way/836462371"}
+    ],
+    "gn-1310120": [],
+    "gn-1310362": [
+      {"name":"Independence Park","center":[95.654674,16.72971],"radiusM":31.8,"source":"osm","ref":"way/905878819"}
+    ],
+    "gn-1310460": [],
+    "gn-1311874": [
+      {"name":"မင်းဝံတောင် သာသနာ့ ‌ဘေးမဲ့တော","center":[96.001143,22.028448],"radiusM":280.5,"source":"osm","ref":"relation/5939355"},
+      {"name":"Mandalay Golf Resource","center":[96.100047,22.011465],"radiusM":139,"source":"osm","ref":"way/263916115"},
+      {"name":"Project Site","center":[96.091268,21.963162],"radiusM":67.6,"source":"osm","ref":"way/1265049451"},
+      {"name":null,"center":[96.100396,21.942146],"radiusM":49.4,"source":"osm","ref":"way/1555332759"},
+      {"name":null,"center":[96.09327,21.954031],"radiusM":42,"source":"osm","ref":"way/814442251"},
+      {"name":null,"center":[96.061275,21.990336],"radiusM":35.1,"source":"osm","ref":"way/314699224"}
+    ],
+    "gn-1311909": [],
+    "gn-1312609": [
+      {"name":"People Park","center":[94.923949,20.143377],"radiusM":50.3,"source":"osm","ref":"way/247032987"}
+    ],
+    "gn-1312649": [
+      {"name":"Bo Tay Za Park","center":[96.11491,22.210092],"radiusM":32.3,"source":"osm","ref":"way/521612492"}
+    ],
+    "gn-1313479": [],
+    "gn-1313795": [],
+    "gn-1314042": [],
+    "gn-1314619": [],
+    "gn-1314759": [
+      {"name":"Independence Park","center":[97.745911,22.943049],"radiusM":48.6,"source":"osm","ref":"way/1300557359"}
+    ],
+    "gn-1315056": [],
+    "gn-1315244": [],
+    "gn-1315749": [
+      {"name":"Kyonpyaw Public Park","center":[95.185117,17.306617],"radiusM":52.2,"source":"osm","ref":"way/252929319"}
+    ],
+    "gn-1316173": [
+      {"name":null,"center":[94.471922,18.023257],"radiusM":585.5,"source":"osm","ref":"way/1575253557"}
+    ],
+    "gn-1316499": [],
+    "gn-1316539": [],
+    "gn-1316574": [],
+    "gn-1316642": [],
+    "gn-1316703": [
+      {"name":"ရွှေသာလျောင်းတောင် ဝေဘူတောင် သာသနာ့ ဘေးမဲ့နယ်မြေ","center":[96.140016,21.604076],"radiusM":99.6,"source":"osm","ref":"relation/17882212"}
+    ],
+    "gn-1316752": [],
+    "gn-1316870": [
+      {"name":"သာသနာ့ဘေးမဲ့နယ်မြေ","center":[95.132599,20.823028],"radiusM":429.7,"source":"osm","ref":"relation/18155635"}
+    ],
+    "gn-1316943": [],
+    "gn-1317375": [],
+    "gn-1317397": [],
+    "gn-1317402": [],
+    "gn-1317511": [],
+    "gn-1317682": [],
+    "gn-1319364": [],
+    "gn-1319533": [],
+    "gn-1319573": [
+      {"name":"Bayintnaung Hill","center":[98.551681,9.976188],"radiusM":36.5,"source":"osm","ref":"way/433006544"}
+    ],
+    "gn-1319898": [],
+    "gn-1320155": [
+      {"name":"ဧရာဝတီလင်းပိုင် သဘာဝထိန်းသိမ်းရေးနယ်မြေ","center":[96.349744,24.182956],"radiusM":351.9,"source":"osm","ref":"way/1575253558"},
+      {"name":null,"center":[96.343709,24.177275],"radiusM":42.1,"source":"osm","ref":"way/438023430"}
+    ],
+    "gn-1320944": [],
+    "gn-1320974": [],
+    "gn-1321218": [],
+    "gn-1321275": [
+      {"name":null,"center":[96.565516,20.627987],"radiusM":65.7,"source":"osm","ref":"way/215364388"}
+    ],
+    "gn-1321937": [
+      {"name":null,"center":[96.132958,16.904972],"radiusM":84.1,"source":"osm","ref":"way/548090494"},
+      {"name":null,"center":[96.128286,16.898368],"radiusM":65,"source":"osm","ref":"way/1222846928"},
+      {"name":null,"center":[96.129874,16.900711],"radiusM":63.5,"source":"osm","ref":"way/1222846927"},
+      {"name":"နံ့သာမြိုင်ပန်းခြံ","center":[96.119327,16.891739],"radiusM":46.2,"source":"osm","ref":"way/439956651"},
+      {"name":null,"center":[96.131971,16.903632],"radiusM":56.5,"source":"osm","ref":"way/1222846926"},
+      {"name":"အင်းစိန်ပန်းခြံ Insein Park","center":[96.10817,16.887992],"radiusM":36.8,"source":"osm","ref":"way/98395110"}
+    ],
+    "gn-1322148": [],
+    "gn-1323082": [],
+    "gn-1323815": [],
+    "gn-1323949": [],
+    "gn-1324385": [],
+    "gn-1324494": [],
+    "gn-1325211": [],
+    "gn-1325259": [],
+    "gn-1325443": [
+      {"name":null,"center":[93.607056,22.645309],"radiusM":49.5,"source":"osm","ref":"way/365270773"},
+      {"name":null,"center":[93.612074,22.653372],"radiusM":33.8,"source":"osm","ref":"way/365351795"}
+    ],
+    "gn-1325814": [],
+    "gn-1326703": [],
+    "gn-1326951": [],
+    "gn-1327659": [],
+    "gn-1327854": [],
+    "gn-1327995": [
+      {"name":"မဟာဗန္ဓုလ ပန်းခြံ","center":[96.15948,16.773145],"radiusM":62.4,"source":"osm","ref":"way/129485365"},
+      {"name":"ဆိပ်ကမ်းသာပန်းခြံ","center":[96.163288,16.768442],"radiusM":33.2,"source":"osm","ref":"way/311190714"},
+      {"name":null,"center":[96.194699,16.767785],"radiusM":31.7,"source":"osm","ref":"way/1304772599"}
+    ],
+    "gn-1328121": [
+      {"name":"ပန်းခြံ","center":[95.39771,16.294802],"radiusM":42.4,"source":"osm","ref":"way/567721002"}
+    ],
+    "gn-1328218": [],
+    "gn-1328421": [
+      {"name":null,"center":[94.752414,16.800304],"radiusM":81.8,"source":"osm","ref":"way/851453869"}
+    ],
+    "gn-1328865": [],
+    "gn-1328872": [],
+    "gn-1329221": [
+      {"name":null,"center":[96.070407,21.926301],"radiusM":48,"source":"osm","ref":"way/920893359"},
+      {"name":null,"center":[96.071809,21.890146],"radiusM":33.6,"source":"osm","ref":"way/1557953229"},
+      {"name":null,"center":[96.074446,21.892315],"radiusM":29.5,"source":"osm","ref":"way/1557967727"}
+    ],
+    "gn-1329239": [],
+    "gn-13494766": [
+      {"name":"311广场公园 ၃၁၁ ပလာဇာပန်းခြံ","center":[98.767044,23.702707],"radiusM":56.3,"source":"osm","ref":"way/816777797"}
+    ],
+    "gn-13589382": [],
+    "gn-13589383": [
+      {"name":"မိုင်ဒါကွင်း","center":[96.148857,16.786061],"radiusM":79.3,"source":"osm","ref":"way/217129420"},
+      {"name":null,"center":[96.160666,16.783463],"radiusM":38.2,"source":"osm","ref":"way/548108177"},
+      {"name":"သံသုမာပန်းခြံ","center":[96.18295,16.806699],"radiusM":28.5,"source":"osm","ref":"way/407040382"}
+    ],
+    "gn-1463081": [],
+    "gn-1463085": [],
+    "gn-1463102": [
+      {"name":null,"center":[96.094082,16.858383],"radiusM":71.5,"source":"osm","ref":"way/565631776"}
+    ],
+    "gn-1463105": [],
+    "gn-1463107": [],
+    "gn-1480266": [],
+    "gn-1481644": [],
+    "gn-1481655": [],
+    "gn-1481671": [],
+    "gn-1481706": [
+      {"name":null,"center":[96.114346,16.914759],"radiusM":313.4,"source":"osm","ref":"way/351034434"}
+    ],
+    "gn-1481890": [],
+    "gn-1481927": [],
+    "gn-1481929": [
+      {"name":"ပြည်သူ့ရင်ပြင်နှင့် ပြည်သူ့ဥယျာဉ်","center":[96.144713,16.795881],"radiusM":147.9,"source":"osm","ref":"way/374243908"},
+      {"name":null,"center":[96.143159,16.802618],"radiusM":52.7,"source":"osm","ref":"way/1381081997"},
+      {"name":"သိင်္ဂုတ္တရ ဥယျာဉ်တော်","center":[96.147068,16.801408],"radiusM":65.3,"source":"osm","ref":"relation/2517813"},
+      {"name":"Kan Taw Mingalar Garden","center":[96.149574,16.794644],"radiusM":29.8,"source":"osm","ref":"way/180611883"},
+      {"name":null,"center":[96.142739,16.795834],"radiusM":28.1,"source":"osm","ref":"way/1554342186"}
+    ],
+    "gn-1847816": [],
+    "gn-1847826": [
+      {"name":"勐拉民族文化广场 မိုင်းလား အမျိုးသားယဉ်ကျေးမှုရင်ပြင်","center":[100.006048,21.665766],"radiusM":35.1,"source":"osm","ref":"way/1226245419"}
+    ],
+    "gn-6611854": [
+      {"name":"ဆေးဖက်ဝင်အပင်များဆေးဥယျာဉ်တော်","center":[96.105127,19.751995],"radiusM":287,"source":"osm","ref":"way/286700179"},
+      {"name":"နေပြည်တော် ရေပန်း ဥယျာဉ်","center":[96.118039,19.748588],"radiusM":118.3,"source":"osm","ref":"way/252281226"},
+      {"name":null,"center":[96.13998,19.777305],"radiusM":127.8,"source":"osm","ref":"way/555509673"},
+      {"name":"Jade Garden","center":[96.115241,19.737273],"radiusM":104.7,"source":"osm","ref":"way/286700180"},
+      {"name":null,"center":[96.114303,19.747278],"radiusM":73.4,"source":"osm","ref":"way/1527485224"},
+      {"name":null,"center":[96.116075,19.745875],"radiusM":103.5,"source":"osm","ref":"way/1527485586"}
+    ],
+    "gn-8740157": [
+      {"name":"BaYintNaung Park","center":[96.040918,16.871423],"radiusM":73.4,"source":"osm","ref":"relation/7292010"}
+    ]
+  }
+}

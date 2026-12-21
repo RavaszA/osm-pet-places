@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - SL</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Sierra Leone (SL)</h1>
+ <div>13 cities, 39 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-12718740","lat":8.466,"lon":-12.2146,"parks":[]},{"id":"gn-2403094","lat":8.3389,"lon":-13.0709,"parks":[{"name":null,"ref":"way/300542426","center":[-13.080356,8.345785],"radiusM":36.3},{"name":null,"ref":"way/308395331","center":[-13.0777,8.325518],"radiusM":29}]},{"id":"gn-2404041","lat":7.9947,"lon":-10.9502,"parks":[{"name":null,"ref":"way/288971131","center":[-10.948564,8.001004],"radiusM":36}]},{"id":"gn-2404433","lat":8.7661,"lon":-12.787,"parks":[{"name":null,"ref":"way/308736400","center":[-12.784564,8.761109],"radiusM":33.1},{"name":null,"ref":"way/314955777","center":[-12.79192,8.775914],"radiusM":66.8},{"name":null,"ref":"way/308736481","center":[-12.778213,8.76906],"radiusM":33.1},{"name":null,"ref":"way/308725459","center":[-12.772281,8.751476],"radiusM":31.5}]},{"id":"gn-2404837","lat":8.2323,"lon":-12.0156,"parks":[]},{"id":"gn-2406407","lat":8.886,"lon":-12.0442,"parks":[{"name":null,"ref":"way/224652793","center":[-12.058587,8.900431],"radiusM":103.2},{"name":null,"ref":"way/309137385","center":[-12.036249,8.898768],"radiusM":53.6},{"name":null,"ref":"way/308684421","center":[-12.051261,8.891938],"radiusM":40.1},{"name":null,"ref":"way/309766333","center":[-12.047318,8.866489],"radiusM":42.7},{"name":null,"ref":"way/309754082","center":[-12.051242,8.871548],"radiusM":35.8},{"name":null,"ref":"way/309754125","center":[-12.045872,8.87749],"radiusM":30.4}]},{"id":"gn-2406916","lat":8.6844,"lon":-12.535,"parks":[{"name":"Lunsar Town Football Field","ref":"way/1238848832","center":[-12.529951,8.685447],"radiusM":45.5},{"name":"School Praying Field","ref":"way/1238848833","center":[-12.527977,8.685848],"radiusM":38.6},{"name":null,"ref":"way/1238848834","center":[-12.528227,8.686508],"radiusM":29.5}]},{"id":"gn-2407656","lat":8.6439,"lon":-10.9714,"parks":[]},{"id":"gn-2407790","lat":7.8769,"lon":-11.1902,"parks":[{"name":null,"ref":"way/292806571","center":[-11.163481,7.874591],"radiusM":66.7},{"name":null,"ref":"way/292809606","center":[-11.162183,7.888744],"radiusM":35.2},{"name":null,"ref":"way/292807652","center":[-11.171698,7.865054],"radiusM":32.7}]},{"id":"gn-2408329","lat":9.5889,"lon":-11.5526,"parks":[]},{"id":"gn-2409306","lat":8.4871,"lon":-13.2356,"parks":[{"name":"Western Area Peninsula National Park","ref":"way/1185074002","center":[-13.223639,8.428561],"radiusM":117.2},{"name":null,"ref":"relation/4111681","center":[-13.193033,8.452042],"radiusM":121.5},{"name":null,"ref":"way/1185080784","center":[-13.222245,8.449314],"radiusM":76.7},{"name":null,"ref":"way/308090710","center":[-13.223584,8.475395],"radiusM":123.5},{"name":null,"ref":"way/1557264941","center":[-13.190945,8.443693],"radiusM":73.3},{"name":null,"ref":"way/1557264940","center":[-13.190571,8.447177],"radiusM":75.1},{"name":null,"ref":"way/307253401","center":[-13.233183,8.480289],"radiusM":43.1},{"name":null,"ref":"way/1557264942","center":[-13.191174,8.441976],"radiusM":55},{"name":null,"ref":"way/308090707","center":[-13.221012,8.479563],"radiusM":45},{"name":null,"ref":"way/308090711","center":[-13.223459,8.482739],"radiusM":44.8}]},{"id":"gn-2409823","lat":7.8921,"lon":-11.9054,"parks":[]},{"id":"gn-2410048","lat":7.9647,"lon":-11.7383,"parks":[{"name":"Coronation Field","ref":"way/295448092","center":[-11.741743,7.955947],"radiusM":64.1},{"name":null,"ref":"way/295448087","center":[-11.7445,7.953244],"radiusM":35.1},{"name":null,"ref":"way/119933245","center":[-11.737464,7.982771],"radiusM":33.1},{"name":null,"ref":"way/295515802","center":[-11.720701,7.971592],"radiusM":43.1},{"name":null,"ref":"way/295515801","center":[-11.725245,7.971262],"radiusM":43.3},{"name":null,"ref":"way/119933251","center":[-11.73755,7.981965],"radiusM":43},{"name":null,"ref":"way/295515805","center":[-11.729892,7.962992],"radiusM":35.8},{"name":null,"ref":"way/295323176","center":[-11.741733,7.974517],"radiusM":34},{"name":null,"ref":"way/295515659","center":[-11.721323,7.952169],"radiusM":43.4},{"name":null,"ref":"way/295805441","center":[-11.735345,7.971687],"radiusM":33.1}]}],"spot":[{"cityId":"gn-2403094","name":null,"ref":"way/308395331","radiusM":29,"clearanceM":15.1,"label":"way/308395331","why":"smallest radius"},{"cityId":"gn-2406916","name":null,"ref":"way/1238848834","radiusM":29.5,"clearanceM":17.8,"label":"way/1238848834","why":"smallest radius"},{"cityId":"gn-2406407","name":null,"ref":"way/309754125","radiusM":30.4,"clearanceM":38,"label":"way/309754125","why":"smallest radius"},{"cityId":"gn-2404433","name":null,"ref":"way/308725459","radiusM":31.5,"clearanceM":49.6,"label":"way/308725459","why":"smallest radius"},{"cityId":"gn-2407790","name":null,"ref":"way/292807652","radiusM":32.7,"clearanceM":29.4,"label":"way/292807652","why":"smallest radius"},{"cityId":"gn-2406916","name":"School Praying Field","ref":"way/1238848833","radiusM":38.6,"clearanceM":14.9,"label":"School Praying Field","why":"closest to an excluded feature"},{"cityId":"gn-2403094","name":null,"ref":"way/300542426","radiusM":36.3,"clearanceM":15,"label":"way/300542426","why":"closest to an excluded feature"},{"cityId":"gn-2404433","name":null,"ref":"way/308736400","radiusM":33.1,"clearanceM":15,"label":"way/308736400","why":"closest to an excluded feature"},{"cityId":"gn-2404433","name":null,"ref":"way/314955777","radiusM":66.8,"clearanceM":15,"label":"way/314955777","why":"closest to an excluded feature"},{"cityId":"gn-2406407","name":null,"ref":"way/308684421","radiusM":40.1,"clearanceM":15,"label":"way/308684421","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

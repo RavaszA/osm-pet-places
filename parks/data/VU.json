@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "country": "VU",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2135171": [
+      {"name":"Parc de l'Indépendance","center":[168.317025,-17.740114],"radiusM":52.9,"source":"osm","ref":"way/307095393"},
+      {"name":"Parc Saralana","center":[168.317094,-17.745965],"radiusM":28.3,"source":"osm","ref":"way/1120484876"},
+      {"name":"propose park","center":[168.322451,-17.736802],"radiusM":30.1,"source":"osm","ref":"way/1177683449"},
+      {"name":"belle-vue rodeo park","center":[168.330922,-17.729378],"radiusM":47.6,"source":"osm","ref":"way/864040553"},
+      {"name":null,"center":[168.320716,-17.746446],"radiusM":36.6,"source":"osm","ref":"way/424859446"},
+      {"name":null,"center":[168.333646,-17.733924],"radiusM":36.6,"source":"osm","ref":"way/332950673"},
+      {"name":null,"center":[168.324215,-17.731442],"radiusM":34.7,"source":"osm","ref":"way/332949866"}
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "country": "YE",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-415189": [
+      {"name":null,"center":[45.039557,12.7899],"radiusM":65.1,"source":"osm","ref":"way/1258225430"},
+      {"name":"دوار خورماكسار","center":[45.028167,12.804968],"radiusM":34.4,"source":"osm","ref":"way/1560616513"}
+    ],
+    "gn-69426": [],
+    "gn-69500": [],
+    "gn-69559": [],
+    "gn-70225": [],
+    "gn-70979": [],
+    "gn-71137": [
+      {"name":"حديقة السبعين","center":[44.201873,15.32543],"radiusM":157.8,"source":"osm","ref":"way/24465422"},
+      {"name":"حديقة الثورة","center":[44.211338,15.386228],"radiusM":118.9,"source":"osm","ref":"way/237752925"},
+      {"name":"منتزه عطان","center":[44.176397,15.332817],"radiusM":83.5,"source":"osm","ref":"way/235748432"},
+      {"name":"منتجع فرح لاند","center":[44.155292,15.338646],"radiusM":92.5,"source":"osm","ref":"way/237755720"},
+      {"name":null,"center":[44.190314,15.374942],"radiusM":52.7,"source":"osm","ref":"way/205594977"},
+      {"name":null,"center":[44.206193,15.323883],"radiusM":57.6,"source":"osm","ref":"way/554686171"},
+      {"name":null,"center":[44.213725,15.348428],"radiusM":50.4,"source":"osm","ref":"way/333920407"},
+      {"name":null,"center":[44.211099,15.358352],"radiusM":63.1,"source":"osm","ref":"way/45399235"},
+      {"name":"حديقة الوحدة","center":[44.178026,15.334704],"radiusM":62.7,"source":"osm","ref":"way/118740644"},
+      {"name":null,"center":[44.213008,15.357726],"radiusM":44.9,"source":"osm","ref":"way/45399240"}
+    ],
+    "gn-71273": [],
+    "gn-71334": [
+      {"name":"حفرنجوم","center":[43.76039,16.942767],"radiusM":58.4,"source":"osm","ref":"relation/17177821"},
+      {"name":null,"center":[43.748607,16.933991],"radiusM":47.3,"source":"osm","ref":"way/1248086694"}
+    ],
+    "gn-72968": [
+      {"name":"حديقة ماريب","center":[45.321384,15.458991],"radiusM":39.1,"source":"osm","ref":"way/904901041"}
+    ],
+    "gn-73560": [
+      {"name":null,"center":[44.86324,13.064151],"radiusM":53.8,"source":"osm","ref":"way/791482528"},
+      {"name":null,"center":[44.867582,13.06583],"radiusM":62,"source":"osm","ref":"way/790187496"},
+      {"name":null,"center":[44.867943,13.066925],"radiusM":51,"source":"osm","ref":"way/791482497"},
+      {"name":null,"center":[44.866371,13.063708],"radiusM":32.4,"source":"osm","ref":"way/791482501"},
+      {"name":null,"center":[44.865946,13.065236],"radiusM":33.6,"source":"osm","ref":"way/790202570"}
+    ],
+    "gn-74477": [],
+    "gn-75337": [],
+    "gn-75618": [
+      {"name":"منتزه الحسينيه","center":[49.373906,14.782056],"radiusM":39.8,"source":"osm","ref":"way/708033114"}
+    ],
+    "gn-76154": [],
+    "gn-76184": [
+      {"name":null,"center":[44.390713,14.568146],"radiusM":70,"source":"osm","ref":"way/784123163"},
+      {"name":null,"center":[44.399375,14.546011],"radiusM":40.1,"source":"osm","ref":"way/776435680"}
+    ],
+    "gn-76991": [],
+    "gn-77408": [],
+    "gn-77726": [],
+    "gn-78428": [
+      {"name":"محمية عمران الطبيعيه","center":[43.926494,15.64308],"radiusM":634.2,"source":"osm","ref":"way/1410847325"}
+    ],
+    "gn-78751": [
+      {"name":"منتزه الاكحلي","center":[43.24188,13.312904],"radiusM":118,"source":"osm","ref":"way/1431812013"},
+      {"name":"منتزه العين","center":[43.244364,13.329176],"radiusM":63.3,"source":"osm","ref":"way/1441523457"}
+    ],
+    "gn-78754": [],
+    "gn-79415": [
+      {"name":"الحديقة العامة","center":[42.975948,14.784125],"radiusM":80.6,"source":"osm","ref":"way/1192694958"},
+      {"name":"حديقة الشعب","center":[42.943359,14.801392],"radiusM":41,"source":"osm","ref":"way/172716646"},
+      {"name":"ملاهي أرض الأحلام","center":[42.93055,14.810433],"radiusM":75.7,"source":"osm","ref":"way/1192675212"},
+      {"name":null,"center":[42.959717,14.816344],"radiusM":35.2,"source":"osm","ref":"way/172716282"},
+      {"name":null,"center":[42.956402,14.739624],"radiusM":30.5,"source":"osm","ref":"way/486400420"},
+      {"name":null,"center":[42.930905,14.806836],"radiusM":33.8,"source":"osm","ref":"way/172716648"},
+      {"name":null,"center":[42.932968,14.808762],"radiusM":35.9,"source":"osm","ref":"way/172716647"},
+      {"name":null,"center":[42.956413,14.736906],"radiusM":29.7,"source":"osm","ref":"way/486400425"},
+      {"name":null,"center":[42.979529,14.77584],"radiusM":47.2,"source":"osm","ref":"way/1560852243"},
+      {"name":"دوار الجمال","center":[42.958071,14.753144],"radiusM":46.1,"source":"osm","ref":"way/1560852242"}
+    ],
+    "gn-79455": [],
+    "gn-79836": []
+  }
+}

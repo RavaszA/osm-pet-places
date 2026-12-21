@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "country": "MZ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1024552": [
+      {"name":null,"center":[33.641492,-25.041323],"radiusM":45.3,"source":"osm","ref":"way/443460148"},
+      {"name":null,"center":[33.649332,-25.048615],"radiusM":34.9,"source":"osm","ref":"way/1393910412"}
+    ],
+    "gn-1024680": [
+      {"name":null,"center":[34.07194,-18.686579],"radiusM":33.2,"source":"osm","ref":"way/679150592"}
+    ],
+    "gn-1024683": [
+      {"name":null,"center":[35.319267,-21.995341],"radiusM":36.6,"source":"osm","ref":"way/736509901"}
+    ],
+    "gn-1024685": [],
+    "gn-1024687": [],
+    "gn-1024692": [],
+    "gn-1024694": [
+      {"name":null,"center":[36.989368,-16.840693],"radiusM":34.6,"source":"osm","ref":"way/394090797"}
+    ],
+    "gn-1024696": [
+      {"name":null,"center":[34.742215,-19.617176],"radiusM":35,"source":"osm","ref":"way/678284592"}
+    ],
+    "gn-1024697": [],
+    "gn-1024699": [
+      {"name":null,"center":[40.355311,-11.341661],"radiusM":73.9,"source":"osm","ref":"way/1250873748"},
+      {"name":null,"center":[40.356635,-11.343924],"radiusM":35.1,"source":"osm","ref":"way/1250873750"}
+    ],
+    "gn-1024701": [],
+    "gn-1024703": [],
+    "gn-1025104": [],
+    "gn-1026014": [],
+    "gn-1026755": [
+      {"name":"Parque de eucaliptos","center":[32.767399,-15.616314],"radiusM":33.4,"source":"osm","ref":"way/1054097716"}
+    ],
+    "gn-1028079": [
+      {"name":"Incomati Conservancy","center":[32.002619,-25.428239],"radiusM":1026.5,"source":"osm","ref":"way/1072363688"}
+    ],
+    "gn-1028434": [
+      {"name":null,"center":[36.869936,-17.85795],"radiusM":72.6,"source":"osm","ref":"way/678684847"},
+      {"name":"Praca.Herois Moc","center":[36.887502,-17.880151],"radiusM":34.6,"source":"osm","ref":"way/403303356"},
+      {"name":null,"center":[36.883576,-17.869975],"radiusM":32.2,"source":"osm","ref":"way/380429731"}
+    ],
+    "gn-1028918": [
+      {"name":null,"center":[40.513458,-12.960059],"radiusM":51.3,"source":"osm","ref":"way/239465451"},
+      {"name":"Parque de Pomar","center":[40.531502,-12.969703],"radiusM":35.7,"source":"osm","ref":"way/432341575"}
+    ],
+    "gn-1028970": [],
+    "gn-1033356": [
+      {"name":null,"center":[39.263866,-15.112536],"radiusM":47.1,"source":"osm","ref":"way/424087171"},
+      {"name":"Jardim Parque","center":[39.260887,-15.120417],"radiusM":37.3,"source":"osm","ref":"way/1020239878"},
+      {"name":"Campo de Madjedje","center":[39.256376,-15.128701],"radiusM":42.4,"source":"osm","ref":"way/1024246202"}
+    ],
+    "gn-1033797": [],
+    "gn-1033827": [
+      {"name":null,"center":[39.344041,-15.720426],"radiusM":37.2,"source":"osm","ref":"way/388039687"}
+    ],
+    "gn-1034311": [
+      {"name":null,"center":[37.020732,-17.483678],"radiusM":28.3,"source":"osm","ref":"way/391659225"}
+    ],
+    "gn-1035025": [
+      {"name":null,"center":[40.698819,-14.547705],"radiusM":47.2,"source":"osm","ref":"way/443997756"},
+      {"name":null,"center":[40.690177,-14.552204],"radiusM":31.5,"source":"osm","ref":"way/443989406"},
+      {"name":null,"center":[40.689674,-14.555662],"radiusM":32.2,"source":"osm","ref":"way/443989424"}
+    ],
+    "gn-1035471": [],
+    "gn-1036263": [],
+    "gn-1037021": [],
+    "gn-1037044": [],
+    "gn-1037125": [
+      {"name":"Soccer Field","center":[38.994126,-13.125314],"radiusM":44.4,"source":"osm","ref":"way/354824874"}
+    ],
+    "gn-1037180": [],
+    "gn-1037370": [],
+    "gn-1037390": [
+      {"name":"Jardim Público (way/327575269)","center":[40.739853,-15.030777],"radiusM":46.4,"source":"osm","ref":"way/327575269"}
+    ],
+    "gn-1037721": [],
+    "gn-1037792": [],
+    "gn-1039536": [],
+    "gn-1039854": [
+      {"name":"Parque dos poetas","center":[32.455607,-25.965509],"radiusM":90.1,"source":"osm","ref":"way/458983170"},
+      {"name":"Parque dos Herois de Matola","center":[32.461434,-25.934929],"radiusM":29.6,"source":"osm","ref":"way/1396200349"},
+      {"name":"Malony View","center":[32.403757,-25.933916],"radiusM":28.2,"source":"osm","ref":"way/1316011732"}
+    ],
+    "gn-1040201": [
+      {"name":null,"center":[35.388316,-23.33442],"radiusM":28.4,"source":"osm","ref":"way/1482044106"},
+      {"name":null,"center":[35.374612,-23.325964],"radiusM":29.3,"source":"osm","ref":"way/1482044099"}
+    ],
+    "gn-1040397": [],
+    "gn-1040652": [
+      {"name":null,"center":[32.578304,-25.893652],"radiusM":98.9,"source":"osm","ref":"way/367210047"},
+      {"name":null,"center":[32.535753,-25.905914],"radiusM":205.4,"source":"osm","ref":"way/500033314"},
+      {"name":null,"center":[32.529465,-25.916224],"radiusM":123.8,"source":"osm","ref":"way/500032830"},
+      {"name":"reserva universitaria","center":[32.597419,-25.954485],"radiusM":183.9,"source":"osm","ref":"way/367587540"},
+      {"name":null,"center":[32.605596,-25.903997],"radiusM":119.6,"source":"osm","ref":"way/367421495"},
+      {"name":"Jardim Tunduru","center":[32.573362,-25.971574],"radiusM":89.6,"source":"osm","ref":"way/103578802"},
+      {"name":"Parque dos Continuadores","center":[32.594652,-25.969087],"radiusM":61.3,"source":"osm","ref":"way/239802708"},
+      {"name":"Praça da Paz","center":[32.57829,-25.951957],"radiusM":51.2,"source":"osm","ref":"way/228245060"},
+      {"name":"Circuito de Manutenção Física António Repinga","center":[32.577108,-25.977066],"radiusM":46.6,"source":"osm","ref":"way/244746488"},
+      {"name":"Jardim dos Namorados","center":[32.593795,-25.980467],"radiusM":44,"source":"osm","ref":"way/240960803"}
+    ],
+    "gn-1040950": [],
+    "gn-1040989": [
+      {"name":"Jardim","center":[32.807829,-25.407578],"radiusM":34.8,"source":"osm","ref":"way/367290253"}
+    ],
+    "gn-1041190": [],
+    "gn-1042456": [
+      {"name":null,"center":[40.118186,-12.259719],"radiusM":30.2,"source":"osm","ref":"way/686277110"}
+    ],
+    "gn-1043893": [],
+    "gn-1045114": [
+      {"name":null,"center":[35.383105,-23.873308],"radiusM":59,"source":"osm","ref":"relation/4489292"}
+    ],
+    "gn-1045512": [],
+    "gn-1045826": [],
+    "gn-1047660": [],
+    "gn-1048364": [],
+    "gn-1048468": [],
+    "gn-1049261": [
+      {"name":null,"center":[33.47268,-19.109328],"radiusM":46.2,"source":"osm","ref":"way/309567150"},
+      {"name":"Praça da Independência","center":[33.478607,-19.111362],"radiusM":30.9,"source":"osm","ref":"way/309567134"},
+      {"name":null,"center":[33.47032,-19.108612],"radiusM":30.4,"source":"osm","ref":"way/390064483"},
+      {"name":"Praça da OMM","center":[33.463339,-19.110012],"radiusM":32.6,"source":"osm","ref":"way/390064474"}
+    ],
+    "gn-1049861": [],
+    "gn-1050871": [],
+    "gn-1052191": [],
+    "gn-1052373": [
+      {"name":"Parque Urbano do Rio Chiveve - Bacia 2","center":[34.838409,-19.833033],"radiusM":51.1,"source":"osm","ref":"way/395572201"},
+      {"name":"Parque Urbano do Rio Chiveve - Bacia 1","center":[34.836314,-19.829622],"radiusM":55,"source":"osm","ref":"way/326354231"},
+      {"name":"Parque Urbano do Rio Chiveve - Bacia 3","center":[34.841639,-19.835155],"radiusM":35.8,"source":"osm","ref":"way/1096239965"},
+      {"name":"Jardim do Bacalhau","center":[34.848124,-19.847089],"radiusM":32.6,"source":"osm","ref":"way/824771946"}
+    ],
+    "gn-1052944": [
+      {"name":null,"center":[39.908567,-16.227683],"radiusM":79.5,"source":"osm","ref":"way/462775404"}
+    ],
+    "gn-1053143": [],
+    "gn-1088155": [],
+    "gn-1091197": [],
+    "gn-1095961": [],
+    "gn-11205324": [
+      {"name":null,"center":[39.818631,-13.717388],"radiusM":28.2,"source":"osm","ref":"way/389082738"}
+    ],
+    "gn-12718693": [],
+    "gn-12718696": [],
+    "gn-12718697": [],
+    "gn-12718698": [
+      {"name":null,"center":[38.322679,-14.942967],"radiusM":36.3,"source":"osm","ref":"way/374774259"}
+    ],
+    "gn-12718700": []
+  }
+}

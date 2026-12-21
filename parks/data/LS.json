@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "country": "LS",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1106835": [],
+    "gn-11237575": [
+      {"name":"Maqhekung","center":[27.518937,-29.298869],"radiusM":98.5,"source":"osm","ref":"way/366469396"}
+    ],
+    "gn-932035": [],
+    "gn-932183": [],
+    "gn-932218": [],
+    "gn-932438": [],
+    "gn-932505": [
+      {"name":"Maseru Central Park","center":[27.489863,-29.314201],"radiusM":29.4,"source":"osm","ref":"way/147255688"},
+      {"name":null,"center":[27.505202,-29.328569],"radiusM":67.5,"source":"osm","ref":"way/1561988941"},
+      {"name":null,"center":[27.503163,-29.294197],"radiusM":39.7,"source":"osm","ref":"way/391946180"},
+      {"name":null,"center":[27.498498,-29.350613],"radiusM":30,"source":"osm","ref":"way/360971327"}
+    ],
+    "gn-932521": [
+      {"name":null,"center":[27.911345,-28.891788],"radiusM":61.7,"source":"osm","ref":"way/324366706"}
+    ],
+    "gn-932614": [],
+    "gn-932698": [
+      {"name":"Malinaka Leisure Park","center":[28.056955,-28.858811],"radiusM":52,"source":"osm","ref":"way/325202020"},
+      {"name":null,"center":[28.06998,-28.874759],"radiusM":64.5,"source":"osm","ref":"way/1448294499"},
+      {"name":null,"center":[28.054809,-28.867815],"radiusM":57.1,"source":"osm","ref":"way/383043337"}
+    ],
+    "gn-932886": [
+      {"name":"Pitso Ground","center":[28.256658,-28.758565],"radiusM":100.5,"source":"osm","ref":"way/482098733"}
+    ]
+  }
+}

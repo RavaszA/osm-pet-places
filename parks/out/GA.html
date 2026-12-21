@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - GA</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Gabon (GA)</h1>
+ <div>15 cities, 20 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-12640495","lat":0.6073,"lon":9.3293,"parks":[{"name":"Arboretum Raponda Walker","ref":"relation/15705133","center":[9.348115,0.60267],"radiusM":317.8}]},{"id":"gn-2396253","lat":-2.9332,"lon":10.9818,"parks":[]},{"id":"gn-2396518","lat":-0.7193,"lon":8.7815,"parks":[{"name":"La Foire","ref":"way/259229395","center":[8.777148,-0.714098],"radiusM":71.8},{"name":null,"ref":"way/323625638","center":[8.791416,-0.739354],"radiusM":47.6},{"name":null,"ref":"way/323625641","center":[8.79537,-0.733074],"radiusM":51.8},{"name":null,"ref":"way/323625640","center":[8.780814,-0.717648],"radiusM":33.4},{"name":null,"ref":"way/323625639","center":[8.785431,-0.725252],"radiusM":28.2}]},{"id":"gn-2396646","lat":1.5995,"lon":11.5793,"parks":[{"name":null,"ref":"way/655278125","center":[11.561732,1.611629],"radiusM":42.9},{"name":null,"ref":"way/975026271","center":[11.566202,1.609718],"radiusM":45.9},{"name":null,"ref":"way/975026269","center":[11.562995,1.613092],"radiusM":45.9},{"name":null,"ref":"way/974984493","center":[11.560044,1.595292],"radiusM":33.7}]},{"id":"gn-2396651","lat":-0.2,"lon":10.6833,"parks":[]},{"id":"gn-2396657","lat":0.2912,"lon":9.5047,"parks":[]},{"id":"gn-2397169","lat":0.3905,"lon":9.761,"parks":[]},{"id":"gn-2398073","lat":-1.8685,"lon":11.0559,"parks":[]},{"id":"gn-2398269","lat":-1.5665,"lon":13.1987,"parks":[]},{"id":"gn-2399371","lat":0.5738,"lon":12.8642,"parks":[]},{"id":"gn-2399697","lat":0.3924,"lon":9.4536,"parks":[{"name":"Arboretum de Sibang","ref":"way/322816664","center":[9.489751,0.415646],"radiusM":192.9},{"name":null,"ref":"way/323626236","center":[9.461948,0.386499],"radiusM":85.2},{"name":"Les Jardins de la Peyrie","ref":"way/251363804","center":[9.455754,0.401416],"radiusM":103.5},{"name":null,"ref":"way/1086676766","center":[9.443552,0.407023],"radiusM":33},{"name":null,"ref":"way/323626247","center":[9.460601,0.385566],"radiusM":64.7},{"name":null,"ref":"relation/15900924","center":[9.42247,0.423314],"radiusM":48.4},{"name":null,"ref":"way/1086676767","center":[9.438737,0.407272],"radiusM":35.7},{"name":null,"ref":"way/708247345","center":[9.445528,0.409684],"radiusM":51.2},{"name":null,"ref":"way/1071302384","center":[9.418367,0.44288],"radiusM":47.3},{"name":null,"ref":"way/1175621183","center":[9.433072,0.402733],"radiusM":40.2}]},{"id":"gn-2399888","lat":-0.7001,"lon":10.2406,"parks":[]},{"id":"gn-2399959","lat":-1.1367,"lon":12.464,"parks":[]},{"id":"gn-2400555","lat":-1.6333,"lon":13.5836,"parks":[]},{"id":"gn-2401578","lat":2.076,"lon":11.5007,"parks":[]}],"spot":[{"cityId":"gn-2396518","name":null,"ref":"way/323625639","radiusM":28.2,"clearanceM":57.3,"label":"way/323625639","why":"smallest radius"},{"cityId":"gn-2399697","name":null,"ref":"way/1086676766","radiusM":33,"clearanceM":15,"label":"way/1086676766","why":"smallest radius"},{"cityId":"gn-2396518","name":null,"ref":"way/323625640","radiusM":33.4,"clearanceM":19.4,"label":"way/323625640","why":"smallest radius"},{"cityId":"gn-2396646","name":null,"ref":"way/974984493","radiusM":33.7,"clearanceM":22.9,"label":"way/974984493","why":"smallest radius"},{"cityId":"gn-2399697","name":null,"ref":"way/1086676767","radiusM":35.7,"clearanceM":14.9,"label":"way/1086676767","why":"smallest radius"},{"cityId":"gn-2396646","name":null,"ref":"way/655278125","radiusM":42.9,"clearanceM":14.9,"label":"way/655278125","why":"closest to an excluded feature"},{"cityId":"gn-2396518","name":"La Foire","ref":"way/259229395","radiusM":71.8,"clearanceM":15,"label":"La Foire","why":"closest to an excluded feature"},{"cityId":"gn-2396518","name":null,"ref":"way/323625638","radiusM":47.6,"clearanceM":15,"label":"way/323625638","why":"closest to an excluded feature"},{"cityId":"gn-2399697","name":null,"ref":"relation/15900924","radiusM":48.4,"clearanceM":15,"label":"relation/15900924","why":"closest to an excluded feature"},{"cityId":"gn-2399697","name":null,"ref":"way/1071302384","radiusM":47.3,"clearanceM":15,"label":"way/1071302384","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

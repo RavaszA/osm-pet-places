@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - TJ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Tajikistan (TJ)</h1>
+ <div>31 cities, 63 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-1220112","lat":38.3141,"lon":69.0378,"parks":[{"name":null,"ref":"way/751973162","center":[69.042452,38.320641],"radiusM":35.1},{"name":null,"ref":"way/751973161","center":[69.04325,38.320063],"radiusM":29.1}]},{"id":"gn-1220163","lat":37.8054,"lon":69.6452,"parks":[]},{"id":"gn-1220219","lat":37.7149,"lon":68.8346,"parks":[{"name":null,"ref":"way/747315547","center":[68.839783,37.711283],"radiusM":99.8},{"name":null,"ref":"way/747091030","center":[68.821098,37.72399],"radiusM":40.9}]},{"id":"gn-1220253","lat":39.9142,"lon":69.0033,"parks":[{"name":"Боғи Истироҳатӣ","ref":"way/522970338","center":[69.005667,39.902946],"radiusM":49.3}]},{"id":"gn-1220571","lat":39.7745,"lon":68.8093,"parks":[]},{"id":"gn-1220747","lat":37.8365,"lon":68.7776,"parks":[{"name":null,"ref":"way/520349619","center":[68.779671,37.838729],"radiusM":35.7},{"name":"Парк им. Рахмона Мурчаева","ref":"way/336968935","center":[68.779733,37.834108],"radiusM":53.8},{"name":null,"ref":"way/520790083","center":[68.758291,37.844868],"radiusM":33.5},{"name":"Парк Рудаки","ref":"way/380915635","center":[68.771231,37.840812],"radiusM":30.6},{"name":null,"ref":"way/520348652","center":[68.776724,37.838571],"radiusM":28.5}]},{"id":"gn-1220798","lat":39.4952,"lon":67.6093,"parks":[]},{"id":"gn-1220826","lat":37.4922,"lon":69.4036,"parks":[{"name":"Боги маркази","ref":"way/751322747","center":[69.400656,37.493448],"radiusM":92.1}]},{"id":"gn-1220855","lat":38.5563,"lon":69.0135,"parks":[]},{"id":"gn-1220905","lat":38.3892,"lon":69.3227,"parks":[]},{"id":"gn-1220981","lat":39.8815,"lon":69.1822,"parks":[]},{"id":"gn-1221194","lat":37.9146,"lon":69.7845,"parks":[{"name":"Боғи Роҳи оҳан","ref":"way/745476439","center":[69.773896,37.893516],"radiusM":89.7},{"name":null,"ref":"way/745476441","center":[69.773731,37.891228],"radiusM":83},{"name":null,"ref":"way/533011646","center":[69.775053,37.910875],"radiusM":74},{"name":"Боғи Сайдалӣ Вализода","ref":"way/744760810","center":[69.799227,37.914321],"radiusM":35.2},{"name":null,"ref":"way/745476442","center":[69.773798,37.889846],"radiusM":58.7},{"name":null,"ref":"way/1258107627","center":[69.804934,37.934995],"radiusM":35.5}]},{"id":"gn-1221259","lat":37.5882,"lon":68.6589,"parks":[{"name":null,"ref":"way/749603022","center":[68.656655,37.59304],"radiusM":60.1},{"name":null,"ref":"way/749605515","center":[68.649214,37.593624],"radiusM":41.4},{"name":null,"ref":"way/749625131","center":[68.650459,37.601868],"radiusM":29.5}]},{"id":"gn-1221328","lat":37.4904,"lon":71.5534,"parks":[]},{"id":"gn-1221614","lat":36.7248,"lon":71.6133,"parks":[]},{"id":"gn-1221714","lat":38.525,"lon":68.5512,"parks":[{"name":null,"ref":"way/42502364","center":[68.567829,38.503901],"radiusM":78.4}]},{"id":"gn-1221874","lat":38.5358,"lon":68.7791,"parks":[{"name":null,"ref":"relation/12931050","center":[68.822113,38.581604],"radiusM":123.4},{"name":"Боғи устод Рӯдакӣ","ref":"way/520892162","center":[68.784829,38.575672],"radiusM":117.9},{"name":null,"ref":"way/1167676790","center":[68.781913,38.589741],"radiusM":76.5},{"name":"Боги фарханг ва истирохати ба номи Абулкосим Фирдавси","ref":"relation/22660532","center":[68.756853,38.521984],"radiusM":137.7},{"name":null,"ref":"way/482719298","center":[68.84068,38.501212],"radiusM":85.8},{"name":"Парк Джавонон","ref":"way/538433193","center":[68.768723,38.590238],"radiusM":57.2},{"name":null,"ref":"way/482739140","center":[68.823321,38.485777],"radiusM":95.7},{"name":null,"ref":"way/27439083","center":[68.762851,38.576586],"radiusM":101.9},{"name":null,"ref":"way/27652050","center":[68.723941,38.51648],"radiusM":96.4},{"name":null,"ref":"way/482499990","center":[68.800086,38.489779],"radiusM":106.3}]},{"id":"gn-1221965","lat":38.0958,"lon":69.34,"parks":[]},{"id":"gn-1221970","lat":39.749,"lon":68.9957,"parks":[]},{"id":"gn-1221997","lat":37.6145,"lon":69.7053,"parks":[]},{"id":"gn-1222107","lat":38.4661,"lon":68.8053,"parks":[{"name":null,"ref":"way/482737855","center":[68.81369,38.477072],"radiusM":86.2},{"name":null,"ref":"way/482724664","center":[68.800037,38.475131],"radiusM":32.9},{"name":null,"ref":"way/482765430","center":[68.798347,38.470478],"radiusM":36.6},{"name":null,"ref":"way/482737859","center":[68.813815,38.479825],"radiusM":83.8},{"name":null,"ref":"way/482743807","center":[68.802651,38.477279],"radiusM":49.9},{"name":null,"ref":"way/482765420","center":[68.791272,38.471977],"radiusM":51.6},{"name":null,"ref":"way/482499985","center":[68.801896,38.488074],"radiusM":41.2},{"name":null,"ref":"way/482738964","center":[68.820275,38.484145],"radiusM":66},{"name":null,"ref":"way/482737766","center":[68.808906,38.474408],"radiusM":38.1},{"name":null,"ref":"way/482762601","center":[68.795864,38.472746],"radiusM":55.9}]},{"id":"gn-1222175","lat":37.4647,"lon":68.1695,"parks":[]},{"id":"gn-1282601","lat":38.5127,"lon":68.2316,"parks":[]},{"id":"gn-1514829","lat":40.5702,"lon":69.6418,"parks":[]},{"id":"gn-1514839","lat":40.1671,"lon":69.5016,"parks":[{"name":"Tsentral'nyy Gorodskoy Park","ref":"way/683272657","center":[69.489902,40.165446],"radiusM":89.4},{"name":null,"ref":"way/724286159","center":[69.492166,40.164309],"radiusM":29.9},{"name":null,"ref":"way/933344371","center":[69.489167,40.15591],"radiusM":33.2}]},{"id":"gn-1514879","lat":40.2826,"lon":69.6222,"parks":[{"name":"Наврузгох","ref":"way/546479632","center":[69.646786,40.295951],"radiusM":156.7},{"name":"Боги ботаникй","ref":"way/331249198","center":[69.641801,40.297122],"radiusM":153.6},{"name":"Маркази фарогати истирохатии Камоли Хучанди","ref":"way/517726595","center":[69.613396,40.287688],"radiusM":54.5},{"name":"Парк Победы","ref":"way/589554195","center":[69.603488,40.293482],"radiusM":77.3},{"name":"Дружба Народов","ref":"way/284197536","center":[69.639504,40.303418],"radiusM":74.7},{"name":null,"ref":"way/593617014","center":[69.614992,40.301135],"radiusM":34.8},{"name":"Боғи Рӯдакӣ","ref":"way/331022226","center":[69.624976,40.29033],"radiusM":34.1},{"name":null,"ref":"way/593617013","center":[69.613726,40.300839],"radiusM":30.5},{"name":null,"ref":"way/590316507","center":[69.61407,40.302073],"radiusM":41.1}]},{"id":"gn-1514883","lat":40.266,"lon":69.7959,"parks":[{"name":null,"ref":"way/589493735","center":[69.78276,40.261023],"radiusM":40.2},{"name":"Парк Темурмалик","ref":"way/1286562491","center":[69.803536,40.264341],"radiusM":66.5},{"name":null,"ref":"way/588782515","center":[69.78778,40.262676],"radiusM":29.6},{"name":null,"ref":"way/588782550","center":[69.793792,40.259576],"radiusM":30.5}]},{"id":"gn-1514891","lat":40.2941,"lon":70.4312,"parks":[{"name":"Ирам","ref":"way/244481164","center":[70.403331,40.28696],"radiusM":50.5}]},{"id":"gn-1514896","lat":40.1265,"lon":70.6253,"parks":[{"name":"Боғи фарҳангию фароғатӣ ба номи Сайфуддини Исфарангӣ","ref":"way/519474618","center":[70.621071,40.125862],"radiusM":79.6}]},{"id":"gn-1538311","lat":40.2342,"lon":69.6948,"parks":[{"name":"Нижний парк","ref":"way/388722219","center":[69.684603,40.233282],"radiusM":157.7},{"name":null,"ref":"way/388812296","center":[69.694689,40.231657],"radiusM":83.1},{"name":null,"ref":"way/1181357256","center":[69.697495,40.220899],"radiusM":28.8},{"name":null,"ref":"way/1181357254","center":[69.696705,40.220806],"radiusM":29.1}]},{"id":"gn-8416817","lat":37.6093,"lon":68.5809,"parks":[]}],"spot":[{"cityId":"gn-1220747","name":null,"ref":"way/520348652","radiusM":28.5,"clearanceM":15,"label":"way/520348652","why":"smallest radius"},{"cityId":"gn-1538311","name":null,"ref":"way/1181357256","radiusM":28.8,"clearanceM":15,"label":"way/1181357256","why":"smallest radius"},{"cityId":"gn-1220112","name":null,"ref":"way/751973161","radiusM":29.1,"clearanceM":15,"label":"way/751973161","why":"smallest radius"},{"cityId":"gn-1538311","name":null,"ref":"way/1181357254","radiusM":29.1,"clearanceM":15.8,"label":"way/1181357254","why":"smallest radius"},{"cityId":"gn-1221259","name":null,"ref":"way/749625131","radiusM":29.5,"clearanceM":15,"label":"way/749625131","why":"smallest radius"},{"cityId":"gn-1220112","name":null,"ref":"way/751973162","radiusM":35.1,"clearanceM":15,"label":"way/751973162","why":"closest to an excluded feature"},{"cityId":"gn-1220219","name":null,"ref":"way/747091030","radiusM":40.9,"clearanceM":15,"label":"way/747091030","why":"closest to an excluded feature"},{"cityId":"gn-1220219","name":null,"ref":"way/747315547","radiusM":99.8,"clearanceM":15,"label":"way/747315547","why":"closest to an excluded feature"},{"cityId":"gn-1220253","name":"Боғи Истироҳатӣ","ref":"way/522970338","radiusM":49.3,"clearanceM":15,"label":"Боғи Истироҳатӣ","why":"closest to an excluded feature"},{"cityId":"gn-1220747","name":"Парк Рудаки","ref":"way/380915635","radiusM":30.6,"clearanceM":15,"label":"Парк Рудаки","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

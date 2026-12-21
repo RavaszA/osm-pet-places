@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "country": "LA",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11244752": [
+      {"name":null,"center":[100.095841,20.341385],"radiusM":40.3,"source":"osm","ref":"way/1350378840"}
+    ],
+    "gn-1651944": [
+      {"name":null,"center":[102.553543,17.99505],"radiusM":177.2,"source":"osm","ref":"way/745475349"},
+      {"name":null,"center":[102.553543,17.99505],"radiusM":177.2,"source":"osm","ref":"relation/10298423"},
+      {"name":null,"center":[102.550097,18.001883],"radiusM":55.6,"source":"osm","ref":"way/747854823"},
+      {"name":null,"center":[102.602658,17.960493],"radiusM":157.3,"source":"osm","ref":"relation/20046437"},
+      {"name":null,"center":[102.550097,18.001883],"radiusM":55.6,"source":"osm","ref":"relation/10322491"},
+      {"name":"ສວນເຈົ້າອະນຸວົງ","center":[102.608494,17.961326],"radiusM":65.4,"source":"osm","ref":"relation/1376580"},
+      {"name":null,"center":[102.585078,17.965745],"radiusM":80.1,"source":"osm","ref":"relation/19988635"},
+      {"name":null,"center":[102.571993,17.977221],"radiusM":67.9,"source":"osm","ref":"way/745475367"},
+      {"name":null,"center":[102.571993,17.977221],"radiusM":67.9,"source":"osm","ref":"relation/10305456"},
+      {"name":null,"center":[102.563883,17.984964],"radiusM":60.8,"source":"osm","ref":"way/745475350"}
+    ],
+    "gn-1652203": [
+      {"name":null,"center":[104.045026,20.416707],"radiusM":65.2,"source":"osm","ref":"way/264101019"}
+    ],
+    "gn-1653316": [
+      {"name":null,"center":[104.766117,16.56955],"radiusM":39.6,"source":"osm","ref":"way/1292358815"},
+      {"name":"ສວນສາທາລະນະ ທ່ານໜູຮັກ ພູມສະຫວັນ","center":[104.746029,16.566901],"radiusM":65.3,"source":"osm","ref":"way/36328552"},
+      {"name":null,"center":[104.747661,16.578888],"radiusM":32.4,"source":"osm","ref":"way/1291983638"},
+      {"name":null,"center":[104.758333,16.558235],"radiusM":43.7,"source":"osm","ref":"relation/17698230"},
+      {"name":null,"center":[104.766471,16.571592],"radiusM":33.9,"source":"osm","ref":"way/1292358808"},
+      {"name":null,"center":[104.762498,16.570055],"radiusM":36.1,"source":"osm","ref":"way/1291998540"},
+      {"name":"ສວນສາທາລະນະ ທ່ານໄກສອນ ພົມວິຫານ","center":[104.744814,16.56631],"radiusM":40.6,"source":"osm","ref":"way/238987182"},
+      {"name":null,"center":[104.761296,16.571118],"radiusM":28.7,"source":"osm","ref":"way/1298348878"},
+      {"name":null,"center":[104.753536,16.57343],"radiusM":39.5,"source":"osm","ref":"way/1291983641"},
+      {"name":null,"center":[104.752017,16.56812],"radiusM":28.6,"source":"osm","ref":"way/1298495797"}
+    ],
+    "gn-1654379": [
+      {"name":null,"center":[105.810649,15.117317],"radiusM":100.7,"source":"osm","ref":"way/969692532"},
+      {"name":null,"center":[105.799091,15.114669],"radiusM":40.1,"source":"osm","ref":"way/1308807167"}
+    ],
+    "gn-1655078": [
+      {"name":null,"center":[101.983174,20.691707],"radiusM":36.5,"source":"osm","ref":"way/817782561"},
+      {"name":null,"center":[101.987558,20.697906],"radiusM":33.2,"source":"osm","ref":"way/817782559"}
+    ],
+    "gn-1655087": [
+      {"name":null,"center":[102.445989,18.910174],"radiusM":56.7,"source":"osm","ref":"way/1287049299"},
+      {"name":null,"center":[102.447304,18.93049],"radiusM":35.5,"source":"osm","ref":"way/1313225971"}
+    ],
+    "gn-1655107": [],
+    "gn-1655123": [
+      {"name":null,"center":[103.181059,19.455964],"radiusM":51.2,"source":"osm","ref":"way/1125306549"},
+      {"name":null,"center":[103.194751,19.444141],"radiusM":30.3,"source":"osm","ref":"way/150783665"},
+      {"name":null,"center":[103.211005,19.445956],"radiusM":39,"source":"osm","ref":"way/872158026"}
+    ],
+    "gn-1655140": [
+      {"name":null,"center":[103.664017,18.401067],"radiusM":55.9,"source":"osm","ref":"way/1311198406"},
+      {"name":null,"center":[103.658175,18.390283],"radiusM":40.4,"source":"osm","ref":"way/1311198344"},
+      {"name":null,"center":[103.659117,18.395448],"radiusM":30.8,"source":"osm","ref":"way/1311236260"},
+      {"name":null,"center":[103.657235,18.388191],"radiusM":34.9,"source":"osm","ref":"way/1311235218"},
+      {"name":null,"center":[103.659061,18.394152],"radiusM":28.4,"source":"osm","ref":"way/1311236259"},
+      {"name":null,"center":[103.662174,18.387162],"radiusM":34.7,"source":"osm","ref":"way/1311473418"},
+      {"name":null,"center":[103.657462,18.39404],"radiusM":30.1,"source":"osm","ref":"way/1311198343"}
+    ],
+    "gn-1655192": [],
+    "gn-1655199": [
+      {"name":null,"center":[104.830455,17.41136],"radiusM":32.6,"source":"osm","ref":"way/1312173734"},
+      {"name":null,"center":[104.831632,17.388687],"radiusM":36.9,"source":"osm","ref":"way/1309327964"}
+    ],
+    "gn-1655559": [
+      {"name":null,"center":[102.175768,19.912854],"radiusM":63.5,"source":"osm","ref":"relation/16158944"},
+      {"name":null,"center":[102.169881,19.905349],"radiusM":95.4,"source":"osm","ref":"way/1194711648"},
+      {"name":null,"center":[102.156679,19.895753],"radiusM":47,"source":"osm","ref":"way/1194709233"},
+      {"name":null,"center":[102.165676,19.900427],"radiusM":80,"source":"osm","ref":"way/1194709235"},
+      {"name":null,"center":[102.14959,19.892264],"radiusM":65.4,"source":"osm","ref":"way/1314760493"},
+      {"name":null,"center":[102.151621,19.892336],"radiusM":54.8,"source":"osm","ref":"way/1352299707"},
+      {"name":null,"center":[102.160917,19.897248],"radiusM":41.5,"source":"osm","ref":"way/1333781782"},
+      {"name":null,"center":[102.166462,19.903078],"radiusM":53.1,"source":"osm","ref":"way/1194709243"},
+      {"name":null,"center":[102.135662,19.892743],"radiusM":28.3,"source":"osm","ref":"relation/18406182"},
+      {"name":null,"center":[102.167278,19.903748],"radiusM":52.9,"source":"osm","ref":"way/1194709244"}
+    ],
+    "gn-1657897": [],
+    "gn-1658073": [],
+    "gn-1662589": [],
+    "gn-1663246": [],
+    "gn-1904391": [],
+    "gn-9948272": []
+  }
+}

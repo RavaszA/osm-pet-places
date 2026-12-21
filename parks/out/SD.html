@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - SD</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Sudan (SD)</h1>
+ <div>77 cities, 60 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-12493849","lat":13.3193,"lon":32.6132,"parks":[]},{"id":"gn-12809070","lat":13.8823,"lon":32.3771,"parks":[]},{"id":"gn-13132448","lat":13.334,"lon":34.0927,"parks":[]},{"id":"gn-13132449","lat":14.3973,"lon":35.8667,"parks":[]},{"id":"gn-13132450","lat":14.1078,"lon":34.092,"parks":[]},{"id":"gn-13132451","lat":14.7278,"lon":32.2693,"parks":[]},{"id":"gn-13132452","lat":13.4755,"lon":22.4853,"parks":[{"name":null,"ref":"way/1213379379","center":[22.474909,13.492062],"radiusM":88.2},{"name":null,"ref":"way/1198896960","center":[22.50506,13.488495],"radiusM":149.7},{"name":null,"ref":"way/1213382246","center":[22.474158,13.489987],"radiusM":66.3},{"name":null,"ref":"way/1213382245","center":[22.467802,13.49052],"radiusM":77.8},{"name":null,"ref":"way/1213379378","center":[22.475123,13.493558],"radiusM":32.8},{"name":null,"ref":"way/1194092644","center":[22.480156,13.470506],"radiusM":76.1},{"name":null,"ref":"way/1213379377","center":[22.478014,13.49183],"radiusM":72.4},{"name":null,"ref":"way/1194074077","center":[22.494049,13.487288],"radiusM":43.4}]},{"id":"gn-13132453","lat":12.4388,"lon":25.5811,"parks":[]},{"id":"gn-363417","lat":19.1816,"lon":30.4769,"parks":[]},{"id":"gn-363533","lat":12.9092,"lon":23.4706,"parks":[{"name":null,"ref":"way/376153526","center":[23.472015,12.906049],"radiusM":77.5},{"name":null,"ref":"way/376153523","center":[23.472756,12.900767],"radiusM":36.4},{"name":null,"ref":"way/376153522","center":[23.469217,12.91411],"radiusM":51.6},{"name":null,"ref":"way/375377657","center":[23.469814,12.903939],"radiusM":29.1},{"name":null,"ref":"way/376153520","center":[23.46853,12.911732],"radiusM":31.8}]},{"id":"gn-364103","lat":14.4012,"lon":33.5199,"parks":[]},{"id":"gn-364132","lat":21.7958,"lon":31.3713,"parks":[]},{"id":"gn-364621","lat":13.3167,"lon":33.7667,"parks":[]},{"id":"gn-364706","lat":12.9061,"lon":31.2158,"parks":[]},{"id":"gn-365137","lat":15.6445,"lon":32.4777,"parks":[{"name":"Omdurman Alkobra","ref":"way/197978341","center":[32.478807,15.668006],"radiusM":136.8},{"name":"Khalifa Square","ref":"way/192533464","center":[32.487235,15.64003],"radiusM":88.4},{"name":"منتزه المقرن العائلي","ref":"way/5986064","center":[32.494201,15.613111],"radiusM":64.5},{"name":"Botanical Garden","ref":"way/181641722","center":[32.508709,15.601676],"radiusM":83.1},{"name":"May Gardens","ref":"way/176254136","center":[32.506431,15.606267],"radiusM":71.9},{"name":null,"ref":"way/955300406","center":[32.506175,15.604363],"radiusM":84.7},{"name":"حديقه البحيرة","ref":"way/176311998","center":[32.49844,15.642408],"radiusM":72.2}]},{"id":"gn-365641","lat":11.0904,"lon":24.5302,"parks":[]},{"id":"gn-366323","lat":18.4254,"lon":37.729,"parks":[]},{"id":"gn-366426","lat":13.0167,"lon":31.8667,"parks":[]},{"id":"gn-366846","lat":18.8405,"lon":36.8351,"parks":[]},{"id":"gn-366847","lat":13.1483,"lon":33.9312,"parks":[]},{"id":"gn-367308","lat":16.6915,"lon":33.4341,"parks":[]},{"id":"gn-367544","lat":19.1059,"lon":37.3321,"parks":[{"name":null,"ref":"way/167276885","center":[37.328375,19.105482],"radiusM":43.1}]},{"id":"gn-367644","lat":13.5691,"lon":33.5672,"parks":[]},{"id":"gn-367972","lat":14.7597,"lon":33.3675,"parks":[]},{"id":"gn-368230","lat":11.3,"lon":23.8833,"parks":[{"name":null,"ref":"way/1374854667","center":[23.862655,11.28925],"radiusM":57.9}]},{"id":"gn-368277","lat":13.1809,"lon":32.74,"parks":[]},{"id":"gn-369004","lat":12.0489,"lon":24.8807,"parks":[{"name":null,"ref":"way/1320822785","center":[24.888204,12.006448],"radiusM":56.7}]},{"id":"gn-370181","lat":14.1333,"lon":25.55,"parks":[{"name":null,"ref":"way/176530081","center":[25.551042,14.140816],"radiusM":31.6}]},{"id":"gn-370838","lat":13.4167,"lon":33.6667,"parks":[]},{"id":"gn-371745","lat":14.2,"lon":24.6667,"parks":[]},{"id":"gn-371760","lat":13.1629,"lon":32.6635,"parks":[]},{"id":"gn-371870","lat":18.55,"lon":31.85,"parks":[]},{"id":"gn-372386","lat":14.0361,"lon":33.1712,"parks":[]},{"id":"gn-372527","lat":14.9667,"lon":35.9167,"parks":[]},{"id":"gn-372753","lat":15.451,"lon":36.4,"parks":[{"name":null,"ref":"way/620148777","center":[36.382477,15.446234],"radiusM":33.1},{"name":"Repulic Square","ref":"way/218567637","center":[36.405881,15.455481],"radiusM":49.9}]},{"id":"gn-372773","lat":12.5097,"lon":24.2852,"parks":[]},{"id":"gn-373141","lat":11.0111,"lon":29.7183,"parks":[]},{"id":"gn-373198","lat":13.65,"lon":24.0833,"parks":[]},{"id":"gn-373296","lat":18.9533,"lon":36.8336,"parks":[]},{"id":"gn-374272","lat":15.3302,"lon":35.5985,"parks":[{"name":null,"ref":"way/428472608","center":[35.593008,15.34035],"radiusM":44.7}]},{"id":"gn-374866","lat":12.15,"lon":27.35,"parks":[]},{"id":"gn-376332","lat":13.5167,"lon":35.7667,"parks":[]},{"id":"gn-376450","lat":12.05,"lon":29.65,"parks":[]},{"id":"gn-377039","lat":19.6175,"lon":37.2164,"parks":[{"name":"منتزه لونا","ref":"way/126428900","center":[37.221835,19.61516],"radiusM":109.6},{"name":"منتزه الشهيد","ref":"way/126428909","center":[37.214594,19.618916],"radiusM":40.1}]},{"id":"gn-377108","lat":10.8583,"lon":25.1592,"parks":[]},{"id":"gn-377690","lat":18.0216,"lon":33.983,"parks":[]},{"id":"gn-377724","lat":13.7,"lon":30.3667,"parks":[]},{"id":"gn-377962","lat":11.3333,"lon":27.8,"parks":[]},{"id":"gn-378231","lat":17.7022,"lon":33.9864,"parks":[]},{"id":"gn-378271","lat":13.3167,"lon":33.8833,"parks":[]},{"id":"gn-378459","lat":11.8659,"lon":34.3869,"parks":[]},{"id":"gn-378493","lat":12.7167,"lon":30.65,"parks":[]},{"id":"gn-378699","lat":12.7,"lon":28.4333,"parks":[]},{"id":"gn-379003","lat":13.1842,"lon":30.2167,"parks":[]},{"id":"gn-379014","lat":14.8648,"lon":32.3668,"parks":[]},{"id":"gn-379062","lat":14.0349,"lon":35.3834,"parks":[]},{"id":"gn-379102","lat":11.0333,"lon":27.7333,"parks":[]},{"id":"gn-379149","lat":14.2459,"lon":32.9891,"parks":[{"name":null,"ref":"way/1100938055","center":[32.986189,14.244239],"radiusM":37.4}]},{"id":"gn-379251","lat":15.6493,"lon":32.5346,"parks":[{"name":null,"ref":"way/132668940","center":[32.559512,15.602227],"radiusM":97.8},{"name":null,"ref":"way/493488329","center":[32.557012,15.603608],"radiusM":32.1}]},{"id":"gn-379252","lat":15.5518,"lon":32.5324,"parks":[{"name":"الحديقة العالمية","ref":"way/487390129","center":[32.552594,15.555808],"radiusM":87},{"name":"الساحة الخضراء","ref":"way/172426147","center":[32.554596,15.563953],"radiusM":135},{"name":null,"ref":"way/1351953240","center":[32.513686,15.458359],"radiusM":119.9},{"name":null,"ref":"way/1576623207","center":[32.570777,15.508798],"radiusM":111.4},{"name":"Al Riyadh Family Park","ref":"relation/16100659","center":[32.557486,15.573234],"radiusM":66.9},{"name":"National Camping","ref":"way/329872885","center":[32.571101,15.523685],"radiusM":34.5},{"name":"ميدان المولد الخرطوم","ref":"way/156537434","center":[32.523187,15.580377],"radiusM":84.5}]},{"id":"gn-379302","lat":13.4748,"lon":22.4574,"parks":[{"name":null,"ref":"way/1197743326","center":[22.450906,13.48776],"radiusM":328.1},{"name":null,"ref":"way/1198049858","center":[22.454598,13.493146],"radiusM":180.3},{"name":null,"ref":"way/1198089745","center":[22.446205,13.491384],"radiusM":165.7},{"name":null,"ref":"way/1198143142","center":[22.445893,13.499142],"radiusM":196},{"name":null,"ref":"way/1198089736","center":[22.431606,13.494366],"radiusM":138.1},{"name":null,"ref":"way/1198047574","center":[22.465799,13.488557],"radiusM":39.1},{"name":null,"ref":"way/1213383387","center":[22.470789,13.493567],"radiusM":125},{"name":null,"ref":"way/1198143141","center":[22.442512,13.498865],"radiusM":109.6},{"name":null,"ref":"way/1198047585","center":[22.458535,13.488743],"radiusM":95.1}]},{"id":"gn-379303","lat":13.4526,"lon":22.4473,"parks":[{"name":null,"ref":"way/1197721447","center":[22.457719,13.472242],"radiusM":34},{"name":null,"ref":"way/1186485252","center":[22.461598,13.470301],"radiusM":58},{"name":null,"ref":"way/1186485250","center":[22.460063,13.471623],"radiusM":58.1},{"name":null,"ref":"way/1194094179","center":[22.467182,13.467893],"radiusM":40},{"name":null,"ref":"way/1198141192","center":[22.445645,13.477838],"radiusM":33.9},{"name":null,"ref":"way/1186484261","center":[22.459416,13.456835],"radiusM":37.5}]},{"id":"gn-379406","lat":14.9398,"lon":33.234,"parks":[]},{"id":"gn-379416","lat":13.4167,"lon":34.6333,"parks":[]},{"id":"gn-379427","lat":14.7526,"lon":33.2984,"parks":[]},{"id":"gn-379535","lat":11.7329,"lon":28.3579,"parks":[]},{"id":"gn-379555","lat":13.6279,"lon":25.3494,"parks":[{"name":null,"ref":"way/1432077620","center":[25.321842,13.649761],"radiusM":33.1},{"name":null,"ref":"way/896241550","center":[25.339459,13.634043],"radiusM":29.6}]},{"id":"gn-379630","lat":18.262,"lon":33.9081,"parks":[]},{"id":"gn-380129","lat":14.0012,"lon":32.3116,"parks":[]},{"id":"gn-380148","lat":11.4619,"lon":26.1258,"parks":[]},{"id":"gn-380151","lat":13.2,"lon":34.1667,"parks":[]},{"id":"gn-380173","lat":17.599,"lon":33.9721,"parks":[]},{"id":"gn-380174","lat":11.7891,"lon":34.3592,"parks":[]},{"id":"gn-380308","lat":9.5953,"lon":28.4349,"parks":[{"name":null,"ref":"way/1239660160","center":[28.43502,9.584068],"radiusM":61.1},{"name":null,"ref":"way/1239660162","center":[28.438775,9.579039],"radiusM":59},{"name":null,"ref":"way/1239660161","center":[28.438562,9.583513],"radiusM":43.2}]},{"id":"gn-380348","lat":12.35,"lon":29.25,"parks":[]},{"id":"gn-380757","lat":11.4562,"lon":31.2285,"parks":[]},{"id":"gn-8504621","lat":11.2754,"lon":25.1403,"parks":[{"name":null,"ref":"way/250627957","center":[25.13066,11.275372],"radiusM":336.6}]}],"spot":[{"cityId":"gn-363533","name":null,"ref":"way/375377657","radiusM":29.1,"clearanceM":15,"label":"way/375377657","why":"smallest radius"},{"cityId":"gn-379555","name":null,"ref":"way/896241550","radiusM":29.6,"clearanceM":25.5,"label":"way/896241550","why":"smallest radius"},{"cityId":"gn-370181","name":null,"ref":"way/176530081","radiusM":31.6,"clearanceM":38.9,"label":"way/176530081","why":"smallest radius"},{"cityId":"gn-363533","name":null,"ref":"way/376153520","radiusM":31.8,"clearanceM":15,"label":"way/376153520","why":"smallest radius"},{"cityId":"gn-379251","name":null,"ref":"way/493488329","radiusM":32.1,"clearanceM":15,"label":"way/493488329","why":"smallest radius"},{"cityId":"gn-372753","name":null,"ref":"way/620148777","radiusM":33.1,"clearanceM":14.9,"label":"way/620148777","why":"closest to an excluded feature"},{"cityId":"gn-13132452","name":null,"ref":"way/1194074077","radiusM":43.4,"clearanceM":15,"label":"way/1194074077","why":"closest to an excluded feature"},{"cityId":"gn-13132452","name":null,"ref":"way/1213379377","radiusM":72.4,"clearanceM":15,"label":"way/1213379377","why":"closest to an excluded feature"},{"cityId":"gn-13132452","name":null,"ref":"way/1213379378","radiusM":32.8,"clearanceM":15,"label":"way/1213379378","why":"closest to an excluded feature"},{"cityId":"gn-13132452","name":null,"ref":"way/1213379379","radiusM":88.2,"clearanceM":15,"label":"way/1213379379","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

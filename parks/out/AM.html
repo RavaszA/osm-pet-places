@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - AM</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Armenia (AM)</h1>
+ <div>19 cities, 77 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-174875","lat":39.2076,"lon":46.4068,"parks":[{"name":"Central Park","ref":"way/240258814","center":[46.404402,39.207897],"radiusM":37.9}]},{"id":"gn-174895","lat":39.5111,"lon":46.3417,"parks":[{"name":null,"ref":"way/915073668","center":[46.342899,39.500444],"radiusM":56},{"name":"Parc de Vienne","ref":"way/369870781","center":[46.342856,39.505317],"radiusM":40.6},{"name":null,"ref":"way/915073647","center":[46.338206,39.507174],"radiusM":40.8},{"name":"Հաղթանակի զբոսայգի","ref":"way/364734305","center":[46.337863,39.512174],"radiusM":45},{"name":null,"ref":"way/915073645","center":[46.338025,39.509621],"radiusM":39.4},{"name":null,"ref":"way/915073635","center":[46.340668,39.510592],"radiusM":34.6},{"name":null,"ref":"way/915076637","center":[46.333361,39.516058],"radiusM":34.5},{"name":null,"ref":"way/915073648","center":[46.33686,39.506589],"radiusM":35.8},{"name":null,"ref":"way/915073646","center":[46.336831,39.508984],"radiusM":32},{"name":null,"ref":"way/915076620","center":[46.337696,39.518669],"radiusM":40}]},{"id":"gn-174979","lat":39.9548,"lon":44.5487,"parks":[{"name":null,"ref":"way/257131696","center":[44.530813,39.957689],"radiusM":47.9},{"name":null,"ref":"way/619871121","center":[44.547377,39.956857],"radiusM":37.4},{"name":null,"ref":"way/257131228","center":[44.53005,39.956546],"radiusM":33.4}]},{"id":"gn-174991","lat":39.8549,"lon":44.6947,"parks":[{"name":null,"ref":"way/108359982","center":[44.696162,39.855964],"radiusM":63.3}]},{"id":"gn-616052","lat":40.1777,"lon":44.5126,"parks":[{"name":"Ծիծեռնակաբերդ","ref":"relation/1627860","center":[44.490349,40.184402],"radiusM":83.8},{"name":"Երևանի բուսաբանական այգի","ref":"relation/15789185","center":[44.554767,40.214632],"radiusM":142.2},{"name":"Էրեբունի արգելոց","ref":"relation/7848644","center":[44.610117,40.14804],"radiusM":264.3},{"name":"Հաղթանակի զբոսայգի","ref":"way/28321440","center":[44.526616,40.195035],"radiusM":63.5},{"name":null,"ref":"way/687796000","center":[44.461569,40.169654],"radiusM":112.5},{"name":"Լիոնի այգի","ref":"way/32402461","center":[44.530131,40.153432],"radiusM":34.8},{"name":"Թումանյանի այգի","ref":"relation/15750525","center":[44.479673,40.195304],"radiusM":34.2},{"name":"Կոմիտասի անվան զբոսայգի և պանթեոն","ref":"way/57880950","center":[44.502444,40.161218],"radiusM":62.8},{"name":"Օղակաձև զբոսայգի (way/31823591)","ref":"way/31823591","center":[44.523991,40.178455],"radiusM":30.3},{"name":null,"ref":"way/406661539","center":[44.455379,40.179466],"radiusM":48.4}]},{"id":"gn-616062","lat":40.1656,"lon":44.2946,"parks":[{"name":"\"Antar\"","ref":"way/584359365","center":[44.286281,40.155608],"radiusM":97.1},{"name":null,"ref":"way/881403437","center":[44.308508,40.167846],"radiusM":44.7},{"name":null,"ref":"way/727239703","center":[44.27822,40.163411],"radiusM":31.6},{"name":null,"ref":"way/386444606","center":[44.292456,40.179064],"radiusM":28.5},{"name":null,"ref":"way/194252621","center":[44.304486,40.168006],"radiusM":29.6},{"name":null,"ref":"way/543881093","center":[44.280214,40.172486],"radiusM":34.1}]},{"id":"gn-616250","lat":40.548,"lon":44.9531,"parks":[{"name":"Սևան ազգային պարկ","ref":"relation/7845661","center":[44.969674,40.539033],"radiusM":203.2},{"name":null,"ref":"way/1369193267","center":[44.947827,40.541723],"radiusM":264.6},{"name":"Սևանի բուսաբանական այգի","ref":"relation/21096571","center":[44.970486,40.556644],"radiusM":46},{"name":null,"ref":"way/521708872","center":[44.936157,40.536666],"radiusM":52.4},{"name":null,"ref":"way/521708871","center":[44.934018,40.53702],"radiusM":58.2},{"name":null,"ref":"way/521708868","center":[44.937064,40.535164],"radiusM":50.4},{"name":null,"ref":"way/1369193263","center":[44.955513,40.542996],"radiusM":36.1},{"name":null,"ref":"way/521723880","center":[44.96675,40.542558],"radiusM":28.3},{"name":null,"ref":"way/521708869","center":[44.93528,40.535549],"radiusM":35.5}]},{"id":"gn-616435","lat":40.066,"lon":44.4367,"parks":[{"name":null,"ref":"way/257133596","center":[44.451293,40.080339],"radiusM":71.3},{"name":null,"ref":"way/257133285","center":[44.452626,40.078571],"radiusM":51.7},{"name":null,"ref":"way/257133286","center":[44.454187,40.079413],"radiusM":42.5},{"name":null,"ref":"way/257133283","center":[44.453914,40.080544],"radiusM":42.5}]},{"id":"gn-616530","lat":40.8074,"lon":44.497,"parks":[{"name":"Բուսաբանական այգի","ref":"way/185542924","center":[44.48726,40.794041],"radiusM":103.6},{"name":null,"ref":"way/1410922005","center":[44.514455,40.820093],"radiusM":117},{"name":null,"ref":"way/1410922006","center":[44.507685,40.821453],"radiusM":81.7},{"name":"Սայաթ-Նովայի այգի","ref":"way/185543350","center":[44.491558,40.805154],"radiusM":65.8},{"name":"Քիմ գործարանի այգի","ref":"relation/16262397","center":[44.475817,40.813415],"radiusM":58.4},{"name":"Հրանտ Մաթևոսյանի անվան այգի (Երկաթուղայինների այգի)","ref":"way/185544031","center":[44.485934,40.814541],"radiusM":57.2}]},{"id":"gn-616599","lat":40.354,"lon":45.1239,"parks":[{"name":null,"ref":"way/641649811","center":[45.128975,40.363371],"radiusM":45.3},{"name":null,"ref":"way/1212053005","center":[45.12357,40.351163],"radiusM":49.9}]},{"id":"gn-616627","lat":40.8804,"lon":45.1478,"parks":[]},{"id":"gn-616629","lat":40.5169,"lon":44.7559,"parks":[{"name":null,"ref":"way/294837020","center":[44.751961,40.502255],"radiusM":77},{"name":null,"ref":"way/569537894","center":[44.770407,40.5348],"radiusM":36.6}]},{"id":"gn-616631","lat":40.1555,"lon":44.0388,"parks":[{"name":null,"ref":"way/148499979","center":[44.033491,40.147034],"radiusM":54.7},{"name":null,"ref":"way/413579835","center":[44.039279,40.156198],"radiusM":36.9}]},{"id":"gn-616635","lat":40.7931,"lon":43.8464,"parks":[{"name":"Բարեկամության այգի","ref":"way/976550971","center":[43.853247,40.805213],"radiusM":64.4},{"name":"Գյումրիի կենտրոնական զբոսայգի","ref":"way/128747361","center":[43.835336,40.784435],"radiusM":72.7},{"name":"Բագրատունյաց այգի","ref":"way/97084626","center":[43.845746,40.787769],"radiusM":36.9},{"name":null,"ref":"way/141629406","center":[43.843686,40.799956],"radiusM":35.1}]},{"id":"gn-616752","lat":40.7404,"lon":44.8634,"parks":[{"name":"Դիլիջան ազգային պարկ","ref":"relation/7594000","center":[44.848663,40.719285],"radiusM":148.5},{"name":null,"ref":"way/1373494169","center":[44.834579,40.73906],"radiusM":37.1}]},{"id":"gn-616785","lat":40.4029,"lon":44.6445,"parks":[{"name":"Charentsavan central park","ref":"way/565136009","center":[44.642604,40.406969],"radiusM":111.1},{"name":null,"ref":"way/565135996","center":[44.655885,40.405252],"radiusM":88.4}]},{"id":"gn-616877","lat":40.2976,"lon":44.3615,"parks":[{"name":null,"ref":"way/1155707587","center":[44.359329,40.288056],"radiusM":58.8},{"name":null,"ref":"way/551159101","center":[44.361411,40.289015],"radiusM":50.7},{"name":null,"ref":"way/542720844","center":[44.366906,40.307293],"radiusM":31.3},{"name":null,"ref":"way/1234466136","center":[44.355513,40.281605],"radiusM":32.5}]},{"id":"gn-616887","lat":40.6192,"lon":43.9721,"parks":[{"name":"Բարեկամության այգի","ref":"way/345592492","center":[43.957098,40.625179],"radiusM":78.4},{"name":"Արթիկի Գագարինի անվ. քաղաքային զբոսայգի","ref":"way/237954377","center":[43.968277,40.617703],"radiusM":29}]},{"id":"gn-617026","lat":40.2717,"lon":44.6334,"parks":[{"name":null,"ref":"way/207851042","center":[44.625697,40.2746],"radiusM":56.2},{"name":null,"ref":"way/207838780","center":[44.629831,40.279531],"radiusM":45.1},{"name":null,"ref":"way/610007418","center":[44.624252,40.286966],"radiusM":33.3},{"name":"Աբովյանի քաղաքապետարանի այգի","ref":"way/207838779","center":[44.627115,40.277522],"radiusM":43.7},{"name":null,"ref":"way/499592167","center":[44.628566,40.279975],"radiusM":42.6},{"name":null,"ref":"way/499716265","center":[44.63265,40.284122],"radiusM":46},{"name":null,"ref":"way/207838777","center":[44.631308,40.276585],"radiusM":28.1}]}],"spot":[{"cityId":"gn-617026","name":null,"ref":"way/207838777","radiusM":28.1,"clearanceM":72.4,"label":"way/207838777","why":"smallest radius"},{"cityId":"gn-616250","name":null,"ref":"way/521723880","radiusM":28.3,"clearanceM":15,"label":"way/521723880","why":"smallest radius"},{"cityId":"gn-616062","name":null,"ref":"way/386444606","radiusM":28.5,"clearanceM":51.8,"label":"way/386444606","why":"smallest radius"},{"cityId":"gn-616887","name":"Արթիկի Գագարինի անվ. քաղաքային զբոսայգի","ref":"way/237954377","radiusM":29,"clearanceM":15,"label":"Արթիկի Գագարինի անվ. քաղաքային զբոսայգի","why":"smallest radius"},{"cityId":"gn-616062","name":null,"ref":"way/194252621","radiusM":29.6,"clearanceM":15,"label":"way/194252621","why":"smallest radius"},{"cityId":"gn-616250","name":null,"ref":"way/1369193267","radiusM":264.6,"clearanceM":14.9,"label":"way/1369193267","why":"closest to an excluded feature"},{"cityId":"gn-174875","name":"Central Park","ref":"way/240258814","radiusM":37.9,"clearanceM":15,"label":"Central Park","why":"closest to an excluded feature"},{"cityId":"gn-174895","name":"Հաղթանակի զբոսայգի","ref":"way/364734305","radiusM":45,"clearanceM":15,"label":"Հաղթանակի զբոսայգի","why":"closest to an excluded feature"},{"cityId":"gn-174895","name":"Parc de Vienne","ref":"way/369870781","radiusM":40.6,"clearanceM":15,"label":"Parc de Vienne","why":"closest to an excluded feature"},{"cityId":"gn-174895","name":null,"ref":"way/915073647","radiusM":40.8,"clearanceM":15,"label":"way/915073647","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

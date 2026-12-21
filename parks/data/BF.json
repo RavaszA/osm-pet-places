@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "country": "BF",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-10342754": [],
+    "gn-12217144": [],
+    "gn-12640343": [
+      {"name":null,"center":[-0.006819,11.121327],"radiusM":36.8,"source":"osm","ref":"way/567465018"}
+    ],
+    "gn-12640344": [],
+    "gn-2353197": [],
+    "gn-2353257": [
+      {"name":null,"center":[-1.278886,12.56749],"radiusM":122.2,"source":"osm","ref":"way/309205712"}
+    ],
+    "gn-2353332": [],
+    "gn-2353436": [],
+    "gn-2353670": [],
+    "gn-2353688": [],
+    "gn-2354176": [],
+    "gn-2354265": [
+      {"name":null,"center":[-2.886805,12.764468],"radiusM":140.6,"source":"osm","ref":"way/394230449"},
+      {"name":null,"center":[-2.895518,12.760496],"radiusM":32.5,"source":"osm","ref":"way/375802637"}
+    ],
+    "gn-2354340": [],
+    "gn-2354349": [],
+    "gn-2354351": [],
+    "gn-2354675": [],
+    "gn-2355404": [],
+    "gn-2355869": [],
+    "gn-2355886": [],
+    "gn-2356136": [],
+    "gn-2356157": [],
+    "gn-2356228": [],
+    "gn-2356300": [
+      {"name":null,"center":[-0.407605,12.262326],"radiusM":74.3,"source":"osm","ref":"way/442029138"}
+    ],
+    "gn-2356454": [
+      {"name":"Place Nemaro","center":[-1.146907,11.168304],"radiusM":41.7,"source":"osm","ref":"way/616341150"},
+      {"name":null,"center":[-1.163147,11.164178],"radiusM":30.5,"source":"osm","ref":"way/313518361"}
+    ],
+    "gn-2356467": [],
+    "gn-2356765": [],
+    "gn-2357043": [
+      {"name":"Place de la Nation","center":[-2.417056,13.576284],"radiusM":66.9,"source":"osm","ref":"way/241542548"}
+    ],
+    "gn-2357048": [
+      {"name":"Complexe Présidentiel de Kosyam","center":[-1.505869,12.28927],"radiusM":117.7,"source":"osm","ref":"relation/14442504"},
+      {"name":null,"center":[-1.501019,12.311954],"radiusM":83.2,"source":"osm","ref":"relation/14428755"},
+      {"name":null,"center":[-1.595451,12.314396],"radiusM":91.9,"source":"osm","ref":"way/157393571"},
+      {"name":null,"center":[-1.57758,12.416182],"radiusM":87.3,"source":"osm","ref":"way/157157182"},
+      {"name":null,"center":[-1.592426,12.404093],"radiusM":118.7,"source":"osm","ref":"way/803841282"},
+      {"name":null,"center":[-1.562077,12.380288],"radiusM":44.5,"source":"osm","ref":"relation/4276929"},
+      {"name":null,"center":[-1.566315,12.38349],"radiusM":62.6,"source":"osm","ref":"way/317365262"},
+      {"name":"ASECNA-DGAC","center":[-1.523524,12.349127],"radiusM":46.6,"source":"osm","ref":"way/30745825"},
+      {"name":null,"center":[-1.581885,12.349873],"radiusM":70,"source":"osm","ref":"way/30714354"},
+      {"name":null,"center":[-1.570126,12.393264],"radiusM":64.1,"source":"osm","ref":"way/317373077"}
+    ],
+    "gn-2357062": [],
+    "gn-2357109": [],
+    "gn-2357163": [
+      {"name":null,"center":[-3.875298,12.73491],"radiusM":28.1,"source":"osm","ref":"way/942254436"}
+    ],
+    "gn-2357371": [
+      {"name":null,"center":[-4.915584,10.26986],"radiusM":39.2,"source":"osm","ref":"way/924545480"}
+    ],
+    "gn-2357487": [],
+    "gn-2357931": [],
+    "gn-2358100": [
+      {"name":null,"center":[-1.074614,11.676807],"radiusM":36.2,"source":"osm","ref":"way/655143623"}
+    ],
+    "gn-2358382": [
+      {"name":null,"center":[-2.089389,11.106157],"radiusM":66.2,"source":"osm","ref":"way/344277834"},
+      {"name":null,"center":[-2.087602,11.110382],"radiusM":30.4,"source":"osm","ref":"way/565577494"}
+    ],
+    "gn-2358738": [],
+    "gn-2358898": [],
+    "gn-2358946": [
+      {"name":null,"center":[-2.382977,12.252406],"radiusM":64.1,"source":"osm","ref":"way/269247714"},
+      {"name":null,"center":[-2.368815,12.252536],"radiusM":40.8,"source":"osm","ref":"way/343432704"},
+      {"name":null,"center":[-2.346739,12.272746],"radiusM":53.6,"source":"osm","ref":"way/1007417448"},
+      {"name":null,"center":[-2.384377,12.255053],"radiusM":40.6,"source":"osm","ref":"way/286108058"}
+    ],
+    "gn-2359042": [],
+    "gn-2359142": [],
+    "gn-2359227": [],
+    "gn-2359317": [],
+    "gn-2359495": [],
+    "gn-2359608": [],
+    "gn-2359695": [],
+    "gn-2360073": [],
+    "gn-2360238": [],
+    "gn-2360541": [],
+    "gn-2360615": [],
+    "gn-2360620": [
+      {"name":null,"center":[-3.166299,10.328411],"radiusM":75.2,"source":"osm","ref":"way/1079622389"},
+      {"name":null,"center":[-3.171344,10.348894],"radiusM":83.2,"source":"osm","ref":"way/1079838818"},
+      {"name":null,"center":[-3.170447,10.345342],"radiusM":96.9,"source":"osm","ref":"way/1135989521"},
+      {"name":null,"center":[-3.179142,10.342104],"radiusM":87.9,"source":"osm","ref":"way/1079837974"},
+      {"name":null,"center":[-3.165016,10.335492],"radiusM":66.8,"source":"osm","ref":"way/1081933869"},
+      {"name":null,"center":[-3.170343,10.319454],"radiusM":41.1,"source":"osm","ref":"way/1080996749"},
+      {"name":null,"center":[-3.179625,10.345303],"radiusM":35,"source":"osm","ref":"way/1086178057"},
+      {"name":null,"center":[-3.170081,10.320724],"radiusM":45.2,"source":"osm","ref":"way/1080996748"},
+      {"name":null,"center":[-3.171092,10.342292],"radiusM":49,"source":"osm","ref":"way/1082249517"},
+      {"name":null,"center":[-3.169597,10.322596],"radiusM":36.7,"source":"osm","ref":"way/1079674830"}
+    ],
+    "gn-2360626": [],
+    "gn-2360855": [],
+    "gn-2360886": [],
+    "gn-2361082": [],
+    "gn-2361177": [
+      {"name":null,"center":[-1.640314,14.081496],"radiusM":43,"source":"osm","ref":"way/756179165"}
+    ],
+    "gn-2361342": [],
+    "gn-2361373": [],
+    "gn-2361477": [],
+    "gn-2361586": [
+      {"name":null,"center":[-3.064352,11.143549],"radiusM":59,"source":"osm","ref":"way/334104425"},
+      {"name":null,"center":[-3.061232,11.15297],"radiusM":55.8,"source":"osm","ref":"way/348711684"}
+    ],
+    "gn-2361778": [],
+    "gn-2361845": [],
+    "gn-2361853": [],
+    "gn-2361946": [],
+    "gn-2362150": [],
+    "gn-2362323": [
+      {"name":null,"center":[-0.139261,12.976239],"radiusM":99.7,"source":"osm","ref":"way/381178482"},
+      {"name":null,"center":[-0.139413,12.974757],"radiusM":52.3,"source":"osm","ref":"way/381178528"}
+    ],
+    "gn-2362344": [
+      {"name":null,"center":[-4.29737,11.156943],"radiusM":257,"source":"osm","ref":"way/284314843"},
+      {"name":null,"center":[-4.33129,11.190716],"radiusM":72.5,"source":"osm","ref":"way/973191445"},
+      {"name":null,"center":[-4.339661,11.183484],"radiusM":77.3,"source":"osm","ref":"way/361627542"},
+      {"name":null,"center":[-4.271149,11.160407],"radiusM":42.2,"source":"osm","ref":"way/343175566"},
+      {"name":null,"center":[-4.359221,11.189768],"radiusM":56.2,"source":"osm","ref":"way/975398462"},
+      {"name":null,"center":[-4.358986,11.172457],"radiusM":48,"source":"osm","ref":"way/977880111"},
+      {"name":null,"center":[-4.347667,11.178346],"radiusM":48.1,"source":"osm","ref":"way/975401366"}
+    ],
+    "gn-2362376": [],
+    "gn-2362626": [],
+    "gn-2362669": [],
+    "gn-2362740": [],
+    "gn-2362909": [],
+    "gn-2362970": [],
+    "gn-2363174": []
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "country": "CM",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2220853": [],
+    "gn-2220957": [
+      {"name":"Forêt Urbaine N°3","center":[11.507589,3.90356],"radiusM":246.4,"source":"osm","ref":"relation/13486453"},
+      {"name":"Palais présidentiel","center":[11.518219,3.910831],"radiusM":92.9,"source":"osm","ref":"relation/2890684"},
+      {"name":null,"center":[11.521469,3.829547],"radiusM":72.6,"source":"osm","ref":"way/1305987601"},
+      {"name":null,"center":[11.496739,3.912323],"radiusM":46.8,"source":"osm","ref":"relation/21125316"},
+      {"name":null,"center":[11.51217,3.820986],"radiusM":48.4,"source":"osm","ref":"relation/11108922"},
+      {"name":null,"center":[11.485609,3.865081],"radiusM":44.2,"source":"osm","ref":"way/635288523"},
+      {"name":null,"center":[11.525008,3.841303],"radiusM":56.1,"source":"osm","ref":"way/1305987600"},
+      {"name":null,"center":[11.542835,3.84172],"radiusM":68.7,"source":"osm","ref":"way/191248695"},
+      {"name":null,"center":[11.542449,3.852034],"radiusM":36.3,"source":"osm","ref":"way/222704113"},
+      {"name":null,"center":[11.499961,3.889699],"radiusM":52.2,"source":"osm","ref":"way/220144802"}
+    ],
+    "gn-2221030": [],
+    "gn-2221053": [],
+    "gn-2221362": [],
+    "gn-2221394": [],
+    "gn-2221408": [],
+    "gn-2221504": [],
+    "gn-2221530": [
+      {"name":null,"center":[12.646298,6.446843],"radiusM":475.4,"source":"osm","ref":"way/307365364"}
+    ],
+    "gn-2221607": [
+      {"name":null,"center":[14.151873,8.401361],"radiusM":423.7,"source":"osm","ref":"relation/15924395"},
+      {"name":null,"center":[14.179822,8.40805],"radiusM":127.5,"source":"osm","ref":"way/1088139934"}
+    ],
+    "gn-2221631": [
+      {"name":"Zone d'intérêt cynégétique 19","center":[13.195909,9.039605],"radiusM":1276.9,"source":"osm","ref":"relation/18461919"},
+      {"name":null,"center":[13.198838,9.0425],"radiusM":954.6,"source":"osm","ref":"relation/9562368"}
+    ],
+    "gn-2221802": [],
+    "gn-2222230": [],
+    "gn-2222568": [],
+    "gn-2222623": [],
+    "gn-2223198": [
+      {"name":null,"center":[10.429541,6.237344],"radiusM":274.4,"source":"osm","ref":"way/775926176"},
+      {"name":null,"center":[10.418909,6.249475],"radiusM":215.6,"source":"osm","ref":"relation/10746805"},
+      {"name":null,"center":[10.413103,6.268881],"radiusM":264.3,"source":"osm","ref":"relation/10746043"},
+      {"name":null,"center":[10.430524,6.250566],"radiusM":136.6,"source":"osm","ref":"way/775926181"},
+      {"name":null,"center":[10.429171,6.263203],"radiusM":120.4,"source":"osm","ref":"way/775926185"},
+      {"name":null,"center":[10.42241,6.242152],"radiusM":96.6,"source":"osm","ref":"way/775926172"},
+      {"name":null,"center":[10.434365,6.249541],"radiusM":55.4,"source":"osm","ref":"way/775926182"},
+      {"name":null,"center":[10.414883,6.244238],"radiusM":56.5,"source":"osm","ref":"way/775926171"},
+      {"name":null,"center":[10.425015,6.262058],"radiusM":68.3,"source":"osm","ref":"way/775913011"},
+      {"name":null,"center":[10.416292,6.241313],"radiusM":40.5,"source":"osm","ref":"way/775926207"}
+    ],
+    "gn-2223226": [],
+    "gn-2223293": [],
+    "gn-2223734": [],
+    "gn-2223763": [
+      {"name":null,"center":[9.931031,4.952789],"radiusM":48.8,"source":"osm","ref":"way/283970535"}
+    ],
+    "gn-2224163": [
+      {"name":null,"center":[10.667566,6.652749],"radiusM":293.9,"source":"osm","ref":"way/785710263"},
+      {"name":null,"center":[10.647624,6.619303],"radiusM":219.4,"source":"osm","ref":"relation/10986662"},
+      {"name":null,"center":[10.677658,6.613598],"radiusM":154.3,"source":"osm","ref":"relation/10928987"},
+      {"name":null,"center":[10.652525,6.613128],"radiusM":190.4,"source":"osm","ref":"way/788281842"},
+      {"name":null,"center":[10.663015,6.621874],"radiusM":173,"source":"osm","ref":"way/785710270"},
+      {"name":null,"center":[10.671934,6.62114],"radiusM":111.5,"source":"osm","ref":"way/785710268"},
+      {"name":null,"center":[10.671558,6.611883],"radiusM":114.7,"source":"osm","ref":"way/788281844"},
+      {"name":null,"center":[10.680573,6.627633],"radiusM":60.7,"source":"osm","ref":"way/785710264"},
+      {"name":null,"center":[10.659527,6.655339],"radiusM":46.1,"source":"osm","ref":"way/785710273"}
+    ],
+    "gn-2224197": [],
+    "gn-2224827": [
+      {"name":null,"center":[13.611218,7.294948],"radiusM":255.8,"source":"osm","ref":"way/790296735"},
+      {"name":null,"center":[13.551452,7.33799],"radiusM":143.7,"source":"osm","ref":"way/790296754"},
+      {"name":"Bois de Mardock","center":[13.56301,7.334321],"radiusM":53.7,"source":"osm","ref":"way/919952959"}
+    ],
+    "gn-2225457": [
+      {"name":null,"center":[12.345972,4.674969],"radiusM":199.5,"source":"osm","ref":"relation/10317741"},
+      {"name":null,"center":[12.364141,4.670907],"radiusM":113.8,"source":"osm","ref":"relation/10317744"},
+      {"name":null,"center":[12.348646,4.693806],"radiusM":228.3,"source":"osm","ref":"way/746936675"},
+      {"name":null,"center":[12.346605,4.670087],"radiusM":179.4,"source":"osm","ref":"relation/10317740"}
+    ],
+    "gn-2225726": [],
+    "gn-2225728": [],
+    "gn-2225991": [
+      {"name":null,"center":[14.161049,11.051377],"radiusM":211,"source":"osm","ref":"way/760911712"},
+      {"name":null,"center":[14.146922,11.067166],"radiusM":153.6,"source":"osm","ref":"way/810746278"}
+    ],
+    "gn-2226275": [
+      {"name":null,"center":[13.795615,10.737848],"radiusM":34.6,"source":"osm","ref":"way/723142353"}
+    ],
+    "gn-2227230": [
+      {"name":"STADE DE MELONG","center":[9.94659,5.117829],"radiusM":41.1,"source":"osm","ref":"way/903402347"}
+    ],
+    "gn-2227402": [
+      {"name":null,"center":[14.294512,6.514007],"radiusM":46.2,"source":"osm","ref":"way/327172199"}
+    ],
+    "gn-2227613": [
+      {"name":null,"center":[10.253002,5.626599],"radiusM":41.5,"source":"osm","ref":"way/448054460"}
+    ],
+    "gn-2228005": [],
+    "gn-2228028": [],
+    "gn-2228079": [
+      {"name":"Réserve forestière de Mbalmayo","center":[11.498323,3.495962],"radiusM":189.8,"source":"osm","ref":"relation/11001374"},
+      {"name":null,"center":[11.496902,3.532653],"radiusM":38,"source":"osm","ref":"way/270087812"}
+    ],
+    "gn-2228373": [
+      {"name":"Verger naturelle de Garga Haman Hadji","center":[14.295516,10.577233],"radiusM":50,"source":"osm","ref":"way/417853622"}
+    ],
+    "gn-2228499": [
+      {"name":null,"center":[9.820787,4.850039],"radiusM":39.8,"source":"osm","ref":"way/494463787"},
+      {"name":null,"center":[9.819769,4.850494],"radiusM":46.2,"source":"osm","ref":"way/494463786"}
+    ],
+    "gn-2228675": [],
+    "gn-2228902": [],
+    "gn-2228964": [
+      {"name":null,"center":[11.200963,5.930443],"radiusM":320,"source":"osm","ref":"relation/10722800"},
+      {"name":null,"center":[11.195224,5.962866],"radiusM":121.5,"source":"osm","ref":"way/773732529"}
+    ],
+    "gn-2228977": [],
+    "gn-2229152": [],
+    "gn-2229267": [],
+    "gn-2229411": [
+      {"name":"Limbe Botanical Gardens","center":[9.197325,4.013652],"radiusM":183.9,"source":"osm","ref":"way/146269835"}
+    ],
+    "gn-2229681": [],
+    "gn-2229748": [],
+    "gn-2229752": [],
+    "gn-2229761": [
+      {"name":null,"center":[9.906466,2.941131],"radiusM":50.2,"source":"osm","ref":"way/480216783"},
+      {"name":null,"center":[9.918731,2.922087],"radiusM":68.4,"source":"osm","ref":"way/1067588337"},
+      {"name":null,"center":[9.91298,2.942269],"radiusM":42.3,"source":"osm","ref":"way/559426045"},
+      {"name":null,"center":[9.904335,2.93982],"radiusM":39.8,"source":"osm","ref":"way/480216566"},
+      {"name":null,"center":[9.916107,2.940778],"radiusM":42.6,"source":"osm","ref":"way/559426034"},
+      {"name":null,"center":[9.909941,2.943258],"radiusM":31.3,"source":"osm","ref":"way/444871237"}
+    ],
+    "gn-2229798": [
+      {"name":null,"center":[15.014378,12.058183],"radiusM":232.2,"source":"osm","ref":"way/802022399"},
+      {"name":null,"center":[15.029795,12.085642],"radiusM":38.3,"source":"osm","ref":"way/1518770953"},
+      {"name":null,"center":[15.030933,12.085609],"radiusM":45.4,"source":"osm","ref":"way/1518770957"}
+    ],
+    "gn-2230378": [],
+    "gn-2230599": [],
+    "gn-2230873": [
+      {"name":null,"center":[14.69059,10.128888],"radiusM":431.6,"source":"osm","ref":"way/754938040"},
+      {"name":null,"center":[14.687206,10.123407],"radiusM":275.9,"source":"osm","ref":"way/754938042"},
+      {"name":null,"center":[14.718195,10.112246],"radiusM":110.7,"source":"osm","ref":"way/754938020"}
+    ],
+    "gn-2230876": [],
+    "gn-2231319": [],
+    "gn-2231320": [
+      {"name":null,"center":[13.376007,9.319278],"radiusM":116.3,"source":"osm","ref":"way/227478730"},
+      {"name":"Parc Boisé de Garoua","center":[13.397912,9.315732],"radiusM":74.7,"source":"osm","ref":"way/220730834"},
+      {"name":"Jardin Botanique","center":[13.397797,9.313712],"radiusM":111.5,"source":"osm","ref":"way/220730832"},
+      {"name":null,"center":[13.393249,9.306491],"radiusM":31.5,"source":"osm","ref":"way/222095855"}
+    ],
+    "gn-2231482": [
+      {"name":null,"center":[10.262936,6.266113],"radiusM":279.6,"source":"osm","ref":"relation/10746037"},
+      {"name":null,"center":[10.303724,6.267346],"radiusM":205.6,"source":"osm","ref":"relation/10746035"}
+    ],
+    "gn-2231504": [],
+    "gn-2231506": [],
+    "gn-2231564": [],
+    "gn-2231636": [],
+    "gn-2231881": [],
+    "gn-2232102": [],
+    "gn-2232239": [],
+    "gn-2232283": [],
+    "gn-2232444": [
+      {"name":null,"center":[10.057727,5.451532],"radiusM":69.1,"source":"osm","ref":"way/682789091"},
+      {"name":null,"center":[10.069855,5.439483],"radiusM":36.9,"source":"osm","ref":"way/287377294"},
+      {"name":null,"center":[10.064877,5.452223],"radiusM":38.3,"source":"osm","ref":"way/682907505"},
+      {"name":null,"center":[10.069071,5.435287],"radiusM":37.7,"source":"osm","ref":"way/286897601"}
+    ],
+    "gn-2232593": [
+      {"name":"Parc National de Douala-Edéa","center":[9.633046,3.989506],"radiusM":1340.7,"source":"osm","ref":"relation/2720588"},
+      {"name":null,"center":[9.721996,4.06019],"radiusM":44.9,"source":"osm","ref":"relation/3084918"},
+      {"name":null,"center":[9.715881,4.008844],"radiusM":65.5,"source":"osm","ref":"way/1188126394"},
+      {"name":null,"center":[9.715355,4.012897],"radiusM":48.4,"source":"osm","ref":"way/1332783666"},
+      {"name":"Parc des Princes Bell","center":[9.691216,4.036684],"radiusM":45.1,"source":"osm","ref":"way/59069550"},
+      {"name":null,"center":[9.736966,4.092414],"radiusM":28.8,"source":"osm","ref":"way/450614580"}
+    ],
+    "gn-2232997": [],
+    "gn-2233410": [
+      {"name":null,"center":[9.227967,4.156612],"radiusM":50.6,"source":"osm","ref":"relation/10374927"},
+      {"name":null,"center":[9.239953,4.149469],"radiusM":44.9,"source":"osm","ref":"way/341602216"}
+    ],
+    "gn-2233805": [],
+    "gn-2234359": [
+      {"name":null,"center":[13.677254,4.587385],"radiusM":80.1,"source":"osm","ref":"way/313403276"},
+      {"name":null,"center":[13.675475,4.597286],"radiusM":56.6,"source":"osm","ref":"way/783395210"},
+      {"name":null,"center":[13.710644,4.559513],"radiusM":67.8,"source":"osm","ref":"way/792979183"},
+      {"name":null,"center":[13.670766,4.573649],"radiusM":33.3,"source":"osm","ref":"way/313403280"},
+      {"name":null,"center":[13.67949,4.571639],"radiusM":32,"source":"osm","ref":"way/435445475"},
+      {"name":null,"center":[13.658106,4.576498],"radiusM":31.5,"source":"osm","ref":"way/783384644"}
+    ],
+    "gn-2234536": [
+      {"name":null,"center":[13.286509,4.924913],"radiusM":34.1,"source":"osm","ref":"relation/10139329"},
+      {"name":null,"center":[13.283659,4.925652],"radiusM":43.5,"source":"osm","ref":"relation/10018411"},
+      {"name":null,"center":[13.285547,4.923352],"radiusM":39.6,"source":"osm","ref":"way/733521695"},
+      {"name":null,"center":[13.284133,4.923021],"radiusM":28.9,"source":"osm","ref":"way/733521703"}
+    ],
+    "gn-2234663": [
+      {"name":null,"center":[14.374338,4.452331],"radiusM":36.3,"source":"osm","ref":"way/319462125"},
+      {"name":null,"center":[14.357978,4.442763],"radiusM":35.2,"source":"osm","ref":"way/319465498"}
+    ],
+    "gn-2234794": [
+      {"name":null,"center":[11.832998,6.733857],"radiusM":698.1,"source":"osm","ref":"relation/10613416"}
+    ],
+    "gn-2234865": [],
+    "gn-2234904": [
+      {"name":null,"center":[10.413313,5.374488],"radiusM":29.3,"source":"osm","ref":"way/331647408"}
+    ],
+    "gn-2234941": [],
+    "gn-2234942": [
+      {"name":null,"center":[10.426673,5.995439],"radiusM":444,"source":"osm","ref":"relation/10622685"}
+    ],
+    "gn-2234974": [
+      {"name":null,"center":[10.143887,5.921488],"radiusM":243.3,"source":"osm","ref":"way/768457121"},
+      {"name":null,"center":[10.135081,5.917333],"radiusM":211.2,"source":"osm","ref":"way/768457123"},
+      {"name":null,"center":[10.154825,5.969492],"radiusM":70,"source":"osm","ref":"way/322887322"},
+      {"name":null,"center":[10.191051,5.963842],"radiusM":98.5,"source":"osm","ref":"relation/10678765"},
+      {"name":null,"center":[10.190839,5.964359],"radiusM":41.2,"source":"osm","ref":"relation/10706867"},
+      {"name":"Ntumazah Hill","center":[10.140987,5.971831],"radiusM":36.3,"source":"osm","ref":"way/426138927"},
+      {"name":null,"center":[10.15383,5.96167],"radiusM":29.3,"source":"osm","ref":"way/299543350"}
+    ],
+    "gn-2235029": [
+      {"name":null,"center":[9.993652,5.868092],"radiusM":224.8,"source":"osm","ref":"relation/10715627"}
+    ],
+    "gn-2235186": [],
+    "gn-2235189": [
+      {"name":null,"center":[10.38831,5.49455],"radiusM":44.3,"source":"osm","ref":"way/279991181"},
+      {"name":null,"center":[10.426547,5.469857],"radiusM":29.4,"source":"osm","ref":"way/317201860"},
+      {"name":null,"center":[10.420229,5.472052],"radiusM":33.6,"source":"osm","ref":"way/424738636"},
+      {"name":null,"center":[10.406874,5.463788],"radiusM":31.4,"source":"osm","ref":"way/286590722"},
+      {"name":null,"center":[10.389678,5.492812],"radiusM":39.5,"source":"osm","ref":"way/278356060"}
+    ],
+    "gn-2235194": [
+      {"name":null,"center":[11.224703,4.738405],"radiusM":34.2,"source":"osm","ref":"way/277036140"}
+    ],
+    "gn-2235196": [
+      {"name":"AGRICULTURE","center":[10.187041,5.166204],"radiusM":31.5,"source":"osm","ref":"way/1202288409"}
+    ],
+    "gn-2235660": [
+      {"name":null,"center":[11.267908,2.390637],"radiusM":33.2,"source":"osm","ref":"way/698239445"}
+    ],
+    "gn-2235776": [],
+    "gn-2236053": [],
+    "gn-2576483": [
+      {"name":null,"center":[13.286989,6.486794],"radiusM":254.5,"source":"osm","ref":"relation/10578178"}
+    ],
+    "gn-2596834": [
+      {"name":null,"center":[14.541721,12.796163],"radiusM":165.2,"source":"osm","ref":"relation/11075895"},
+      {"name":null,"center":[14.544363,12.789382],"radiusM":82.3,"source":"osm","ref":"relation/11075891"}
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "country": "PF",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-4033779": [
+      {"name":null,"center":[-149.60522,-17.631437],"radiusM":53.2,"source":"osm","ref":"relation/17418436"},
+      {"name":"Parc public Vaiparaoa","center":[-149.61325,-17.63048],"radiusM":39.1,"source":"osm","ref":"way/1280697083"},
+      {"name":null,"center":[-149.605179,-17.631383],"radiusM":37.1,"source":"osm","ref":"way/743394233"}
+    ],
+    "gn-4033936": [
+      {"name":"Les Jardins de Pā'ōfa'i","center":[-149.575612,-17.542973],"radiusM":45.9,"source":"osm","ref":"way/299285177"},
+      {"name":"Jardin municipal de Pirae","center":[-149.547465,-17.535135],"radiusM":37.6,"source":"osm","ref":"way/121298300"},
+      {"name":"Parc Aorai Tini Hau","center":[-149.550025,-17.526602],"radiusM":33.6,"source":"osm","ref":"way/911398510"},
+      {"name":"Stade Willy Bambridge","center":[-149.580171,-17.545397],"radiusM":41.6,"source":"osm","ref":"way/734086262"}
+    ],
+    "gn-4034561": [
+      {"name":null,"center":[-149.61014,-17.55283],"radiusM":94.9,"source":"osm","ref":"way/734303272"},
+      {"name":null,"center":[-149.619248,-17.563007],"radiusM":60.6,"source":"osm","ref":"way/263090549"},
+      {"name":"Parc Vairai","center":[-149.616048,-17.574438],"radiusM":80.1,"source":"osm","ref":"way/740863520"},
+      {"name":null,"center":[-149.61515,-17.557849],"radiusM":88.2,"source":"osm","ref":"way/734308572"},
+      {"name":"Motu 'Ōvini","center":[-149.618459,-17.565529],"radiusM":44.6,"source":"osm","ref":"way/134097336"},
+      {"name":null,"center":[-149.609952,-17.55651],"radiusM":53.1,"source":"osm","ref":"way/263090564"},
+      {"name":null,"center":[-149.6126,-17.556405],"radiusM":60.3,"source":"osm","ref":"way/734308571"},
+      {"name":null,"center":[-149.582891,-17.569914],"radiusM":35.4,"source":"osm","ref":"relation/17423995"},
+      {"name":null,"center":[-149.600202,-17.556238],"radiusM":39.6,"source":"osm","ref":"way/311902397"},
+      {"name":null,"center":[-149.611413,-17.555625],"radiusM":48.5,"source":"osm","ref":"way/263090555"}
+    ]
+  }
+}

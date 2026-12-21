@@ -1,0 +1,1148 @@
+{
+  "version": 1,
+  "country": "KR",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11101805": [
+      {"name":null,"center":[128.664332,34.825366],"radiusM":89.2,"source":"osm","ref":"way/495808594"},
+      {"name":null,"center":[128.701861,34.837837],"radiusM":42.5,"source":"osm","ref":"way/475190694"},
+      {"name":null,"center":[128.718474,34.833194],"radiusM":66.3,"source":"osm","ref":"way/478205490"},
+      {"name":null,"center":[128.695124,34.80217],"radiusM":46.5,"source":"osm","ref":"way/479191649"},
+      {"name":null,"center":[128.693928,34.799422],"radiusM":44.9,"source":"osm","ref":"way/482642544"},
+      {"name":null,"center":[128.696265,34.800936],"radiusM":36.2,"source":"osm","ref":"way/479191656"},
+      {"name":null,"center":[128.689613,34.811784],"radiusM":41.8,"source":"osm","ref":"relation/7100923"},
+      {"name":null,"center":[128.695162,34.808397],"radiusM":52.3,"source":"osm","ref":"way/478978515"},
+      {"name":null,"center":[128.664326,34.815266],"radiusM":56.5,"source":"osm","ref":"way/479402046"},
+      {"name":null,"center":[128.691166,34.810689],"radiusM":33,"source":"osm","ref":"way/479193748"}
+    ],
+    "gn-11523293": [
+      {"name":null,"center":[127.304364,36.596666],"radiusM":28.9,"source":"osm","ref":"way/849506512"},
+      {"name":null,"center":[127.291503,36.570422],"radiusM":63.3,"source":"osm","ref":"way/1546703962"},
+      {"name":null,"center":[127.325355,36.632048],"radiusM":69,"source":"osm","ref":"way/575590555"},
+      {"name":null,"center":[127.297523,36.56796],"radiusM":54.8,"source":"osm","ref":"way/1546703961"},
+      {"name":"도도리파크","center":[127.288445,36.597144],"radiusM":29.8,"source":"osm","ref":"way/904424977"},
+      {"name":"조치원체육공원","center":[127.301431,36.591324],"radiusM":40.9,"source":"osm","ref":"way/804532129"},
+      {"name":null,"center":[127.24783,36.608403],"radiusM":38.9,"source":"osm","ref":"way/889476311"},
+      {"name":"조천연꽃공원","center":[127.301692,36.583048],"radiusM":33.7,"source":"osm","ref":"way/827036412"},
+      {"name":null,"center":[127.286827,36.610043],"radiusM":33,"source":"osm","ref":"way/802389536"},
+      {"name":null,"center":[127.308683,36.618211],"radiusM":33.9,"source":"osm","ref":"way/797587987"}
+    ],
+    "gn-11674727": [
+      {"name":"보성 생태공원","center":[127.090493,34.768734],"radiusM":34.7,"source":"osm","ref":"way/472292322"},
+      {"name":null,"center":[127.079398,34.767735],"radiusM":64.1,"source":"osm","ref":"way/474684720"}
+    ],
+    "gn-11695689": [],
+    "gn-11762608": [
+      {"name":"영암공원","center":[126.696266,34.801012],"radiusM":51,"source":"osm","ref":"way/476114683"},
+      {"name":null,"center":[126.701551,34.804783],"radiusM":39.6,"source":"osm","ref":"way/476123050"}
+    ],
+    "gn-11863735": [
+      {"name":"송림공원","center":[127.744097,35.061292],"radiusM":74.8,"source":"osm","ref":"way/469023536"},
+      {"name":"하동공원","center":[127.74406,35.066583],"radiusM":29.1,"source":"osm","ref":"way/42530123"}
+    ],
+    "gn-1832015": [
+      {"name":"곡강천 생태공원","center":[129.352209,36.124668],"radiusM":34.8,"source":"osm","ref":"way/470005739"},
+      {"name":null,"center":[129.336474,36.094348],"radiusM":48.1,"source":"osm","ref":"way/562685007"}
+    ],
+    "gn-1832215": [
+      {"name":null,"center":[129.322418,36.013774],"radiusM":40.1,"source":"osm","ref":"way/286022899"},
+      {"name":null,"center":[129.315874,36.022043],"radiusM":28.1,"source":"osm","ref":"way/333371232"}
+    ],
+    "gn-1832257": [
+      {"name":null,"center":[128.476176,37.166223],"radiusM":147.2,"source":"osm","ref":"way/1528017901"},
+      {"name":"영월 스포츠파크","center":[128.461535,37.175399],"radiusM":178.3,"source":"osm","ref":"way/435230360"},
+      {"name":"동서강정원 청령포원","center":[128.44774,37.191138],"radiusM":44.7,"source":"osm","ref":"way/1546374788"},
+      {"name":"동강둔치공원","center":[128.469736,37.179594],"radiusM":50.5,"source":"osm","ref":"way/1187795601"},
+      {"name":"동강 둔치야구장 (way/891507267)","center":[128.466698,37.175857],"radiusM":56.3,"source":"osm","ref":"way/891507267"},
+      {"name":"동강 둔치야구장 (way/891507268)","center":[128.468164,37.17751],"radiusM":47.2,"source":"osm","ref":"way/891507268"},
+      {"name":null,"center":[128.469172,37.189663],"radiusM":43.2,"source":"osm","ref":"way/1528001220"},
+      {"name":"축구장 (way/469117439)","center":[128.457496,37.173828],"radiusM":39,"source":"osm","ref":"way/469117439"},
+      {"name":"축구장 (way/891507251)","center":[128.458383,37.173897],"radiusM":36.3,"source":"osm","ref":"way/891507251"}
+    ],
+    "gn-1832384": [
+      {"name":null,"center":[128.612569,36.828374],"radiusM":54,"source":"osm","ref":"way/468928091"},
+      {"name":"구성공원","center":[128.620772,36.822313],"radiusM":52.6,"source":"osm","ref":"way/569846987"},
+      {"name":null,"center":[128.606081,36.81176],"radiusM":35.7,"source":"osm","ref":"way/899628619"}
+    ],
+    "gn-1832501": [
+      {"name":"영광 생활체육공원","center":[126.517601,35.270538],"radiusM":64.3,"source":"osm","ref":"way/468556657"},
+      {"name":"우산근린공원","center":[126.506766,35.271758],"radiusM":28.3,"source":"osm","ref":"way/1063483530"}
+    ],
+    "gn-1832566": [
+      {"name":"과일나라테마공원","center":[127.79116,36.161558],"radiusM":79.2,"source":"osm","ref":"way/1137759533"},
+      {"name":"용두공원","center":[127.783547,36.169099],"radiusM":87.2,"source":"osm","ref":"way/470129228"}
+    ],
+    "gn-1832617": [
+      {"name":null,"center":[128.923372,35.955143],"radiusM":66.3,"source":"osm","ref":"way/1264392070"},
+      {"name":null,"center":[128.914845,35.963876],"radiusM":29.3,"source":"osm","ref":"way/1281319703"},
+      {"name":"영천 강변공원 3","center":[128.944466,35.968525],"radiusM":29.4,"source":"osm","ref":"way/468978972"},
+      {"name":"영천시민가족공원","center":[128.937901,35.969771],"radiusM":48,"source":"osm","ref":"way/468978970"},
+      {"name":"영천강변공원","center":[128.939381,35.969958],"radiusM":37.3,"source":"osm","ref":"way/468978971"},
+      {"name":null,"center":[128.931118,35.962971],"radiusM":31.3,"source":"osm","ref":"way/971162062"},
+      {"name":"완산 근린공원","center":[128.942191,35.962702],"radiusM":45.2,"source":"osm","ref":"way/884980254"}
+    ],
+    "gn-1832743": [
+      {"name":"현암지구공원","center":[127.636297,37.304431],"radiusM":92.6,"source":"osm","ref":"way/1159009807"},
+      {"name":"양섬 공원","center":[127.620999,37.305271],"radiusM":95.3,"source":"osm","ref":"way/722365770"},
+      {"name":"금은모래강변공원","center":[127.663316,37.294242],"radiusM":70.7,"source":"osm","ref":"way/733459225"},
+      {"name":"황학산 수목원","center":[127.646751,37.275956],"radiusM":40.1,"source":"osm","ref":"way/1227310011"},
+      {"name":null,"center":[127.656938,37.299048],"radiusM":57.7,"source":"osm","ref":"way/902640227"},
+      {"name":"영월근린공원","center":[127.648847,37.293938],"radiusM":28.8,"source":"osm","ref":"way/471377058"},
+      {"name":null,"center":[127.657016,37.297256],"radiusM":34.1,"source":"osm","ref":"way/902650288"},
+      {"name":"여주근린공원","center":[127.641097,37.294033],"radiusM":45.2,"source":"osm","ref":"way/345149576"},
+      {"name":null,"center":[127.655897,37.298117],"radiusM":31.1,"source":"osm","ref":"way/902640225"}
+    ],
+    "gn-1832771": [
+      {"name":"무한천체육공원","center":[126.823347,36.681603],"radiusM":66.4,"source":"osm","ref":"way/469076243"},
+      {"name":null,"center":[126.858517,36.671723],"radiusM":47.3,"source":"osm","ref":"way/556900512"}
+    ],
+    "gn-1832798": [],
+    "gn-1832828": [
+      {"name":"양산수질정화공원","center":[129.023058,35.307421],"radiusM":104.7,"source":"osm","ref":"way/1187795616"},
+      {"name":"양산디자인공원","center":[128.998316,35.322697],"radiusM":72.3,"source":"osm","ref":"way/468964983"},
+      {"name":"가산수변공원","center":[129.018738,35.3012],"radiusM":110.9,"source":"osm","ref":"way/1410842496"},
+      {"name":null,"center":[129.071435,35.312052],"radiusM":55.9,"source":"osm","ref":"relation/18441176"},
+      {"name":null,"center":[129.049734,35.356966],"radiusM":68.7,"source":"osm","ref":"way/672433787"},
+      {"name":"남부유수지체육공원","center":[129.023796,35.32833],"radiusM":76.2,"source":"osm","ref":"way/472063100"},
+      {"name":"동면체육공원","center":[129.058925,35.325458],"radiusM":55.5,"source":"osm","ref":"way/892513882"},
+      {"name":null,"center":[129.071435,35.312052],"radiusM":55.9,"source":"osm","ref":"way/1343789281"},
+      {"name":"금산근린공원","center":[129.02603,35.308946],"radiusM":56.3,"source":"osm","ref":"way/471335238"},
+      {"name":"수학체험공원","center":[129.006919,35.31913],"radiusM":51.9,"source":"osm","ref":"way/1307631059"}
+    ],
+    "gn-1832830": [
+      {"name":"나루께 축제공원","center":[127.485326,37.485461],"radiusM":122,"source":"osm","ref":"way/871015284"},
+      {"name":"교평지구공원","center":[127.491824,37.470293],"radiusM":55.2,"source":"osm","ref":"way/871018691"},
+      {"name":"양평생활체육공원","center":[127.495955,37.483465],"radiusM":78.6,"source":"osm","ref":"way/652570663"},
+      {"name":"갈산지구공원","center":[127.498153,37.475396],"radiusM":46.9,"source":"osm","ref":"way/871020803"},
+      {"name":"양강섬공원","center":[127.479327,37.496376],"radiusM":65.4,"source":"osm","ref":"way/1042800507"},
+      {"name":"물안개공원","center":[127.478023,37.499133],"radiusM":51.2,"source":"osm","ref":"way/1042800495"},
+      {"name":"갈산공원","center":[127.49585,37.483916],"radiusM":39.9,"source":"osm","ref":"way/938020938"},
+      {"name":null,"center":[127.506745,37.508033],"radiusM":41.4,"source":"osm","ref":"way/1552280294"},
+      {"name":null,"center":[127.506009,37.507081],"radiusM":40.7,"source":"osm","ref":"way/1552280308"}
+    ],
+    "gn-1832847": [
+      {"name":"옥정호수공원","center":[127.097039,37.825406],"radiusM":59.6,"source":"osm","ref":"relation/14025487"},
+      {"name":"선돌근린공원","center":[127.082362,37.820961],"radiusM":103.5,"source":"osm","ref":"way/1530993054"},
+      {"name":null,"center":[127.053283,37.862363],"radiusM":106.6,"source":"osm","ref":"way/1485884731"},
+      {"name":"고암근린공원","center":[127.077456,37.833179],"radiusM":30.8,"source":"osm","ref":"way/1293647597"},
+      {"name":"독바위공원","center":[127.07395,37.824693],"radiusM":44.7,"source":"osm","ref":"way/1293647580"},
+      {"name":"옥정체육공원","center":[127.071533,37.827439],"radiusM":80.5,"source":"osm","ref":"way/1293647579"},
+      {"name":"태봉공원","center":[127.066615,37.846417],"radiusM":52.6,"source":"osm","ref":"way/1535138774"},
+      {"name":"봉우공원","center":[127.067128,37.836352],"radiusM":56.6,"source":"osm","ref":"way/673906014"},
+      {"name":"덕계공원","center":[127.046558,37.820905],"radiusM":58.8,"source":"osm","ref":"way/469306079"},
+      {"name":null,"center":[127.091198,37.83558],"radiusM":43.3,"source":"osm","ref":"way/1363786301"}
+    ],
+    "gn-1832909": [
+      {"name":"박수근공원","center":[127.981769,38.095718],"radiusM":45.8,"source":"osm","ref":"way/999813846"},
+      {"name":"양구테니스파크","center":[127.98859,38.116655],"radiusM":57.2,"source":"osm","ref":"way/897314412"},
+      {"name":null,"center":[127.999021,38.121405],"radiusM":30.2,"source":"osm","ref":"way/1476161161"}
+    ],
+    "gn-1833105": [
+      {"name":"원주중앙공원","center":[127.944146,37.337342],"radiusM":74,"source":"osm","ref":"relation/18047824"},
+      {"name":"캠프롱 시민공원","center":[127.954197,37.390551],"radiusM":80.1,"source":"osm","ref":"way/791840123"},
+      {"name":null,"center":[127.946045,37.374859],"radiusM":139.2,"source":"osm","ref":"way/1176295610"},
+      {"name":"행구수변공원","center":[127.99631,37.342046],"radiusM":64.2,"source":"osm","ref":"way/469432308"},
+      {"name":"단관공원","center":[127.959023,37.318867],"radiusM":35.5,"source":"osm","ref":"way/1320032686"},
+      {"name":null,"center":[127.932648,37.324452],"radiusM":48.2,"source":"osm","ref":"way/1554172967"},
+      {"name":null,"center":[127.924547,37.320647],"radiusM":53.5,"source":"osm","ref":"way/1208794999"},
+      {"name":"미라내공원","center":[127.984246,37.325205],"radiusM":47.9,"source":"osm","ref":"way/520747293"},
+      {"name":"중앙근린공원","center":[127.936985,37.33736],"radiusM":44.3,"source":"osm","ref":"way/1105751345"},
+      {"name":"시청 공원","center":[127.919921,37.34084],"radiusM":46,"source":"osm","ref":"way/468937812"}
+    ],
+    "gn-1833332": [
+      {"name":null,"center":[126.488693,33.511779],"radiusM":108.4,"source":"osm","ref":"way/1054315775"},
+      {"name":null,"center":[126.483644,33.506661],"radiusM":61.4,"source":"osm","ref":"way/993642975"},
+      {"name":null,"center":[126.471045,33.500223],"radiusM":64.3,"source":"osm","ref":"way/1005554273"},
+      {"name":null,"center":[126.476962,33.503221],"radiusM":60.2,"source":"osm","ref":"way/995883535"},
+      {"name":null,"center":[126.489449,33.509593],"radiusM":47.9,"source":"osm","ref":"way/993022512"},
+      {"name":null,"center":[126.47332,33.501429],"radiusM":61.3,"source":"osm","ref":"way/1005554272"},
+      {"name":"방일리 공원","center":[126.476561,33.477844],"radiusM":53.4,"source":"osm","ref":"way/731800638"},
+      {"name":null,"center":[126.487001,33.508303],"radiusM":38.7,"source":"osm","ref":"way/993086784"}
+    ],
+    "gn-1833466": [
+      {"name":"덕진공원","center":[127.121692,35.847494],"radiusM":62.9,"source":"osm","ref":"way/471381476"},
+      {"name":null,"center":[127.140768,35.853466],"radiusM":70.4,"source":"osm","ref":"way/1228872044"},
+      {"name":"축구장","center":[127.139586,35.853452],"radiusM":35.5,"source":"osm","ref":"way/36963709"},
+      {"name":null,"center":[127.130781,35.842241],"radiusM":28.7,"source":"osm","ref":"way/118005801"},
+      {"name":"테니스장","center":[127.137068,35.853634],"radiusM":31.1,"source":"osm","ref":"way/36963712"},
+      {"name":"아람길어린이공원","center":[127.167955,35.830792],"radiusM":29.8,"source":"osm","ref":"way/876160841"},
+      {"name":null,"center":[127.147408,35.82368],"radiusM":32.5,"source":"osm","ref":"way/116912929"}
+    ],
+    "gn-1833514": [
+      {"name":"칠곡군 종합운동장 공원","center":[128.42394,35.999616],"radiusM":126.3,"source":"osm","ref":"way/514936762"},
+      {"name":"칠곡보 생태공원","center":[128.399572,36.012425],"radiusM":52.5,"source":"osm","ref":"way/514522987"},
+      {"name":"강나루 체육공원","center":[128.387843,35.982005],"radiusM":37.8,"source":"osm","ref":"way/479930969"},
+      {"name":"관호 쉼터","center":[128.391608,36.001772],"radiusM":42.9,"source":"osm","ref":"way/481383568"},
+      {"name":"애국동산","center":[128.398233,35.999549],"radiusM":32.5,"source":"osm","ref":"way/768826084"},
+      {"name":null,"center":[128.406355,35.999239],"radiusM":50.4,"source":"osm","ref":"way/474406851"},
+      {"name":null,"center":[128.395742,35.984513],"radiusM":33,"source":"osm","ref":"way/550338518"},
+      {"name":null,"center":[128.403872,35.984803],"radiusM":34.8,"source":"osm","ref":"way/479292810"}
+    ],
+    "gn-1833747": [
+      {"name":"울산대공원","center":[129.290152,35.531992],"radiusM":111.9,"source":"osm","ref":"way/520314210"},
+      {"name":"태화강 국가정원","center":[129.297876,35.548793],"radiusM":122.9,"source":"osm","ref":"relation/11313014"},
+      {"name":"선암 호수 공원","center":[129.326457,35.517078],"radiusM":141.1,"source":"osm","ref":"way/692876040"},
+      {"name":"울산체육공원","center":[129.259583,35.53534],"radiusM":124.3,"source":"osm","ref":"relation/9762448"},
+      {"name":"삼산 태화강 공원","center":[129.346422,35.547634],"radiusM":40.5,"source":"osm","ref":"way/520317822"},
+      {"name":"아산로 태화강 공원","center":[129.362024,35.546352],"radiusM":87.1,"source":"osm","ref":"way/520317821"},
+      {"name":"장생포문화마을","center":[129.380496,35.503943],"radiusM":58.1,"source":"osm","ref":"way/1000522088"},
+      {"name":"태화강변 공원 (way/1273976190)","center":[129.28783,35.55099],"radiusM":40.2,"source":"osm","ref":"way/1273976190"},
+      {"name":"함박산공원","center":[129.300046,35.508239],"radiusM":120.2,"source":"osm","ref":"way/890132954"},
+      {"name":"옥교동 태화강공원","center":[129.338122,35.550907],"radiusM":30.4,"source":"osm","ref":"way/520311867"}
+    ],
+    "gn-1833788": [
+      {"name":"나리공원","center":[127.079221,37.785318],"radiusM":125.1,"source":"osm","ref":"way/610095375"},
+      {"name":"직동테마공원","center":[127.03179,37.739928],"radiusM":69.9,"source":"osm","ref":"way/704253141"},
+      {"name":"곤제공원","center":[127.08656,37.746136],"radiusM":51.4,"source":"osm","ref":"way/731839821"},
+      {"name":"초록누리공원","center":[127.105342,37.752406],"radiusM":57.2,"source":"osm","ref":"way/733094379"},
+      {"name":"송산사지공원","center":[127.109394,37.747641],"radiusM":58.9,"source":"osm","ref":"way/733094374"},
+      {"name":"활기체육공원","center":[127.109175,37.749598],"radiusM":61.8,"source":"osm","ref":"way/733094380"},
+      {"name":"평화로근린공원","center":[127.045086,37.782918],"radiusM":33.5,"source":"osm","ref":"way/1215739789"},
+      {"name":"다락원 체육공원","center":[127.047528,37.692293],"radiusM":57.9,"source":"osm","ref":"way/986892844"},
+      {"name":"열린맘근린공원","center":[127.062648,37.745971],"radiusM":51.7,"source":"osm","ref":"way/475269841"},
+      {"name":"낙양물사랑공원","center":[127.092591,37.747121],"radiusM":50.6,"source":"osm","ref":"way/469688821"}
+    ],
+    "gn-1834885": [
+      {"name":null,"center":[126.646591,36.888941],"radiusM":63.7,"source":"osm","ref":"way/1079657961"},
+      {"name":"남산공원","center":[126.636197,36.894814],"radiusM":63.9,"source":"osm","ref":"way/656187630"},
+      {"name":"어름수변공원","center":[126.640965,36.884359],"radiusM":45.5,"source":"osm","ref":"way/890755417"},
+      {"name":"한마음공원","center":[126.628619,36.900953],"radiusM":35.4,"source":"osm","ref":"way/1306511306"},
+      {"name":"계림공원","center":[126.643667,36.896728],"radiusM":33.2,"source":"osm","ref":"way/518894640"},
+      {"name":"버들수변공원","center":[126.642079,36.885277],"radiusM":39.5,"source":"osm","ref":"way/890755418"}
+    ],
+    "gn-1834946": [
+      {"name":null,"center":[126.962829,35.316222],"radiusM":48,"source":"osm","ref":"way/899426741"},
+      {"name":null,"center":[126.975159,35.310684],"radiusM":73.7,"source":"osm","ref":"way/1043777160"},
+      {"name":null,"center":[126.992865,35.319923],"radiusM":57.5,"source":"osm","ref":"way/1065787957"},
+      {"name":null,"center":[127.005859,35.322993],"radiusM":31.1,"source":"osm","ref":"way/566100508"},
+      {"name":null,"center":[126.975512,35.309347],"radiusM":35.7,"source":"osm","ref":"way/590033815"},
+      {"name":null,"center":[126.964707,35.31623],"radiusM":36.6,"source":"osm","ref":"way/1267320157"},
+      {"name":null,"center":[126.969976,35.316598],"radiusM":29.8,"source":"osm","ref":"way/1267320163"},
+      {"name":null,"center":[126.987828,35.324973],"radiusM":31.4,"source":"osm","ref":"way/566100504"}
+    ],
+    "gn-1835096": [],
+    "gn-1835235": [
+      {"name":"복용도시자연공원","center":[127.331205,36.341713],"radiusM":54.8,"source":"osm","ref":"way/498813741"},
+      {"name":"갑천 생태호수공원","center":[127.351864,36.327379],"radiusM":122.6,"source":"osm","ref":"relation/19159630"},
+      {"name":null,"center":[127.368573,36.367418],"radiusM":40.7,"source":"osm","ref":"way/492617576"},
+      {"name":null,"center":[127.38873,36.371435],"radiusM":44.1,"source":"osm","ref":"way/502547788"},
+      {"name":"월드컵경기장공원","center":[127.325079,36.365267],"radiusM":99.8,"source":"osm","ref":"way/472215993"},
+      {"name":"한밭수목원서","center":[127.386982,36.368325],"radiusM":47.7,"source":"osm","ref":"way/30614866"},
+      {"name":"보훈과수랜드","center":[127.29374,36.374355],"radiusM":98.5,"source":"osm","ref":"way/498838783"},
+      {"name":"남선공원","center":[127.398446,36.347886],"radiusM":32.4,"source":"osm","ref":"way/30549789"},
+      {"name":"한밭수목원동","center":[127.39232,36.369675],"radiusM":37.2,"source":"osm","ref":"way/30614864"},
+      {"name":"죽동근린공원 (way/490634706)","center":[127.337157,36.373413],"radiusM":89.4,"source":"osm","ref":"way/490634706"}
+    ],
+    "gn-1835329": [
+      {"name":"두류공원","center":[128.557532,35.847392],"radiusM":243.6,"source":"osm","ref":"way/32813936"},
+      {"name":"장기공원","center":[128.518501,35.84329],"radiusM":223.3,"source":"osm","ref":"relation/6908428"},
+      {"name":"침산공원","center":[128.586503,35.89674],"radiusM":162.9,"source":"osm","ref":"way/469619860"},
+      {"name":"연암공원","center":[128.600067,35.900186],"radiusM":207.4,"source":"osm","ref":"way/469070051"},
+      {"name":"불로동고분공원","center":[128.647113,35.912532],"radiusM":110.5,"source":"osm","ref":"way/665502044"},
+      {"name":"상리공원","center":[128.531075,35.863492],"radiusM":211.7,"source":"osm","ref":"way/470485415"},
+      {"name":null,"center":[128.625126,35.902091],"radiusM":75.8,"source":"osm","ref":"way/825721870"},
+      {"name":"율하체육공원","center":[128.693186,35.859757],"radiusM":100.5,"source":"osm","ref":"way/469120366"}
+    ],
+    "gn-1835447": [
+      {"name":"현수공원","center":[126.598367,36.340269],"radiusM":29.6,"source":"osm","ref":"way/1552132264"},
+      {"name":null,"center":[126.609151,36.345532],"radiusM":56.7,"source":"osm","ref":"way/591605204"},
+      {"name":"보령동대근린공원","center":[126.611679,36.346478],"radiusM":30.4,"source":"osm","ref":"way/1547242291"},
+      {"name":"코아루어린이공원","center":[126.609168,36.339402],"radiusM":28.1,"source":"osm","ref":"way/591697249"}
+    ],
+    "gn-1835515": [
+      {"name":"태백공원","center":[128.985899,37.17231],"radiusM":99.5,"source":"osm","ref":"way/736741880"}
+    ],
+    "gn-1835553": [
+      {"name":"광교호수공원","center":[127.066223,37.282663],"radiusM":99.2,"source":"osm","ref":"way/480953426"},
+      {"name":"영흥자연공원","center":[127.073857,37.263516],"radiusM":141.8,"source":"osm","ref":"way/170349354"},
+      {"name":"정조효공원","center":[126.998128,37.212815],"radiusM":172.4,"source":"osm","ref":"way/1317054728"},
+      {"name":"서호공원","center":[126.990236,37.280697],"radiusM":50.8,"source":"osm","ref":"way/475057596"},
+      {"name":"사색공원","center":[127.056087,37.27804],"radiusM":166.9,"source":"osm","ref":"way/41889024"},
+      {"name":"흥덕중앙공원","center":[127.078981,37.273838],"radiusM":107.9,"source":"osm","ref":"way/171327660"},
+      {"name":"광교중앙공원","center":[127.065748,37.289036],"radiusM":50.6,"source":"osm","ref":"way/461571387"},
+      {"name":"혜령공원","center":[127.044044,37.288102],"radiusM":120.4,"source":"osm","ref":"way/363405138"},
+      {"name":"동탄 센트럴파크 (way/263567574)","center":[127.064007,37.205954],"radiusM":110.9,"source":"osm","ref":"way/263567574"},
+      {"name":"화산체육공원","center":[127.026274,37.212576],"radiusM":109.5,"source":"osm","ref":"way/981169009"}
+    ],
+    "gn-1835648": [
+      {"name":"순천만국가정원 (way/231160666)","center":[127.511494,34.928267],"radiusM":116.1,"source":"osm","ref":"way/231160666"},
+      {"name":"순천만국가정원 (way/231160794)","center":[127.49714,34.928738],"radiusM":75.7,"source":"osm","ref":"way/231160794"},
+      {"name":"오천그린광장","center":[127.497765,34.932623],"radiusM":99.2,"source":"osm","ref":"way/1116526039"},
+      {"name":"조례호수공원","center":[127.523316,34.967476],"radiusM":41.4,"source":"osm","ref":"way/479219276"},
+      {"name":"강청수변공원","center":[127.500171,34.987154],"radiusM":41.8,"source":"osm","ref":"way/486103374"},
+      {"name":"장대공원","center":[127.49535,34.949619],"radiusM":32.1,"source":"osm","ref":"way/470720395"},
+      {"name":"금당공원","center":[127.524179,34.950033],"radiusM":38,"source":"osm","ref":"way/471660114"},
+      {"name":"상삼공원","center":[127.53191,34.950488],"radiusM":48.3,"source":"osm","ref":"way/484873404"},
+      {"name":"버드내공원","center":[127.527686,34.946352],"radiusM":42.7,"source":"osm","ref":"way/471310696"},
+      {"name":"연향제1근린공원","center":[127.517326,34.949171],"radiusM":31.3,"source":"osm","ref":"way/479409298"}
+    ],
+    "gn-1835848": [
+      {"name":"올림픽공원","center":[127.12113,37.521268],"radiusM":297.3,"source":"osm","ref":"relation/6185423"},
+      {"name":"여의도한강공원","center":[126.94267,37.51962],"radiusM":118.4,"source":"osm","ref":"relation/7550666"},
+      {"name":"노을공원","center":[126.8765,37.572732],"radiusM":140.8,"source":"osm","ref":"way/38170879"},
+      {"name":"하늘공원","center":[126.886935,37.567602],"radiusM":74.5,"source":"osm","ref":"way/474196879"},
+      {"name":"난지한강공원","center":[126.875791,37.566783],"radiusM":134.3,"source":"osm","ref":"way/474183720"},
+      {"name":"서울어린이대공원","center":[127.082436,37.548527],"radiusM":75.5,"source":"osm","ref":"way/202365904"},
+      {"name":"서울숲","center":[127.042301,37.539639],"radiusM":108.1,"source":"osm","ref":"relation/17338887"},
+      {"name":"서울식물원","center":[126.83083,37.565271],"radiusM":117.3,"source":"osm","ref":"way/465318366"},
+      {"name":"여의도샛강생태공원","center":[126.942346,37.518961],"radiusM":79.9,"source":"osm","ref":"way/467053155"}
+    ],
+    "gn-1835895": [
+      {"name":"서산 중앙호수공원","center":[126.451342,36.775187],"radiusM":30.2,"source":"osm","ref":"way/468979430"},
+      {"name":"석림근린공원","center":[126.459835,36.770098],"radiusM":54.6,"source":"osm","ref":"way/1115643302"},
+      {"name":null,"center":[126.469779,36.779728],"radiusM":36.7,"source":"osm","ref":"way/1249063069"},
+      {"name":"나라사랑공원","center":[126.468336,36.780206],"radiusM":50.5,"source":"osm","ref":"relation/11833870"},
+      {"name":"울음산 공원","center":[126.446845,36.784591],"radiusM":40.8,"source":"osm","ref":"way/470098293"},
+      {"name":"동문근린공원","center":[126.467218,36.780175],"radiusM":48.8,"source":"osm","ref":"way/1144285693"}
+    ],
+    "gn-1835967": [
+      {"name":"선산뒷골체육공원","center":[128.288485,36.259983],"radiusM":56.7,"source":"osm","ref":"way/1293777606"}
+    ],
+    "gn-1836208": [
+      {"name":null,"center":[127.113491,36.920381],"radiusM":44.8,"source":"osm","ref":"way/1394512949"},
+      {"name":null,"center":[127.112244,36.92001],"radiusM":42.5,"source":"osm","ref":"way/1394512950"},
+      {"name":null,"center":[127.134751,36.912188],"radiusM":40.8,"source":"osm","ref":"way/797810837"}
+    ],
+    "gn-1836553": [
+      {"name":"청초호 호수공원","center":[128.582411,38.195009],"radiusM":47.3,"source":"osm","ref":"way/205093228"},
+      {"name":null,"center":[128.589993,38.188075],"radiusM":46.7,"source":"osm","ref":"way/204947949"},
+      {"name":null,"center":[128.576081,38.213373],"radiusM":39.8,"source":"osm","ref":"way/485477803"}
+    ],
+    "gn-1836839": [
+      {"name":"을미기공원","center":[127.410454,36.44223],"radiusM":93.1,"source":"osm","ref":"way/566845547"},
+      {"name":null,"center":[127.428442,36.434627],"radiusM":49.6,"source":"osm","ref":"way/820181147"},
+      {"name":"금강로하스산호빛공원","center":[127.423043,36.454145],"radiusM":33.1,"source":"osm","ref":"way/566845568"},
+      {"name":null,"center":[127.428545,36.439086],"radiusM":38.5,"source":"osm","ref":"way/1110487421"},
+      {"name":null,"center":[127.419126,36.440308],"radiusM":35,"source":"osm","ref":"way/1285278344"},
+      {"name":null,"center":[127.428325,36.437019],"radiusM":34.9,"source":"osm","ref":"way/1110487420"}
+    ],
+    "gn-1837706": [
+      {"name":"태평성대경상감영공원","center":[128.180206,36.420978],"radiusM":109,"source":"osm","ref":"way/842055744"},
+      {"name":"생활 체육 공원","center":[128.185022,36.422525],"radiusM":67.2,"source":"osm","ref":"way/732244015"},
+      {"name":"삼백농업농촌 테마공원","center":[128.182341,36.42036],"radiusM":77.2,"source":"osm","ref":"way/581896338"},
+      {"name":"북천시민공원 (way/554928063)","center":[128.157157,36.428238],"radiusM":29.9,"source":"osm","ref":"way/554928063"},
+      {"name":"어린이 공원","center":[128.170051,36.419691],"radiusM":53.1,"source":"osm","ref":"way/549561854"},
+      {"name":"상주시민문화공원","center":[128.170091,36.418126],"radiusM":59.9,"source":"osm","ref":"way/468987188"},
+      {"name":"임란북천전적지","center":[128.15078,36.425556],"radiusM":39.6,"source":"osm","ref":"way/572949702"},
+      {"name":null,"center":[128.161529,36.416806],"radiusM":35.2,"source":"osm","ref":"way/504016846"}
+    ],
+    "gn-1838069": [
+      {"name":"삼척장미공원","center":[129.17696,37.433545],"radiusM":42.9,"source":"osm","ref":"way/1011487089"},
+      {"name":"이사부광장","center":[129.192762,37.4397],"radiusM":51.8,"source":"osm","ref":"way/1216447220"},
+      {"name":"교동공원","center":[129.18241,37.439034],"radiusM":30.6,"source":"osm","ref":"way/1227910219"},
+      {"name":"황산녹색쌈지공원","center":[129.168989,37.435694],"radiusM":53.7,"source":"osm","ref":"way/469494042"},
+      {"name":null,"center":[129.156544,37.441245],"radiusM":44,"source":"osm","ref":"way/1334662387"}
+    ],
+    "gn-1838343": [
+      {"name":"배다리생태공원","center":[127.121671,36.999968],"radiusM":70.3,"source":"osm","ref":"way/434316773"},
+      {"name":"은실근린공원","center":[127.084512,37.009592],"radiusM":49.6,"source":"osm","ref":"way/1348453132"},
+      {"name":null,"center":[127.070024,36.987429],"radiusM":82.7,"source":"osm","ref":"way/1579050208"},
+      {"name":null,"center":[127.061656,37.02609],"radiusM":78.9,"source":"osm","ref":"way/720447749"},
+      {"name":null,"center":[127.083236,36.983178],"radiusM":72.9,"source":"osm","ref":"way/1579050212"},
+      {"name":null,"center":[127.055245,37.031429],"radiusM":79.3,"source":"osm","ref":"way/773692524"},
+      {"name":null,"center":[127.111563,37.004603],"radiusM":55.3,"source":"osm","ref":"way/813922806"},
+      {"name":"배나무공원","center":[127.116259,37.005688],"radiusM":45.3,"source":"osm","ref":"way/628764161"},
+      {"name":"죽백공원","center":[127.122152,36.998353],"radiusM":44.7,"source":"osm","ref":"way/500834282"},
+      {"name":null,"center":[127.086427,37.012724],"radiusM":50.8,"source":"osm","ref":"way/830653788"}
+    ],
+    "gn-1838508": [
+      {"name":null,"center":[126.896983,36.278035],"radiusM":180.5,"source":"osm","ref":"way/1388960099"},
+      {"name":"부여 궁남지","center":[126.91005,36.269588],"radiusM":105.4,"source":"osm","ref":"relation/18345161"},
+      {"name":null,"center":[126.920006,36.293814],"radiusM":95.5,"source":"osm","ref":"way/821075082"},
+      {"name":"부여 정림사지","center":[126.914543,36.279004],"radiusM":82.7,"source":"osm","ref":"way/366966600"},
+      {"name":"구드레조각공원","center":[126.907258,36.287332],"radiusM":70.2,"source":"osm","ref":"way/366966607"},
+      {"name":"서동공원","center":[126.909536,36.271291],"radiusM":65.9,"source":"osm","ref":"way/860910091"}
+    ],
+    "gn-1838524": [
+      {"name":"삼락공원","center":[128.970351,35.180124],"radiusM":365.3,"source":"osm","ref":"way/415939885"},
+      {"name":null,"center":[128.971314,35.198121],"radiusM":196.1,"source":"osm","ref":"way/415939852"},
+      {"name":null,"center":[128.949081,35.133137],"radiusM":249.1,"source":"osm","ref":"way/415939966"},
+      {"name":"을숙도 생태공원","center":[128.943521,35.093726],"radiusM":171.5,"source":"osm","ref":"relation/6994878"},
+      {"name":null,"center":[128.971907,35.162004],"radiusM":107.6,"source":"osm","ref":"way/471355621"},
+      {"name":"낙동강하구 탐방체험장","center":[128.942609,35.090185],"radiusM":123.7,"source":"osm","ref":"way/475744135"},
+      {"name":"낙동강 하류 철새도래지","center":[128.940039,35.105179],"radiusM":108.8,"source":"osm","ref":"way/415939833"},
+      {"name":"화명생태공원","center":[129.000573,35.218864],"radiusM":134.8,"source":"osm","ref":"way/468696651"},
+      {"name":null,"center":[128.989575,35.209754],"radiusM":126.6,"source":"osm","ref":"way/415939849"},
+      {"name":"맥도자연생태공원","center":[128.955319,35.148257],"radiusM":175.7,"source":"osm","ref":"relation/13889627"}
+    ],
+    "gn-1838716": [
+      {"name":null,"center":[126.8082,37.545823],"radiusM":114.9,"source":"osm","ref":"relation/11059637"},
+      {"name":null,"center":[126.787955,37.557141],"radiusM":63.9,"source":"osm","ref":"relation/12492323"},
+      {"name":"서서울호수공원","center":[126.829045,37.526182],"radiusM":112,"source":"osm","ref":"way/253472727"},
+      {"name":null,"center":[126.803136,37.546266],"radiusM":136.2,"source":"osm","ref":"relation/12492321"},
+      {"name":"상동호수공원","center":[126.744471,37.505361],"radiusM":92.9,"source":"osm","ref":"way/221003961"},
+      {"name":"계양종합경기장","center":[126.749255,37.531916],"radiusM":93.9,"source":"osm","ref":"way/310235233"},
+      {"name":null,"center":[126.791009,37.558965],"radiusM":96.7,"source":"osm","ref":"way/799020327"},
+      {"name":"중앙공원","center":[126.765933,37.500075],"radiusM":33.5,"source":"osm","ref":"way/221003528"},
+      {"name":null,"center":[126.787288,37.561959],"radiusM":91.7,"source":"osm","ref":"relation/12492327"}
+    ],
+    "gn-1838722": [
+      {"name":"부안 해뜰마루","center":[126.74157,35.726129],"radiusM":32.6,"source":"osm","ref":"way/840388975"},
+      {"name":null,"center":[126.746579,35.716074],"radiusM":34.8,"source":"osm","ref":"way/865288096"},
+      {"name":null,"center":[126.713142,35.735394],"radiusM":55.1,"source":"osm","ref":"way/884050971"},
+      {"name":null,"center":[126.737953,35.74118],"radiusM":33.2,"source":"osm","ref":"way/908594178"},
+      {"name":null,"center":[126.747609,35.73424],"radiusM":29.7,"source":"osm","ref":"way/914521642"},
+      {"name":null,"center":[126.742381,35.711297],"radiusM":35.2,"source":"osm","ref":"way/865288126"},
+      {"name":null,"center":[126.712491,35.728482],"radiusM":37.8,"source":"osm","ref":"way/894079359"},
+      {"name":null,"center":[126.713261,35.729698],"radiusM":30.5,"source":"osm","ref":"way/989140821"},
+      {"name":null,"center":[126.738845,35.73699],"radiusM":35.4,"source":"osm","ref":"way/987150346"},
+      {"name":null,"center":[126.714619,35.730403],"radiusM":31.8,"source":"osm","ref":"way/877749682"}
+    ],
+    "gn-1839011": [
+      {"name":"벌교생태공원","center":[127.362575,34.837174],"radiusM":28.5,"source":"osm","ref":"way/477796544"}
+    ],
+    "gn-1839071": [
+      {"name":"환호공원","center":[129.394858,36.065597],"radiusM":229.1,"source":"osm","ref":"way/179417614"},
+      {"name":"학산공원","center":[129.368983,36.056268],"radiusM":114.2,"source":"osm","ref":"relation/9027546"},
+      {"name":"인덕산자연마당","center":[129.39282,35.988249],"radiusM":88.8,"source":"osm","ref":"way/1328002147"},
+      {"name":"강변 체육 공원","center":[129.374067,36.015778],"radiusM":31.1,"source":"osm","ref":"way/510594453"},
+      {"name":"해도근린공원 (way/510588534)","center":[129.367903,36.010392],"radiusM":79.9,"source":"osm","ref":"way/510588534"},
+      {"name":"평생학습원 공원","center":[129.355074,36.006799],"radiusM":86.6,"source":"osm","ref":"way/697688076"},
+      {"name":"뱃머리공원","center":[129.351652,36.007257],"radiusM":37.2,"source":"osm","ref":"way/663354095"},
+      {"name":"해도근린공원 (way/510588328)","center":[129.367315,36.010424],"radiusM":41.2,"source":"osm","ref":"way/510588328"},
+      {"name":"체육공원","center":[129.32085,36.032874],"radiusM":38,"source":"osm","ref":"way/469956007"}
+    ],
+    "gn-1839652": [
+      {"name":null,"center":[127.102485,37.167168],"radiusM":80.2,"source":"osm","ref":"relation/17419957"},
+      {"name":"물향기수목원","center":[127.054378,37.168181],"radiusM":152.8,"source":"osm","ref":"way/43549099"},
+      {"name":null,"center":[127.112884,37.170084],"radiusM":67.6,"source":"osm","ref":"way/681863734"},
+      {"name":"오산 맑음터공원","center":[127.06413,37.137077],"radiusM":97.8,"source":"osm","ref":"way/1317056367"},
+      {"name":null,"center":[127.083274,37.16804],"radiusM":52.1,"source":"osm","ref":"way/681868609"},
+      {"name":"고인돌공원","center":[127.049376,37.174102],"radiusM":72.3,"source":"osm","ref":"way/468587337"},
+      {"name":"방아다리 공원","center":[127.087415,37.182923],"radiusM":37.5,"source":"osm","ref":"way/818973964"},
+      {"name":null,"center":[127.045953,37.182775],"radiusM":89.5,"source":"osm","ref":"way/389302310"},
+      {"name":"죽미체육공원 (way/468597594)","center":[127.04219,37.179642],"radiusM":38.6,"source":"osm","ref":"way/468597594"},
+      {"name":"정남 산업단지 공원","center":[127.02761,37.147708],"radiusM":72.1,"source":"osm","ref":"way/1485911396"}
+    ],
+    "gn-1839726": [
+      {"name":"아산문화공원","center":[127.00313,36.793635],"radiusM":124,"source":"osm","ref":"relation/17271545"},
+      {"name":"신정호국민관광지","center":[126.984714,36.772148],"radiusM":79.9,"source":"osm","ref":"way/817290281"},
+      {"name":"온양민속박물관","center":[127.006453,36.793106],"radiusM":132.7,"source":"osm","ref":"way/474276185"},
+      {"name":null,"center":[126.999095,36.798515],"radiusM":40.6,"source":"osm","ref":"way/119423303"},
+      {"name":"어울림근린공원","center":[127.022141,36.782547],"radiusM":32.9,"source":"osm","ref":"way/478642132"},
+      {"name":"가온길근린공원","center":[127.019652,36.777708],"radiusM":33.1,"source":"osm","ref":"way/816851549"},
+      {"name":"동그라미근린공원","center":[127.009968,36.773654],"radiusM":39.2,"source":"osm","ref":"way/478642121"},
+      {"name":"장골근린공원","center":[127.006755,36.775759],"radiusM":31.8,"source":"osm","ref":"way/817792138"}
+    ],
+    "gn-1839873": [
+      {"name":"온누리가족공원","center":[127.577085,36.304341],"radiusM":51.6,"source":"osm","ref":"way/1553765165"},
+      {"name":"향수공원","center":[127.572769,36.307838],"radiusM":51.7,"source":"osm","ref":"way/1187557782"},
+      {"name":null,"center":[127.569201,36.298358],"radiusM":28.8,"source":"osm","ref":"way/1553786133"}
+    ],
+    "gn-1840179": [],
+    "gn-1840211": [
+      {"name":"논산시민공원","center":[127.108055,36.193776],"radiusM":55.6,"source":"osm","ref":"way/544474288"},
+      {"name":null,"center":[127.088021,36.212578],"radiusM":49.6,"source":"osm","ref":"way/819837786"}
+    ],
+    "gn-1840379": [
+      {"name":"춘향테마파크","center":[127.392454,35.403146],"radiusM":48.1,"source":"osm","ref":"way/555901772"},
+      {"name":"구남원역공원","center":[127.385241,35.415164],"radiusM":37,"source":"osm","ref":"way/555876046"},
+      {"name":"광한루","center":[127.378837,35.402414],"radiusM":50.4,"source":"osm","ref":"way/555876424"},
+      {"name":"만인의총","center":[127.37757,35.418987],"radiusM":83.8,"source":"osm","ref":"way/555876658"},
+      {"name":"만복사지","center":[127.367721,35.406745],"radiusM":44,"source":"osm","ref":"way/555876795"}
+    ],
+    "gn-1840413": [
+      {"name":null,"center":[127.065035,35.915649],"radiusM":37.4,"source":"osm","ref":"way/491849483"}
+    ],
+    "gn-1840536": [
+      {"name":null,"center":[126.71869,35.041161],"radiusM":39.5,"source":"osm","ref":"way/471347128"},
+      {"name":"영산강 체육공원","center":[126.722112,35.010854],"radiusM":45.7,"source":"osm","ref":"way/1186165425"},
+      {"name":"남산공원","center":[126.723392,35.032969],"radiusM":84.5,"source":"osm","ref":"way/540205108"},
+      {"name":null,"center":[126.717786,35.010346],"radiusM":44.7,"source":"osm","ref":"way/549066227"},
+      {"name":"나주역전근린공원","center":[126.714827,35.013399],"radiusM":52.6,"source":"osm","ref":"way/549066229"},
+      {"name":null,"center":[126.713476,35.015488],"radiusM":49.9,"source":"osm","ref":"way/541799432"}
+    ],
+    "gn-1840862": [
+      {"name":null,"center":[126.804801,37.85903],"radiusM":68.4,"source":"osm","ref":"way/410730812"},
+      {"name":"통일공원","center":[126.78902,37.849701],"radiusM":48.6,"source":"osm","ref":"way/806340494"},
+      {"name":null,"center":[126.774865,37.861241],"radiusM":34.4,"source":"osm","ref":"way/1136964428"}
+    ],
+    "gn-1840886": [
+      {"name":"영강체육공원","center":[128.2147,36.603869],"radiusM":88.9,"source":"osm","ref":"way/468764212"},
+      {"name":"모전공원","center":[128.186301,36.588294],"radiusM":82.7,"source":"osm","ref":"way/560424014"},
+      {"name":"중앙공원","center":[128.196827,36.588832],"radiusM":56.6,"source":"osm","ref":"way/488624497"},
+      {"name":"영신숲","center":[128.209241,36.594789],"radiusM":32.8,"source":"osm","ref":"way/1185665237"}
+    ],
+    "gn-1840898": [
+      {"name":"운정호수공원","center":[126.749265,37.718817],"radiusM":145,"source":"osm","ref":"relation/7004603"},
+      {"name":"학령산산림공원 (way/395868602)","center":[126.786187,37.759333],"radiusM":170.3,"source":"osm","ref":"way/395868602"},
+      {"name":"운정건강공원","center":[126.744913,37.716043],"radiusM":125.7,"source":"osm","ref":"way/302749877"},
+      {"name":"유비파크","center":[126.756046,37.720658],"radiusM":88.3,"source":"osm","ref":"way/476618871"},
+      {"name":"학령산산림공원 (way/266126430)","center":[126.778147,37.763852],"radiusM":96.5,"source":"osm","ref":"way/266126430"},
+      {"name":"산내공원","center":[126.739279,37.720807],"radiusM":46.7,"source":"osm","ref":"way/556028051"},
+      {"name":"도래공원","center":[126.738222,37.733212],"radiusM":37.5,"source":"osm","ref":"way/472567870"},
+      {"name":"가재울공원","center":[126.742189,37.728565],"radiusM":46.9,"source":"osm","ref":"way/556025427"},
+      {"name":"북두레공원","center":[126.748799,37.731473],"radiusM":61,"source":"osm","ref":"way/556028047"},
+      {"name":"한솔공원","center":[126.737287,37.72548],"radiusM":85.9,"source":"osm","ref":"way/641502175"}
+    ],
+    "gn-1840982": [
+      {"name":"물맞이공원","center":[126.474061,34.971048],"radiusM":34.5,"source":"osm","ref":"way/1412071390"},
+      {"name":null,"center":[126.478994,34.994935],"radiusM":98,"source":"osm","ref":"way/1500124179"},
+      {"name":"불무공원","center":[126.473615,34.989496],"radiusM":51.9,"source":"osm","ref":"way/444848971"},
+      {"name":null,"center":[126.473176,34.977646],"radiusM":33,"source":"osm","ref":"way/421761268"}
+    ],
+    "gn-1841066": [
+      {"name":"삼학도공원","center":[126.394742,34.783895],"radiusM":98.7,"source":"osm","ref":"way/1187795598"},
+      {"name":"둥근공원","center":[126.43348,34.807077],"radiusM":37,"source":"osm","ref":"relation/13131977"},
+      {"name":null,"center":[126.412636,34.811361],"radiusM":50.9,"source":"osm","ref":"way/747275940"},
+      {"name":null,"center":[126.383431,34.809225],"radiusM":38.2,"source":"osm","ref":"way/482670212"},
+      {"name":null,"center":[126.427335,34.794707],"radiusM":51.8,"source":"osm","ref":"way/550638989"},
+      {"name":null,"center":[126.397967,34.836801],"radiusM":60.9,"source":"osm","ref":"way/654293650"},
+      {"name":null,"center":[126.397897,34.83106],"radiusM":42.2,"source":"osm","ref":"way/654293651"},
+      {"name":"평화광장 공원","center":[126.432572,34.795821],"radiusM":34.2,"source":"osm","ref":"way/774890137"},
+      {"name":null,"center":[126.421611,34.793284],"radiusM":30.1,"source":"osm","ref":"way/551047515"},
+      {"name":"유달산조각공원","center":[126.373608,34.794748],"radiusM":34.1,"source":"osm","ref":"way/342452196"}
+    ],
+    "gn-1841149": [
+      {"name":"밀양아리랑대공원","center":[128.762446,35.505068],"radiusM":54.2,"source":"osm","ref":"way/570225828"},
+      {"name":"삼문송림","center":[128.758211,35.48733],"radiusM":80,"source":"osm","ref":"way/878879693"},
+      {"name":null,"center":[128.768847,35.482213],"radiusM":35.5,"source":"osm","ref":"way/1455058389"},
+      {"name":"밀양시립박물관","center":[128.759371,35.502906],"radiusM":44,"source":"osm","ref":"way/573420333"},
+      {"name":"밀양시청 공원","center":[128.746148,35.504777],"radiusM":58,"source":"osm","ref":"way/881166630"},
+      {"name":"삼문동 유채꽃 공원(Sammundong Canola Flower Park)","center":[128.748868,35.47801],"radiusM":41.1,"source":"osm","ref":"way/958579461"},
+      {"name":null,"center":[128.755022,35.491793],"radiusM":38.2,"source":"osm","ref":"way/468995892"},
+      {"name":"삼문 강변 분수공원(Sammun River Fountain Park)","center":[128.75222,35.477958],"radiusM":34.5,"source":"osm","ref":"way/958579687"}
+    ],
+    "gn-1841246": [
+      {"name":"5·18 기념공원","center":[126.858433,35.157563],"radiusM":67.3,"source":"osm","ref":"way/47026358"},
+      {"name":"상무시민공원","center":[126.840479,35.153],"radiusM":131.5,"source":"osm","ref":"way/488385737"},
+      {"name":null,"center":[126.780502,35.143928],"radiusM":85.1,"source":"osm","ref":"way/480565988"},
+      {"name":"풍암생활체육공원","center":[126.881601,35.131067],"radiusM":72.9,"source":"osm","ref":"way/1164630506"},
+      {"name":null,"center":[126.80963,35.132269],"radiusM":57.9,"source":"osm","ref":"way/1378566687"},
+      {"name":"5.18자유공원","center":[126.840855,35.148907],"radiusM":69.6,"source":"osm","ref":"way/488385738"},
+      {"name":"산정공원","center":[126.806392,35.169206],"radiusM":43.7,"source":"osm","ref":"relation/6949597"},
+      {"name":null,"center":[126.812275,35.134156],"radiusM":41.8,"source":"osm","ref":"way/1378566688"},
+      {"name":"상무조각공원","center":[126.842234,35.155838],"radiusM":50.8,"source":"osm","ref":"way/487580244"}
+    ],
+    "gn-1841598": [
+      {"name":null,"center":[128.735988,35.812996],"radiusM":30.2,"source":"osm","ref":"way/717274167"},
+      {"name":"중산제1근린공원","center":[128.713355,35.828224],"radiusM":34.5,"source":"osm","ref":"way/846278517"},
+      {"name":null,"center":[128.750259,35.826165],"radiusM":37.3,"source":"osm","ref":"way/472952192"},
+      {"name":"솔숲구릉공원","center":[128.755644,35.808357],"radiusM":91.1,"source":"osm","ref":"way/1112876224"},
+      {"name":"경산자연마당","center":[128.740298,35.827182],"radiusM":48.3,"source":"osm","ref":"way/1115959645"},
+      {"name":null,"center":[128.758311,35.825144],"radiusM":53.7,"source":"osm","ref":"way/528269686"},
+      {"name":"사동근린공원","center":[128.762331,35.81453],"radiusM":67.7,"source":"osm","ref":"way/528264737"},
+      {"name":null,"center":[128.692958,35.832952],"radiusM":33.3,"source":"osm","ref":"way/844675361"},
+      {"name":null,"center":[128.698505,35.829843],"radiusM":50.8,"source":"osm","ref":"way/1246105297"},
+      {"name":null,"center":[128.745347,35.860144],"radiusM":32,"source":"osm","ref":"way/252078736"}
+    ],
+    "gn-1841603": [
+      {"name":"경주 황성공원","center":[129.210145,35.862914],"radiusM":147.4,"source":"osm","ref":"way/545261145"},
+      {"name":"경주역사유적 월성지구","center":[129.220155,35.830574],"radiusM":109.5,"source":"osm","ref":"way/42437237"},
+      {"name":"경주 오릉","center":[129.209838,35.821603],"radiusM":48.3,"source":"osm","ref":"way/477256796"},
+      {"name":"경주역사유적지구 대릉원지구","center":[129.212202,35.838722],"radiusM":64.2,"source":"osm","ref":"way/42435919"},
+      {"name":"빛누리정원","center":[129.208725,35.863521],"radiusM":123.4,"source":"osm","ref":"way/1196816794"},
+      {"name":null,"center":[129.197105,35.844446],"radiusM":58.8,"source":"osm","ref":"way/1334116510"},
+      {"name":"인왕동고분군","center":[129.216423,35.833859],"radiusM":76.6,"source":"osm","ref":"way/477420591"},
+      {"name":"경주 동궁과 월지","center":[129.226042,35.834192],"radiusM":51.9,"source":"osm","ref":"way/477417220"},
+      {"name":"노서리 고분군","center":[129.208908,35.840732],"radiusM":85.2,"source":"osm","ref":"way/382249603"},
+      {"name":"황남동 고분군","center":[129.210726,35.830466],"radiusM":65.8,"source":"osm","ref":"way/382249599"}
+    ],
+    "gn-1841775": [
+      {"name":null,"center":[127.600986,34.970282],"radiusM":31.1,"source":"osm","ref":"way/1107120006"},
+      {"name":null,"center":[127.599561,34.977234],"radiusM":34.7,"source":"osm","ref":"way/1107118781"},
+      {"name":"유당근린공원","center":[127.59166,34.9695],"radiusM":49,"source":"osm","ref":"way/469058821"},
+      {"name":"서천 체육공원","center":[127.574715,34.972942],"radiusM":41.3,"source":"osm","ref":"way/469071208"},
+      {"name":"남도순례 경관숲","center":[127.587332,34.967203],"radiusM":38.4,"source":"osm","ref":"way/963396745"},
+      {"name":null,"center":[127.566971,34.962272],"radiusM":53.6,"source":"osm","ref":"way/1429945043"},
+      {"name":"서울대농업생명과학대 남부학술림","center":[127.583037,34.975887],"radiusM":47,"source":"osm","ref":"way/471430233"}
+    ],
+    "gn-1841810": [
+      {"name":"경기광주 중앙공원","center":[127.249896,37.401954],"radiusM":43.3,"source":"osm","ref":"way/1548007521"},
+      {"name":"청석공원","center":[127.264772,37.41124],"radiusM":49.7,"source":"osm","ref":"relation/16214116"},
+      {"name":"광주시호국보훈공원","center":[127.252553,37.408064],"radiusM":100.2,"source":"osm","ref":"way/753058996"},
+      {"name":"송정공원","center":[127.260342,37.417697],"radiusM":76,"source":"osm","ref":"way/1252530265"},
+      {"name":null,"center":[127.268888,37.413557],"radiusM":48.6,"source":"osm","ref":"way/753999012"},
+      {"name":"광주종합운동장","center":[127.256681,37.396646],"radiusM":58.7,"source":"osm","ref":"way/751220519"},
+      {"name":null,"center":[127.255456,37.428251],"radiusM":46.6,"source":"osm","ref":"way/558244351"},
+      {"name":null,"center":[127.26079,37.403023],"radiusM":31,"source":"osm","ref":"way/754015939"},
+      {"name":null,"center":[127.245887,37.396688],"radiusM":36,"source":"osm","ref":"way/753510451"},
+      {"name":"도람근린공원","center":[127.250149,37.39979],"radiusM":31.9,"source":"osm","ref":"relation/15354261"}
+    ],
+    "gn-1841811": [
+      {"name":"중외공원","center":[126.886941,35.183136],"radiusM":64.3,"source":"osm","ref":"way/105686364"},
+      {"name":"광주광역시립수목원","center":[126.883259,35.087938],"radiusM":96.5,"source":"osm","ref":"way/1011110642"},
+      {"name":"광주호호수생태원","center":[127.00015,35.186603],"radiusM":118.4,"source":"osm","ref":"way/479409309"},
+      {"name":"수완호수공원","center":[126.819851,35.189888],"radiusM":30.9,"source":"osm","ref":"relation/13689553"},
+      {"name":"첨단 근린 공원","center":[126.855311,35.220405],"radiusM":99.5,"source":"osm","ref":"way/787981600"},
+      {"name":"원당산","center":[126.821353,35.193888],"radiusM":74.8,"source":"osm","ref":"way/480426600"},
+      {"name":"화정근린공원","center":[126.874628,35.149703],"radiusM":118.7,"source":"osm","ref":"way/1383563956"},
+      {"name":"월산근린공원","center":[126.898164,35.142074],"radiusM":82.9,"source":"osm","ref":"way/487248492"}
+    ],
+    "gn-1841976": [
+      {"name":null,"center":[127.468053,35.197084],"radiusM":46.5,"source":"osm","ref":"way/1457381439"},
+      {"name":"구례 둔치 공원","center":[127.469589,35.214208],"radiusM":31.9,"source":"osm","ref":"way/468991057"}
+    ],
+    "gn-1841988": [
+      {"name":"구리한강시민공원","center":[127.13612,37.574868],"radiusM":65.1,"source":"osm","ref":"way/471550855"},
+      {"name":"중랑캠핑숲","center":[127.110353,37.604137],"radiusM":42.2,"source":"osm","ref":"way/544146098"},
+      {"name":"용마공원","center":[127.106866,37.593764],"radiusM":109.1,"source":"osm","ref":"way/761518207"},
+      {"name":"다산중앙공원","center":[127.161459,37.623565],"radiusM":104.9,"source":"osm","ref":"way/565937920"},
+      {"name":"다산숲생태공원","center":[127.175883,37.604305],"radiusM":41,"source":"osm","ref":"way/850682157"},
+      {"name":"장자호수공원 (way/471119379)","center":[127.132502,37.580567],"radiusM":53.9,"source":"osm","ref":"way/471119379"},
+      {"name":"다산수변공원","center":[127.144647,37.622282],"radiusM":36.8,"source":"osm","ref":"relation/14614251"},
+      {"name":"인창중앙공원","center":[127.13673,37.606223],"radiusM":74.4,"source":"osm","ref":"way/471531829"},
+      {"name":"고덕 수변생태공원","center":[127.156218,37.57073],"radiusM":87.1,"source":"osm","ref":"way/781495410"},
+      {"name":null,"center":[127.161086,37.619199],"radiusM":101.4,"source":"osm","ref":"way/850678261"}
+    ],
+    "gn-1842016": [
+      {"name":"군위 생활체육공원","center":[128.562014,36.242301],"radiusM":51.1,"source":"osm","ref":"way/481321095"},
+      {"name":"군위힐링도시숲","center":[128.559036,36.238383],"radiusM":50.6,"source":"osm","ref":"way/1343635573"}
+    ],
+    "gn-1842025": [
+      {"name":"새들허브숲","center":[126.707317,35.962463],"radiusM":95.1,"source":"osm","ref":"way/1329123245"},
+      {"name":"군산수송공원","center":[126.72133,35.96643],"radiusM":45.5,"source":"osm","ref":"way/472043088"},
+      {"name":"신흥도시숲공원","center":[126.705456,35.988442],"radiusM":33.4,"source":"osm","ref":"relation/18735250"},
+      {"name":"소룡시민체육공원","center":[126.678363,35.983316],"radiusM":33.2,"source":"osm","ref":"way/859924128"},
+      {"name":"구암역사공원","center":[126.74314,35.986335],"radiusM":40.6,"source":"osm","ref":"way/1185467214"},
+      {"name":null,"center":[126.704867,35.945273],"radiusM":29.2,"source":"osm","ref":"way/1313932970"},
+      {"name":null,"center":[126.728682,35.965978],"radiusM":29.1,"source":"osm","ref":"way/891438969"},
+      {"name":"금암동 도시재생숲","center":[126.720854,35.985821],"radiusM":36.9,"source":"osm","ref":"way/911708821"},
+      {"name":null,"center":[126.695571,35.986789],"radiusM":40.6,"source":"osm","ref":"relation/18751467"},
+      {"name":"수덕산공원","center":[126.708683,35.99023],"radiusM":28.8,"source":"osm","ref":"way/1362242064"}
+    ],
+    "gn-1842030": [
+      {"name":"수리산도립공원","center":[126.900861,37.348455],"radiusM":36.8,"source":"osm","ref":"way/835193373"},
+      {"name":"초막골생태공원","center":[126.914283,37.350782],"radiusM":75.1,"source":"osm","ref":"way/510043364"},
+      {"name":"자유공원","center":[126.963708,37.380177],"radiusM":97.1,"source":"osm","ref":"way/82085832"},
+      {"name":"평촌중앙공원","center":[126.958466,37.389271],"radiusM":101.8,"source":"osm","ref":"way/82085840"},
+      {"name":"능안공원","center":[126.930949,37.371291],"radiusM":78.7,"source":"osm","ref":"way/378132173"},
+      {"name":"학운공원 (way/378920029)","center":[126.948083,37.399101],"radiusM":45.6,"source":"osm","ref":"way/378920029"}
+    ],
+    "gn-1842153": [
+      {"name":"체육공원","center":[127.491123,36.082269],"radiusM":95.8,"source":"osm","ref":"way/256957046"},
+      {"name":"남산공원","center":[127.491215,36.097894],"radiusM":37.1,"source":"osm","ref":"way/468998573"},
+      {"name":"충효예공원","center":[127.490145,36.110675],"radiusM":29.2,"source":"osm","ref":"way/664702918"}
+    ],
+    "gn-1842225": [
+      {"name":"낙동강체육공원","center":[128.375289,36.148764],"radiusM":219.1,"source":"osm","ref":"way/899193999"},
+      {"name":"지산샛강생태공원","center":[128.352894,36.13777],"radiusM":37.1,"source":"osm","ref":"way/1217944435"},
+      {"name":"경상북도 환경연수원","center":[128.30822,36.119391],"radiusM":119.9,"source":"osm","ref":"way/850007707"},
+      {"name":null,"center":[128.340743,36.157808],"radiusM":35.3,"source":"osm","ref":"way/796387404"},
+      {"name":"금오정","center":[128.367331,36.120111],"radiusM":102.5,"source":"osm","ref":"way/472068048"},
+      {"name":"우호의정원","center":[128.33594,36.113551],"radiusM":49.5,"source":"osm","ref":"way/167955280"},
+      {"name":"북삼인평근린공원","center":[128.340526,36.072243],"radiusM":63.2,"source":"osm","ref":"way/469066610"},
+      {"name":"수도산공원","center":[128.341111,36.119589],"radiusM":73.3,"source":"osm","ref":"way/468728992"},
+      {"name":"봉곡테마공원","center":[128.314049,36.150738],"radiusM":41.3,"source":"osm","ref":"way/469064716"}
+    ],
+    "gn-1842485": [
+      {"name":"일산호수공원","center":[126.767928,37.654535],"radiusM":91,"source":"osm","ref":"way/32006947"},
+      {"name":null,"center":[126.804812,37.595961],"radiusM":155.1,"source":"osm","ref":"way/618119931"},
+      {"name":"삼송창릉천수변공원","center":[126.878991,37.641862],"radiusM":58.4,"source":"osm","ref":"way/470125458"},
+      {"name":"지도공원","center":[126.828693,37.626067],"radiusM":95.2,"source":"osm","ref":"way/469918939"},
+      {"name":"백석근린공원","center":[126.795352,37.645626],"radiusM":128.8,"source":"osm","ref":"relation/6938254"},
+      {"name":"올림푸스 놀이공원","center":[126.806349,37.683094],"radiusM":112.1,"source":"osm","ref":"way/490995501"},
+      {"name":"마상근린공원","center":[126.831374,37.661355],"radiusM":66.3,"source":"osm","ref":"relation/11180870"},
+      {"name":"중산공원","center":[126.778674,37.691353],"radiusM":110.3,"source":"osm","ref":"way/468972436"},
+      {"name":"도래울바람물공원","center":[126.873987,37.633042],"radiusM":40.5,"source":"osm","ref":"way/550236299"},
+      {"name":"호수공원","center":[126.77324,37.646996],"radiusM":64,"source":"osm","ref":"way/470602557"}
+    ],
+    "gn-1842518": [
+      {"name":"백세공원","center":[128.317519,34.963822],"radiusM":29.4,"source":"osm","ref":"way/841967176"}
+    ],
+    "gn-1842616": [
+      {"name":"금강쌍신공원","center":[127.120109,36.473341],"radiusM":105.1,"source":"osm","ref":"way/530808243"},
+      {"name":"산성공원","center":[127.126171,36.464297],"radiusM":49.6,"source":"osm","ref":"way/378216407"},
+      {"name":"금강신관공원","center":[127.126167,36.4704],"radiusM":59.9,"source":"osm","ref":"way/530253786"},
+      {"name":"송산리 고분군","center":[127.113146,36.461635],"radiusM":110.8,"source":"osm","ref":"way/558646580"},
+      {"name":"금강신관공원 미르섬","center":[127.125183,36.46912],"radiusM":56.8,"source":"osm","ref":"relation/13694147"},
+      {"name":"공주고마나루","center":[127.106864,36.469436],"radiusM":78.5,"source":"osm","ref":"way/1162039222"},
+      {"name":null,"center":[127.107346,36.466519],"radiusM":118.2,"source":"osm","ref":"relation/16914775"},
+      {"name":"우드볼경기장 (way/1162039236)","center":[127.102933,36.464769],"radiusM":48.8,"source":"osm","ref":"way/1162039236"},
+      {"name":"곰나루 국민 관광단지","center":[127.111339,36.470248],"radiusM":46.9,"source":"osm","ref":"way/530919732"},
+      {"name":"파크골프장","center":[127.099098,36.458843],"radiusM":45.8,"source":"osm","ref":"way/1162039233"}
+    ],
+    "gn-1842754": [
+      {"name":"숲소리공원","center":[128.609243,34.859228],"radiusM":30.2,"source":"osm","ref":"way/1468636394"},
+      {"name":"거제시농업개발원","center":[128.578391,34.855772],"radiusM":28.6,"source":"osm","ref":"way/902824608"},
+      {"name":"거제식물원","center":[128.578235,34.857851],"radiusM":46,"source":"osm","ref":"way/82010605"},
+      {"name":null,"center":[128.594876,34.833814],"radiusM":52.4,"source":"osm","ref":"way/492891829"},
+      {"name":null,"center":[128.571062,34.864207],"radiusM":46.3,"source":"osm","ref":"way/500320562"},
+      {"name":null,"center":[128.598277,34.853],"radiusM":35.6,"source":"osm","ref":"way/490817645"},
+      {"name":"옥산금성","center":[128.598229,34.854244],"radiusM":46.6,"source":"osm","ref":"way/321940923"},
+      {"name":null,"center":[128.591618,34.87161],"radiusM":34.8,"source":"osm","ref":"way/487908450"},
+      {"name":null,"center":[128.573249,34.855643],"radiusM":30.2,"source":"osm","ref":"way/500294142"},
+      {"name":null,"center":[128.571447,34.860722],"radiusM":44.2,"source":"osm","ref":"way/500547741"}
+    ],
+    "gn-1842800": [],
+    "gn-1842859": [
+      {"name":"고창꽃정원","center":[126.708026,35.427213],"radiusM":52.2,"source":"osm","ref":"way/1571414338"},
+      {"name":"월곡1공원","center":[126.713429,35.433443],"radiusM":30.5,"source":"osm","ref":"way/1571770343"},
+      {"name":"월곡 쿨링 쉼터","center":[126.711659,35.437852],"radiusM":41.8,"source":"osm","ref":"way/566115090"}
+    ],
+    "gn-1842936": [
+      {"name":"걸포중앙공원","center":[126.707284,37.638927],"radiusM":70.1,"source":"osm","ref":"way/303397751"},
+      {"name":null,"center":[126.695778,37.604334],"radiusM":58.5,"source":"osm","ref":"way/1419090306"},
+      {"name":"선수공원","center":[126.729059,37.612934],"radiusM":64.9,"source":"osm","ref":"way/773141740"},
+      {"name":"걸포마루공원","center":[126.702331,37.633472],"radiusM":39.6,"source":"osm","ref":"way/657924240"},
+      {"name":"검단지구택지1호역사공원","center":[126.708733,37.592601],"radiusM":68.4,"source":"osm","ref":"way/1483370606"},
+      {"name":"맑은물빛공원","center":[126.701834,37.592708],"radiusM":30.8,"source":"osm","ref":"relation/19368018"},
+      {"name":"중봉근린공원","center":[126.69489,37.622209],"radiusM":52,"source":"osm","ref":"way/657924284"},
+      {"name":"새장터공원","center":[126.729888,37.607522],"radiusM":42.3,"source":"osm","ref":"way/469334616"},
+      {"name":"신향공원","center":[126.708697,37.633185],"radiusM":39.2,"source":"osm","ref":"way/657924245"},
+      {"name":"풍년공원","center":[126.720239,37.6243],"radiusM":35.6,"source":"osm","ref":"way/1180474697"}
+    ],
+    "gn-1842939": [
+      {"name":null,"center":[126.907122,35.811567],"radiusM":75.9,"source":"osm","ref":"way/1383245741"},
+      {"name":"성산공원","center":[126.878786,35.80174],"radiusM":42.6,"source":"osm","ref":"way/966945709"},
+      {"name":"김제체육공원","center":[126.896642,35.805189],"radiusM":35.1,"source":"osm","ref":"way/473464105"},
+      {"name":null,"center":[126.875711,35.795674],"radiusM":32.9,"source":"osm","ref":"way/1369600694"}
+    ],
+    "gn-1842943": [
+      {"name":"김해시민체육공원","center":[128.87687,35.261528],"radiusM":73.3,"source":"osm","ref":"way/665610556"},
+      {"name":"남산공원","center":[128.890583,35.233185],"radiusM":95.5,"source":"osm","ref":"way/529097134"},
+      {"name":"연지공원","center":[128.867791,35.245284],"radiusM":61.6,"source":"osm","ref":"way/410390692"},
+      {"name":"봉황대공원","center":[128.875128,35.230955],"radiusM":121,"source":"osm","ref":"way/471317439"},
+      {"name":"구지봉공원","center":[128.875358,35.243214],"radiusM":116,"source":"osm","ref":"way/529097088"},
+      {"name":"수로왕릉","center":[128.878351,35.235397],"radiusM":103.6,"source":"osm","ref":"relation/5699905"},
+      {"name":"삼계근린공원","center":[128.874986,35.267206],"radiusM":45.6,"source":"osm","ref":"way/665592038"},
+      {"name":"수릉원","center":[128.875595,35.235438],"radiusM":71.4,"source":"osm","ref":"way/471313675"},
+      {"name":"안동체육공원","center":[128.922639,35.241629],"radiusM":52.5,"source":"osm","ref":"way/469281474"},
+      {"name":"임호체육공원","center":[128.850543,35.228485],"radiusM":51.5,"source":"osm","ref":"way/415824116"}
+    ],
+    "gn-1842944": [
+      {"name":"지좌황산공원","center":[128.137406,36.121676],"radiusM":163.2,"source":"osm","ref":"way/1177237904"},
+      {"name":"강변공원","center":[128.092174,36.128729],"radiusM":31,"source":"osm","ref":"way/1187215472"},
+      {"name":"강변조각공원","center":[128.116931,36.130125],"radiusM":49.3,"source":"osm","ref":"way/469628237"},
+      {"name":"덕곡체육공원","center":[128.153037,36.12061],"radiusM":50,"source":"osm","ref":"way/1177237909"},
+      {"name":"남산공원","center":[128.120006,36.117157],"radiusM":46.9,"source":"osm","ref":"way/941734229"}
+    ],
+    "gn-1842966": [
+      {"name":"교리근린공원","center":[129.214517,35.255132],"radiusM":49.2,"source":"osm","ref":"way/892834806"},
+      {"name":"후동숲공원","center":[129.225794,35.262217],"radiusM":45.8,"source":"osm","ref":"way/1187795584"},
+      {"name":"기장생활체육공원","center":[129.207579,35.244037],"radiusM":34.9,"source":"osm","ref":"way/569343312"},
+      {"name":"동부근린공원","center":[129.216425,35.249641],"radiusM":35.9,"source":"osm","ref":"way/569371885"},
+      {"name":"월드컵기념등대공원","center":[129.234535,35.220421],"radiusM":36,"source":"osm","ref":"way/629006368"}
+    ],
+    "gn-1843082": [
+      {"name":"자라섬 공원","center":[127.523109,37.818216],"radiusM":50.4,"source":"osm","ref":"way/1289814941"},
+      {"name":null,"center":[127.527322,37.817321],"radiusM":102.8,"source":"osm","ref":"way/1290142983"},
+      {"name":null,"center":[127.523109,37.818216],"radiusM":50.4,"source":"osm","ref":"way/1290142991"},
+      {"name":"자라섬 이화원","center":[127.518604,37.81818],"radiusM":45.8,"source":"osm","ref":"way/1289822683"},
+      {"name":"가평생활체육공원","center":[127.508654,37.823119],"radiusM":49.3,"source":"osm","ref":"way/694540854"},
+      {"name":"가평추모공원","center":[127.497451,37.83056],"radiusM":29,"source":"osm","ref":"way/1296348275"}
+    ],
+    "gn-1843137": [
+      {"name":"생태하천저류지","center":[128.882654,37.781961],"radiusM":114.5,"source":"osm","ref":"way/320469792"},
+      {"name":"강릉 올림픽 공원","center":[128.899474,37.777949],"radiusM":128.5,"source":"osm","ref":"way/468961641"},
+      {"name":"남산공원","center":[128.893222,37.746669],"radiusM":50.6,"source":"osm","ref":"way/471358802"},
+      {"name":null,"center":[128.872015,37.758662],"radiusM":37.6,"source":"osm","ref":"way/525073718"},
+      {"name":null,"center":[128.894998,37.773134],"radiusM":44.2,"source":"osm","ref":"way/1236572722"},
+      {"name":"교동3공원","center":[128.876461,37.769827],"radiusM":42.7,"source":"osm","ref":"way/314404570"},
+      {"name":null,"center":[128.87135,37.769821],"radiusM":42.3,"source":"osm","ref":"way/684137805"},
+      {"name":"단오공원","center":[128.896225,37.7484],"radiusM":37.1,"source":"osm","ref":"way/1574124686"},
+      {"name":"분수공원","center":[128.875266,37.76446],"radiusM":32.2,"source":"osm","ref":"way/315096926"}
+    ],
+    "gn-1843163": [
+      {"name":"갑룡공원","center":[126.504641,37.742218],"radiusM":47.3,"source":"osm","ref":"way/775032526"},
+      {"name":"체육공원","center":[126.495919,37.7636],"radiusM":36.8,"source":"osm","ref":"way/1061040879"},
+      {"name":"용흥궁 공원","center":[126.485665,37.748733],"radiusM":30.4,"source":"osm","ref":"way/469277150"}
+    ],
+    "gn-1843491": [
+      {"name":"유천생태습지공원","center":[126.97551,35.927928],"radiusM":157.8,"source":"osm","ref":"way/556481259"},
+      {"name":"중앙체육공원","center":[126.986083,35.948756],"radiusM":134.5,"source":"osm","ref":"way/514518436"},
+      {"name":"익산시민공원","center":[126.975781,35.964164],"radiusM":67.3,"source":"osm","ref":"way/543869440"},
+      {"name":"배산체육공원","center":[126.940173,35.960933],"radiusM":93,"source":"osm","ref":"way/514518434"},
+      {"name":"모현공원","center":[126.939231,35.948734],"radiusM":69.6,"source":"osm","ref":"way/514518435"},
+      {"name":null,"center":[126.970183,35.945097],"radiusM":66.7,"source":"osm","ref":"way/1395887392"},
+      {"name":null,"center":[126.968555,35.941285],"radiusM":80.7,"source":"osm","ref":"way/1395887393"},
+      {"name":"수도산체육공원","center":[126.976253,35.934389],"radiusM":61.9,"source":"osm","ref":"way/556481260"},
+      {"name":null,"center":[126.965607,35.93924],"radiusM":41.6,"source":"osm","ref":"way/1395887394"},
+      {"name":null,"center":[126.966104,35.937884],"radiusM":66.9,"source":"osm","ref":"way/1395887380"}
+    ],
+    "gn-1843564": [
+      {"name":"인천대공원","center":[126.752867,37.461315],"radiusM":157.9,"source":"osm","ref":"relation/12367548"},
+      {"name":"드림파크","center":[126.648385,37.577945],"radiusM":99.9,"source":"osm","ref":"way/1092669350"},
+      {"name":"청라호수공원","center":[126.634955,37.524905],"radiusM":76.1,"source":"osm","ref":"way/471354953"},
+      {"name":"소래습지생태공원","center":[126.746313,37.410661],"radiusM":252.4,"source":"osm","ref":"way/237691098"},
+      {"name":"월미산공원","center":[126.604801,37.475166],"radiusM":75,"source":"osm","ref":"way/231020891"},
+      {"name":"관교공원","center":[126.68572,37.440956],"radiusM":30.2,"source":"osm","ref":"way/410521846"},
+      {"name":"송도달빛축제 공원","center":[126.636702,37.406314],"radiusM":174.2,"source":"osm","ref":"way/376714835"},
+      {"name":null,"center":[126.693909,37.34244],"radiusM":196.2,"source":"osm","ref":"way/744795813"},
+      {"name":"옥구공원","center":[126.714337,37.355782],"radiusM":104.4,"source":"osm","ref":"way/196311576"},
+      {"name":"배곧한울공원","center":[126.701683,37.35416],"radiusM":82.6,"source":"osm","ref":"way/474786738"}
+    ],
+    "gn-1843585": [],
+    "gn-1843702": [
+      {"name":"설봉공원","center":[127.425822,37.273828],"radiusM":110.5,"source":"osm","ref":"way/337569806"},
+      {"name":"이천온천공원","center":[127.452444,37.281897],"radiusM":88.1,"source":"osm","ref":"way/345704036"},
+      {"name":"복하천수변공원","center":[127.460399,37.268569],"radiusM":31.8,"source":"osm","ref":"way/909230153"}
+    ],
+    "gn-1843841": [
+      {"name":"남산공원","center":[126.98472,35.058719],"radiusM":63.2,"source":"osm","ref":"way/848312315"},
+      {"name":null,"center":[126.966104,35.047502],"radiusM":32.1,"source":"osm","ref":"way/549069630"},
+      {"name":"동구리 호수공원","center":[126.987919,35.074258],"radiusM":46.7,"source":"osm","ref":"way/848312304"}
+    ],
+    "gn-1843847": [
+      {"name":"화성 고정리 공룡알화석 산지","center":[126.780365,37.259462],"radiusM":540.5,"source":"osm","ref":"way/472004967"},
+      {"name":"화성비봉습지공원","center":[126.84839,37.259248],"radiusM":98.6,"source":"osm","ref":"way/472939810"},
+      {"name":null,"center":[126.81193,37.192572],"radiusM":130.2,"source":"osm","ref":"way/481240631"},
+      {"name":null,"center":[126.829188,37.205823],"radiusM":99.7,"source":"osm","ref":"way/469635729"},
+      {"name":"남양푸른건강뜰 체육공원","center":[126.826765,37.210384],"radiusM":57.8,"source":"osm","ref":"way/481300025"},
+      {"name":null,"center":[126.818702,37.15831],"radiusM":66.4,"source":"osm","ref":"way/1235086789"},
+      {"name":"마도근린공원","center":[126.789816,37.181292],"radiusM":43.4,"source":"osm","ref":"way/469635649"},
+      {"name":null,"center":[126.771274,37.170321],"radiusM":38.2,"source":"osm","ref":"way/471452142"},
+      {"name":null,"center":[126.83497,37.154446],"radiusM":30.8,"source":"osm","ref":"way/1235086790"},
+      {"name":null,"center":[126.750584,37.211752],"radiusM":35,"source":"osm","ref":"way/473910518"}
+    ],
+    "gn-1844045": [
+      {"name":null,"center":[127.693399,38.096468],"radiusM":59,"source":"osm","ref":"way/470697747"},
+      {"name":"화천생활 체육공원","center":[127.701442,38.096197],"radiusM":94.5,"source":"osm","ref":"way/587263789"},
+      {"name":null,"center":[127.698305,38.093334],"radiusM":83,"source":"osm","ref":"way/587263801"},
+      {"name":"생태영상센터 물주제공원","center":[127.697121,38.090181],"radiusM":47.4,"source":"osm","ref":"way/587263795"},
+      {"name":"강천산림욕장","center":[127.71254,38.109395],"radiusM":33.4,"source":"osm","ref":"way/587865056"},
+      {"name":"물레방아공원","center":[127.704216,38.109339],"radiusM":32.2,"source":"osm","ref":"way/587263804"}
+    ],
+    "gn-1844174": [
+      {"name":"홍주성 남산공원","center":[126.660769,36.599715],"radiusM":67.2,"source":"osm","ref":"way/527186743"},
+      {"name":null,"center":[126.660043,36.600873],"radiusM":36,"source":"osm","ref":"way/1371067024"},
+      {"name":null,"center":[126.648008,36.601375],"radiusM":30.5,"source":"osm","ref":"way/472303189"}
+    ],
+    "gn-1844191": [
+      {"name":"홍천읍생활체육공원","center":[127.870277,37.67991],"radiusM":61.4,"source":"osm","ref":"way/1311932047"},
+      {"name":"무궁화 공원","center":[127.871566,37.681506],"radiusM":76,"source":"osm","ref":"way/533589303"},
+      {"name":null,"center":[127.905201,37.702733],"radiusM":45.5,"source":"osm","ref":"way/1545668670"},
+      {"name":"토리숲","center":[127.893887,37.689847],"radiusM":62.6,"source":"osm","ref":"way/533589304"}
+    ],
+    "gn-1844308": [
+      {"name":"하양생활체육공원","center":[128.830118,35.911468],"radiusM":66.2,"source":"osm","ref":"way/891699944"},
+      {"name":null,"center":[128.806309,35.917485],"radiusM":43.5,"source":"osm","ref":"relation/16308982"},
+      {"name":null,"center":[128.810649,35.920613],"radiusM":37.2,"source":"osm","ref":"way/1206534663"},
+      {"name":null,"center":[128.806048,35.918507],"radiusM":40.7,"source":"osm","ref":"way/1206534678"}
+    ],
+    "gn-1844751": [
+      {"name":"해남 공원","center":[126.592414,34.575889],"radiusM":53.8,"source":"osm","ref":"way/469596046"},
+      {"name":"해남군민광장","center":[126.599214,34.572647],"radiusM":36.9,"source":"osm","ref":"way/469294777"},
+      {"name":null,"center":[126.592818,34.573108],"radiusM":29.3,"source":"osm","ref":"way/851762778"}
+    ],
+    "gn-1844954": [
+      {"name":"증평체육공원 (way/775718528)","center":[127.572145,36.78776],"radiusM":62.4,"source":"osm","ref":"way/775718528"},
+      {"name":null,"center":[127.573732,36.785787],"radiusM":53.3,"source":"osm","ref":"way/472496738"},
+      {"name":null,"center":[127.58053,36.791301],"radiusM":34.2,"source":"osm","ref":"way/775970102"},
+      {"name":"대마산공원","center":[127.583509,36.793967],"radiusM":32.1,"source":"osm","ref":"way/775718517"},
+      {"name":"보강천미루나무숲","center":[127.578132,36.787298],"radiusM":47.6,"source":"osm","ref":"way/471368147"},
+      {"name":"한물공원","center":[127.576315,36.789021],"radiusM":51.6,"source":"osm","ref":"way/775588581"},
+      {"name":"증평체육공원 (way/775588582)","center":[127.571516,36.787805],"radiusM":28.9,"source":"osm","ref":"way/775588582"}
+    ],
+    "gn-1845020": [
+      {"name":"남망산 조각공원","center":[128.429631,34.840737],"radiusM":70.2,"source":"osm","ref":"way/517115216"},
+      {"name":"원문공원","center":[128.422186,34.867345],"radiusM":38,"source":"osm","ref":"way/473024774"},
+      {"name":"이순신공원","center":[128.444396,34.844911],"radiusM":58.1,"source":"osm","ref":"way/468612972"},
+      {"name":"통영RCE세자트라숲","center":[128.447943,34.84925],"radiusM":38.7,"source":"osm","ref":"way/1266676033"},
+      {"name":"서피랑공원","center":[128.420125,34.844752],"radiusM":43.9,"source":"osm","ref":"way/1424942510"},
+      {"name":null,"center":[128.421468,34.860993],"radiusM":39.5,"source":"osm","ref":"way/471777302"}
+    ],
+    "gn-1845033": [
+      {"name":"호암지생태공원","center":[127.923763,36.964272],"radiusM":55.1,"source":"osm","ref":"way/471254199"},
+      {"name":"탄금대공원","center":[127.896252,36.987426],"radiusM":127.9,"source":"osm","ref":"way/179562590"},
+      {"name":"충주세계무술공원","center":[127.906851,36.988481],"radiusM":107.1,"source":"osm","ref":"way/471239893"},
+      {"name":"능암늪지생태공원","center":[127.912914,36.995428],"radiusM":54.8,"source":"osm","ref":"way/766225823"},
+      {"name":"탄금대레포츠공원","center":[127.904325,36.98487],"radiusM":52.2,"source":"osm","ref":"way/766264880"},
+      {"name":"야현공원","center":[127.936924,36.980637],"radiusM":62.4,"source":"osm","ref":"way/1174503804"},
+      {"name":"대가미공원","center":[127.925152,36.98119],"radiusM":83,"source":"osm","ref":"way/468591849"},
+      {"name":"연수자연마당","center":[127.94866,36.985032],"radiusM":42.2,"source":"osm","ref":"way/1089003176"},
+      {"name":"연꽃공원","center":[127.918797,36.978499],"radiusM":35.2,"source":"osm","ref":"way/1246299668"},
+      {"name":null,"center":[127.908463,36.988669],"radiusM":35.6,"source":"osm","ref":"way/1137808452"}
+    ],
+    "gn-1845136": [
+      {"name":"하중도 생태공원","center":[127.689947,37.878135],"radiusM":144.5,"source":"osm","ref":"way/1058034064"},
+      {"name":"춘천평화생태공원","center":[127.720646,37.882104],"radiusM":116.3,"source":"osm","ref":"way/549667588"},
+      {"name":"의암공원 (way/478200824)","center":[127.707734,37.873614],"radiusM":64,"source":"osm","ref":"way/478200824"},
+      {"name":"공지천유원지","center":[127.71158,37.874796],"radiusM":61.8,"source":"osm","ref":"way/479978936"},
+      {"name":"우두평야공원","center":[127.733603,37.910341],"radiusM":94.5,"source":"osm","ref":"way/767554380"},
+      {"name":"충혼공원","center":[127.723058,37.862327],"radiusM":49,"source":"osm","ref":"way/477702131"},
+      {"name":null,"center":[127.696594,37.900849],"radiusM":54,"source":"osm","ref":"way/598511012"},
+      {"name":"지석공원","center":[127.740014,37.85104],"radiusM":61.3,"source":"osm","ref":"way/469381789"},
+      {"name":"문학공원","center":[127.695115,37.89849],"radiusM":59.1,"source":"osm","ref":"way/469149314"},
+      {"name":"공지천 조각공원","center":[127.713074,37.873053],"radiusM":54.9,"source":"osm","ref":"way/479490770"}
+    ],
+    "gn-1845142": [
+      {"name":"중앙공원","center":[128.826894,37.892167],"radiusM":29,"source":"osm","ref":"way/720409785"}
+    ],
+    "gn-1845388": [],
+    "gn-1845457": [
+      {"name":"세병공원","center":[127.132464,35.875265],"radiusM":85.9,"source":"osm","ref":"way/750726576"},
+      {"name":"문학대공원","center":[127.107089,35.829557],"radiusM":81.4,"source":"osm","ref":"way/36964549"},
+      {"name":"바위백이공원","center":[127.099918,35.817297],"radiusM":65.6,"source":"osm","ref":"way/430283544"},
+      {"name":"전주 자연생태체험학습원","center":[127.183701,35.824545],"radiusM":44.4,"source":"osm","ref":"way/806233685"},
+      {"name":null,"center":[127.150418,35.814704],"radiusM":35.2,"source":"osm","ref":"way/546088387"},
+      {"name":"효자공원","center":[127.120778,35.811561],"radiusM":63.2,"source":"osm","ref":"way/116291164"},
+      {"name":"아중체련공원","center":[127.169011,35.822521],"radiusM":57.7,"source":"osm","ref":"way/1026281223"},
+      {"name":"용호근린공원","center":[127.104628,35.806775],"radiusM":34.1,"source":"osm","ref":"way/430336379"}
+    ],
+    "gn-1845519": [
+      {"name":"약수공원","center":[129.081956,36.440542],"radiusM":43,"source":"osm","ref":"way/1076454006"},
+      {"name":"소헌공원","center":[129.055634,36.433127],"radiusM":36.1,"source":"osm","ref":"way/1118203573"}
+    ],
+    "gn-1845604": [
+      {"name":"문암생태공원","center":[127.44808,36.674084],"radiusM":172,"source":"osm","ref":"way/438983757"},
+      {"name":"근린공원 (way/902894153)","center":[127.446897,36.660288],"radiusM":144.1,"source":"osm","ref":"way/902894153"},
+      {"name":"생명누리공원","center":[127.478638,36.681806],"radiusM":79.7,"source":"osm","ref":"way/614605892"},
+      {"name":"새적굴근린공원","center":[127.495579,36.660689],"radiusM":57.9,"source":"osm","ref":"way/592387349"},
+      {"name":"율봉근린공원","center":[127.503627,36.664196],"radiusM":62.3,"source":"osm","ref":"way/444396984"},
+      {"name":"사직2공원","center":[127.471211,36.634548],"radiusM":80.2,"source":"osm","ref":"way/151686679"},
+      {"name":"잠두봉공원 (way/904660661)","center":[127.480042,36.613973],"radiusM":82.4,"source":"osm","ref":"way/904660661"},
+      {"name":"게이트볼장","center":[127.444857,36.679974],"radiusM":38,"source":"osm","ref":"way/777478963"},
+      {"name":null,"center":[127.496252,36.573975],"radiusM":45.8,"source":"osm","ref":"way/1519609587"},
+      {"name":null,"center":[127.539773,36.662925],"radiusM":52.1,"source":"osm","ref":"way/889974611"}
+    ],
+    "gn-1845759": [
+      {"name":"천안삼거리공원","center":[127.169076,36.783032],"radiusM":99.9,"source":"osm","ref":"way/218941488"},
+      {"name":"불당체육공원","center":[127.11342,36.812502],"radiusM":73.4,"source":"osm","ref":"way/596083554"},
+      {"name":null,"center":[127.189541,36.821196],"radiusM":35.1,"source":"osm","ref":"way/545795903"},
+      {"name":"한민족역사문화공원","center":[127.197837,36.792991],"radiusM":65.8,"source":"osm","ref":"way/1281377814"},
+      {"name":"천안생활체육공원","center":[127.163205,36.779637],"radiusM":59.1,"source":"osm","ref":"way/475600304"},
+      {"name":"도솔광장","center":[127.162208,36.824138],"radiusM":102.4,"source":"osm","ref":"way/478210479"},
+      {"name":null,"center":[127.087145,36.784873],"radiusM":82.1,"source":"osm","ref":"way/816432328"},
+      {"name":"청수호수공원","center":[127.150197,36.787406],"radiusM":38.2,"source":"osm","ref":"way/481239617"},
+      {"name":null,"center":[127.148056,36.823785],"radiusM":62.5,"source":"osm","ref":"way/480451338"},
+      {"name":"장재천호수공원","center":[127.099529,36.794035],"radiusM":30.2,"source":"osm","ref":"way/480032184"}
+    ],
+    "gn-1846052": [
+      {"name":"진양호 공원","center":[128.036576,35.176973],"radiusM":55.3,"source":"osm","ref":"way/519781113"},
+      {"name":"진주성공원","center":[128.076768,35.188636],"radiusM":136.5,"source":"osm","ref":"way/458959329"},
+      {"name":null,"center":[128.106032,35.209592],"radiusM":121.7,"source":"osm","ref":"way/646592228"},
+      {"name":"진주 철도문화공원","center":[128.087487,35.179673],"radiusM":60.7,"source":"osm","ref":"way/1303816306"},
+      {"name":null,"center":[128.070479,35.174192],"radiusM":31.4,"source":"osm","ref":"way/792018443"},
+      {"name":"초전공원","center":[128.126132,35.203409],"radiusM":85.5,"source":"osm","ref":"way/469801407"},
+      {"name":"판문동 강변공원","center":[128.044105,35.166621],"radiusM":31.2,"source":"osm","ref":"way/521149738"},
+      {"name":"남가람공원","center":[128.079408,35.185695],"radiusM":31.1,"source":"osm","ref":"way/458945627"},
+      {"name":null,"center":[128.132836,35.185552],"radiusM":54.7,"source":"osm","ref":"way/460863355"},
+      {"name":"모덕체육공원","center":[128.10315,35.184678],"radiusM":43.3,"source":"osm","ref":"way/460856757"}
+    ],
+    "gn-1846095": [
+      {"name":"화랑공원","center":[127.441497,36.849595],"radiusM":43.8,"source":"osm","ref":"way/468363142"},
+      {"name":null,"center":[127.439214,36.84879],"radiusM":41.6,"source":"osm","ref":"way/468362892"}
+    ],
+    "gn-1846114": [
+      {"name":"산약초타운","center":[127.412953,35.776806],"radiusM":48.5,"source":"osm","ref":"way/1360561797"},
+      {"name":"미로공원","center":[127.417399,35.772633],"radiusM":86.7,"source":"osm","ref":"way/1163244854"},
+      {"name":"마이돈테마공원","center":[127.414353,35.771467],"radiusM":52.4,"source":"osm","ref":"way/1163244857"}
+    ],
+    "gn-1846266": [
+      {"name":"사라봉공원","center":[126.545264,33.515005],"radiusM":74,"source":"osm","ref":"way/572268256"},
+      {"name":"신산공원","center":[126.532764,33.50521],"radiusM":95.5,"source":"osm","ref":"way/245113652"},
+      {"name":null,"center":[126.504724,33.505129],"radiusM":73.2,"source":"osm","ref":"way/1054315781"},
+      {"name":null,"center":[126.502625,33.505729],"radiusM":33.1,"source":"osm","ref":"way/991941965"},
+      {"name":"한마음근린공원","center":[126.545087,33.496059],"radiusM":70.5,"source":"osm","ref":"way/370108833"},
+      {"name":"삼성혈","center":[126.528861,33.504258],"radiusM":90,"source":"osm","ref":"way/245117613"},
+      {"name":null,"center":[126.492623,33.511311],"radiusM":64.3,"source":"osm","ref":"way/992419690"}
+    ],
+    "gn-1846326": [
+      {"name":"용지공원","center":[128.679742,35.232697],"radiusM":81.9,"source":"osm","ref":"way/471366484"},
+      {"name":"대원레포츠공원 (way/474960490)","center":[128.647347,35.232257],"radiusM":96.9,"source":"osm","ref":"way/474960490"},
+      {"name":"올림픽공원","center":[128.66013,35.2249],"radiusM":98.3,"source":"osm","ref":"way/474960259"},
+      {"name":"창원수목원","center":[128.653932,35.228423],"radiusM":95.7,"source":"osm","ref":"way/474960288"},
+      {"name":"남산녹지공원","center":[128.701846,35.2008],"radiusM":73.1,"source":"osm","ref":"way/472332759"},
+      {"name":"대원레포츠공원 (way/1212431603)","center":[128.650283,35.230538],"radiusM":94.5,"source":"osm","ref":"way/1212431603"},
+      {"name":"사화공원","center":[128.633301,35.252322],"radiusM":61.9,"source":"osm","ref":"way/1105771218"},
+      {"name":"창원습지공원","center":[128.694805,35.204815],"radiusM":72.4,"source":"osm","ref":"way/727506688"},
+      {"name":"창원어린이교통공원","center":[128.647348,35.232257],"radiusM":96.9,"source":"osm","ref":"way/1212431602"},
+      {"name":null,"center":[128.690258,35.207415],"radiusM":71.6,"source":"osm","ref":"way/475476139"}
+    ],
+    "gn-1846355": [
+      {"name":null,"center":[127.524555,35.639954],"radiusM":125.1,"source":"osm","ref":"way/1391555935"},
+      {"name":null,"center":[127.520339,35.668409],"radiusM":53.6,"source":"osm","ref":"way/1505422404"},
+      {"name":"의암공원","center":[127.519521,35.642024],"radiusM":42.5,"source":"osm","ref":"way/545815661"},
+      {"name":null,"center":[127.519656,35.644748],"radiusM":68.3,"source":"osm","ref":"way/545815664"}
+    ],
+    "gn-1846371": [
+      {"name":"황룡강 생태공원","center":[126.764272,35.287667],"radiusM":28.5,"source":"osm","ref":"way/619825687"},
+      {"name":"장성공원","center":[126.782914,35.297708],"radiusM":71.2,"source":"osm","ref":"way/619822455"},
+      {"name":null,"center":[126.784548,35.310059],"radiusM":39.2,"source":"osm","ref":"way/1478620818"},
+      {"name":"황미르랜드","center":[126.787281,35.30894],"radiusM":70.3,"source":"osm","ref":"way/1066009973"},
+      {"name":null,"center":[126.771395,35.29853],"radiusM":36.2,"source":"osm","ref":"way/1376919552"},
+      {"name":"황룡강생태공원","center":[126.77705,35.304844],"radiusM":31.2,"source":"osm","ref":"way/540545407"}
+    ],
+    "gn-1846544": [
+      {"name":null,"center":[126.894287,34.669397],"radiusM":30.1,"source":"osm","ref":"way/605483717"},
+      {"name":null,"center":[126.930216,34.687243],"radiusM":33.5,"source":"osm","ref":"way/607830467"}
+    ],
+    "gn-1846852": [],
+    "gn-1846898": [
+      {"name":"병목안시민공원","center":[126.909105,37.385229],"radiusM":125.5,"source":"osm","ref":"way/380063860"},
+      {"name":"안양새물공원","center":[126.890184,37.415253],"radiusM":80.4,"source":"osm","ref":"way/318577567"},
+      {"name":"안양예술공원","center":[126.929352,37.420674],"radiusM":48.1,"source":"osm","ref":"way/843329415"},
+      {"name":"석수체육공원","center":[126.902767,37.422288],"radiusM":71.5,"source":"osm","ref":"way/521955714"},
+      {"name":"광명새빛공원","center":[126.887668,37.414142],"radiusM":56.3,"source":"osm","ref":"way/1075956462"}
+    ],
+    "gn-1846912": [
+      {"name":"아양 2공원","center":[127.254461,37.005383],"radiusM":51.1,"source":"osm","ref":"way/598479928"},
+      {"name":"아양 1공원","center":[127.25094,37.005802],"radiusM":31.3,"source":"osm","ref":"way/718087998"},
+      {"name":"알미산공원","center":[127.250337,37.004157],"radiusM":34.3,"source":"osm","ref":"way/468743315"},
+      {"name":"돌우물공원","center":[127.265527,37.008981],"radiusM":37.5,"source":"osm","ref":"way/718099165"}
+    ],
+    "gn-1846918": [
+      {"name":"사동공원","center":[126.833824,37.291994],"radiusM":113.1,"source":"osm","ref":"way/409629169"},
+      {"name":"안산호수공원","center":[126.820821,37.29992],"radiusM":174.8,"source":"osm","ref":"way/367535807"},
+      {"name":"화랑유원지","center":[126.811093,37.323976],"radiusM":151.8,"source":"osm","ref":"way/468621292"},
+      {"name":"백운공원","center":[126.800055,37.315831],"radiusM":127.6,"source":"osm","ref":"way/468979924"},
+      {"name":"안산갈대습지공원","center":[126.842908,37.270057],"radiusM":203,"source":"osm","ref":"way/54582826"},
+      {"name":"성호공원 (way/543928569)","center":[126.858963,37.314771],"radiusM":79.7,"source":"osm","ref":"way/543928569"},
+      {"name":null,"center":[126.778467,37.292514],"radiusM":68,"source":"osm","ref":"way/964176258"},
+      {"name":null,"center":[126.757703,37.300501],"radiusM":75.4,"source":"osm","ref":"way/744816840"},
+      {"name":null,"center":[126.805069,37.339476],"radiusM":122.6,"source":"osm","ref":"relation/16665638"}
+    ],
+    "gn-1846986": [
+      {"name":null,"center":[128.729236,36.554082],"radiusM":46.2,"source":"osm","ref":"way/545954082"},
+      {"name":"낙동강 생활체육공원","center":[128.724409,36.557893],"radiusM":65.2,"source":"osm","ref":"way/545949302"},
+      {"name":null,"center":[128.748713,36.554493],"radiusM":70.6,"source":"osm","ref":"way/545954095"},
+      {"name":null,"center":[128.744719,36.556189],"radiusM":46.8,"source":"osm","ref":"way/545954093"},
+      {"name":"탈춤공원","center":[128.731287,36.560171],"radiusM":48.4,"source":"osm","ref":"way/545949301"},
+      {"name":null,"center":[128.753111,36.551923],"radiusM":42.2,"source":"osm","ref":"way/545954099"}
+    ],
+    "gn-1847050": [],
+    "gn-1882056": [
+      {"name":"거제포로수용소유적공원","center":[128.623554,34.877446],"radiusM":32,"source":"osm","ref":"way/82010112"},
+      {"name":"독봉산웰빙공원","center":[128.633179,34.879222],"radiusM":36.4,"source":"osm","ref":"way/321073000"},
+      {"name":null,"center":[128.618717,34.898768],"radiusM":58.1,"source":"osm","ref":"way/1351985104"},
+      {"name":null,"center":[128.632573,34.890221],"radiusM":36,"source":"osm","ref":"way/1037015386"},
+      {"name":null,"center":[128.647703,34.873709],"radiusM":28.3,"source":"osm","ref":"way/475416148"},
+      {"name":"Playground B","center":[128.604424,34.893649],"radiusM":41.3,"source":"osm","ref":"way/241487003"},
+      {"name":null,"center":[128.633741,34.869338],"radiusM":36.6,"source":"osm","ref":"way/1026875961"},
+      {"name":null,"center":[128.638539,34.864338],"radiusM":28.5,"source":"osm","ref":"way/474954170"}
+    ],
+    "gn-1884138": [
+      {"name":"이순신공원","center":[127.678543,34.744416],"radiusM":197.9,"source":"osm","ref":"way/495049485"},
+      {"name":"성산공원","center":[127.644831,34.774792],"radiusM":37.4,"source":"osm","ref":"way/62286648"},
+      {"name":"상하금근린공원","center":[127.631787,34.764471],"radiusM":108.2,"source":"osm","ref":"way/1353616906"},
+      {"name":"선사유적공원","center":[127.646269,34.778832],"radiusM":98.4,"source":"osm","ref":"way/65366556"},
+      {"name":"용기공원 (way/62881915)","center":[127.66122,34.757314],"radiusM":59.4,"source":"osm","ref":"way/62881915"},
+      {"name":"거북선공원","center":[127.666878,34.76094],"radiusM":38.2,"source":"osm","ref":"way/61958339"},
+      {"name":"웅천청소년공원","center":[127.673754,34.747205],"radiusM":51.4,"source":"osm","ref":"way/551673652"},
+      {"name":"안산근린공원","center":[127.658358,34.75917],"radiusM":73.1,"source":"osm","ref":"way/62068069"},
+      {"name":"웅천못공원","center":[127.690889,34.748707],"radiusM":30.4,"source":"osm","ref":"way/558861664"},
+      {"name":"웅천친수공원","center":[127.668804,34.746773],"radiusM":44.6,"source":"osm","ref":"way/571733508"}
+    ],
+    "gn-1884178": [
+      {"name":"광양생태호수공원","center":[127.702225,34.948387],"radiusM":88,"source":"osm","ref":"way/469316270"},
+      {"name":null,"center":[127.67342,34.928016],"radiusM":65.1,"source":"osm","ref":"way/533823422"},
+      {"name":"성황공원","center":[127.685108,34.934442],"radiusM":104.1,"source":"osm","ref":"way/1379329060"},
+      {"name":"마동근린 체육공원","center":[127.693338,34.95163],"radiusM":77.5,"source":"osm","ref":"way/558947146"},
+      {"name":null,"center":[127.69197,34.928333],"radiusM":53.7,"source":"osm","ref":"way/543803065"},
+      {"name":"무궁화동산","center":[127.724413,34.939065],"radiusM":96.2,"source":"osm","ref":"way/398315844"},
+      {"name":"중동근린공원","center":[127.692298,34.935102],"radiusM":68.5,"source":"osm","ref":"way/475718353"},
+      {"name":null,"center":[127.683162,34.921945],"radiusM":50.3,"source":"osm","ref":"way/589714937"},
+      {"name":null,"center":[127.714482,34.942448],"radiusM":49.1,"source":"osm","ref":"way/891151464"},
+      {"name":"광양항 해양공원","center":[127.693753,34.920455],"radiusM":67.1,"source":"osm","ref":"way/566704389"}
+    ],
+    "gn-1886598": [
+      {"name":"연무체육공원","center":[127.095052,36.125896],"radiusM":70.8,"source":"osm","ref":"way/818054095"},
+      {"name":"육군훈련소 체험문화공원","center":[127.097333,36.113105],"radiusM":38.3,"source":"osm","ref":"relation/15618892"}
+    ],
+    "gn-1892823": [
+      {"name":"묵호항수변공원","center":[129.117496,37.550463],"radiusM":41.9,"source":"osm","ref":"way/390957222"},
+      {"name":"평릉공원","center":[129.111127,37.535743],"radiusM":33.8,"source":"osm","ref":"way/628747910"},
+      {"name":"자매도시공원","center":[129.101192,37.561348],"radiusM":40,"source":"osm","ref":"way/734402825"},
+      {"name":"하평공원","center":[129.11659,37.53118],"radiusM":39.4,"source":"osm","ref":"way/813028898"}
+    ],
+    "gn-1896953": [],
+    "gn-1897000": [
+      {"name":"중앙공원","center":[127.126309,37.373292],"radiusM":46.1,"source":"osm","ref":"way/386610164"},
+      {"name":"황송공원","center":[127.175415,37.443086],"radiusM":100.1,"source":"osm","ref":"way/262767372"},
+      {"name":"율동공원","center":[127.150813,37.381586],"radiusM":48.9,"source":"osm","ref":"way/277795948"},
+      {"name":"단대공원 (way/240822064)","center":[127.154822,37.452406],"radiusM":102.2,"source":"osm","ref":"way/240822064"},
+      {"name":"오금공원","center":[127.130392,37.501414],"radiusM":59.1,"source":"osm","ref":"way/172618926"},
+      {"name":"천마공원","center":[127.159785,37.500797],"radiusM":75.7,"source":"osm","ref":"way/819729397"},
+      {"name":"단대공원 (relation/16924584)","center":[127.15182,37.439693],"radiusM":85.7,"source":"osm","ref":"relation/16924584"},
+      {"name":"화랑공원","center":[127.10572,37.397298],"radiusM":92.7,"source":"osm","ref":"way/478540819"},
+      {"name":"위례호수공원","center":[127.147164,37.482145],"radiusM":35.2,"source":"osm","ref":"way/1063476796"},
+      {"name":"희망대공원","center":[127.150746,37.446147],"radiusM":77.1,"source":"osm","ref":"way/240577848"}
+    ],
+    "gn-1897007": [
+      {"name":"미사경정공원 (way/907615013)","center":[127.217062,37.550642],"radiusM":86.7,"source":"osm","ref":"way/907615013"},
+      {"name":"팔당팔화 수변공원 (way/558708449)","center":[127.220122,37.553522],"radiusM":105.7,"source":"osm","ref":"way/558708449"},
+      {"name":"팔당팔화 수변공원 (way/472362202)","center":[127.222807,37.55095],"radiusM":182.9,"source":"osm","ref":"way/472362202"},
+      {"name":"미사근린공원","center":[127.20444,37.565362],"radiusM":54.4,"source":"osm","ref":"way/673003628"},
+      {"name":"미사호수공원","center":[127.187677,37.562146],"radiusM":58.5,"source":"osm","ref":"way/724520855"},
+      {"name":"미사경정공원 (way/673003629)","center":[127.209328,37.557032],"radiusM":31.9,"source":"osm","ref":"way/673003629"},
+      {"name":"솔뜨락공원","center":[127.179978,37.550902],"radiusM":29,"source":"osm","ref":"way/842817298"},
+      {"name":"미사숲공원","center":[127.190132,37.556375],"radiusM":42.3,"source":"osm","ref":"way/632350497"},
+      {"name":"하남유니온파크","center":[127.220118,37.54599],"radiusM":64.6,"source":"osm","ref":"way/468595516"},
+      {"name":null,"center":[127.202897,37.562041],"radiusM":49.5,"source":"osm","ref":"way/673003622"}
+    ],
+    "gn-1897118": [
+      {"name":null,"center":[127.324152,37.650547],"radiusM":34.2,"source":"osm","ref":"way/1189518144"},
+      {"name":null,"center":[127.294171,37.65141],"radiusM":39,"source":"osm","ref":"way/770272800"}
+    ],
+    "gn-1897122": [
+      {"name":"평내1호공원","center":[127.231888,37.644718],"radiusM":80.9,"source":"osm","ref":"way/1151399552"},
+      {"name":"평내2호공원","center":[127.231041,37.642546],"radiusM":45.4,"source":"osm","ref":"way/469029756"}
+    ],
+    "gn-1912205": [
+      {"name":"명동 공원","center":[129.164457,35.401438],"radiusM":68.3,"source":"osm","ref":"way/468707508"},
+      {"name":"웅상센트럴파크","center":[129.153353,35.388919],"radiusM":30.6,"source":"osm","ref":"way/1417754792"},
+      {"name":"오리소공원","center":[129.170701,35.41851],"radiusM":45.3,"source":"osm","ref":"way/468414305"},
+      {"name":"중앙근린공원","center":[129.174601,35.409548],"radiusM":33.2,"source":"osm","ref":"way/283725354"}
+    ],
+    "gn-1912209": [
+      {"name":"남양주 한강시민공원 삼패지구","center":[127.195793,37.59192],"radiusM":62,"source":"osm","ref":"relation/14662928"},
+      {"name":"하남나무고아원","center":[127.194623,37.580238],"radiusM":111.8,"source":"osm","ref":"relation/14567012"},
+      {"name":"덕소유수지생태공원","center":[127.215494,37.584366],"radiusM":41.3,"source":"osm","ref":"way/471026342"},
+      {"name":"도곡근린공원","center":[127.220345,37.576567],"radiusM":37.9,"source":"osm","ref":"way/469478330"}
+    ],
+    "gn-1925936": [],
+    "gn-1925943": [
+      {"name":"대구수목원","center":[128.521052,35.800212],"radiusM":121.9,"source":"osm","ref":"way/427799843"},
+      {"name":null,"center":[128.505551,35.80821],"radiusM":161.1,"source":"osm","ref":"way/825141020"},
+      {"name":null,"center":[128.514503,35.80643],"radiusM":177.5,"source":"osm","ref":"way/825141021"},
+      {"name":"명곡화원체육공원","center":[128.505017,35.796316],"radiusM":48.4,"source":"osm","ref":"way/1232082168"},
+      {"name":"화원체육공원","center":[128.474697,35.808463],"radiusM":55.8,"source":"osm","ref":"way/1187503750"},
+      {"name":"한마음공원","center":[128.514605,35.817182],"radiusM":44.5,"source":"osm","ref":"way/784491463"},
+      {"name":null,"center":[128.475008,35.808687],"radiusM":46.2,"source":"osm","ref":"way/887845072"},
+      {"name":"월배제2공원","center":[128.518557,35.81583],"radiusM":35,"source":"osm","ref":"way/556409739"},
+      {"name":"대곡공원","center":[128.527622,35.807327],"radiusM":37.9,"source":"osm","ref":"way/556410072"},
+      {"name":null,"center":[128.486823,35.816571],"radiusM":41.6,"source":"osm","ref":"way/887845110"}
+    ],
+    "gn-1948005": [
+      {"name":"안양천 체육 생태공원","center":[126.880964,37.519318],"radiusM":58.5,"source":"osm","ref":"way/748894928"},
+      {"name":null,"center":[126.869094,37.494788],"radiusM":39.1,"source":"osm","ref":"way/778429279"},
+      {"name":null,"center":[126.879768,37.470483],"radiusM":30,"source":"osm","ref":"way/778430699"},
+      {"name":"보라매공원","center":[126.918858,37.492643],"radiusM":99.6,"source":"osm","ref":"way/286555214"},
+      {"name":"고척근린공원(Gocheok Neighborhood Park)","center":[126.852295,37.504784],"radiusM":52.6,"source":"osm","ref":"way/245843901"},
+      {"name":"함박공원","center":[126.82278,37.461873],"radiusM":93.5,"source":"osm","ref":"way/522488077"},
+      {"name":"철망산 근린공원","center":[126.871399,37.465835],"radiusM":148,"source":"osm","ref":"way/470005450"},
+      {"name":"푸른수목원 (way/465669376)","center":[126.825209,37.483872],"radiusM":60.7,"source":"osm","ref":"way/465669376"},
+      {"name":"버들공원","center":[126.825473,37.459749],"radiusM":42.8,"source":"osm","ref":"way/522488076"},
+      {"name":"광명시민체육관","center":[126.871591,37.461911],"radiusM":89.7,"source":"osm","ref":"way/300131946"}
+    ],
+    "gn-6194195": [
+      {"name":"삼무공원 Sammu Park","center":[126.490931,33.491416],"radiusM":37.7,"source":"osm","ref":"way/370961784"},
+      {"name":"노형근린공원","center":[126.482575,33.480356],"radiusM":52,"source":"osm","ref":"way/372355269"},
+      {"name":null,"center":[126.480354,33.504893],"radiusM":37.7,"source":"osm","ref":"way/993642976"},
+      {"name":null,"center":[126.478239,33.504113],"radiusM":46.8,"source":"osm","ref":"way/993642978"},
+      {"name":null,"center":[126.4721,33.489811],"radiusM":41.9,"source":"osm","ref":"way/1490403988"},
+      {"name":null,"center":[126.495796,33.482178],"radiusM":32.9,"source":"osm","ref":"way/372421991"}
+    ],
+    "gn-6198579": [
+      {"name":null,"center":[126.522169,33.491714],"radiusM":36.5,"source":"osm","ref":"way/1489984105"},
+      {"name":null,"center":[126.525261,33.489406],"radiusM":29.3,"source":"osm","ref":"way/1489645999"},
+      {"name":"8호 공원","center":[126.522619,33.495994],"radiusM":28.4,"source":"osm","ref":"way/372388615"}
+    ],
+    "gn-6395804": [],
+    "gn-6573901": [
+      {"name":"군포시민체육광장","center":[126.936286,37.354649],"radiusM":66.9,"source":"osm","ref":"way/300166366"},
+      {"name":"중앙공원","center":[126.930019,37.361919],"radiusM":49.3,"source":"osm","ref":"way/377947266"},
+      {"name":"도장 공원","center":[126.928275,37.356294],"radiusM":60.6,"source":"osm","ref":"way/543818314"},
+      {"name":"양지철쭉공원","center":[126.925934,37.353583],"radiusM":41,"source":"osm","ref":"way/468380996"},
+      {"name":"철쭉동산","center":[126.924971,37.355751],"radiusM":53.8,"source":"osm","ref":"way/468380995"},
+      {"name":"당정근린공원","center":[126.947156,37.343894],"radiusM":42.4,"source":"osm","ref":"way/484362810"},
+      {"name":"명학공원","center":[126.933031,37.383983],"radiusM":39.6,"source":"osm","ref":"way/379897492"},
+      {"name":null,"center":[126.962543,37.372459],"radiusM":30.1,"source":"osm","ref":"way/1277718739"}
+    ],
+    "gn-6621166": [
+      {"name":"서귀포 칠십리공원","center":[126.554477,33.245527],"radiusM":72.2,"source":"osm","ref":"way/370278809"},
+      {"name":"걸매생태공원","center":[126.554225,33.25101],"radiusM":62.6,"source":"osm","ref":"way/375041534"},
+      {"name":"문부 공원","center":[126.570239,33.253521],"radiusM":42.2,"source":"osm","ref":"way/1305847437"},
+      {"name":"자구리공원","center":[126.567398,33.242036],"radiusM":32.6,"source":"osm","ref":"way/1187215461"},
+      {"name":"태평근린공원","center":[126.570114,33.250911],"radiusM":30.5,"source":"osm","ref":"way/1305847442"}
+    ],
+    "gn-6903078": [
+      {"name":"창녕문화공원","center":[128.493388,35.546584],"radiusM":139.9,"source":"osm","ref":"way/570470659"},
+      {"name":"창녕문화예술공원","center":[128.490479,35.544563],"radiusM":47.2,"source":"osm","ref":"way/471305888"},
+      {"name":"만옥정공원","center":[128.502389,35.540701],"radiusM":38.2,"source":"osm","ref":"way/471305129"},
+      {"name":"술정리3층석탑","center":[128.496042,35.539822],"radiusM":35.9,"source":"osm","ref":"way/471306950"},
+      {"name":"명덕체육공원","center":[128.50003,35.547344],"radiusM":33.7,"source":"osm","ref":"way/1079369623"}
+    ]
+  }
+}

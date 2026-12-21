@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - AF</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Afghanistan (AF)</h1>
+ <div>57 cities, 77 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-1120985","lat":30.9596,"lon":61.8604,"parks":[]},{"id":"gn-1123004","lat":36.7361,"lon":69.5345,"parks":[{"name":"د تالقان ښاروالۍ پارک","ref":"way/1500715581","center":[69.542384,36.735483],"radiusM":76.1},{"name":null,"ref":"way/379599014","center":[69.529215,36.732215],"radiusM":38.7}]},{"id":"gn-1125155","lat":33.3029,"lon":62.1474,"parks":[{"name":null,"ref":"way/613383943","center":[62.157801,33.304769],"radiusM":48.5}]},{"id":"gn-1125444","lat":36.6676,"lon":65.7529,"parks":[{"name":"پارک بخدی","ref":"way/732584432","center":[65.752081,36.66524],"radiusM":80.8},{"name":null,"ref":"way/732584431","center":[65.751992,36.666484],"radiusM":56.5}]},{"id":"gn-1125896","lat":34.1074,"lon":64.3052,"parks":[]},{"id":"gn-1127110","lat":36.2154,"lon":65.9325,"parks":[]},{"id":"gn-1127628","lat":35.8497,"lon":66.4369,"parks":[]},{"id":"gn-1127768","lat":36.2647,"lon":68.0155,"parks":[{"name":"پارک مرکزی شهر ایبک","ref":"way/949675940","center":[68.015889,36.265373],"radiusM":44.7},{"name":"پارک گلخان","ref":"way/873030302","center":[68.022508,36.275171],"radiusM":33.8},{"name":"پارک زنانه (پارک تهمینه(","ref":"way/873030303","center":[68.029572,36.268105],"radiusM":32.4}]},{"id":"gn-1128265","lat":37.126,"lon":69.8305,"parks":[]},{"id":"gn-1129516","lat":37.4185,"lon":66.0436,"parks":[]},{"id":"gn-1129648","lat":37.2196,"lon":68.7802,"parks":[]},{"id":"gn-1130490","lat":35.9446,"lon":68.7151,"parks":[{"name":null,"ref":"way/154547834","center":[68.716066,35.931136],"radiusM":73.7}]},{"id":"gn-1131316","lat":34.5879,"lon":68.9509,"parks":[{"name":"پارک تپهِ پغمان","ref":"relation/9761575","center":[68.972464,34.582997],"radiusM":67.8}]},{"id":"gn-1131833","lat":33.7218,"lon":66.1302,"parks":[]},{"id":"gn-1132495","lat":36.0649,"lon":69.1334,"parks":[]},{"id":"gn-1133453","lat":35.9214,"lon":64.7836,"parks":[{"name":null,"ref":"way/386517141","center":[64.783607,35.9209],"radiusM":129.9}]},{"id":"gn-1133574","lat":34.6714,"lon":70.2094,"parks":[{"name":null,"ref":"way/386406041","center":[70.21265,34.663601],"radiusM":100.4}]},{"id":"gn-1133616","lat":36.709,"lon":67.1109,"parks":[{"name":null,"ref":"relation/18356633","center":[67.109579,36.709755],"radiusM":70.4},{"name":null,"ref":"relation/18515659","center":[67.119373,36.71968],"radiusM":67.8},{"name":"بوستان آریانا","ref":"way/931375434","center":[67.141395,36.711787],"radiusM":65.8},{"name":null,"ref":"way/1332673321","center":[67.105731,36.70378],"radiusM":32.9},{"name":null,"ref":"way/633389470","center":[67.111902,36.710407],"radiusM":36.8},{"name":null,"ref":"way/633389466","center":[67.109195,36.70994],"radiusM":37.3},{"name":null,"ref":"way/633389467","center":[67.109764,36.707611],"radiusM":33.4},{"name":null,"ref":"way/633389468","center":[67.112555,36.70808],"radiusM":33.4},{"name":"میدان فردوسی","ref":"way/1332673342","center":[67.133352,36.712792],"radiusM":38}]},{"id":"gn-1134720","lat":31.5938,"lon":64.3716,"parks":[{"name":null,"ref":"way/565860400","center":[64.370502,31.591312],"radiusM":73.7},{"name":"Helmand Women Park","ref":"way/1245263210","center":[64.358982,31.593866],"radiusM":52.9},{"name":null,"ref":"way/605845413","center":[64.360484,31.584017],"radiusM":30.4},{"name":"میرویس پارک","ref":"way/1335881424","center":[64.356065,31.583186],"radiusM":28.7},{"name":null,"ref":"way/605845415","center":[64.358105,31.583831],"radiusM":35.4}]},{"id":"gn-1135158","lat":33.2957,"lon":61.9522,"parks":[]},{"id":"gn-1135689","lat":36.729,"lon":68.857,"parks":[{"name":null,"ref":"way/218027928","center":[68.871684,36.722512],"radiusM":47.2},{"name":null,"ref":"way/208056856","center":[68.875379,36.733319],"radiusM":37.6},{"name":null,"ref":"way/207860085","center":[68.866233,36.709181],"radiusM":31.4}]},{"id":"gn-1136469","lat":33.3395,"lon":69.9204,"parks":[]},{"id":"gn-1136575","lat":36.6974,"lon":67.6983,"parks":[{"name":null,"ref":"way/390404687","center":[67.688035,36.688906],"radiusM":82.2}]},{"id":"gn-1136863","lat":31.5292,"lon":62.7906,"parks":[]},{"id":"gn-1137079","lat":30.5488,"lon":63.7888,"parks":[]},{"id":"gn-1137168","lat":36.683,"lon":69.1128,"parks":[]},{"id":"gn-1137807","lat":34.4811,"lon":62.5863,"parks":[]},{"id":"gn-1138336","lat":31.6133,"lon":65.7101,"parks":[{"name":null,"ref":"way/721149412","center":[65.766811,31.649439],"radiusM":31},{"name":null,"ref":"way/721149413","center":[65.753657,31.648456],"radiusM":31.2},{"name":null,"ref":"way/728698160","center":[65.663222,31.616278],"radiusM":47.8},{"name":"د کندهار غازي پارک","ref":"way/386909105","center":[65.690892,31.609801],"radiusM":87},{"name":null,"ref":"relation/18515662","center":[65.708129,31.619513],"radiusM":48.7},{"name":null,"ref":"way/722687139","center":[65.75604,31.640845],"radiusM":41.4},{"name":"د حاجي عبدلله صراف حوض","ref":"way/1238054070","center":[65.66663,31.619215],"radiusM":37.8},{"name":"د ملا نقيب چوک","ref":"way/813261051","center":[65.753353,31.615057],"radiusM":29.3},{"name":null,"ref":"way/1271292647","center":[65.688052,31.615567],"radiusM":35.8},{"name":null,"ref":"way/1268196009","center":[65.701906,31.611271],"radiusM":30.9}]},{"id":"gn-1138958","lat":34.5281,"lon":69.1723,"parks":[{"name":null,"ref":"relation/10909297","center":[69.258177,34.494105],"radiusM":63.9},{"name":"باغ بالا","ref":"way/201205145","center":[69.128389,34.537718],"radiusM":144.3},{"name":"چمن حضوری","ref":"way/25866709","center":[69.194718,34.516225],"radiusM":134.6},{"name":"Darul Aman Square","ref":"way/453788690","center":[69.118192,34.465276],"radiusM":102.2},{"name":"Bagh-e Babur","ref":"way/199353387","center":[69.159863,34.502283],"radiusM":65.9},{"name":"باغ چهلستون","ref":"way/387447673","center":[69.152315,34.467901],"radiusM":102.2},{"name":"پارک حصه اول خیرخانه","ref":"way/713914709","center":[69.123155,34.574285],"radiusM":107.2},{"name":"پارک شهر نو","ref":"way/25866557","center":[69.16845,34.533156],"radiusM":115.5},{"name":null,"ref":"way/392629837","center":[69.035322,34.550721],"radiusM":64.8},{"name":null,"ref":"relation/10867280","center":[69.127755,34.447519],"radiusM":74.4}]},{"id":"gn-1139085","lat":36.8648,"lon":70.8342,"parks":[]},{"id":"gn-1139715","lat":34.4265,"lon":70.4515,"parks":[{"name":null,"ref":"way/120921041","center":[70.451921,34.434749],"radiusM":130.6},{"name":"Abdul Haq Park","ref":"way/32803739","center":[70.455903,34.441202],"radiusM":122.1},{"name":"National Army Head Quarters Park","ref":"way/134630957","center":[70.486711,34.423562],"radiusM":65},{"name":"City Park","ref":"way/784380342","center":[70.445806,34.423288],"radiusM":85.4},{"name":"Shahid Amir Habibullah Khan Park","ref":"way/120921941","center":[70.451463,34.431918],"radiusM":83},{"name":"د سپين غر هوټل باغ","ref":"way/122898585","center":[70.449249,34.4367],"radiusM":48.7},{"name":"Eid ga Masjid Park","ref":"way/120924152","center":[70.467056,34.425428],"radiusM":91.6},{"name":"Form Hadah Park-JAA (way/123190924)","ref":"way/123190924","center":[70.44055,34.400571],"radiusM":66.8},{"name":null,"ref":"way/380558009","center":[70.44815,34.424639],"radiusM":71.2},{"name":null,"ref":"way/781510666","center":[70.476019,34.414817],"radiusM":45.6}]},{"id":"gn-1139807","lat":35.1183,"lon":69.2378,"parks":[{"name":null,"ref":"way/339095684","center":[69.236914,35.118108],"radiusM":29.8}]},{"id":"gn-1140026","lat":34.3482,"lon":62.1997,"parks":[{"name":"پارک تخت صفر","ref":"way/1446843285","center":[62.221097,34.368711],"radiusM":116.4},{"name":"بوستان اصحاب","ref":"relation/9706364","center":[62.214839,34.346392],"radiusM":80.9},{"name":"باغ آزادی","ref":"way/1343854507","center":[62.208983,34.362433],"radiusM":68.9},{"name":null,"ref":"relation/18673422","center":[62.185273,34.357023],"radiusM":89},{"name":null,"ref":"way/285316917","center":[62.236731,34.373939],"radiusM":39.6},{"name":"بوستان مسجد جامع هرات","ref":"way/346318345","center":[62.198341,34.343012],"radiusM":51.5},{"name":"بوستان","ref":"way/699200372","center":[62.196827,34.350545],"radiusM":43.7}]},{"id":"gn-1141089","lat":35.7306,"lon":63.7826,"parks":[]},{"id":"gn-1141269","lat":33.5539,"lon":68.421,"parks":[{"name":null,"ref":"way/818857392","center":[68.419259,33.53357],"radiusM":35.1}]},{"id":"gn-1141540","lat":31.8209,"lon":64.5701,"parks":[]},{"id":"gn-1141857","lat":33.5974,"lon":69.2259,"parks":[]},{"id":"gn-1142170","lat":37.1166,"lon":70.58,"parks":[]},{"id":"gn-1142264","lat":32.3745,"lon":62.1164,"parks":[{"name":null,"ref":"way/338347498","center":[62.126738,32.378045],"radiusM":47.2},{"name":null,"ref":"way/708928590","center":[62.108819,32.378182],"radiusM":57.8}]},{"id":"gn-1142330","lat":34.8327,"lon":69.0776,"parks":[]},{"id":"gn-1142404","lat":34.6667,"lon":61.0667,"parks":[]},{"id":"gn-1143814","lat":37.1539,"lon":69.4435,"parks":[]},{"id":"gn-1145352","lat":35.0136,"lon":69.1714,"parks":[]},{"id":"gn-1145904","lat":34.5195,"lon":65.2509,"parks":[{"name":null,"ref":"way/553025119","center":[65.24249,34.518102],"radiusM":66.7},{"name":null,"ref":"way/869047470","center":[65.266344,34.523301],"radiusM":47.5}]},{"id":"gn-1147065","lat":33.9395,"lon":68.922,"parks":[]},{"id":"gn-1147066","lat":33.9674,"lon":68.9492,"parks":[]},{"id":"gn-1147242","lat":34.8216,"lon":67.8273,"parks":[{"name":null,"ref":"way/1446966812","center":[67.825852,34.810016],"radiusM":84.7}]},{"id":"gn-1147290","lat":36.7564,"lon":66.8972,"parks":[{"name":null,"ref":"relation/18356773","center":[66.895031,36.753317],"radiusM":38.5}]},{"id":"gn-1147489","lat":37.0025,"lon":70.9066,"parks":[]},{"id":"gn-1147513","lat":34.9669,"lon":69.265,"parks":[]},{"id":"gn-1147540","lat":36.1307,"lon":68.7083,"parks":[]},{"id":"gn-1148106","lat":37.0857,"lon":69.4796,"parks":[]},{"id":"gn-1148205","lat":35.0333,"lon":71.3581,"parks":[]},{"id":"gn-1148311","lat":34.8731,"lon":71.147,"parks":[{"name":null,"ref":"relation/7757545","center":[71.14931,34.868579],"radiusM":75.5},{"name":null,"ref":"way/542658899","center":[71.141647,34.866123],"radiusM":88.7}]},{"id":"gn-1148658","lat":36.9529,"lon":65.1238,"parks":[]},{"id":"gn-1429434","lat":35.3129,"lon":69.5152,"parks":[]},{"id":"gn-1469706","lat":34.1258,"lon":70.7078,"parks":[]}],"spot":[{"cityId":"gn-1134720","name":"میرویس پارک","ref":"way/1335881424","radiusM":28.7,"clearanceM":15.5,"label":"میرویس پارک","why":"smallest radius"},{"cityId":"gn-1138336","name":"د ملا نقيب چوک","ref":"way/813261051","radiusM":29.3,"clearanceM":15,"label":"د ملا نقيب چوک","why":"smallest radius"},{"cityId":"gn-1139807","name":null,"ref":"way/339095684","radiusM":29.8,"clearanceM":15,"label":"way/339095684","why":"smallest radius"},{"cityId":"gn-1134720","name":null,"ref":"way/605845413","radiusM":30.4,"clearanceM":15,"label":"way/605845413","why":"smallest radius"},{"cityId":"gn-1138336","name":null,"ref":"way/1268196009","radiusM":30.9,"clearanceM":15,"label":"way/1268196009","why":"smallest radius"},{"cityId":"gn-1139715","name":"د سپين غر هوټل باغ","ref":"way/122898585","radiusM":48.7,"clearanceM":14.9,"label":"د سپين غر هوټل باغ","why":"closest to an excluded feature"},{"cityId":"gn-1123004","name":"د تالقان ښاروالۍ پارک","ref":"way/1500715581","radiusM":76.1,"clearanceM":15,"label":"د تالقان ښاروالۍ پارک","why":"closest to an excluded feature"},{"cityId":"gn-1125155","name":null,"ref":"way/613383943","radiusM":48.5,"clearanceM":15,"label":"way/613383943","why":"closest to an excluded feature"},{"cityId":"gn-1125444","name":"پارک بخدی","ref":"way/732584432","radiusM":80.8,"clearanceM":15,"label":"پارک بخدی","why":"closest to an excluded feature"},{"cityId":"gn-1127768","name":"پارک گلخان","ref":"way/873030302","radiusM":33.8,"clearanceM":15,"label":"پارک گلخان","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

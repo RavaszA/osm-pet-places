@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "country": "DJ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-220782": [],
+    "gn-221527": [],
+    "gn-223817": [
+      {"name":null,"center":[43.154277,11.605899],"radiusM":91.1,"source":"osm","ref":"way/754888665"},
+      {"name":null,"center":[43.142304,11.597277],"radiusM":49,"source":"osm","ref":"way/200950809"},
+      {"name":null,"center":[43.145658,11.619614],"radiusM":29.5,"source":"osm","ref":"way/228251519"}
+    ],
+    "gn-223890": [],
+    "gn-225037": [],
+    "gn-225284": [],
+    "gn-7648070": [
+      {"name":null,"center":[43.129058,11.567532],"radiusM":116.7,"source":"osm","ref":"way/1466034188"},
+      {"name":null,"center":[43.116228,11.56976],"radiusM":65.7,"source":"osm","ref":"way/368321745"},
+      {"name":null,"center":[43.129879,11.565234],"radiusM":46.5,"source":"osm","ref":"way/368321753"},
+      {"name":null,"center":[43.139438,11.529939],"radiusM":41,"source":"osm","ref":"way/200955062"}
+    ]
+  }
+}

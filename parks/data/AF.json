@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "country": "AF",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1120985": [],
+    "gn-1123004": [
+      {"name":"د تالقان ښاروالۍ پارک","center":[69.542384,36.735483],"radiusM":76.1,"source":"osm","ref":"way/1500715581"},
+      {"name":null,"center":[69.529215,36.732215],"radiusM":38.7,"source":"osm","ref":"way/379599014"}
+    ],
+    "gn-1125155": [
+      {"name":null,"center":[62.157801,33.304769],"radiusM":48.5,"source":"osm","ref":"way/613383943"}
+    ],
+    "gn-1125444": [
+      {"name":"پارک بخدی","center":[65.752081,36.66524],"radiusM":80.8,"source":"osm","ref":"way/732584432"},
+      {"name":null,"center":[65.751992,36.666484],"radiusM":56.5,"source":"osm","ref":"way/732584431"}
+    ],
+    "gn-1125896": [],
+    "gn-1127110": [],
+    "gn-1127628": [],
+    "gn-1127768": [
+      {"name":"پارک مرکزی شهر ایبک","center":[68.015889,36.265373],"radiusM":44.7,"source":"osm","ref":"way/949675940"},
+      {"name":"پارک گلخان","center":[68.022508,36.275171],"radiusM":33.8,"source":"osm","ref":"way/873030302"},
+      {"name":"پارک زنانه (پارک تهمینه(","center":[68.029572,36.268105],"radiusM":32.4,"source":"osm","ref":"way/873030303"}
+    ],
+    "gn-1128265": [],
+    "gn-1129516": [],
+    "gn-1129648": [],
+    "gn-1130490": [
+      {"name":null,"center":[68.716066,35.931136],"radiusM":73.7,"source":"osm","ref":"way/154547834"}
+    ],
+    "gn-1131316": [
+      {"name":"پارک تپهِ پغمان","center":[68.972464,34.582997],"radiusM":67.8,"source":"osm","ref":"relation/9761575"}
+    ],
+    "gn-1131833": [],
+    "gn-1132495": [],
+    "gn-1133453": [
+      {"name":null,"center":[64.783607,35.9209],"radiusM":129.9,"source":"osm","ref":"way/386517141"}
+    ],
+    "gn-1133574": [
+      {"name":null,"center":[70.21265,34.663601],"radiusM":100.4,"source":"osm","ref":"way/386406041"}
+    ],
+    "gn-1133616": [
+      {"name":null,"center":[67.109579,36.709755],"radiusM":70.4,"source":"osm","ref":"relation/18356633"},
+      {"name":null,"center":[67.119373,36.71968],"radiusM":67.8,"source":"osm","ref":"relation/18515659"},
+      {"name":"بوستان آریانا","center":[67.141395,36.711787],"radiusM":65.8,"source":"osm","ref":"way/931375434"},
+      {"name":null,"center":[67.105731,36.70378],"radiusM":32.9,"source":"osm","ref":"way/1332673321"},
+      {"name":null,"center":[67.111902,36.710407],"radiusM":36.8,"source":"osm","ref":"way/633389470"},
+      {"name":null,"center":[67.109195,36.70994],"radiusM":37.3,"source":"osm","ref":"way/633389466"},
+      {"name":null,"center":[67.109764,36.707611],"radiusM":33.4,"source":"osm","ref":"way/633389467"},
+      {"name":null,"center":[67.112555,36.70808],"radiusM":33.4,"source":"osm","ref":"way/633389468"},
+      {"name":"میدان فردوسی","center":[67.133352,36.712792],"radiusM":38,"source":"osm","ref":"way/1332673342"}
+    ],
+    "gn-1134720": [
+      {"name":null,"center":[64.370502,31.591312],"radiusM":73.7,"source":"osm","ref":"way/565860400"},
+      {"name":"Helmand Women Park","center":[64.358982,31.593866],"radiusM":52.9,"source":"osm","ref":"way/1245263210"},
+      {"name":null,"center":[64.360484,31.584017],"radiusM":30.4,"source":"osm","ref":"way/605845413"},
+      {"name":"میرویس پارک","center":[64.356065,31.583186],"radiusM":28.7,"source":"osm","ref":"way/1335881424"},
+      {"name":null,"center":[64.358105,31.583831],"radiusM":35.4,"source":"osm","ref":"way/605845415"}
+    ],
+    "gn-1135158": [],
+    "gn-1135689": [
+      {"name":null,"center":[68.871684,36.722512],"radiusM":47.2,"source":"osm","ref":"way/218027928"},
+      {"name":null,"center":[68.875379,36.733319],"radiusM":37.6,"source":"osm","ref":"way/208056856"},
+      {"name":null,"center":[68.866233,36.709181],"radiusM":31.4,"source":"osm","ref":"way/207860085"}
+    ],
+    "gn-1136469": [],
+    "gn-1136575": [
+      {"name":null,"center":[67.688035,36.688906],"radiusM":82.2,"source":"osm","ref":"way/390404687"}
+    ],
+    "gn-1136863": [],
+    "gn-1137079": [],
+    "gn-1137168": [],
+    "gn-1137807": [],
+    "gn-1138336": [
+      {"name":null,"center":[65.766811,31.649439],"radiusM":31,"source":"osm","ref":"way/721149412"},
+      {"name":null,"center":[65.753657,31.648456],"radiusM":31.2,"source":"osm","ref":"way/721149413"},
+      {"name":null,"center":[65.663222,31.616278],"radiusM":47.8,"source":"osm","ref":"way/728698160"},
+      {"name":"د کندهار غازي پارک","center":[65.690892,31.609801],"radiusM":87,"source":"osm","ref":"way/386909105"},
+      {"name":null,"center":[65.708129,31.619513],"radiusM":48.7,"source":"osm","ref":"relation/18515662"},
+      {"name":null,"center":[65.75604,31.640845],"radiusM":41.4,"source":"osm","ref":"way/722687139"},
+      {"name":"د حاجي عبدلله صراف حوض","center":[65.66663,31.619215],"radiusM":37.8,"source":"osm","ref":"way/1238054070"},
+      {"name":"د ملا نقيب چوک","center":[65.753353,31.615057],"radiusM":29.3,"source":"osm","ref":"way/813261051"},
+      {"name":null,"center":[65.688052,31.615567],"radiusM":35.8,"source":"osm","ref":"way/1271292647"},
+      {"name":null,"center":[65.701906,31.611271],"radiusM":30.9,"source":"osm","ref":"way/1268196009"}
+    ],
+    "gn-1138958": [
+      {"name":null,"center":[69.258177,34.494105],"radiusM":63.9,"source":"osm","ref":"relation/10909297"},
+      {"name":"باغ بالا","center":[69.128389,34.537718],"radiusM":144.3,"source":"osm","ref":"way/201205145"},
+      {"name":"چمن حضوری","center":[69.194718,34.516225],"radiusM":134.6,"source":"osm","ref":"way/25866709"},
+      {"name":"Darul Aman Square","center":[69.118192,34.465276],"radiusM":102.2,"source":"osm","ref":"way/453788690"},
+      {"name":"Bagh-e Babur","center":[69.159863,34.502283],"radiusM":65.9,"source":"osm","ref":"way/199353387"},
+      {"name":"باغ چهلستون","center":[69.152315,34.467901],"radiusM":102.2,"source":"osm","ref":"way/387447673"},
+      {"name":"پارک حصه اول خیرخانه","center":[69.123155,34.574285],"radiusM":107.2,"source":"osm","ref":"way/713914709"},
+      {"name":"پارک شهر نو","center":[69.16845,34.533156],"radiusM":115.5,"source":"osm","ref":"way/25866557"},
+      {"name":null,"center":[69.035322,34.550721],"radiusM":64.8,"source":"osm","ref":"way/392629837"},
+      {"name":null,"center":[69.127755,34.447519],"radiusM":74.4,"source":"osm","ref":"relation/10867280"}
+    ],
+    "gn-1139085": [],
+    "gn-1139715": [
+      {"name":null,"center":[70.451921,34.434749],"radiusM":130.6,"source":"osm","ref":"way/120921041"},
+      {"name":"Abdul Haq Park","center":[70.455903,34.441202],"radiusM":122.1,"source":"osm","ref":"way/32803739"},
+      {"name":"National Army Head Quarters Park","center":[70.486711,34.423562],"radiusM":65,"source":"osm","ref":"way/134630957"},
+      {"name":"City Park","center":[70.445806,34.423288],"radiusM":85.4,"source":"osm","ref":"way/784380342"},
+      {"name":"Shahid Amir Habibullah Khan Park","center":[70.451463,34.431918],"radiusM":83,"source":"osm","ref":"way/120921941"},
+      {"name":"د سپين غر هوټل باغ","center":[70.449249,34.4367],"radiusM":48.7,"source":"osm","ref":"way/122898585"},
+      {"name":"Eid ga Masjid Park","center":[70.467056,34.425428],"radiusM":91.6,"source":"osm","ref":"way/120924152"},
+      {"name":"Form Hadah Park-JAA (way/123190924)","center":[70.44055,34.400571],"radiusM":66.8,"source":"osm","ref":"way/123190924"},
+      {"name":null,"center":[70.44815,34.424639],"radiusM":71.2,"source":"osm","ref":"way/380558009"},
+      {"name":null,"center":[70.476019,34.414817],"radiusM":45.6,"source":"osm","ref":"way/781510666"}
+    ],
+    "gn-1139807": [
+      {"name":null,"center":[69.236914,35.118108],"radiusM":29.8,"source":"osm","ref":"way/339095684"}
+    ],
+    "gn-1140026": [
+      {"name":"پارک تخت صفر","center":[62.221097,34.368711],"radiusM":116.4,"source":"osm","ref":"way/1446843285"},
+      {"name":"بوستان اصحاب","center":[62.214839,34.346392],"radiusM":80.9,"source":"osm","ref":"relation/9706364"},
+      {"name":"باغ آزادی","center":[62.208983,34.362433],"radiusM":68.9,"source":"osm","ref":"way/1343854507"},
+      {"name":null,"center":[62.185273,34.357023],"radiusM":89,"source":"osm","ref":"relation/18673422"},
+      {"name":null,"center":[62.236731,34.373939],"radiusM":39.6,"source":"osm","ref":"way/285316917"},
+      {"name":"بوستان مسجد جامع هرات","center":[62.198341,34.343012],"radiusM":51.5,"source":"osm","ref":"way/346318345"},
+      {"name":"بوستان","center":[62.196827,34.350545],"radiusM":43.7,"source":"osm","ref":"way/699200372"}
+    ],
+    "gn-1141089": [],
+    "gn-1141269": [
+      {"name":null,"center":[68.419259,33.53357],"radiusM":35.1,"source":"osm","ref":"way/818857392"}
+    ],
+    "gn-1141540": [],
+    "gn-1141857": [],
+    "gn-1142170": [],
+    "gn-1142264": [
+      {"name":null,"center":[62.126738,32.378045],"radiusM":47.2,"source":"osm","ref":"way/338347498"},
+      {"name":null,"center":[62.108819,32.378182],"radiusM":57.8,"source":"osm","ref":"way/708928590"}
+    ],
+    "gn-1142330": [],
+    "gn-1142404": [],
+    "gn-1143814": [],
+    "gn-1145352": [],
+    "gn-1145904": [
+      {"name":null,"center":[65.24249,34.518102],"radiusM":66.7,"source":"osm","ref":"way/553025119"},
+      {"name":null,"center":[65.266344,34.523301],"radiusM":47.5,"source":"osm","ref":"way/869047470"}
+    ],
+    "gn-1147065": [],
+    "gn-1147066": [],
+    "gn-1147242": [
+      {"name":null,"center":[67.825852,34.810016],"radiusM":84.7,"source":"osm","ref":"way/1446966812"}
+    ],
+    "gn-1147290": [
+      {"name":null,"center":[66.895031,36.753317],"radiusM":38.5,"source":"osm","ref":"relation/18356773"}
+    ],
+    "gn-1147489": [],
+    "gn-1147513": [],
+    "gn-1147540": [],
+    "gn-1148106": [],
+    "gn-1148205": [],
+    "gn-1148311": [
+      {"name":null,"center":[71.14931,34.868579],"radiusM":75.5,"source":"osm","ref":"relation/7757545"},
+      {"name":null,"center":[71.141647,34.866123],"radiusM":88.7,"source":"osm","ref":"way/542658899"}
+    ],
+    "gn-1148658": [],
+    "gn-1429434": [],
+    "gn-1469706": []
+  }
+}

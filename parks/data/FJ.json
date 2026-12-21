@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "country": "FJ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2198148": [
+      {"name":"Thurston Gardens","center":[178.423939,-18.148719],"radiusM":53.9,"source":"osm","ref":"way/23706912"},
+      {"name":"Komo Park","center":[178.442623,-18.120612],"radiusM":54.3,"source":"osm","ref":"way/486730418"},
+      {"name":"Ram Lakhan Park","center":[178.445721,-18.127216],"radiusM":62.1,"source":"osm","ref":"way/24236117"},
+      {"name":null,"center":[178.426722,-18.148957],"radiusM":29.9,"source":"osm","ref":"way/23946471"},
+      {"name":"Sukuna Park","center":[178.422813,-18.139905],"radiusM":46.3,"source":"osm","ref":"way/469404284"},
+      {"name":null,"center":[178.430966,-18.136671],"radiusM":29,"source":"osm","ref":"way/519997126"},
+      {"name":"Yat Sen School Grounds","center":[178.437466,-18.147376],"radiusM":30.7,"source":"osm","ref":"way/624905638"}
+    ],
+    "gn-2198365": [
+      {"name":"Nahigatoka Sports Ground","center":[177.504763,-18.145771],"radiusM":31.5,"source":"osm","ref":"way/727991745"}
+    ],
+    "gn-2202064": [],
+    "gn-2204506": [
+      {"name":"Nadovu Park","center":[177.444772,-17.614715],"radiusM":98,"source":"osm","ref":"relation/6004434"},
+      {"name":"Botanical Gardens","center":[177.451322,-17.614821],"radiusM":71.7,"source":"osm","ref":"way/94069061"},
+      {"name":"Churchill Park - Ground No: 2","center":[177.453714,-17.607082],"radiusM":86.8,"source":"osm","ref":"way/30776747"},
+      {"name":"Fenner Park","center":[177.452601,-17.613654],"radiusM":52.6,"source":"osm","ref":"way/469232578"},
+      {"name":"Shirley Park","center":[177.448895,-17.603607],"radiusM":57.5,"source":"osm","ref":"way/469232577"},
+      {"name":null,"center":[177.453467,-17.629461],"radiusM":46.6,"source":"osm","ref":"way/36960143"},
+      {"name":null,"center":[177.466138,-17.621732],"radiusM":46.7,"source":"osm","ref":"way/35681881"},
+      {"name":"Simla Park","center":[177.456735,-17.615205],"radiusM":36.6,"source":"osm","ref":"way/36958925"},
+      {"name":null,"center":[177.454936,-17.6175],"radiusM":30.2,"source":"osm","ref":"way/94068243"}
+    ],
+    "gn-2204575": [
+      {"name":"Qauia Sports Field","center":[178.407186,-18.109425],"radiusM":53.2,"source":"osm","ref":"way/468560284"}
+    ],
+    "gn-2204582": [
+      {"name":"Labasa Botanical Gardens","center":[179.379376,-16.429471],"radiusM":67.1,"source":"osm","ref":"way/176338372"}
+    ],
+    "gn-8740209": []
+  }
+}

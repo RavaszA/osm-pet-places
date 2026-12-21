@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - ZM</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Zambia (ZM)</h1>
+ <div>77 cities, 34 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-13132724","lat":-15.4821,"lon":28.351,"parks":[{"name":"Buffalo Park","ref":"way/1481146246","center":[28.333181,-15.466223],"radiusM":41.1}]},{"id":"gn-13132725","lat":-15.3174,"lon":28.2687,"parks":[]},{"id":"gn-13132726","lat":-15.3186,"lon":28.1103,"parks":[]},{"id":"gn-13132727","lat":-15.3545,"lon":28.3742,"parks":[]},{"id":"gn-13132728","lat":-12.3148,"lon":25.8486,"parks":[]},{"id":"gn-13132729","lat":-12.9369,"lon":28.6721,"parks":[]},{"id":"gn-13132730","lat":-13.137,"lon":25.0065,"parks":[{"name":null,"ref":"way/1561366292","center":[25.026127,-13.138452],"radiusM":36.5}]},{"id":"gn-13132731","lat":-9.822,"lon":28.7604,"parks":[]},{"id":"gn-13132732","lat":-15.3905,"lon":28.1899,"parks":[]},{"id":"gn-13132733","lat":-15.3896,"lon":28.422,"parks":[]},{"id":"gn-13132734","lat":-15.4462,"lon":28.5344,"parks":[]},{"id":"gn-175499","lat":-9.3451,"lon":28.734,"parks":[]},{"id":"gn-175555","lat":-9.3421,"lon":32.745,"parks":[]},{"id":"gn-175961","lat":-8.7623,"lon":31.1141,"parks":[]},{"id":"gn-175967","lat":-9.3727,"lon":30.125,"parks":[]},{"id":"gn-176146","lat":-8.8402,"lon":31.3659,"parks":[]},{"id":"gn-176555","lat":-9.7915,"lon":29.0791,"parks":[]},{"id":"gn-176758","lat":-8.4689,"lon":29.6619,"parks":[]},{"id":"gn-177748","lat":-8.6604,"lon":29.1614,"parks":[]},{"id":"gn-6695527","lat":-15.7369,"lon":26.0416,"parks":[]},{"id":"gn-7932530","lat":-15.5708,"lon":28.2701,"parks":[{"name":"Munda Wanga Environmental Park","ref":"way/157611593","center":[28.271424,-15.561052],"radiusM":82.4}]},{"id":"gn-8298600","lat":-15.5082,"lon":27.9244,"parks":[]},{"id":"gn-895953","lat":-13.5432,"lon":23.1047,"parks":[]},{"id":"gn-897045","lat":-12.1688,"lon":26.3894,"parks":[{"name":null,"ref":"way/551246190","center":[26.414596,-12.163253],"radiusM":33.1}]},{"id":"gn-897454","lat":-14.21,"lon":31.7629,"parks":[]},{"id":"gn-897456","lat":-17.2614,"lon":27.4618,"parks":[]},{"id":"gn-898188","lat":-16.5382,"lon":28.7088,"parks":[]},{"id":"gn-898905","lat":-17.4759,"lon":24.2968,"parks":[]},{"id":"gn-898912","lat":-13.2325,"lon":30.2352,"parks":[]},{"id":"gn-898947","lat":-16.1167,"lon":23.2667,"parks":[]},{"id":"gn-899274","lat":-11.3649,"lon":29.5565,"parks":[{"name":"Bangweulu Swamps","ref":"relation/10675804","center":[29.551885,-11.349576],"radiusM":590.3}]},{"id":"gn-899825","lat":-14.2412,"lon":31.3198,"parks":[]},{"id":"gn-900056","lat":-14.5566,"lon":30.8149,"parks":[]},{"id":"gn-901344","lat":-12.9587,"lon":28.6366,"parks":[{"name":null,"ref":"relation/20167413","center":[28.663565,-12.999233],"radiusM":143.7}]},{"id":"gn-901766","lat":-15.7504,"lon":26.4384,"parks":[]},{"id":"gn-902620","lat":-11.7358,"lon":24.4293,"parks":[]},{"id":"gn-904422","lat":-14.9829,"lon":27.0619,"parks":[]},{"id":"gn-905395","lat":-12.5498,"lon":28.2407,"parks":[]},{"id":"gn-905789","lat":-13.5091,"lon":28.155,"parks":[]},{"id":"gn-905846","lat":-11.8343,"lon":31.4529,"parks":[]},{"id":"gn-906043","lat":-16.2715,"lon":27.4772,"parks":[]},{"id":"gn-906054","lat":-15.2483,"lon":23.1274,"parks":[]},{"id":"gn-906221","lat":-13.6201,"lon":29.3939,"parks":[{"name":"Show Grounds","ref":"way/620572401","center":[29.393001,-13.618454],"radiusM":77.3}]},{"id":"gn-907111","lat":-15.856,"lon":27.748,"parks":[]},{"id":"gn-907705","lat":-13.4165,"lon":24.3353,"parks":[]},{"id":"gn-907770","lat":-11.1998,"lon":28.8943,"parks":[]},{"id":"gn-908718","lat":-17.3667,"lon":27.15,"parks":[]},{"id":"gn-908913","lat":-10.2621,"lon":29.9271,"parks":[]},{"id":"gn-909137","lat":-15.4067,"lon":28.2871,"parks":[{"name":"Agricultural Showgrounds","ref":"relation/9374682","center":[28.31603,-15.402418],"radiusM":130.7},{"name":"State House","ref":"relation/9390758","center":[28.333406,-15.423996],"radiusM":67.4},{"name":null,"ref":"way/925650636","center":[28.261331,-15.483573],"radiusM":156.9},{"name":null,"ref":"relation/9374534","center":[28.307869,-15.389718],"radiusM":89.5},{"name":null,"ref":"way/288713800","center":[28.328867,-15.449546],"radiusM":75.1},{"name":null,"ref":"way/553496148","center":[28.311268,-15.337984],"radiusM":56.7},{"name":"Embassy Park Presidential Burial Site","ref":"way/436890691","center":[28.309514,-15.421596],"radiusM":53.2},{"name":null,"ref":"way/1271758874","center":[28.310846,-15.401836],"radiusM":39.9},{"name":null,"ref":"way/1422879503","center":[28.302916,-15.419144],"radiusM":37.9}]},{"id":"gn-909299","lat":-12.2929,"lon":33.1782,"parks":[]},{"id":"gn-909488","lat":-14.3707,"lon":23.242,"parks":[]},{"id":"gn-909863","lat":-13.1367,"lon":28.4166,"parks":[{"name":null,"ref":"way/112585525","center":[28.402464,-13.128932],"radiusM":102.8},{"name":"Cheswa Park","ref":"way/267254325","center":[28.41185,-13.128026],"radiusM":61.5},{"name":null,"ref":"way/250466330","center":[28.417913,-13.1383],"radiusM":68.6}]},{"id":"gn-910111","lat":-17.8419,"lon":25.8543,"parks":[{"name":null,"ref":"way/256359990","center":[25.870641,-17.839864],"radiusM":81.8},{"name":"Centenary Park","ref":"way/28368571","center":[25.847075,-17.855526],"radiusM":92.2},{"name":"Mukuni Park","ref":"way/28368989","center":[25.859017,-17.844043],"radiusM":46.7}]},{"id":"gn-911148","lat":-12.8024,"lon":28.2132,"parks":[{"name":null,"ref":"way/387010565","center":[28.215623,-12.81791],"radiusM":106.8},{"name":"Freedom Park","ref":"way/100964402","center":[28.216082,-12.807652],"radiusM":62.8},{"name":null,"ref":"way/100964401","center":[28.222612,-12.805145],"radiusM":65.4},{"name":"Zambesi Way Park","ref":"way/251204008","center":[28.232464,-12.79253],"radiusM":59.6},{"name":"Fyapakale Park","ref":"way/365379176","center":[28.23441,-12.798154],"radiusM":55.7},{"name":null,"ref":"way/1119163383","center":[28.24365,-12.808046],"radiusM":35.8}]},{"id":"gn-912072","lat":-14.05,"lon":32.0833,"parks":[]},{"id":"gn-912628","lat":-13.4584,"lon":25.8338,"parks":[]},{"id":"gn-912764","lat":-10.2129,"lon":31.1808,"parks":[{"name":"President's Park","ref":"way/1111651031","center":[31.185568,-10.209123],"radiusM":39.1},{"name":null,"ref":"way/1111651028","center":[31.178461,-10.213528],"radiusM":36.5}]},{"id":"gn-913029","lat":-13.9715,"lon":28.6699,"parks":[]},{"id":"gn-913323","lat":-14.7833,"lon":24.8,"parks":[]},{"id":"gn-913613","lat":-12.0951,"lon":26.4273,"parks":[]},{"id":"gn-914959","lat":-12.8415,"lon":28.0948,"parks":[]},{"id":"gn-915086","lat":-17.0258,"lon":26.4837,"parks":[]},{"id":"gn-915471","lat":-14.9931,"lon":22.6793,"parks":[]},{"id":"gn-915883","lat":-15.7691,"lon":28.1814,"parks":[]},{"id":"gn-916095","lat":-14.4469,"lon":28.4464,"parks":[{"name":"Clayton Park","ref":"way/986479804","center":[28.443105,-14.437689],"radiusM":52.2},{"name":null,"ref":"way/1433301990","center":[28.457523,-14.448962],"radiusM":28.1}]},{"id":"gn-916246","lat":-13.5927,"lon":24.2008,"parks":[]},{"id":"gn-916668","lat":-10.1606,"lon":32.6335,"parks":[]},{"id":"gn-917688","lat":-15.3292,"lon":28.682,"parks":[]},{"id":"gn-917748","lat":-16.8089,"lon":26.9875,"parks":[]},{"id":"gn-918398","lat":-12.1093,"lon":25.4961,"parks":[]},{"id":"gn-918488","lat":-16.0358,"lon":28.8431,"parks":[]},{"id":"gn-918702","lat":-13.6333,"lon":32.65,"parks":[{"name":"Mchinji Forest Reserve","ref":"way/25493494","center":[32.688027,-13.617347],"radiusM":461},{"name":"Mpezeni Park","ref":"way/1263581920","center":[32.650823,-13.63138],"radiusM":48.5}]},{"id":"gn-918905","lat":-10.5414,"lon":32.0816,"parks":[]},{"id":"gn-919009","lat":-12.529,"lon":27.8838,"parks":[]},{"id":"gn-919544","lat":-12.3648,"lon":27.8229,"parks":[]},{"id":"gn-920470","lat":-13.0667,"lon":22.6833,"parks":[]},{"id":"gn-920820","lat":-12.6325,"lon":28.0537,"parks":[]}],"spot":[{"cityId":"gn-916095","name":null,"ref":"way/1433301990","radiusM":28.1,"clearanceM":15,"label":"way/1433301990","why":"smallest radius"},{"cityId":"gn-897045","name":null,"ref":"way/551246190","radiusM":33.1,"clearanceM":64.5,"label":"way/551246190","why":"smallest radius"},{"cityId":"gn-911148","name":null,"ref":"way/1119163383","radiusM":35.8,"clearanceM":60.7,"label":"way/1119163383","why":"smallest radius"},{"cityId":"gn-13132730","name":null,"ref":"way/1561366292","radiusM":36.5,"clearanceM":null,"label":"way/1561366292","why":"smallest radius"},{"cityId":"gn-912764","name":null,"ref":"way/1111651028","radiusM":36.5,"clearanceM":26.2,"label":"way/1111651028","why":"smallest radius"},{"cityId":"gn-13132724","name":"Buffalo Park","ref":"way/1481146246","radiusM":41.1,"clearanceM":15,"label":"Buffalo Park","why":"closest to an excluded feature"},{"cityId":"gn-906221","name":"Show Grounds","ref":"way/620572401","radiusM":77.3,"clearanceM":15,"label":"Show Grounds","why":"closest to an excluded feature"},{"cityId":"gn-909137","name":null,"ref":"relation/9374534","radiusM":89.5,"clearanceM":15,"label":"relation/9374534","why":"closest to an excluded feature"},{"cityId":"gn-909137","name":"Agricultural Showgrounds","ref":"relation/9374682","radiusM":130.7,"clearanceM":15,"label":"Agricultural Showgrounds","why":"closest to an excluded feature"},{"cityId":"gn-909137","name":"State House","ref":"relation/9390758","radiusM":67.4,"clearanceM":15,"label":"State House","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

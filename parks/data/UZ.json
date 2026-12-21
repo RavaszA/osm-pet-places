@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "country": "UZ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1215694": [
+      {"name":null,"center":[68.388596,39.940945],"radiusM":56.9,"source":"osm","ref":"way/1330162501"},
+      {"name":"Zomin istirohat bogʻi","center":[68.394384,39.959856],"radiusM":53.7,"source":"osm","ref":"way/1329879248"},
+      {"name":null,"center":[68.390587,39.964137],"radiusM":28.9,"source":"osm","ref":"way/1166103814"}
+    ],
+    "gn-1215839": [],
+    "gn-1215957": [
+      {"name":"Do'stlik istirohat bog'i","center":[67.28567,37.240879],"radiusM":268.9,"source":"osm","ref":"way/146349671"},
+      {"name":"Bobur bog'i","center":[67.271349,37.218792],"radiusM":89.6,"source":"osm","ref":"way/786294993"}
+    ],
+    "gn-1216115": [],
+    "gn-1216187": [
+      {"name":"Shahrisabz Shahrining Tarixiy Markazi","center":[66.83205,39.061541],"radiusM":124,"source":"osm","ref":"way/68678018"},
+      {"name":"Park","center":[66.835146,39.075651],"radiusM":77.9,"source":"osm","ref":"way/179306352"},
+      {"name":null,"center":[66.827553,39.046299],"radiusM":31.4,"source":"osm","ref":"way/1565159187"}
+    ],
+    "gn-1216265": [
+      {"name":"Khodja Doniyor","center":[66.995369,39.67347],"radiusM":30.4,"source":"osm","ref":"way/302989823"},
+      {"name":null,"center":[66.993592,39.695127],"radiusM":67.7,"source":"osm","ref":"way/1272065855"},
+      {"name":"Hoji Muin Shukrulloh bog'i","center":[66.96776,39.650335],"radiusM":54.7,"source":"osm","ref":"way/211098785"},
+      {"name":null,"center":[67.015631,39.673031],"radiusM":50.6,"source":"osm","ref":"way/413649300"},
+      {"name":null,"center":[67.013895,39.674688],"radiusM":74.3,"source":"osm","ref":"way/413647903"},
+      {"name":"Amir Temur bog‘i","center":[66.969982,39.651743],"radiusM":37.1,"source":"osm","ref":"way/172107470"},
+      {"name":null,"center":[67.016332,39.67431],"radiusM":46.4,"source":"osm","ref":"way/413648590"},
+      {"name":null,"center":[66.993757,39.692889],"radiusM":39,"source":"osm","ref":"way/1272088009"},
+      {"name":null,"center":[66.986289,39.653914],"radiusM":51.9,"source":"osm","ref":"way/412373290"},
+      {"name":null,"center":[66.992988,39.693916],"radiusM":40.5,"source":"osm","ref":"way/1272065863"}
+    ],
+    "gn-1216311": [
+      {"name":"Qashqadaryo Sohil Parki","center":[65.81151,38.885505],"radiusM":88.4,"source":"osm","ref":"way/1133753317"},
+      {"name":"Alisher Navoi nomidagi bog'","center":[65.788155,38.843313],"radiusM":149.4,"source":"osm","ref":"way/584836633"},
+      {"name":"Odina bog'i","center":[65.803213,38.867539],"radiusM":76.2,"source":"osm","ref":"way/1132718444"},
+      {"name":null,"center":[65.792453,38.864319],"radiusM":46.3,"source":"osm","ref":"way/1089898620"},
+      {"name":null,"center":[65.792677,38.843769],"radiusM":34.8,"source":"osm","ref":"way/1135841650"},
+      {"name":null,"center":[65.79004,38.84216],"radiusM":31.6,"source":"osm","ref":"way/1135361056"}
+    ],
+    "gn-1216475": [],
+    "gn-1216787": [],
+    "gn-1216982": [
+      {"name":"Alisher Navoiy nomli istirohat bog'i","center":[66.252326,39.90361],"radiusM":80.6,"source":"osm","ref":"way/167561008"}
+    ],
+    "gn-1217007": [],
+    "gn-1217084": [
+      {"name":null,"center":[63.829745,39.52969],"radiusM":82.8,"source":"osm","ref":"way/837823981"}
+    ],
+    "gn-1217180": [
+      {"name":null,"center":[64.540942,39.727988],"radiusM":67.2,"source":"osm","ref":"way/1009838392"},
+      {"name":null,"center":[64.552325,39.718304],"radiusM":57.1,"source":"osm","ref":"way/329099355"},
+      {"name":"Парк","center":[64.544572,39.738716],"radiusM":55,"source":"osm","ref":"way/328526775"}
+    ],
+    "gn-1217262": [],
+    "gn-1217362": [
+      {"name":null,"center":[66.667329,39.710798],"radiusM":80.1,"source":"osm","ref":"way/196639491"}
+    ],
+    "gn-1217474": [
+      {"name":"Denov Dendrariysi (Eko bog')","center":[67.894357,38.269836],"radiusM":187.5,"source":"osm","ref":"way/621632351"},
+      {"name":null,"center":[67.892905,38.247792],"radiusM":61.8,"source":"osm","ref":"way/1034782234"},
+      {"name":null,"center":[67.900252,38.272995],"radiusM":98.6,"source":"osm","ref":"way/786596999"},
+      {"name":null,"center":[67.903778,38.254166],"radiusM":88.3,"source":"osm","ref":"way/1034698620"},
+      {"name":null,"center":[67.893877,38.245837],"radiusM":87.6,"source":"osm","ref":"way/1034782233"},
+      {"name":null,"center":[67.920244,38.25811],"radiusM":67.8,"source":"osm","ref":"way/1031982096"}
+    ],
+    "gn-1217540": [],
+    "gn-1217569": [
+      {"name":"Istirohat bog'i","center":[66.857913,39.918658],"radiusM":51.7,"source":"osm","ref":"way/1120561765"}
+    ],
+    "gn-1217658": [],
+    "gn-1217662": [
+      {"name":"Mirzo Uluğbek boği","center":[64.424076,39.793814],"radiusM":153.7,"source":"osm","ref":"way/207206334"},
+      {"name":"Yangi Oʻzbekiston bogʻi","center":[64.424009,39.734278],"radiusM":78.6,"source":"osm","ref":"way/1413812134"},
+      {"name":"Samoniylar istirohat bog'i. Mausolium","center":[64.398411,39.776071],"radiusM":64.4,"source":"osm","ref":"way/110280635"},
+      {"name":"Eko bogʻ","center":[64.471535,39.768951],"radiusM":140.5,"source":"osm","ref":"way/338834428"},
+      {"name":"Abu Ali ibn Sino nomidagi favvoralar maydoni","center":[64.422854,39.763311],"radiusM":44,"source":"osm","ref":"way/150054051"},
+      {"name":"Sitorabonu","center":[64.428343,39.7826],"radiusM":79.6,"source":"osm","ref":"way/148483241"},
+      {"name":null,"center":[64.403685,39.761656],"radiusM":54,"source":"osm","ref":"way/696786092"},
+      {"name":null,"center":[64.473397,39.76577],"radiusM":56.7,"source":"osm","ref":"way/605364707"},
+      {"name":null,"center":[64.40805,39.776477],"radiusM":54.7,"source":"osm","ref":"way/113591067"},
+      {"name":"Abdurauf Fitrat","center":[64.439434,39.772816],"radiusM":43.3,"source":"osm","ref":"way/176256152"}
+    ],
+    "gn-1217703": [
+      {"name":"Iztirohat bog'i","center":[65.652207,38.820831],"radiusM":66.3,"source":"osm","ref":"way/196170773"}
+    ],
+    "gn-1217734": [],
+    "gn-1217926": [],
+    "gn-1512287": [],
+    "gn-1512320": [],
+    "gn-1512339": [
+      {"name":null,"center":[69.057081,41.118793],"radiusM":32.5,"source":"osm","ref":"way/1561069496"},
+      {"name":null,"center":[69.048921,41.112681],"radiusM":33,"source":"osm","ref":"way/192937775"},
+      {"name":null,"center":[69.021604,41.104409],"radiusM":33.8,"source":"osm","ref":"way/1060546015"}
+    ],
+    "gn-1512342": [
+      {"name":null,"center":[68.817237,40.270662],"radiusM":48.5,"source":"osm","ref":"way/901483826"},
+      {"name":null,"center":[68.823294,40.275226],"radiusM":55.2,"source":"osm","ref":"way/1337342019"}
+    ],
+    "gn-1512348": [],
+    "gn-1512350": [
+      {"name":"Yangikurgan park","center":[71.723358,41.190709],"radiusM":46.8,"source":"osm","ref":"way/717777667"}
+    ],
+    "gn-1512372": [],
+    "gn-1512423": [],
+    "gn-1512449": [],
+    "gn-1512473": [
+      {"name":"Amir Temur Istrohat Bog'i","center":[60.618013,41.557651],"radiusM":127,"source":"osm","ref":"way/316905939"},
+      {"name":null,"center":[60.620433,41.545775],"radiusM":81.1,"source":"osm","ref":"way/1073962843"},
+      {"name":"Yoshlar ko'li","center":[60.611971,41.551166],"radiusM":52.2,"source":"osm","ref":"way/825811101"},
+      {"name":null,"center":[60.652407,41.546279],"radiusM":40.4,"source":"osm","ref":"way/826572146"},
+      {"name":null,"center":[60.632746,41.546954],"radiusM":65.9,"source":"osm","ref":"way/463196827"},
+      {"name":"Avesto Bog'i","center":[60.626419,41.547522],"radiusM":89.4,"source":"osm","ref":"way/327668758"},
+      {"name":null,"center":[60.606711,41.543238],"radiusM":56.7,"source":"osm","ref":"way/463196852"},
+      {"name":"Джалаладин","center":[60.632911,41.544626],"radiusM":73.8,"source":"osm","ref":"way/110266762"},
+      {"name":null,"center":[60.614701,41.545395],"radiusM":36.9,"source":"osm","ref":"way/463196851"},
+      {"name":"Парк им. Ал Хорезми","center":[60.631616,41.578453],"radiusM":79.1,"source":"osm","ref":"way/456285169"}
+    ],
+    "gn-1512480": [],
+    "gn-1512501": [],
+    "gn-1512506": [],
+    "gn-1512524": [
+      {"name":null,"center":[69.334573,41.028289],"radiusM":153.7,"source":"osm","ref":"way/1373831136"},
+      {"name":null,"center":[69.378863,41.044586],"radiusM":91,"source":"osm","ref":"way/1222569898"},
+      {"name":null,"center":[69.358966,41.039995],"radiusM":40.4,"source":"osm","ref":"way/835465077"},
+      {"name":null,"center":[69.346417,41.025863],"radiusM":34.4,"source":"osm","ref":"way/1457205759"}
+    ],
+    "gn-1512549": [
+      {"name":"Isʼhoqxon To'ra Ibrat bog'i","center":[71.507615,41.005328],"radiusM":40.7,"source":"osm","ref":"way/1157940266"}
+    ],
+    "gn-1512568": [],
+    "gn-1512569": [
+      {"name":null,"center":[69.176883,41.180888],"radiusM":125.2,"source":"osm","ref":"way/893013367"},
+      {"name":"Tashkent City Park","center":[69.249884,41.315393],"radiusM":82.7,"source":"osm","ref":"way/749136173"},
+      {"name":"Oʻzbekiston milliy bogʻi","center":[69.242292,41.303886],"radiusM":70.5,"source":"osm","ref":"way/32003705"},
+      {"name":null,"center":[69.123312,41.315934],"radiusM":162.3,"source":"osm","ref":"way/905431440"},
+      {"name":null,"center":[69.190678,41.172526],"radiusM":138.1,"source":"osm","ref":"way/893267210"},
+      {"name":"Ashxobod bog'i","center":[69.301085,41.304159],"radiusM":126.3,"source":"osm","ref":"way/537050782"},
+      {"name":"Мемориальный комлекс \"Парк Победы\"","center":[69.225246,41.353587],"radiusM":103.7,"source":"osm","ref":"way/908354621"},
+      {"name":null,"center":[69.084932,41.294439],"radiusM":70.5,"source":"osm","ref":"way/439102660"},
+      {"name":null,"center":[69.270202,41.192868],"radiusM":114,"source":"osm","ref":"way/825140588"},
+      {"name":"Flowers Garden Park","center":[69.189162,41.225005],"radiusM":82.8,"source":"osm","ref":"way/807478119"}
+    ],
+    "gn-1512658": [],
+    "gn-1512770": [
+      {"name":"O'zbekiston-Xitoy Do'stlik Bog'i","center":[68.641361,40.860842],"radiusM":160.3,"source":"osm","ref":"way/211033386"}
+    ],
+    "gn-1512790": [
+      {"name":null,"center":[60.278949,41.660632],"radiusM":137.9,"source":"osm","ref":"way/762775152"},
+      {"name":"Кўп тармоқли сервис марказ (service point)","center":[60.270466,41.666758],"radiusM":38.3,"source":"osm","ref":"way/1281432874"}
+    ],
+    "gn-1512832": [],
+    "gn-1512838": [],
+    "gn-1512934": [
+      {"name":"Lokomotiv Amusement Park","center":[69.344824,41.354132],"radiusM":53.5,"source":"osm","ref":"way/33197774"},
+      {"name":null,"center":[69.367004,41.386847],"radiusM":36,"source":"osm","ref":"way/828420995"},
+      {"name":null,"center":[69.351996,41.369159],"radiusM":57.2,"source":"osm","ref":"way/809428382"},
+      {"name":null,"center":[69.343014,41.383642],"radiusM":46.7,"source":"osm","ref":"way/803604774"}
+    ],
+    "gn-1512955": [
+      {"name":null,"center":[71.272168,40.359658],"radiusM":49.7,"source":"osm","ref":"way/1416563602"}
+    ],
+    "gn-1512978": [
+      {"name":"Az-Zamaxshariy istirohat bog'i","center":[60.354839,41.524626],"radiusM":123,"source":"osm","ref":"way/698179032"}
+    ],
+    "gn-1512979": [
+      {"name":"Qo‘qon shahar Muqimiy nomidagi istirohat va madaniyat bog‘i","center":[70.940243,40.538016],"radiusM":126.3,"source":"osm","ref":"way/26992211"},
+      {"name":null,"center":[70.949651,40.53495],"radiusM":77.3,"source":"osm","ref":"way/26992205"},
+      {"name":"Сквер","center":[70.93524,40.537058],"radiusM":53.1,"source":"osm","ref":"way/264199056"}
+    ],
+    "gn-1512986": [
+      {"name":null,"center":[69.349728,40.901802],"radiusM":37.5,"source":"osm","ref":"way/1446652330"}
+    ],
+    "gn-1513010": [],
+    "gn-1513011": [
+      {"name":"Alisher navoiy istirohat bogi","center":[66.230246,40.013437],"radiusM":33.9,"source":"osm","ref":"way/1336174971"}
+    ],
+    "gn-1513017": [],
+    "gn-1513023": [],
+    "gn-1513038": [],
+    "gn-1513040": [
+      {"name":null,"center":[72.497291,40.929566],"radiusM":32.9,"source":"osm","ref":"way/533128723"},
+      {"name":null,"center":[72.481942,40.912982],"radiusM":48.8,"source":"osm","ref":"way/532659948"}
+    ],
+    "gn-1513064": [
+      {"name":"Olesya madaniyat va istiroxat bog'i","center":[69.604617,40.844915],"radiusM":111.4,"source":"osm","ref":"way/257416753"},
+      {"name":"Quruvchilar bogʻi","center":[69.594904,40.846559],"radiusM":92.4,"source":"osm","ref":"way/257413708"},
+      {"name":"Oltin Olma bog'i","center":[69.607756,40.846364],"radiusM":83.5,"source":"osm","ref":"relation/19209831"},
+      {"name":"OKMK Sanatoriy-profilaktoriya","center":[69.602402,40.842979],"radiusM":92.7,"source":"osm","ref":"way/257413706"},
+      {"name":"Madaniyat va istirohat bog‘i","center":[69.618069,40.835647],"radiusM":92.8,"source":"osm","ref":"way/228662731"},
+      {"name":null,"center":[69.589868,40.868597],"radiusM":58.2,"source":"osm","ref":"way/259871079"}
+    ],
+    "gn-1513072": [
+      {"name":"Ohangaron madaniyat va istirohat bogʻi","center":[69.642721,40.904599],"radiusM":48.1,"source":"osm","ref":"way/1446373110"},
+      {"name":null,"center":[69.640404,40.90458],"radiusM":40.2,"source":"osm","ref":"way/472892885"}
+    ],
+    "gn-1513087": [
+      {"name":null,"center":[65.685778,40.559025],"radiusM":61.7,"source":"osm","ref":"way/383055812"}
+    ],
+    "gn-1513092": [
+      {"name":"\"Yoshlik\" dem aliw bag'i","center":[61.00004,41.550705],"radiusM":70.8,"source":"osm","ref":"way/164950549"},
+      {"name":null,"center":[60.999581,41.541889],"radiusM":30.5,"source":"osm","ref":"way/537340154"},
+      {"name":null,"center":[60.998207,41.541863],"radiusM":33.6,"source":"osm","ref":"way/789317938"}
+    ],
+    "gn-1513131": [
+      {"name":"Navoiy shahri bog'i","center":[65.366282,40.103191],"radiusM":144.8,"source":"osm","ref":"way/1154206089"},
+      {"name":"Istirohat bog'i","center":[65.36898,40.108371],"radiusM":116.8,"source":"osm","ref":"way/1349073006"},
+      {"name":"Jamoat bog'i","center":[65.381393,40.0947],"radiusM":57.9,"source":"osm","ref":"way/232483386"},
+      {"name":null,"center":[65.367819,40.11026],"radiusM":38.1,"source":"osm","ref":"way/1137986519"},
+      {"name":null,"center":[65.375458,40.099113],"radiusM":44.9,"source":"osm","ref":"way/507523094"},
+      {"name":null,"center":[65.369431,40.107717],"radiusM":36.3,"source":"osm","ref":"way/1137987133"},
+      {"name":"Ilm Marfiat Bog'i","center":[65.369606,40.099527],"radiusM":33.1,"source":"osm","ref":"way/1349071453"},
+      {"name":null,"center":[65.351579,40.096042],"radiusM":33.7,"source":"osm","ref":"way/1349552535"}
+    ],
+    "gn-1513157": [
+      {"name":"Afsonalar Bog'i","center":[71.615531,41.004044],"radiusM":110.6,"source":"osm","ref":"relation/12794618"},
+      {"name":"Kichkintoylar Bog'i","center":[71.654666,41.001278],"radiusM":50.4,"source":"osm","ref":"way/27035037"},
+      {"name":"Kamolot bog'i","center":[71.596444,40.998455],"radiusM":70.6,"source":"osm","ref":"way/291156436"},
+      {"name":null,"center":[71.67184,41.001973],"radiusM":35.7,"source":"osm","ref":"way/1115270331"},
+      {"name":null,"center":[71.595237,40.995879],"radiusM":32,"source":"osm","ref":"way/1243974061"},
+      {"name":null,"center":[71.670677,41.003825],"radiusM":38.1,"source":"osm","ref":"way/27035021"}
+    ],
+    "gn-1513243": [
+      {"name":"Istirohat bog'i","center":[71.715292,40.468758],"radiusM":113.1,"source":"osm","ref":"way/449316137"},
+      {"name":"Бурхониддин Маргилоний хиёбони","center":[71.719266,40.444174],"radiusM":62.1,"source":"osm","ref":"way/202518776"},
+      {"name":null,"center":[71.722271,40.443795],"radiusM":46.1,"source":"osm","ref":"way/590345644"}
+    ],
+    "gn-1513245": [
+      {"name":"Karusel parki","center":[60.07138,42.118155],"radiusM":46.3,"source":"osm","ref":"way/500573771"},
+      {"name":null,"center":[60.06992,42.119028],"radiusM":43.3,"source":"osm","ref":"way/809889017"}
+    ],
+    "gn-1513271": [],
+    "gn-1513331": [
+      {"name":"Quvasoy Yoshlar bog'i","center":[71.984982,40.294859],"radiusM":59.2,"source":"osm","ref":"way/449149797"}
+    ],
+    "gn-1513364": [
+      {"name":null,"center":[72.758459,40.725732],"radiusM":74.9,"source":"osm","ref":"way/651015102"}
+    ],
+    "gn-1513555": [],
+    "gn-1513567": [
+      {"name":null,"center":[69.477804,41.409143],"radiusM":113.4,"source":"osm","ref":"way/838431106"},
+      {"name":null,"center":[69.457852,41.387898],"radiusM":35.1,"source":"osm","ref":"way/97934938"}
+    ],
+    "gn-1513578": [
+      {"name":"Xonobod sihatgohi","center":[72.982705,40.807467],"radiusM":101.5,"source":"osm","ref":"way/600950022"},
+      {"name":"Alisher Navoiy bo'gi","center":[72.9815,40.799867],"radiusM":100.3,"source":"osm","ref":"way/440676293"}
+    ],
+    "gn-1513600": [],
+    "gn-1513604": [
+      {"name":"Xiva shahar madaniyat va istirohat bogʻi","center":[60.357361,41.383785],"radiusM":55.4,"source":"osm","ref":"way/785619018"},
+      {"name":null,"center":[60.370739,41.378662],"radiusM":36.7,"source":"osm","ref":"way/1037995460"}
+    ],
+    "gn-1513655": [],
+    "gn-1513714": [],
+    "gn-1513886": [
+      {"name":"O’rda bog’i","center":[67.81699,40.151716],"radiusM":195.1,"source":"osm","ref":"way/885507293"},
+      {"name":"So'g'diyona istirohat bog'i","center":[67.828272,40.120272],"radiusM":53,"source":"osm","ref":"way/1058330816"},
+      {"name":null,"center":[67.815021,40.151249],"radiusM":58.8,"source":"osm","ref":"way/1054470196"},
+      {"name":"Xotira xiyoboni","center":[67.848424,40.117311],"radiusM":88.6,"source":"osm","ref":"way/228949694"},
+      {"name":"\"Istiqlol\" bolalar istirohat bog'i","center":[67.822037,40.117359],"radiusM":47.3,"source":"osm","ref":"way/309556591"},
+      {"name":null,"center":[67.834244,40.13319],"radiusM":49.1,"source":"osm","ref":"way/1054470238"},
+      {"name":null,"center":[67.829381,40.117719],"radiusM":44.4,"source":"osm","ref":"way/1053884700"},
+      {"name":null,"center":[67.828335,40.113241],"radiusM":45,"source":"osm","ref":"way/1053884696"},
+      {"name":null,"center":[67.838965,40.130137],"radiusM":44,"source":"osm","ref":"way/1177220390"},
+      {"name":"Park","center":[67.855861,40.141897],"radiusM":40.5,"source":"osm","ref":"way/168882697"}
+    ],
+    "gn-1513900": [
+      {"name":null,"center":[69.693289,41.545965],"radiusM":68.7,"source":"osm","ref":"way/871551252"},
+      {"name":null,"center":[69.695367,41.543337],"radiusM":33.9,"source":"osm","ref":"way/871551250"}
+    ],
+    "gn-1513953": [],
+    "gn-1513957": [
+      {"name":"Istirohat bog'i","center":[61.088547,41.310109],"radiusM":65.7,"source":"osm","ref":"way/671290386"}
+    ],
+    "gn-1513962": [],
+    "gn-1513966": [
+      {"name":null,"center":[68.783161,40.500891],"radiusM":40,"source":"osm","ref":"way/1157114168"},
+      {"name":null,"center":[68.781578,40.497348],"radiusM":80.9,"source":"osm","ref":"way/1158899454"},
+      {"name":"Xotira Maydoni","center":[68.774862,40.500328],"radiusM":55.8,"source":"osm","ref":"way/1159134468"},
+      {"name":null,"center":[68.775609,40.497877],"radiusM":55.8,"source":"osm","ref":"way/1158900038"},
+      {"name":null,"center":[68.777274,40.492421],"radiusM":56.6,"source":"osm","ref":"way/1158905155"}
+    ],
+    "gn-1513983": [
+      {"name":"Xo'jai Jahon","center":[64.678941,40.102049],"radiusM":84.6,"source":"osm","ref":"way/186516109"}
+    ],
+    "gn-1513996": [
+      {"name":"Chotqol sanatoriyasi","center":[69.79016,41.574486],"radiusM":62.3,"source":"osm","ref":"way/222721644"},
+      {"name":null,"center":[69.755467,41.545337],"radiusM":67.1,"source":"osm","ref":"way/772683919"},
+      {"name":null,"center":[69.786178,41.57122],"radiusM":44.4,"source":"osm","ref":"way/1290905605"}
+    ],
+    "gn-1514008": [],
+    "gn-1514011": [
+      {"name":null,"center":[68.171674,40.664514],"radiusM":36.1,"source":"osm","ref":"way/191879579"}
+    ],
+    "gn-1514019": [
+      {"name":null,"center":[71.801989,40.374658],"radiusM":208.6,"source":"osm","ref":"way/221500026"},
+      {"name":"Ahmad al-Farg'oniy bog'","center":[71.782343,40.388427],"radiusM":102,"source":"osm","ref":"way/84969065"},
+      {"name":null,"center":[71.73504,40.372323],"radiusM":81.4,"source":"osm","ref":"way/1174679008"},
+      {"name":null,"center":[71.786812,40.387753],"radiusM":54.5,"source":"osm","ref":"way/207485038"},
+      {"name":null,"center":[71.782186,40.390332],"radiusM":39.5,"source":"osm","ref":"way/207485039"},
+      {"name":null,"center":[71.779727,40.385252],"radiusM":72.6,"source":"osm","ref":"way/173796189"},
+      {"name":null,"center":[71.773859,40.36767],"radiusM":49,"source":"osm","ref":"way/207491575"},
+      {"name":null,"center":[71.792404,40.385122],"radiusM":37.3,"source":"osm","ref":"way/1305884420"},
+      {"name":null,"center":[71.752314,40.377528],"radiusM":28.6,"source":"osm","ref":"way/1207673066"}
+    ],
+    "gn-1514109": [],
+    "gn-1514125": [
+      {"name":null,"center":[68.035339,40.517813],"radiusM":79,"source":"osm","ref":"way/763440666"},
+      {"name":"Yoshlar bog'i","center":[68.032581,40.521806],"radiusM":41.2,"source":"osm","ref":"way/763412363"}
+    ],
+    "gn-1514140": [
+      {"name":"Pitnak shahar markaziy bog'i","center":[61.311154,41.22411],"radiusM":193.9,"source":"osm","ref":"way/672311082"}
+    ],
+    "gn-1514174": [],
+    "gn-1514192": [
+      {"name":"Chust bog'i","center":[71.234743,41.000863],"radiusM":94.5,"source":"osm","ref":"way/399882283"}
+    ],
+    "gn-1514210": [
+      {"name":"Городской парк культуры и отдыха","center":[69.594468,41.480311],"radiusM":73.7,"source":"osm","ref":"way/146970566"},
+      {"name":null,"center":[69.556419,41.473629],"radiusM":74.1,"source":"osm","ref":"way/1068834201"},
+      {"name":null,"center":[69.555941,41.47107],"radiusM":37.3,"source":"osm","ref":"way/1068834206"},
+      {"name":null,"center":[69.555233,41.474755],"radiusM":43.6,"source":"osm","ref":"way/1068834200"},
+      {"name":"Журавли","center":[69.558444,41.445378],"radiusM":29.8,"source":"osm","ref":"way/472985054"},
+      {"name":null,"center":[69.569454,41.464352],"radiusM":34.7,"source":"osm","ref":"way/1060289904"},
+      {"name":null,"center":[69.562245,41.471454],"radiusM":42.7,"source":"osm","ref":"way/1068834205"},
+      {"name":null,"center":[69.570115,41.465201],"radiusM":31.5,"source":"osm","ref":"way/1443582281"},
+      {"name":null,"center":[69.610881,41.476953],"radiusM":34,"source":"osm","ref":"way/1063628604"}
+    ],
+    "gn-1514215": [],
+    "gn-1514219": [],
+    "gn-1514258": [],
+    "gn-1514330": [
+      {"name":null,"center":[69.195754,40.810645],"radiusM":83.7,"source":"osm","ref":"way/1444721293"}
+    ],
+    "gn-1514382": [],
+    "gn-1514387": [
+      {"name":null,"center":[60.726125,41.680635],"radiusM":161.6,"source":"osm","ref":"way/474428222"},
+      {"name":"Beruniy Istroxat bog'i","center":[60.741117,41.682461],"radiusM":102.6,"source":"osm","ref":"way/440589472"},
+      {"name":"Belgisiz a'sker bag'i","center":[60.734829,41.686015],"radiusM":60.3,"source":"osm","ref":"way/187614547"},
+      {"name":"Abu Rayhan Beruniy atindag'i skver","center":[60.742934,41.693604],"radiusM":49,"source":"osm","ref":"way/624310140"}
+    ],
+    "gn-1514396": [
+      {"name":null,"center":[69.334853,41.210204],"radiusM":48.6,"source":"osm","ref":"way/458058323"},
+      {"name":null,"center":[69.324939,41.208112],"radiusM":73,"source":"osm","ref":"way/1367399470"},
+      {"name":null,"center":[69.316361,41.202112],"radiusM":42.2,"source":"osm","ref":"way/1367402027"}
+    ],
+    "gn-1514402": [
+      {"name":"Yoshlar Bog'i","center":[69.242856,40.227234],"radiusM":84.6,"source":"osm","ref":"way/170123884"}
+    ],
+    "gn-1514581": [],
+    "gn-1514588": [
+      {"name":"Парк культуры и отдыха имени Алишера Навои","center":[72.354082,40.784431],"radiusM":68.2,"source":"osm","ref":"way/486548233"},
+      {"name":"A. S. Pushkin nomli bolalar bog'i","center":[72.358612,40.765688],"radiusM":67.6,"source":"osm","ref":"way/124552417"},
+      {"name":"Сквер Памяти и Почести","center":[72.349402,40.784837],"radiusM":45.6,"source":"osm","ref":"way/451989513"}
+    ],
+    "gn-1514615": [
+      {"name":null,"center":[71.475459,40.391402],"radiusM":31.7,"source":"osm","ref":"way/930242024"}
+    ],
+    "gn-1514716": [],
+    "gn-1526979": [
+      {"name":null,"center":[72.072195,40.525564],"radiusM":59.3,"source":"osm","ref":"way/84617505"}
+    ],
+    "gn-1538533": [],
+    "gn-601294": [
+      {"name":"«Doslıq» dem alıw orayı","center":[59.600554,42.465353],"radiusM":58.9,"source":"osm","ref":"way/563708591"},
+      {"name":"ÓzR Ilimler akademiyası Qaraqalpaqstan bóliminiń botanika baǵı","center":[59.589885,42.435128],"radiusM":83.2,"source":"osm","ref":"way/416296518"},
+      {"name":"«Istıqlal» balalar dem alıw orayı","center":[59.615239,42.441832],"radiusM":76.8,"source":"osm","ref":"way/1084658462"},
+      {"name":"«Amir Temur» atındaǵı park","center":[59.641924,42.442738],"radiusM":76.2,"source":"osm","ref":"way/367756444"},
+      {"name":null,"center":[59.64177,42.42877],"radiusM":52.1,"source":"osm","ref":"way/650896583"},
+      {"name":null,"center":[59.640725,42.427408],"radiusM":50.4,"source":"osm","ref":"way/650896582"},
+      {"name":null,"center":[59.643313,42.427645],"radiusM":49.9,"source":"osm","ref":"way/650896585"},
+      {"name":"Watansuyiwshiler baǵı","center":[59.618486,42.475995],"radiusM":39.8,"source":"osm","ref":"way/795727414"},
+      {"name":null,"center":[59.642233,42.426402],"radiusM":42.2,"source":"osm","ref":"way/650896584"},
+      {"name":null,"center":[59.638164,42.427135],"radiusM":28.2,"source":"osm","ref":"way/700556520"}
+    ],
+    "gn-601323": [
+      {"name":null,"center":[58.852017,43.045999],"radiusM":112.9,"source":"osm","ref":"way/438256734"}
+    ],
+    "gn-601339": [
+      {"name":"\"Turan\" dem alıw baǵı","center":[59.450552,42.414845],"radiusM":99,"source":"osm","ref":"way/443766823"}
+    ],
+    "gn-601417": [
+      {"name":"Shan'araq bag'i","center":[58.902881,43.072938],"radiusM":41.3,"source":"osm","ref":"way/471542197"}
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "country": "TO",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-4032402": [
+      {"name":"Mala'e Hala'ano","center":[-175.215147,-21.133394],"radiusM":58.9,"source":"osm","ref":"way/307408129"},
+      {"name":"Pangai Lahi","center":[-175.199518,-21.131793],"radiusM":60.9,"source":"osm","ref":"way/303116533"}
+    ]
+  }
+}

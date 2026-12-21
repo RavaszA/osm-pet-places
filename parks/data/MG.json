@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "country": "MG",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1053384": [
+      {"name":"Club Nautique et de Tennis Toamasina","center":[49.422107,-18.158408],"radiusM":47.9,"source":"osm","ref":"way/53578966"},
+      {"name":null,"center":[49.410888,-18.155197],"radiusM":32.8,"source":"osm","ref":"way/510253570"}
+    ],
+    "gn-1053507": [],
+    "gn-1053765": [],
+    "gn-1053778": [],
+    "gn-1054035": [],
+    "gn-1054192": [],
+    "gn-1054257": [],
+    "gn-1054329": [],
+    "gn-1054463": [
+      {"name":null,"center":[46.047445,-18.763545],"radiusM":75.5,"source":"osm","ref":"way/1184253605"}
+    ],
+    "gn-1054500": [],
+    "gn-1055059": [],
+    "gn-1055429": [
+      {"name":null,"center":[43.666056,-23.357533],"radiusM":35.1,"source":"osm","ref":"way/119497169"}
+    ],
+    "gn-1055433": [
+      {"name":null,"center":[46.959187,-25.035095],"radiusM":45.6,"source":"osm","ref":"way/373191582"}
+    ],
+    "gn-1056151": [],
+    "gn-1056381": [],
+    "gn-1056386": [],
+    "gn-1056487": [],
+    "gn-1056531": [],
+    "gn-1056899": [],
+    "gn-1057095": [],
+    "gn-1057277": [],
+    "gn-1057688": [],
+    "gn-1057996": [],
+    "gn-1058080": [],
+    "gn-1058381": [
+      {"name":null,"center":[44.313082,-20.290935],"radiusM":45.2,"source":"osm","ref":"way/244922334"},
+      {"name":null,"center":[44.313134,-20.29656],"radiusM":39.5,"source":"osm","ref":"way/244922329"},
+      {"name":null,"center":[44.31063,-20.294581],"radiusM":35.2,"source":"osm","ref":"way/244922363"},
+      {"name":null,"center":[44.303686,-20.296091],"radiusM":42.8,"source":"osm","ref":"way/244922361"}
+    ],
+    "gn-1058390": [
+      {"name":null,"center":[43.375599,-21.751412],"radiusM":38.1,"source":"osm","ref":"way/1527772857"},
+      {"name":null,"center":[43.376028,-21.750034],"radiusM":75,"source":"osm","ref":"way/1527772858"},
+      {"name":null,"center":[43.369446,-21.752285],"radiusM":66.3,"source":"osm","ref":"way/1038247092"}
+    ],
+    "gn-1058532": [
+      {"name":null,"center":[48.214732,-18.942296],"radiusM":33,"source":"osm","ref":"way/786008837"}
+    ],
+    "gn-1059051": [],
+    "gn-1059059": [],
+    "gn-1059507": [],
+    "gn-1059949": [],
+    "gn-1060007": [],
+    "gn-1060283": [
+      {"name":null,"center":[49.728761,-15.436534],"radiusM":65.2,"source":"osm","ref":"way/480794704"},
+      {"name":null,"center":[49.725837,-15.434403],"radiusM":32.8,"source":"osm","ref":"way/480794475"}
+    ],
+    "gn-1060673": [],
+    "gn-1061335": [],
+    "gn-1061412": [],
+    "gn-1061605": [],
+    "gn-1061700": [],
+    "gn-1061912": [],
+    "gn-1062553": [],
+    "gn-1062663": [],
+    "gn-1062842": [],
+    "gn-1063368": [],
+    "gn-1063782": [],
+    "gn-1063835": [],
+    "gn-1063858": [
+      {"name":null,"center":[47.492055,-18.800393],"radiusM":74.2,"source":"osm","ref":"relation/10314014"},
+      {"name":null,"center":[47.473902,-18.797106],"radiusM":71.5,"source":"osm","ref":"way/386705766"},
+      {"name":null,"center":[47.480221,-18.798014],"radiusM":64.1,"source":"osm","ref":"way/386705764"}
+    ],
+    "gn-1063930": [],
+    "gn-1064121": [
+      {"name":"Espace Soa Tiana Imerintsiatosika","center":[47.304758,-18.987558],"radiusM":70.7,"source":"osm","ref":"way/1280878993"},
+      {"name":"Espace","center":[47.308559,-18.983942],"radiusM":38.1,"source":"osm","ref":"way/1280878995"}
+    ],
+    "gn-1064131": [],
+    "gn-1064234": [],
+    "gn-1064258": [],
+    "gn-1064275": [],
+    "gn-1064311": [],
+    "gn-1064334": [],
+    "gn-1064366": [],
+    "gn-1064890": [
+      {"name":null,"center":[47.081997,-21.444845],"radiusM":96.5,"source":"osm","ref":"way/245759687"},
+      {"name":null,"center":[47.097562,-21.445057],"radiusM":68.8,"source":"osm","ref":"way/365529891"},
+      {"name":null,"center":[47.077864,-21.453322],"radiusM":38,"source":"osm","ref":"way/245759678"},
+      {"name":null,"center":[47.101155,-21.433083],"radiusM":42.9,"source":"osm","ref":"way/393958361"},
+      {"name":null,"center":[47.11221,-21.43887],"radiusM":50.9,"source":"osm","ref":"way/368025157"},
+      {"name":null,"center":[47.071348,-21.460318],"radiusM":29.8,"source":"osm","ref":"way/385359019"},
+      {"name":"Jardin botanique Anosy","center":[47.071348,-21.460318],"radiusM":29.8,"source":"osm","ref":"way/1184472203"}
+    ],
+    "gn-1064978": [],
+    "gn-1064980": [],
+    "gn-1065140": [],
+    "gn-1065158": [
+      {"name":null,"center":[47.8317,-22.818491],"radiusM":55.4,"source":"osm","ref":"way/182195320"}
+    ],
+    "gn-1065222": [],
+    "gn-1065531": [],
+    "gn-1066248": [],
+    "gn-1066310": [],
+    "gn-1066514": [],
+    "gn-1066831": [],
+    "gn-1067531": [],
+    "gn-1067565": [],
+    "gn-1067982": [],
+    "gn-1068387": [],
+    "gn-1068670": [],
+    "gn-1068865": [],
+    "gn-1068955": [],
+    "gn-1068971": [],
+    "gn-1069129": [],
+    "gn-1069166": [
+      {"name":null,"center":[47.013969,-19.867297],"radiusM":311.8,"source":"osm","ref":"way/244052366"},
+      {"name":null,"center":[47.002404,-19.866191],"radiusM":112,"source":"osm","ref":"way/244052311"},
+      {"name":null,"center":[47.02205,-19.841437],"radiusM":87.1,"source":"osm","ref":"way/244052309"},
+      {"name":null,"center":[47.019343,-19.845564],"radiusM":171.7,"source":"osm","ref":"way/244052362"},
+      {"name":null,"center":[47.015448,-19.851076],"radiusM":92.5,"source":"osm","ref":"way/244052383"},
+      {"name":null,"center":[47.036696,-19.846877],"radiusM":182,"source":"osm","ref":"way/240790223"},
+      {"name":null,"center":[47.045005,-19.859506],"radiusM":103.2,"source":"osm","ref":"way/244052387"},
+      {"name":"Parc de l'Est","center":[47.042583,-19.863181],"radiusM":114.3,"source":"osm","ref":"way/175905152"},
+      {"name":null,"center":[47.014954,-19.877507],"radiusM":56.3,"source":"osm","ref":"way/240861433"},
+      {"name":null,"center":[47.035404,-19.89848],"radiusM":117.4,"source":"osm","ref":"way/245760901"}
+    ],
+    "gn-1069579": [],
+    "gn-1070661": [
+      {"name":null,"center":[47.316976,-19.660894],"radiusM":66.7,"source":"osm","ref":"relation/13545845"},
+      {"name":null,"center":[47.31482,-19.66525],"radiusM":46.6,"source":"osm","ref":"way/1011736454"}
+    ],
+    "gn-1070940": [
+      {"name":null,"center":[47.505711,-18.924342],"radiusM":111,"source":"osm","ref":"relation/12704579"},
+      {"name":"Parc Tsarasaotra","center":[47.519731,-18.865063],"radiusM":62.8,"source":"osm","ref":"relation/1167731"},
+      {"name":null,"center":[47.503017,-18.924269],"radiusM":65.9,"source":"osm","ref":"way/49579019"},
+      {"name":null,"center":[47.517072,-18.870492],"radiusM":39.5,"source":"osm","ref":"way/1567708631"},
+      {"name":"Jardin d'Ambohijatovo","center":[47.52978,-18.913256],"radiusM":30,"source":"osm","ref":"way/45418366"},
+      {"name":null,"center":[47.533067,-18.857798],"radiusM":44.9,"source":"osm","ref":"way/949815279"},
+      {"name":"L'Arocaria Village de Vacances","center":[47.544908,-18.846874],"radiusM":37.4,"source":"osm","ref":"way/525117738"},
+      {"name":null,"center":[47.520993,-18.95604],"radiusM":68.4,"source":"osm","ref":"way/70659178"},
+      {"name":null,"center":[47.563097,-18.877512],"radiusM":68,"source":"osm","ref":"way/59527026"},
+      {"name":"Jardin d'Andohalo","center":[47.532067,-18.918306],"radiusM":30.1,"source":"osm","ref":"way/45418367"}
+    ],
+    "gn-1071296": [],
+    "gn-1072711": [],
+    "gn-1072849": [],
+    "gn-1072879": [],
+    "gn-1073482": [],
+    "gn-1076105": [
+      {"name":null,"center":[48.261372,-13.399502],"radiusM":28.8,"source":"osm","ref":"way/388182285"},
+      {"name":null,"center":[48.259929,-13.403456],"radiusM":29.9,"source":"osm","ref":"way/386373388"}
+    ],
+    "gn-1076194": [],
+    "gn-1076454": [],
+    "gn-1078171": [],
+    "gn-1078446": [],
+    "gn-1078553": [],
+    "gn-1078966": [],
+    "gn-1079048": [],
+    "gn-1079088": [
+      {"name":null,"center":[47.241968,-20.534038],"radiusM":51.6,"source":"osm","ref":"way/260771083"},
+      {"name":null,"center":[47.241862,-20.531434],"radiusM":44.7,"source":"osm","ref":"way/260771078"},
+      {"name":"A&Z Parc","center":[47.247442,-20.520005],"radiusM":42,"source":"osm","ref":"way/359656604"}
+    ],
+    "gn-1079777": [],
+    "gn-1080522": [],
+    "gn-1081199": [],
+    "gn-1081530": [],
+    "gn-1081790": [],
+    "gn-1081863": [],
+    "gn-1082243": [],
+    "gn-1082639": [],
+    "gn-1082992": [],
+    "gn-1083239": [],
+    "gn-1083257": [],
+    "gn-1083676": [],
+    "gn-1083724": [
+      {"name":null,"center":[48.438664,-13.672151],"radiusM":118.4,"source":"osm","ref":"way/177341098"}
+    ],
+    "gn-1083968": [],
+    "gn-1084740": [
+      {"name":null,"center":[47.748721,-18.958282],"radiusM":78.5,"source":"osm","ref":"way/1307698286"},
+      {"name":null,"center":[47.748171,-18.956747],"radiusM":37.2,"source":"osm","ref":"way/1307698288"},
+      {"name":"Tanimboly","center":[47.751295,-18.955716],"radiusM":38.6,"source":"osm","ref":"way/1307698283"},
+      {"name":null,"center":[47.750054,-18.957877],"radiusM":37.1,"source":"osm","ref":"way/1307698284"}
+    ]
+  }
+}

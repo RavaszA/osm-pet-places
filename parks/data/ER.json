@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "country": "ER",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-330546": [],
+    "gn-333287": [
+      {"name":null,"center":[38.471161,15.78431],"radiusM":32.9,"source":"osm","ref":"way/1446159324"}
+    ],
+    "gn-334717": [],
+    "gn-342711": [
+      {"name":null,"center":[37.579119,15.096643],"radiusM":59.1,"source":"osm","ref":"way/909709712"}
+    ],
+    "gn-343300": [
+      {"name":"Government Palace ቤት ጽሕፈት ፕረዚደንት","center":[38.929405,15.336703],"radiusM":68.3,"source":"osm","ref":"way/278140825"},
+      {"name":null,"center":[38.945437,15.335239],"radiusM":28.3,"source":"osm","ref":"way/93973865"},
+      {"name":"Nda Mariam Garden حديقة اندا مريم","center":[38.944504,15.340548],"radiusM":32.4,"source":"osm","ref":"relation/4256502"},
+      {"name":null,"center":[38.933521,15.344929],"radiusM":28.1,"source":"osm","ref":"way/141130187"}
+    ],
+    "gn-343386": [],
+    "gn-344783": [],
+    "gn-344901": []
+  }
+}

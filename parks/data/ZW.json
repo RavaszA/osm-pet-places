@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "country": "ZW",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1106542": [],
+    "gn-13132735": [],
+    "gn-878549": [],
+    "gn-879431": [
+      {"name":"Victoria Falls National Park","center":[25.841991,-17.945053],"radiusM":362.6,"source":"osm","ref":"relation/9387766"},
+      {"name":"Mosi-oa-Tunya National Park","center":[25.850784,-17.940166],"radiusM":372.7,"source":"osm","ref":"relation/9387624"},
+      {"name":"CHOGM PARK","center":[25.830787,-17.930382],"radiusM":85.4,"source":"osm","ref":"way/1582406005"},
+      {"name":null,"center":[25.829356,-17.930766],"radiusM":39.3,"source":"osm","ref":"way/203488440"},
+      {"name":null,"center":[25.841176,-17.928174],"radiusM":64.9,"source":"osm","ref":"way/129421142"},
+      {"name":null,"center":[25.836835,-17.925725],"radiusM":33,"source":"osm","ref":"way/219018595"},
+      {"name":null,"center":[25.835163,-17.931831],"radiusM":32,"source":"osm","ref":"way/616306348"}
+    ],
+    "gn-881164": [],
+    "gn-882009": [],
+    "gn-882100": [],
+    "gn-882599": [],
+    "gn-884141": [],
+    "gn-884798": [],
+    "gn-884979": [
+      {"name":null,"center":[32.664173,-18.970737],"radiusM":41.6,"source":"osm","ref":"way/387705945"}
+    ],
+    "gn-886763": [],
+    "gn-886990": [],
+    "gn-888710": [],
+    "gn-889191": [],
+    "gn-889215": [
+      {"name":"Hurungwe Safari Area","center":[28.805848,-16.510155],"radiusM":858,"source":"osm","ref":"relation/14385536"}
+    ],
+    "gn-889453": [],
+    "gn-889942": [],
+    "gn-890299": [
+      {"name":"Haka Game Park","center":[31.145401,-17.819009],"radiusM":184.2,"source":"osm","ref":"way/404270027"},
+      {"name":"Mukuvisi Woodlands","center":[31.0901,-17.840245],"radiusM":237.1,"source":"osm","ref":"way/335753309"},
+      {"name":"Chapman Golf Club","center":[31.0684,-17.826564],"radiusM":199.9,"source":"osm","ref":"way/27213313"},
+      {"name":"Botanical garden","center":[31.052074,-17.801426],"radiusM":74.9,"source":"osm","ref":"relation/6086879"},
+      {"name":"Epworth Balancing Rocks","center":[31.126023,-17.883147],"radiusM":222.4,"source":"osm","ref":"relation/5130480"},
+      {"name":null,"center":[31.045524,-17.823907],"radiusM":133.6,"source":"osm","ref":"way/353925811"},
+      {"name":null,"center":[31.071504,-17.810688],"radiusM":104.7,"source":"osm","ref":"way/289486680"},
+      {"name":"Ballantyne Park","center":[31.099891,-17.771368],"radiusM":113.1,"source":"osm","ref":"way/376347492"},
+      {"name":"Greenwood Park","center":[31.057862,-17.818729],"radiusM":67.3,"source":"osm","ref":"way/25512063"},
+      {"name":"Royal Rose Garden","center":[31.116435,-17.887385],"radiusM":87.6,"source":"osm","ref":"way/1052024523"}
+    ],
+    "gn-890422": [],
+    "gn-890516": [
+      {"name":"Jahunda Park","center":[29.018248,-20.9406],"radiusM":51.2,"source":"osm","ref":"way/1472095752"},
+      {"name":"Gwanda Park","center":[29.003603,-20.941401],"radiusM":46.5,"source":"osm","ref":"way/1471712274"}
+    ],
+    "gn-890983": [],
+    "gn-893485": [
+      {"name":"Lowveld Show Ground","center":[31.667956,-21.059009],"radiusM":129.8,"source":"osm","ref":"way/558038195"},
+      {"name":null,"center":[31.670157,-21.048651],"radiusM":40.7,"source":"osm","ref":"way/558251768"}
+    ],
+    "gn-893549": [],
+    "gn-893697": [
+      {"name":"Chinhoyi Motorcross","center":[30.191472,-17.35384],"radiusM":81.6,"source":"osm","ref":"way/1299897099"},
+      {"name":null,"center":[30.195102,-17.359512],"radiusM":45,"source":"osm","ref":"way/1298620051"},
+      {"name":"Chirorordziva grounds","center":[30.207827,-17.370924],"radiusM":31.6,"source":"osm","ref":"way/1097220197"}
+    ],
+    "gn-894239": [
+      {"name":"Pfupajena Stadium","center":[30.132858,-18.126597],"radiusM":97.1,"source":"osm","ref":"way/587489781"}
+    ],
+    "gn-894701": [
+      {"name":null,"center":[28.614437,-20.134691],"radiusM":471.4,"source":"osm","ref":"way/1413869280"},
+      {"name":"Hillside Dams Conservation","center":[28.619991,-20.197819],"radiusM":206.3,"source":"osm","ref":"way/762462028"},
+      {"name":null,"center":[28.58431,-20.139105],"radiusM":152.9,"source":"osm","ref":"way/1395901829"},
+      {"name":"Hume Park","center":[28.59222,-20.150256],"radiusM":90.2,"source":"osm","ref":"way/79802385"},
+      {"name":null,"center":[28.631692,-20.163436],"radiusM":71.2,"source":"osm","ref":"way/1347771903"},
+      {"name":"Centenary Park (way/79801961)","center":[28.594333,-20.15733],"radiusM":90.5,"source":"osm","ref":"way/79801961"},
+      {"name":null,"center":[28.633943,-20.112065],"radiusM":78,"source":"osm","ref":"way/1389542859"},
+      {"name":null,"center":[28.631207,-20.1644],"radiusM":32.6,"source":"osm","ref":"way/1417127991"},
+      {"name":"Centenary Park (way/370325744)","center":[28.593451,-20.155197],"radiusM":61.7,"source":"osm","ref":"way/370325744"},
+      {"name":null,"center":[28.629046,-20.163606],"radiusM":59.8,"source":"osm","ref":"way/1417127990"}
+    ],
+    "gn-895061": [],
+    "gn-895269": []
+  }
+}

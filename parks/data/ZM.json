@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "country": "ZM",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-13132724": [
+      {"name":"Buffalo Park","center":[28.333181,-15.466223],"radiusM":41.1,"source":"osm","ref":"way/1481146246"}
+    ],
+    "gn-13132725": [],
+    "gn-13132726": [],
+    "gn-13132727": [],
+    "gn-13132728": [],
+    "gn-13132729": [],
+    "gn-13132730": [
+      {"name":null,"center":[25.026127,-13.138452],"radiusM":36.5,"source":"osm","ref":"way/1561366292"}
+    ],
+    "gn-13132731": [],
+    "gn-13132732": [],
+    "gn-13132733": [],
+    "gn-13132734": [],
+    "gn-175499": [],
+    "gn-175555": [],
+    "gn-175961": [],
+    "gn-175967": [],
+    "gn-176146": [],
+    "gn-176555": [],
+    "gn-176758": [],
+    "gn-177748": [],
+    "gn-6695527": [],
+    "gn-7932530": [
+      {"name":"Munda Wanga Environmental Park","center":[28.271424,-15.561052],"radiusM":82.4,"source":"osm","ref":"way/157611593"}
+    ],
+    "gn-8298600": [],
+    "gn-895953": [],
+    "gn-897045": [
+      {"name":null,"center":[26.414596,-12.163253],"radiusM":33.1,"source":"osm","ref":"way/551246190"}
+    ],
+    "gn-897454": [],
+    "gn-897456": [],
+    "gn-898188": [],
+    "gn-898905": [],
+    "gn-898912": [],
+    "gn-898947": [],
+    "gn-899274": [
+      {"name":"Bangweulu Swamps","center":[29.551885,-11.349576],"radiusM":590.3,"source":"osm","ref":"relation/10675804"}
+    ],
+    "gn-899825": [],
+    "gn-900056": [],
+    "gn-901344": [
+      {"name":null,"center":[28.663565,-12.999233],"radiusM":143.7,"source":"osm","ref":"relation/20167413"}
+    ],
+    "gn-901766": [],
+    "gn-902620": [],
+    "gn-904422": [],
+    "gn-905395": [],
+    "gn-905789": [],
+    "gn-905846": [],
+    "gn-906043": [],
+    "gn-906054": [],
+    "gn-906221": [
+      {"name":"Show Grounds","center":[29.393001,-13.618454],"radiusM":77.3,"source":"osm","ref":"way/620572401"}
+    ],
+    "gn-907111": [],
+    "gn-907705": [],
+    "gn-907770": [],
+    "gn-908718": [],
+    "gn-908913": [],
+    "gn-909137": [
+      {"name":"Agricultural Showgrounds","center":[28.31603,-15.402418],"radiusM":130.7,"source":"osm","ref":"relation/9374682"},
+      {"name":"State House","center":[28.333406,-15.423996],"radiusM":67.4,"source":"osm","ref":"relation/9390758"},
+      {"name":null,"center":[28.261331,-15.483573],"radiusM":156.9,"source":"osm","ref":"way/925650636"},
+      {"name":null,"center":[28.307869,-15.389718],"radiusM":89.5,"source":"osm","ref":"relation/9374534"},
+      {"name":null,"center":[28.328867,-15.449546],"radiusM":75.1,"source":"osm","ref":"way/288713800"},
+      {"name":null,"center":[28.311268,-15.337984],"radiusM":56.7,"source":"osm","ref":"way/553496148"},
+      {"name":"Embassy Park Presidential Burial Site","center":[28.309514,-15.421596],"radiusM":53.2,"source":"osm","ref":"way/436890691"},
+      {"name":null,"center":[28.310846,-15.401836],"radiusM":39.9,"source":"osm","ref":"way/1271758874"},
+      {"name":null,"center":[28.302916,-15.419144],"radiusM":37.9,"source":"osm","ref":"way/1422879503"}
+    ],
+    "gn-909299": [],
+    "gn-909488": [],
+    "gn-909863": [
+      {"name":null,"center":[28.402464,-13.128932],"radiusM":102.8,"source":"osm","ref":"way/112585525"},
+      {"name":"Cheswa Park","center":[28.41185,-13.128026],"radiusM":61.5,"source":"osm","ref":"way/267254325"},
+      {"name":null,"center":[28.417913,-13.1383],"radiusM":68.6,"source":"osm","ref":"way/250466330"}
+    ],
+    "gn-910111": [
+      {"name":null,"center":[25.870641,-17.839864],"radiusM":81.8,"source":"osm","ref":"way/256359990"},
+      {"name":"Centenary Park","center":[25.847075,-17.855526],"radiusM":92.2,"source":"osm","ref":"way/28368571"},
+      {"name":"Mukuni Park","center":[25.859017,-17.844043],"radiusM":46.7,"source":"osm","ref":"way/28368989"}
+    ],
+    "gn-911148": [
+      {"name":null,"center":[28.215623,-12.81791],"radiusM":106.8,"source":"osm","ref":"way/387010565"},
+      {"name":"Freedom Park","center":[28.216082,-12.807652],"radiusM":62.8,"source":"osm","ref":"way/100964402"},
+      {"name":null,"center":[28.222612,-12.805145],"radiusM":65.4,"source":"osm","ref":"way/100964401"},
+      {"name":"Zambesi Way Park","center":[28.232464,-12.79253],"radiusM":59.6,"source":"osm","ref":"way/251204008"},
+      {"name":"Fyapakale Park","center":[28.23441,-12.798154],"radiusM":55.7,"source":"osm","ref":"way/365379176"},
+      {"name":null,"center":[28.24365,-12.808046],"radiusM":35.8,"source":"osm","ref":"way/1119163383"}
+    ],
+    "gn-912072": [],
+    "gn-912628": [],
+    "gn-912764": [
+      {"name":"President's Park","center":[31.185568,-10.209123],"radiusM":39.1,"source":"osm","ref":"way/1111651031"},
+      {"name":null,"center":[31.178461,-10.213528],"radiusM":36.5,"source":"osm","ref":"way/1111651028"}
+    ],
+    "gn-913029": [],
+    "gn-913323": [],
+    "gn-913613": [],
+    "gn-914959": [],
+    "gn-915086": [],
+    "gn-915471": [],
+    "gn-915883": [],
+    "gn-916095": [
+      {"name":"Clayton Park","center":[28.443105,-14.437689],"radiusM":52.2,"source":"osm","ref":"way/986479804"},
+      {"name":null,"center":[28.457523,-14.448962],"radiusM":28.1,"source":"osm","ref":"way/1433301990"}
+    ],
+    "gn-916246": [],
+    "gn-916668": [],
+    "gn-917688": [],
+    "gn-917748": [],
+    "gn-918398": [],
+    "gn-918488": [],
+    "gn-918702": [
+      {"name":"Mchinji Forest Reserve","center":[32.688027,-13.617347],"radiusM":461,"source":"osm","ref":"way/25493494"},
+      {"name":"Mpezeni Park","center":[32.650823,-13.63138],"radiusM":48.5,"source":"osm","ref":"way/1263581920"}
+    ],
+    "gn-918905": [],
+    "gn-919009": [],
+    "gn-919544": [],
+    "gn-920470": [],
+    "gn-920820": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "country": "TD",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-2425791": [],
+    "gn-2426240": [],
+    "gn-2426370": [
+      {"name":null,"center":[19.695335,13.285808],"radiusM":81.2,"source":"osm","ref":"way/725845253"}
+    ],
+    "gn-2427123": [
+      {"name":null,"center":[15.041595,12.024834],"radiusM":181.4,"source":"osm","ref":"relation/11085236"},
+      {"name":null,"center":[14.966681,12.094356],"radiusM":97.9,"source":"osm","ref":"way/802022374"},
+      {"name":null,"center":[15.037041,12.038994],"radiusM":55.4,"source":"osm","ref":"relation/11085234"},
+      {"name":null,"center":[15.029823,12.128065],"radiusM":100.6,"source":"osm","ref":"way/778359204"},
+      {"name":null,"center":[14.961682,12.084907],"radiusM":81.6,"source":"osm","ref":"way/802022370"},
+      {"name":null,"center":[15.033724,12.132093],"radiusM":76,"source":"osm","ref":"way/778359202"},
+      {"name":"Place de la Nation","center":[15.041405,12.113658],"radiusM":53.8,"source":"osm","ref":"way/209369481"},
+      {"name":"Place de la Nation ساحة الأمة (way/209367762)","center":[15.03914,12.113726],"radiusM":58.2,"source":"osm","ref":"way/209367762"},
+      {"name":null,"center":[15.035234,12.133527],"radiusM":75.5,"source":"osm","ref":"way/778359201"},
+      {"name":null,"center":[15.040367,12.115093],"radiusM":72.3,"source":"osm","ref":"way/209369482"}
+    ],
+    "gn-2427336": [],
+    "gn-2427455": [],
+    "gn-2427637": [
+      {"name":"Réserve de faune d'Abou Telfane","center":[18.708442,12.165528],"radiusM":319,"source":"osm","ref":"way/1052817230"}
+    ],
+    "gn-2427697": [],
+    "gn-2428042": [],
+    "gn-2428228": [],
+    "gn-2428231": [],
+    "gn-2428281": [],
+    "gn-2428394": [
+      {"name":"Place de la nation ساحة الأمة","center":[15.315558,14.115778],"radiusM":34.7,"source":"osm","ref":"way/252716827"}
+    ],
+    "gn-2428450": [],
+    "gn-2428480": [],
+    "gn-2429158": [
+      {"name":"Réserve de Faune de Binder-Léré","center":[14.230297,9.635493],"radiusM":830.4,"source":"osm","ref":"way/1059381619"}
+    ],
+    "gn-2429296": [],
+    "gn-2429344": [
+      {"name":"Domaine de chasse de Aouk","center":[18.94122,9.43501],"radiusM":659.7,"source":"osm","ref":"relation/13978161"}
+    ],
+    "gn-2429605": [],
+    "gn-2430506": [],
+    "gn-2431573": [],
+    "gn-2431724": [],
+    "gn-2431907": [],
+    "gn-2432639": [],
+    "gn-2432678": [],
+    "gn-2433055": [],
+    "gn-2433437": [],
+    "gn-2434011": [],
+    "gn-2434584": [],
+    "gn-2434910": [
+      {"name":null,"center":[15.38927,10.29239],"radiusM":42.1,"source":"osm","ref":"way/454555477"}
+    ],
+    "gn-2434979": [],
+    "gn-2434985": [],
+    "gn-2435124": [],
+    "gn-2435474": [],
+    "gn-2435508": [],
+    "gn-2435779": [],
+    "gn-2435854": [],
+    "gn-243590": [],
+    "gn-2436400": [],
+    "gn-243787": [],
+    "gn-244128": [
+      {"name":"Réserve Naturelle et Culturelle de l'Ennedi","center":[21.591866,17.204411],"radiusM":1100.7,"source":"osm","ref":"way/1052087734"}
+    ],
+    "gn-244878": [],
+    "gn-245338": [
+      {"name":"Réserve de Faune du Bahr-Salamat","center":[20.266481,11.026734],"radiusM":651.3,"source":"osm","ref":"relation/13978162"},
+      {"name":null,"center":[20.285826,11.053024],"radiusM":40.6,"source":"osm","ref":"way/316990158"},
+      {"name":null,"center":[20.284154,11.033358],"radiusM":39.9,"source":"osm","ref":"way/316855435"},
+      {"name":null,"center":[20.284319,11.041535],"radiusM":32.8,"source":"osm","ref":"way/316856072"},
+      {"name":null,"center":[20.292926,11.031502],"radiusM":46.9,"source":"osm","ref":"way/325677729"},
+      {"name":null,"center":[20.276349,11.046374],"radiusM":33.9,"source":"osm","ref":"way/316994219"},
+      {"name":null,"center":[20.270355,11.043987],"radiusM":28.7,"source":"osm","ref":"way/325664622"},
+      {"name":null,"center":[20.288547,11.040302],"radiusM":44.7,"source":"osm","ref":"way/324855874"},
+      {"name":null,"center":[20.287158,11.03589],"radiusM":31.8,"source":"osm","ref":"way/325352337"}
+    ],
+    "gn-245669": [
+      {"name":null,"center":[22.210337,13.445258],"radiusM":134.1,"source":"osm","ref":"relation/17188329"},
+      {"name":null,"center":[22.176907,13.449033],"radiusM":129.7,"source":"osm","ref":"way/1209007306"},
+      {"name":null,"center":[22.182206,13.447016],"radiusM":215,"source":"osm","ref":"way/1248833686"},
+      {"name":null,"center":[22.220054,13.460839],"radiusM":140.9,"source":"osm","ref":"way/1209079158"},
+      {"name":null,"center":[22.212532,13.452359],"radiusM":99.4,"source":"osm","ref":"way/1248845357"},
+      {"name":null,"center":[22.190729,13.476501],"radiusM":90.4,"source":"osm","ref":"way/1207705152"},
+      {"name":null,"center":[22.21684,13.461104],"radiusM":62.2,"source":"osm","ref":"way/1209079157"},
+      {"name":null,"center":[22.210676,13.47224],"radiusM":69,"source":"osm","ref":"way/1207697238"},
+      {"name":null,"center":[22.219442,13.463579],"radiusM":31.2,"source":"osm","ref":"way/1209071488"},
+      {"name":null,"center":[22.213824,13.465678],"radiusM":48.3,"source":"osm","ref":"way/1209071485"}
+    ],
+    "gn-245785": [],
+    "gn-9534257": []
+  }
+}

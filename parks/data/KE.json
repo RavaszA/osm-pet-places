@@ -1,0 +1,292 @@
+{
+  "version": 1,
+  "country": "KE",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11002530": [],
+    "gn-11003038": [],
+    "gn-11834214": [],
+    "gn-12687281": [
+      {"name":null,"center":[36.400641,0.030224],"radiusM":144.5,"source":"osm","ref":"way/1389721689"}
+    ],
+    "gn-12718626": [],
+    "gn-12718630": [],
+    "gn-12718647": [],
+    "gn-178077": [],
+    "gn-178202": [],
+    "gn-178245": [
+      {"name":"Ocean Sports","center":[40.007919,-3.359611],"radiusM":46.3,"source":"osm","ref":"way/987177576"}
+    ],
+    "gn-178323": [],
+    "gn-178443": [],
+    "gn-178522": [
+      {"name":"Moi Stadium Voi","center":[38.563976,-3.390799],"radiusM":44.9,"source":"osm","ref":"way/502073799"},
+      {"name":null,"center":[38.566733,-3.38991],"radiusM":35.4,"source":"osm","ref":"way/517910832"},
+      {"name":null,"center":[38.557246,-3.397667],"radiusM":33.5,"source":"osm","ref":"way/517948349"}
+    ],
+    "gn-178792": [
+      {"name":null,"center":[39.585856,-4.286162],"radiusM":73.3,"source":"osm","ref":"way/182419750"},
+      {"name":null,"center":[39.569956,-4.28162],"radiusM":43.8,"source":"osm","ref":"way/182419717"},
+      {"name":null,"center":[39.571455,-4.282971],"radiusM":36.2,"source":"osm","ref":"way/182419871"},
+      {"name":null,"center":[39.577675,-4.294828],"radiusM":33.8,"source":"osm","ref":"way/182419836"}
+    ],
+    "gn-179330": [
+      {"name":"Flame Tree Bike Park","center":[37.056347,-1.04674],"radiusM":186,"source":"osm","ref":"way/663158905"},
+      {"name":null,"center":[37.056674,-1.007436],"radiusM":114.4,"source":"osm","ref":"way/296018906"},
+      {"name":null,"center":[37.051875,-0.999358],"radiusM":117.1,"source":"osm","ref":"way/296018912"},
+      {"name":null,"center":[37.073597,-1.048539],"radiusM":71.6,"source":"osm","ref":"way/297893290"},
+      {"name":null,"center":[37.039285,-1.044528],"radiusM":52,"source":"osm","ref":"way/295344471"},
+      {"name":null,"center":[37.045565,-1.042883],"radiusM":61.6,"source":"osm","ref":"way/294956636"},
+      {"name":null,"center":[37.047551,-1.039079],"radiusM":76,"source":"osm","ref":"way/294799418"},
+      {"name":null,"center":[37.049241,-1.038149],"radiusM":38.7,"source":"osm","ref":"way/294799417"},
+      {"name":null,"center":[37.041816,-1.040876],"radiusM":41.4,"source":"osm","ref":"way/295246847"},
+      {"name":null,"center":[37.03726,-1.044566],"radiusM":32.8,"source":"osm","ref":"way/295344470"}
+    ],
+    "gn-179438": [],
+    "gn-179525": [
+      {"name":null,"center":[37.671318,-3.388518],"radiusM":41.6,"source":"osm","ref":"way/545440921"},
+      {"name":null,"center":[37.671952,-3.38951],"radiusM":28.9,"source":"osm","ref":"way/545440920"},
+      {"name":null,"center":[37.677792,-3.392314],"radiusM":28.4,"source":"osm","ref":"way/512275421"}
+    ],
+    "gn-181032": [
+      {"name":"Arboretum","center":[36.926785,-1.185591],"radiusM":122,"source":"osm","ref":"way/533781592"},
+      {"name":"Lopha Buspark","center":[36.95841,-1.166033],"radiusM":31.1,"source":"osm","ref":"way/1305746954"}
+    ],
+    "gn-181122": [],
+    "gn-181135": [],
+    "gn-181374": [
+      {"name":"Rhamu Community Wildlife Conservancy","center":[41.227238,3.945736],"radiusM":753.4,"source":"osm","ref":"relation/16642716"}
+    ],
+    "gn-181702": [],
+    "gn-182498": [],
+    "gn-182701": [],
+    "gn-182880": [],
+    "gn-183027": [
+      {"name":"nyahururu goalf club","center":[36.361222,0.046342],"radiusM":265.4,"source":"osm","ref":"way/1390962113"}
+    ],
+    "gn-183334": [],
+    "gn-183595": [
+      {"name":null,"center":[36.682905,-1.345625],"radiusM":79.5,"source":"osm","ref":"way/1595606550"},
+      {"name":null,"center":[36.6767,-1.330328],"radiusM":67.8,"source":"osm","ref":"way/444190249"}
+    ],
+    "gn-184379": [],
+    "gn-184433": [
+      {"name":"Nanyuki Kanu Grounds","center":[37.076845,0.015387],"radiusM":29.7,"source":"osm","ref":"way/1577546623"}
+    ],
+    "gn-184622": [
+      {"name":"Lake Nakuru National Park","center":[36.121794,-0.319282],"radiusM":520.4,"source":"osm","ref":"way/83903601"},
+      {"name":null,"center":[36.104386,-0.281749],"radiusM":149.4,"source":"osm","ref":"way/1081117611"},
+      {"name":"Nakuru Athletics Club","center":[36.06545,-0.291589],"radiusM":113.1,"source":"osm","ref":"way/488510392"},
+      {"name":"Afraha Field","center":[36.07245,-0.295431],"radiusM":54.8,"source":"osm","ref":"way/488349501"},
+      {"name":"Nyayo Gardens","center":[36.068941,-0.28609],"radiusM":52.2,"source":"osm","ref":"way/150759351"},
+      {"name":null,"center":[36.067892,-0.300348],"radiusM":31.1,"source":"osm","ref":"way/88213492"}
+    ],
+    "gn-184707": [
+      {"name":"Naivasha Wildlife Sanctuary","center":[36.451018,-0.711376],"radiusM":534.6,"source":"osm","ref":"relation/15089814"}
+    ],
+    "gn-184745": [
+      {"name":null,"center":[36.739565,-1.344308],"radiusM":142.7,"source":"osm","ref":"way/1456624645"},
+      {"name":null,"center":[36.7393,-1.328413],"radiusM":209.1,"source":"osm","ref":"way/1458670485"},
+      {"name":null,"center":[36.694226,-1.300067],"radiusM":117.4,"source":"osm","ref":"way/1474487285"},
+      {"name":null,"center":[36.727813,-1.3326],"radiusM":162.5,"source":"osm","ref":"way/1471966871"},
+      {"name":null,"center":[36.729779,-1.358658],"radiusM":154.6,"source":"osm","ref":"way/1456624232"},
+      {"name":null,"center":[36.777824,-1.282392],"radiusM":57.5,"source":"osm","ref":"way/1473667862"}
+    ],
+    "gn-184921": [],
+    "gn-185131": [
+      {"name":null,"center":[37.46844,-1.330025],"radiusM":33.3,"source":"osm","ref":"way/380570541"},
+      {"name":null,"center":[37.463524,-1.360439],"radiusM":35.6,"source":"osm","ref":"way/380570543"}
+    ],
+    "gn-185579": [],
+    "gn-185702": [
+      {"name":null,"center":[34.496661,0.323956],"radiusM":29.3,"source":"osm","ref":"way/1150359729"}
+    ],
+    "gn-185939": [],
+    "gn-186180": [],
+    "gn-186301": [
+      {"name":"Butterfly Park","center":[39.727102,-3.995887],"radiusM":282.6,"source":"osm","ref":"way/242282588"},
+      {"name":"Nguuni Nature Sanctuary","center":[39.688537,-3.997225],"radiusM":257,"source":"osm","ref":"way/409070093"},
+      {"name":"Haller Park","center":[39.720125,-4.010605],"radiusM":275.8,"source":"osm","ref":"way/242282587"},
+      {"name":null,"center":[39.608134,-4.03425],"radiusM":99,"source":"osm","ref":"way/1428966413"},
+      {"name":"Mama Ngina Waterfront park","center":[39.667597,-4.078162],"radiusM":74.3,"source":"osm","ref":"way/549686338"},
+      {"name":null,"center":[39.609376,-4.032282],"radiusM":62.6,"source":"osm","ref":"way/1428966415"},
+      {"name":null,"center":[39.702331,-4.056633],"radiusM":80.1,"source":"osm","ref":"relation/16934326"},
+      {"name":null,"center":[39.709972,-3.99881],"radiusM":87.9,"source":"osm","ref":"way/542612936"},
+      {"name":null,"center":[39.606832,-4.031741],"radiusM":69.8,"source":"osm","ref":"way/1428966414"}
+    ],
+    "gn-186315": [
+      {"name":null,"center":[35.733585,-0.249044],"radiusM":66.7,"source":"osm","ref":"way/857920800"}
+    ],
+    "gn-186731": [
+      {"name":"Migori Agricultural Showground","center":[34.475327,-1.063408],"radiusM":45.3,"source":"osm","ref":"way/667211923"}
+    ],
+    "gn-186827": [
+      {"name":"Nteere Park","center":[37.651143,0.04592],"radiusM":34.3,"source":"osm","ref":"way/619164892"}
+    ],
+    "gn-187113": [],
+    "gn-187150": [
+      {"name":"Forest Reserve","center":[39.570373,-3.961443],"radiusM":214.7,"source":"osm","ref":"way/1595628100"},
+      {"name":null,"center":[39.554875,-3.946271],"radiusM":29.4,"source":"osm","ref":"way/1074609382"}
+    ],
+    "gn-187231": [],
+    "gn-187269": [],
+    "gn-187532": [],
+    "gn-187585": [
+      {"name":"Marsabit National Park","center":[38.003648,2.324435],"radiusM":156.6,"source":"osm","ref":"way/1203534282"},
+      {"name":"Jaldesa Community Conservancy","center":[38.005089,2.348676],"radiusM":332.1,"source":"osm","ref":"way/1132968780"},
+      {"name":"Songa Community Conservancy","center":[37.970583,2.333554],"radiusM":239.9,"source":"osm","ref":"way/1075157052"}
+    ],
+    "gn-187661": [],
+    "gn-187725": [
+      {"name":"Kirisa-Nkoteiya Conservancy","center":[36.694975,1.080376],"radiusM":677.2,"source":"osm","ref":"relation/14110730"}
+    ],
+    "gn-187896": [],
+    "gn-187968": [
+      {"name":null,"center":[40.127651,-3.227939],"radiusM":91.8,"source":"osm","ref":"way/602960589"},
+      {"name":null,"center":[40.127523,-3.224809],"radiusM":43.7,"source":"osm","ref":"way/602960587"},
+      {"name":null,"center":[40.126964,-3.223959],"radiusM":30.1,"source":"osm","ref":"way/602960588"}
+    ],
+    "gn-188025": [],
+    "gn-188045": [],
+    "gn-188080": [],
+    "gn-188123": [],
+    "gn-188492": [],
+    "gn-188657": [],
+    "gn-189280": [
+      {"name":null,"center":[35.607346,3.12597],"radiusM":55.5,"source":"osm","ref":"way/1169734306"},
+      {"name":null,"center":[35.590912,3.113478],"radiusM":34,"source":"osm","ref":"way/1165321424"}
+    ],
+    "gn-189386": [],
+    "gn-189723": [
+      {"name":null,"center":[36.762139,-1.371314],"radiusM":86.7,"source":"osm","ref":"way/1472666593"},
+      {"name":null,"center":[36.764145,-1.376845],"radiusM":47.5,"source":"osm","ref":"way/444190306"}
+    ],
+    "gn-189741": [
+      {"name":null,"center":[40.89655,-2.267414],"radiusM":38.3,"source":"osm","ref":"way/463597503"}
+    ],
+    "gn-191038": [],
+    "gn-191220": [
+      {"name":null,"center":[35.017585,1.015861],"radiusM":56.3,"source":"osm","ref":"way/1512584752"},
+      {"name":"Kitale Showgrounds","center":[35.010769,1.009058],"radiusM":61.9,"source":"osm","ref":"way/651081562"},
+      {"name":null,"center":[34.990146,1.020518],"radiusM":53.8,"source":"osm","ref":"way/1516148179"},
+      {"name":null,"center":[34.987634,1.012749],"radiusM":51.5,"source":"osm","ref":"way/1516253558"},
+      {"name":null,"center":[35.001176,1.012884],"radiusM":47.7,"source":"osm","ref":"way/1509748399"},
+      {"name":null,"center":[35.009239,1.004233],"radiusM":28.2,"source":"osm","ref":"way/1510510865"},
+      {"name":null,"center":[34.990469,1.027194],"radiusM":28.9,"source":"osm","ref":"way/1515261351"}
+    ],
+    "gn-191245": [
+      {"name":"Kisumu Impala Wildlife Sanctuary","center":[34.745804,-0.118408],"radiusM":45.2,"source":"osm","ref":"relation/15461853"},
+      {"name":null,"center":[34.747925,-0.105097],"radiusM":37.2,"source":"osm","ref":"way/1175276758"},
+      {"name":null,"center":[34.745869,-0.082918],"radiusM":84.7,"source":"osm","ref":"way/1158220999"},
+      {"name":null,"center":[34.749611,-0.120115],"radiusM":73.3,"source":"osm","ref":"way/1158731057"},
+      {"name":null,"center":[34.749221,-0.100997],"radiusM":41.6,"source":"osm","ref":"way/1175276737"},
+      {"name":null,"center":[34.748302,-0.097819],"radiusM":43.3,"source":"osm","ref":"way/1152922407"},
+      {"name":null,"center":[34.774887,-0.104883],"radiusM":32.5,"source":"osm","ref":"way/1158212267"},
+      {"name":null,"center":[34.749814,-0.104819],"radiusM":30.1,"source":"osm","ref":"way/1175276734"},
+      {"name":null,"center":[34.770225,-0.08487],"radiusM":40.6,"source":"osm","ref":"way/1524496249"},
+      {"name":"Jomo Kenyatta Park","center":[34.753386,-0.102158],"radiusM":44.7,"source":"osm","ref":"relation/15450226"}
+    ],
+    "gn-191299": [],
+    "gn-191318": [],
+    "gn-191797": [],
+    "gn-191837": [
+      {"name":"Stadiumm","center":[34.623135,-1.185073],"radiusM":61.3,"source":"osm","ref":"way/629023427"}
+    ],
+    "gn-191908": [],
+    "gn-191919": [],
+    "gn-192067": [
+      {"name":"Mazingira Park","center":[39.858532,-3.636562],"radiusM":46.4,"source":"osm","ref":"way/440189835"}
+    ],
+    "gn-192126": [],
+    "gn-192710": [
+      {"name":"Paradise Lost Picnic Park","center":[36.819397,-1.190671],"radiusM":237.2,"source":"osm","ref":"way/1169160958"}
+    ],
+    "gn-192785": [],
+    "gn-192859": [],
+    "gn-192900": [
+      {"name":"Kericho Golf Club;KerichoGolf Club","center":[35.274184,-0.378026],"radiusM":131.3,"source":"osm","ref":"relation/14535464"},
+      {"name":"Moi Garden Kericho","center":[35.284815,-0.371079],"radiusM":43.5,"source":"osm","ref":"way/1091529515"},
+      {"name":"UHURU Gardens Kericho","center":[35.283907,-0.36851],"radiusM":38.2,"source":"osm","ref":"way/173069082"}
+    ],
+    "gn-193624": [],
+    "gn-193627": [],
+    "gn-193827": [],
+    "gn-194038": [],
+    "gn-194160": [],
+    "gn-195197": [],
+    "gn-195272": [
+      {"name":"Kagamega Forest","center":[34.823748,0.318397],"radiusM":658.5,"source":"osm","ref":"relation/21624183"},
+      {"name":"MMUST Botanical Garden","center":[34.76504,0.286448],"radiusM":77.4,"source":"osm","ref":"relation/14942247"},
+      {"name":null,"center":[34.760927,0.289859],"radiusM":108.6,"source":"osm","ref":"relation/14955665"},
+      {"name":"Muliro Gardens","center":[34.753711,0.283549],"radiusM":67.7,"source":"osm","ref":"relation/14974033"},
+      {"name":null,"center":[34.757877,0.27021],"radiusM":50,"source":"osm","ref":"relation/14978911"},
+      {"name":null,"center":[34.74501,0.282561],"radiusM":41,"source":"osm","ref":"way/1182464257"},
+      {"name":null,"center":[34.786534,0.353201],"radiusM":47,"source":"osm","ref":"way/1322738626"},
+      {"name":null,"center":[34.741936,0.341887],"radiusM":36.3,"source":"osm","ref":"way/1272589599"},
+      {"name":null,"center":[34.783863,0.35516],"radiusM":39.2,"source":"osm","ref":"way/1322737821"},
+      {"name":null,"center":[34.708793,0.29145],"radiusM":28.5,"source":"osm","ref":"way/1160967650"}
+    ],
+    "gn-195298": [],
+    "gn-195821": [],
+    "gn-195915": [
+      {"name":null,"center":[39.59703,-4.013219],"radiusM":83.2,"source":"osm","ref":"way/1074609306"}
+    ],
+    "gn-196185": [],
+    "gn-196231": [],
+    "gn-196251": [],
+    "gn-196742": [],
+    "gn-196752": [],
+    "gn-196761": [],
+    "gn-196936": [],
+    "gn-197226": [],
+    "gn-197334": [
+      {"name":"Marula Estate Conservancy","center":[36.31751,-0.51958],"radiusM":760.3,"source":"osm","ref":"way/1127574558"}
+    ],
+    "gn-197335": [],
+    "gn-197745": [],
+    "gn-197768": [
+      {"name":"Garbatulla Community Conservancy","center":[38.530488,0.545536],"radiusM":1196.3,"source":"osm","ref":"relation/13998642"}
+    ],
+    "gn-198476": [],
+    "gn-198537": [],
+    "gn-198547": [],
+    "gn-198629": [
+      {"name":"Eldoret Arboretum","center":[35.285632,0.530501],"radiusM":101.2,"source":"osm","ref":"way/1497127518"},
+      {"name":"Nandi Park","center":[35.274716,0.513714],"radiusM":43.6,"source":"osm","ref":"relation/15014248"}
+    ],
+    "gn-198636": [
+      {"name":"playgrounds","center":[35.726527,0.049924],"radiusM":31.2,"source":"osm","ref":"way/428463368"}
+    ],
+    "gn-198644": [],
+    "gn-199284": [],
+    "gn-199989": [],
+    "gn-200067": [
+      {"name":"Bungoma Posta Grounds","center":[34.558391,0.567332],"radiusM":41.2,"source":"osm","ref":"way/483536581"}
+    ],
+    "gn-200305": [],
+    "gn-200755": [],
+    "gn-200787": [
+      {"name":"Kitengela triangle unformal conservation area","center":[36.95989,-1.457023],"radiusM":442.6,"source":"osm","ref":"way/1042018877"}
+    ],
+    "gn-383388": [],
+    "gn-444987": [
+      {"name":"Takaba South Community Widlife Conservancy","center":[40.232163,3.346042],"radiusM":1459.3,"source":"osm","ref":"way/1216110032"}
+    ],
+    "gn-7931933": [],
+    "gn-7931934": [],
+    "gn-8299780": [
+      {"name":"Graduation Square","center":[37.015261,-1.096377],"radiusM":33.6,"source":"osm","ref":"way/128507871"}
+    ],
+    "gn-8477754": [
+      {"name":null,"center":[36.89413,-1.316698],"radiusM":35.6,"source":"osm","ref":"way/1550512164"},
+      {"name":null,"center":[36.869947,-1.326449],"radiusM":58.7,"source":"osm","ref":"way/1550656761"},
+      {"name":null,"center":[36.869922,-1.329417],"radiusM":35.6,"source":"osm","ref":"way/1550656762"},
+      {"name":null,"center":[36.87224,-1.31759],"radiusM":35.7,"source":"osm","ref":"way/147425611"},
+      {"name":null,"center":[36.871843,-1.314002],"radiusM":33.2,"source":"osm","ref":"way/1280825990"}
+    ],
+    "gn-9166066": [
+      {"name":"Nairobi National Park","center":[36.932828,-1.40725],"radiusM":540.6,"source":"osm","ref":"relation/21601065"}
+    ],
+    "gn-9406963": []
+  }
+}

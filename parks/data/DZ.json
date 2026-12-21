@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "country": "DZ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-11204500": [
+      {"name":null,"center":[6.58018,36.252701],"radiusM":43.8,"source":"osm","ref":"way/1587331600"},
+      {"name":null,"center":[6.569801,36.233956],"radiusM":40.1,"source":"osm","ref":"way/1275572985"}
+    ],
+    "gn-12326384": [],
+    "gn-12640237": [],
+    "gn-12640238": [],
+    "gn-12640239": [
+      {"name":null,"center":[7.716105,36.823327],"radiusM":89.4,"source":"osm","ref":"way/421844994"},
+      {"name":null,"center":[7.725777,36.835172],"radiusM":38.7,"source":"osm","ref":"way/432528744"}
+    ],
+    "gn-2474141": [
+      {"name":"Jardin de la Victoire (ennasser)","center":[3.459301,36.766125],"radiusM":33.8,"source":"osm","ref":"way/439279436"}
+    ],
+    "gn-2474399": [],
+    "gn-2474506": [],
+    "gn-2474583": [],
+    "gn-2474638": [],
+    "gn-2475475": [
+      {"name":"Jardin El Mourabitine","center":[6.069372,33.104579],"radiusM":76.4,"source":"osm","ref":"way/463053223"}
+    ],
+    "gn-2475612": [],
+    "gn-2475687": [
+      {"name":"Grand Bassin","center":[-1.316795,34.880023],"radiusM":46.2,"source":"osm","ref":"way/420289360"},
+      {"name":"Jardin public El-Hartoun","center":[-1.304411,34.876208],"radiusM":63.5,"source":"osm","ref":"way/91023178"},
+      {"name":null,"center":[-1.319328,34.865529],"radiusM":57.9,"source":"osm","ref":"way/296617620"},
+      {"name":null,"center":[-1.328517,34.900393],"radiusM":29.8,"source":"osm","ref":"way/1079425330"}
+    ],
+    "gn-2475740": [],
+    "gn-2475744": [
+      {"name":"Centre de loisirs","center":[4.043474,36.704532],"radiusM":31.5,"source":"osm","ref":"way/315608566"},
+      {"name":null,"center":[4.050716,36.694966],"radiusM":36.9,"source":"osm","ref":"way/1527646573"},
+      {"name":null,"center":[4.058839,36.711423],"radiusM":28.7,"source":"osm","ref":"way/373094835"},
+      {"name":null,"center":[4.049521,36.693371],"radiusM":30.3,"source":"osm","ref":"way/1527646568"},
+      {"name":"Square Oukil Ramdane","center":[4.053288,36.714161],"radiusM":33.7,"source":"osm","ref":"way/287925713"}
+    ],
+    "gn-2475752": [
+      {"name":null,"center":[4.069416,36.524251],"radiusM":111.3,"source":"osm","ref":"way/1363628594"}
+    ],
+    "gn-2475764": [],
+    "gn-2475860": [
+      {"name":null,"center":[1.802686,35.593904],"radiusM":60.4,"source":"osm","ref":"way/446306202"},
+      {"name":null,"center":[1.827779,35.598172],"radiusM":44.5,"source":"osm","ref":"way/1573219816"}
+    ],
+    "gn-2475921": [],
+    "gn-2476028": [
+      {"name":"Ruines Romaines de Tipaza","center":[2.445502,36.592366],"radiusM":30.2,"source":"osm","ref":"way/171552738"},
+      {"name":"Eastern Tipaza Roman Archaeological Site","center":[2.458347,36.594307],"radiusM":108.9,"source":"osm","ref":"way/1578367495"},
+      {"name":"La belle crête","center":[2.468164,36.592665],"radiusM":74.9,"source":"osm","ref":"way/270367687"}
+    ],
+    "gn-2476301": [
+      {"name":null,"center":[-8.130271,27.675529],"radiusM":28.6,"source":"osm","ref":"way/321274165"}
+    ],
+    "gn-2476396": [],
+    "gn-2476403": [
+      {"name":null,"center":[0.241097,29.258668],"radiusM":60.3,"source":"osm","ref":"way/1360930906"},
+      {"name":null,"center":[0.231932,29.256246],"radiusM":28.4,"source":"osm","ref":"way/320604340"}
+    ],
+    "gn-2476412": [],
+    "gn-2476700": [
+      {"name":"Grand lac","center":[0.3246,35.417548],"radiusM":62.3,"source":"osm","ref":"way/313812416"},
+      {"name":null,"center":[0.331246,35.417184],"radiusM":54.5,"source":"osm","ref":"way/313842283"}
+    ],
+    "gn-2476897": [],
+    "gn-2476915": [],
+    "gn-2476917": [],
+    "gn-2477148": [],
+    "gn-2477255": [],
+    "gn-2477461": [
+      {"name":"Jardin Doukane;حديقة الدكان","center":[8.106699,35.400695],"radiusM":51.4,"source":"osm","ref":"way/209416171"},
+      {"name":"Jardin Nahdha;حديقة النهضة","center":[8.104071,35.398466],"radiusM":50.8,"source":"osm","ref":"way/209416133"},
+      {"name":null,"center":[8.121219,35.401607],"radiusM":45.2,"source":"osm","ref":"way/1368828593"}
+    ],
+    "gn-2477462": [],
+    "gn-2477528": [],
+    "gn-2478216": [],
+    "gn-2478226": [],
+    "gn-2478509": [],
+    "gn-2478831": [],
+    "gn-2478876": [],
+    "gn-2479161": [],
+    "gn-2479183": [
+      {"name":"Parc Dounia (way/365767145)","center":[2.926043,36.527329],"radiusM":99.1,"source":"osm","ref":"way/365767145"},
+      {"name":"Parc Dounia (way/1455477976)","center":[2.927111,36.525767],"radiusM":55,"source":"osm","ref":"way/1455477976"},
+      {"name":"Parc Dounia (way/1455477984)","center":[2.92371,36.52434],"radiusM":58.9,"source":"osm","ref":"way/1455477984"}
+    ],
+    "gn-2479203": [],
+    "gn-2479215": [],
+    "gn-2479247": [],
+    "gn-2479536": [],
+    "gn-2479609": [],
+    "gn-2479916": [],
+    "gn-2479966": [],
+    "gn-2480198": [],
+    "gn-2480368": [
+      {"name":null,"center":[5.011389,34.397998],"radiusM":66.7,"source":"osm","ref":"way/316779284"},
+      {"name":null,"center":[4.978645,34.397223],"radiusM":43.9,"source":"osm","ref":"way/323476570"}
+    ],
+    "gn-2480618": [],
+    "gn-2481007": [
+      {"name":null,"center":[-0.633097,35.158872],"radiusM":211.2,"source":"osm","ref":"way/220203909"},
+      {"name":null,"center":[-0.618305,35.163306],"radiusM":172.7,"source":"osm","ref":"way/220440466"},
+      {"name":null,"center":[-0.614597,35.168513],"radiusM":179.4,"source":"osm","ref":"way/220440026"},
+      {"name":null,"center":[-0.624084,35.165005],"radiusM":214.5,"source":"osm","ref":"way/220204602"},
+      {"name":null,"center":[-0.626172,35.170181],"radiusM":190.7,"source":"osm","ref":"way/220202568"},
+      {"name":null,"center":[-0.667747,35.200278],"radiusM":141.6,"source":"osm","ref":"way/220455557"},
+      {"name":null,"center":[-0.618672,35.158293],"radiusM":93.6,"source":"osm","ref":"way/220441210"},
+      {"name":null,"center":[-0.664033,35.178145],"radiusM":107.2,"source":"osm","ref":"way/220094904"},
+      {"name":null,"center":[-0.661316,35.205419],"radiusM":107.5,"source":"osm","ref":"way/548019588"},
+      {"name":null,"center":[-0.625586,35.158664],"radiusM":130.8,"source":"osm","ref":"way/220247231"}
+    ],
+    "gn-2481058": [],
+    "gn-2481207": [],
+    "gn-2481246": [
+      {"name":null,"center":[3.774191,35.889251],"radiusM":63,"source":"osm","ref":"way/378374261"}
+    ],
+    "gn-2481389": [],
+    "gn-2481639": [
+      {"name":null,"center":[-0.269147,35.229728],"radiusM":240.8,"source":"osm","ref":"way/362244615"},
+      {"name":null,"center":[-0.266084,35.223417],"radiusM":224.3,"source":"osm","ref":"way/362247544"},
+      {"name":null,"center":[-0.252121,35.230107],"radiusM":180.7,"source":"osm","ref":"way/362248149"},
+      {"name":null,"center":[-0.264044,35.230729],"radiusM":194.4,"source":"osm","ref":"way/362245205"},
+      {"name":null,"center":[-0.262027,35.226757],"radiusM":182.2,"source":"osm","ref":"way/362247176"},
+      {"name":null,"center":[-0.257413,35.223204],"radiusM":100.6,"source":"osm","ref":"way/362247677"},
+      {"name":null,"center":[-0.260168,35.233845],"radiusM":63.7,"source":"osm","ref":"way/362246582"},
+      {"name":null,"center":[-0.264205,35.234111],"radiusM":84,"source":"osm","ref":"way/362246083"},
+      {"name":null,"center":[-0.255139,35.224546],"radiusM":49.3,"source":"osm","ref":"way/362247712"}
+    ],
+    "gn-2481700": [
+      {"name":"Propriété Hachemi","center":[5.433399,36.201909],"radiusM":77.3,"source":"osm","ref":"way/462393186"},
+      {"name":"Ruines romaines; الآثار الرومانية","center":[5.404245,36.192662],"radiusM":47.3,"source":"osm","ref":"way/51826611"},
+      {"name":null,"center":[5.445039,36.205567],"radiusM":42.8,"source":"osm","ref":"way/185615531"},
+      {"name":"Parc Maâbouda ;حديقة المعبودة","center":[5.38651,36.189512],"radiusM":40.9,"source":"osm","ref":"way/296199874"},
+      {"name":null,"center":[5.419039,36.184613],"radiusM":33.9,"source":"osm","ref":"way/185615545"},
+      {"name":null,"center":[5.398086,36.181056],"radiusM":35,"source":"osm","ref":"way/370735378"},
+      {"name":"Parc aquatique","center":[5.411684,36.175791],"radiusM":31.9,"source":"osm","ref":"way/1364241884"}
+    ],
+    "gn-2482090": [],
+    "gn-2482159": [],
+    "gn-2482211": [],
+    "gn-2482390": [],
+    "gn-2482447": [],
+    "gn-2482572": [
+      {"name":"حديقة 20 أوت","center":[0.147385,34.833952],"radiusM":33.1,"source":"osm","ref":"way/315307915"},
+      {"name":"Jardin Riad","center":[0.155944,34.845725],"radiusM":30.6,"source":"osm","ref":"way/315333706"}
+    ],
+    "gn-2482886": [
+      {"name":null,"center":[5.368115,31.929428],"radiusM":32.9,"source":"osm","ref":"way/392048250"}
+    ],
+    "gn-2482908": [
+      {"name":"Jardin Public de Rouiba","center":[3.278334,36.738477],"radiusM":50,"source":"osm","ref":"way/149716758"},
+      {"name":null,"center":[3.270569,36.73047],"radiusM":37.5,"source":"osm","ref":"way/398120267"}
+    ],
+    "gn-2482939": [],
+    "gn-2483000": [],
+    "gn-2483649": [
+      {"name":"Jardin 20 Août","center":[-1.432327,35.070697],"radiusM":58.5,"source":"osm","ref":"way/184749808"},
+      {"name":null,"center":[-1.432972,35.052168],"radiusM":53,"source":"osm","ref":"way/183999861"}
+    ],
+    "gn-2483668": [
+      {"name":null,"center":[0.541784,35.738713],"radiusM":195,"source":"osm","ref":"way/379010180"},
+      {"name":null,"center":[0.54863,35.727747],"radiusM":47.1,"source":"osm","ref":"way/232175989"}
+    ],
+    "gn-2483746": [],
+    "gn-2483757": [
+      {"name":null,"center":[3.318148,36.727452],"radiusM":108.8,"source":"osm","ref":"way/429847145"}
+    ],
+    "gn-2483761": [],
+    "gn-2483936": [],
+    "gn-2483968": [],
+    "gn-2484187": [
+      {"name":null,"center":[3.02465,36.795285],"radiusM":46.6,"source":"osm","ref":"way/440305395"},
+      {"name":null,"center":[3.011175,36.798897],"radiusM":44.1,"source":"osm","ref":"way/1310999988"}
+    ],
+    "gn-2484620": [
+      {"name":null,"center":[7.134216,35.870762],"radiusM":93.9,"source":"osm","ref":"way/1019701267"},
+      {"name":"حديقة الإستقلال","center":[7.112791,35.868987],"radiusM":36.7,"source":"osm","ref":"way/310817833"},
+      {"name":null,"center":[7.120597,35.881764],"radiusM":39.3,"source":"osm","ref":"way/317186576"},
+      {"name":null,"center":[7.116907,35.878552],"radiusM":39.6,"source":"osm","ref":"way/310875401"},
+      {"name":"حديقة الشهداء","center":[7.097585,35.872364],"radiusM":29.4,"source":"osm","ref":"way/560814045"}
+    ],
+    "gn-2484777": [
+      {"name":"Propriete LABDANI","center":[3.108087,36.540868],"radiusM":30.2,"source":"osm","ref":"way/266119589"}
+    ],
+    "gn-2484835": [],
+    "gn-2484846": [],
+    "gn-2484891": [],
+    "gn-2484933": [
+      {"name":null,"center":[5.035277,34.437711],"radiusM":42.2,"source":"osm","ref":"way/821750887"},
+      {"name":null,"center":[5.04007,34.444017],"radiusM":37,"source":"osm","ref":"way/820268971"},
+      {"name":null,"center":[5.040421,34.442955],"radiusM":53.2,"source":"osm","ref":"way/821321604"}
+    ],
+    "gn-2485540": [],
+    "gn-2485551": [],
+    "gn-2485572": [],
+    "gn-2485582": [],
+    "gn-2485618": [
+      {"name":null,"center":[1.557322,36.200821],"radiusM":314.7,"source":"osm","ref":"way/366384452"}
+    ],
+    "gn-2485633": [],
+    "gn-2485636": [],
+    "gn-2485801": [
+      {"name":null,"center":[5.337879,31.963619],"radiusM":68.5,"source":"osm","ref":"way/385081826"},
+      {"name":null,"center":[5.334153,31.962421],"radiusM":40.7,"source":"osm","ref":"way/384791624"},
+      {"name":null,"center":[5.331576,31.964017],"radiusM":53.7,"source":"osm","ref":"way/384791625"},
+      {"name":null,"center":[5.31782,31.954704],"radiusM":42.2,"source":"osm","ref":"way/376215611"},
+      {"name":"Espace vert de la Wilaya","center":[5.334262,31.956604],"radiusM":40.9,"source":"osm","ref":"way/303499773"},
+      {"name":null,"center":[5.314513,31.956178],"radiusM":30.2,"source":"osm","ref":"way/374926011"},
+      {"name":null,"center":[5.347219,31.951207],"radiusM":38,"source":"osm","ref":"way/392420611"}
+    ],
+    "gn-2485926": [
+      {"name":"Jardin Public","center":[-0.646012,35.688626],"radiusM":106,"source":"osm","ref":"way/29243503"},
+      {"name":"Akid Lotfi Mediterranean Garden الحديقة المتوسطية بحي العقيد لطفي","center":[-0.598155,35.723235],"radiusM":47.5,"source":"osm","ref":"way/372312720"},
+      {"name":"Jardin public Es-Seddikia","center":[-0.599957,35.715972],"radiusM":74.9,"source":"osm","ref":"way/1511773141"},
+      {"name":"Esplanade Sidi M'hamed","center":[-0.629309,35.710101],"radiusM":81.8,"source":"osm","ref":"way/369686582"},
+      {"name":"Jardin El Othmania","center":[-0.642776,35.677101],"radiusM":61.6,"source":"osm","ref":"way/233197545"},
+      {"name":"Jardin Ibn Badis","center":[-0.650978,35.70653],"radiusM":29.8,"source":"osm","ref":"way/1579724184"},
+      {"name":"Jardin El Morchid","center":[-0.59733,35.706434],"radiusM":68.3,"source":"osm","ref":"way/471543369"},
+      {"name":null,"center":[-0.602031,35.718079],"radiusM":57.5,"source":"osm","ref":"way/233258753"},
+      {"name":"Park Yaghmoracen","center":[-0.65972,35.668954],"radiusM":49.2,"source":"osm","ref":"way/954590808"}
+    ],
+    "gn-2486177": [],
+    "gn-2486284": [],
+    "gn-2486505": [],
+    "gn-2486690": [],
+    "gn-2486825": [],
+    "gn-2487134": [
+      {"name":"Jardin de l'Émir Abdelkader","center":[0.091496,35.929797],"radiusM":60.1,"source":"osm","ref":"way/313165102"},
+      {"name":"حديقة الفسحة","center":[0.078949,35.925214],"radiusM":37.5,"source":"osm","ref":"way/447233088"},
+      {"name":null,"center":[0.097238,35.934851],"radiusM":40.9,"source":"osm","ref":"way/502644174"}
+    ],
+    "gn-2487293": [
+      {"name":"Jardin Espagnol","center":[0.085621,35.5903],"radiusM":76.8,"source":"osm","ref":"way/276749246"},
+      {"name":null,"center":[0.06493,35.590986],"radiusM":61.6,"source":"osm","ref":"way/276561717"},
+      {"name":null,"center":[0.07391,35.593876],"radiusM":35.5,"source":"osm","ref":"way/276588637"}
+    ],
+    "gn-2487444": [
+      {"name":"Jardin 24 février 1974","center":[2.224266,36.307388],"radiusM":43.5,"source":"osm","ref":"way/207117459"}
+    ],
+    "gn-2487452": [],
+    "gn-2487620": [],
+    "gn-2487772": [],
+    "gn-2487805": [],
+    "gn-2487852": [],
+    "gn-2487882": [],
+    "gn-2488202": [],
+    "gn-2488500": [],
+    "gn-2488616": [],
+    "gn-2488716": [],
+    "gn-2488722": [],
+    "gn-2488835": [],
+    "gn-2489865": [
+      {"name":"حديقة فلسطين","center":[-0.273477,33.548474],"radiusM":50.4,"source":"osm","ref":"way/806901602"}
+    ],
+    "gn-2489922": [],
+    "gn-2489987": [],
+    "gn-2490098": [
+      {"name":"Jardin Pasteur","center":[0.138396,35.393295],"radiusM":59.9,"source":"osm","ref":"way/375077943"},
+      {"name":"حديقة تفاريتي","center":[0.14656,35.404828],"radiusM":42,"source":"osm","ref":"way/304151249"}
+    ],
+    "gn-2490180": [],
+    "gn-2490183": [
+      {"name":"Parc national de Tlemcen","center":[-1.34459,34.851055],"radiusM":377.3,"source":"osm","ref":"way/185019798"},
+      {"name":null,"center":[-1.33683,34.870078],"radiusM":68.9,"source":"osm","ref":"way/101511706"}
+    ],
+    "gn-2490297": [],
+    "gn-2490584": [
+      {"name":null,"center":[-1.727716,34.846854],"radiusM":30.1,"source":"osm","ref":"way/314957996"}
+    ],
+    "gn-2491042": [],
+    "gn-2491050": [
+      {"name":null,"center":[3.162478,36.571099],"radiusM":34.1,"source":"osm","ref":"way/399217554"}
+    ],
+    "gn-2491134": [],
+    "gn-2491191": [
+      {"name":"Jardin Botanique","center":[2.868653,33.810492],"radiusM":100.3,"source":"osm","ref":"way/41383392"},
+      {"name":null,"center":[2.850972,33.79603],"radiusM":32.3,"source":"osm","ref":"way/193661343"}
+    ],
+    "gn-2491323": [],
+    "gn-2491335": [],
+    "gn-2491578": [
+      {"name":null,"center":[2.751704,36.633782],"radiusM":79.5,"source":"osm","ref":"way/355327439"},
+      {"name":null,"center":[2.782268,36.635697],"radiusM":47.3,"source":"osm","ref":"way/338855444"}
+    ],
+    "gn-2491889": [],
+    "gn-2491911": [
+      {"name":"Parc de Khemis Miliana","center":[2.218886,36.258839],"radiusM":36.7,"source":"osm","ref":"way/253811610"},
+      {"name":null,"center":[2.23632,36.255209],"radiusM":29.5,"source":"osm","ref":"way/340405422"}
+    ],
+    "gn-2491913": [
+      {"name":null,"center":[3.315694,36.640318],"radiusM":34,"source":"osm","ref":"way/1595610148"},
+      {"name":null,"center":[3.314714,36.636226],"radiusM":46.3,"source":"osm","ref":"way/1595610158"},
+      {"name":null,"center":[3.315454,36.639312],"radiusM":33.9,"source":"osm","ref":"way/1595610147"},
+      {"name":null,"center":[3.313714,36.638322],"radiusM":28.3,"source":"osm","ref":"way/1595610155"}
+    ],
+    "gn-2492345": [],
+    "gn-2492809": [],
+    "gn-2492913": [
+      {"name":null,"center":[5.763565,36.815931],"radiusM":50.5,"source":"osm","ref":"way/270665848"}
+    ],
+    "gn-2492920": [
+      {"name":null,"center":[0.847923,35.949042],"radiusM":104.8,"source":"osm","ref":"way/318738174"},
+      {"name":null,"center":[0.844957,35.950117],"radiusM":111.1,"source":"osm","ref":"way/318800947"}
+    ],
+    "gn-2493605": [],
+    "gn-2493918": [
+      {"name":null,"center":[-1.363945,34.949787],"radiusM":28.5,"source":"osm","ref":"way/1092730761"}
+    ],
+    "gn-2493956": [],
+    "gn-2494029": [],
+    "gn-2494065": [],
+    "gn-2494073": [],
+    "gn-2494548": [],
+    "gn-2494554": [
+      {"name":null,"center":[-0.965018,35.375793],"radiusM":28.9,"source":"osm","ref":"way/259561758"}
+    ],
+    "gn-2494610": [],
+    "gn-2494962": [],
+    "gn-2495524": [
+      {"name":null,"center":[4.494287,32.794681],"radiusM":44.2,"source":"osm","ref":"way/508396313"}
+    ],
+    "gn-2495601": [],
+    "gn-2495662": [
+      {"name":null,"center":[7.419781,36.450403],"radiusM":29.1,"source":"osm","ref":"way/463327184"},
+      {"name":"Jardin 19 juin 1965 (esanawbar)","center":[7.429777,36.457156],"radiusM":45.2,"source":"osm","ref":"way/308675617"},
+      {"name":"حديقة الحرية","center":[7.438564,36.461939],"radiusM":30.5,"source":"osm","ref":"way/495648000"},
+      {"name":null,"center":[7.430192,36.467253],"radiusM":32.1,"source":"osm","ref":"way/356635596"}
+    ],
+    "gn-2495846": [],
+    "gn-2496042": [],
+    "gn-2496049": [
+      {"name":null,"center":[3.674562,32.496717],"radiusM":28.1,"source":"osm","ref":"way/701052287"}
+    ],
+    "gn-2496059": [
+      {"name":"Parc Familliale","center":[-0.433013,35.777229],"radiusM":31.7,"source":"osm","ref":"way/335688203"}
+    ],
+    "gn-2496232": [],
+    "gn-2496241": [],
+    "gn-2496573": [],
+    "gn-2496643": [],
+    "gn-2496681": [],
+    "gn-2497060": [
+      {"name":null,"center":[-0.631926,35.644024],"radiusM":114.1,"source":"osm","ref":"way/449700937"},
+      {"name":"Jardin Ennaser","center":[-0.612683,35.649318],"radiusM":31.3,"source":"osm","ref":"way/448980713"}
+    ],
+    "gn-2497269": [],
+    "gn-2497411": [],
+    "gn-2497509": [],
+    "gn-2497655": [],
+    "gn-2497714": [],
+    "gn-2497796": [
+      {"name":null,"center":[4.853506,36.668486],"radiusM":90.6,"source":"osm","ref":"way/825179706"},
+      {"name":null,"center":[4.878127,36.669599],"radiusM":81.6,"source":"osm","ref":"way/825179692"},
+      {"name":null,"center":[4.877636,36.672251],"radiusM":69.4,"source":"osm","ref":"way/847805435"},
+      {"name":null,"center":[4.868146,36.670565],"radiusM":48.6,"source":"osm","ref":"way/847805449"}
+    ],
+    "gn-2497849": [],
+    "gn-2497988": [
+      {"name":"Parc National d'El Kala","center":[8.436691,36.880919],"radiusM":368.7,"source":"osm","ref":"relation/5424406"}
+    ],
+    "gn-2498000": [],
+    "gn-2498172": [],
+    "gn-2498183": [],
+    "gn-2498305": [],
+    "gn-2498392": [
+      {"name":null,"center":[5.668991,36.159646],"radiusM":28.1,"source":"osm","ref":"way/296169037"},
+      {"name":null,"center":[5.683235,36.156438],"radiusM":28.8,"source":"osm","ref":"way/181340420"}
+    ],
+    "gn-2498543": [
+      {"name":"ساحة الشهداء","center":[1.020312,33.680488],"radiusM":57.4,"source":"osm","ref":"way/244157784"}
+    ],
+    "gn-2498590": [],
+    "gn-2498611": [
+      {"name":null,"center":[1.31446,36.142584],"radiusM":157.9,"source":"osm","ref":"way/671116265"},
+      {"name":null,"center":[1.358584,36.190824],"radiusM":138.8,"source":"osm","ref":"way/574756948"},
+      {"name":"Espace de Sport (chegua)","center":[1.336712,36.187611],"radiusM":63,"source":"osm","ref":"way/447938267"},
+      {"name":"حديقة عمومية","center":[1.330226,36.166272],"radiusM":44.4,"source":"osm","ref":"way/471892331"}
+    ],
+    "gn-2498614": [
+      {"name":null,"center":[6.842574,36.653842],"radiusM":64.4,"source":"osm","ref":"way/214448304"}
+    ],
+    "gn-2498667": [],
+    "gn-2498704": [],
+    "gn-2498752": [],
+    "gn-2498766": [],
+    "gn-2498775": [],
+    "gn-2498782": [],
+    "gn-2498954": [],
+    "gn-2499055": [],
+    "gn-2499104": [],
+    "gn-2499116": [],
+    "gn-2499193": [
+      {"name":null,"center":[2.955738,36.691693],"radiusM":84.9,"source":"osm","ref":"way/980734942"},
+      {"name":null,"center":[2.955525,36.689836],"radiusM":65.7,"source":"osm","ref":"way/1092357464"}
+    ],
+    "gn-2500017": [
+      {"name":null,"center":[3.267267,34.658001],"radiusM":90.8,"source":"osm","ref":"way/235656971"}
+    ],
+    "gn-2500282": [],
+    "gn-2500401": [],
+    "gn-2500583": [],
+    "gn-2500737": [],
+    "gn-2500889": [
+      {"name":null,"center":[3.202278,36.692191],"radiusM":66.5,"source":"osm","ref":"way/807863104"},
+      {"name":"الحديقة الحضرية للتزلج لحي الأعمال","center":[3.201484,36.712698],"radiusM":51.2,"source":"osm","ref":"way/1425073397"},
+      {"name":null,"center":[3.218599,36.695209],"radiusM":70.8,"source":"osm","ref":"way/807863108"},
+      {"name":null,"center":[3.209573,36.694677],"radiusM":70,"source":"osm","ref":"way/807863118"},
+      {"name":null,"center":[3.187713,36.722597],"radiusM":49,"source":"osm","ref":"way/1228127059"},
+      {"name":"Business District Park","center":[3.197992,36.711496],"radiusM":38.7,"source":"osm","ref":"way/1425073403"}
+    ],
+    "gn-2500904": [],
+    "gn-2501152": [
+      {"name":"حديقة التسلية جبل الوحش","center":[6.671342,36.401709],"radiusM":276.3,"source":"osm","ref":"way/168808423"},
+      {"name":null,"center":[6.614267,36.359386],"radiusM":69.8,"source":"osm","ref":"way/455118451"},
+      {"name":null,"center":[6.599062,36.350785],"radiusM":83.7,"source":"osm","ref":"way/455075140"},
+      {"name":null,"center":[6.620449,36.365014],"radiusM":55.6,"source":"osm","ref":"way/699376559"},
+      {"name":null,"center":[6.623742,36.365758],"radiusM":41,"source":"osm","ref":"way/699376560"},
+      {"name":"حديقة حضرية","center":[6.609614,36.36463],"radiusM":33.3,"source":"osm","ref":"way/24497963"},
+      {"name":null,"center":[6.648915,36.345855],"radiusM":33.2,"source":"osm","ref":"way/323974144"}
+    ],
+    "gn-2501289": [],
+    "gn-2501323": [],
+    "gn-2501362": [],
+    "gn-2501404": [
+      {"name":null,"center":[7.749229,35.269469],"radiusM":31.2,"source":"osm","ref":"way/1567705970"}
+    ],
+    "gn-2501440": [
+      {"name":"Place du 1 Novembre","center":[2.190364,36.608119],"radiusM":42.7,"source":"osm","ref":"way/291930536"}
+    ],
+    "gn-2501465": [
+      {"name":"Dounya Parc ⴹⵓⵏⵢⴰ ⵒⴰⵔⴽ دنيا بارك","center":[2.956677,36.749794],"radiusM":154.5,"source":"osm","ref":"way/399227616"},
+      {"name":null,"center":[2.964774,36.755742],"radiusM":40,"source":"osm","ref":"way/1175388857"}
+    ],
+    "gn-2501508": [],
+    "gn-2501525": [
+      {"name":null,"center":[3.423962,35.939431],"radiusM":30.9,"source":"osm","ref":"way/218959489"}
+    ],
+    "gn-2501541": [],
+    "gn-2501680": [],
+    "gn-2501767": [],
+    "gn-2501873": [],
+    "gn-2502034": [],
+    "gn-2502239": [],
+    "gn-2502385": [],
+    "gn-2502686": [],
+    "gn-2502924": [],
+    "gn-2502939": [],
+    "gn-2502958": [
+      {"name":"Axxam n Twennaḍt maison de l'environnement بيت البيئة","center":[3.904653,36.381096],"radiusM":45.5,"source":"osm","ref":"way/268776929"},
+      {"name":"Jardin Moujdahed Ben Guarabi Ahmed","center":[3.894722,36.378505],"radiusM":31.7,"source":"osm","ref":"way/558614770"},
+      {"name":null,"center":[3.900525,36.367555],"radiusM":29.8,"source":"osm","ref":"way/550245693"},
+      {"name":null,"center":[3.925859,36.385762],"radiusM":40.2,"source":"osm","ref":"way/1026831869"}
+    ],
+    "gn-2502962": [],
+    "gn-2503033": [
+      {"name":"jardin pésible","center":[-0.051155,35.313089],"radiusM":36.8,"source":"osm","ref":"way/1381179821"}
+    ],
+    "gn-2503075": [],
+    "gn-2503147": [],
+    "gn-2503156": [
+      {"name":null,"center":[5.097009,36.339144],"radiusM":72.3,"source":"osm","ref":"way/293833529"}
+    ],
+    "gn-2503181": [],
+    "gn-2503229": [],
+    "gn-2503237": [],
+    "gn-2503468": [],
+    "gn-2503620": [],
+    "gn-2503641": [],
+    "gn-2503654": [],
+    "gn-2503661": [
+      {"name":null,"center":[3.19722,36.730365],"radiusM":46.6,"source":"osm","ref":"way/404373859"},
+      {"name":null,"center":[3.223577,36.750849],"radiusM":36.8,"source":"osm","ref":"way/413943862"},
+      {"name":null,"center":[3.197175,36.731707],"radiusM":42.7,"source":"osm","ref":"way/404373858"},
+      {"name":null,"center":[3.196282,36.724869],"radiusM":28.6,"source":"osm","ref":"way/405278065"},
+      {"name":null,"center":[3.19737,36.72605],"radiusM":28.9,"source":"osm","ref":"way/406915740"},
+      {"name":null,"center":[3.196014,36.725853],"radiusM":36.8,"source":"osm","ref":"way/406915739"},
+      {"name":null,"center":[3.194583,36.744379],"radiusM":33.6,"source":"osm","ref":"way/649451394"},
+      {"name":null,"center":[3.203668,36.748076],"radiusM":33.2,"source":"osm","ref":"way/1415672344"}
+    ],
+    "gn-2503669": [
+      {"name":null,"center":[3.263996,36.78083],"radiusM":175.7,"source":"osm","ref":"way/1173621352"},
+      {"name":null,"center":[3.262068,36.784208],"radiusM":71,"source":"osm","ref":"way/1173621353"},
+      {"name":null,"center":[3.245934,36.772707],"radiusM":62.2,"source":"osm","ref":"way/247754521"},
+      {"name":null,"center":[3.257286,36.775273],"radiusM":41.1,"source":"osm","ref":"way/1172357907"},
+      {"name":"Bordj de Tamentfoust","center":[3.230787,36.807414],"radiusM":29,"source":"osm","ref":"way/299069052"}
+    ],
+    "gn-2503701": [
+      {"name":"Citadelle","center":[4.764593,36.073133],"radiusM":32.2,"source":"osm","ref":"way/167597900"},
+      {"name":"Jardin Es Salama","center":[4.755111,36.074095],"radiusM":31.2,"source":"osm","ref":"way/167637685"}
+    ],
+    "gn-2503755": [],
+    "gn-2503769": [
+      {"name":"Parc National de Chréa","center":[2.839236,36.432313],"radiusM":115.8,"source":"osm","ref":"way/313971146"},
+      {"name":"Jardin Patrice Lumumba","center":[2.826801,36.467346],"radiusM":54,"source":"osm","ref":"way/101529603"},
+      {"name":null,"center":[2.850579,36.486667],"radiusM":30.3,"source":"osm","ref":"way/370319284"},
+      {"name":"Jardin de Sidi Yakoub","center":[2.821911,36.469016],"radiusM":33.4,"source":"osm","ref":"way/164788197"},
+      {"name":"Jardin Belaïd Abdelkader","center":[2.839924,36.488302],"radiusM":33.3,"source":"osm","ref":"way/290619901"}
+    ],
+    "gn-2503826": [
+      {"name":"Jardin de London;حديقة لندو","center":[5.733187,34.845944],"radiusM":66.6,"source":"osm","ref":"way/263407097"},
+      {"name":"Jardin 5 juillet;حديقة 5 جويلية","center":[5.72896,34.856846],"radiusM":39,"source":"osm","ref":"way/318286342"},
+      {"name":"Jardin Bachir Ben Nacer;حديقة بشير بن ناصر","center":[5.742789,34.851136],"radiusM":74.4,"source":"osm","ref":"way/263414983"},
+      {"name":"حديقة اول نوفمبر","center":[5.712101,34.852546],"radiusM":59.9,"source":"osm","ref":"way/263402806"},
+      {"name":null,"center":[5.695004,34.864095],"radiusM":42.1,"source":"osm","ref":"way/1349770989"},
+      {"name":null,"center":[5.719772,34.854059],"radiusM":38.7,"source":"osm","ref":"way/338587303"},
+      {"name":null,"center":[5.696118,34.86379],"radiusM":37.4,"source":"osm","ref":"way/1349770988"},
+      {"name":null,"center":[5.696465,34.86464],"radiusM":31,"source":"osm","ref":"way/1349770987"}
+    ],
+    "gn-2503847": [
+      {"name":null,"center":[3.060006,36.715569],"radiusM":51.7,"source":"osm","ref":"way/475972758"}
+    ],
+    "gn-2503852": [],
+    "gn-2503874": [
+      {"name":null,"center":[-0.549296,35.725275],"radiusM":30.2,"source":"osm","ref":"way/714605684"}
+    ],
+    "gn-2503878": [
+      {"name":null,"center":[8.051253,34.760988],"radiusM":52.9,"source":"osm","ref":"way/209923824"}
+    ],
+    "gn-2504072": [],
+    "gn-2504099": [],
+    "gn-2504110": [],
+    "gn-2504136": [],
+    "gn-2504385": [],
+    "gn-2504486": [
+      {"name":null,"center":[7.902483,36.766549],"radiusM":43.3,"source":"osm","ref":"way/371646017"}
+    ],
+    "gn-2504553": [],
+    "gn-2504581": [],
+    "gn-2504616": [],
+    "gn-2504622": [
+      {"name":null,"center":[2.852176,36.522422],"radiusM":40,"source":"osm","ref":"way/414201284"}
+    ],
+    "gn-2504703": [],
+    "gn-2504739": [],
+    "gn-2505329": [
+      {"name":"Parc national de Gouraya","center":[5.104202,36.775117],"radiusM":105.9,"source":"osm","ref":"relation/4589441"},
+      {"name":"Parc Mezzaia","center":[5.052404,36.748897],"radiusM":37.2,"source":"osm","ref":"way/369581424"}
+    ],
+    "gn-2505530": [
+      {"name":null,"center":[-2.221646,31.592538],"radiusM":46.5,"source":"osm","ref":"way/360167478"}
+    ],
+    "gn-2505572": [
+      {"name":"Parc National de Belezma","center":[6.176763,35.583288],"radiusM":288.9,"source":"osm","ref":"way/324041581"},
+      {"name":"Jardin des Lettres Belezma - 2 (way/343206210)","center":[6.171785,35.552092],"radiusM":38.6,"source":"osm","ref":"way/343206210"},
+      {"name":"Jardin des Lettres Belezma - 2 (way/343206212)","center":[6.169379,35.553996],"radiusM":39.6,"source":"osm","ref":"way/343206212"},
+      {"name":null,"center":[6.173501,35.557519],"radiusM":49.7,"source":"osm","ref":"way/384671812"}
+    ],
+    "gn-2505629": [],
+    "gn-2505651": [],
+    "gn-2505653": [
+      {"name":"Parc de Bentalha (way/565438749)","center":[3.06778,36.650231],"radiusM":67.7,"source":"osm","ref":"way/565438749"},
+      {"name":null,"center":[3.086236,36.654913],"radiusM":30.7,"source":"osm","ref":"way/364692362"},
+      {"name":null,"center":[3.078106,36.671755],"radiusM":31.6,"source":"osm","ref":"way/1267902151"},
+      {"name":null,"center":[3.08693,36.644409],"radiusM":42,"source":"osm","ref":"way/475321639"},
+      {"name":"Place des Martyrs","center":[3.094775,36.667944],"radiusM":34.3,"source":"osm","ref":"way/31242440"}
+    ],
+    "gn-2505854": [
+      {"name":null,"center":[3.205281,36.690272],"radiusM":77.8,"source":"osm","ref":"way/807863099"},
+      {"name":"Eco-Parc Oued Smar المنتزه الإيكولوجي واد السمار","center":[3.154562,36.699727],"radiusM":193.6,"source":"osm","ref":"way/30289317"},
+      {"name":null,"center":[3.165954,36.692495],"radiusM":123.1,"source":"osm","ref":"way/807863100"},
+      {"name":"منتزه جامع الجزائر- حديقة العرب","center":[3.139037,36.739071],"radiusM":142.7,"source":"osm","ref":"way/316796224"},
+      {"name":null,"center":[3.196002,36.69233],"radiusM":66.1,"source":"osm","ref":"way/807863102"},
+      {"name":null,"center":[3.182882,36.692655],"radiusM":67.2,"source":"osm","ref":"way/807863101"},
+      {"name":"Parc de Loisir","center":[3.166687,36.711623],"radiusM":99.3,"source":"osm","ref":"way/96590374"},
+      {"name":"Parc Josip Broz Tito","center":[3.196149,36.723029],"radiusM":91.8,"source":"osm","ref":"way/33654909"},
+      {"name":null,"center":[3.186869,36.711436],"radiusM":82.2,"source":"osm","ref":"way/1245840650"}
+    ],
+    "gn-2505915": [
+      {"name":null,"center":[7.115512,36.748399],"radiusM":69.9,"source":"osm","ref":"way/1120036858"},
+      {"name":null,"center":[7.10544,36.728739],"radiusM":66.3,"source":"osm","ref":"way/1120671407"},
+      {"name":null,"center":[7.102315,36.740694],"radiusM":29.8,"source":"osm","ref":"way/1120036859"}
+    ],
+    "gn-2506043": [],
+    "gn-2506385": [],
+    "gn-2506404": [],
+    "gn-2506519": [],
+    "gn-2506623": [],
+    "gn-2506795": [],
+    "gn-2506999": [
+      {"name":"Square de l'Eddough nord","center":[7.756495,36.909308],"radiusM":52.4,"source":"osm","ref":"way/428036086"},
+      {"name":"Square HOURIA","center":[7.755644,36.901243],"radiusM":47.1,"source":"osm","ref":"way/44350884"},
+      {"name":"08 Mai 45","center":[7.739367,36.89572],"radiusM":49.6,"source":"osm","ref":"way/341771369"},
+      {"name":"Square de l'Edough","center":[7.758252,36.905556],"radiusM":32.7,"source":"osm","ref":"way/341308434"},
+      {"name":"حديقة الحطاب","center":[7.754585,36.89908],"radiusM":37.5,"source":"osm","ref":"way/44350924"},
+      {"name":null,"center":[7.74938,36.888744],"radiusM":36.3,"source":"osm","ref":"way/420316124"},
+      {"name":"Jardin El Moukaouama","center":[7.740444,36.906536],"radiusM":29.8,"source":"osm","ref":"way/427643976"},
+      {"name":"Jardin du Champs de Mars","center":[7.755713,36.895725],"radiusM":30.7,"source":"osm","ref":"way/341079098"}
+    ],
+    "gn-2507155": [],
+    "gn-2507169": [
+      {"name":null,"center":[4.878191,36.644146],"radiusM":110.5,"source":"osm","ref":"way/825063383"},
+      {"name":null,"center":[4.897314,36.655423],"radiusM":60.3,"source":"osm","ref":"relation/11348248"},
+      {"name":null,"center":[4.880455,36.643353],"radiusM":66.9,"source":"osm","ref":"relation/11349820"},
+      {"name":null,"center":[4.882001,36.642388],"radiusM":41.4,"source":"osm","ref":"relation/11351637"},
+      {"name":null,"center":[4.889778,36.634685],"radiusM":28.8,"source":"osm","ref":"way/830969359"}
+    ],
+    "gn-2507480": [
+      {"name":"حديقة الحيوانات و الترفيه الوئام المدني","center":[3.009796,36.750648],"radiusM":106.3,"source":"osm","ref":"way/31449570"},
+      {"name":"منتزه الصابلات","center":[3.129276,36.742905],"radiusM":119.4,"source":"osm","ref":"way/1255386104"},
+      {"name":null,"center":[3.159947,36.67224],"radiusM":143.5,"source":"osm","ref":"way/107755484"},
+      {"name":"Jardin d'essai du Hamma حديقة التجارب الحامة","center":[3.076595,36.748766],"radiusM":176.9,"source":"osm","ref":"way/28511507"},
+      {"name":"Parc de Bentalha (way/565438750)","center":[3.065145,36.645314],"radiusM":91.5,"source":"osm","ref":"way/565438750"}
+    ],
+    "gn-2507646": [],
+    "gn-2507877": [
+      {"name":"Jardin","center":[5.901072,35.380612],"radiusM":28.9,"source":"osm","ref":"way/440681848"}
+    ],
+    "gn-2507901": [
+      {"name":"Jardin Public","center":[-1.139125,35.296687],"radiusM":56.1,"source":"osm","ref":"way/193722090"},
+      {"name":"Jardin public de la Wilaya","center":[-1.14407,35.304045],"radiusM":34.2,"source":"osm","ref":"way/193983131"},
+      {"name":null,"center":[-1.129075,35.31826],"radiusM":28.4,"source":"osm","ref":"way/550290105"}
+    ],
+    "gn-2507912": [],
+    "gn-2507926": [
+      {"name":null,"center":[6.494105,36.269596],"radiusM":38.2,"source":"osm","ref":"way/440263493"}
+    ],
+    "gn-2507943": [],
+    "gn-2507972": [],
+    "gn-2507979": [],
+    "gn-2508002": [
+      {"name":null,"center":[6.578185,36.037282],"radiusM":122.5,"source":"osm","ref":"way/276426974"},
+      {"name":null,"center":[6.562213,36.041067],"radiusM":51.1,"source":"osm","ref":"way/276426969"},
+      {"name":null,"center":[6.575069,36.0391],"radiusM":36,"source":"osm","ref":"way/455829746"}
+    ],
+    "gn-2508010": [
+      {"name":null,"center":[0.994063,36.149008],"radiusM":373.6,"source":"osm","ref":"way/366371220"},
+      {"name":null,"center":[0.95269,36.17775],"radiusM":437.3,"source":"osm","ref":"way/366993958"}
+    ],
+    "gn-2508059": [],
+    "gn-2508102": [],
+    "gn-2508119": [],
+    "gn-2508130": [
+      {"name":"ملعب البلدي","center":[4.175692,34.841027],"radiusM":39.7,"source":"osm","ref":"way/491983615"}
+    ],
+    "gn-2508152": [],
+    "gn-2508157": [],
+    "gn-2508174": [],
+    "gn-2508180": [],
+    "gn-2508184": [],
+    "gn-2508225": [
+      {"name":null,"center":[1.550362,34.846487],"radiusM":74.9,"source":"osm","ref":"way/1232961204"},
+      {"name":null,"center":[1.551146,34.841858],"radiusM":76,"source":"osm","ref":"way/1232961206"},
+      {"name":null,"center":[1.546646,34.843128],"radiusM":38.6,"source":"osm","ref":"way/1232961205"}
+    ],
+    "gn-2508228": [],
+    "gn-2508268": [],
+    "gn-2508275": [],
+    "gn-2508287": [
+      {"name":"حديقة 1 نوفمبر","center":[7.392922,35.795344],"radiusM":35.2,"source":"osm","ref":"way/315836156"}
+    ],
+    "gn-2508295": [],
+    "gn-2508297": [],
+    "gn-2508309": [],
+    "gn-2508455": [
+      {"name":"Centre d'enfouissement technique de Berka Zerga","center":[7.632608,36.813435],"radiusM":80.7,"source":"osm","ref":"way/403916772"}
+    ],
+    "gn-2508737": [
+      {"name":null,"center":[2.101482,34.112289],"radiusM":28.6,"source":"osm","ref":"way/466243862"}
+    ],
+    "gn-2508813": [
+      {"name":"Parc d'attractions;حديقة تسلية","center":[-0.280328,27.877595],"radiusM":81.8,"source":"osm","ref":"way/432395061"},
+      {"name":null,"center":[-0.288783,27.872242],"radiusM":31.7,"source":"osm","ref":"way/1363818427"},
+      {"name":"Ancien aérodrome","center":[-0.279115,27.884273],"radiusM":38.3,"source":"osm","ref":"way/390579232"},
+      {"name":null,"center":[-0.315731,27.867501],"radiusM":40,"source":"osm","ref":"way/433225515"},
+      {"name":null,"center":[-0.292111,27.870801],"radiusM":34.4,"source":"osm","ref":"way/306914914"}
+    ],
+    "gn-2509031": [],
+    "gn-6698360": [],
+    "gn-6930641": [
+      {"name":null,"center":[2.484299,27.199063],"radiusM":40.2,"source":"osm","ref":"way/862504882"}
+    ]
+  }
+}

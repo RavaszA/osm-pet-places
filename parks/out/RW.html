@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - RW</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Rwanda (RW)</h1>
+ <div>45 cities, 19 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-12718708","lat":-1.2929,"lon":30.4077,"parks":[]},{"id":"gn-12718709","lat":-1.9657,"lon":29.9846,"parks":[]},{"id":"gn-12718710","lat":-1.2955,"lon":30.323,"parks":[]},{"id":"gn-201463","lat":-1.9487,"lon":30.4347,"parks":[]},{"id":"gn-201521","lat":-1.4998,"lon":29.635,"parks":[{"name":"Ubworoherane Stadium","ref":"way/552169625","center":[29.636847,-1.503688],"radiusM":73.6}]},{"id":"gn-201524","lat":-2.2246,"lon":29.7909,"parks":[{"name":null,"ref":"way/542645525","center":[29.78746,-2.243081],"radiusM":32.6}]},{"id":"gn-201650","lat":-1.2952,"lon":30.3226,"parks":[]},{"id":"gn-201830","lat":-2.0227,"lon":29.7069,"parks":[]},{"id":"gn-201841","lat":-2.1057,"lon":29.9417,"parks":[]},{"id":"gn-201865","lat":-2.479,"lon":29.5564,"parks":[]},{"id":"gn-202048","lat":-2.2647,"lon":29.1964,"parks":[]},{"id":"gn-202061","lat":-1.9499,"lon":30.0589,"parks":[{"name":"Gikondo Wetland Park (way/1209698095)","ref":"way/1209698095","center":[30.085298,-1.968223],"radiusM":107.6},{"name":"Gikondo Wetland Park (way/1595427967)","ref":"way/1595427967","center":[30.092335,-1.9634],"radiusM":117.4},{"name":null,"ref":"way/465521310","center":[30.112472,-1.993752],"radiusM":129.3},{"name":null,"ref":"way/1049253943","center":[30.068921,-2.00168],"radiusM":93.1},{"name":null,"ref":"way/304797454","center":[30.083119,-1.932479],"radiusM":96},{"name":null,"ref":"way/214223894","center":[30.080738,-1.96932],"radiusM":55.6},{"name":null,"ref":"way/1336436007","center":[30.032367,-1.993593],"radiusM":104.1},{"name":"Kigali Centenary Park","ref":"way/1068409927","center":[30.086597,-1.951465],"radiusM":57.5},{"name":null,"ref":"way/106084534","center":[30.086089,-1.955134],"radiusM":133.6},{"name":null,"ref":"way/1390798386","center":[30.045002,-2.025451],"radiusM":102.7}]},{"id":"gn-202065","lat":-2.0603,"lon":29.3478,"parks":[{"name":null,"ref":"way/751494425","center":[29.351168,-2.070199],"radiusM":32.3}]},{"id":"gn-202068","lat":-2.1597,"lon":30.5427,"parks":[]},{"id":"gn-202217","lat":-2.0744,"lon":29.7567,"parks":[]},{"id":"gn-202239","lat":-2.464,"lon":29.5739,"parks":[]},{"id":"gn-202326","lat":-2.4846,"lon":28.9075,"parks":[{"name":null,"ref":"way/380873350","center":[28.899583,-2.487816],"radiusM":49.4}]},{"id":"gn-202345","lat":-1.8544,"lon":29.9624,"parks":[]},{"id":"gn-202352","lat":-2.4036,"lon":29.0059,"parks":[]},{"id":"gn-202557","lat":-1.8628,"lon":29.6254,"parks":[]},{"id":"gn-202572","lat":-1.9495,"lon":30.1697,"parks":[{"name":"Nyandungu Urban Wetland Eco Tourism Park","ref":"relation/14458649","center":[30.157025,-1.960792],"radiusM":195.6}]},{"id":"gn-202769","lat":-2.3155,"lon":29.1415,"parks":[]},{"id":"gn-202865","lat":-2.5169,"lon":29.0326,"parks":[]},{"id":"gn-202905","lat":-1.7028,"lon":29.2564,"parks":[{"name":null,"ref":"way/1417735749","center":[29.266489,-1.673675],"radiusM":70.1},{"name":null,"ref":"way/671355609","center":[29.247856,-1.692803],"radiusM":32.1}]},{"id":"gn-203046","lat":-2.4195,"lon":29.0908,"parks":[]},{"id":"gn-203104","lat":-1.5763,"lon":30.0675,"parks":[]},{"id":"gn-203112","lat":-2.5967,"lon":29.7394,"parks":[{"name":"Ngoma Playground","ref":"way/436749613","center":[29.724968,-2.600642],"radiusM":37}]},{"id":"gn-203119","lat":-1.5584,"lon":29.5434,"parks":[]},{"id":"gn-203141","lat":-2.6924,"lon":29.0077,"parks":[{"name":null,"ref":"way/916047809","center":[29.012551,-2.694441],"radiusM":41.2}]},{"id":"gn-384104","lat":-2.4045,"lon":29.1606,"parks":[]},{"id":"gn-384181","lat":-2.1139,"lon":29.4022,"parks":[]},{"id":"gn-384266","lat":-1.6101,"lon":29.445,"parks":[]},{"id":"gn-384311","lat":-1.6111,"lon":29.4969,"parks":[]},{"id":"gn-384320","lat":-1.5394,"lon":29.5558,"parks":[]},{"id":"gn-384535","lat":-1.9509,"lon":30.5205,"parks":[]},{"id":"gn-7021270","lat":-2.2933,"lon":29.1877,"parks":[]},{"id":"gn-7021332","lat":-2.3169,"lon":29.2441,"parks":[]},{"id":"gn-7021400","lat":-2.3429,"lon":29.0912,"parks":[]},{"id":"gn-7021426","lat":-2.3541,"lon":29.0298,"parks":[]},{"id":"gn-7021499","lat":-2.3871,"lon":29.1929,"parks":[]},{"id":"gn-7032689","lat":-2.4421,"lon":28.9824,"parks":[]},{"id":"gn-7062967","lat":-2.3519,"lon":29.7509,"parks":[]},{"id":"gn-7656357","lat":-2.2042,"lon":30.1449,"parks":[]},{"id":"gn-7662752","lat":-2.219,"lon":29.2343,"parks":[]},{"id":"gn-7662813","lat":-2.2386,"lon":29.2929,"parks":[]}],"spot":[{"cityId":"gn-202905","name":null,"ref":"way/671355609","radiusM":32.1,"clearanceM":15,"label":"way/671355609","why":"smallest radius"},{"cityId":"gn-202065","name":null,"ref":"way/751494425","radiusM":32.3,"clearanceM":15,"label":"way/751494425","why":"smallest radius"},{"cityId":"gn-201524","name":null,"ref":"way/542645525","radiusM":32.6,"clearanceM":15,"label":"way/542645525","why":"smallest radius"},{"cityId":"gn-203112","name":"Ngoma Playground","ref":"way/436749613","radiusM":37,"clearanceM":43.4,"label":"Ngoma Playground","why":"smallest radius"},{"cityId":"gn-203141","name":null,"ref":"way/916047809","radiusM":41.2,"clearanceM":15,"label":"way/916047809","why":"smallest radius"},{"cityId":"gn-201521","name":"Ubworoherane Stadium","ref":"way/552169625","radiusM":73.6,"clearanceM":15,"label":"Ubworoherane Stadium","why":"closest to an excluded feature"},{"cityId":"gn-202061","name":null,"ref":"way/1049253943","radiusM":93.1,"clearanceM":15,"label":"way/1049253943","why":"closest to an excluded feature"},{"cityId":"gn-202061","name":null,"ref":"way/106084534","radiusM":133.6,"clearanceM":15,"label":"way/106084534","why":"closest to an excluded feature"},{"cityId":"gn-202061","name":"Gikondo Wetland Park (way/1209698095)","ref":"way/1209698095","radiusM":107.6,"clearanceM":15,"label":"Gikondo Wetland Park (way/1209698095)","why":"closest to an excluded feature"},{"cityId":"gn-202061","name":null,"ref":"way/1390798386","radiusM":102.7,"clearanceM":15,"label":"way/1390798386","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

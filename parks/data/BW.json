@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "country": "BW",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1106213": [],
+    "gn-7573818": [],
+    "gn-8308627": [],
+    "gn-933000": [],
+    "gn-933004": [
+      {"name":"Gaborone Game Reserve","center":[25.9602,-24.648299],"radiusM":238.1,"source":"osm","ref":"relation/6621493"}
+    ],
+    "gn-933018": [
+      {"name":null,"center":[25.546804,-24.678051],"radiusM":48,"source":"osm","ref":"way/346837531"},
+      {"name":null,"center":[25.554426,-24.663546],"radiusM":39.8,"source":"osm","ref":"way/335828831"},
+      {"name":null,"center":[25.518626,-24.657983],"radiusM":44.7,"source":"osm","ref":"way/350616960"},
+      {"name":null,"center":[25.545736,-24.666472],"radiusM":38.5,"source":"osm","ref":"way/336756808"}
+    ],
+    "gn-933088": [
+      {"name":"Thataganyane","center":[26.709317,-22.381011],"radiusM":93.2,"source":"osm","ref":"way/1348308798"},
+      {"name":null,"center":[26.712201,-22.387083],"radiusM":51.2,"source":"osm","ref":"way/1348293778"}
+    ],
+    "gn-933099": [
+      {"name":"Anne Adams park","center":[27.838561,-21.973316],"radiusM":142.3,"source":"osm","ref":"way/604974779"}
+    ],
+    "gn-933141": [
+      {"name":"Ramotswa Fairgrounds","center":[25.851196,-24.864706],"radiusM":165.2,"source":"osm","ref":"way/337609324"}
+    ],
+    "gn-933182": [],
+    "gn-933271": [],
+    "gn-933305": [],
+    "gn-933331": [],
+    "gn-933340": [],
+    "gn-933366": [
+      {"name":"Maun Educational Park","center":[23.43862,-19.988956],"radiusM":164.2,"source":"osm","ref":"way/384725667"}
+    ],
+    "gn-933471": [],
+    "gn-933521": [
+      {"name":null,"center":[25.686226,-25.222512],"radiusM":73.4,"source":"osm","ref":"way/397231262"}
+    ],
+    "gn-933535": [],
+    "gn-933685": [
+      {"name":"Mmakgodumo Gardens","center":[25.346328,-24.948849],"radiusM":148.2,"source":"osm","ref":"way/1521452235"}
+    ],
+    "gn-933719": [],
+    "gn-933759": [
+      {"name":null,"center":[21.660519,-21.699512],"radiusM":34.9,"source":"osm","ref":"way/327294427"},
+      {"name":null,"center":[21.66292,-21.701224],"radiusM":30.8,"source":"osm","ref":"way/327294428"}
+    ],
+    "gn-933773": [
+      {"name":"Tsholofelo Park","center":[25.929045,-24.631164],"radiusM":72.9,"source":"osm","ref":"way/415636864"},
+      {"name":"Tsolofelo Hall Park","center":[25.930654,-24.632776],"radiusM":94.4,"source":"osm","ref":"way/503478506"},
+      {"name":"Bowasetso Park","center":[25.897119,-24.644034],"radiusM":29.8,"source":"osm","ref":"relation/21469817"},
+      {"name":"Morakanelo Park","center":[25.915884,-24.646146],"radiusM":57.6,"source":"osm","ref":"way/503461034"},
+      {"name":"Three Dikgosi Park","center":[25.90756,-24.644738],"radiusM":44.8,"source":"osm","ref":"way/370988676"},
+      {"name":null,"center":[25.907541,-24.630718],"radiusM":46.4,"source":"osm","ref":"way/1281873123"},
+      {"name":null,"center":[25.874769,-24.659175],"radiusM":53.2,"source":"osm","ref":"way/807638531"},
+      {"name":"Three Kings Park","center":[25.907555,-24.643544],"radiusM":38.8,"source":"osm","ref":"way/503478974"}
+    ],
+    "gn-933777": [],
+    "gn-933778": [
+      {"name":null,"center":[27.508169,-21.149572],"radiusM":125.9,"source":"osm","ref":"way/381526531"},
+      {"name":null,"center":[27.489625,-21.162626],"radiusM":100.7,"source":"osm","ref":"way/381536783"},
+      {"name":null,"center":[27.50689,-21.147383],"radiusM":54.5,"source":"osm","ref":"way/381515466"}
+    ],
+    "gn-933885": [
+      {"name":null,"center":[28.424412,-21.970304],"radiusM":30.5,"source":"osm","ref":"way/382623211"}
+    ]
+  }
+}

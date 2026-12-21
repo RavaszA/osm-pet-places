@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "country": "AO",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-10402606": [],
+    "gn-10627325": [
+      {"name":null,"center":[13.221642,-8.822319],"radiusM":74.5,"source":"osm","ref":"way/1124510830"},
+      {"name":"Baía de Luanda","center":[13.227218,-8.809391],"radiusM":54.8,"source":"osm","ref":"relation/7610400"},
+      {"name":"Praça da República","center":[13.21728,-8.823257],"radiusM":118.5,"source":"osm","ref":"way/383310434"},
+      {"name":null,"center":[13.225798,-8.815747],"radiusM":47.9,"source":"osm","ref":"way/1124466972"},
+      {"name":null,"center":[13.226249,-8.794879],"radiusM":49.8,"source":"osm","ref":"way/1124621479"},
+      {"name":null,"center":[13.249126,-8.80711],"radiusM":36.7,"source":"osm","ref":"way/224361424"},
+      {"name":null,"center":[13.243411,-8.811379],"radiusM":37.1,"source":"osm","ref":"way/1006418705"},
+      {"name":null,"center":[13.22296,-8.802908],"radiusM":31.7,"source":"osm","ref":"way/1124456379"}
+    ],
+    "gn-11592397": [],
+    "gn-11592398": [
+      {"name":null,"center":[13.401156,-9.021195],"radiusM":37.3,"source":"osm","ref":"way/667593425"}
+    ],
+    "gn-12170526": [
+      {"name":null,"center":[13.288279,-9.000626],"radiusM":102.8,"source":"osm","ref":"way/420365299"},
+      {"name":null,"center":[13.283507,-9.000663],"radiusM":79.9,"source":"osm","ref":"way/420365298"},
+      {"name":null,"center":[13.28776,-8.99305],"radiusM":176.9,"source":"osm","ref":"way/421270973"},
+      {"name":null,"center":[13.286075,-8.996162],"radiusM":137.3,"source":"osm","ref":"way/421271979"},
+      {"name":null,"center":[13.282611,-8.996533],"radiusM":180.1,"source":"osm","ref":"way/421271977"},
+      {"name":null,"center":[13.282691,-8.993029],"radiusM":176.3,"source":"osm","ref":"way/421270882"},
+      {"name":null,"center":[13.283692,-8.972059],"radiusM":34.1,"source":"osm","ref":"way/168434486"}
+    ],
+    "gn-12328812": [],
+    "gn-13546341": [],
+    "gn-13546342": [
+      {"name":null,"center":[13.202398,-8.864363],"radiusM":59.1,"source":"osm","ref":"way/437944026"},
+      {"name":"Centro Cultural Paz Flor","center":[13.181249,-8.888359],"radiusM":49.3,"source":"osm","ref":"way/287219474"}
+    ],
+    "gn-13546343": [],
+    "gn-13607978": [],
+    "gn-13608165": [],
+    "gn-13631347": [],
+    "gn-13631350": [],
+    "gn-13631351": [],
+    "gn-145531": [
+      {"name":null,"center":[20.396198,-9.658363],"radiusM":52.3,"source":"osm","ref":"way/775065404"},
+      {"name":null,"center":[20.397321,-9.654717],"radiusM":47.1,"source":"osm","ref":"way/778684097"},
+      {"name":null,"center":[20.392273,-9.66254],"radiusM":29,"source":"osm","ref":"way/778684107"}
+    ],
+    "gn-145724": [],
+    "gn-145757": [],
+    "gn-145778": [],
+    "gn-145872": [],
+    "gn-2236360": [],
+    "gn-2236500": [
+      {"name":null,"center":[13.361876,-8.923638],"radiusM":48.1,"source":"osm","ref":"way/316383518"}
+    ],
+    "gn-2236568": [
+      {"name":"Praça da Independência","center":[15.050739,-7.611598],"radiusM":64.8,"source":"osm","ref":"way/1326311487"},
+      {"name":null,"center":[15.048424,-7.611958],"radiusM":30.6,"source":"osm","ref":"way/1326525197"}
+    ],
+    "gn-2236587": [],
+    "gn-2236716": [],
+    "gn-2236967": [],
+    "gn-2236991": [
+      {"name":"Mercado Municipal","center":[14.850793,-7.355408],"radiusM":40.7,"source":"osm","ref":"way/1442861479"}
+    ],
+    "gn-2237128": [],
+    "gn-2238876": [],
+    "gn-2238951": [],
+    "gn-2239001": [],
+    "gn-2239069": [],
+    "gn-2239076": [
+      {"name":"Jardim Horto-Botânico de Quilombo","center":[14.91031,-9.3263],"radiusM":43,"source":"osm","ref":"way/489885136"}
+    ],
+    "gn-2239106": [],
+    "gn-2239149": [],
+    "gn-2239520": [],
+    "gn-2239732": [],
+    "gn-2239862": [
+      {"name":null,"center":[16.353462,-9.544647],"radiusM":34.2,"source":"osm","ref":"way/672181511"}
+    ],
+    "gn-2239888": [],
+    "gn-2240004": [],
+    "gn-2240393": [],
+    "gn-2240416": [],
+    "gn-2240449": [
+      {"name":"Zona Verde","center":[13.234576,-8.827946],"radiusM":83,"source":"osm","ref":"way/61886293"}
+    ],
+    "gn-2240686": [],
+    "gn-2240937": [
+      {"name":"Parq Paisagismo","center":[13.166667,-8.953019],"radiusM":97.5,"source":"osm","ref":"way/1375917940"},
+      {"name":"Brincolândia - Complexo Girafa","center":[13.149253,-8.95885],"radiusM":45.1,"source":"osm","ref":"way/695754068"}
+    ],
+    "gn-2240958": [],
+    "gn-2240975": [],
+    "gn-2241371": [],
+    "gn-2241372": [],
+    "gn-2241623": [],
+    "gn-2241635": [],
+    "gn-2241668": [],
+    "gn-2241954": [],
+    "gn-2242001": [],
+    "gn-2242584": [],
+    "gn-2242647": [],
+    "gn-2242885": [],
+    "gn-2242906": [],
+    "gn-2243092": [],
+    "gn-2243127": [],
+    "gn-2243173": [],
+    "gn-2243181": [],
+    "gn-2243271": [
+      {"name":"Pista de Motocross","center":[12.195968,-5.557545],"radiusM":110.5,"source":"osm","ref":"way/1491748857"},
+      {"name":"Centro de Recreacao da Chevron","center":[12.178232,-5.566196],"radiusM":38.9,"source":"osm","ref":"way/234758233"}
+    ],
+    "gn-2243421": [],
+    "gn-2243458": [],
+    "gn-2243646": [],
+    "gn-2243677": [],
+    "gn-2243866": [],
+    "gn-2591933": [],
+    "gn-2591949": [],
+    "gn-2591953": [],
+    "gn-2591957": [
+      {"name":"ÁREA DE INTERVENÇÃO","center":[13.259596,-8.958448],"radiusM":120,"source":"osm","ref":"way/1531125945"},
+      {"name":"Parque da Paz","center":[13.265426,-8.992719],"radiusM":45,"source":"osm","ref":"way/695837408"},
+      {"name":null,"center":[13.238466,-8.974257],"radiusM":41.9,"source":"osm","ref":"way/509487088"},
+      {"name":null,"center":[13.238392,-8.975257],"radiusM":34.5,"source":"osm","ref":"way/509487076"},
+      {"name":null,"center":[13.234723,-8.974646],"radiusM":34.8,"source":"osm","ref":"way/509487090"}
+    ],
+    "gn-2591976": [
+      {"name":null,"center":[13.191194,-8.920478],"radiusM":64.2,"source":"osm","ref":"way/377901734"},
+      {"name":null,"center":[13.18023,-8.918593],"radiusM":36.8,"source":"osm","ref":"way/385003865"},
+      {"name":null,"center":[13.181813,-8.926306],"radiusM":29.3,"source":"osm","ref":"way/380898951"},
+      {"name":null,"center":[13.19644,-8.914883],"radiusM":37.9,"source":"osm","ref":"way/378955459"}
+    ],
+    "gn-3345492": [
+      {"name":null,"center":[14.992942,-16.748097],"radiusM":62.5,"source":"osm","ref":"way/915001891"},
+      {"name":"Jardim de lazer (way/914988496)","center":[14.971919,-16.744075],"radiusM":36.1,"source":"osm","ref":"way/914988496"}
+    ],
+    "gn-3345495": [],
+    "gn-3345517": [],
+    "gn-3345668": [],
+    "gn-3345669": [],
+    "gn-3345790": [
+      {"name":"Parque Nacional do Iona","center":[11.857772,-15.816311],"radiusM":1107.9,"source":"osm","ref":"relation/13091960"},
+      {"name":"Marine Conservation Area","center":[11.835103,-15.792997],"radiusM":1114.6,"source":"osm","ref":"relation/21116140"}
+    ],
+    "gn-3346015": [],
+    "gn-3346497": [
+      {"name":null,"center":[14.549227,-14.820361],"radiusM":106.5,"source":"osm","ref":"way/1156126667"},
+      {"name":null,"center":[14.543662,-14.813212],"radiusM":40.6,"source":"osm","ref":"way/1156126692"},
+      {"name":null,"center":[14.547998,-14.819335],"radiusM":37.1,"source":"osm","ref":"way/1156126674"},
+      {"name":null,"center":[14.552319,-14.822204],"radiusM":43.1,"source":"osm","ref":"way/1156126668"},
+      {"name":null,"center":[14.548926,-14.8242],"radiusM":30.2,"source":"osm","ref":"way/1153342539"},
+      {"name":null,"center":[14.548396,-14.823765],"radiusM":31.6,"source":"osm","ref":"way/1153342538"}
+    ],
+    "gn-3346598": [],
+    "gn-3346661": [
+      {"name":null,"center":[13.749544,-10.732288],"radiusM":98.6,"source":"osm","ref":"way/248647792"}
+    ],
+    "gn-3346821": [
+      {"name":null,"center":[15.747839,-17.087026],"radiusM":96.9,"source":"osm","ref":"way/1323868790"},
+      {"name":null,"center":[15.739044,-17.079967],"radiusM":50.2,"source":"osm","ref":"way/1323882393"},
+      {"name":null,"center":[15.744252,-17.085975],"radiusM":36.7,"source":"osm","ref":"way/1323868789"},
+      {"name":null,"center":[15.727916,-17.066315],"radiusM":31,"source":"osm","ref":"way/1323872474"}
+    ],
+    "gn-3346942": [],
+    "gn-3347019": [
+      {"name":"Parque Público Central","center":[12.153254,-15.227304],"radiusM":41.5,"source":"osm","ref":"way/761371636"},
+      {"name":null,"center":[12.155568,-15.203488],"radiusM":60.8,"source":"osm","ref":"way/378894818"},
+      {"name":"Parque Público Norte","center":[12.154669,-15.223918],"radiusM":34.4,"source":"osm","ref":"way/761507728"},
+      {"name":"Parque Público Sul","center":[12.150539,-15.229142],"radiusM":34.5,"source":"osm","ref":"way/995193814"},
+      {"name":"Parque Público Poente","center":[12.152141,-15.226199],"radiusM":55.5,"source":"osm","ref":"way/761507727"},
+      {"name":"Parque Público Nascente","center":[12.15586,-15.229007],"radiusM":53.8,"source":"osm","ref":"way/761369444"},
+      {"name":null,"center":[12.156916,-15.201617],"radiusM":46.1,"source":"osm","ref":"way/762217626"},
+      {"name":"Jardim N'gola Kiluange","center":[12.146512,-15.199202],"radiusM":52.4,"source":"osm","ref":"way/241774603"}
+    ],
+    "gn-3347111": [],
+    "gn-3347353": [
+      {"name":null,"center":[17.665571,-14.652369],"radiusM":87.6,"source":"osm","ref":"way/905885938"},
+      {"name":"Reserva natural Brito Teixeira","center":[17.666185,-14.663535],"radiusM":70,"source":"osm","ref":"way/1518511189"},
+      {"name":null,"center":[17.709893,-14.67493],"radiusM":42.6,"source":"osm","ref":"way/905885837"},
+      {"name":null,"center":[17.689475,-14.661772],"radiusM":30.4,"source":"osm","ref":"way/379001941"}
+    ],
+    "gn-3347424": [],
+    "gn-3347615": [],
+    "gn-3347719": [],
+    "gn-3347762": [
+      {"name":"Cantinho do Chiriquata","center":[13.453323,-14.874272],"radiusM":106.9,"source":"osm","ref":"way/650538016"},
+      {"name":"Parque da Nossa Senhora do Monte","center":[13.469743,-14.938022],"radiusM":56.9,"source":"osm","ref":"relation/6749001"},
+      {"name":null,"center":[13.534839,-14.915082],"radiusM":52.6,"source":"osm","ref":"way/827930209"},
+      {"name":"Parque 4 de Abril","center":[13.47011,-14.926195],"radiusM":37.6,"source":"osm","ref":"relation/11356704"},
+      {"name":null,"center":[13.535103,-14.916314],"radiusM":46.8,"source":"osm","ref":"way/827899662"},
+      {"name":null,"center":[13.442569,-14.929534],"radiusM":43.3,"source":"osm","ref":"way/900578595"},
+      {"name":null,"center":[13.465278,-14.908282],"radiusM":30.9,"source":"osm","ref":"way/854358093"},
+      {"name":null,"center":[13.442199,-14.924508],"radiusM":47.2,"source":"osm","ref":"way/900560566"},
+      {"name":null,"center":[13.470576,-14.933353],"radiusM":32.7,"source":"osm","ref":"way/831404665"},
+      {"name":null,"center":[13.468356,-14.936311],"radiusM":44.2,"source":"osm","ref":"way/835002956"}
+    ],
+    "gn-3347853": [],
+    "gn-3347880": [],
+    "gn-3347939": [
+      {"name":null,"center":[13.537782,-12.371939],"radiusM":49,"source":"osm","ref":"way/1546986933"},
+      {"name":null,"center":[13.548194,-12.402681],"radiusM":28.9,"source":"osm","ref":"way/1182664432"}
+    ],
+    "gn-3348078": [
+      {"name":null,"center":[16.954599,-12.392088],"radiusM":79.3,"source":"osm","ref":"way/591162212"}
+    ],
+    "gn-3348094": [],
+    "gn-3348297": [],
+    "gn-3348313": [
+      {"name":"Estufa Fria","center":[15.740029,-12.773573],"radiusM":114.9,"source":"osm","ref":"way/152223086"},
+      {"name":null,"center":[15.752379,-12.778046],"radiusM":48.3,"source":"osm","ref":"way/445684597"},
+      {"name":null,"center":[15.752362,-12.780571],"radiusM":48.9,"source":"osm","ref":"way/445684596"},
+      {"name":null,"center":[15.739111,-12.77673],"radiusM":41.3,"source":"osm","ref":"way/152222247"},
+      {"name":"Jardim da Cultura","center":[15.738508,-12.778536],"radiusM":45.6,"source":"osm","ref":"way/172871911"},
+      {"name":null,"center":[15.747095,-12.776243],"radiusM":59.5,"source":"osm","ref":"way/1429250254"},
+      {"name":null,"center":[15.749162,-12.778482],"radiusM":43.1,"source":"osm","ref":"way/1429621602"},
+      {"name":null,"center":[15.746688,-12.77824],"radiusM":28.8,"source":"osm","ref":"way/1429621599"},
+      {"name":null,"center":[15.736561,-12.769517],"radiusM":31.4,"source":"osm","ref":"way/1416388871"},
+      {"name":null,"center":[15.735228,-12.782227],"radiusM":34.2,"source":"osm","ref":"way/1416533504"}
+    ],
+    "gn-3348581": [
+      {"name":null,"center":[14.633044,-13.019057],"radiusM":33.5,"source":"osm","ref":"way/736522753"}
+    ],
+    "gn-3348613": [],
+    "gn-3348774": [
+      {"name":null,"center":[15.507011,-12.685646],"radiusM":57.9,"source":"osm","ref":"way/1217709805"},
+      {"name":null,"center":[15.507848,-12.686791],"radiusM":50.9,"source":"osm","ref":"way/1217709811"}
+    ],
+    "gn-3348896": [],
+    "gn-3349181": [],
+    "gn-3349201": [],
+    "gn-3349222": [],
+    "gn-3349229": [
+      {"name":null,"center":[14.237545,-13.02874],"radiusM":57,"source":"osm","ref":"way/736644229"},
+      {"name":"Jardim Comunitario","center":[14.247443,-13.039847],"radiusM":33.6,"source":"osm","ref":"way/1138725474"}
+    ],
+    "gn-3349324": [],
+    "gn-3349515": [],
+    "gn-3349723": [],
+    "gn-3349746": [],
+    "gn-3350123": [
+      {"name":null,"center":[15.133582,-11.403916],"radiusM":35.3,"source":"osm","ref":"way/1433388848"}
+    ],
+    "gn-3350246": [
+      {"name":"Jardim Zoológico dos Bambus","center":[13.554635,-12.4411],"radiusM":60.2,"source":"osm","ref":"way/1442649472"}
+    ],
+    "gn-3350372": [
+      {"name":null,"center":[17.282937,-12.145535],"radiusM":30,"source":"osm","ref":"way/449376288"}
+    ],
+    "gn-3350550": [],
+    "gn-3350867": [],
+    "gn-3350917": [],
+    "gn-3351014": [],
+    "gn-3351023": [],
+    "gn-3351064": [
+      {"name":null,"center":[14.893659,-9.997695],"radiusM":59.4,"source":"osm","ref":"way/303906085"}
+    ],
+    "gn-3351307": [
+      {"name":null,"center":[14.312067,-16.280865],"radiusM":59.3,"source":"osm","ref":"way/1153218557"}
+    ],
+    "gn-3351380": [],
+    "gn-3351500": [],
+    "gn-3351599": [],
+    "gn-3351663": [
+      {"name":null,"center":[13.401191,-12.578301],"radiusM":62.8,"source":"osm","ref":"way/234872398"},
+      {"name":null,"center":[13.402883,-12.580396],"radiusM":28.7,"source":"osm","ref":"way/235605703"},
+      {"name":null,"center":[13.415872,-12.561503],"radiusM":34.1,"source":"osm","ref":"way/1155916398"}
+    ],
+    "gn-3351764": [
+      {"name":null,"center":[14.773332,-12.355603],"radiusM":29.3,"source":"osm","ref":"way/573089697"}
+    ],
+    "gn-3351786": [
+      {"name":null,"center":[13.192415,-12.622808],"radiusM":59.2,"source":"osm","ref":"way/1156070104"}
+    ],
+    "gn-3351884": [],
+    "gn-7745410": [],
+    "gn-7758790": [],
+    "gn-7768322": [],
+    "gn-7855993": [],
+    "gn-7860624": [],
+    "gn-7900710": [],
+    "gn-8307074": [
+      {"name":"Campo Protegido","center":[13.331915,-8.865339],"radiusM":107.5,"source":"osm","ref":"way/310052990"},
+      {"name":null,"center":[13.335564,-8.865779],"radiusM":85.5,"source":"osm","ref":"way/266545135"},
+      {"name":null,"center":[13.34263,-8.871326],"radiusM":54.1,"source":"osm","ref":"way/266545136"}
+    ],
+    "gn-876177": [
+      {"name":null,"center":[22.227035,-10.707029],"radiusM":33.8,"source":"osm","ref":"way/475263223"},
+      {"name":null,"center":[22.226658,-10.708205],"radiusM":35.6,"source":"osm","ref":"way/852221917"}
+    ],
+    "gn-876482": []
+  }
+}

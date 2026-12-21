@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "country": "BT",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1252416": [
+      {"name":"Bhutan Ecological Park","center":[89.629725,27.472029],"radiusM":67.3,"source":"osm","ref":"way/971030094"},
+      {"name":"Changzamtog Park","center":[89.648234,27.458031],"radiusM":36.4,"source":"osm","ref":"way/1136961707"},
+      {"name":"Centenary Park","center":[89.642658,27.471041],"radiusM":33.9,"source":"osm","ref":"way/231994484"},
+      {"name":"Swimming pool area","center":[89.633305,27.47151],"radiusM":35.2,"source":"osm","ref":"way/438366738"}
+    ],
+    "gn-1252479": [],
+    "gn-1252484": [
+      {"name":null,"center":[89.381526,26.848318],"radiusM":41.4,"source":"osm","ref":"way/847549339"}
+    ],
+    "gn-1252608": []
+  }
+}

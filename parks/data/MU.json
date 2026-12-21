@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "country": "MU",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1106616": [
+      {"name":null,"center":[57.514223,-20.121672],"radiusM":102.7,"source":"osm","ref":"way/679293142"},
+      {"name":null,"center":[57.504025,-20.128839],"radiusM":42.8,"source":"osm","ref":"way/1569090972"}
+    ],
+    "gn-1106809": [
+      {"name":null,"center":[57.517996,-20.121621],"radiusM":96.5,"source":"osm","ref":"way/679293141"},
+      {"name":null,"center":[57.506506,-20.136896],"radiusM":33.9,"source":"osm","ref":"way/1559868111"}
+    ],
+    "gn-933945": [
+      {"name":"Gymkhana Grounds","center":[57.499428,-20.291517],"radiusM":74.8,"source":"osm","ref":"way/1005886066"},
+      {"name":"Holy Garden & Splash World","center":[57.470303,-20.318356],"radiusM":39.9,"source":"osm","ref":"way/1167767904"}
+    ],
+    "gn-933959": [],
+    "gn-934032": [],
+    "gn-934131": [
+      {"name":"Sodnac Wellness Park","center":[57.486152,-20.275947],"radiusM":50.6,"source":"osm","ref":"way/661654925"},
+      {"name":null,"center":[57.487712,-20.255418],"radiusM":55.6,"source":"osm","ref":"relation/18565372"},
+      {"name":null,"center":[57.494246,-20.250571],"radiusM":61.9,"source":"osm","ref":"way/550866947"}
+    ],
+    "gn-934154": [
+      {"name":null,"center":[57.506806,-20.179743],"radiusM":152.7,"source":"osm","ref":"way/1559861043"},
+      {"name":"Robert Edward Haret Garden","center":[57.48771,-20.158353],"radiusM":46.5,"source":"osm","ref":"way/1159844603"},
+      {"name":null,"center":[57.484922,-20.173219],"radiusM":31.9,"source":"osm","ref":"way/737290699"},
+      {"name":"Les Salines Garden","center":[57.489295,-20.16034],"radiusM":36.9,"source":"osm","ref":"way/1159844599"},
+      {"name":null,"center":[57.511966,-20.170249],"radiusM":28.7,"source":"osm","ref":"way/681477989"}
+    ],
+    "gn-934322": [
+      {"name":null,"center":[57.685261,-20.423251],"radiusM":49.5,"source":"osm","ref":"way/587543229"},
+      {"name":null,"center":[57.686713,-20.425003],"radiusM":48.7,"source":"osm","ref":"way/587543227"},
+      {"name":null,"center":[57.689913,-20.425851],"radiusM":48.7,"source":"osm","ref":"way/587543237"},
+      {"name":null,"center":[57.687682,-20.424904],"radiusM":49.3,"source":"osm","ref":"way/587543234"},
+      {"name":null,"center":[57.688909,-20.425819],"radiusM":49.3,"source":"osm","ref":"way/587543236"},
+      {"name":null,"center":[57.684513,-20.424223],"radiusM":49.2,"source":"osm","ref":"way/587543230"},
+      {"name":null,"center":[57.68367,-20.42435],"radiusM":36.5,"source":"osm","ref":"way/587543232"}
+    ],
+    "gn-934488": [],
+    "gn-934570": [
+      {"name":"Jardin botanique de Curepipe","center":[57.511734,-20.325801],"radiusM":116.8,"source":"osm","ref":"way/126227132"},
+      {"name":null,"center":[57.5155,-20.296773],"radiusM":29.3,"source":"osm","ref":"way/1226368725"}
+    ],
+    "gn-934631": [],
+    "gn-934750": [],
+    "gn-934765": [
+      {"name":"Ebène Recreational Park","center":[57.478993,-20.240097],"radiusM":70.5,"source":"osm","ref":"way/1166189307"},
+      {"name":null,"center":[57.480163,-20.237436],"radiusM":32.3,"source":"osm","ref":"way/472324083"}
+    ],
+    "gn-934778": [
+      {"name":"Parc Public","center":[57.409094,-20.262277],"radiusM":60.6,"source":"osm","ref":"way/1108644155"},
+      {"name":null,"center":[57.419535,-20.253639],"radiusM":33.3,"source":"osm","ref":"way/287505949"}
+    ]
+  }
+}

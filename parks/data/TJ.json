@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "country": "TJ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1220112": [
+      {"name":null,"center":[69.042452,38.320641],"radiusM":35.1,"source":"osm","ref":"way/751973162"},
+      {"name":null,"center":[69.04325,38.320063],"radiusM":29.1,"source":"osm","ref":"way/751973161"}
+    ],
+    "gn-1220163": [],
+    "gn-1220219": [
+      {"name":null,"center":[68.839783,37.711283],"radiusM":99.8,"source":"osm","ref":"way/747315547"},
+      {"name":null,"center":[68.821098,37.72399],"radiusM":40.9,"source":"osm","ref":"way/747091030"}
+    ],
+    "gn-1220253": [
+      {"name":"Боғи Истироҳатӣ","center":[69.005667,39.902946],"radiusM":49.3,"source":"osm","ref":"way/522970338"}
+    ],
+    "gn-1220571": [],
+    "gn-1220747": [
+      {"name":null,"center":[68.779671,37.838729],"radiusM":35.7,"source":"osm","ref":"way/520349619"},
+      {"name":"Парк им. Рахмона Мурчаева","center":[68.779733,37.834108],"radiusM":53.8,"source":"osm","ref":"way/336968935"},
+      {"name":null,"center":[68.758291,37.844868],"radiusM":33.5,"source":"osm","ref":"way/520790083"},
+      {"name":"Парк Рудаки","center":[68.771231,37.840812],"radiusM":30.6,"source":"osm","ref":"way/380915635"},
+      {"name":null,"center":[68.776724,37.838571],"radiusM":28.5,"source":"osm","ref":"way/520348652"}
+    ],
+    "gn-1220798": [],
+    "gn-1220826": [
+      {"name":"Боги маркази","center":[69.400656,37.493448],"radiusM":92.1,"source":"osm","ref":"way/751322747"}
+    ],
+    "gn-1220855": [],
+    "gn-1220905": [],
+    "gn-1220981": [],
+    "gn-1221194": [
+      {"name":"Боғи Роҳи оҳан","center":[69.773896,37.893516],"radiusM":89.7,"source":"osm","ref":"way/745476439"},
+      {"name":null,"center":[69.773731,37.891228],"radiusM":83,"source":"osm","ref":"way/745476441"},
+      {"name":null,"center":[69.775053,37.910875],"radiusM":74,"source":"osm","ref":"way/533011646"},
+      {"name":"Боғи Сайдалӣ Вализода","center":[69.799227,37.914321],"radiusM":35.2,"source":"osm","ref":"way/744760810"},
+      {"name":null,"center":[69.773798,37.889846],"radiusM":58.7,"source":"osm","ref":"way/745476442"},
+      {"name":null,"center":[69.804934,37.934995],"radiusM":35.5,"source":"osm","ref":"way/1258107627"}
+    ],
+    "gn-1221259": [
+      {"name":null,"center":[68.656655,37.59304],"radiusM":60.1,"source":"osm","ref":"way/749603022"},
+      {"name":null,"center":[68.649214,37.593624],"radiusM":41.4,"source":"osm","ref":"way/749605515"},
+      {"name":null,"center":[68.650459,37.601868],"radiusM":29.5,"source":"osm","ref":"way/749625131"}
+    ],
+    "gn-1221328": [],
+    "gn-1221614": [],
+    "gn-1221714": [
+      {"name":null,"center":[68.567829,38.503901],"radiusM":78.4,"source":"osm","ref":"way/42502364"}
+    ],
+    "gn-1221874": [
+      {"name":null,"center":[68.822113,38.581604],"radiusM":123.4,"source":"osm","ref":"relation/12931050"},
+      {"name":"Боғи устод Рӯдакӣ","center":[68.784829,38.575672],"radiusM":117.9,"source":"osm","ref":"way/520892162"},
+      {"name":null,"center":[68.781913,38.589741],"radiusM":76.5,"source":"osm","ref":"way/1167676790"},
+      {"name":"Боги фарханг ва истирохати ба номи Абулкосим Фирдавси","center":[68.756853,38.521984],"radiusM":137.7,"source":"osm","ref":"relation/22660532"},
+      {"name":null,"center":[68.84068,38.501212],"radiusM":85.8,"source":"osm","ref":"way/482719298"},
+      {"name":"Парк Джавонон","center":[68.768723,38.590238],"radiusM":57.2,"source":"osm","ref":"way/538433193"},
+      {"name":null,"center":[68.823321,38.485777],"radiusM":95.7,"source":"osm","ref":"way/482739140"},
+      {"name":null,"center":[68.762851,38.576586],"radiusM":101.9,"source":"osm","ref":"way/27439083"},
+      {"name":null,"center":[68.723941,38.51648],"radiusM":96.4,"source":"osm","ref":"way/27652050"},
+      {"name":null,"center":[68.800086,38.489779],"radiusM":106.3,"source":"osm","ref":"way/482499990"}
+    ],
+    "gn-1221965": [],
+    "gn-1221970": [],
+    "gn-1221997": [],
+    "gn-1222107": [
+      {"name":null,"center":[68.81369,38.477072],"radiusM":86.2,"source":"osm","ref":"way/482737855"},
+      {"name":null,"center":[68.800037,38.475131],"radiusM":32.9,"source":"osm","ref":"way/482724664"},
+      {"name":null,"center":[68.798347,38.470478],"radiusM":36.6,"source":"osm","ref":"way/482765430"},
+      {"name":null,"center":[68.813815,38.479825],"radiusM":83.8,"source":"osm","ref":"way/482737859"},
+      {"name":null,"center":[68.802651,38.477279],"radiusM":49.9,"source":"osm","ref":"way/482743807"},
+      {"name":null,"center":[68.791272,38.471977],"radiusM":51.6,"source":"osm","ref":"way/482765420"},
+      {"name":null,"center":[68.801896,38.488074],"radiusM":41.2,"source":"osm","ref":"way/482499985"},
+      {"name":null,"center":[68.820275,38.484145],"radiusM":66,"source":"osm","ref":"way/482738964"},
+      {"name":null,"center":[68.808906,38.474408],"radiusM":38.1,"source":"osm","ref":"way/482737766"},
+      {"name":null,"center":[68.795864,38.472746],"radiusM":55.9,"source":"osm","ref":"way/482762601"}
+    ],
+    "gn-1222175": [],
+    "gn-1282601": [],
+    "gn-1514829": [],
+    "gn-1514839": [
+      {"name":"Tsentral'nyy Gorodskoy Park","center":[69.489902,40.165446],"radiusM":89.4,"source":"osm","ref":"way/683272657"},
+      {"name":null,"center":[69.492166,40.164309],"radiusM":29.9,"source":"osm","ref":"way/724286159"},
+      {"name":null,"center":[69.489167,40.15591],"radiusM":33.2,"source":"osm","ref":"way/933344371"}
+    ],
+    "gn-1514879": [
+      {"name":"Наврузгох","center":[69.646786,40.295951],"radiusM":156.7,"source":"osm","ref":"way/546479632"},
+      {"name":"Боги ботаникй","center":[69.641801,40.297122],"radiusM":153.6,"source":"osm","ref":"way/331249198"},
+      {"name":"Маркази фарогати истирохатии Камоли Хучанди","center":[69.613396,40.287688],"radiusM":54.5,"source":"osm","ref":"way/517726595"},
+      {"name":"Парк Победы","center":[69.603488,40.293482],"radiusM":77.3,"source":"osm","ref":"way/589554195"},
+      {"name":"Дружба Народов","center":[69.639504,40.303418],"radiusM":74.7,"source":"osm","ref":"way/284197536"},
+      {"name":null,"center":[69.614992,40.301135],"radiusM":34.8,"source":"osm","ref":"way/593617014"},
+      {"name":"Боғи Рӯдакӣ","center":[69.624976,40.29033],"radiusM":34.1,"source":"osm","ref":"way/331022226"},
+      {"name":null,"center":[69.613726,40.300839],"radiusM":30.5,"source":"osm","ref":"way/593617013"},
+      {"name":null,"center":[69.61407,40.302073],"radiusM":41.1,"source":"osm","ref":"way/590316507"}
+    ],
+    "gn-1514883": [
+      {"name":null,"center":[69.78276,40.261023],"radiusM":40.2,"source":"osm","ref":"way/589493735"},
+      {"name":"Парк Темурмалик","center":[69.803536,40.264341],"radiusM":66.5,"source":"osm","ref":"way/1286562491"},
+      {"name":null,"center":[69.78778,40.262676],"radiusM":29.6,"source":"osm","ref":"way/588782515"},
+      {"name":null,"center":[69.793792,40.259576],"radiusM":30.5,"source":"osm","ref":"way/588782550"}
+    ],
+    "gn-1514891": [
+      {"name":"Ирам","center":[70.403331,40.28696],"radiusM":50.5,"source":"osm","ref":"way/244481164"}
+    ],
+    "gn-1514896": [
+      {"name":"Боғи фарҳангию фароғатӣ ба номи Сайфуддини Исфарангӣ","center":[70.621071,40.125862],"radiusM":79.6,"source":"osm","ref":"way/519474618"}
+    ],
+    "gn-1538311": [
+      {"name":"Нижний парк","center":[69.684603,40.233282],"radiusM":157.7,"source":"osm","ref":"way/388722219"},
+      {"name":null,"center":[69.694689,40.231657],"radiusM":83.1,"source":"osm","ref":"way/388812296"},
+      {"name":null,"center":[69.697495,40.220899],"radiusM":28.8,"source":"osm","ref":"way/1181357256"},
+      {"name":null,"center":[69.696705,40.220806],"radiusM":29.1,"source":"osm","ref":"way/1181357254"}
+    ],
+    "gn-8416817": []
+  }
+}

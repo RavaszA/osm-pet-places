@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "country": "MV",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-1282027": [
+      {"name":null,"center":[73.530074,4.18924],"radiusM":66.8,"source":"osm","ref":"way/1158094680"},
+      {"name":null,"center":[73.530101,4.184681],"radiusM":62.7,"source":"osm","ref":"way/1255421064"},
+      {"name":null,"center":[73.510931,4.177437],"radiusM":37.7,"source":"osm","ref":"way/108729522"}
+    ]
+  }
+}

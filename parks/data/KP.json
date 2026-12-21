@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "country": "KP",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-13446724": [],
+    "gn-1866569": [],
+    "gn-1866923": [
+      {"name":null,"center":[127.482963,39.173008],"radiusM":42.2,"source":"osm","ref":"way/624203758"},
+      {"name":"송도원휴양소","center":[127.417502,39.177118],"radiusM":51.9,"source":"osm","ref":"way/1201455060"},
+      {"name":null,"center":[127.475323,39.178411],"radiusM":103.3,"source":"osm","ref":"way/624203759"},
+      {"name":null,"center":[127.484752,39.160289],"radiusM":132.8,"source":"osm","ref":"way/514524856"},
+      {"name":null,"center":[127.488061,39.163696],"radiusM":72.6,"source":"osm","ref":"way/514526963"},
+      {"name":null,"center":[127.483296,39.16942],"radiusM":66.5,"source":"osm","ref":"way/514508039"},
+      {"name":null,"center":[127.478959,39.16994],"radiusM":54.6,"source":"osm","ref":"way/514524855"},
+      {"name":null,"center":[127.488265,39.16063],"radiusM":31.7,"source":"osm","ref":"way/514522683"},
+      {"name":null,"center":[127.496257,39.151128],"radiusM":44.2,"source":"osm","ref":"way/624203755"},
+      {"name":null,"center":[127.477888,39.175999],"radiusM":65.6,"source":"osm","ref":"way/514526960"}
+    ],
+    "gn-1867377": [],
+    "gn-1867429": [],
+    "gn-1867927": [],
+    "gn-1868144": [],
+    "gn-1868578": [],
+    "gn-1868998": [],
+    "gn-1869012": [
+      {"name":null,"center":[125.886275,39.420706],"radiusM":40.4,"source":"osm","ref":"way/544493105"},
+      {"name":null,"center":[125.885177,39.420149],"radiusM":40.1,"source":"osm","ref":"way/544493094"}
+    ],
+    "gn-1869021": [
+      {"name":null,"center":[125.677457,39.189222],"radiusM":135.5,"source":"osm","ref":"way/372205898"},
+      {"name":null,"center":[125.665715,39.221874],"radiusM":116.7,"source":"osm","ref":"way/372205873"},
+      {"name":null,"center":[125.670246,39.209208],"radiusM":77.2,"source":"osm","ref":"way/372205887"},
+      {"name":null,"center":[125.666215,39.219435],"radiusM":78,"source":"osm","ref":"way/372205876"},
+      {"name":null,"center":[125.671928,39.21037],"radiusM":65.3,"source":"osm","ref":"relation/9459960"},
+      {"name":null,"center":[125.675729,39.195272],"radiusM":77.1,"source":"osm","ref":"way/372205890"},
+      {"name":null,"center":[125.668505,39.219928],"radiusM":88.2,"source":"osm","ref":"way/372229015"},
+      {"name":null,"center":[125.66943,39.20454],"radiusM":61.2,"source":"osm","ref":"way/681728981"},
+      {"name":null,"center":[125.671212,39.206755],"radiusM":77.3,"source":"osm","ref":"way/372205896"},
+      {"name":null,"center":[125.673708,39.205429],"radiusM":51.5,"source":"osm","ref":"way/372229016"}
+    ],
+    "gn-1869446": [],
+    "gn-1869577": [],
+    "gn-1870277": [],
+    "gn-1870413": [],
+    "gn-1870434": [],
+    "gn-1870648": [],
+    "gn-1870742": [],
+    "gn-1870883": [
+      {"name":null,"center":[125.751269,38.505082],"radiusM":30.6,"source":"osm","ref":"way/785798950"},
+      {"name":null,"center":[125.755025,38.506238],"radiusM":40.3,"source":"osm","ref":"way/790804279"},
+      {"name":"경암공원","center":[125.745807,38.504183],"radiusM":39.3,"source":"osm","ref":"way/1136223481"}
+    ],
+    "gn-1871484": [],
+    "gn-1871537": [],
+    "gn-1871859": [
+      {"name":"모란봉공원","center":[125.757986,39.043786],"radiusM":117.6,"source":"osm","ref":"relation/5504672"},
+      {"name":"중앙식물원","center":[125.822629,39.063786],"radiusM":83,"source":"osm","ref":"way/42404118"},
+      {"name":null,"center":[125.807294,39.073665],"radiusM":72.8,"source":"osm","ref":"way/366890458"},
+      {"name":"릉라인민유원지","center":[125.762227,39.032652],"radiusM":72.9,"source":"osm","ref":"relation/5148870"},
+      {"name":"평양민속공원","center":[125.82742,39.059292],"radiusM":188,"source":"osm","ref":"way/1472420069"},
+      {"name":null,"center":[125.763893,39.017564],"radiusM":64.5,"source":"osm","ref":"way/1220624476"},
+      {"name":null,"center":[125.777784,39.028261],"radiusM":70.9,"source":"osm","ref":"way/1370505324"}
+    ],
+    "gn-1871871": [
+      {"name":null,"center":[125.866391,39.248191],"radiusM":50.3,"source":"osm","ref":"way/1023924719"},
+      {"name":null,"center":[125.867817,39.234495],"radiusM":29.7,"source":"osm","ref":"way/578426755"}
+    ],
+    "gn-1871932": [
+      {"name":null,"center":[126.210473,38.124465],"radiusM":143.3,"source":"osm","ref":"way/403153490"},
+      {"name":null,"center":[126.217616,38.119007],"radiusM":187.4,"source":"osm","ref":"way/402783505"},
+      {"name":null,"center":[126.192657,38.118819],"radiusM":149.8,"source":"osm","ref":"way/402657059"},
+      {"name":null,"center":[126.200799,38.11909],"radiusM":89.1,"source":"osm","ref":"way/402657060"},
+      {"name":null,"center":[126.201641,38.113423],"radiusM":87.7,"source":"osm","ref":"way/402657053"},
+      {"name":null,"center":[126.205344,38.112319],"radiusM":82.6,"source":"osm","ref":"way/402657062"},
+      {"name":null,"center":[126.191928,38.116075],"radiusM":53.7,"source":"osm","ref":"way/402657054"},
+      {"name":null,"center":[126.204746,38.118109],"radiusM":63.7,"source":"osm","ref":"way/402657044"},
+      {"name":null,"center":[126.202821,38.116054],"radiusM":95.1,"source":"osm","ref":"way/402657055"},
+      {"name":null,"center":[126.187951,38.118851],"radiusM":39.4,"source":"osm","ref":"way/402657064"}
+    ],
+    "gn-1873014": [],
+    "gn-1873172": [],
+    "gn-1873757": [
+      {"name":null,"center":[125.399499,38.729785],"radiusM":35.8,"source":"osm","ref":"way/549546794"}
+    ],
+    "gn-1874533": [
+      {"name":null,"center":[125.660885,38.991946],"radiusM":140.6,"source":"osm","ref":"way/346055942"},
+      {"name":null,"center":[125.655365,38.992443],"radiusM":139.8,"source":"osm","ref":"way/346056643"},
+      {"name":"4.15소년백화원","center":[125.656149,39.016441],"radiusM":46.9,"source":"osm","ref":"way/42267763"},
+      {"name":null,"center":[125.678175,39.015421],"radiusM":64,"source":"osm","ref":"way/1067708424"},
+      {"name":null,"center":[125.654387,39.014218],"radiusM":46.6,"source":"osm","ref":"way/1180695767"},
+      {"name":null,"center":[125.676627,39.02772],"radiusM":44.3,"source":"osm","ref":"way/1047681583"},
+      {"name":null,"center":[125.684088,39.017135],"radiusM":44.2,"source":"osm","ref":"way/722856977"},
+      {"name":null,"center":[125.655951,39.016411],"radiusM":29.8,"source":"osm","ref":"way/1180695812"},
+      {"name":null,"center":[125.678766,39.02731],"radiusM":42.7,"source":"osm","ref":"way/1047681584"},
+      {"name":null,"center":[125.67843,39.025327],"radiusM":35.3,"source":"osm","ref":"way/1180768340"}
+    ],
+    "gn-1875060": [],
+    "gn-1875107": [],
+    "gn-1875506": [],
+    "gn-1875588": [],
+    "gn-1875632": [],
+    "gn-1876105": [
+      {"name":null,"center":[125.589087,38.937616],"radiusM":28.3,"source":"osm","ref":"way/1580295538"}
+    ],
+    "gn-1876124": [],
+    "gn-1876153": [
+      {"name":null,"center":[126.098202,39.140057],"radiusM":32.9,"source":"osm","ref":"way/543006468"}
+    ],
+    "gn-1876373": [
+      {"name":null,"center":[126.545792,37.983172],"radiusM":28.4,"source":"osm","ref":"way/1110058859"},
+      {"name":null,"center":[126.554597,37.961992],"radiusM":28.7,"source":"osm","ref":"way/1097589167"}
+    ],
+    "gn-1876401": [],
+    "gn-1876873": [],
+    "gn-1877030": [
+      {"name":null,"center":[127.659013,39.808811],"radiusM":36.9,"source":"osm","ref":"way/169914215"},
+      {"name":null,"center":[127.622474,39.844609],"radiusM":71.2,"source":"osm","ref":"way/170065327"},
+      {"name":null,"center":[127.665199,39.816998],"radiusM":28.5,"source":"osm","ref":"way/573683151"}
+    ],
+    "gn-1877046": [],
+    "gn-1877148": [],
+    "gn-1877449": [
+      {"name":null,"center":[127.520405,39.914811],"radiusM":101.9,"source":"osm","ref":"way/525655489"},
+      {"name":"함흥청년공원","center":[127.539497,39.917542],"radiusM":86.2,"source":"osm","ref":"way/170648427"},
+      {"name":"함흥본궁","center":[127.566899,39.870599],"radiusM":55.9,"source":"osm","ref":"way/242095460"}
+    ],
+    "gn-1877615": [
+      {"name":"해주식물원","center":[125.699101,38.036067],"radiusM":103.4,"source":"osm","ref":"way/117103889"},
+      {"name":"광석천공원","center":[125.717502,38.038385],"radiusM":66.7,"source":"osm","ref":"way/727035389"},
+      {"name":null,"center":[125.702949,38.042563],"radiusM":46.3,"source":"osm","ref":"way/1024098223"},
+      {"name":null,"center":[125.689837,38.036877],"radiusM":55.4,"source":"osm","ref":"way/1229853774"}
+    ],
+    "gn-1877872": [],
+    "gn-1878389": [],
+    "gn-1878458": [],
+    "gn-1879029": [],
+    "gn-1879487": [],
+    "gn-1879490": [],
+    "gn-1879544": [],
+    "gn-1879613": [
+      {"name":"칠성공원","center":[125.656272,39.619673],"radiusM":51.8,"source":"osm","ref":"way/278192861"},
+      {"name":null,"center":[125.665229,39.623599],"radiusM":40.6,"source":"osm","ref":"way/278643183"}
+    ],
+    "gn-1879672": [],
+    "gn-1879682": [],
+    "gn-1889792": [],
+    "gn-1950953": [],
+    "gn-2038854": [],
+    "gn-2038902": [],
+    "gn-2039589": [],
+    "gn-2039623": [],
+    "gn-2040480": [],
+    "gn-2040674": [],
+    "gn-2040893": [
+      {"name":null,"center":[124.408845,40.089488],"radiusM":50.1,"source":"osm","ref":"way/219892945"},
+      {"name":"鸭绿江风景名胜区","center":[124.390717,40.120056],"radiusM":35,"source":"osm","ref":"way/100658083"},
+      {"name":null,"center":[124.394967,40.110666],"radiusM":82.7,"source":"osm","ref":"way/1013609416"},
+      {"name":null,"center":[124.411194,40.100177],"radiusM":35.8,"source":"osm","ref":"way/1013609414"},
+      {"name":null,"center":[124.407153,40.103109],"radiusM":45,"source":"osm","ref":"way/1013609413"},
+      {"name":null,"center":[124.358056,40.088322],"radiusM":42.8,"source":"osm","ref":"way/1263308658"},
+      {"name":null,"center":[124.394803,40.127055],"radiusM":36.6,"source":"osm","ref":"way/100658085"},
+      {"name":null,"center":[124.395261,40.104247],"radiusM":40.5,"source":"osm","ref":"way/591169488"},
+      {"name":"文化广场","center":[124.381838,40.112576],"radiusM":28.2,"source":"osm","ref":"way/1217028821"}
+    ],
+    "gn-2040959": [],
+    "gn-2041137": [],
+    "gn-2041442": [
+      {"name":null,"center":[128.321014,41.797799],"radiusM":30.7,"source":"osm","ref":"way/1229166634"},
+      {"name":null,"center":[128.320005,41.795197],"radiusM":36,"source":"osm","ref":"way/1229166674"},
+      {"name":null,"center":[128.314312,41.795851],"radiusM":28.6,"source":"osm","ref":"way/1229166706"}
+    ],
+    "gn-2041533": [],
+    "gn-2041702": [],
+    "gn-2042249": [],
+    "gn-2042255": [],
+    "gn-2042267": [],
+    "gn-2042498": [
+      {"name":null,"center":[129.663749,41.719038],"radiusM":33.7,"source":"osm","ref":"way/1381826506"}
+    ],
+    "gn-2042500": [
+      {"name":"图们江公园","center":[129.848476,42.959427],"radiusM":84.2,"source":"osm","ref":"way/1018935479"},
+      {"name":null,"center":[129.850897,42.965148],"radiusM":66.8,"source":"osm","ref":"way/1576777083"},
+      {"name":null,"center":[129.84644,42.965815],"radiusM":35.7,"source":"osm","ref":"way/1307904898"}
+    ],
+    "gn-2042503": [],
+    "gn-2042645": [
+      {"name":"해안공원","center":[130.303217,42.239471],"radiusM":57.5,"source":"osm","ref":"way/388719119"},
+      {"name":null,"center":[130.305337,42.244514],"radiusM":62.4,"source":"osm","ref":"way/252942642"}
+    ],
+    "gn-2042704": [],
+    "gn-2042709": [],
+    "gn-2042718": [],
+    "gn-2042738": [],
+    "gn-2042893": [
+      {"name":null,"center":[126.273074,41.165621],"radiusM":35,"source":"osm","ref":"way/1454061270"}
+    ],
+    "gn-2042987": [],
+    "gn-2043335": [],
+    "gn-2043484": [],
+    "gn-2043531": [],
+    "gn-2043572": [
+      {"name":"강계청년공원유희장","center":[126.589892,40.975924],"radiusM":35.8,"source":"osm","ref":"way/756394584"},
+      {"name":null,"center":[126.589816,40.970971],"radiusM":38.6,"source":"osm","ref":"way/104767144"},
+      {"name":"강계체육공원","center":[126.592992,40.967121],"radiusM":59.4,"source":"osm","ref":"way/1014579737"},
+      {"name":null,"center":[126.58983,40.970943],"radiusM":36.2,"source":"osm","ref":"way/1460224162"}
+    ],
+    "gn-2043677": [
+      {"name":null,"center":[128.656637,40.322554],"radiusM":33.3,"source":"osm","ref":"way/533337041"}
+    ],
+    "gn-2043835": [],
+    "gn-2043837": [
+      {"name":null,"center":[128.176012,41.404702],"radiusM":87.1,"source":"osm","ref":"relation/7033442"},
+      {"name":"长白广场","center":[128.196922,41.410926],"radiusM":133.1,"source":"osm","ref":"way/669550237"},
+      {"name":null,"center":[128.177851,41.401376],"radiusM":29.3,"source":"osm","ref":"way/1017290875"},
+      {"name":null,"center":[128.175011,41.394674],"radiusM":42.4,"source":"osm","ref":"way/1027420179"}
+    ],
+    "gn-2043962": [],
+    "gn-2044050": [],
+    "gn-2044091": [
+      {"name":null,"center":[129.751013,42.439775],"radiusM":32.1,"source":"osm","ref":"way/1480734963"}
+    ],
+    "gn-2044489": [
+      {"name":null,"center":[126.882365,41.770149],"radiusM":79.6,"source":"osm","ref":"way/1479511585"}
+    ],
+    "gn-2044757": [
+      {"name":null,"center":[129.805253,41.78128],"radiusM":60.4,"source":"osm","ref":"way/104399756"},
+      {"name":null,"center":[129.79744,41.805384],"radiusM":72.9,"source":"osm","ref":"way/988192810"},
+      {"name":null,"center":[129.798059,41.784059],"radiusM":48.7,"source":"osm","ref":"way/1211674755"},
+      {"name":null,"center":[129.795398,41.7885],"radiusM":50.9,"source":"osm","ref":"way/389008955"}
+    ],
+    "gn-2045220": [],
+    "gn-2045311": [],
+    "gn-2055401": [],
+    "gn-2055638": []
+  }
+}

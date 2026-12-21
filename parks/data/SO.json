@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "country": "SO",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-12212406": [],
+    "gn-342803": [
+      {"name":null,"center":[45.768945,5.773722],"radiusM":118.8,"source":"osm","ref":"way/1157141030"},
+      {"name":null,"center":[45.761784,5.760416],"radiusM":32,"source":"osm","ref":"way/1157141034"}
+    ],
+    "gn-400769": [],
+    "gn-50672": [],
+    "gn-51228": [],
+    "gn-52078": [],
+    "gn-52407": [],
+    "gn-52867": [
+      {"name":null,"center":[44.536395,1.778564],"radiusM":158.7,"source":"osm","ref":"relation/12130091"},
+      {"name":null,"center":[44.535204,1.796762],"radiusM":103.2,"source":"osm","ref":"relation/12117467"},
+      {"name":null,"center":[44.53231,1.780842],"radiusM":80.1,"source":"osm","ref":"relation/12142826"},
+      {"name":null,"center":[44.537308,1.803215],"radiusM":54.3,"source":"osm","ref":"relation/12117464"},
+      {"name":null,"center":[44.536912,1.798113],"radiusM":61.9,"source":"osm","ref":"relation/12117466"},
+      {"name":null,"center":[44.548209,1.792262],"radiusM":34.4,"source":"osm","ref":"relation/12145681"},
+      {"name":null,"center":[44.537627,1.801544],"radiusM":32.7,"source":"osm","ref":"relation/12117463"}
+    ],
+    "gn-53157": [],
+    "gn-53654": [
+      {"name":"Xarunta Dalxiiska ee Degmada Dayniile","center":[45.271925,2.105101],"radiusM":279.9,"source":"osm","ref":"way/1558283056"},
+      {"name":null,"center":[45.311305,2.151699],"radiusM":110.1,"source":"osm","ref":"relation/12699602"},
+      {"name":null,"center":[45.303716,2.137003],"radiusM":108.7,"source":"osm","ref":"relation/12706094"},
+      {"name":null,"center":[45.258588,2.125451],"radiusM":97,"source":"osm","ref":"relation/12713100"},
+      {"name":null,"center":[45.407594,2.127379],"radiusM":124.3,"source":"osm","ref":"relation/12694940"},
+      {"name":null,"center":[45.316669,2.116998],"radiusM":171,"source":"osm","ref":"relation/12706460"},
+      {"name":null,"center":[45.273504,2.101435],"radiusM":126.2,"source":"osm","ref":"relation/12717521"},
+      {"name":null,"center":[45.332158,2.142819],"radiusM":131.4,"source":"osm","ref":"relation/12657718"},
+      {"name":null,"center":[45.312537,2.121434],"radiusM":116.4,"source":"osm","ref":"relation/12706469"},
+      {"name":null,"center":[45.307137,2.117513],"radiusM":126.9,"source":"osm","ref":"relation/12706461"}
+    ],
+    "gn-54225": [],
+    "gn-54715": [
+      {"name":null,"center":[42.547586,3.806995],"radiusM":57.1,"source":"osm","ref":"relation/18813743"}
+    ],
+    "gn-55671": [],
+    "gn-56055": [],
+    "gn-56166": [],
+    "gn-56335": [],
+    "gn-56399": [
+      {"name":null,"center":[42.740458,0.066163],"radiusM":69.6,"source":"osm","ref":"relation/12003241"},
+      {"name":null,"center":[42.726099,0.069473],"radiusM":38.8,"source":"osm","ref":"relation/12000303"},
+      {"name":null,"center":[42.73517,0.065369],"radiusM":43.6,"source":"osm","ref":"relation/12003245"},
+      {"name":null,"center":[42.742243,0.059053],"radiusM":46.2,"source":"osm","ref":"relation/12003239"},
+      {"name":null,"center":[42.726219,0.074643],"radiusM":31.2,"source":"osm","ref":"relation/12010159"}
+    ],
+    "gn-57289": [
+      {"name":"goroonka dhalinta","center":[44.040083,9.563883],"radiusM":33.5,"source":"osm","ref":"relation/10713505"}
+    ],
+    "gn-58831": [],
+    "gn-58933": [
+      {"name":null,"center":[48.468591,8.410269],"radiusM":32.8,"source":"osm","ref":"way/614562392"}
+    ],
+    "gn-59611": [
+      {"name":null,"center":[47.425339,6.79152],"radiusM":70.3,"source":"osm","ref":"way/881032343"}
+    ],
+    "gn-60019": [],
+    "gn-60149": [],
+    "gn-60809": [
+      {"name":null,"center":[42.983124,2.396018],"radiusM":99.2,"source":"osm","ref":"relation/14630688"},
+      {"name":null,"center":[42.987473,2.409598],"radiusM":75.6,"source":"osm","ref":"relation/14630684"},
+      {"name":null,"center":[42.981962,2.427891],"radiusM":78,"source":"osm","ref":"relation/14606218"},
+      {"name":null,"center":[42.992876,2.418489],"radiusM":124.9,"source":"osm","ref":"relation/14630698"},
+      {"name":null,"center":[42.959185,2.410716],"radiusM":105.9,"source":"osm","ref":"relation/14626841"},
+      {"name":null,"center":[42.965482,2.418766],"radiusM":83,"source":"osm","ref":"relation/14626846"},
+      {"name":null,"center":[42.976094,2.416663],"radiusM":60.9,"source":"osm","ref":"relation/14626820"},
+      {"name":null,"center":[42.998848,2.421525],"radiusM":80.9,"source":"osm","ref":"relation/14606216"},
+      {"name":null,"center":[42.996627,2.40308],"radiusM":55,"source":"osm","ref":"relation/14628161"},
+      {"name":null,"center":[42.978527,2.425398],"radiusM":106.2,"source":"osm","ref":"relation/14626851"}
+    ],
+    "gn-61360": [],
+    "gn-62691": [],
+    "gn-62788": [],
+    "gn-6311111": [
+      {"name":null,"center":[46.80348,6.783273],"radiusM":174.2,"source":"osm","ref":"way/1155181263"},
+      {"name":null,"center":[46.799961,6.778683],"radiusM":181.1,"source":"osm","ref":"way/1155181292"},
+      {"name":null,"center":[46.810776,6.767393],"radiusM":87.3,"source":"osm","ref":"way/1155181283"},
+      {"name":null,"center":[46.80154,6.755118],"radiusM":76.9,"source":"osm","ref":"way/1155181230"},
+      {"name":null,"center":[46.812445,6.760293],"radiusM":69.9,"source":"osm","ref":"way/1155181265"},
+      {"name":null,"center":[46.797747,6.752383],"radiusM":66.4,"source":"osm","ref":"way/1155181231"},
+      {"name":null,"center":[46.795178,6.753389],"radiusM":65.1,"source":"osm","ref":"way/1155181269"},
+      {"name":null,"center":[46.809979,6.762445],"radiusM":61.6,"source":"osm","ref":"way/1155181253"},
+      {"name":null,"center":[46.811768,6.765135],"radiusM":52.1,"source":"osm","ref":"way/1155181233"},
+      {"name":null,"center":[46.803308,6.764206],"radiusM":52.4,"source":"osm","ref":"way/1155181287"}
+    ],
+    "gn-6311126": [],
+    "gn-63400": [
+      {"name":null,"center":[46.222203,6.251817],"radiusM":77.1,"source":"osm","ref":"way/1157137122"},
+      {"name":null,"center":[46.236087,6.246924],"radiusM":39.7,"source":"osm","ref":"way/1157137129"}
+    ],
+    "gn-63571": [],
+    "gn-63689": [
+      {"name":null,"center":[45.578486,3.865137],"radiusM":46.6,"source":"osm","ref":"way/968822095"}
+    ],
+    "gn-63795": [],
+    "gn-63949": [],
+    "gn-64013": [
+      {"name":"Beerta Rays ( Colaad)","center":[49.18586,11.277703],"radiusM":63.6,"source":"osm","ref":"way/928888501"}
+    ],
+    "gn-64021": [
+      {"name":null,"center":[43.207474,9.94326],"radiusM":57,"source":"osm","ref":"way/1376167076"}
+    ],
+    "gn-64435": [],
+    "gn-64460": [
+      {"name":null,"center":[45.207112,4.757447],"radiusM":89.4,"source":"osm","ref":"relation/11843752"},
+      {"name":null,"center":[45.192133,4.756689],"radiusM":43.1,"source":"osm","ref":"way/858302148"}
+    ],
+    "gn-64536": [],
+    "gn-65170": [],
+    "gn-65785": [],
+    "gn-8045596": []
+  }
+}

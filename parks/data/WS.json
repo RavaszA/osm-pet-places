@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "country": "WS",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-4035413": [
+      {"name":"Samoa Conservation Society Nature Reserve","center":[-171.774195,-13.853419],"radiusM":255.5,"source":"osm","ref":"way/1453209807"},
+      {"name":"ChinaAid Friendship Park","center":[-171.766659,-13.82919],"radiusM":80.1,"source":"osm","ref":"way/1100743355"},
+      {"name":"Malaefatu Recreational Park Sogi","center":[-171.772451,-13.826994],"radiusM":37.4,"source":"osm","ref":"way/187583513"},
+      {"name":null,"center":[-171.751102,-13.838405],"radiusM":39.5,"source":"osm","ref":"way/1389938009"},
+      {"name":null,"center":[-171.74552,-13.829529],"radiusM":43.3,"source":"osm","ref":"way/723300938"},
+      {"name":"Moataa Rugby Club Grounds","center":[-171.745909,-13.834223],"radiusM":39.7,"source":"osm","ref":"way/723302950"},
+      {"name":"Mulinu'u Point Nature Reserve","center":[-171.781161,-13.815694],"radiusM":37.9,"source":"osm","ref":"way/1504253337"},
+      {"name":"Lalovaea Sisifos Nature Reserve","center":[-171.768862,-13.844787],"radiusM":38.8,"source":"osm","ref":"way/1408934798"}
+    ]
+  }
+}
