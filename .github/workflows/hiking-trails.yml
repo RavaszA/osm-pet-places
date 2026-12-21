@@ -1,0 +1,92 @@
+name: hiking-trails
+
+# Builds the hiking trails data (marked hiking routes from OpenStreetMap, ODbL) per country from Geofabrik extracts and commits it.
+# Manual only. Each region is downloaded, reduced to its hiking route relations and the .pbf is deleted at once (the runner disk is limited).
+on:
+  workflow_dispatch:
+    inputs:
+      group:
+        description: 'Region group (see scripts/regions.json); custom = use the list below'
+        type: choice
+        default: hu-gb
+        options:
+          - hu-gb
+          - europe
+          - americas
+          - rest
+          - custom
+      regions:
+        description: 'custom only: comma separated Geofabrik region paths, e.g. europe/hungary,europe/austria'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hiking-trails
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install osmium
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y osmium-tool
+
+      - name: Select regions
+        env:
+          GROUP: ${{ inputs.group }}
+          REGIONS: ${{ inputs.regions }}
+        run: |
+          set -euo pipefail
+          mkdir -p work/parts
+          curl -fsSL -A "osm-data-extract/1.0 (+https://github.com/${GITHUB_REPOSITORY})" -o work/index-v1-nogeom.json https://download.geofabrik.de/index-v1-nogeom.json
+          if [ "$GROUP" = "custom" ]; then
+            node scripts/list-regions.mjs --index work/index-v1-nogeom.json --regions "$REGIONS" > work/regions.tsv
+          else
+            node scripts/list-regions.mjs --index work/index-v1-nogeom.json --group "$GROUP" > work/regions.tsv
+          fi
+          cat work/regions.tsv
+
+      - name: Download and reduce each region
+        run: |
+          set -euo pipefail
+          while IFS=$'\t' read -r region url; do
+            echo "== $region"
+            curl -fsSL --retry 3 -A "osm-data-extract/1.0 (+https://github.com/${GITHUB_REPOSITORY})" -o work/download.osm.pbf "$url"
+            node scripts/build-hiking-trails.mjs --region "$region" --pbf work/download.osm.pbf --parts-dir work/parts --work-dir work/tmp
+            rm -rf work/download.osm.pbf work/tmp
+            sleep 5
+          done < work/regions.tsv
+
+      - name: Merge the parts into country files
+        run: |
+          set -euo pipefail
+          node scripts/build-hiking-trails.mjs --index work/index-v1-nogeom.json --parts-dir work/parts --extract-date "$(date -u +%F)"
+
+      - name: Commit
+        env:
+          GROUP: ${{ inputs.group }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/hiking-trails out/hiking-trails
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update hiking trails data ($GROUP)"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 10
+          done
+          echo "push failed" >&2
+          exit 1

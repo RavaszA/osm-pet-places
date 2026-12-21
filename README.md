@@ -166,3 +166,25 @@ node parks/scripts/build-parks.mjs --merge --parts-dir work/parts
 
 `parks/scripts/make-sample.mjs` writes a small synthetic OSM file (invented geometry) for trying the pipeline without a download.
 The scripts `parks/scripts/*.mjs` use only `scripts/pet-places-lib.mjs` (region index parsing) besides Node.js built-ins and `pg`.
+
+## Hiking trails
+
+Marked hiking routes (OpenStreetMap relations with `type=route` and `route=hiking`), one file per country: `data/hiking-trails/<CC>.json`, with a spot-check map per country in `out/hiking-trails/<CC>.html` (open it in a browser; the lines are drawn in the marking colour).
+
+File format:
+
+    { "version": 1, "country": "HU", "extractDate": "2026-12-21", "source": "OpenStreetMap (ODbL)",
+      "trails": [ [ref, color, network, name, refLabel, [[lon, lat], ...]], ... ] }
+
+- `ref` is `r<relation id>#<n>`: the OSM relation and the running number of the line inside it (deterministic). The list is sorted by `ref`.
+- `color` is the marking colour class: `blue`, `red`, `green`, `yellow` or `other`. It is the first known colour among the foreground part of `osmc:symbol` (third field, e.g. `blue:white:blue_bar` gives `blue`), its background part (second field) and the `colour` tag; anything else, or no marking, is `other`. The rule lives in one place: `TRAIL_COLOR_RULES` in `scripts/hiking-trails-lib.mjs`.
+- `network` is `iwn`, `nwn`, `rwn` or `lwn` when OSM has it, otherwise `null`; `name` and `refLabel` (the route's `ref` tag, e.g. `OKT`) may be `null`.
+- Each member way with no role, or the role `forward`, `backward` or `main`, becomes a separate line; a way that belongs to several routes is repeated for each route. Lines are simplified (Douglas-Peucker, 5 m), have 6 decimals and at most 500 points (longer ones are split, the pieces share an end point).
+
+How it is built: the `hiking-trails` workflow (Actions, run manually; choose a group such as `hu-gb`, `europe`, `americas`, `rest`, or `custom` with a region list) downloads each Geofabrik region, reduces it to its hiking route relations with `osmium tags-filter r/route=hiking`, deletes the download, merges the parts per country and commits the result. The same can be done locally:
+
+    node scripts/build-hiking-trails.mjs --country HU --pbf hungary-latest.osm.pbf --extract-date 2026-12-21
+
+Parameters (tolerance, maximum points per line, maximum name length) are in `scripts/hiking-trails-config.json`. The scripts need Node 22 and, for `--pbf` input, `osmium-tool`. Output is deterministic: the same input gives byte-identical files. A country file may not shrink to less than half of the previous one unless `--allow-shrink` is given.
+
+Data (c) OpenStreetMap contributors, available under the ODbL; the files here are a derived database and are shared under the same licence (share-alike).

@@ -1,0 +1,5 @@
+{
+  "simplifyToleranceM": 5,
+  "maxVertices": 500,
+  "maxNameLength": 80
+}
