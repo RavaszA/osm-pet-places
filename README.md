@@ -155,7 +155,14 @@ A very large city can be added or redone later without a full run: give `cities`
 only those cities are recomputed and patched into the existing `parks/data/<COUNTRY>.json` (all other cities stay as they are; a city that hits the timeout keeps its old circles), the html is regenerated and committed. Without `commit` a `cities` run is a trial
 that commits nothing. `statement-timeout` (seconds, default 900) is the limit of one PostGIS statement of a city; raise it for a huge city. Locally the same patch is `--merge --patch`.
 All parts of a country must be processed in the same (full) run (a file may not shrink to less than half without `--allow-shrink`). The workflow is independent of the other two.
-The city lists of the whole `europe` group (about 6,800 cities in 45 countries) were exported with a script of the data owner; the largest are DE (963), GB (804), FR (657), IT (598), ES (544), TR (417), PL (345).
+The city lists (31,993 cities in 210 countries, all in `parks/cities/`) were exported with a script of the data owner: the `europe` group has about 6,800 cities in 45 countries (the largest DE 963, GB 804, FR 657, IT 598, ES 544);
+the `americas` and `rest` groups add 165 countries (the largest IN 3,743, US 3,126, BR 2,278, CN 2,105, JP 1,217, RU 981).
+**Large countries.** A country that is one region and has more cities than `maxCitiesPerJob` (`parks/scripts/parks-config.json`, 1000: a job of 963 cities took 111 of the 350 minutes) is split by `plan` into several jobs
+(`shard` k of N, matrix entries `shard` / `shards`; the part file is `<region>--s<k>of<N>.json`): each job computes every N-th city (sorted by id), the parts are merged as usual. A run with `cities` is never sharded.
+**Split regions.** In `scripts/regions.json` the `split` regions are replaced by their sub-regions (the US state by state); such a sub-region holds only part of its country, so its job computes only the cities whose circle
+(radius + `exclusionBufferM`) meets the bounding box in the header of the downloaded file (`osmium fileinfo -j`; a header without a bounding box is an error). A city near a border is computed in the parts on both sides; the merge
+takes the union of the circles of all parts (one per `ref`, the larger radius wins), ranks them as usual and keeps at most `maxPerCity`. A city that hits the statement timeout in one part adds nothing from that part (a warning names it)
+and does not remove the circles of another part. If a job has more cities than `maxCitiesPerJob` and no shard, the build logs a warning.
 Locally (needs `osmium`, the Node dependency of `parks/package.json` and a PostGIS database whose name contains `scratch`, `tmp`, `temp` or `parks`):
 
 ```sh
@@ -164,6 +171,7 @@ node parks/scripts/build-parks.mjs --region europe/hungary --index index-v1.json
 node parks/scripts/build-parks.mjs --merge --parts-dir work/parts
 ```
 
+Tests: `node --test test/*.test.mjs` (the parks tests that import `build-parks.mjs` need `npm ci --prefix parks`; they are skipped without it).
 `parks/scripts/make-sample.mjs` writes a small synthetic OSM file (invented geometry) for trying the pipeline without a download.
 The scripts `parks/scripts/*.mjs` use only `scripts/pet-places-lib.mjs` (region index parsing) besides Node.js built-ins and `pg`.
 

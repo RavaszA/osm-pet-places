@@ -4,11 +4,14 @@
 //
 //   node parks/scripts/filter-regions.mjs --index work/index-v1.json --regions-file work/regions-all.tsv [--cities-dir parks/cities] [--only id1,id2] [--format matrix] > work/regions.tsv
 //     --only: a partial run: keep only the regions whose country city list contains one of these city ids (every id must be found in a kept region)
-//     --format matrix: one line of JSON {"include":[{"region","url","part"}]} (a GitHub Actions matrix) instead of the TSV lines
+//     --format matrix: one line of JSON {"include":[{"region","url","part"}]} (a GitHub Actions matrix) instead of the TSV lines.
+//       A country that is one region and has more cities than maxCitiesPerJob (parks-config.json) becomes several entries with "shard": k, "shards": N (and the shard in "part");
+//       the sub-regions of a split parent (scripts/regions.json) and the countries with several regions in the run are not sharded; a partial run (--only) is not sharded.
 import { readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseRegionIndex, parseAssignments, regionCountry, regionPartName } from '../../scripts/pet-places-lib.mjs';
+import { buildMatrix, splitParents } from './parks-lib.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -37,8 +40,9 @@ function main() {
   }
   if (!args.index || !args['regions-file']) throw new Error('Required: --index <index-v1.json> --regions-file <tsv>');
   const dir = args['cities-dir'] ?? path.join(__dirname, '..', 'cities');
-  const regionsJson = path.join(__dirname, '..', '..', 'scripts', 'regions.json');
-  const assign = parseAssignments(existsSync(regionsJson) ? JSON.parse(readFileSync(regionsJson, 'utf-8')).assign : {});
+  const regionsFile = path.join(__dirname, '..', '..', 'scripts', 'regions.json');
+  const regionsJson = existsSync(regionsFile) ? JSON.parse(readFileSync(regionsFile, 'utf-8')) : {};
+  const assign = parseAssignments(regionsJson.assign ?? {});
   const only = args.only ? args.only.split(',') : null;
   if (only && !/^[a-z0-9-]+(,[a-z0-9-]+)*$/.test(args.only)) throw new Error('--only must be comma-separated city ids: lowercase letters, digits, hyphens.');
   if (args.format !== undefined && args.format !== 'matrix') throw new Error('--format must be "matrix" (or omitted).');
@@ -51,8 +55,11 @@ function main() {
   if (keep.length === 0) throw new Error(only ? 'No region is left: none of the requested cities is in the selected regions.' : 'No region is left: there is no city list for the selected regions.');
   if (only) { const missing = only.filter((id) => !found.has(id)); if (missing.length) throw new Error(`City id(s) not found in the selected regions: ${missing.join(', ')}.`); }
   if (args.format === 'matrix') {
-    if (keep.length > 256) throw new Error(`${keep.length} regions exceed the GitHub matrix limit of 256.`);
-    console.log(JSON.stringify({ include: keep.map((k) => { const [region, url] = k.line.split('\t'); return { region, url, part: regionPartName(region) }; }) }));
+    const maxPerJob = JSON.parse(readFileSync(path.join(__dirname, 'parks-config.json'), 'utf-8')).maxCitiesPerJob;
+    const cityCount = (cc) => JSON.parse(readFileSync(path.join(dir, `${cc}.json`), 'utf-8')).length;
+    const matrix = buildMatrix(keep, { cityCount: only ? () => 0 : cityCount, maxPerJob, splitParentList: splitParents(regionsJson), partName: regionPartName });
+    if (matrix.include.length > 256) throw new Error(`${matrix.include.length} jobs (regions and shards) exceed the GitHub matrix limit of 256.`);
+    console.log(JSON.stringify(matrix));
     return;
   }
   for (const k of keep) console.log(k.line);

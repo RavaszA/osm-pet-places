@@ -5,6 +5,8 @@
 // (buffer, difference, maximum inscribed circle) is computed in PostGIS on TEMP tables of a scratch database (nothing is stored permanently).
 // No other geometry library is used.
 // Data: (c) OpenStreetMap contributors, ODbL - the output is a derived database.
+import { spawnSync } from 'node:child_process';
+
 export const ODBL_NOTICE = 'Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)';
 
 // ---------- classification ----------
@@ -399,19 +401,40 @@ export function ensureUniqueNames(circles) {
   return circles.map((c) => (c.name !== null && count.get(c.name) > 1 && !c.name.endsWith(`(${c.ref})`) ? { ...c, name: `${c.name} (${c.ref})` } : c));
 }
 
+/** The identity of a circle: its OSM `ref`; a circle without a ref is identified by its centre and radius. */
+export const circleKey = (c) => (c.ref ? `ref:${c.ref}` : `at:${c.center?.[0]},${c.center?.[1]}:${c.radiusM}`);
+
 /**
- * Merges the results of several region parts: per city the circles of all parts, one per `ref` (the larger radius wins),
- * largest area first, at most `maxPerCity`. @param {Record<string, object[]>[]} parts @returns Record<cityId, circles>
+ * Merges the results of several region parts (a city can come from more than one part, e.g. a city on the border of two US states):
+ * per city the union of the circles of all parts, one per circle (same `ref`, or without a ref the same centre and radius; for one `ref` the larger radius wins),
+ * largest area first, at most `maxPerCity`. A part in which the city is empty or missing adds nothing, so it never removes the circles of another part.
+ * @param {Record<string, object[]>[]} parts @returns Record<cityId, circles>
  */
 export function mergeParts(parts, maxPerCity) {
   const ids = [...new Set(parts.flatMap((p) => Object.keys(p)))].sort();
   const out = {};
   for (const id of ids) {
-    const byRef = new Map();
-    for (const p of parts) for (const c of p[id] ?? []) { const cur = byRef.get(c.ref); if (!cur || c.radiusM > cur.radiusM) byRef.set(c.ref, c); }
-    out[id] = ensureUniqueNames([...byRef.values()].sort(byAreaThenRef).slice(0, maxPerCity));
+    const byKey = new Map();
+    for (const p of parts) for (const c of p[id] ?? []) { const k = circleKey(c); const cur = byKey.get(k); if (!cur || c.radiusM > cur.radiusM) byKey.set(k, c); }
+    out[id] = ensureUniqueNames([...byKey.values()].sort(byAreaThenRef).slice(0, maxPerCity));
   }
   return out;
+}
+
+/**
+ * The city circles of the part files for mergeParts: a city that hit the statement timeout in a part has no usable result there (its empty list must not stand for
+ * "no park"), so it is left out of that part. @returns { circles: Record<cityId, circles>[], timedOut: Map<cityId, string[] regions> }
+ */
+export function partsForMerge(parts) {
+  const timedOut = new Map();
+  const circles = parts.map((p) => {
+    const o = {};
+    for (const [id, v] of Object.entries(p.cities)) {
+      if (v.stats?.timeout) { if (!timedOut.has(id)) timedOut.set(id, []); timedOut.get(id).push(p.region); } else o[id] = v.circles;
+    }
+    return o;
+  });
+  return { circles, timedOut };
 }
 
 /**
@@ -429,13 +452,13 @@ export function dedupeSharedParks(byCity, centers) {
   for (const id of Object.keys(byCity).sort()) {
     for (const c of byCity[id]) {
       const d = dist2(id, c);
-      const cur = owner.get(c.ref);
-      if (!cur || d < cur.d) owner.set(c.ref, { id, d });
+      const cur = owner.get(circleKey(c));
+      if (!cur || d < cur.d) owner.set(circleKey(c), { id, d });
     }
   }
   const out = {}; let dropped = 0;
   for (const [id, circles] of Object.entries(byCity)) {
-    out[id] = circles.filter((c) => { const keep = owner.get(c.ref).id === id; if (!keep) dropped++; return keep; });
+    out[id] = circles.filter((c) => { const keep = owner.get(circleKey(c)).id === id; if (!keep) dropped++; return keep; });
   }
   return { byCity: out, dropped };
 }
@@ -500,4 +523,93 @@ export function assertScratchDatabase(url) {
     throw new Error(`GUARD: "${name}" does not look like a scratch database - use a throw-away PostGIS database whose name contains scratch, tmp, temp or parks.`);
   }
   return name;
+}
+
+// ---------- split regions (bounding box) and sharding ----------
+
+/** Geofabrik regions that are cut into sub-regions (the `split` lists of all groups in scripts/regions.json). */
+export function splitParents(regionsJson) {
+  return [...new Set(Object.values(regionsJson?.groups ?? {}).flatMap((g) => g.split ?? []))].sort();
+}
+
+/** True when `region` is a sub-region of a split parent (e.g. north-america/us/california of north-america/us): its extract holds only part of its country. */
+export const isSplitRegion = (region, parents) => parents.some((p) => region.startsWith(`${p}/`));
+
+/**
+ * The bounding boxes of the header of `osmium fileinfo -j` output: header.boxes, each "(minLon,minLat,maxLon,maxLat)" or an array of four numbers.
+ * @returns {number[][]} [minLon, minLat, maxLon, maxLat] boxes; an error when there is none or one is unusable (no guessing).
+ */
+export function parsePbfBoxes(fileinfo) {
+  const raw = fileinfo?.header?.boxes;
+  if (!Array.isArray(raw) || raw.length === 0) throw new Error('The PBF header has no bounding box (osmium fileinfo header.boxes is empty), so the cities of this split region cannot be selected.');
+  return raw.map((b) => {
+    const nums = Array.isArray(b) ? b.map(Number) : String(b).replace(/[()\s]/g, '').split(',').map(Number);
+    if (nums.length !== 4 || !nums.every(Number.isFinite) || nums[0] > nums[2] || nums[1] > nums[3] || Math.abs(nums[1]) > 90 || Math.abs(nums[3]) > 90) {
+      throw new Error(`Unusable bounding box in the PBF header: ${JSON.stringify(b)}`);
+    }
+    return nums;
+  });
+}
+
+/** The bounding boxes of the header of a PBF (`osmium fileinfo -j`). */
+export function readPbfBoxes(pbf, run = spawnSync) {
+  const r = run('osmium', ['fileinfo', '-j', pbf], { encoding: 'utf-8', maxBuffer: 64 * 1024 * 1024 });
+  if (r.error?.code === 'ENOENT') throw new Error(`osmium was not found. Install: apt-get install -y osmium-tool, then run: osmium fileinfo -j ${pbf}`);
+  if (r.error) throw r.error;
+  if (r.status !== 0) throw new Error(`osmium failed (osmium fileinfo, exit code ${r.status}): ${String(r.stderr ?? '').trim()}`);
+  let info;
+  try { info = JSON.parse(r.stdout); } catch { throw new Error('osmium fileinfo -j printed no valid JSON.'); }
+  return parsePbfBoxes(info);
+}
+
+/**
+ * The cities that can touch a part of the world: a city counts when the circle of its radius plus `marginM` meets one of the boxes
+ * (equivalent to: its centre is in the box widened by radius + margin). A city on the border is therefore in the parts on both sides.
+ */
+export function citiesInBoxes(cities, boxes, marginM) {
+  return cities.filter((c) => {
+    const [w, s, e, n] = cityBbox(c, c.radiusM, marginM);
+    return boxes.some(([bw, bs, be, bn]) => w <= be && e >= bw && s <= bn && n >= bs);
+  });
+}
+
+/** "k/N" -> { k, n } (1 <= k <= n, both whole numbers). */
+export function parseShard(text) {
+  const m = /^([1-9][0-9]*)\/([1-9][0-9]*)$/.exec(String(text));
+  if (!m || Number(m[1]) > Number(m[2])) throw new Error('--shard must be k/N with 1 <= k <= N (whole numbers), e.g. 2/3.');
+  return { k: Number(m[1]), n: Number(m[2]) };
+}
+
+/** Shard k of n: cities sorted by id (deterministic), every n-th one starting with the k-th. The shards of one list are disjoint and together complete. */
+export function selectShard(cities, k, n) {
+  return [...cities].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)).filter((_, i) => i % n === k - 1);
+}
+
+/** The number of shards for `cityCount` cities with at most `maxPerJob` per job (1 = no sharding). */
+export function shardCount(cityCount, maxPerJob) {
+  if (!Number.isInteger(maxPerJob) || maxPerJob < 1) throw new Error('maxCitiesPerJob must be a positive whole number.');
+  return Math.max(1, Math.ceil(cityCount / maxPerJob));
+}
+
+/** The part file name (without .json) of a region; with a shard it carries it: <region part>--s<k>of<n>. */
+export const shardedPartName = (basePart, shard) => (shard ? `${basePart}--s${shard.k}of${shard.n}` : basePart);
+
+/**
+ * The job matrix of the plan: one entry per kept region {region, url, part}; a region that is the only region of its country and whose city list is longer than
+ * `maxPerJob` becomes several entries with `shard: k, shards: N` (and a part name with the shard). Split sub-regions are not sharded (the build selects their cities by bounding box);
+ * a country with several regions in the run is not sharded either. Entries without a shard are exactly the former ones.
+ * @param keep [{ line: "<region>\t<url>", country }] @param cityCount (country) => number of cities in its list
+ */
+export function buildMatrix(keep, { cityCount, maxPerJob, splitParentList = [], partName }) {
+  const perCountry = new Map();
+  for (const k of keep) perCountry.set(k.country, (perCountry.get(k.country) ?? 0) + 1);
+  const include = [];
+  for (const k of keep) {
+    const [region, url] = k.line.split('\t');
+    const base = { region, url, part: partName(region) };
+    const n = isSplitRegion(region, splitParentList) || perCountry.get(k.country) > 1 ? 1 : shardCount(cityCount(k.country), maxPerJob);
+    if (n === 1) { include.push(base); continue; }
+    for (let i = 1; i <= n; i++) include.push({ ...base, part: shardedPartName(base.part, { k: i, n }), shard: i, shards: n });
+  }
+  return { include };
 }

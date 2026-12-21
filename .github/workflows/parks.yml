@@ -4,7 +4,8 @@ name: parks
 # For every city of the chosen countries (parks/cities/<COUNTRY>.json) it finds the largest free circles inside public green areas,
 # away from roads, water, railways, schools, playgrounds, forests and private land.
 # plan:  lists the regions (a region of one country, or one assigned to a country in scripts/regions.json, that has a city list) as a job matrix;
-#        with "cities" only the regions whose country list holds one of those cities.
+#        with "cities" only the regions whose country list holds one of those cities. A country with more cities than maxCitiesPerJob (parks/scripts/parks-config.json)
+#        is split into shards (matrix entries with "shard" / "shards"); a sub-region of a split region (e.g. one US state) computes only the cities in its extract's bounding box.
 # build: one matrix job per region, each with its own PostGIS service (download -> filter -> one export -> feature table -> per-city PostGIS -> small part), at most 4 at a time.
 # merge: runs only if every build succeeded; merges the parts per country and commits parks/data/<COUNTRY>.json and parks/out/<COUNTRY>.html.
 #        Countries that are not in the run keep their files untouched.
@@ -105,7 +106,7 @@ jobs:
           if-no-files-found: error
 
   build:
-    name: build ${{ matrix.region }}
+    name: build ${{ matrix.region }}${{ matrix.shard && format(' ({0}/{1})', matrix.shard, matrix.shards) || '' }}
     needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 350
@@ -144,6 +145,7 @@ jobs:
         env:
           REGION: ${{ matrix.region }}
           URL: ${{ matrix.url }}
+          SHARD: ${{ matrix.shard && format('{0}/{1}', matrix.shard, matrix.shards) || '' }}
           CITIES: ${{ inputs.cities }}
           STATEMENT_TIMEOUT_S: ${{ inputs.statement-timeout }}
         run: |
@@ -159,6 +161,8 @@ jobs:
           fi
           ONLY=()
           if [ -n "$CITIES" ]; then ONLY=(--only "$CITIES"); echo "Trial run, only: $CITIES"; fi
+          SHARDARGS=()
+          if [ -n "$SHARD" ]; then SHARDARGS=(--shard "$SHARD"); echo "Shard: $SHARD"; fi
           mkdir -p work/parts
           curl -fsSL --retry 5 --retry-delay 30 --retry-connrefused -A "$USER_AGENT" -o work/index-v1.json "$INDEX_URL"
           # Memory monitor: every 2 s one line (used/available memory and the 3 largest processes by RSS), to see what grows before a shutdown.
@@ -174,7 +178,7 @@ jobs:
           curl -fsSL --retry 5 --retry-delay 60 --retry-connrefused -A "$USER_AGENT" -o work/download.osm.pbf "$URL"
           node --max-old-space-size=4096 parks/scripts/build-parks.mjs --region "$REGION" --index work/index-v1.json --pbf work/download.osm.pbf \
             --parts-dir work/parts --work-dir work/tmp --pg-url "$PARKS_DATABASE_URL" \
-            --statement-timeout "$STATEMENT_TIMEOUT_S" "${ONLY[@]}"
+            --statement-timeout "$STATEMENT_TIMEOUT_S" "${SHARDARGS[@]}" "${ONLY[@]}"
           rm -rf work/download.osm.pbf work/tmp
           kill "$MONITOR_PID" 2>/dev/null || true
 

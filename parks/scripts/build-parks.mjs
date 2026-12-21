@@ -3,14 +3,19 @@
 //
 //  1) REGION: one downloaded region (.pbf) -> a part file in --parts-dir (the large .pbf can be deleted afterwards)
 //     node parks/scripts/build-parks.mjs --region europe/hungary --index work/index-v1.json --pbf hungary-latest.osm.pbf --parts-dir work/parts --pg-url postgres://.../parks_scratch
-//       [--work-dir <dir>] [--only id1,id2] [--statement-timeout 300] [--city-seq-dir <dir>] [--cities-dir parks/cities] [--params parks/params.json]
+//       [--work-dir <dir>] [--only id1,id2] [--shard k/N] [--statement-timeout 300] [--city-seq-dir <dir>] [--cities-dir parks/cities] [--params parks/params.json]
 //     Steps: osmium tags-filter (green areas + excluding features) -> ONE `osmium export` of the whole filtered file (GeoJSON sequence, streamed) -> loaded once into an unlogged
 //     feature table of the scratch database with a GiST index (dropped at the end) -> per city: the features meeting the city's bounding box (the circle box + the exclusion buffer + 25 m,
 //     the same area the former per-city extract covered) -> classification -> PostGIS (TEMP tables) -> circles. No per-city osmium run: memory does not depend on the number of cities.
 //     --only: just these city ids (a small trial run; only [a-z0-9-] and commas). --statement-timeout <seconds> (default 300; 0 = none): a city whose PostGIS work takes longer is skipped
 //     (stats.timeout = 1, no circles) and the run goes on. Every city is logged: loaded areas/excluding features, WKT size, PostGIS time.
+//     A SPLIT region (a sub-region of a `split` parent in scripts/regions.json, e.g. north-america/us/california) holds only part of its country: only the cities whose circle (radius + exclusion
+//     buffer) meets the bounding box of the PBF header (osmium fileinfo) are computed; a header without a bounding box is an error. A city on a border is in the parts on both sides (merged by the union of the circles).
+//     --shard k/N: only every N-th city of the (id-sorted) list, starting with the k-th; the part file is <region part>--s<k>of<N>.json. The plan sets it for countries longer than maxCitiesPerJob (parks-config.json);
+//     a run without it warns when the region has more cities than that.
 //     --city-seq-dir keeps the per-city GeoJSON sequences (<id>.geojsonseq) for checks. (--batch and --strategy of the former extract-based version are ignored.)
-//  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html (per country: parts merged, a green area shared by cities kept once)
+//  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html (per country: parts merged, a green area shared by cities kept once; a city in several parts gets the union
+//     of their circles, ranked as usual, at most maxPerCity; a part in which the city timed out adds nothing and does not remove the circles of another part)
 //     node parks/scripts/build-parks.mjs --merge --parts-dir work/parts [--data-dir parks/data] [--out-dir parks/out] [--countries HU,GB] [--allow-shrink] [--patch]
 //     --patch: the parts hold only some cities (a --only run): ONLY those cities are replaced in the EXISTING data/<COUNTRY>.json, every other city stays byte for byte;
 //     a city that hit the statement timeout keeps its existing circles. A green area already held by an untouched city stays with it (the new city does not take it over).
@@ -28,6 +33,7 @@ import { parseRegionIndex, parseAssignments, regionCountry, regionPartName, REGI
 import {
   OSMIUM_FILTERS, classifyGeoJsonLines, computeCircles, cityBbox, mergeParts, dedupeSharedParks, buildCountryFile, renderCountryFile,
   validateParams, parseCityList, assertScratchDatabase, ODBL_NOTICE, isStatementTimeout, wktBytes,
+  splitParents, isSplitRegion, readPbfBoxes, citiesInBoxes, parseShard, selectShard, shardedPartName, partsForMerge,
   loadFeatureTable, dropFeatureTable, featureLinesInBox, FEATURE_TABLE,
 } from './parks-lib.mjs';
 import { renderParksHtml, suggestSpotChecks } from './parks-html.mjs';
@@ -117,7 +123,8 @@ async function regionMode(args) {
   const info = parseRegionIndex(JSON.parse(readFileSync(args.index, 'utf-8'))).get(region);
   if (!info) throw new Error(`Region ${region} is not in the Geofabrik index.`);
   const regionsFile = path.join(PARKS_DIR, '..', 'scripts', 'regions.json');
-  const assign = parseAssignments(existsSync(regionsFile) ? JSON.parse(readFileSync(regionsFile, 'utf-8')).assign : {});
+  const regionsJson = existsSync(regionsFile) ? JSON.parse(readFileSync(regionsFile, 'utf-8')) : {};
+  const assign = parseAssignments(regionsJson.assign ?? {});
   const country = regionCountry(info, assign.get(region)); // an assigned region (e.g. Ireland + Northern Ireland -> IE) uses that country's city list
   if (country === null) { console.warn(`Skipped: ${region} (it covers ${info.countries.length} countries: ${info.countries.join(',') || '-'}).`); return; }
   const citiesDir = args['cities-dir'] ?? path.join(PARKS_DIR, 'cities');
@@ -129,6 +136,16 @@ async function regionMode(args) {
     if (!ONLY_RE.test(args.only)) throw new Error('--only must be comma-separated city ids: lowercase letters, digits, hyphens.');
     const only = new Set(args.only.split(',')); cities = cities.filter((c) => only.has(c.id));
   }
+  const shard = args.shard === undefined ? null : parseShard(args.shard);
+  const maxPerJob = JSON.parse(readFileSync(path.join(__dirname, 'parks-config.json'), 'utf-8')).maxCitiesPerJob;
+  if (isSplitRegion(region, splitParents(regionsJson))) {
+    const boxes = readPbfBoxes(args.pbf);
+    const before = cities.length;
+    cities = citiesInBoxes(cities, boxes, params.exclusionBufferM);
+    console.log(`${region}: split region - ${cities.length} of ${before} cities of ${country} meet the PBF bounding box ${boxes.map((b) => `(${b.join(',')})`).join(' ')}.`);
+  }
+  if (cities.length > maxPerJob && !shard) console.warn(`WARNING ${region}: ${cities.length} cities in one job (more than maxCitiesPerJob ${maxPerJob}); use --shard k/N to split the work, the job may hit the time limit.`);
+  if (shard) { const all = cities.length; cities = selectShard(cities, shard.k, shard.n); console.log(`${region}: shard ${shard.k}/${shard.n}: ${cities.length} of ${all} cities.`); }
   const pgUrl = args['pg-url'] ?? process.env.PARKS_DATABASE_URL;
   if (!pgUrl) throw new Error('Required: --pg-url or PARKS_DATABASE_URL (a scratch PostGIS database).');
   assertScratchDatabase(pgUrl);
@@ -162,8 +179,8 @@ async function regionMode(args) {
     rmSync(filtered, { force: true });
   }
   mkdirSync(args['parts-dir'], { recursive: true });
-  const dest = path.join(args['parts-dir'], `${regionPartName(region)}.json`);
-  writeFileSync(dest, JSON.stringify({ region, country, cities: result }));
+  const dest = path.join(args['parts-dir'], `${shardedPartName(regionPartName(region), shard)}.json`);
+  writeFileSync(dest, JSON.stringify({ region, country, ...(shard ? { shard: `${shard.k}/${shard.n}` } : {}), cities: result }));
   const circles = Object.values(result).reduce((n, c) => n + c.circles.length, 0);
   const timedOut = Object.entries(result).filter(([, c]) => c.stats?.timeout).map(([id]) => id);
   console.log(`${region}: ${circles} circles in ${Object.keys(result).length} cities (${Math.round((Date.now() - started) / 1000)} s); part: ${dest}`);
@@ -208,7 +225,9 @@ export function buildCountry({ country, parts, cities, params, dataDir, outDir, 
     console.log(`${country}: patched ${patched.replaced.length} city(ies): ${patched.replaced.join(', ') || '-'}`);
     if (patched.replaced.length === 0) return null; // nothing to replace: the country's files stay untouched
   } else {
-    const merged = mergeParts(parts.map((p) => Object.fromEntries(Object.entries(p.cities).map(([id, v]) => [id, v.circles]))), params.maxPerCity);
+    const usable = partsForMerge(parts);
+    for (const [id, regions] of usable.timedOut) console.warn(`${country}: city ${id} hit the statement timeout in ${regions.join(', ')}${usable.circles.some((p) => id in p) ? ' - the circles of its other part(s) are kept, those of the timed-out part are missing' : ' - it has no circles'}`);
+    const merged = mergeParts(usable.circles, params.maxPerCity);
     for (const c of cities) merged[c.id] ??= [];
     const centers = new Map(cities.map((c) => [c.id, [c.lon, c.lat]]));
     ({ byCity, dropped } = dedupeSharedParks(merged, centers));

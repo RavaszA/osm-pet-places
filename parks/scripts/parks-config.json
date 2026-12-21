@@ -1,0 +1,4 @@
+{
+  "_comment": "Pipeline settings (not data parameters): the plan splits a country whose city list is longer than maxCitiesPerJob into this many equal shards, one build job each (a DE job of 963 cities took 111 of the 350 allowed minutes).",
+  "maxCitiesPerJob": 1000
+}
