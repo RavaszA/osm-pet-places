@@ -1,0 +1,28 @@
+{
+"version": 1,
+"country": "JM",
+"source": "OpenStreetMap (ODbL)",
+"extractDate": "2026-12-21",
+"places": [
+["n3777253341","pet_shop","Fabulous Pets",-77.031714,18.135056],
+["n4122426907","water","Water catchment in Holiday Hill",-76.541552,17.962267],
+["n4129648757","water","Spotlight Bar",-76.522516,17.960305],
+["n4129654508","water","Bar",-76.524338,17.960195],
+["n4134635887","water","Stand pipe",-76.524819,17.948216],
+["n4142137690","water","Stand pipe",-76.510103,17.941481],
+["n4152530104","water","Standpipe",-76.474876,17.930204],
+["n4155488154","water","Stand pipe",-76.493001,17.941059],
+["n4155488333","water","Stand pipe and gully and Gabi on basket",-76.486295,17.936813],
+["n4155488338","water","Franklin gully and Stand pipe",-76.488699,17.939446],
+["n4238011110","water","Blake's Water Store",-76.898057,17.961393],
+["n4285927790","water","CRM Jamaica",-78.135131,18.237725],
+["n4645631394","water","Rosemount Spring",-76.796995,18.222875],
+["n4860670832","water",null,-76.823635,18.001694],
+["n5164058521","pet_shop","Next to Nature",-76.770793,18.016516],
+["n5778032157","vet","Animalcare Portmore",-76.867482,17.97509],
+["w353902092","vet","Jamaica Society For the Prevention Of Cruelty To Animals",-76.79312,18.011864],
+["w370258379","pet_shop","East Port Farm & General Supplies",-76.451425,18.177916],
+["w375107737","pet_shop","Hobby Hut Pet Shop",-76.796719,18.020287],
+["w574568742","pet_shop","Alfred Fish Shop",-76.827518,17.999831]
+]
+}

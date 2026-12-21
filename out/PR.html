@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - PR</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Puerto Rico (PR)</h1>
+ <div>116 places, extract: 2026-12-21. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10067390535","pet_shop","Pet Ways Inc.",-66.002343,18.355185],["n10127277699","pet_shop","Pet's House",-66.063096,18.454321],["n10698094385","pet_shop","Petco",-66.034721,18.241703],["n10853996955","vet","Esperanza Riding Company",-65.486261,18.096811],["n11006798479","vet","Clínica Veterinaria del Pueblo",-66.291403,17.972171],["n11979564255","pet_shop","Petco",-66.109362,18.37424],["n12327038716","water",null,-65.704689,18.312693],["n12338117258","water",null,-66.002194,18.438413],["n12338117260","water",null,-66.002331,18.43666],["n12338117284","water",null,-66.003064,18.436729],["n12394983427","dog_park",null,-66.065685,18.446801],["n12474206694","water",null,-65.782727,18.303727],["n12593521336","water",null,-66.116425,18.286098],["n12593521337","water",null,-66.116406,18.292695],["n12754098271","pet_shop","PetSmart",-67.144539,18.209453],["n12798810242","water",null,-66.078874,18.440667],["n12844413201","pet_shop","Pet Xotic",-66.038854,18.450561],["n12844632101","grooming","The Paw-lour",-66.065928,18.446524],["n12865205901","pet_shop","Petspot",-66.06444,18.428193],["n12865217201","pet_shop","Petspot",-66.064442,18.428192],["n13118926882","pet_shop","Casa Agrícola El Poeta",-65.65634,18.340686],["n13176745582","vet","Hospital Veterinario Isla Verde",-66.038094,18.446826],["n13339128635","dog_waste",null,-66.155012,18.398176],["n13339128637","dog_waste",null,-66.157746,18.399627],["n13339128640","dog_waste",null,-66.154424,18.399924],["n13339128643","dog_waste",null,-66.154167,18.397652],["n13339128644","dog_waste",null,-66.154957,18.397527],["n13339128652","dog_waste",null,-66.155492,18.398896],["n13339128656","dog_waste",null,-66.155529,18.398283],["n13393658816","dog_waste",null,-66.155893,18.397354],["n13398927801","vet","Animedical",-66.040608,18.396427],["n13587476863","dog_waste",null,-66.331771,18.414431],["n13996142099","water",null,-66.046262,18.403909],["n13996159837","water",null,-66.046344,18.404035],["n14095447891","pet_shop","Puppy Love",-66.090194,18.374191],["n14095447893","grooming","Dog Wash",-66.090109,18.374311],["n14275152902","vet",null,-67.148838,18.21474],["n2607239307","pet_shop","Petco",-66.629252,17.998148],["n2727459393","pet_shop","Angel Pet Shop",-66.74554,18.437013],["n2727468433","vet","Arecibo Veterinary Clinic",-66.778571,18.486428],["n2993090225","vet","Clínica Veterinaria El Buen Pastor",-66.084073,18.456323],["n3013595584","pet_shop","PetSmart",-66.103785,18.407534],["n3413156849","pet_shop","Ready To Play",-66.062965,18.445366],["n3420302017","vet","Vet Center",-66.713993,18.47236],["n3471879542","vet","Veterianria Central",-66.06099,18.407372],["n3471879803","vet","Emergencias Veterinarias 24/7",-66.064451,18.407293],["n3586312993","vet","Hospital Veterinario",-66.068881,18.383239],["n4200405257","vet","Díaz Umpierre",-66.077306,18.367724],["n4225814424","pet_shop","Condado Grooming and Pet Care",-66.062258,18.449031],["n4232332817","pet_shop","D' Patitas",-66.104147,18.372218],["n4232351732","vet","Acupets",-66.10592,18.372273],["n4556164789","pet_shop","Ocean Wonders Inc.",-66.192215,18.370662],["n4608416398","vet","Miramar Animal Hospital",-66.084387,18.456469],["n4703745951","pet_shop","The Pet Corner",-66.040116,18.451867],["n4900118321","pet_shop","Petco",-66.042323,18.396116],["n4934736179","water","water faucet",-66.965195,18.418107],["n4941412022","vet","Animal Emergency Clinic 24 hrs",-66.067546,18.413212],["n5236697471","vet","Clinica Veterinaria",-65.719802,18.37867],["n5363785522","pet_shop","Rivera Aquarium Supply",-66.335089,18.144042],["n5413202650","pet_shop","Petco",-67.144372,18.443324],["n5951716169","pet_shop","Aguadilla Pet Shop",-67.150631,18.449332],["n5954793821","vet","Clinica Veterinaria Borinquen",-67.130345,18.439379],["n5985611344","vet","Clinica Veterinaria Dra. Benson",-67.153145,18.475009],["n6044048933","grooming","Edgar Grooming",-67.153216,18.460735],["n6763198983","vet","Gurabo Pet Hospital",-65.974446,18.254475],["n7078805827","pet_shop","PetSmart",-66.021686,18.248816],["n7725580171","vet","Centro Veterinario Dr. Elvin Reyes",-65.809441,18.144937],["n7741674177","pet_shop","PetSmart",-66.16259,18.422661],["n7741674179","vet","Banfield Pet Hospital",-66.162378,18.422689],["n7752602159","pet_shop","PetSmart",-65.927025,18.375236],["n7753918348","pet_shop","Isabela Pet Shop",-67.02508,18.469525],["n7795328416","pet_shop","Señorial Pet Shop",-66.066582,18.370682],["n8960790919","pet_shop","Colmado Livin & Pet Shop",-66.888995,18.288307],["n9522495314","vet","Veterinario Express",-66.095849,18.377836],["n9721495146","pet_shop","Just 4 Pets",-66.321413,18.412411],["n9797156413","vet","Veterinario Express",-66.161712,18.391759],["n9797199264","pet_shop","PetSmart",-66.189203,18.359957],["n9923250475","grooming","Apple Paws Pet Grooming",-65.900499,18.370387],["n9966426338","pet_shop","PetSmart",-66.771381,18.482539],["n9966671343","grooming","Hollywoof Grooming & Store",-66.8521,18.026898],["n9998121526","pet_shop","Diva Dogs Boutique",-66.540091,18.438297],["w1121067643","dog_park","Parque de Perros Doctor Luis R. Arana Morán",-66.815843,18.48363],["w1381658786","dog_park",null,-65.799086,18.085437],["w1463464436","dog_park","Metro Plaza Pet Park",-66.072271,18.450612],["w1481455647","dog_park",null,-66.331762,18.414414],["w1481462556","dog_park","Parque de Perros Arterial Hostos",-66.064892,18.431469],["w1525315817","vet","Clínica Veterinaria Fajardo",-65.687068,18.352927],["w1534006567","dog_park",null,-66.118706,18.365336],["w196598869","dog_park","Pet Park Condado",-66.072447,18.453767],["w202463176","pet_shop","PetSmart",-65.996805,18.396809],["w255591085","pet_shop","PetSmart",-66.06767,18.368983],["w279488372","vet","Hospital Veterinario Condado",-66.072816,18.454234],["w306744427","pet_shop","PetSmart",-65.673037,18.344171],["w308643120","vet","Clínica Veterinaria",-66.110272,18.366714],["w308668735","shelter","Refugio de Animales de Guaynabo",-66.115921,18.36761],["w339080024","vet","ABC Veterinary",-66.16918,18.38129],["w358994696","vet","Hospital Veterinario",-66.055835,18.451626],["w366727449","vet","Hospital Veterinario El Señorial",-66.066503,18.369805],["w404321209","vet","Clínica Veterinaria Gardenville",-66.120445,18.394489],["w404321412","pet_shop","Lucky Pet",-66.121012,18.395531],["w422893313","pet_shop","Aquarium Specialties",-66.029601,18.3697],["w524990371","pet_shop",null,-66.890218,18.290651],["w528232479","vet","Clinic Animal",-65.692398,18.353136],["w528417683","grooming","Canovanas Dog Grooming",-65.914235,18.375997],["w528417711","vet","Veterinary Care Center",-65.913497,18.376019],["w529486783","vet","Clínica Veterinaria Dr. Alverio",-65.976424,18.171284],["w529683100","pet_shop","Centro Agricola Candelero",-65.821468,18.107762],["w530052640","vet","Veterinario Express Salinas",-66.291553,17.975307],["w530370618","vet","Ponce Animal Hospital",-66.600221,18.024815],["w531474975","shelter","Santuario de Animales de Barranquitas",-66.307696,18.197877],["w531476096","pet_shop","Ciales Pet Shop",-66.468313,18.33512],["w533685109","pet_shop",null,-66.175796,18.442406],["w539067931","vet","Clinica Veterinaria Y Acupuntura Animal",-66.001098,18.232231],["w539311282","pet_shop","PetSmart",-66.638759,17.994468],["w601408990","vet","Centro de Bienestar Animal",-66.112292,18.443662],["w629941664","dog_park",null,-66.035412,18.397595]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":9,"vet":37,"pet_shop":42,"grooming":6,"shelter":2,"dog_friendly":0,"water":11,"dog_waste":9}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

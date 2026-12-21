@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - HN</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Honduras (HN)</h1>
+ <div>76 places, extract: 2026-12-21. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10112426107","vet","Pa too animal",-88.033323,14.156069],["n10200158351","pet_shop","Economascotas",-87.224385,14.053061],["n10578080641","vet","Clínica y Farmacia Veterinaria Soto Puerto",-86.219569,14.670555],["n11738197669","vet","El Mundo de las Mascotas",-87.219642,14.092826],["n11893100029","shelter","Roatan Operation Animal Rescue",-86.376871,16.386669],["n11897278988","vet","Animal Care Veterinary Clinic",-86.467044,16.348948],["n11897286841","vet",null,-86.505543,16.324167],["n11965085473","water",null,-87.218805,14.089463],["n12201035282","vet","Agrovet Gaitán",-85.558746,15.083332],["n13060817074","vet","My Little Pet",-88.774247,14.766719],["n13192586766","vet","Clínica Veterinaria Agrocci",-88.775582,14.759889],["n13192688482","vet","Mascotas Felices",-88.780529,14.769563],["n13192847743","vet","Clínica Veterinaria Monte Moriah",-88.775948,14.772774],["n13336225035","vet","Veterinaria Fereira",-87.222718,14.090235],["n13342665747","pet_shop",null,-87.206382,14.107848],["n13409812739","pet_shop","Agropecuaria Asilo",-88.153834,15.409865],["n13410397958","vet","Agroveterinaria Ortega",-88.155022,15.411045],["n13418459199","vet","Roma Pets",-88.192781,15.359535],["n13546013771","vet",null,-88.154948,15.411294],["n13546013775","vet",null,-88.15496,15.411756],["n13738902101","water","Represa Patuca",-84.949175,15.336521],["n14092246201","water",null,-88.028074,15.530487],["n2646579303","water","Tanque de Agua",-86.869987,15.757115],["n3102988043","pet_shop","Happy Pets",-87.229252,14.055663],["n3116621284","pet_shop","El Canario",-87.182116,14.099444],["n3121133275","pet_shop","Kandal's Pet Boutique",-87.18707,14.101432],["n3134308431","pet_shop","Pet Shop",-88.029257,15.530403],["n3179147861","vet","Veterinaria Arca de Noe",-88.034513,15.50061],["n4058941608","pet_shop","Lucas Pet Shop",-87.044254,14.162775],["n4177165766","vet","Centro Médico Veterinario",-87.633933,14.456584],["n4182002682","vet","Agro-Veterinaria",-87.990357,15.316892],["n4192168676","vet","Salud Animal",-88.03173,15.501329],["n4199696679","vet","Clínica Veterinaria Erazo",-87.451531,15.784592],["n4204951294","pet_shop","El Canario",-87.200354,14.097527],["n4204951295","pet_shop","Zoo Land",-87.20028,14.097508],["n4205228526","vet","Pet Clinic",-86.788757,15.779528],["n4226761221","water","Tanque Agua / Merendón",-88.062772,15.508356],["n4654098989","vet",null,-89.154403,14.839192],["n4718609889","water","Pequenito rio (en el sentero de mapa del parque)",-88.663475,14.5431],["n4718610189","water",null,-88.661752,14.548169],["n4810247223","water","Chichicazapa",-86.227157,14.624611],["n4906958271","pet_shop","Solo Para Mascotas",-87.644118,14.458954],["n5084767587","pet_shop","El Canario",-87.220515,14.063007],["n5359948421","water","Rmp Carga Corozál",-86.685427,15.7772],["n5379372935","water","ADEC",-88.03403,14.156512],["n5480533323","water",null,-86.892848,16.097836],["n5652662424","pet_shop","Agrocomercial Copán y Urgente Xpress",-87.214026,15.598543],["n5652676223","pet_shop","Agrocomercial Copán # 1",-87.213892,15.598937],["n5677956021","water","Oficina Regional del SANAA, Olanchito, Yoro.",-86.564198,15.481642],["n641083367","water","SANAA",-87.206561,14.092317],["n6823767993","vet",null,-86.893555,16.101562],["n6864865491","water",null,-88.65793,14.557347],["n6864875190","water",null,-88.65838,14.559606],["n6864880585","water",null,-88.650846,14.562686],["n6864880586","water",null,-88.662604,14.545805],["n6864880587","water",null,-88.670463,14.547763],["n6970176785","vet","Jasper's Shelter",-86.893455,16.101717],["n9099603390","pet_shop","Flora y Fauna",-88.193672,15.659954],["n9418703025","vet","Animal Kingdom",-86.53798,16.32293],["n9586872829","pet_shop","Guau Wow",-87.101344,14.008638],["w1216761890","vet","Hospital Veterinario UNAG",-85.833773,14.823933],["w320752658","vet","Clínica Veterinaria Noleyra",-87.207989,14.097182],["w417978359","vet","Veterinaria Gonzales",-88.015097,15.499341],["w419321995","vet","Veterinaria Gonzales",-88.015867,15.516961],["w419514378","pet_shop","Super Mascota",-88.037367,15.497879],["w419735263","vet","Animal Center",-88.030412,15.553441],["w419740385","vet","Animal Center",-88.017534,15.558544],["w420621730","vet","San Francisco de Asis",-88.043717,15.508582],["w420644775","vet",null,-88.042541,15.494028],["w420829772","vet",null,-88.042803,15.4965],["w420910022","vet",null,-87.181653,14.065774],["w421160812","vet","Bernardo's Veterinary Hospital",-87.188771,14.103529],["w421173096","vet","Clínica Veterinaria",-87.184846,14.098932],["w483082411","vet","K-Nine",-87.645839,14.454301],["w619851031","dog_park",null,-88.004229,15.466699],["w919600721","vet","Medical Vet",-87.636958,14.453412]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":1,"vet":39,"pet_shop":17,"grooming":0,"shelter":1,"dog_friendly":0,"water":18,"dog_waste":0}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

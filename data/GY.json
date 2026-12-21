@@ -1,0 +1,26 @@
+{
+"version": 1,
+"country": "GY",
+"source": "OpenStreetMap (ODbL)",
+"extractDate": "2026-12-21",
+"places": [
+["n10298703010","vet","NB Veterinary Services",-58.129034,6.816636],
+["n1046904833","water",null,-57.137375,5.888258],
+["n1053298493","vet",null,-57.16561,6.010788],
+["n1070724254","pet_shop","Pet Shop",-57.136119,5.898073],
+["n2670849439","water","Wisrock water plant",-58.330723,5.983815],
+["n4085897307","vet","Pets 2000",-58.132922,6.820302],
+["n4512085791","water","Everpure",-58.274384,6.027384],
+["n4512095394","water","Everpure",-58.274319,6.027063],
+["n4512095692","water","Everpure",-58.308218,6.003807],
+["n5231066117","water",null,-58.09119,6.819416],
+["n599686725","pet_shop",null,-58.155958,6.810483],
+["n648206278","vet","Veterinary Surgery Clinic",-58.131449,6.8087],
+["n689685816","water","Guyana Water Inc Filling Station",-58.184533,6.800476],
+["n712202800","water",null,-58.162346,6.804073],
+["n774171543","water","Jus' Water",-58.169165,6.784127],
+["n774171596","water","Jus' Water",-58.136658,6.813564],
+["n916054273","vet","Animal Health Center",-58.158264,6.804462],
+["w404441340","vet","Tropical Outdoors",-58.161197,6.812244]
+]
+}

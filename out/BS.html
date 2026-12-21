@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - BS</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Bahamas (BS)</h1>
+ <div>28 places, extract: 2026-12-21. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10980698367","grooming","Pawfection",-77.313711,25.062339],["n11494900569","water",null,-77.321323,25.086179],["n11703983808","water",null,-77.350618,25.0635],["n11703991047","water",null,-78.737567,26.513262],["n11704084087","water",null,-77.351271,25.064599],["n11704269901","water",null,-77.337215,25.069954],["n11704280678","water",null,-76.705626,25.454209],["n12051811570","water",null,-78.667088,26.508755],["n13397039208","water",null,-79.206315,25.418318],["n13397039289","water",null,-79.205493,25.423818],["n13397039328","water",null,-79.206472,25.42046],["n3437956993","vet","Island Veterinary Clinic",-77.061203,26.535851],["n3500086493","water",null,-75.769065,23.504746],["n4105818467","vet","Animal Clinic",-77.340541,25.060045],["n4122060385","vet","Caribbean Veterinary",-77.060675,26.539342],["n4346620220","pet_shop","Modernistic Garden and Pet",-77.38531,25.018198],["n6141265611","water",null,-78.621444,26.519327],["n8247959988","water",null,-77.467108,25.048719],["n8262113200","water",null,-78.600031,26.554698],["n8988681960","pet_shop","Jordie's",-78.699341,26.521648],["n9139967430","vet","Freeport Veterinary Hospital",-78.657696,26.521374],["n9705503286","vet",null,-77.31401,25.071111],["w1113045081","shelter","Bahamas Humane Society",-77.360125,25.075936],["w205489060","pet_shop","G.B. Pet Supermarket",-78.699366,26.544093],["w375219695","vet","Marathon Veterinary Clinic",-77.323828,25.056527],["w387270415","shelter","Humane Society of Grand Bahama",-78.67796,26.550485],["w654595432","vet","Caribbean Veterinary Health & Healing Centre",-78.704172,26.542545],["w676935525","vet","Bahamas Department of Marine Resources",-77.401213,25.023143]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":0,"vet":8,"pet_shop":3,"grooming":1,"shelter":2,"dog_friendly":0,"water":14,"dog_waste":0}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - PA</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Panama (PA)</h1>
+ <div>142 places, extract: 2026-12-21. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10195528655","vet","Clinica veterinaria Apolo",-80.444156,7.960777],["n10807503069","water",null,-82.450963,8.433604],["n11144919805","vet","Clínica Veterinaria Pet Services",-80.36289,8.511462],["n11392547869","water",null,-80.149903,8.606766],["n11889359729","pet_shop","American Pets",-79.56039,8.969635],["n11937855663","water",null,-82.450177,8.430565],["n11964839651","pet_shop","Melo Pet & Garden",-79.485373,9.018489],["n11970563634","vet","Clínica Veterinaria Villamarq",-80.359712,8.517913],["n12036518169","pet_shop","La Granja Boqueteña",-82.431682,8.75068],["n12106643119","vet","Veterinaria Del Sur Panamá",-79.418657,9.063129],["n12113289498","pet_shop","Melo",-79.417479,9.042435],["n12123073650","vet","Veterinaria K-Nino",-79.527279,9.01126],["n12128817267","pet_shop","Melo",-79.525682,8.999552],["n12132436715","pet_shop","Black Dog",-79.467839,9.01623],["n12135012420","grooming","Wash Clean",-79.476799,9.0149],["n12211236295","vet","Veteriana Plaza Tocumen",-79.423162,9.060381],["n12231786764","water",null,-79.389345,9.064778],["n12231786784","water",null,-79.389571,9.063679],["n12465593735","vet","CEVET",-79.526103,8.994468],["n12492494302","water",null,-79.591598,8.997525],["n12492499001","water",null,-79.591458,8.997562],["n12498798091","water",null,-79.528606,8.97156],["n12512704601","water",null,-82.430847,8.769114],["n12529582301","water",null,-79.390494,9.063131],["n12532716601","water",null,-79.552161,8.974091],["n12532726501","water",null,-79.551674,8.97419],["n12595847601","pet_shop","Pets Beauty Salon",-79.531253,8.977762],["n12626803557","grooming","Von Fuster",-79.51979,8.978192],["n12702148923","pet_shop","Melo Pet & Garden | Centennial Plaza",-79.530569,9.029372],["n12739294990","vet","Clínica Veterinaria Pitty Pinto",-79.443115,9.063657],["n12949926797","pet_shop","F Petgarden",-82.449729,8.426658],["n13140241726","water",null,-79.390997,9.061829],["n13704360901","pet_shop","Black Dog",-79.52927,8.974256],["n14024979101","water","Agua filtrada",-79.386059,9.067816],["n14136455101","vet","Clínica Veterinaria Vetcon",-82.419854,8.447421],["n14174533701","pet_shop","American Pets",-79.518278,8.98369],["n14322227904","vet","Hospital Veterinario 24h",-79.52243,9.024999],["n14345926701","pet_shop","American Pets",-79.527272,8.975874],["n14443115125","vet","Clínica Veterinaria Agro El Fortal, S.A.",-80.359029,8.52007],["n14449639194","vet","Coclé Vet Center",-80.35641,8.517198],["n14449651087","pet_shop","American Pets",-80.357521,8.515143],["n2312105482","vet",null,-82.859629,8.27228],["n2351683383","water",null,-79.38717,9.06691],["n3061931609","water",null,-79.528127,8.953588],["n3061932541","water",null,-79.528081,8.953926],["n3697077643","pet_shop","melo",-79.51639,8.97539],["n3875335967","vet","Clínica Veterinaria",-79.715333,8.925586],["n3876753370","vet",null,-79.709428,8.925682],["n3877178893","pet_shop","Melo y Cía",-79.706882,8.92791],["n3882450218","vet","Clínica y Almacén Veterinario",-79.699662,8.926041],["n3897169463","vet","Clínica Veterinaria Brasil",-79.445572,9.046366],["n3906974706","vet","Veterinaria",-79.36316,9.102976],["n4122428290","vet","Lulus",-79.525372,8.994445],["n4122430391","vet","Kelev Pets",-79.526516,8.996076],["n4123826789","vet",null,-79.525555,8.99445],["n4194175892","vet",null,-80.427871,7.958813],["n4458449594","pet_shop","Oh My Pet",-79.450639,9.051547],["n4458478896","pet_shop","Melo Pet & Garden",-79.449234,9.050202],["n4672328893","water",null,-79.854398,8.556331],["n4704393164","pet_shop","Melo Pet & Garden",-79.497714,9.015887],["n4704393165","vet","Veterinaria Melo Pet & Garden",-79.497544,9.016225],["n4716410987","water",null,-79.546505,8.98534],["n4804818926","pet_shop","Melo Pet and Shop",-82.42295,8.445977],["n4971432025","water",null,-82.240784,9.339719],["n4972828521","water",null,-82.24698,9.342635],["n5286728973","pet_shop","Puppy Pet",-79.570347,9.005727],["n5410221109","pet_shop","Suprecel",-82.424625,8.431387],["n5427625843","pet_shop","Melo",-79.523255,9.074283],["n5515047556","grooming","Mr. Dog Panamá",-82.432107,8.427705],["n5772327600","water",null,-79.385833,9.070343],["n5865912514","pet_shop","empresa melo",-79.482803,9.038578],["n5902873349","pet_shop","Melo Pet & Garden | La Doña",-79.371549,9.104498],["n6154592612","pet_shop","Subasta Ganadera Veragüense",-80.868285,8.078607],["n6154592613","pet_shop","Subasta Ganadera de Veraguas",-80.86867,8.077199],["n6263743099","water",null,-79.559728,9.315714],["n6386009288","vet","Don Henry",-82.425495,8.432668],["n7195269852","pet_shop","Melo Pet & Garden",-80.362738,8.508512],["n7490552010","vet","Veterinarius",-80.97628,8.10527],["n7530062945","vet","Veterinaria Fenix",-79.673635,8.946543],["n7697234636","vet","San Francisco de Asís",-80.9831,8.095358],["n7697563406","vet","Animal Health",-80.983714,8.096285],["n7703975206","vet","Clínica Veterinaria de Gracia",-80.981031,8.096486],["n7718927669","vet","De Gracia",-80.976805,8.096123],["n8016903664","vet","Petrocelli",-80.9739,8.110063],["n8019755338","vet","Pet Town",-80.985933,8.094858],["n8243956345","pet_shop","Agro-Mascotas",-80.957768,8.111274],["n8377040614","vet","Vetlab",-80.979466,8.095356],["n8486774618","water",null,-80.989714,7.851373],["n8486775618","water",null,-80.98613,8.098945],["n8486780317","water",null,-80.989672,7.851856],["n8754137255","pet_shop","Melo",-80.968925,8.103649],["n9362621617","vet","Aguilar",-80.539141,8.242895],["n9709520717","vet","Centro Veterinario Panamá",-79.482175,9.019197],["n9885965764","dog_waste",null,-79.506165,8.997451],["n9885965765","water",null,-79.506403,8.997646],["n9886098419","water",null,-79.508372,9.000443],["n9886098431","water",null,-79.509398,9.000683],["r21105197","pet_shop","Melo",-82.425148,8.42998],["w1221764299","dog_park",null,-79.525862,8.990613],["w1280185072","pet_shop","Melo Pet & Garden",-79.522265,9.025046],["w1280942750","vet","Animals Life",-79.527282,8.999309],["w1284716185","vet","Veterinaria La Penta",-79.541351,9.009452],["w1292545282","vet","Pet Club Veterinary Clinic",-79.523185,9.017551],["w1310967253","dog_park",null,-79.466083,9.013277],["w1312525822","vet","Clínica Veterinaria Happy Pets",-79.508665,9.030724],["w1388077066","dog_park","perros grandes",-79.580755,9.002851],["w1388077067","dog_park","Perros chicos",-79.580733,9.002695],["w1469510876","vet","Hospital veterinario Felix",-79.67355,8.946549],["w179076774","pet_shop","Melo Pet & Garden",-79.56117,8.969063],["w251818636","pet_shop","Prado",-82.642154,8.782863],["w369298648","pet_shop","Melo Pet & Garden",-79.501038,8.994216],["w382356725","pet_shop","Portumascota",-79.511347,8.991209],["w382548125","pet_shop","Melo Pet & Garden",-79.521896,8.989214],["w382609639","vet","Clínica y Farmacia Veterinaria San José #2",-82.432438,8.781894],["w383619565","pet_shop","Mascotas Y Jardines de Boquete",-82.432934,8.777791],["w383673645","vet",null,-79.915086,8.541925],["w383680583","vet","VETS",-79.910259,8.540075],["w384035672","vet","Clínica Vet Help",-79.778769,8.887663],["w384891648","vet","Veterinario Dr. Medina",-79.701866,8.929068],["w384900350","vet","Mega Vet",-79.518033,8.982259],["w385183962","vet","Hospital Veterinario Dr. Medina",-79.809878,8.855163],["w385345189","vet","Acro-Veterinario Chunc",-79.787341,8.876487],["w385345710","pet_shop","Melo Pet and Garden",-79.500618,8.993542],["w385466254","pet_shop","Melo",-79.77155,8.888521],["w385927854","grooming","Legally Pet",-79.530153,9.00141],["w386399232","pet_shop","American Pets",-79.503698,8.996801],["w386399234","pet_shop","American Pez",-79.503186,8.99666],["w386410610","vet","Vets",-79.505061,8.990285],["w386688973","vet","Dr. Gonzales Veteranio Servicios",-80.987494,8.088681],["w387243447","vet",null,-79.556881,8.993733],["w387391786","pet_shop","LiftMaster",-82.428328,8.424262],["w387425149","vet","Huesitos Pets",-79.525122,8.995979],["w388918714","vet","Vets | Condado del Rey",-79.529762,9.039262],["w389106846","pet_shop","Melo Pet & Garden",-79.882382,9.338495],["w391073099","vet","Melo S.A.",-82.422674,8.42978],["w469771552","vet",null,-80.273008,7.772658],["w575690048","dog_park","Parque para Perros",-79.527458,8.975569],["w727349768","vet","Veterinaria Benji",-79.525501,9.01206],["w752348366","vet","Agroveterinaria",-80.664252,8.11315],["w801991954","vet","Saint Francis",-82.43014,8.425251],["w834058358","vet","Complejo Hospitalario Veterinario Corozal",-79.569497,8.988624],["w853927208","vet","Clínica Veterinaria Villamarq",-80.349207,8.520182]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":5,"vet":60,"pet_shop":43,"grooming":4,"shelter":0,"dog_friendly":0,"water":29,"dog_waste":1}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>
