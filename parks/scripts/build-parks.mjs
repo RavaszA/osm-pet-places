@@ -11,7 +11,7 @@
 //     (stats.timeout = 1, no circles) and the run goes on. Every city is logged: loaded areas/excluding features, WKT size, PostGIS time.
 //     A SPLIT region (a sub-region of a `split` parent in scripts/regions.json, e.g. north-america/us/california) holds only part of its country: only the cities whose circle (radius + exclusion
 //     buffer) meets the bounding box of the PBF header (osmium fileinfo) are computed; a header without a bounding box is an error. A city on a border is in the parts on both sides (merged by the union of the circles).
-//     --shard k/N: only every N-th city of the (id-sorted) list, starting with the k-th; the part file is <region part>--s<k>of<N>.json. The plan sets it for countries longer than maxCitiesPerJob (parks-config.json);
+//     --shard k/N: only every N-th city of the (id-sorted) list, starting with the k-th; the part file is <region part>--s<k>of<N>.json. The plan sets it for countries longer than maxCitiesPerJob (or their maxCitiesPerJobByCountry entry, parks-config.json);
 //     a run without it warns when the region has more cities than that.
 //     --city-seq-dir keeps the per-city GeoJSON sequences (<id>.geojsonseq) for checks. (--batch and --strategy of the former extract-based version are ignored.)
 //  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html (per country: parts merged, a green area shared by cities kept once; a city in several parts gets the union
@@ -33,7 +33,7 @@ import { parseRegionIndex, parseAssignments, regionCountry, regionPartName, REGI
 import {
   OSMIUM_FILTERS, classifyGeoJsonLines, computeCircles, cityBbox, mergeParts, dedupeSharedParks, buildCountryFile, renderCountryFile,
   validateParams, parseCityList, assertScratchDatabase, ODBL_NOTICE, isStatementTimeout, wktBytes,
-  splitParents, isSplitRegion, readPbfBoxes, citiesInBoxes, parseShard, selectShard, shardedPartName, partsForMerge,
+  splitParents, isSplitRegion, readPbfBoxes, citiesInBoxes, parseShard, selectShard, shardedPartName, partsForMerge, maxCitiesFor,
   loadFeatureTable, dropFeatureTable, featureLinesInBox, FEATURE_TABLE,
 } from './parks-lib.mjs';
 import { renderParksHtml, suggestSpotChecks } from './parks-html.mjs';
@@ -137,14 +137,14 @@ async function regionMode(args) {
     const only = new Set(args.only.split(',')); cities = cities.filter((c) => only.has(c.id));
   }
   const shard = args.shard === undefined ? null : parseShard(args.shard);
-  const maxPerJob = JSON.parse(readFileSync(path.join(__dirname, 'parks-config.json'), 'utf-8')).maxCitiesPerJob;
+  const maxPerJob = maxCitiesFor(JSON.parse(readFileSync(path.join(__dirname, 'parks-config.json'), 'utf-8')), country);
   if (isSplitRegion(region, splitParents(regionsJson))) {
     const boxes = readPbfBoxes(args.pbf);
     const before = cities.length;
     cities = citiesInBoxes(cities, boxes, params.exclusionBufferM);
     console.log(`${region}: split region - ${cities.length} of ${before} cities of ${country} meet the PBF bounding box ${boxes.map((b) => `(${b.join(',')})`).join(' ')}.`);
   }
-  if (cities.length > maxPerJob && !shard) console.warn(`WARNING ${region}: ${cities.length} cities in one job (more than maxCitiesPerJob ${maxPerJob}); use --shard k/N to split the work, the job may hit the time limit.`);
+  if (cities.length > maxPerJob && !shard) console.warn(`WARNING ${region}: ${cities.length} cities in one job (more than the limit of ${maxPerJob} for ${country}, parks-config.json); use --shard k/N to split the work, the job may hit the time limit.`);
   if (shard) { const all = cities.length; cities = selectShard(cities, shard.k, shard.n); console.log(`${region}: shard ${shard.k}/${shard.n}: ${cities.length} of ${all} cities.`); }
   const pgUrl = args['pg-url'] ?? process.env.PARKS_DATABASE_URL;
   if (!pgUrl) throw new Error('Required: --pg-url or PARKS_DATABASE_URL (a scratch PostGIS database).');

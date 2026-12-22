@@ -4,7 +4,7 @@ name: parks
 # For every city of the chosen countries (parks/cities/<COUNTRY>.json) it finds the largest free circles inside public green areas,
 # away from roads, water, railways, schools, playgrounds, forests and private land.
 # plan:  lists the regions (a region of one country, or one assigned to a country in scripts/regions.json, that has a city list) as a job matrix;
-#        with "cities" only the regions whose country list holds one of those cities. A country with more cities than maxCitiesPerJob (parks/scripts/parks-config.json)
+#        with "cities" only the regions whose country list holds one of those cities. A country with more cities than maxCitiesPerJob (or its maxCitiesPerJobByCountry entry; parks/scripts/parks-config.json)
 #        is split into shards (matrix entries with "shard" / "shards"); a sub-region of a split region (e.g. one US state) computes only the cities in its extract's bounding box.
 # build: one matrix job per region, each with its own PostGIS service (download -> filter -> one export -> feature table -> per-city PostGIS -> small part), at most 4 at a time.
 # merge: runs only if every build succeeded; merges the parts per country and commits parks/data/<COUNTRY>.json and parks/out/<COUNTRY>.html.

@@ -5,7 +5,7 @@
 //   node parks/scripts/filter-regions.mjs --index work/index-v1.json --regions-file work/regions-all.tsv [--cities-dir parks/cities] [--only id1,id2] [--format matrix] > work/regions.tsv
 //     --only: a partial run: keep only the regions whose country city list contains one of these city ids (every id must be found in a kept region)
 //     --format matrix: one line of JSON {"include":[{"region","url","part"}]} (a GitHub Actions matrix) instead of the TSV lines.
-//       A country that is one region and has more cities than maxCitiesPerJob (parks-config.json) becomes several entries with "shard": k, "shards": N (and the shard in "part");
+//       A country that is one region and has more cities than maxCitiesPerJob (or its maxCitiesPerJobByCountry entry, parks-config.json) becomes several entries with "shard": k, "shards": N (and the shard in "part");
 //       the sub-regions of a split parent (scripts/regions.json) and the countries with several regions in the run are not sharded; a partial run (--only) is not sharded.
 import { readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
@@ -55,9 +55,9 @@ function main() {
   if (keep.length === 0) throw new Error(only ? 'No region is left: none of the requested cities is in the selected regions.' : 'No region is left: there is no city list for the selected regions.');
   if (only) { const missing = only.filter((id) => !found.has(id)); if (missing.length) throw new Error(`City id(s) not found in the selected regions: ${missing.join(', ')}.`); }
   if (args.format === 'matrix') {
-    const maxPerJob = JSON.parse(readFileSync(path.join(__dirname, 'parks-config.json'), 'utf-8')).maxCitiesPerJob;
+    const { maxCitiesPerJob: maxPerJob, maxCitiesPerJobByCountry: maxPerJobByCountry } = JSON.parse(readFileSync(path.join(__dirname, 'parks-config.json'), 'utf-8'));
     const cityCount = (cc) => JSON.parse(readFileSync(path.join(dir, `${cc}.json`), 'utf-8')).length;
-    const matrix = buildMatrix(keep, { cityCount: only ? () => 0 : cityCount, maxPerJob, splitParentList: splitParents(regionsJson), partName: regionPartName });
+    const matrix = buildMatrix(keep, { cityCount: only ? () => 0 : cityCount, maxPerJob, maxPerJobByCountry, splitParentList: splitParents(regionsJson), partName: regionPartName });
     if (matrix.include.length > 256) throw new Error(`${matrix.include.length} jobs (regions and shards) exceed the GitHub matrix limit of 256.`);
     console.log(JSON.stringify(matrix));
     return;

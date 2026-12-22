@@ -1,14 +1,14 @@
 // node --test test/*.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
+import { mkdtempSync, writeFileSync, mkdirSync, readFileSync, existsSync, readdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   parsePbfBoxes, readPbfBoxes, citiesInBoxes, parseShard, selectShard, shardCount, shardedPartName, buildMatrix, splitParents, isSplitRegion,
-  mergeParts, partsForMerge, circleKey, dedupeSharedParks,
+  mergeParts, partsForMerge, circleKey, dedupeSharedParks, maxCitiesFor, parseCityList,
 } from '../parks/scripts/parks-lib.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -207,4 +207,59 @@ test('parks-config.json and regions.json are consistent with the plan', () => {
   const cfg = JSON.parse(readFileSync(path.join(ROOT, 'parks/scripts/parks-config.json'), 'utf-8'));
   assert.ok(Number.isInteger(cfg.maxCitiesPerJob) && cfg.maxCitiesPerJob >= 1);
   assert.deepEqual(splitParents(JSON.parse(readFileSync(path.join(ROOT, 'scripts/regions.json'), 'utf-8'))), ['north-america/us']);
+});
+
+// ---- per-country city limit ----
+const realConfig = () => JSON.parse(readFileSync(path.join(ROOT, 'parks/scripts/parks-config.json'), 'utf-8'));
+const realCities = (cc) => parseCityList(JSON.parse(readFileSync(path.join(ROOT, 'parks/cities', `${cc}.json`), 'utf-8')));
+const countries = () => readdirSync(path.join(ROOT, 'parks/cities')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
+const realMatrix = (keep, cfg) => buildMatrix(keep, { cityCount: (cc) => realCities(cc).length, maxPerJob: cfg.maxCitiesPerJob, maxPerJobByCountry: cfg.maxCitiesPerJobByCountry, partName }).include;
+
+test('maxCitiesFor: the own override, else the global value; positive whole numbers only', () => {
+  const cfg = { maxCitiesPerJob: 1000, maxCitiesPerJobByCountry: { CA: 60 } };
+  assert.equal(maxCitiesFor(cfg, 'CA'), 60);
+  assert.equal(maxCitiesFor(cfg, 'DE'), 1000);
+  assert.equal(maxCitiesFor({ maxCitiesPerJob: 1000 }, 'CA'), 1000);
+  assert.equal(maxCitiesFor(cfg, 'constructor'), 1000, 'inherited properties are not overrides');
+  assert.equal(maxCitiesFor({ maxCitiesPerJob: 1000, maxCitiesPerJobByCountry: Object.create({ CA: 1 }) }, 'CA'), 1000);
+  for (const bad of [0, -1, 1.5, '60', null, undefined, NaN]) {
+    assert.throws(() => maxCitiesFor({ maxCitiesPerJob: 1000, maxCitiesPerJobByCountry: { CA: bad } }, 'CA'), /maxCitiesPerJobByCountry\.CA/, String(bad));
+    assert.throws(() => maxCitiesFor({ maxCitiesPerJob: bad }, 'DE'), /maxCitiesPerJob/, String(bad));
+  }
+});
+
+test('the real config splits CA into 5 disjoint and complete shards', () => {
+  const m = realMatrix([entry('north-america/canada', 'CA')], realConfig());
+  assert.deepEqual(m.map((x) => [x.shard, x.shards, x.part]), [1, 2, 3, 4, 5].map((k) => [k, 5, `north-america__canada--s${k}of5`]));
+  const cities = realCities('CA');
+  assert.equal(cities.length, 297);
+  const ids = m.flatMap((x) => selectShard(cities, x.shard, x.shards).map((c) => c.id));
+  assert.equal(ids.length, 297);
+  assert.deepEqual([...new Set(ids)].sort(), cities.map((c) => c.id).sort());
+});
+
+test('every other country has the same shard count as with the global limit alone', () => {
+  const cfg = realConfig();
+  const others = countries().filter((cc) => cc !== 'CA');
+  assert.ok(others.length > 200);
+  for (const cc of others) assert.equal(maxCitiesFor(cfg, cc), cfg.maxCitiesPerJob, cc);
+  for (const cc of others) {
+    const n = shardCount(realCities(cc).length, cfg.maxCitiesPerJob);
+    assert.equal(realMatrix([entry(`x/${cc.toLowerCase()}`, cc)], cfg).length, n, cc);
+  }
+});
+
+test('buildCountry: the 5 CA shard parts give one complete CA file', async (t) => {
+  let buildCountry;
+  try { ({ buildCountry } = await import('../parks/scripts/build-parks.mjs')); } catch (e) { t.skip(`build-parks.mjs needs the pg package (npm ci --prefix parks): ${e.message}`); return; }
+  const dir = mkdtempSync(path.join(tmpdir(), 'parks-merge-ca-'));
+  const cities = realCities('CA');
+  const parts = [1, 2, 3, 4, 5].map((k) => ({
+    region: 'north-america/canada', country: 'CA', shard: `${k}/5`,
+    cities: Object.fromEntries(selectShard(cities, k, 5).map((c) => [c.id, { circles: [circle(`way/${c.id}`, 30, 5000, [c.lon, c.lat])], stats: {} }])),
+  }));
+  const r = buildCountry({ country: 'CA', parts, cities, params: { maxPerCity: 5 }, dataDir: path.join(dir, 'data'), outDir: path.join(dir, 'out'), allowShrink: false });
+  assert.deepEqual(Object.keys(r.file.cities), cities.map((c) => c.id).sort());
+  assert.ok(Object.entries(r.file.cities).every(([id, l]) => l.length === 1 && l[0].ref === `way/${id}`));
+  assert.equal(r.stats.circles, 297);
 });

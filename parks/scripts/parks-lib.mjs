@@ -591,23 +591,36 @@ export function shardCount(cityCount, maxPerJob) {
   return Math.max(1, Math.ceil(cityCount / maxPerJob));
 }
 
+/**
+ * The city limit of one job for a country: its own entry in `maxCitiesPerJobByCountry`, else the global `maxCitiesPerJob` (the parks-config.json fields).
+ * @throws if the applicable value is not a positive whole number
+ */
+export function maxCitiesFor({ maxCitiesPerJob, maxCitiesPerJobByCountry = {} }, country) {
+  const own = Object.hasOwn(maxCitiesPerJobByCountry, country);
+  const max = own ? maxCitiesPerJobByCountry[country] : maxCitiesPerJob;
+  if (!Number.isInteger(max) || max < 1) throw new Error(`${own ? `maxCitiesPerJobByCountry.${country}` : 'maxCitiesPerJob'} must be a positive whole number.`);
+  return max;
+}
+
 /** The part file name (without .json) of a region; with a shard it carries it: <region part>--s<k>of<n>. */
 export const shardedPartName = (basePart, shard) => (shard ? `${basePart}--s${shard.k}of${shard.n}` : basePart);
 
 /**
  * The job matrix of the plan: one entry per kept region {region, url, part}; a region that is the only region of its country and whose city list is longer than
- * `maxPerJob` becomes several entries with `shard: k, shards: N` (and a part name with the shard). Split sub-regions are not sharded (the build selects their cities by bounding box);
+ * its limit (`maxPerJobByCountry`, else `maxPerJob`; see maxCitiesFor) becomes several entries with `shard: k, shards: N` (and a part name with the shard). Split sub-regions are not sharded (the build selects their cities by bounding box);
  * a country with several regions in the run is not sharded either. Entries without a shard are exactly the former ones.
  * @param keep [{ line: "<region>\t<url>", country }] @param cityCount (country) => number of cities in its list
+ * @param maxPerJobByCountry optional { <country>: limit } overrides of maxPerJob
  */
-export function buildMatrix(keep, { cityCount, maxPerJob, splitParentList = [], partName }) {
+export function buildMatrix(keep, { cityCount, maxPerJob, maxPerJobByCountry, splitParentList = [], partName }) {
+  const limits = { maxCitiesPerJob: maxPerJob, maxCitiesPerJobByCountry: maxPerJobByCountry };
   const perCountry = new Map();
   for (const k of keep) perCountry.set(k.country, (perCountry.get(k.country) ?? 0) + 1);
   const include = [];
   for (const k of keep) {
     const [region, url] = k.line.split('\t');
     const base = { region, url, part: partName(region) };
-    const n = isSplitRegion(region, splitParentList) || perCountry.get(k.country) > 1 ? 1 : shardCount(cityCount(k.country), maxPerJob);
+    const n = isSplitRegion(region, splitParentList) || perCountry.get(k.country) > 1 ? 1 : shardCount(cityCount(k.country), maxCitiesFor(limits, k.country));
     if (n === 1) { include.push(base); continue; }
     for (let i = 1; i <= n; i++) include.push({ ...base, part: shardedPartName(base.part, { k: i, n }), shard: i, shards: n });
   }

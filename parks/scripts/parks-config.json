@@ -1,4 +1,5 @@
 {
-  "_comment": "Pipeline settings (not data parameters): the plan splits a country whose city list is longer than maxCitiesPerJob into this many equal shards, one build job each (a DE job of 963 cities took 111 of the 350 allowed minutes).",
-  "maxCitiesPerJob": 1000
+  "_comment": "Pipeline settings (not data parameters): the plan splits a country whose city list is longer than maxCitiesPerJob into this many equal shards, one build job each (a DE job of 963 cities took 111 of the 350 allowed minutes). maxCitiesPerJobByCountry overrides the limit per country code, for a slow extract (CA: about 45 min of download/filter/load plus about 2.4 min per city).",
+  "maxCitiesPerJob": 1000,
+  "maxCitiesPerJobByCountry": { "CA": 60 }
 }
