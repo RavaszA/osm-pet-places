@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - LA</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Laos (LA)</h1>
+ <div>54 places, extract: 2026-12-22. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10277798998","water",null,102.335582,19.303059],["n10300092086","vet","SB Vet Animal Clinic",102.616172,17.901305],["n10300133087","vet","Keospert Vetinary Clinic",102.546414,18.016157],["n10302668552","vet","Veterinary Clinic International Veterinary Center",102.590905,17.970514],["n10313188449","water",null,102.519447,20.94983],["n10591120708","pet_shop",null,100.104591,20.332686],["n10685145143","water",null,102.213965,19.86794],["n10685145145","water",null,102.213925,19.867156],["n10696253469","water",null,102.455741,18.954144],["n10696253470","water",null,102.456117,18.953633],["n11752437769","water",null,105.823241,15.108657],["n11763368472","water",null,102.135246,19.888563],["n12402817648","vet",null,102.132512,19.878256],["n13008865302","water",null,107.562968,14.704742],["n13520792076","water",null,103.646426,19.792579],["n13927757497","pet_shop",null,102.148812,19.888501],["n1904290479","shelter","Lao Conservation Trust for Wildlife",102.593878,18.370909],["n2587583700","water",null,103.460108,19.327221],["n2608711209","vet","ດຣ.ຄຳແດງ",102.616652,17.931305],["n3057276047","water",null,105.95494,17.052084],["n3605210822","pet_shop","Khouvieng Center",102.618579,17.960284],["n3630434245","pet_shop","Clever Dog",102.616236,17.926933],["n3679002574","pet_shop","Zaza Pet Mania",102.619783,17.964136],["n3698547690","vet","iVet Center",102.6237,17.964643],["n3750608965","vet","ຄລີນິກ ແຄຣສັດລຽງ ສາຂາ Ⅲ",102.586674,17.979635],["n3858698039","vet","International Veterinary Center",102.58792,17.970034],["n4414953898","pet_shop",null,102.618384,17.960453],["n4568585290","pet_shop",null,105.946153,15.010314],["n4623130490","water",null,105.779184,15.10851],["n4658636765","pet_shop","Vija",102.62159,17.962898],["n4691674590","pet_shop",null,102.475811,18.562028],["n5234776026","water",null,100.410292,20.280409],["n5265546021","water",null,102.448574,18.943415],["n5329591823","pet_shop",null,102.472788,17.976223],["n5564142121","water",null,102.60628,17.966675],["n5796271853","vet",null,105.866974,15.115429],["n5797513153","water",null,102.195145,19.88356],["n5881177819","vet","ໂຮງໝໍ ປິ່ນປົວສັດ",102.79291,18.125423],["n6053973791","pet_shop",null,102.604337,17.975622],["n6279000205","vet","Animal Doctors International",102.618873,17.944008],["n6325361004","water",null,104.439574,17.96949],["n6353355384","water",null,101.074837,17.504809],["n6353356988","water",null,101.17999,17.525379],["n6353357400","water",null,101.1819,17.494106],["n6353358289","water",null,101.392764,17.688666],["n6354531038","water",null,101.867446,19.482933],["n6959048495","water",null,102.608377,20.570272],["n6960059101","water",null,102.674654,20.710546],["n6965779185","water",null,101.375275,21.182251],["n6965779285","water",null,101.393707,21.191047],["n7042863938","water",null,101.966825,20.710601],["n7161671885","water",null,101.076377,17.499372],["n7273558386","water",null,104.841183,17.651856],["n7276035785","water",null,104.370542,17.785448]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":0,"vet":11,"pet_shop":11,"grooming":0,"shelter":1,"dog_friendly":0,"water":31,"dog_waste":0}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

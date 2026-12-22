@@ -1,0 +1,22 @@
+{
+"version": 1,
+"country": "BT",
+"source": "OpenStreetMap (ODbL)",
+"extractDate": "2026-12-22",
+"places": [
+["n10187940817","water",null,90.65606,27.214381],
+["n10242149242","vet","Gesarling RNRRc",89.893655,26.913032],
+["n10242205040","water",null,89.920705,26.918038],
+["n11937052203","vet","Mongar Veterinary Hospital",91.237427,27.275212],
+["n11955429480","vet","Serzhong Gewog Livestock and Agriculture Office",90.539449,26.890885],
+["n11958516263","water",null,89.297256,27.430516],
+["n4440054990","water",null,89.535476,27.517007],
+["n7735689395","vet","National Veterinary Hospital",89.625582,27.478363],
+["w1061327605","dog_park","Children Park",90.506883,27.502322],
+["w1156710200","vet","Animal Quarantine Center",90.481975,26.871699],
+["w1156711079","vet","Regional Veterinary Hospital Gelephu",90.493502,26.883989],
+["w1156747143","vet",null,90.270242,26.864149],
+["w444879058","vet","Veterinary Hospital and Satellite Laboratory",89.384809,26.859191],
+["w986145858","vet","District Veterinary Hospital",89.869777,27.569208]
+]
+}

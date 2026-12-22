@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - ZW</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Zimbabwe (ZW)</h1>
+ <div>104 places, extract: 2026-12-22. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10759262061","water","Community Borehole",31.014811,-17.952412],["n10796930231","water","Community Borehole",31.01482,-17.952414],["n11225162931","water",null,31.203493,-16.168255],["n11225174546","water",null,31.201838,-16.166925],["n12419949094","vet","Greystone Park Veterinary Surgery",31.121791,-17.73988],["n12851040601","pet_shop","Pampered Pets",31.08784,-17.759914],["n13135845736","vet","Parklands Veterinary Surgery",28.619084,-20.145054],["n13504082736","vet","Mat-South Vertinary Offices",28.99984,-20.928052],["n13900795601","water","Chinhoyi Water Treatment Plant",30.195313,-17.379661],["n14087908038","dog_waste",null,28.600313,-20.192166],["n2122283998","vet",null,29.682679,-16.822222],["n2798853483","vet",null,30.215779,-20.711332],["n2861729577","vet","Cattle Dip",31.188429,-19.687536],["n2952374917","vet","Chisipite Veterinary Surgery",31.126461,-17.774617],["n2972915045","water","Handpump Borehole",31.430411,-20.308294],["n3419397315","water",null,30.936804,-17.800198],["n3419432701","water",null,30.934052,-17.803827],["n3419483407","water",null,30.934145,-17.796978],["n3419491019","water",null,30.921392,-17.805163],["n3419491038","water",null,30.919889,-17.80689],["n3419648494","water",null,30.924254,-17.806472],["n3421230780","water","Muguta Secondary Booster",31.142523,-17.874272],["n3421233630","water",null,30.93015,-17.803968],["n3421289476","water",null,30.930068,-17.80579],["n3421308578","water",null,30.927306,-17.806206],["n3421324313","water",null,30.936343,-17.796676],["n3421840604","water",null,31.1642,-17.908152],["n3423243537","water","Glenwood school borehole",31.137745,-17.922819],["n3427728755","water",null,31.162981,-17.909776],["n3442690690","water","Chihota Borehole",31.131079,-17.879219],["n3467718206","water",null,31.137434,-17.87996],["n3467746637","water",null,31.142101,-17.87539],["n3467813555","water","Ward 5 Tuckshop",31.155908,-17.905144],["n3467862724","water",null,31.126243,-17.876801],["n3467900889","water",null,31.130671,-17.882746],["n3467956481","water",null,31.162644,-17.906579],["n3467974332","water","Glenwood Booster",31.1417,-17.922176],["n3467974333","water","Glenwood Commercials",31.140725,-17.916829],["n3746426283","water",null,25.847047,-17.922771],["n4177089026","water","Dwela",27.293569,-17.910212],["n4177089027","water","SIANUNKA",27.279418,-17.909734],["n4179578749","water","CHABUMBULUKWA",27.144115,-17.977374],["n4179578750","water","CHABUMBULUKWA",27.119089,-17.98761],["n4179578751","water","CHABUMBULUKWA1",27.135199,-17.985301],["n4179578752","water","CHOLWE CHICHESU",27.123908,-17.990343],["n4179578753","water","Chief's Tap",27.134908,-18.009994],["n4179578754","water","Chipanda",27.137421,-18.010396],["n4179578756","water","MLIBIZI WATER SUPPLY",27.088354,-17.942676],["n4179578757","water","MLIBIZI WATER SUPPLY",27.07629,-17.944311],["n4179578758","water","SIAKANENGE",27.103996,-18.062482],["n4179578759","water","Saba Primary School",27.123812,-18.014571],["n4179578760","water","Saba Primary Teacher Cottage",27.126398,-18.014814],["n4179578761","water","Satellite Clinic Tap",27.13564,-18.016309],["n4179578763","water","Tulyokezye",27.136043,-18.014559],["n4179578764","water","Twabotelwa",27.13102,-18.012456],["n4179578765","water","Twanywa Manzi Mabotu",27.144452,-17.999864],["n4179578766","water",null,27.119601,-17.955409],["n4179578767","water",null,27.118571,-17.956413],["n4179578768","water",null,27.123247,-17.956454],["n4179578769","water",null,27.107774,-17.958939],["n4179590196","water",null,27.128769,-17.98898],["n4179590205","water",null,27.145181,-17.991743],["n4179590216","water",null,27.144664,-17.993006],["n4179590230","water",null,27.144813,-17.996605],["n4179590232","water",null,27.145365,-17.998177],["n4179590237","water",null,27.143651,-18.001328],["n4179590241","water",null,27.143075,-18.002361],["n4179590243","water",null,27.142708,-18.003046],["n4179590251","water",null,27.1422,-18.003954],["n4179590275","water",null,27.139048,-18.00946],["n4179590277","water",null,27.139566,-18.009663],["n4179590279","water",null,27.137844,-18.010535],["n4179590284","water",null,27.132385,-18.011508],["n4179592493","water",null,27.136448,-18.013204],["n4179592500","water",null,27.128207,-18.014033],["n4179592507","water",null,27.135776,-18.015565],["n4179592533","water",null,27.108976,-18.054127],["n4192464558","water","SIAKANENGE",27.10401,-18.062516],["n4192464559","water","Zoyebe",27.066622,-18.091278],["n4192464560","water","joma",27.059562,-18.101599],["n4192464561","water",null,27.146187,-17.969893],["n4192464562","water",null,27.145286,-17.976049],["n4192464575","water",null,27.085662,-18.064394],["n4192465612","water",null,27.066686,-18.090972],["n4192465640","water",null,27.074196,-18.096826],["n4530400590","pet_shop","Nicetime Granary",30.886057,-17.849034],["n4590232191","water","mhezi bridge",32.002529,-18.566637],["n4694702898","pet_shop","Machawa shops",30.203502,-17.367658],["n4694703113","pet_shop","Rusununguko tuckshops",30.200874,-17.393203],["n4748521021","water","Borehole",30.942133,-17.806884],["n5095023667","vet","huku college Gono",31.318851,-19.23271],["n6165478158","vet","Sidakeni Veterinary Office",29.475405,-18.444621],["n6240557123","water","Irrigation project",32.702719,-17.959947],["n6346759265","vet","Chinyudze Vet",32.199214,-18.185199],["n6401736891","vet","Veterinary Services Department",31.569155,-18.623559],["n6509370596","vet","Zvokuitirwa dip tank",32.508764,-19.600425],["n7118197486","vet","Diptank",30.381374,-18.741524],["n9926441307","water","Mahogo Village Borehole",29.442674,-18.443611],["n9934072520","vet","Weya Cattle Dip Tank",32.149326,-18.021909],["r9319736","shelter",null,26.99519,-18.629184],["r9319737","shelter","Wild Dog special care centre",26.998537,-18.628435],["w297130760","vet",null,31.042896,-17.790055],["w350212656","vet","Kamfinsa Veterinary Clinic",31.129369,-17.80443],["w635897384","vet","NTABAZINDUNA VETINARY",28.846432,-20.013503]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":0,"vet":17,"pet_shop":4,"grooming":0,"shelter":2,"dog_friendly":0,"water":80,"dog_waste":1}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

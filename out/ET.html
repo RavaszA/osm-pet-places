@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - ET</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Ethiopia (ET)</h1>
+ <div>60 places, extract: 2026-12-22. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10713058805","water",null,38.950224,8.215462],["n10720680105","water",null,38.845024,8.18149],["n10720685005","water",null,38.847693,8.178201],["n10800986807","water","Minch water filters",38.731472,8.958499],["n1102262418","water","Ojholoch Health Post (Water Well And Store)",36.2442,4.55349],["n11049513107","water",null,38.29878,14.344657],["n11508014152","water",null,38.797113,8.983323],["n11508014157","water",null,38.795436,8.982881],["n12750293401","vet",null,39.531813,9.675684],["n12758068201","vet",null,39.516761,9.667937],["n13305900002","vet","SHIKURI VETERINARY PHARMACY (SHARPE CAHWS)",41.857849,4.367652],["n13305900201","vet","SEMETER Veterinary Pharmacy (SHARPE CAHWS)",41.857775,4.367452],["n13353334238","shelter","Bedeno city poultry House",41.631805,9.09729],["n14016362247","water",null,42.135969,9.309535],["n1748671374","water",null,37.604706,10.85051],["n1748678061","vet",null,37.610402,10.844794],["n2038569609","vet","National Veternary Institute",39.000732,8.762048],["n4271205281","water",null,40.208277,10.925798],["n4310475600","water",null,40.208758,10.929945],["n4405321591","vet","To Ayer tena",38.715791,8.993579],["n4485190441","water",null,38.46513,7.033836],["n4522535694","vet",null,39.285007,8.541942],["n4561172089","water","ማይ-ዕዳጋ እንዳ መምህር ገ/ትንሳኤ በየነ",39.47334,14.279409],["n4681739604","water",null,38.708682,8.966617],["n4800340433","water",null,41.847578,9.59973],["n4800356827","water",null,41.864019,9.583046],["n4916557270","water",null,38.4751,7.02906],["n580047592","water",null,38.040843,13.231213],["n580048547","water",null,38.109576,13.269746],["n5964833386","vet",null,39.719771,13.647763],["n6074674276","vet","Kachisi Veterinary Clinic",37.857396,9.600367],["n6166881795","pet_shop","Cattle market",39.175638,13.649815],["n6225367385","water","ከማል ሁሴን",38.236921,5.644397],["n6333365776","water",null,39.090595,13.570813],["n6333365777","water",null,39.090499,13.571474],["n6333507284","water",null,39.29607,13.654853],["n6333507285","water",null,39.285285,13.639629],["n6367619669","water",null,39.190555,13.596373],["n6367619670","water",null,39.190993,13.596246],["n6367619671","water",null,39.189134,13.596267],["n6396109945","water",null,39.258828,13.567543],["n6396109946","water",null,39.259835,13.568419],["n6396216809","water",null,39.14126,13.641202],["n6396216810","water",null,39.141783,13.641051],["n6396216811","water",null,39.140413,13.64009],["n6612906926","vet",null,38.760582,8.974374],["n6665462785","water","Esa bling",38.818319,8.838608],["n6807135945","water",null,37.849657,7.554885],["n7236668375","vet","Cassa Inchis animal clinic",38.769577,9.020734],["n7769782892","water",null,38.194051,13.260719],["n8090556217","water","Mebrat tela",38.414149,6.711557],["n8311701717","vet","ለገጣፎ",38.780549,9.029089],["n8311701718","vet","ዶ/ር ይልማ የእንስሳት መኖ መሸጫ / Dr.Yilma animal's feed",38.885541,9.064038],["n8697044418","vet",null,39.485942,13.51176],["n9243545717","vet","Areka Veterinary",37.710736,7.064813],["n9468469117","pet_shop",null,38.841796,9.021121],["n9637335144","water",null,38.628575,7.098667],["n9952139617","water","ኦሪጅን ውሀ",38.659249,8.912324],["w1040038130","vet","Dr Buzze",38.94582,8.762331],["w915819372","vet","buufata beyladaa anaa gursum",42.391707,9.358085]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":0,"vet":18,"pet_shop":2,"grooming":0,"shelter":1,"dog_friendly":0,"water":39,"dog_waste":0}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

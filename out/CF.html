@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - CF</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Central African Republic (CF)</h1>
+ <div>77 places, extract: 2026-12-22. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n2084583716","water",null,19.796,6.66492],["n2084583717","water",null,19.793331,6.665674],["n2084583718","water",null,19.7959,6.667],["n2084583719","water",null,19.798,6.66693],["n2084583720","water",null,19.792296,6.66754],["n2084583721","water",null,19.7957,6.66824],["n2084583765","water",null,19.793337,6.669495],["n2084622586","water",null,19.796693,6.656611],["n2084622593","water",null,19.799118,6.668299],["n2084622600","water",null,19.7987,6.66871],["n2084622606","water",null,19.795802,6.669717],["n2084622611","water",null,19.794712,6.669734],["n2084622625","water",null,19.7951,6.67152],["n2084622630","water",null,19.793988,6.67279],["n2110764889","water",null,18.6246,7.683366],["n2110764890","water",null,18.625904,7.691472],["n2110764892","water",null,18.623399,7.693267],["n2110764893","water",null,18.621641,7.693491],["n2110764894","water",null,18.624499,7.693605],["n2110764895","water",null,18.624455,7.694943],["n2110764896","water",null,18.6251,7.696246],["n2110769194","water",null,18.623296,7.697214],["n2110769195","water",null,18.625993,7.697648],["n2110769196","water",null,18.624502,7.69859],["n2110769197","water",null,18.625786,7.698838],["n2110769198","water",null,18.622596,7.700215],["n2110769199","water",null,18.619901,7.701258],["n2110769200","water",null,18.628004,7.705046],["n2111197908","water",null,18.2878,7.29788],["n2111197916","water",null,18.287088,7.298287],["n2111197922","water",null,18.286717,7.298597],["n2111197927","water",null,18.290682,7.303258],["n2111197928","water",null,18.280773,7.303686],["n2111197929","water",null,18.284079,7.303785],["n2111197930","water",null,18.297199,7.304286],["n2111197931","water",null,18.292394,7.304654],["n2111197932","water",null,18.298829,7.307034],["n2111197933","water",null,18.294486,7.307928],["n2111197934","water",null,18.2955,7.307987],["n2111197935","water",null,18.2962,7.30916],["n2111197936","water",null,18.30011,7.309365],["n2111197937","water",null,18.295182,7.309431],["n2111208157","water",null,18.271965,7.319458],["n2111208172","water",null,18.2727,7.32034],["n2589096043","water",null,17.451771,6.489486],["n2589096061","water",null,17.4446,6.49395],["n2589096065","water",null,17.444171,6.494676],["n2589394043","water",null,15.619007,5.932542],["n2589394081","water",null,15.6188,5.93519],["n2589394115","water",null,15.580307,5.95943],["n2590690936","water",null,15.791185,4.259814],["n2590691017","water",null,15.7965,4.26917],["n2702865852","water",null,20.5927,5.72633],["n2702865855","water",null,20.5903,5.72698],["n2702865879","water",null,20.651898,5.768981],["n2863331636","water",null,16.921289,7.135102],["n2951239431","water",null,19.189801,6.907332],["n2951239853","water",null,19.179722,6.990278],["n2951239855","water",null,19.18,6.9905],["n3041424551","water",null,20.676584,5.765507],["n3041424571","water",null,20.65704,5.767355],["n3041424572","water",null,20.65244,5.769605],["n3041424573","water",null,20.654379,5.768888],["n3041424574","water",null,20.650797,5.770856],["n3041424575","water",null,20.649369,5.771672],["n3041424576","water",null,20.646383,5.773382],["n3041424577","water",null,20.651133,5.766245],["n3184908992","water",null,15.885136,4.944219],["n3184908994","water",null,15.8857,4.9484],["n3202415801","water",null,15.5235,4.89709],["n3212416975","water",null,15.152677,4.097514],["n3214170107","water",null,20.704107,5.318008],["n3214170108","water",null,20.706386,5.323086],["n3299473068","water",null,15.1646,5.79567],["n3299488119","water",null,15.22899,6.201817],["n3299562879","water",null,15.652,6.49537],["n3320598924","water",null,15.601438,7.475773]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":0,"vet":0,"pet_shop":0,"grooming":0,"shelter":0,"dog_friendly":0,"water":77,"dog_waste":0}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

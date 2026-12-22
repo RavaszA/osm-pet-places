@@ -1,0 +1,11 @@
+{
+"version": 1,
+"country": "DJ",
+"source": "OpenStreetMap (ODbL)",
+"extractDate": "2026-12-22",
+"places": [
+["n5335188887","vet",null,43.149123,11.598491],
+["n5335540128","vet","Clinique Vétérinaire عيادة بيطرية",43.148352,11.55563],
+["w549002377","shelter","Refuge animalier DECAN",43.184092,11.509098]
+]
+}

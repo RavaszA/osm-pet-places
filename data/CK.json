@@ -1,0 +1,16 @@
+{
+"version": 1,
+"country": "CK",
+"source": "OpenStreetMap (ODbL)",
+"extractDate": "2026-12-22",
+"places": [
+["n10568962762","shelter","Cook Island SPCA",-159.789703,-21.256481],
+["n12234399601","water",null,-159.780602,-21.2045],
+["n13517987404","water",null,-159.733847,-21.259289],
+["n2187931296","water","Filtered drinking water tap",-159.812209,-21.257058],
+["n4833213321","water",null,-159.798594,-18.86354],
+["n5128558176","water","Avatiu Water Station",-159.786005,-21.205884],
+["n5128558177","water","Upper Tupapa Water Station",-159.744769,-21.210928],
+["n6525726485","water","Free filtered water",-159.766784,-21.26828]
+]
+}

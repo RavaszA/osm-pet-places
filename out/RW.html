@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - RW</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Rwanda (RW)</h1>
+ <div>67 places, extract: 2026-12-22. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10167149517","pet_shop","Sur kaburantwa",29.339093,-2.698164],["n10167149617","pet_shop","Sur kaburantwa 2",29.342023,-2.699733],["n10241727109","water","Jibu",29.34603,-2.068534],["n10293894909","water","Jibu",30.078232,-1.949933],["n10572736409","water","Jibu",29.135281,-2.332782],["n11672806145","water",null,29.350783,-2.069451],["n12950465354","vet","Pat Pig Farm",30.045654,-1.960566],["n12950467214","vet","Motley Healthcare Ltd",30.059067,-1.939394],["n12950467258","vet","Jados Vet Pharmacy",30.112043,-1.954251],["n12950467322","vet","Hinga Supplier Ltd",30.042999,-1.942701],["n12950467429","vet","Ramiramatungo Pharmacy",30.430501,-1.954983],["n12950467437","vet","Tiami Vet Company Limited",28.8965,-2.483053],["n12950467535","vet","Avep Co Ltd",30.119654,-1.961053],["n12950467544","vet","Modern Livestock Pharmacy",30.437785,-1.955947],["n12950467603","vet","New Vision Agro Pharmacy",28.932416,-2.433994],["n12950467699","vet","Pharmacie Agrovet",30.146946,-1.932108],["n12950467806","vet","Vetlinks",30.057096,-1.946289],["n12950467851","vet","Filstech",30.187699,-1.938274],["n12950467911","vet","Rugamba Agro-Vet Shop",30.253635,-1.44643],["n12950468019","vet","Zamurumusaruro Ltd",29.625449,-1.498826],["n12950468028","vet","Veterinary Pharmacy Rubengera",29.414161,-2.050074],["n1478042351","water",null,29.569451,-2.186964],["n1478042561","water",null,29.561905,-2.187547],["n317412601","water","Waterpipeline Outlet",30.067842,-2.113112],["n317425382","water",null,29.903552,-2.111674],["n3498742613","water",null,29.595992,-2.77096],["n3499494798","water",null,29.601868,-2.781571],["n6263795788","water",null,30.502978,-1.930864],["n6263823485","water",null,30.555623,-1.978287],["n6263838407","water",null,30.492459,-1.900872],["n6267443585","water",null,30.025449,-1.948221],["n6267459587","water",null,29.926377,-1.775751],["n6267463188","water",null,29.925533,-1.787522],["n6267547183","water",null,29.76042,-1.600324],["n6267615987","vet",null,29.675119,-1.553414],["n6267615988","water",null,29.668171,-1.532452],["n6267686188","water",null,29.436431,-1.619495],["n6759570312","water","Katarara Primary School",29.739065,-1.336883],["n6759570313","water","Rukoro Primary School",29.752042,-1.33571],["n6759570314","water","Kyibigo Tap 2",29.769957,-1.350052],["n6759570315","water","Chahafi",29.766912,-1.345713],["n6759570316","water","Kyibingo Tap I",29.76662,-1.347695],["n6759570317","water","Kutongo Tap",29.776233,-1.35924],["n6759570318","water","Gahenerezo Tap",29.776757,-1.365319],["n6759570319","water","Water Tank",29.777497,-1.357873],["n6759570320","water","Water Tank",29.777575,-1.357727],["n6759570321","water","Kabingo Primary Water Tank",29.777493,-1.35796],["n6759570322","water","Lake Chahafi",29.778278,-1.352737],["n6759570323","water","Gicuzi Water Facility",29.778178,-1.357992],["n6759570324","water","Chahi A School Tank",29.736675,-1.336651],["n6759570326","water","Clare Healthy Centre 111 Water Tank",29.736338,-1.335898],["n6759570328","water","Water Tank",29.760785,-1.341823],["n6759570329","water","Water Tank",29.761112,-1.341472],["n6759570330","water","Mugasiza",29.761128,-1.342433],["n6759570331","water","Kaboko",29.76325,-1.344137],["n6759570332","water","Mudubwe Water Streem",29.789487,-1.360442],["n6759570333","water","Karambi",29.789417,-1.360583],["n6759570334","water","Murutare Water Streem",29.792053,-1.359638],["n6759570335","water","Mureko2 Water Streem",29.792167,-1.370132],["n6759570336","water","Kumureko Streem",29.791887,-1.369955],["n6759570349","water","Nyakyimaka Church Tank",29.716167,-1.34331],["n6759570351","water","Rukoro Tap",29.750643,-1.335195],["n6759570358","water","Water Tank",29.727507,-1.335578],["n6759570359","water","Water Tank",29.728705,-1.335208],["n710685620","water",null,30.087313,-1.912369],["n710685759","water",null,30.086723,-1.911925],["w1306637126","vet",null,30.209299,-1.984486]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":0,"vet":17,"pet_shop":2,"grooming":0,"shelter":0,"dog_friendly":0,"water":48,"dog_waste":0}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+"version": 1,
+"country": "PG",
+"source": "OpenStreetMap (ODbL)",
+"extractDate": "2026-12-22",
+"places": [
+["n12823179594","shelter","RSPCA Papua New Guinea",147.186367,-9.451672],
+["n12823179596","vet","RSPCA Papua New Guinea",147.186364,-9.45172],
+["n12995196002","water","Tank Hill",146.988477,-6.636868],
+["n13727086126","water",null,143.657541,-6.134017],
+["n2272266146","water",null,145.413357,-6.179056],
+["n2932818615","water","Watertank Lucia & David",151.188999,-10.583436],
+["n2932818616","water","Watertank Aid Post",151.188856,-10.583496],
+["n2932828975","water","Watertank Isikel (not used)",151.189967,-10.58307],
+["n2932913053","water",null,151.204431,-10.595888],
+["n2932988387","water","Teacher Watertank",151.187189,-10.584675],
+["n2943486625","water","Teachers Watertank",151.187604,-10.58477],
+["n2943488638","water","Pastors Watertank",151.187667,-10.58441],
+["n2943488669","water",null,151.187878,-10.584451],
+["n2943488670","water","(old)",151.187928,-10.584524],
+["n2943488679","water","Watertank Simon & Elsi",151.188095,-10.584842],
+["n5127248939","water",null,145.50535,-5.424671],
+["w1009213154","shelter",null,143.102318,-5.460547],
+["w1463031931","shelter","Wildlife rescue area",147.166581,-9.406028],
+["w937950020","shelter",null,143.664501,-6.152179],
+["w937973105","shelter",null,143.667965,-6.124641],
+["w957389001","shelter","WIldlife Kitchen",147.166576,-9.406138]
+]
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - MN</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Mongolia (MN)</h1>
+ <div>112 places, extract: 2026-12-22. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10185716659","pet_shop",null,104.051578,49.030878],["n10996521506","water",null,104.426646,43.583936],["n11359172544","water",null,107.078707,47.916042],["n12759261901","water","Bulag",101.093333,42.94759],["n13174659523","water",null,92.52356,46.012171],["n13188900732","water","Water spring",89.736557,49.485546],["n1366765441","water",null,110.605844,48.622805],["n13723896162","vet",null,106.851179,47.915043],["n13727318252","water",null,111.878615,43.721616],["n13921937801","water","Filtered water",111.906497,43.719282],["n13929014601","water","Water dispenser",110.143528,44.895848],["n13942374302","water",null,106.789656,48.009473],["n14003594047","pet_shop","Mera",106.908582,47.914331],["n1464820601","water",null,98.835788,43.861548],["n2084089444","water",null,106.843957,47.960987],["n2084089843","water",null,106.846377,47.966921],["n2259024368","water",null,91.014385,50.074941],["n2614432769","water",null,106.901078,47.93455],["n2615906593","water",null,106.905758,47.935504],["n2636808748","water",null,107.24537,47.784862],["n3886060480","vet","Энэрэх мал эмнэлэг",106.908776,47.910506],["n3902586515","pet_shop","1000-н найз",106.884074,47.923543],["n3907851203","vet","SOS Малын Эмнэлэг",106.889446,47.92179],["n3907862259","vet","Амар мал эмнэлэг",106.897885,47.912716],["n3912751158","pet_shop","Ананд амьтны дэлгүүр",106.897803,47.912714],["n3912771798","pet_shop","Загасны Дэлгүүр",106.883998,47.923531],["n3912784616","pet_shop",null,106.884282,47.923547],["n3913475845","pet_shop","Angelfish",106.898817,47.916387],["n3913957400","pet_shop",null,106.942969,47.915097],["n4029462091","vet","Энэрэх мал эмнэлэг",106.90915,47.911215],["n4290625695","water","achitnuur settlement",90.733407,49.580999],["n4312485396","water",null,95.93487,49.021398],["n4348280994","water",null,106.893693,47.918467],["n4352647789","water","Public well - drinking water",100.721554,46.203221],["n4365934891","water",null,108.804107,46.014236],["n4379340495","water",null,105.326971,48.104865],["n4383685278","water",null,102.836701,47.187298],["n4385212192","water",null,103.256697,48.990748],["n4464299189","water","Ганга нуур",113.810986,45.30477],["n4752607923","water",null,106.902672,47.94881],["n4858890022","water","Chocsgul 2",100.238026,50.855743],["n4870768623","water","Цагаан хаалга",99.316973,44.420786],["n4870768721","water",null,99.007151,43.244434],["n4870768722","water",null,98.819463,42.883108],["n4927764423","water",null,98.368249,44.007239],["n4936083651","water",null,108.479011,48.209596],["n4961866221","water",null,89.96584,48.946265],["n5002306822","water",null,104.419506,43.575198],["n5002459623","water",null,104.41544,43.557742],["n5014829221","water",null,89.134908,48.93804],["n5019101221","water","Хануй",102.130217,48.949744],["n5019101222","water","хануй",102.1336,48.941277],["n5032163227","water","hudag",102.444984,44.535747],["n5032166834","water",null,105.871894,49.484534],["n5061364221","water",null,101.041761,43.226689],["n5063368923","water",null,100.76815,45.19937],["n5093491821","vet","Гацуурт ХХК",105.765201,50.107117],["n5093492121","vet","ХААИС Мал эмнэлгийн сургууль",106.910164,47.883218],["n5183350724","vet","Мал эмнэлэг",89.973481,48.965309],["n5208240836","water",null,108.084898,48.148817],["n5477621122","water","Наранхүү ах",106.146514,47.009111],["n5490795221","water","шийр хангай худаг",106.191473,47.002344],["n5616279321","water","Гацаа",107.127369,48.472623],["n5762705153","vet","сонор мал эмнэлэг",106.946951,47.91985],["n6393186686","water","Худаг",104.022066,48.983682],["n6393216085","water","Цагаан Худаг",104.021191,49.019465],["n6393216485","water","Худаг",104.029556,48.981493],["n6393216685","water","Худаг",104.035813,49.001521],["n6517191886","water","tsenher ywah zam",101.770439,47.327495],["n6517732085","water","gvvr dawah ... horgiin togoo",99.888516,48.164847],["n6619064486","water","rashaan",118.876933,47.556482],["n6787668985","vet","сонор амьтны эмнэлэг",106.945641,47.9165],["n6911285985","water",null,93.085493,45.847753],["n8236777702","water",null,112.959106,47.924949],["n8236801256","water",null,113.934522,48.001573],["n8236805969","water",null,112.968523,47.925778],["n8236810220","water",null,112.951385,47.919352],["n8236810695","water",null,113.92818,47.999237],["n8236811589","water",null,113.223803,48.567253],["n8236820138","water",null,113.936122,48.001622],["n8236824228","water",null,114.371621,48.053113],["n8236825059","water",null,113.241372,48.564416],["n8236826203","water",null,113.242115,48.566991],["n8236829388","water",null,114.037975,48.511578],["n8236829995","water",null,114.029643,48.50822],["n8239752267","water",null,104.413626,43.568568],["n8505539517","pet_shop","Хэарт Фүүд Монголиа - Нохой, муурны хоол тэжээлийн дэлгүүр",106.883329,47.915146],["n8692708693","vet","Нара вэт Малын эмийн сан",106.848246,47.912929],["n9022282500","vet",null,106.831185,47.912168],["n9704825558","shelter","Zuslan",110.23252,46.615107],["w1410493157","shelter",null,101.442117,50.840965],["w1411478932","shelter",null,101.683967,46.295053],["w1411478938","shelter",null,101.645859,46.299055],["w1411478939","shelter",null,101.637357,46.299999],["w1411478940","shelter",null,101.632083,46.304074],["w1411478957","shelter",null,101.490468,46.300748],["w1411495423","shelter",null,101.169201,46.240862],["w1411495458","shelter",null,101.194159,46.22408],["w1411495469","shelter",null,101.184643,46.25132],["w1411495487","shelter",null,101.298811,46.237285],["w1461273964","shelter","Coraal",105.704409,43.290639],["w1461273970","shelter","Coraal",105.681728,43.333894],["w1461275768","shelter","Coraal",105.626132,43.336395],["w1461275771","shelter","Coraal",105.537151,43.328551],["w1461275774","shelter","Coraal",105.496444,43.289016],["w1463595410","shelter","Corral",104.688139,43.815682],["w1463595431","shelter","Coraal",104.598738,43.802155],["w1463595449","shelter","Coraal",104.588918,43.804975],["w1463595450","shelter","Coraal",104.588937,43.805277],["w1463600902","shelter","Coral",104.558011,43.852793],["w1463602414","shelter","Corral",104.687578,43.884173],["w1495767131","dog_park",null,106.917458,47.913177]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":1,"vet":12,"pet_shop":9,"grooming":0,"shelter":22,"dog_friendly":0,"water":68,"dog_waste":0}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

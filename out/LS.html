@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - LS</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Lesotho (LS)</h1>
+ <div>30 places, extract: 2026-12-22. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n12025481777","shelter",null,29.007926,-28.905439],["n12338874560","shelter","Sekiri Sa Phamong",27.807669,-30.231202],["n13378740220","water",null,29.090408,-29.877169],["n13895483575","shelter","Semonkong Woolshed",28.045359,-29.868437],["n2678925529","water",null,27.572337,-29.264122],["n3031906142","vet","Agricultural Station Veterinary",27.772998,-29.378314],["n3697489257","water","Public stand pipe",28.259767,-28.941894],["n3703233206","water",null,28.131687,-28.926756],["n3707357511","water",null,27.471324,-29.299572],["n5300347522","vet","MM Veterinary Clinic",27.508099,-29.334865],["n6073188085","water",null,28.268423,-29.643165],["n6073188285","water",null,28.270714,-29.645441],["n6073947523","water",null,28.253055,-29.640602],["w1192416028","shelter","Pig",27.623228,-29.358644],["w1192416029","shelter","Pig",27.623281,-29.358757],["w1192416030","shelter","Pig",27.623375,-29.358734],["w1192416031","shelter","Pig",27.623319,-29.358956],["w1192418475","shelter",null,27.574754,-29.354088],["w1194209287","shelter",null,27.498031,-29.368376],["w1198876148","shelter",null,27.46809,-29.334705],["w1198876149","shelter",null,27.468205,-29.334984],["w1315921665","vet","Agricultural Station Veterinary",27.773939,-29.378818],["w349100857","vet","Pitseng Deeping Centre",28.21936,-29.00216],["w363081133","vet",null,27.523845,-29.288697],["w391174178","vet","Qacha's Nek Veterinary Clinic",28.676893,-30.106394],["w435195481","vet","Marakabei Livestock Veternary Facility",28.13505,-29.539812],["w548380742","shelter","Pig",27.62318,-29.358615],["w548380743","shelter","Pig",27.62331,-29.358745],["w548380744","shelter","Pig",27.623376,-29.358839],["w560982619","vet",null,27.510562,-29.33267]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":0,"vet":8,"pet_shop":0,"grooming":0,"shelter":14,"dog_friendly":0,"water":8,"dog_waste":0}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

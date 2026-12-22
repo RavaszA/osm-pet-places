@@ -1,0 +1,12 @@
+{
+"version": 1,
+"country": "WS",
+"source": "OpenStreetMap (ODbL)",
+"extractDate": "2026-12-22",
+"places": [
+["n11945220621","water",null,-171.996702,-13.832389],
+["n12773984448","water",null,-172.012165,-13.834295],
+["n7693435179","vet","APS Clinic",-171.771238,-13.870763],
+["w1395861805","vet","Animal Protection Society",-171.771294,-13.870823]
+]
+}

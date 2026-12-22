@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - TN</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Tunisia (TN)</h1>
+ <div>76 places, extract: 2026-12-22. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n11016920422","water",null,10.164977,36.704274],["n11061460995","pet_shop","Zguir",10.842838,35.687005],["n11084059394","pet_shop","Le palais des animaux",10.845163,35.690871],["n11084097948","pet_shop","Maxiii Zoo",10.818315,35.773834],["n11118829924","pet_shop","Jardin des oiseaux",10.112245,36.779692],["n11118876455","pet_shop","Animals Space",10.890274,35.654909],["n11134044942","water",null,10.166981,36.694689],["n11134044944","water",null,10.166776,36.694835],["n11140065306","water",null,10.161265,36.700321],["n11252535470","dog_waste",null,10.047974,37.24668],["n11430494469","pet_shop",null,10.585038,35.90318],["n12095495401","vet",null,10.884182,35.6483],["n12160912301","vet",null,10.884203,35.648309],["n12160912401","vet",null,10.884185,35.648383],["n12457192023","vet",null,9.85717,37.270361],["n12556654711","vet","veterinary",9.588829,35.845821],["n12556659979","pet_shop","pet store",9.583563,35.84982],["n12556673278","vet","veterinary moez abdaoui بيطري",9.593129,35.846155],["n12928005309","vet","Cabinet Vétérinaire",10.295339,33.614238],["n13614350201","dog_park","Raslen abidi",10.104189,36.766234],["n1419303512","water",null,9.891212,36.130148],["n1419721032","water",null,9.823221,36.137799],["n1419727360","water",null,9.769285,36.165201],["n1419727895","water",null,9.769733,36.167436],["n14335642401","vet","Hamza Memmi",10.890682,35.651279],["n14481861601","water","Ancient Roman Fountain",9.225694,36.439568],["n1796355674","water",null,10.105145,36.312099],["n1859380662","vet",null,10.732347,36.460241],["n1899047904","water","محطة تحلية مياه",9.969761,33.984168],["n2101896957","pet_shop","Produit Animalier",10.588762,35.843132],["n2261986101","water",null,9.484748,35.039297],["n2550712255","vet","Clinique Vétérinaire \"Les Pins\" - Dr. Ines Ben Amara",10.319137,36.867995],["n2570829397","dog_park",null,11.111258,36.83779],["n3798477062","vet","Vétérinaire privé",8.7923,34.41814],["n4028798414","water",null,10.257386,36.145422],["n4117140584","vet",null,9.786416,34.853908],["n4144132236","vet","Clinique Vétérinaire Hammam Lif",10.332777,36.730643],["n4398225391","water","قصر المياه",10.497906,36.031187],["n4492849391","vet",null,10.171397,36.844199],["n4499062990","vet",null,10.852812,36.572868],["n4515199293","pet_shop",null,11.114078,33.499737],["n4753232824","water",null,9.253275,33.255955],["n4841312270","vet","Clinique Vétérianaire El Hana",10.317418,36.874121],["n5127351921","pet_shop","Oisellerie",10.590008,35.846956],["n5456633206","water",null,9.859743,32.780507],["n5456636902","water",null,9.854315,32.800695],["n5760565421","pet_shop","عالم احوض السمك",10.5852,35.851559],["n5847162786","vet",null,10.600009,35.835591],["n6088858369","pet_shop","Animalerie Al Kaouthar",10.725154,36.449348],["n6238751126","pet_shop","Animalerie Mezwel",10.742296,36.454156],["n6308245595","pet_shop","Animalerie Sahby Ben Hmida",10.746921,36.457125],["n6336537580","vet","Clinique Vétérinaire Hammamet",10.626047,36.40256],["n6679915985","water",null,10.120652,36.83229],["n7062806505","vet",null,10.498057,36.693816],["n7106809758","vet",null,10.257807,36.850814],["n7206735710","pet_shop","Animalerie Idefix",10.295606,36.903391],["n7619709071","pet_shop","Vente produit divers et pour animaux",10.623393,36.401786],["n7896222650","vet",null,10.181398,36.837135],["n7956004845","vet","أنيماليا - عيادة بيطرية",10.698774,34.791775],["n8578307293","pet_shop","Animal Planet",10.305378,36.726083],["n8951238024","pet_shop","OISELLERIE",10.189193,36.861082],["n8963758013","pet_shop","Zanilove",10.167743,36.83228],["n8963792536","vet","Clinique Vétérinaire El Amen",10.168045,36.837219],["n8998632344","pet_shop",null,10.187529,36.86125],["n962065416","water",null,9.053836,33.382846],["n9870228496","vet",null,10.340591,36.872493],["w109887459","vet","Clinique Vétérinaire Mzabi",10.632174,35.831183],["w138741413","vet","Clinique Vétérinaire des Acacias",10.330644,36.874673],["w138741911","vet","Clinique Vétérinaire Asma Bouazza",10.329993,36.883394],["w138742707","vet","Dr. med. Walid BEN MUSTAPHA",10.327939,36.882158],["w146289452","vet","Pets Care",10.278848,36.870881],["w180242276","vet","معهد البحوث البيطرية بتونس",10.158681,36.802071],["w248257342","vet","Clinique Vétérinaire Les Pins - Dr. Ines Ben Amara",10.319138,36.867982],["w607456718","vet","Clinique Vétérinaire El Mourouj",10.21019,36.728797],["w645305012","pet_shop","atelier litière",10.191107,36.757548],["w967593056","pet_shop",null,10.187542,36.861208]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":2,"vet":32,"pet_shop":22,"grooming":0,"shelter":0,"dog_friendly":0,"water":19,"dog_waste":1}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

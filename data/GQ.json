@@ -1,0 +1,13 @@
+{
+"version": 1,
+"country": "GQ",
+"source": "OpenStreetMap (ODbL)",
+"extractDate": "2026-12-22",
+"places": [
+["n12660745765","shelter","Campamento de Investigación de Tortugas de Moaba",8.616116,3.233202],
+["n14264018902","pet_shop","PET Shop - Royal Canin",8.780948,3.755399],
+["n6410901085","water",null,8.797733,3.758586],
+["n6660431187","water","Nguiep",10.91748,1.667427],
+["n6775562697","water","Planta de tratamiento de aguas de Añisok",10.751645,1.84144]
+]
+}

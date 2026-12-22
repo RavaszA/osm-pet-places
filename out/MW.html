@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - MW</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Malawi (MW)</h1>
+ <div>132 places, extract: 2026-12-22. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n11110490869","water",null,34.542127,-15.520605],["n11111129662","water",null,34.545252,-15.510539],["n11112111299","water",null,34.539768,-15.503244],["n1312414848","water","Well water",35.528551,-15.426279],["n1312414915","water","Well water",35.544349,-15.427676],["n1317825531","water","Borehole well",35.524597,-15.42175],["n1317825537","water","A・B・M donation shallow well",35.519547,-15.415307],["n3058984129","water",null,35.175905,-16.517268],["n3060524238","water",null,35.206802,-16.501201],["n3060971714","water",null,35.170223,-16.514758],["n3060971715","water",null,35.169549,-16.514949],["n3060971716","water",null,35.170321,-16.515017],["n3068470769","water","Borehole",35.161294,-16.500363],["n3068474211","water","well",35.158943,-16.500602],["n3375358898","water","Chambiluka Borehole",35.192045,-16.472435],["n4271028991","water","Lilongwe water board",33.757268,-14.001737],["n4284105864","shelter","Chicken Kraal",34.772157,-14.456561],["n4284105865","shelter","Chicken Kraal",34.772133,-14.456811],["n4362860195","water",null,35.671416,-14.900733],["n4362865454","water",null,35.691962,-14.918389],["n4366263819","water",null,35.588719,-14.773284],["n4367548388","water","Bore hole",35.804394,-14.935513],["n4397535287","water","Borehole",35.674586,-14.890032],["n4455379194","water","Chembe Water Project - The Wylies",34.837046,-14.027634],["n4455451089","water","Pump",34.842561,-14.025477],["n4455451189","water","Pump",34.842191,-14.024845],["n4455451190","water","Chembe Water Project - Eileen & Keen",34.83652,-14.028],["n4455451290","water","Chembe Water Project - The Martins",34.83786,-14.026931],["n4456207090","water","Pump",34.606023,-14.416078],["n4456207095","water","Pump",34.143214,-14.258354],["n4456212692","water","Pump",34.942744,-14.171016],["n4456221892","water","Pump",34.585005,-14.419261],["n4456245193","water","Pump",34.406232,-14.421436],["n4456245195","water","Pump",34.128792,-14.197831],["n4456251090","water","Pump",34.08589,-14.137706],["n4456252089","water","Pump",34.590954,-14.419328],["n4456253689","water","Pump",34.140801,-14.246407],["n4456253989","water","Pump",34.113131,-14.166429],["n4456254189","water","Pump",34.054011,-14.113615],["n4456269489","water","Pump",34.03258,-14.110887],["n4498103606","water",null,34.348987,-13.482492],["n4498111003","water",null,34.349882,-13.48371],["n4498112741","water",null,34.347734,-13.485243],["n4500742353","water",null,34.360089,-13.467279],["n4501158078","water",null,34.526743,-13.832573],["n4883598223","water",null,35.543224,-15.907938],["n4946375722","pet_shop","Wonder Pets",33.755729,-13.973594],["n4971264228","water","Well",33.905225,-9.707027],["n4971264229","water","Well",33.927058,-9.71343],["n4971958266","water",null,33.908179,-9.70851],["n4972633925","water",null,33.913907,-9.711013],["n5344311821","vet","LSPCA",33.790234,-13.902458],["n5368770547","water","Ntengemanga Water Point",35.071425,-16.321675],["n5428681022","vet","Karonga Veterinary Office",33.924013,-9.938218],["n5528474623","vet","All Creatures",33.756774,-13.979287],["n5629875522","vet","All Vet Care",34.018139,-11.459077],["n5813261886","water",null,35.61741,-15.873977],["n6177712787","vet","All Creatures Mzuzu",34.007282,-11.433736],["n6258530587","shelter","Kari's",33.756004,-13.978953],["n6324725332","water",null,34.653159,-15.388815],["n6472852203","water","Borehole",35.000026,-15.374862],["n6472896765","water","Borehole",35.002554,-15.381131],["n6476647333","water","Borehole",34.988328,-15.390562],["n6478123058","water","Borehore",35.167973,-15.673572],["n6478294321","water",null,35.161928,-15.717433],["n6551596786","vet","ICAM Veterinary",35.054928,-15.805052],["n687482320","water",null,35.193517,-16.458089],["n687482427","water",null,35.200981,-16.461879],["n687482464","water",null,35.166233,-16.414542],["n687482467","water",null,35.168792,-16.415133],["n687482479","water",null,35.183206,-16.431809],["n687482503","water",null,35.165682,-16.411947],["n7151360660","water",null,34.064048,-9.51622],["n7151360662","water",null,34.033597,-9.49209],["n7151360666","water",null,34.040638,-9.493743],["n7151360668","water",null,34.063387,-9.519895],["n7151373192","water",null,33.917708,-9.700208],["n7151373198","water",null,33.891347,-9.680048],["n7151373209","water",null,33.947408,-9.596227],["n7151373214","water",null,33.947496,-9.597967],["n736035685","water","Functioning Bore Hole",35.145774,-16.429032],["n739388805","water",null,35.14981,-16.41682],["n739388870","water",null,35.130351,-16.376039],["n739388926","water",null,35.141266,-16.388747],["n740440171","water",null,35.151597,-16.404732],["n740440195","water",null,35.149382,-16.399024],["n748805025","water","Chilekwe Borehole",35.132849,-16.3781],["n748805064","water","GVH Gandhi Borehole",35.122308,-16.367836],["n748805080","water","Chambiluka Borehole (no. 2)",35.190117,-16.468418],["n750490852","water","Nyaikha Borehole",35.192161,-16.448182],["n754550345","water","Chitseko Borehole",35.182519,-16.444096],["n754550421","water","Npasha Borehole",35.177183,-16.425574],["n754550451","water","Mathiya Borehole",35.180948,-16.434114],["n754550538","water","Mathiya Village Borehole",35.183469,-16.428574],["n755930394","water","Nsambo Village Borehole",35.153329,-16.440631],["n761161754","water",null,35.153445,-16.416574],["n761161790","water","Thangadze Borehole",35.16062,-16.407275],["n761946767","water","Nduza Borehole",35.149922,-16.4144],["n761946775","water","Mlolo Borehole",35.152226,-16.41893],["n761946794","water",null,35.153386,-16.405222],["n762054950","water","Chinzeti Borehole",35.152094,-16.400027],["n762054954","water","Chinyanje Borehole",35.134173,-16.380282],["n762054969","water","Dugo Water Point",35.144052,-16.38866],["n762054972","water","Chipolopolo Borehole",35.140363,-16.385598],["w300624418","shelter","Pig pen",35.028734,-16.300497],["w300624419","shelter","Pig pen",35.028368,-16.300657],["w300624420","shelter","Pig pen",35.028515,-16.300687],["w300624424","shelter","Pigeon",35.028241,-16.30167],["w300624425","shelter","Pigeon",35.02908,-16.300069],["w300624427","shelter","Pig",35.029999,-16.300073],["w428709310","shelter","cattle kraal",35.178421,-14.721908],["w428709311","shelter","cattle kraal",35.178501,-14.721978],["w428709475","shelter","ducks",35.178245,-14.72216],["w428725941","shelter",null,35.178538,-14.727245],["w428727682","shelter","kraal",35.178796,-14.723435],["w428728645","shelter","kraal",35.178587,-14.72318],["w428746925","shelter","kraal",35.189907,-14.54754],["w428871028","shelter",null,35.201983,-14.53038],["w428875666","shelter",null,35.202341,-14.530607],["w429051537","shelter",null,35.195688,-14.51592],["w438532588","shelter","goat kraal",35.656307,-14.892836],["w438532589","shelter","goat kraal",35.656089,-14.901343],["w438532590","shelter","goat kraal",35.655157,-14.89311],["w438532591","shelter","goat kraal",35.656041,-14.892746],["w438538826","shelter","Cattle Kraal",35.655294,-14.893086],["w438538827","shelter","Cattle Kraal",35.658871,-14.894078],["w438538828","shelter","Cattle Kraal",35.658703,-14.899587],["w528899338","shelter",null,35.144068,-15.671882],["w529831040","shelter",null,35.163293,-15.612554],["w529831041","shelter",null,35.163372,-15.612411],["w529831043","shelter",null,35.163394,-15.612581],["w529833097","shelter",null,35.161837,-15.614146]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":0,"vet":6,"pet_shop":1,"grooming":0,"shelter":31,"dog_friendly":0,"water":94,"dog_waste":0}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>

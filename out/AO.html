@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet places - AO</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(240px, 300px) 1fr; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ label.cat { display: block; padding: 3px 0; cursor: pointer; }
+ .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+ .muted { color: #666; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Pet places - Angola (AO)</h1>
+ <div>73 places, extract: 2026-12-22. © OpenStreetMap contributors, ODbL - the data is a derived database (share-alike).</div>
+</header>
+<main>
+ <aside>
+  <h3>Categories</h3>
+  <div id="cats"></div>
+  <p class="muted">Click a point for its name, category and OSM identifier. Spot check: look at a neighbourhood you know - are the known vets and dog parks there, and is there an obviously wrong point? The identifier of a wrong point can be added to scripts/pet-places-exclude.json.</p>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"places":[["n10004001647","pet_shop","Pet Shop",13.259135,-8.900962],["n10055228417","pet_shop",null,15.879607,-12.194163],["n10311351610","water","Captação e travessia do Lumege",19.850848,-11.736957],["n11967461471","water",null,12.276425,-5.552104],["n13408463301","vet",null,13.335768,-8.91007],["n14430587798","shelter","PET HOTEL CANTINHO DOS PATUDOS",13.202725,-9.005005],["n1489657110","water",null,13.270492,-8.82241],["n2895372761","pet_shop","Bethoven",13.571499,-12.325245],["n2997530568","water","Água potável",13.499059,-14.935637],["n3741852990","pet_shop","Veterionario Drogaria Tropical",13.253233,-8.811321],["n3769139478","pet_shop","Casa das Rações 'Patriota'",13.210422,-8.974],["n3873844899","pet_shop","Pet Shop Bairro Azul",13.224646,-8.825046],["n4633617125","pet_shop","Pet Shop Boa Esperança",13.170354,-8.936381],["n4676907465","pet_shop","PETSHOP",13.173598,-8.914403],["n4749182564","water","Faive Lda H2O",13.396193,-8.942247],["n4780449610","vet","Clínica Veterinária",13.205512,-8.887271],["n4834685438","pet_shop","Pet Shop",13.192297,-8.89504],["n5146755874","pet_shop","Royal Canin",13.173651,-8.914369],["n5168357720","pet_shop","VMP",13.158576,-8.941692],["n5171764325","pet_shop",null,13.230678,-8.840412],["n5579696359","vet","Veterinaria Aquario Dourado",13.247924,-8.839941],["n5589221903","pet_shop","Arcam Gold Fish - Loja de Animais",13.24966,-8.821797],["n5596305564","vet","Zootevet - Clínica Veterinária",13.227708,-8.847871],["n5661741900","pet_shop",null,13.228293,-8.917246],["n5678453258","pet_shop","Pet Shop",13.256722,-8.94096],["n5758349921","water","captação pomba nova",13.890806,-11.243231],["n5758353621","water","captação pomba nova",13.888846,-11.243026],["n5771474817","pet_shop","Pet Shop",13.223118,-8.89626],["n5921880159","pet_shop","Kambua Pet Shop",13.234214,-8.825882],["n6072851704","pet_shop","Clinica Veterinária",13.453282,-14.916835],["n6129465333","vet","GBN Pet Shop - Clínica Veterinária",13.21053,-8.915398],["n6137533559","vet",null,13.260863,-8.914286],["n6139526677","pet_shop","Pet Shop",13.395401,-8.987582],["n6141186558","pet_shop","Patudos do Zango",13.39723,-8.994769],["n6141294557","vet","Mecovet - Pet Shop - Atlântico",13.247493,-8.82634],["n6214913310","vet","Vet-Lusanda, Lda",13.326732,-8.913521],["n6237222554","pet_shop","Loja de Rações",13.199167,-8.93401],["n6291852851","pet_shop","enymals pet shop",13.17638,-8.911945],["n6329924330","pet_shop","Pet Shop",13.399583,-9.003221],["n6330269983","pet_shop","Delengue",13.413469,-9.056348],["n6512247587","pet_shop","Animal House",13.178929,-8.892309],["n6512249182","pet_shop","Vetcolibri",13.204696,-8.884926],["n6512250218","pet_shop","Clínica Veterinária Petshop Luanda Sul",13.213372,-8.897138],["n6683221389","pet_shop",null,13.155671,-8.964763],["n7663195087","vet","Otjimbundu CP",13.75649,-17.286842],["n7663195185","vet","Ejao CP",13.107543,-17.00807],["n7663195285","vet","Omuhandja CP",13.216828,-17.012939],["n7699797844","vet","Clínica Veterinária Arcam Gold Fish",13.45322,-14.91684],["n7710487754","vet","Laboratório para a Produção de Vacina Veterinárias",13.511056,-14.915456],["n7933603385","vet","Ondjuwo yaNganga CP",14.004288,-17.426101],["n8090174717","vet","Many ondo Kasivi CP",19.290496,-17.850735],["n8105985017","vet","Bunya CP",19.359409,-17.855963],["n8110343517","vet","Dudu CP",19.348991,-17.868868],["n8148069618","vet","Siya CP",19.455314,-17.869084],["n8397435217","vet","Opapuraue CP",13.641643,-17.220204],["n8402179918","vet","Okandombo CP",13.472063,-17.074342],["n8527796610","water",null,13.489674,-14.903456],["n8705000449","vet","Agência Veterinária Vikenvet Organizações",13.372655,-8.916463],["n8705176133","pet_shop","Mad Petshop (SU)",13.372318,-8.915065],["n8705229756","vet","Consultorio Veterinário Mad-vet (SU), Lda",13.372299,-8.914922],["n8847793562","pet_shop","Anutri",13.212695,-8.898633],["n8852925122","pet_shop","Petshop Gamek",13.206692,-8.88685],["n9589602979","water",null,13.494433,-14.90684],["w1092163926","vet","Servicio veterinário",13.910464,-14.658831],["w232605162","vet","Clínica dos Cães Morro Bento",13.179534,-8.892756],["w240777723","vet","Veterinária da Huíla",13.511025,-14.915491],["w343909539","vet","Veterinária de Benguela",13.408617,-12.578773],["w517427808","shelter",null,15.856877,-17.339863],["w517427810","shelter","s",15.856917,-17.339958],["w517427812","shelter",null,15.856896,-17.33998],["w517427816","shelter",null,15.856779,-17.339965],["w916408859","vet","Veterinária do Lubango",13.51146,-14.914661],["w922051721","pet_shop","Nuvet - Núcleo Veterinário do Lubango",13.495839,-14.915461]],"colors":{"dog_park":"#2b8a3e","vet":"#c92a2a","pet_shop":"#e8590c","grooming":"#ae3ec9","shelter":"#1971c2","dog_friendly":"#f08c00","water":"#0c8599","dog_waste":"#5f3dc4"},"labels":{"dog_park":"Dog park","vet":"Veterinarian","pet_shop":"Pet shop","grooming":"Pet grooming","shelter":"Animal shelter","dog_friendly":"Dog-friendly place","water":"Drinking water","dog_waste":"Dog waste bin"},"counts":{"dog_park":0,"vet":27,"pet_shop":32,"grooming":0,"shelter":5,"dog_friendly":0,"water":9,"dog_waste":0}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map', { preferCanvas: true }).setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var groups = {}, order = Object.keys(D.labels), all = [];
+  order.forEach(function (c) { groups[c] = L.layerGroup().addTo(map); });
+  D.places.forEach(function (p) {
+    var m = L.circleMarker([p[4], p[3]], { radius: 5, color: D.colors[p[1]], weight: 1, fillOpacity: 0.7 });
+    var tip = document.createElement('div');
+    var b = document.createElement('b'); b.textContent = p[2] === null ? '(no name)' : p[2]; tip.appendChild(b);
+    tip.appendChild(document.createElement('br'));
+    tip.appendChild(document.createTextNode(D.labels[p[1]] + ' · ' + p[0]));
+    m.bindPopup(tip); groups[p[1]].addLayer(m); all.push([p[4], p[3]]);
+  });
+  var box = document.getElementById('cats');
+  order.forEach(function (c) {
+    var l = document.createElement('label'); l.className = 'cat';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true;
+    cb.onchange = function () { if (cb.checked) map.addLayer(groups[c]); else map.removeLayer(groups[c]); };
+    var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = D.colors[c];
+    l.appendChild(cb); l.appendChild(dot); l.appendChild(document.createTextNode(D.labels[c] + ' (' + (D.counts[c] || 0) + ')'));
+    box.appendChild(l);
+  });
+  if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05));
+})();
+</script>
+</body>
+</html>
