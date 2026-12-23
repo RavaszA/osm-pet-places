@@ -733,7 +733,6 @@
       {"name":"Parque del Este","center":[-63.14091,9.746714],"radiusM":134.7,"source":"osm","ref":"way/213277962"},
       {"name":"Parque Exposición \"Chucho Palacios\"","center":[-63.162842,9.72824],"radiusM":108.6,"source":"osm","ref":"way/564123213"},
       {"name":"Parque Andres Eloy Blanco","center":[-63.149611,9.722241],"radiusM":86.1,"source":"osm","ref":"way/204980511"},
-      {"name":null,"center":[-63.149611,9.722241],"radiusM":86.1,"source":"osm","ref":"relation/2873907"},
       {"name":"Parque Metropolitano Romulo Betancourt","center":[-63.185232,9.725396],"radiusM":84.8,"source":"osm","ref":"way/204247854"},
       {"name":"Parque Padilla Ron","center":[-63.158785,9.755289],"radiusM":82.1,"source":"osm","ref":"way/203961648"},
       {"name":null,"center":[-63.168392,9.745547],"radiusM":34.8,"source":"osm","ref":"way/1267606727"},

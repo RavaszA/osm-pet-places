@@ -1325,7 +1325,6 @@
     ],
     "gn-1783988": [
       {"name":"恐龙公园","center":[119.389403,36.011023],"radiusM":64.2,"source":"osm","ref":"way/261509902"},
-      {"name":null,"center":[119.389403,36.011023],"radiusM":64.2,"source":"osm","ref":"way/781506572"},
       {"name":"张择端文化公园","center":[119.383065,35.982382],"radiusM":99,"source":"osm","ref":"way/261510550"}
     ],
     "gn-1784055": [
@@ -2036,7 +2035,6 @@
     "gn-1787297": [],
     "gn-1787323": [
       {"name":"桂林喀斯特世界自然遗产地","center":[110.506854,24.777443],"radiusM":266.9,"source":"osm","ref":"relation/21136359"},
-      {"name":"桂林喀斯特世界自然遗产地-漓江地区核心区","center":[110.506854,24.777443],"radiusM":266.9,"source":"osm","ref":"relation/21263564"},
       {"name":"阳朔十里画廊景区","center":[110.486384,24.751996],"radiusM":81.8,"source":"osm","ref":"way/1467724038"},
       {"name":null,"center":[110.471524,24.782115],"radiusM":40.2,"source":"osm","ref":"way/1305965494"}
     ],
@@ -2488,7 +2486,6 @@
     ],
     "gn-1790059": [],
     "gn-1790100": [
-      {"name":"钟山风景名胜区","center":[118.840384,32.044519],"radiusM":128.5,"source":"osm","ref":"way/1270011339"},
       {"name":"钟山体育运动公园","center":[118.863479,32.050201],"radiusM":115.9,"source":"osm","ref":"way/1088963672"},
       {"name":"下马坊遗址公园","center":[118.840384,32.044519],"radiusM":128.5,"source":"osm","ref":"way/142701522"},
       {"name":"麒麟郭台","center":[118.874972,32.027002],"radiusM":31,"source":"osm","ref":"way/583443727"},
@@ -2637,7 +2634,6 @@
     "gn-1790615": [],
     "gn-1790630": [
       {"name":"汉长安城未央宫国家考古遗址公园 (relation/21251434)","center":[108.858144,34.298549],"radiusM":366.7,"source":"osm","ref":"relation/21251434"},
-      {"name":"汉长安城未央宫国家考古遗址公园 (way/821525318)","center":[108.858144,34.298549],"radiusM":366.7,"source":"osm","ref":"way/821525318"},
       {"name":"昆明池七夕公园","center":[108.788387,34.202794],"radiusM":167.6,"source":"osm","ref":"way/1082397676"},
       {"name":"大明宫国家遗址公园","center":[108.958349,34.292853],"radiusM":344.4,"source":"osm","ref":"way/152429838"},
       {"name":"西安世博公园","center":[109.059441,34.328195],"radiusM":177.4,"source":"osm","ref":"way/252885702"},
@@ -3115,7 +3111,6 @@
       {"name":"森林公园","center":[112.532355,37.902105],"radiusM":169.3,"source":"osm","ref":"way/125023453"},
       {"name":"双塔公园","center":[112.594788,37.844171],"radiusM":279.8,"source":"osm","ref":"way/1018526694"},
       {"name":null,"center":[112.665333,37.897562],"radiusM":123.1,"source":"osm","ref":"way/1300536536"},
-      {"name":null,"center":[112.696705,37.782028],"radiusM":98,"source":"osm","ref":"relation/14000156"},
       {"name":"迎泽公园","center":[112.556176,37.851367],"radiusM":177.6,"source":"osm","ref":"way/182057470"},
       {"name":"泉子河公园","center":[112.696705,37.782028],"radiusM":98,"source":"osm","ref":"relation/14000157"}
     ],
@@ -3217,7 +3212,6 @@
     ],
     "gn-1793900": [
       {"name":"世界荷花博览园","center":[105.593391,30.51345],"radiusM":143.2,"source":"osm","ref":"way/462823871"},
-      {"name":"圣莲岛景区","center":[105.593391,30.51345],"radiusM":143.2,"source":"osm","ref":"way/1008038454"},
       {"name":null,"center":[105.568858,30.563492],"radiusM":234.1,"source":"osm","ref":"way/1028571207"},
       {"name":"永盛湖公园","center":[105.583228,30.56064],"radiusM":191.8,"source":"osm","ref":"way/1258948392"},
       {"name":"九莲洲生态湿地公园","center":[105.569945,30.53614],"radiusM":86.7,"source":"osm","ref":"relation/10286038"},
@@ -4092,7 +4086,6 @@
     "gn-1798886": [],
     "gn-1798900": [],
     "gn-1798919": [
-      {"name":"大宁郁金香公园","center":[121.433261,31.276216],"radiusM":98.7,"source":"osm","ref":"way/666304555"},
       {"name":"大宁灵石公园","center":[121.433261,31.276216],"radiusM":98.7,"source":"osm","ref":"relation/6262914"},
       {"name":"闸北公园","center":[121.456804,31.272614],"radiusM":52.6,"source":"osm","ref":"way/51051529"},
       {"name":"大华行知公园","center":[121.405335,31.280397],"radiusM":59,"source":"osm","ref":"way/871712752"},
@@ -4513,7 +4506,6 @@
     ],
     "gn-1801455": [
       {"name":"金湖国家湿地公园 (relation/14175972)","center":[111.799898,30.461737],"radiusM":109.1,"source":"osm","ref":"relation/14175972"},
-      {"name":"金湖国家湿地公园 (way/1003005735)","center":[111.799898,30.461737],"radiusM":109.1,"source":"osm","ref":"way/1003005735"},
       {"name":null,"center":[111.702166,30.401272],"radiusM":202.2,"source":"osm","ref":"relation/14180730"},
       {"name":"五柳公园","center":[111.744947,30.429191],"radiusM":49,"source":"osm","ref":"way/611253950"},
       {"name":null,"center":[111.758744,30.422826],"radiusM":64.8,"source":"osm","ref":"way/1046146053"},
@@ -4641,7 +4633,6 @@
     "gn-1802068": [
       {"name":null,"center":[117.260021,31.237615],"radiusM":72.4,"source":"osm","ref":"way/758369627"},
       {"name":"滨水公园","center":[117.299295,31.251441],"radiusM":44.2,"source":"osm","ref":"way/761985319"},
-      {"name":"文翁湖公园 (way/1173977073)","center":[117.260641,31.225018],"radiusM":52,"source":"osm","ref":"way/1173977073"},
       {"name":"绣溪公园","center":[117.274836,31.247736],"radiusM":31.2,"source":"osm","ref":"way/1050744959"},
       {"name":"文翁湖公园 (relation/15870487)","center":[117.260641,31.225018],"radiusM":52,"source":"osm","ref":"relation/15870487"},
       {"name":"环碧公园","center":[117.29202,31.2486],"radiusM":33.6,"source":"osm","ref":"way/1050972452"},
@@ -6053,7 +6044,6 @@
       {"name":"杭州西湖风景名胜区","center":[120.08781,30.20502],"radiusM":160.9,"source":"osm","ref":"relation/13164471"},
       {"name":"西溪国家湿地公园","center":[120.077316,30.268513],"radiusM":308.3,"source":"osm","ref":"way/783223294"},
       {"name":"环湖景区","center":[120.15208,30.242854],"radiusM":97.7,"source":"osm","ref":"relation/13164474"},
-      {"name":"五云景区","center":[120.08781,30.20502],"radiusM":160.9,"source":"osm","ref":"relation/13164480"},
       {"name":"杭州西山国家森林公园","center":[120.069511,30.208151],"radiusM":127,"source":"osm","ref":"relation/13166508"},
       {"name":"钱江景区","center":[120.10706,30.216159],"radiusM":96.4,"source":"osm","ref":"relation/13164477"},
       {"name":"虎跑龙井景区","center":[120.116811,30.232997],"radiusM":105.5,"source":"osm","ref":"relation/13164478"},
@@ -6512,7 +6502,6 @@
     ],
     "gn-1811729": [
       {"name":"广东鳌峰山省级森林公园","center":[112.297929,22.202152],"radiusM":181.2,"source":"osm","ref":"relation/20433742"},
-      {"name":null,"center":[112.297929,22.202152],"radiusM":181.2,"source":"osm","ref":"relation/20607239"},
       {"name":"大松岭体育公园","center":[112.315685,22.2008],"radiusM":174.9,"source":"osm","ref":"way/1474062458"},
       {"name":"西门湿地公园","center":[112.287305,22.208892],"radiusM":76.7,"source":"osm","ref":"way/1384488496"},
       {"name":"中山公园","center":[112.298664,22.180792],"radiusM":43,"source":"osm","ref":"way/307811569"},
@@ -7675,7 +7664,6 @@
       {"name":"锦绣中华民俗村","center":[113.981869,22.532298],"radiusM":65.5,"source":"osm","ref":"way/236402467"},
       {"name":"世界之窗","center":[113.969146,22.536682],"radiusM":55.9,"source":"osm","ref":"way/236402460"},
       {"name":"大沙河生态长廊","center":[113.956813,22.559677],"radiusM":49.1,"source":"osm","ref":"relation/15626532"},
-      {"name":"大沙河公园‎","center":[113.956813,22.559677],"radiusM":49.1,"source":"osm","ref":"relation/15626540"},
       {"name":null,"center":[113.960059,22.555508],"radiusM":56.1,"source":"osm","ref":"relation/15626543"},
       {"name":null,"center":[113.958354,22.544591],"radiusM":41.8,"source":"osm","ref":"way/564172364"},
       {"name":"安畅园交通科普主题公园","center":[113.984484,22.559623],"radiusM":38.5,"source":"osm","ref":"way/1257484726"},
@@ -8916,7 +8904,6 @@
     ],
     "gn-2038632": [
       {"name":"玉佛山风景区","center":[123.001974,41.101913],"radiusM":103.5,"source":"osm","ref":"relation/9641906"},
-      {"name":"二一九公园","center":[123.001974,41.101913],"radiusM":103.5,"source":"osm","ref":"way/813744946"},
       {"name":"首山公园","center":[123.092779,41.212769],"radiusM":244.7,"source":"osm","ref":"way/989338433"},
       {"name":"擢秀园","center":[122.968023,41.158692],"radiusM":41.5,"source":"osm","ref":"way/930042583"},
       {"name":"永乐公园","center":[122.950722,41.111478],"radiusM":207.5,"source":"osm","ref":"way/813583936"},
@@ -9144,7 +9131,6 @@
       {"name":null,"center":[121.348668,31.209042],"radiusM":67.9,"source":"osm","ref":"relation/12128067"},
       {"name":"蝶语园","center":[121.349773,31.260562],"radiusM":103.7,"source":"osm","ref":"way/1386584990"},
       {"name":"绥德公园","center":[121.350227,31.271687],"radiusM":85.5,"source":"osm","ref":"way/416633243"},
-      {"name":null,"center":[121.348668,31.209042],"radiusM":67.9,"source":"osm","ref":"way/891484798"},
       {"name":"申纪港公园","center":[121.344899,31.2519],"radiusM":124.1,"source":"osm","ref":"way/296606348"},
       {"name":"苏河源综合公园 (way/1539963759)","center":[121.35024,31.240813],"radiusM":121.7,"source":"osm","ref":"way/1539963759"},
       {"name":null,"center":[121.34197,31.237628],"radiusM":55.4,"source":"osm","ref":"way/891449157"},

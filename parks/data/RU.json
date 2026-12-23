@@ -36,8 +36,7 @@
     "gn-1485439": [],
     "gn-1485445": [],
     "gn-1485627": [
-      {"name":"Южно-Сибирский ботанический сад Алтайского государственного университета","center":[83.671086,53.2625],"radiusM":42,"source":"osm","ref":"way/734548626"},
-      {"name":null,"center":[83.671086,53.2625],"radiusM":42,"source":"osm","ref":"way/356547956"}
+      {"name":"Южно-Сибирский ботанический сад Алтайского государственного университета","center":[83.671086,53.2625],"radiusM":42,"source":"osm","ref":"way/734548626"}
     ],
     "gn-1485634": [
       {"name":"Городской парк","center":[61.247594,54.44828],"radiusM":178,"source":"osm","ref":"way/30336606"},
@@ -155,7 +154,6 @@
       {"name":"парк Заречный","center":[65.541905,57.176553],"radiusM":74.1,"source":"osm","ref":"way/98670706"},
       {"name":"Комсомольский сквер","center":[65.525144,57.137859],"radiusM":71.6,"source":"osm","ref":"way/28259003"},
       {"name":null,"center":[65.581354,57.098688],"radiusM":49.8,"source":"osm","ref":"way/587370023"},
-      {"name":null,"center":[65.550658,57.171498],"radiusM":31.8,"source":"osm","ref":"way/1208968475"},
       {"name":null,"center":[65.550658,57.171498],"radiusM":31.8,"source":"osm","ref":"relation/16347504"},
       {"name":null,"center":[65.472659,57.128474],"radiusM":46,"source":"osm","ref":"relation/16357901"},
       {"name":"Парк дружбы между Россией и Республикой Корея","center":[65.588329,57.167834],"radiusM":55.9,"source":"osm","ref":"way/849686385"}
@@ -180,7 +178,6 @@
       {"name":null,"center":[84.997364,56.491682],"radiusM":44.8,"source":"osm","ref":"relation/1973830"},
       {"name":"Сибирский ботанический сад (relation/15898132)","center":[84.945803,56.465535],"radiusM":65.6,"source":"osm","ref":"relation/15898132"},
       {"name":null,"center":[85.033672,56.495018],"radiusM":83.6,"source":"osm","ref":"way/538709574"},
-      {"name":null,"center":[84.989035,56.489305],"radiusM":46.2,"source":"osm","ref":"relation/1968311"},
       {"name":null,"center":[85.043567,56.457723],"radiusM":37.8,"source":"osm","ref":"relation/14744319"},
       {"name":null,"center":[84.978802,56.549543],"radiusM":114.3,"source":"osm","ref":"way/255012991"},
       {"name":null,"center":[85.01234,56.548717],"radiusM":93.4,"source":"osm","ref":"way/255025437"}
@@ -1157,7 +1154,6 @@
     "gn-2025159": [],
     "gn-2025339": [
       {"name":null,"center":[113.471986,52.052833],"radiusM":193,"source":"osm","ref":"relation/8899747"},
-      {"name":"Площадь Ленина","center":[113.50106,52.033655],"radiusM":95.1,"source":"osm","ref":"way/1524876361"},
       {"name":"площадь Ленина","center":[113.50106,52.033655],"radiusM":95.1,"source":"osm","ref":"way/52050877"},
       {"name":"Парк ОДОРА","center":[113.50626,52.033849],"radiusM":48.7,"source":"osm","ref":"way/33034764"},
       {"name":"Парк культуры и отдыха железнодорожников","center":[113.45387,52.03289],"radiusM":65,"source":"osm","ref":"way/259407666"},
@@ -1404,7 +1400,6 @@
     "gn-463829": [
       {"name":null,"center":[37.2142,55.951423],"radiusM":64.5,"source":"osm","ref":"relation/2750421"},
       {"name":"Парк 40-летия Победы","center":[37.214675,55.988622],"radiusM":55.1,"source":"osm","ref":"way/507396009"},
-      {"name":null,"center":[37.214675,55.988622],"radiusM":55.1,"source":"osm","ref":"way/68576924"},
       {"name":"Парк отдыха Школьного озера","center":[37.178414,55.988632],"radiusM":52.7,"source":"osm","ref":"relation/21667350"},
       {"name":null,"center":[37.190137,55.959096],"radiusM":80.2,"source":"osm","ref":"way/110531067"},
       {"name":null,"center":[37.188982,55.965459],"radiusM":30.9,"source":"osm","ref":"way/721129108"},
@@ -2271,7 +2266,6 @@
     "gn-491422": [
       {"name":"Сочинский дендрарий","center":[39.745371,43.573941],"radiusM":76,"source":"osm","ref":"relation/7491420"},
       {"name":null,"center":[39.711997,43.599175],"radiusM":87.7,"source":"osm","ref":"relation/3076650"},
-      {"name":"Дендрарий","center":[39.745371,43.573941],"radiusM":76,"source":"osm","ref":"relation/7993031"},
       {"name":"Бочаров Ручей","center":[39.705663,43.617124],"radiusM":37.6,"source":"osm","ref":"relation/1871308"},
       {"name":"Санаторий \"Салют\"","center":[39.706194,43.623928],"radiusM":45.8,"source":"osm","ref":"relation/1867898"},
       {"name":"ФГУ Объединенный санаторий \"Русь\"","center":[39.706635,43.608706],"radiusM":47.1,"source":"osm","ref":"way/53579884"},
@@ -2587,7 +2581,6 @@
       {"name":null,"center":[38.862026,58.044968],"radiusM":32.8,"source":"osm","ref":"relation/1700500"},
       {"name":null,"center":[38.81994,58.05431],"radiusM":42.9,"source":"osm","ref":"relation/1688979"},
       {"name":null,"center":[38.815409,58.055776],"radiusM":50.2,"source":"osm","ref":"way/32897196"},
-      {"name":null,"center":[38.81994,58.05431],"radiusM":42.9,"source":"osm","ref":"way/552212369"},
       {"name":null,"center":[38.823204,58.05264],"radiusM":40.1,"source":"osm","ref":"relation/2836483"}
     ],
     "gn-500047": [
@@ -2675,7 +2668,6 @@
       {"name":"Каштановый сквер","center":[37.850993,55.747114],"radiusM":30,"source":"osm","ref":"way/844542827"}
     ],
     "gn-502540": [
-      {"name":null,"center":[54.939128,54.043857],"radiusM":256.7,"source":"osm","ref":"relation/16026826"},
       {"name":null,"center":[54.939128,54.043857],"radiusM":256.7,"source":"osm","ref":"relation/16008376"},
       {"name":null,"center":[54.956734,54.072541],"radiusM":179.6,"source":"osm","ref":"way/1167107274"},
       {"name":null,"center":[54.958917,54.074743],"radiusM":102.7,"source":"osm","ref":"way/1167107278"},
@@ -2912,7 +2904,6 @@
       {"name":"Пушкинский сад","center":[38.851471,56.734959],"radiusM":35.8,"source":"osm","ref":"way/59100287"}
     ],
     "gn-511510": [
-      {"name":null,"center":[37.373946,55.642316],"radiusM":43.4,"source":"osm","ref":"way/583142903"},
       {"name":null,"center":[37.373946,55.642316],"radiusM":43.4,"source":"osm","ref":"way/583142897"},
       {"name":null,"center":[37.336234,55.64943],"radiusM":55.2,"source":"osm","ref":"relation/13158032"},
       {"name":null,"center":[37.373303,55.647171],"radiusM":42.5,"source":"osm","ref":"way/583142902"},
@@ -2927,7 +2918,6 @@
       {"name":"Зоопарк","center":[44.998378,53.17625],"radiusM":43,"source":"osm","ref":"relation/6574616"},
       {"name":null,"center":[44.987139,53.202479],"radiusM":66.6,"source":"osm","ref":"way/525922235"},
       {"name":"Комсомольский парк","center":[44.996551,53.220365],"radiusM":62.7,"source":"osm","ref":"relation/12351012"},
-      {"name":null,"center":[44.984345,53.183112],"radiusM":63.8,"source":"osm","ref":"way/557042508"},
       {"name":null,"center":[45.024929,53.192836],"radiusM":35,"source":"osm","ref":"way/556866359"},
       {"name":"Сквер культуры и отдых Семейный","center":[45.06727,53.18223],"radiusM":58.5,"source":"osm","ref":"way/483046655"},
       {"name":null,"center":[44.989536,53.213135],"radiusM":31.5,"source":"osm","ref":"way/556859550"}
@@ -3661,7 +3651,6 @@
       {"name":"Дворцово-парковый ансамбль «Ораниенбаум»","center":[29.753434,59.914203],"radiusM":96.8,"source":"osm","ref":"relation/1646368"},
       {"name":"Верхний парк","center":[29.753441,59.9142],"radiusM":96.8,"source":"osm","ref":"relation/1647591"},
       {"name":"Заказник «Южное побережье Невской губы»","center":[29.758413,59.926648],"radiusM":213.3,"source":"osm","ref":"relation/3284128"},
-      {"name":"Заказник «Южное побережье Невской губы» кластерный участок «Кронштадтская колония»","center":[29.758413,59.926648],"radiusM":213.3,"source":"osm","ref":"relation/3284130"},
       {"name":"Парк 300-летия города Ломоносова","center":[29.77723,59.911363],"radiusM":44,"source":"osm","ref":"relation/18870675"},
       {"name":"Нижний сад","center":[29.754266,59.915935],"radiusM":64.2,"source":"osm","ref":"relation/1645495"},
       {"name":null,"center":[29.747785,59.909066],"radiusM":42.9,"source":"osm","ref":"relation/3010432"},
@@ -4608,7 +4597,6 @@
       {"name":null,"center":[38.08139,44.591663],"radiusM":53.7,"source":"osm","ref":"relation/1517040"},
       {"name":null,"center":[38.06989,44.59612],"radiusM":58.4,"source":"osm","ref":"relation/1517042"},
       {"name":null,"center":[38.061186,44.587051],"radiusM":61.1,"source":"osm","ref":"relation/1514034"},
-      {"name":null,"center":[38.074743,44.600288],"radiusM":66,"source":"osm","ref":"way/106108963"},
       {"name":null,"center":[38.08724,44.590998],"radiusM":58.4,"source":"osm","ref":"way/106079757"}
     ],
     "gn-561731": [
@@ -4755,7 +4743,6 @@
     "gn-565381": [
       {"name":null,"center":[37.725002,55.461254],"radiusM":324.6,"source":"osm","ref":"relation/1438005"},
       {"name":"Городской лес","center":[37.743051,55.422232],"radiusM":276.2,"source":"osm","ref":"relation/13303701"},
-      {"name":null,"center":[37.743051,55.422232],"radiusM":276.2,"source":"osm","ref":"relation/1374624"},
       {"name":null,"center":[37.791934,55.437255],"radiusM":35,"source":"osm","ref":"relation/1374622"},
       {"name":null,"center":[37.763234,55.460428],"radiusM":76.2,"source":"osm","ref":"way/260413407"},
       {"name":null,"center":[37.760882,55.458295],"radiusM":31.7,"source":"osm","ref":"relation/1424696"},
@@ -4886,7 +4873,6 @@
     ],
     "gn-569154": [
       {"name":"Зелёный остров","center":[42.035129,44.238152],"radiusM":350.8,"source":"osm","ref":"way/74467062"},
-      {"name":null,"center":[42.03875,44.223455],"radiusM":65.6,"source":"osm","ref":"way/301443877"},
       {"name":"спортцентр \"Меркурий\"","center":[42.03875,44.223455],"radiusM":65.6,"source":"osm","ref":"way/84675849"},
       {"name":null,"center":[42.04129,44.209768],"radiusM":56.2,"source":"osm","ref":"way/289875858"},
       {"name":null,"center":[42.045704,44.227847],"radiusM":81.4,"source":"osm","ref":"way/292910585"},
@@ -4962,7 +4948,6 @@
     ],
     "gn-570508": [
       {"name":"Парк Березка","center":[41.549396,58.480862],"radiusM":82.1,"source":"osm","ref":"way/307918766"},
-      {"name":null,"center":[41.553225,58.470034],"radiusM":57.7,"source":"osm","ref":"way/292327869"},
       {"name":"Парк Белинского","center":[41.553225,58.470034],"radiusM":57.7,"source":"osm","ref":"way/626389125"},
       {"name":null,"center":[41.546743,58.467565],"radiusM":31.6,"source":"osm","ref":"way/148175673"},
       {"name":null,"center":[41.533233,58.481628],"radiusM":31.3,"source":"osm","ref":"way/147400559"}

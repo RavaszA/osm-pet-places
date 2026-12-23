@@ -124,7 +124,6 @@
       {"name":"Nəsimi Parkı (way/234544085)","center":[49.677094,40.596355],"radiusM":70.5,"source":"osm","ref":"way/234544085"},
       {"name":"Nəsimi Parkı (way/234544084)","center":[49.674831,40.599046],"radiusM":48,"source":"osm","ref":"way/234544084"},
       {"name":null,"center":[49.678666,40.595651],"radiusM":31.7,"source":"osm","ref":"way/234544097"},
-      {"name":null,"center":[49.68338,40.590022],"radiusM":42.8,"source":"osm","ref":"way/234544091"},
       {"name":null,"center":[49.676797,40.599362],"radiusM":44.8,"source":"osm","ref":"way/892439282"},
       {"name":null,"center":[49.63387,40.606273],"radiusM":33.7,"source":"osm","ref":"way/1227447527"},
       {"name":null,"center":[49.630384,40.608404],"radiusM":36.6,"source":"osm","ref":"way/661155468"}

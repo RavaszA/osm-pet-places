@@ -696,7 +696,6 @@
     ],
     "gn-311111": [
       {"name":"İskenderun Millet Parkı (way/1459749210)","center":[36.155151,36.585338],"radiusM":83.9,"source":"osm","ref":"way/1459749210"},
-      {"name":"İskenderun Millet Parkı (way/1143687252)","center":[36.164575,36.587368],"radiusM":51,"source":"osm","ref":"way/1143687252"},
       {"name":"İskenderun Millet Parkı (way/311750773)","center":[36.164575,36.587368],"radiusM":51,"source":"osm","ref":"way/311750773"},
       {"name":null,"center":[36.16361,36.594979],"radiusM":56.6,"source":"osm","ref":"way/311756847"},
       {"name":null,"center":[36.17433,36.591251],"radiusM":54.1,"source":"osm","ref":"way/363258447"},

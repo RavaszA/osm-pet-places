@@ -83,8 +83,7 @@
       {"name":"Parque Itchimbía","center":[-78.500646,-0.225786],"radiusM":105,"source":"osm","ref":"way/327057802"},
       {"name":"Fundeporte","center":[-78.55496,-0.287455],"radiusM":105.7,"source":"osm","ref":"way/31128308"},
       {"name":"Parque Metropolitano de La Armenia","center":[-78.469135,-0.269969],"radiusM":209.6,"source":"osm","ref":"way/31143115"},
-      {"name":"Parque Las Cuadras","center":[-78.548904,-0.287918],"radiusM":100.8,"source":"osm","ref":"way/75312454"},
-      {"name":"Parque las Cuadras","center":[-78.548904,-0.287918],"radiusM":100.8,"source":"osm","ref":"way/471647337"}
+      {"name":"Parque Las Cuadras","center":[-78.548904,-0.287918],"radiusM":100.8,"source":"osm","ref":"way/75312454"}
     ],
     "gn-3652567": [
       {"name":"Reserva de Bosque Natural del Sr. Gerardo Jácome","center":[-79.444523,-1.038614],"radiusM":255.7,"source":"osm","ref":"way/467194891"},
@@ -265,7 +264,6 @@
       {"name":"Heroes Del Cenepa","center":[-78.955002,-2.886637],"radiusM":31.6,"source":"osm","ref":"way/320725744"},
       {"name":null,"center":[-78.991806,-2.894678],"radiusM":32,"source":"osm","ref":"way/1290575268"},
       {"name":"Parque Tarqui-Guzho","center":[-79.026691,-2.919144],"radiusM":43.6,"source":"osm","ref":"way/661554220"},
-      {"name":"Parque Miraflores","center":[-78.994338,-2.884079],"radiusM":106.4,"source":"osm","ref":"way/539256325"},
       {"name":"Parque de Miraflores","center":[-78.994338,-2.884079],"radiusM":106.4,"source":"osm","ref":"relation/1189584"},
       {"name":null,"center":[-78.955794,-2.887352],"radiusM":28.1,"source":"osm","ref":"way/326917361"},
       {"name":"Mega Parque de la Luz","center":[-78.992342,-2.879217],"radiusM":100.8,"source":"osm","ref":"way/673432437"}

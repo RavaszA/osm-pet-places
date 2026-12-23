@@ -54,7 +54,6 @@
       {"name":"Ružový park","center":[17.589569,48.373538],"radiusM":40.2,"source":"osm","ref":"way/236557887"}
     ],
     "gn-3057140": [
-      {"name":null,"center":[18.048484,48.904477],"radiusM":66.5,"source":"osm","ref":"way/118101330"},
       {"name":null,"center":[18.053043,48.907305],"radiusM":67.8,"source":"osm","ref":"way/128324614"},
       {"name":null,"center":[18.048484,48.904477],"radiusM":66.5,"source":"osm","ref":"relation/2219577"},
       {"name":null,"center":[18.052193,48.872562],"radiusM":28.3,"source":"osm","ref":"way/567713400"},
@@ -169,7 +168,6 @@
     "gn-3058202": [
       {"name":"Piešťany","center":[17.826914,48.613853],"radiusM":295.7,"source":"osm","ref":"way/239092347"},
       {"name":"Kúpeľný ostrov","center":[17.84734,48.592705],"radiusM":164.5,"source":"osm","ref":"way/303119489"},
-      {"name":null,"center":[17.84734,48.592705],"radiusM":164.5,"source":"osm","ref":"way/773824986"},
       {"name":"Mestský park","center":[17.837328,48.593481],"radiusM":188.7,"source":"osm","ref":"way/33267920"},
       {"name":null,"center":[17.820763,48.575602],"radiusM":54.4,"source":"osm","ref":"way/773797447"},
       {"name":null,"center":[17.819813,48.586923],"radiusM":46.5,"source":"osm","ref":"way/480616323"},

@@ -22,7 +22,6 @@
     ],
     "gn-3436728": [
       {"name":"Paseo Parque Villa Elisa","center":[-57.583802,-25.379496],"radiusM":84,"source":"osm","ref":"way/273056620"},
-      {"name":"parque Villa Elisa","center":[-57.583802,-25.379496],"radiusM":84,"source":"osm","ref":"way/872037333"},
       {"name":null,"center":[-57.586809,-25.352113],"radiusM":42.6,"source":"osm","ref":"way/276702543"},
       {"name":"Terreno","center":[-57.592725,-25.353572],"radiusM":31.2,"source":"osm","ref":"way/914402414"},
       {"name":null,"center":[-57.609037,-25.364064],"radiusM":46,"source":"osm","ref":"way/273016583"},
@@ -131,7 +130,6 @@
       {"name":null,"center":[-55.8643,-27.346723],"radiusM":50.3,"source":"osm","ref":"way/666120160"}
     ],
     "gn-3438819": [
-      {"name":"0044","center":[-56.436561,-25.448865],"radiusM":44.7,"source":"osm","ref":"way/1217686967"},
       {"name":null,"center":[-56.44395,-25.441862],"radiusM":43.5,"source":"osm","ref":"way/163785861"},
       {"name":"Plaza de los Heroes","center":[-56.437017,-25.442812],"radiusM":44.6,"source":"osm","ref":"way/162903224"},
       {"name":null,"center":[-56.440322,-25.463106],"radiusM":44.6,"source":"osm","ref":"way/163713358"},

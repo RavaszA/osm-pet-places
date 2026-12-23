@@ -4,8 +4,7 @@
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
     "gn-3600026": [
-      {"name":"Parque Central de Puerto Cortés (way/263406588)","center":[-87.943753,15.845302],"radiusM":40.5,"source":"osm","ref":"way/263406588"},
-      {"name":"Parque Central de Puerto Cortés (way/920944320)","center":[-87.943753,15.845302],"radiusM":40.5,"source":"osm","ref":"way/920944320"}
+      {"name":"Parque Central de Puerto Cortés (way/263406588)","center":[-87.943753,15.845302],"radiusM":40.5,"source":"osm","ref":"way/263406588"}
     ],
     "gn-3600195": [
       {"name":"Parque Cabañas","center":[-87.127434,15.143359],"radiusM":33.1,"source":"osm","ref":"way/1200889476"},

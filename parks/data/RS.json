@@ -395,7 +395,6 @@
       {"name":null,"center":[20.918513,44.02569],"radiusM":34.3,"source":"osm","ref":"way/198902636"},
       {"name":null,"center":[20.895797,44.02633],"radiusM":68.5,"source":"osm","ref":"way/1362073470"},
       {"name":null,"center":[20.888941,44.010597],"radiusM":140.2,"source":"osm","ref":"relation/9736633"},
-      {"name":null,"center":[20.887959,44.019512],"radiusM":116.5,"source":"osm","ref":"way/1049597591"},
       {"name":null,"center":[20.92407,44.027531],"radiusM":102.2,"source":"osm","ref":"way/810614679"},
       {"name":"Илина вода","center":[20.94017,44.016646],"radiusM":84.8,"source":"osm","ref":"way/94701885"},
       {"name":null,"center":[20.881621,44.016239],"radiusM":37.4,"source":"osm","ref":"way/1048313448"},

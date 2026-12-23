@@ -364,7 +364,6 @@
       {"name":null,"center":[76.788659,43.319954],"radiusM":233.7,"source":"osm","ref":"way/288223636"},
       {"name":"Баум Тоғайы","center":[76.953672,43.313118],"radiusM":77.8,"source":"osm","ref":"way/210871483"},
       {"name":"Көк-Төбе Саябағы","center":[76.974839,43.237866],"radiusM":133.6,"source":"osm","ref":"way/1296886349"},
-      {"name":"Бас Ботаникалық Бақ","center":[76.918564,43.216892],"radiusM":96,"source":"osm","ref":"way/307056816"},
       {"name":"Бас ботаникалық бақ","center":[76.918564,43.216892],"radiusM":96,"source":"osm","ref":"relation/3048271"},
       {"name":"Гүлдер Саябағы","center":[76.918991,43.297808],"radiusM":105.6,"source":"osm","ref":"relation/19401871"},
       {"name":null,"center":[76.80833,43.289705],"radiusM":224.5,"source":"osm","ref":"way/819868769"}

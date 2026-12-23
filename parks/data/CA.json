@@ -4,12 +4,10 @@
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
     "gn-10287505": [
-      {"name":"Sackville Lakes Provincial Park (relation/13716117)","center":[-63.652805,44.774997],"radiusM":264,"source":"osm","ref":"relation/13716117"},
       {"name":"Sackville Lakes Provincial Park (relation/4872491)","center":[-63.652805,44.774997],"radiusM":264,"source":"osm","ref":"relation/4872491"},
       {"name":"Millwood Common Park (relation/9720925)","center":[-63.704718,44.79213],"radiusM":57.9,"source":"osm","ref":"relation/9720925"},
       {"name":"Sackville River Linear Park","center":[-63.68869,44.773381],"radiusM":49.9,"source":"osm","ref":"relation/13712073"},
       {"name":"Millwood Common Park (way/699517075)","center":[-63.701966,44.792031],"radiusM":40.1,"source":"osm","ref":"way/699517075"},
-      {"name":"Millwood Common Park (way/699517074)","center":[-63.704718,44.79213],"radiusM":57.9,"source":"osm","ref":"way/699517074"},
       {"name":null,"center":[-63.667269,44.768737],"radiusM":41.6,"source":"osm","ref":"relation/13712409"},
       {"name":null,"center":[-63.658994,44.770054],"radiusM":47.1,"source":"osm","ref":"relation/13712410"},
       {"name":"Sackville Sports Stadium Park","center":[-63.673552,44.773692],"radiusM":32.7,"source":"osm","ref":"relation/13714921"},
@@ -453,7 +451,6 @@
     ],
     "gn-5911592": [],
     "gn-5911606": [
-      {"name":"Burnaby Mountain Conservation Area","center":[-122.936804,49.280809],"radiusM":85.4,"source":"osm","ref":"way/102355693"},
       {"name":"Burnaby Lake Regional Park","center":[-122.947542,49.240786],"radiusM":152.1,"source":"osm","ref":"way/41840206"},
       {"name":"Deer Lake Park","center":[-122.980584,49.233272],"radiusM":80.9,"source":"osm","ref":"relation/17683531"},
       {"name":"Squint Lake Park","center":[-122.942055,49.263425],"radiusM":69.3,"source":"osm","ref":"way/31137068"},
@@ -854,7 +851,6 @@
     ],
     "gn-5954556": [
       {"name":"Green Timbers Urban Forest (relation/17815872)","center":[-122.819259,49.179106],"radiusM":50.4,"source":"osm","ref":"relation/17815872"},
-      {"name":"Green Timbers Urban Forest (way/33615464)","center":[-122.819259,49.179106],"radiusM":50.4,"source":"osm","ref":"way/33615464"},
       {"name":"Fleetwood Park","center":[-122.785988,49.147256],"radiusM":81.9,"source":"osm","ref":"relation/7087266"},
       {"name":"British Manor Park","center":[-122.818614,49.148769],"radiusM":47.7,"source":"osm","ref":"relation/12451212"},
       {"name":"Enver Creek Park","center":[-122.816764,49.151445],"radiusM":46.4,"source":"osm","ref":"relation/12480751"},
@@ -973,8 +969,7 @@
       {"name":"Selkirk Park","center":[-81.002023,46.51084],"radiusM":64.7,"source":"osm","ref":"way/264762817"},
       {"name":null,"center":[-81.002705,46.516238],"radiusM":54.6,"source":"osm","ref":"way/264763892"},
       {"name":"James Jerome Sports Complex","center":[-80.999445,46.468749],"radiusM":60.3,"source":"osm","ref":"way/290578625"},
-      {"name":null,"center":[-80.982277,46.518182],"radiusM":65.3,"source":"osm","ref":"way/234440033"},
-      {"name":null,"center":[-80.952793,46.493882],"radiusM":67.3,"source":"osm","ref":"relation/2979287"}
+      {"name":null,"center":[-80.982277,46.518182],"radiusM":65.3,"source":"osm","ref":"way/234440033"}
     ],
     "gn-5965812": [
       {"name":"Napanee Fairgrounds Sports Complex","center":[-76.96472,44.245463],"radiusM":102.6,"source":"osm","ref":"way/54585510"},
@@ -1931,7 +1926,6 @@
     ],
     "gn-6137780": [
       {"name":"Refuge d'oiseaux migrateurs de l'Île-aux-Hérons","center":[-73.574506,45.410868],"radiusM":57.6,"source":"osm","ref":"relation/16740074"},
-      {"name":"Récré-O-Parc de Sainte-Catherine","center":[-73.574506,45.410868],"radiusM":57.6,"source":"osm","ref":"way/174460592"},
       {"name":"Parc Fleur-de-Lys","center":[-73.571351,45.39681],"radiusM":82.1,"source":"osm","ref":"way/174460645"},
       {"name":"Parc Lafarge","center":[-73.568522,45.384938],"radiusM":44.7,"source":"osm","ref":"relation/10955980"},
       {"name":"Parc Chevaliers de Colomb","center":[-73.578879,45.401962],"radiusM":56.9,"source":"osm","ref":"way/548907062"},
@@ -2750,7 +2744,6 @@
       {"name":"Parc du Bois-de-Coulonge","center":[-71.23688,46.788141],"radiusM":32.1,"source":"osm","ref":"way/162323961"},
       {"name":"Parc Victoria","center":[-71.234168,46.815919],"radiusM":65,"source":"osm","ref":"way/162926212"},
       {"name":"Baie de Beauport","center":[-71.201416,46.837579],"radiusM":45.4,"source":"osm","ref":"way/1590531677"},
-      {"name":"Parc de la Pointe-aux-Lièvres","center":[-71.236488,46.822226],"radiusM":50.2,"source":"osm","ref":"relation/3028506"},
       {"name":"Parc Cartier-Brébeuf","center":[-71.235132,46.824524],"radiusM":36.5,"source":"osm","ref":"relation/3028507"}
     ],
     "gn-6325521": [
@@ -2896,7 +2889,6 @@
       {"name":"Hollyburn Country Club","center":[-123.143367,49.342485],"radiusM":45.2,"source":"osm","ref":"way/416631480"},
       {"name":"Klahanie Park","center":[-123.126317,49.327408],"radiusM":41.5,"source":"osm","ref":"way/485594990"},
       {"name":"Memorial Park","center":[-123.165814,49.329721],"radiusM":28.5,"source":"osm","ref":"way/371980709"},
-      {"name":null,"center":[-123.148303,49.310055],"radiusM":40.4,"source":"osm","ref":"way/217913456"},
       {"name":"Chartwell Park","center":[-123.14853,49.349201],"radiusM":34.4,"source":"osm","ref":"way/485447768"},
       {"name":"Leyland Park","center":[-123.143729,49.330891],"radiusM":46.9,"source":"osm","ref":"way/93687491"},
       {"name":"Brissenden Park","center":[-123.182723,49.343735],"radiusM":31,"source":"osm","ref":"way/1056786772"},

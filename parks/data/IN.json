@@ -288,7 +288,6 @@
     "gn-10469872": [],
     "gn-10469921": [],
     "gn-10490140": [
-      {"name":"Nagarjuna Sagar-Srisailam Tiger Reserve","center":[79.311906,16.58459],"radiusM":72.6,"source":"osm","ref":"way/683363598"},
       {"name":"Nagarjuna Sagar-Srisailam WLS","center":[79.311906,16.58459],"radiusM":72.6,"source":"osm","ref":"way/677142324"},
       {"name":"Nagarjuna Sagar Right Canal Park (way/1303741723)","center":[79.314358,16.570537],"radiusM":80.6,"source":"osm","ref":"way/1303741723"},
       {"name":"Nagarjuna Sagar Right Canal Park (way/1303741724)","center":[79.311396,16.568675],"radiusM":39.8,"source":"osm","ref":"way/1303741724"}
@@ -1397,7 +1396,6 @@
       {"name":null,"center":[77.107919,13.331037],"radiusM":56.6,"source":"osm","ref":"way/414061716"},
       {"name":null,"center":[77.104915,13.324591],"radiusM":53.7,"source":"osm","ref":"way/414060542"},
       {"name":null,"center":[77.126452,13.356306],"radiusM":33.8,"source":"osm","ref":"way/414060178"},
-      {"name":null,"center":[77.123307,13.3425],"radiusM":32.2,"source":"osm","ref":"way/726153201"},
       {"name":null,"center":[77.123307,13.3425],"radiusM":32.2,"source":"osm","ref":"way/414308847"}
     ],
     "gn-1254102": [],
@@ -1596,8 +1594,7 @@
     "gn-1254732": [],
     "gn-1254744": [],
     "gn-1254757": [
-      {"name":"Swarna Andhra Park","center":[80.642797,16.252151],"radiusM":47.8,"source":"osm","ref":"way/1569783061"},
-      {"name":null,"center":[80.642797,16.252151],"radiusM":47.8,"source":"osm","ref":"way/875667161"}
+      {"name":"Swarna Andhra Park","center":[80.642797,16.252151],"radiusM":47.8,"source":"osm","ref":"way/1569783061"}
     ],
     "gn-1254780": [],
     "gn-1254787": [],
@@ -1630,7 +1627,6 @@
     "gn-1255062": [
       {"name":"Southern Railways Ground","center":[80.124373,12.925479],"radiusM":45.7,"source":"osm","ref":"way/509558733"},
       {"name":"Gandhi Park","center":[80.128088,12.92723],"radiusM":53,"source":"osm","ref":"way/297336283"},
-      {"name":null,"center":[80.128088,12.92723],"radiusM":53,"source":"osm","ref":"way/549450266"},
       {"name":"Muthurangam Park","center":[80.113693,12.926078],"radiusM":44.2,"source":"osm","ref":"way/1035172091"}
     ],
     "gn-1255076": [
@@ -2313,9 +2309,7 @@
     "gn-1258295": [],
     "gn-1258297": [
       {"name":"Bhainsrodgarh WLS","center":[75.569041,24.919918],"radiusM":172.1,"source":"osm","ref":"way/666625141"},
-      {"name":"Mukundra Hills NP","center":[75.613281,24.948986],"radiusM":361.7,"source":"osm","ref":"relation/9477404"},
-      {"name":"Mukundra Tiger Reserve","center":[75.613281,24.948986],"radiusM":361.7,"source":"osm","ref":"relation/9477458"},
-      {"name":"Jawahar Sagar WLS","center":[75.613281,24.948986],"radiusM":361.7,"source":"osm","ref":"way/676873553"}
+      {"name":"Mukundra Hills NP","center":[75.613281,24.948986],"radiusM":361.7,"source":"osm","ref":"relation/9477404"}
     ],
     "gn-1258307": [],
     "gn-1258315": [
@@ -4312,8 +4306,7 @@
     "gn-1267842": [],
     "gn-1267853": [],
     "gn-1267862": [
-      {"name":"Shastri Medan","center":[72.925795,22.551741],"radiusM":74.2,"source":"osm","ref":"way/1205842718"},
-      {"name":null,"center":[72.925795,22.551741],"radiusM":74.2,"source":"osm","ref":"way/29072724"}
+      {"name":"Shastri Medan","center":[72.925795,22.551741],"radiusM":74.2,"source":"osm","ref":"way/1205842718"}
     ],
     "gn-1267869": [],
     "gn-1267885": [
@@ -4757,8 +4750,7 @@
     "gn-1269693": [
       {"name":null,"center":[76.211465,10.347934],"radiusM":31.1,"source":"osm","ref":"way/372791310"},
       {"name":null,"center":[76.21389,10.354681],"radiusM":28.5,"source":"osm","ref":"way/372790470"},
-      {"name":"irinjalakuda muncipality park","center":[76.21245,10.345095],"radiusM":29,"source":"osm","ref":"way/469438669"},
-      {"name":"IRINJALAKUDA MUNCIPAL PARK","center":[76.21245,10.345095],"radiusM":29,"source":"osm","ref":"way/960714908"}
+      {"name":"irinjalakuda muncipality park","center":[76.21245,10.345095],"radiusM":29,"source":"osm","ref":"way/469438669"}
     ],
     "gn-1269694": [],
     "gn-1269723": [
@@ -5192,7 +5184,6 @@
       {"name":null,"center":[91.738241,26.178353],"radiusM":74.3,"source":"osm","ref":"way/1304571636"},
       {"name":"Nehru Park","center":[91.746853,26.188492],"radiusM":64.8,"source":"osm","ref":"way/144196700"},
       {"name":"Shradhanjali Kanan","center":[91.778097,26.164587],"radiusM":39.1,"source":"osm","ref":"way/301150619"},
-      {"name":"Shraddhanjali Kanan","center":[91.778097,26.164587],"radiusM":39.1,"source":"osm","ref":"way/858732101"},
       {"name":null,"center":[91.761016,26.178974],"radiusM":52.3,"source":"osm","ref":"way/517478732"},
       {"name":null,"center":[91.758999,26.178619],"radiusM":40.4,"source":"osm","ref":"way/517478733"},
       {"name":null,"center":[91.745288,26.127812],"radiusM":38.1,"source":"osm","ref":"way/1335296799"},
@@ -5421,7 +5412,6 @@
       {"name":null,"center":[88.444434,22.636395],"radiusM":49.7,"source":"osm","ref":"way/1252395096"},
       {"name":null,"center":[88.4464,22.651881],"radiusM":75.3,"source":"osm","ref":"way/862057088"},
       {"name":null,"center":[88.449066,22.642507],"radiusM":74.4,"source":"osm","ref":"relation/19091411"},
-      {"name":null,"center":[88.449066,22.642507],"radiusM":74.4,"source":"osm","ref":"relation/19091412"},
       {"name":null,"center":[88.445457,22.64377],"radiusM":76.3,"source":"osm","ref":"way/862057090"},
       {"name":null,"center":[88.442205,22.634161],"radiusM":66.5,"source":"osm","ref":"way/862059359"},
       {"name":null,"center":[88.446349,22.638961],"radiusM":55.7,"source":"osm","ref":"way/1252386961"},
@@ -6878,8 +6868,7 @@
     "gn-1278808": [],
     "gn-1278815": [],
     "gn-1278827": [
-      {"name":"Kala Kendra, Ambikapur","center":[83.187997,23.127489],"radiusM":48.9,"source":"osm","ref":"way/693969009"},
-      {"name":"Kala kendra Ambikapur","center":[83.187997,23.127489],"radiusM":48.9,"source":"osm","ref":"way/960029132"}
+      {"name":"Kala Kendra, Ambikapur","center":[83.187997,23.127489],"radiusM":48.9,"source":"osm","ref":"way/693969009"}
     ],
     "gn-1278840": [
       {"name":null,"center":[80.179524,13.137886],"radiusM":56.8,"source":"osm","ref":"way/1535985669"},
@@ -7135,7 +7124,6 @@
       {"name":null,"center":[77.171857,28.552113],"radiusM":43.2,"source":"osm","ref":"way/265014348"},
       {"name":null,"center":[77.163488,28.559608],"radiusM":46.2,"source":"osm","ref":"way/191980135"},
       {"name":null,"center":[77.158393,28.564431],"radiusM":37.8,"source":"osm","ref":"way/191980140"},
-      {"name":null,"center":[77.175614,28.561532],"radiusM":32.7,"source":"osm","ref":"way/815248047"},
       {"name":"Central Park, RK Puram Sector-5","center":[77.175614,28.561532],"radiusM":32.7,"source":"osm","ref":"way/1173591533"},
       {"name":null,"center":[77.159547,28.562793],"radiusM":34.6,"source":"osm","ref":"way/191980137"}
     ],
@@ -7496,7 +7484,6 @@
     "gn-13353680": [],
     "gn-13353681": [
       {"name":"Community Garden","center":[74.228682,16.680421],"radiusM":34.7,"source":"osm","ref":"way/701026079"},
-      {"name":null,"center":[74.228682,16.680421],"radiusM":34.7,"source":"osm","ref":"way/175535134"},
       {"name":"Hanuman Nagar","center":[74.222322,16.673941],"radiusM":28.7,"source":"osm","ref":"way/728265182"}
     ],
     "gn-13353682": [],

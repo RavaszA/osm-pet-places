@@ -68,7 +68,6 @@
     ],
     "gn-3061822": [
       {"name":"PP Žatec","center":[13.535326,50.346621],"radiusM":30.5,"source":"osm","ref":"relation/2332075"},
-      {"name":"Žatec","center":[13.535326,50.346621],"radiusM":30.5,"source":"osm","ref":"way/174298507"},
       {"name":null,"center":[13.534838,50.325158],"radiusM":51.9,"source":"osm","ref":"relation/12695811"},
       {"name":null,"center":[13.52285,50.315135],"radiusM":68.4,"source":"osm","ref":"way/1424413311"},
       {"name":null,"center":[13.534673,50.323864],"radiusM":45.2,"source":"osm","ref":"way/83230146"},
@@ -955,7 +954,6 @@
     "gn-3074967": [
       {"name":"Šimkovy Sady","center":[15.834159,50.215488],"radiusM":97.6,"source":"osm","ref":"way/28461099"},
       {"name":"PP Na Plachtě 3","center":[15.854568,50.188942],"radiusM":80.3,"source":"osm","ref":"relation/6484585"},
-      {"name":null,"center":[15.854568,50.188942],"radiusM":80.3,"source":"osm","ref":"way/436764964"},
       {"name":null,"center":[15.819838,50.190193],"radiusM":56.9,"source":"osm","ref":"relation/7070027"},
       {"name":null,"center":[15.836505,50.220206],"radiusM":67,"source":"osm","ref":"relation/12840223"},
       {"name":null,"center":[15.821333,50.195765],"radiusM":101.7,"source":"osm","ref":"relation/7070029"},
@@ -992,8 +990,6 @@
     ],
     "gn-3075921": [
       {"name":"PP Meandry Lučiny","center":[18.429223,49.771875],"radiusM":58.9,"source":"osm","ref":"relation/2331463"},
-      {"name":"Meandry Lučiny","center":[18.429223,49.771875],"radiusM":58.9,"source":"osm","ref":"way/174302145"},
-      {"name":null,"center":[18.429223,49.771875],"radiusM":58.9,"source":"osm","ref":"relation/2900094"},
       {"name":null,"center":[18.452805,49.77104],"radiusM":46.1,"source":"osm","ref":"way/551051408"},
       {"name":null,"center":[18.412344,49.780784],"radiusM":79.6,"source":"osm","ref":"way/330926042"},
       {"name":null,"center":[18.430379,49.762189],"radiusM":56.2,"source":"osm","ref":"relation/21008048"},
@@ -1037,7 +1033,6 @@
       {"name":"Městský park","center":[15.788402,49.956167],"radiusM":86.2,"source":"osm","ref":"way/39903137"},
       {"name":null,"center":[15.826801,49.964765],"radiusM":68.6,"source":"osm","ref":"way/299548995"},
       {"name":null,"center":[15.765091,49.959934],"radiusM":78.1,"source":"osm","ref":"relation/7508799"},
-      {"name":"Střelnice","center":[15.807734,49.955677],"radiusM":39.1,"source":"osm","ref":"way/43529003"},
       {"name":null,"center":[15.805235,49.967039],"radiusM":40.7,"source":"osm","ref":"relation/16284167"},
       {"name":null,"center":[15.761698,49.958629],"radiusM":64.3,"source":"osm","ref":"relation/21745126"},
       {"name":null,"center":[15.775038,49.94474],"radiusM":67.6,"source":"osm","ref":"way/299625904"},
@@ -1207,7 +1202,6 @@
       {"name":null,"center":[14.060407,49.942016],"radiusM":74.2,"source":"osm","ref":"way/475886562"}
     ],
     "gn-3079508": [
-      {"name":"Zámecký park Konopiště","center":[14.658655,49.777323],"radiusM":57.4,"source":"osm","ref":"way/99321284"},
       {"name":null,"center":[14.707296,49.763367],"radiusM":53.6,"source":"osm","ref":"relation/5432444"},
       {"name":null,"center":[14.714642,49.797289],"radiusM":54.2,"source":"osm","ref":"relation/7796723"},
       {"name":null,"center":[14.663123,49.774929],"radiusM":32,"source":"osm","ref":"relation/12359440"},

@@ -29,7 +29,6 @@
     "gn-2610155": [
       {"name":null,"center":[12.434837,55.805994],"radiusM":48,"source":"osm","ref":"way/244609280"},
       {"name":null,"center":[12.446175,55.791194],"radiusM":36.9,"source":"osm","ref":"way/26119845"},
-      {"name":null,"center":[12.446175,55.791194],"radiusM":36.9,"source":"osm","ref":"way/212706701"},
       {"name":null,"center":[12.435906,55.798574],"radiusM":34.4,"source":"osm","ref":"way/221788653"},
       {"name":"Lindevangen","center":[12.488496,55.796743],"radiusM":35.8,"source":"osm","ref":"way/56127923"},
       {"name":null,"center":[12.470822,55.779459],"radiusM":29.3,"source":"osm","ref":"way/391803863"},
@@ -44,7 +43,6 @@
       {"name":null,"center":[10.139703,56.139104],"radiusM":44.1,"source":"osm","ref":"way/1098452270"},
       {"name":null,"center":[10.153779,56.133043],"radiusM":53,"source":"osm","ref":"way/553630675"},
       {"name":null,"center":[10.134374,56.10345],"radiusM":52,"source":"osm","ref":"way/878471068"},
-      {"name":null,"center":[10.160455,56.139049],"radiusM":79.3,"source":"osm","ref":"way/1168452702"},
       {"name":"Holme Bypark","center":[10.181499,56.110355],"radiusM":41.1,"source":"osm","ref":"way/60697202"}
     ],
     "gn-2610319": [
@@ -287,12 +285,9 @@
     ],
     "gn-2616933": [
       {"name":"Naturparken Hindsgavl Dyrehave","center":[9.700396,55.506593],"radiusM":127.3,"source":"osm","ref":"way/182814301"},
-      {"name":null,"center":[9.700396,55.506593],"radiusM":127.3,"source":"osm","ref":"way/254905320"},
-      {"name":null,"center":[9.700396,55.506593],"radiusM":127.3,"source":"osm","ref":"way/1471291231"},
       {"name":null,"center":[9.760146,55.518071],"radiusM":65.5,"source":"osm","ref":"way/56450573"},
       {"name":"Landal Middelfart","center":[9.703608,55.495986],"radiusM":57.8,"source":"osm","ref":"way/71933908"},
       {"name":null,"center":[9.725094,55.494761],"radiusM":55.8,"source":"osm","ref":"way/550065782"},
-      {"name":null,"center":[9.760146,55.518071],"radiusM":65.5,"source":"osm","ref":"way/1474693945"},
       {"name":null,"center":[9.744144,55.496136],"radiusM":104,"source":"osm","ref":"way/1474402793"},
       {"name":null,"center":[9.742146,55.492016],"radiusM":72.7,"source":"osm","ref":"way/1474402807"}
     ],
@@ -329,7 +324,6 @@
       {"name":null,"center":[9.443446,55.475042],"radiusM":65,"source":"osm","ref":"way/148062596"},
       {"name":"Geografisk Have","center":[9.493151,55.473863],"radiusM":86.7,"source":"osm","ref":"way/61030447"},
       {"name":null,"center":[9.487195,55.509231],"radiusM":59.7,"source":"osm","ref":"way/148047798"},
-      {"name":null,"center":[9.436176,55.478981],"radiusM":106.4,"source":"osm","ref":"way/1118105215"},
       {"name":null,"center":[9.436176,55.478981],"radiusM":106.4,"source":"osm","ref":"relation/20142175"},
       {"name":null,"center":[9.44082,55.499975],"radiusM":57,"source":"osm","ref":"way/44733768"},
       {"name":"Højskolens park","center":[9.451206,55.481249],"radiusM":36.8,"source":"osm","ref":"way/57017051"},
@@ -404,7 +398,6 @@
     "gn-2619856": [
       {"name":"Hørsholm Slotshave","center":[12.501064,55.872334],"radiusM":38.2,"source":"osm","ref":"way/26648663"},
       {"name":"Arboretet i Hørsholm","center":[12.505464,55.8676],"radiusM":91.3,"source":"osm","ref":"way/250929469"},
-      {"name":null,"center":[12.501064,55.872334],"radiusM":38.2,"source":"osm","ref":"way/1380016309"},
       {"name":null,"center":[12.528337,55.90244],"radiusM":113.3,"source":"osm","ref":"way/1263011228"},
       {"name":null,"center":[12.537639,55.87883],"radiusM":131.7,"source":"osm","ref":"way/719051807"},
       {"name":"Rungstedlund","center":[12.538235,55.88294],"radiusM":105.2,"source":"osm","ref":"way/1287275205"},
@@ -443,7 +436,6 @@
       {"name":"Thirup Park","center":[10.012069,57.469865],"radiusM":107.9,"source":"osm","ref":"way/1467226886"},
       {"name":"Bejts Vænge","center":[9.987885,57.449978],"radiusM":38.5,"source":"osm","ref":"way/1498957082"},
       {"name":null,"center":[10.003743,57.481317],"radiusM":126.6,"source":"osm","ref":"way/1467227458"},
-      {"name":null,"center":[9.987885,57.449978],"radiusM":38.5,"source":"osm","ref":"way/688862629"},
       {"name":null,"center":[9.971715,57.470649],"radiusM":60.9,"source":"osm","ref":"way/932618948"},
       {"name":null,"center":[10.008085,57.468908],"radiusM":72.8,"source":"osm","ref":"way/1467226887"},
       {"name":null,"center":[9.998108,57.475054],"radiusM":57.3,"source":"osm","ref":"relation/1399672"},

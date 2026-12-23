@@ -30,7 +30,6 @@
     "gn-2663536": [
       {"name":"Bokhultets naturreservat","center":[14.777816,56.870522],"radiusM":141.7,"source":"osm","ref":"relation/13415840"},
       {"name":"Fylleryds naturreservat","center":[14.848343,56.893007],"radiusM":52.5,"source":"osm","ref":"relation/1436188"},
-      {"name":null,"center":[14.777816,56.870522],"radiusM":141.7,"source":"osm","ref":"way/52123566"},
       {"name":null,"center":[14.822922,56.867456],"radiusM":99.8,"source":"osm","ref":"way/149966532"},
       {"name":null,"center":[14.815515,56.870552],"radiusM":71.8,"source":"osm","ref":"relation/13413103"},
       {"name":null,"center":[14.831618,56.865896],"radiusM":59,"source":"osm","ref":"way/53670614"},
@@ -432,7 +431,6 @@
       {"name":"Nyckelviken (relation/6378765)","center":[18.188171,59.326793],"radiusM":165,"source":"osm","ref":"relation/6378765"},
       {"name":"Nackareservatet i Stockholm","center":[18.122708,59.299867],"radiusM":37.3,"source":"osm","ref":"relation/10631205"},
       {"name":"Nyckelviken (way/255842905)","center":[18.190585,59.323411],"radiusM":38,"source":"osm","ref":"way/255842905"},
-      {"name":"Stengärdet","center":[18.154953,59.293067],"radiusM":55.2,"source":"osm","ref":"way/58796499"},
       {"name":null,"center":[18.13388,59.328236],"radiusM":48.2,"source":"osm","ref":"way/242726496"},
       {"name":null,"center":[18.130049,59.309657],"radiusM":39,"source":"osm","ref":"way/46934907"},
       {"name":null,"center":[18.144753,59.325594],"radiusM":33.4,"source":"osm","ref":"way/878947191"},
@@ -884,7 +882,6 @@
       {"name":"Kvibergsplanerna","center":[12.04428,57.742401],"radiusM":90.8,"source":"osm","ref":"relation/10605291"},
       {"name":"Hökälla naturområde","center":[11.939876,57.762267],"radiusM":114.1,"source":"osm","ref":"relation/11299856"},
       {"name":null,"center":[12.052866,57.700286],"radiusM":174.3,"source":"osm","ref":"relation/14676140"},
-      {"name":null,"center":[11.904908,57.749929],"radiusM":115.6,"source":"osm","ref":"relation/17564593"},
       {"name":"Botaniska trädgården","center":[11.95438,57.681067],"radiusM":30.3,"source":"osm","ref":"relation/8670031"},
       {"name":null,"center":[11.866382,57.705828],"radiusM":115,"source":"osm","ref":"relation/14645222"}
     ],
@@ -985,8 +982,6 @@
     ],
     "gn-2720383": [
       {"name":"Älvravinerna naturreservat","center":[15.44213,60.495863],"radiusM":29.7,"source":"osm","ref":"relation/20234283"},
-      {"name":"Lusmyrans naturreservat","center":[15.429317,60.468689],"radiusM":36.4,"source":"osm","ref":"way/1333868254"},
-      {"name":"Älvravinerna","center":[15.44213,60.495863],"radiusM":29.7,"source":"osm","ref":"way/43189958"},
       {"name":"Savelgärdet","center":[15.47331,60.495475],"radiusM":134.1,"source":"osm","ref":"relation/6094200"},
       {"name":"Sportfältet (way/45406587)","center":[15.406239,60.498023],"radiusM":138.8,"source":"osm","ref":"way/45406587"},
       {"name":"Sportfältet (way/45406714)","center":[15.408074,60.495709],"radiusM":87.6,"source":"osm","ref":"way/45406714"},

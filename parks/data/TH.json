@@ -682,8 +682,7 @@
       {"name":"สวนสาธารณะหนองปลาเฒ่า","center":[102.012538,15.80256],"radiusM":48.9,"source":"osm","ref":"relation/5128698"}
     ],
     "gn-1611416": [
-      {"name":"สวนสาธารณะหนองระแหง","center":[100.13347,15.172757],"radiusM":61,"source":"osm","ref":"way/1011926312"},
-      {"name":null,"center":[100.13347,15.172757],"radiusM":61,"source":"osm","ref":"relation/13548142"}
+      {"name":"สวนสาธารณะหนองระแหง","center":[100.13347,15.172757],"radiusM":61,"source":"osm","ref":"way/1011926312"}
     ],
     "gn-1611424": [
       {"name":null,"center":[101.140696,15.213633],"radiusM":57.6,"source":"osm","ref":"way/833092011"},

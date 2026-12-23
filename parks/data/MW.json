@@ -31,8 +31,7 @@
     "gn-925789": [],
     "gn-926087": [],
     "gn-926308": [
-      {"name":"Lake Malawi National Park","center":[34.925236,-14.062827],"radiusM":133.1,"source":"osm","ref":"relation/19308857"},
-      {"name":"East Thumbi Island","center":[34.925236,-14.062827],"radiusM":133.1,"source":"osm","ref":"relation/19309442"}
+      {"name":"Lake Malawi National Park","center":[34.925236,-14.062827],"radiusM":133.1,"source":"osm","ref":"relation/19308857"}
     ],
     "gn-926747": [],
     "gn-927246": [],

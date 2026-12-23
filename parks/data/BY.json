@@ -185,7 +185,6 @@
     ],
     "gn-625144": [
       {"name":"Біялагічны заказнік «Сціклева»","center":[27.7228,53.888013],"radiusM":77.2,"source":"osm","ref":"relation/5637029"},
-      {"name":"Водна-зялёны дыяметр Мінска","center":[27.58188,53.858985],"radiusM":132.3,"source":"osm","ref":"relation/10750311"},
       {"name":"Парк Перамогі","center":[27.538486,53.918554],"radiusM":129.9,"source":"osm","ref":"way/99881325"},
       {"name":"Лошыцкі парк","center":[27.58188,53.858985],"radiusM":132.3,"source":"osm","ref":"relation/8433815"},
       {"name":"Батанічны сад","center":[27.615734,53.917256],"radiusM":90,"source":"osm","ref":"relation/222265"},
@@ -231,7 +230,6 @@
       {"name":null,"center":[30.338123,53.895279],"radiusM":31.5,"source":"osm","ref":"relation/9637669"},
       {"name":null,"center":[30.366411,53.901797],"radiusM":30,"source":"osm","ref":"way/135626001"},
       {"name":"Задняпроўскі сквер","center":[30.331333,53.885011],"radiusM":59.3,"source":"osm","ref":"way/557068903"},
-      {"name":null,"center":[30.338123,53.895279],"radiusM":31.5,"source":"osm","ref":"way/693502979"},
       {"name":"Парк культуры і адпачынку імя М. Горкага","center":[30.327202,53.893728],"radiusM":60.7,"source":"osm","ref":"way/135506259"}
     ],
     "gn-625743": [

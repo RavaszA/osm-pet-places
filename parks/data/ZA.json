@@ -429,7 +429,6 @@
     "gn-3361025": [
       {"name":"Jan Marais Nature Reserve","center":[18.877108,-33.932361],"radiusM":167.5,"source":"osm","ref":"way/37867334"},
       {"name":"Unie Park","center":[18.890304,-33.930262],"radiusM":96.1,"source":"osm","ref":"relation/10629194"},
-      {"name":null,"center":[18.890304,-33.930262],"radiusM":96.1,"source":"osm","ref":"way/750398100"},
       {"name":null,"center":[18.869319,-33.949148],"radiusM":81.4,"source":"osm","ref":"way/750391187"},
       {"name":null,"center":[18.865362,-33.945581],"radiusM":62.7,"source":"osm","ref":"way/750391186"},
       {"name":"Duthie Nature Reserve","center":[18.870587,-33.927147],"radiusM":98.7,"source":"osm","ref":"way/470124627"},
@@ -459,7 +458,6 @@
       {"name":null,"center":[18.966208,-33.701071],"radiusM":28.4,"source":"osm","ref":"way/1180156183"}
     ],
     "gn-3363882": [
-      {"name":"Cape Floral Region Protected Areas","center":[18.459051,-34.101017],"radiusM":594.7,"source":"osm","ref":"relation/16634679"},
       {"name":"Table Mountain National Park","center":[18.459051,-34.101017],"radiusM":594.7,"source":"osm","ref":"relation/338191"},
       {"name":"Zandvlei Estuary Nature Reserve","center":[18.460231,-34.081506],"radiusM":172,"source":"osm","ref":"relation/9602892"},
       {"name":null,"center":[18.473517,-34.079439],"radiusM":85.8,"source":"osm","ref":"way/856432516"},

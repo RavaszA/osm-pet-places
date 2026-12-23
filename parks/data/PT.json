@@ -332,7 +332,6 @@
     "gn-2266940": [
       {"name":"Parque da Quinta das Conchas e dos Lilases","center":[-9.156292,38.77009],"radiusM":47.2,"source":"osm","ref":"relation/16536011"},
       {"name":"Parque Urbano do Vale da Ameixoeira","center":[-9.16198,38.787159],"radiusM":66.3,"source":"osm","ref":"way/206203695"},
-      {"name":"Quinta das Conchas","center":[-9.156292,38.77009],"radiusM":47.2,"source":"osm","ref":"way/54820068"},
       {"name":"Parque Oeste","center":[-9.151203,38.778015],"radiusM":50.4,"source":"osm","ref":"way/54725246"},
       {"name":"Parque Botânico do Monteiro-Mor","center":[-9.165571,38.776927],"radiusM":39.7,"source":"osm","ref":"way/461641889"},
       {"name":"Parque da Encosta do Olival","center":[-9.166702,38.781577],"radiusM":49.6,"source":"osm","ref":"way/1214652943"}
@@ -350,7 +349,6 @@
     ],
     "gn-2266988": [
       {"name":"Parque Municipal de Loulé","center":[-8.017226,37.144206],"radiusM":61.4,"source":"osm","ref":"way/642042429"},
-      {"name":null,"center":[-8.019926,37.144844],"radiusM":57.3,"source":"osm","ref":"relation/9212117"},
       {"name":"parque da mata zona norte","center":[-8.019926,37.144844],"radiusM":57.3,"source":"osm","ref":"way/805472495"},
       {"name":null,"center":[-8.018186,37.145729],"radiusM":39.2,"source":"osm","ref":"way/805138656"}
     ],
@@ -1040,8 +1038,7 @@
     ],
     "gn-2740057": [],
     "gn-2740174": [
-      {"name":"Região Demarcada do Douro","center":[-7.309143,41.118422],"radiusM":714.6,"source":"osm","ref":"relation/21045875"},
-      {"name":"Zona Especial de Proteção do Alto Douro Vinhateiro","center":[-7.309143,41.118422],"radiusM":714.6,"source":"osm","ref":"relation/21045876"}
+      {"name":"Região Demarcada do Douro","center":[-7.309143,41.118422],"radiusM":714.6,"source":"osm","ref":"relation/21045875"}
     ],
     "gn-2740313": [
       {"name":"Parque Natural da Serra da Estrela","center":[-7.531837,40.301876],"radiusM":116.6,"source":"osm","ref":"relation/9975183"}

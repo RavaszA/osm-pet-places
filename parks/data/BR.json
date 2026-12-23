@@ -68,7 +68,6 @@
       {"name":"Parque Bernardo Sayão (way/379083638)","center":[-47.815036,-15.844922],"radiusM":229.7,"source":"osm","ref":"way/379083638"},
       {"name":"Parque Bernardo Sayão (way/1472422877)","center":[-47.815076,-15.844848],"radiusM":221.6,"source":"osm","ref":"way/1472422877"},
       {"name":null,"center":[-47.820809,-15.885954],"radiusM":48,"source":"osm","ref":"way/279252782"},
-      {"name":null,"center":[-47.820809,-15.885954],"radiusM":48,"source":"osm","ref":"way/753328040"},
       {"name":"Parque Vivencial do Jardim Botânico","center":[-47.806197,-15.885013],"radiusM":68.8,"source":"osm","ref":"way/553983386"},
       {"name":"Jardim Evolutivo","center":[-47.83679,-15.873269],"radiusM":45.9,"source":"osm","ref":"way/325999402"}
     ],
@@ -1739,7 +1738,6 @@
     ],
     "gn-3405792": [
       {"name":null,"center":[-48.225472,-1.355924],"radiusM":357.6,"source":"osm","ref":"way/558088068"},
-      {"name":null,"center":[-48.225472,-1.355924],"radiusM":357.6,"source":"osm","ref":"way/558089368"},
       {"name":"Área Verde (way/560720505)","center":[-48.252009,-1.37677],"radiusM":279.5,"source":"osm","ref":"way/560720505"},
       {"name":"Área Verde (way/560720514)","center":[-48.247442,-1.350404],"radiusM":153.6,"source":"osm","ref":"way/560720514"},
       {"name":"GRANJA Frango Americano","center":[-48.232822,-1.363505],"radiusM":87,"source":"osm","ref":"way/486447195"},
@@ -2518,12 +2516,9 @@
     "gn-3446625": [
       {"name":"Pastagem","center":[-52.154594,-22.527298],"radiusM":208.6,"source":"osm","ref":"way/172663865"},
       {"name":"Zerão","center":[-52.179272,-22.53058],"radiusM":40.5,"source":"osm","ref":"way/527106486"},
-      {"name":"praça (way/1307053195)","center":[-52.169103,-22.529196],"radiusM":40.7,"source":"osm","ref":"way/1307053195"},
       {"name":null,"center":[-52.177606,-22.535539],"radiusM":42.9,"source":"osm","ref":"way/688687621"},
       {"name":"zerao","center":[-52.179279,-22.530565],"radiusM":40.5,"source":"osm","ref":"way/1307052504"},
       {"name":"Parque do Idoso","center":[-52.176622,-22.531091],"radiusM":40.2,"source":"osm","ref":"relation/9572114"},
-      {"name":null,"center":[-52.169103,-22.529196],"radiusM":40.7,"source":"osm","ref":"way/620769505"},
-      {"name":"praça (way/1307052966)","center":[-52.17311,-22.530739],"radiusM":39.4,"source":"osm","ref":"way/1307052966"},
       {"name":"Praça dos Pioneiros","center":[-52.169103,-22.529196],"radiusM":40.7,"source":"osm","ref":"way/358534031"},
       {"name":"Paço Municipal de Teodoro Sampaio","center":[-52.17311,-22.530739],"radiusM":39.4,"source":"osm","ref":"way/620769504"}
     ],
@@ -3209,7 +3204,6 @@
       {"name":"AFPM","center":[-56.014079,-28.657049],"radiusM":47.6,"source":"osm","ref":"way/262280599"},
       {"name":null,"center":[-56.001568,-28.674464],"radiusM":41.1,"source":"osm","ref":"way/495506571"},
       {"name":null,"center":[-56.009002,-28.65077],"radiusM":55.4,"source":"osm","ref":"way/262146312"},
-      {"name":null,"center":[-56.005721,-28.660248],"radiusM":32.6,"source":"osm","ref":"way/865493517"},
       {"name":"Praça XV de Novembro","center":[-56.005721,-28.660248],"radiusM":32.6,"source":"osm","ref":"way/262102310"}
     ],
     "gn-3449344": [
@@ -3545,8 +3539,7 @@
       {"name":"Praça de Esportes","center":[-43.813023,-19.894438],"radiusM":38.7,"source":"osm","ref":"way/556002739"}
     ],
     "gn-3450832": [
-      {"name":"Área de Relevante Interesse Ecológico Serra do Orobó (relation/6256766)","center":[-40.479974,-12.302387],"radiusM":439.1,"source":"osm","ref":"relation/6256766"},
-      {"name":"Área de Relevante Interesse Ecológico Serra do Orobó (way/420967691)","center":[-40.479974,-12.302387],"radiusM":439.1,"source":"osm","ref":"way/420967691"}
+      {"name":"Área de Relevante Interesse Ecológico Serra do Orobó (relation/6256766)","center":[-40.479974,-12.302387],"radiusM":439.1,"source":"osm","ref":"relation/6256766"}
     ],
     "gn-3450843": [
       {"name":"PRAÇA BREJAUBA","center":[-49.800535,-15.163026],"radiusM":36.9,"source":"osm","ref":"way/286653954"},
@@ -3709,7 +3702,6 @@
       {"name":null,"center":[-40.348973,-19.271424],"radiusM":67.7,"source":"osm","ref":"way/673103760"}
     ],
     "gn-3451265": [
-      {"name":null,"center":[-50.790592,-25.726735],"radiusM":37.3,"source":"osm","ref":"way/686698760"},
       {"name":"Praça Tiradentes","center":[-50.790592,-25.726735],"radiusM":37.3,"source":"osm","ref":"way/350428973"}
     ],
     "gn-3451305": [
@@ -3908,7 +3900,6 @@
     "gn-3452478": [
       {"name":null,"center":[-48.068115,-21.367096],"radiusM":101.8,"source":"osm","ref":"way/557483470"},
       {"name":"Parque ecológico municipal","center":[-48.073205,-21.354696],"radiusM":40.6,"source":"osm","ref":"way/235140614"},
-      {"name":null,"center":[-48.073205,-21.354696],"radiusM":40.6,"source":"osm","ref":"relation/3165010"},
       {"name":null,"center":[-48.06548,-21.348884],"radiusM":86.6,"source":"osm","ref":"way/236022297"},
       {"name":null,"center":[-48.082776,-21.355666],"radiusM":50.3,"source":"osm","ref":"way/236022296"},
       {"name":null,"center":[-48.072699,-21.35765],"radiusM":43.2,"source":"osm","ref":"way/236022289"},
@@ -4037,7 +4028,6 @@
       {"name":null,"center":[-55.722102,-22.526454],"radiusM":42.8,"source":"osm","ref":"relation/19522274"},
       {"name":null,"center":[-55.721475,-22.524347],"radiusM":40.3,"source":"osm","ref":"relation/19522276"},
       {"name":"Praça Duque de Caxias","center":[-55.722324,-22.539711],"radiusM":31,"source":"osm","ref":"way/376360205"},
-      {"name":null,"center":[-55.722102,-22.526454],"radiusM":42.8,"source":"osm","ref":"way/773008430"},
       {"name":null,"center":[-55.744832,-22.521836],"radiusM":31.1,"source":"osm","ref":"way/1330558812"}
     ],
     "gn-3453158": [
@@ -5902,7 +5892,6 @@
       {"name":"Parque AABB","center":[-49.979335,-23.14915],"radiusM":52.7,"source":"osm","ref":"way/544897129"},
       {"name":"Parque da Faculdade de Educação Fisica","center":[-49.978659,-23.150556],"radiusM":71.2,"source":"osm","ref":"way/544897133"},
       {"name":null,"center":[-49.963093,-23.161982],"radiusM":57.7,"source":"osm","ref":"way/1302987516"},
-      {"name":null,"center":[-49.972706,-23.158142],"radiusM":33.5,"source":"osm","ref":"way/544241177"},
       {"name":"Praça Rui Barbosa","center":[-49.972706,-23.158142],"radiusM":33.5,"source":"osm","ref":"way/1120167055"}
     ],
     "gn-3460370": [
@@ -6147,7 +6136,6 @@
     "gn-3460733": [],
     "gn-3460734": [
       {"name":null,"center":[-49.353849,-25.205653],"radiusM":203.2,"source":"osm","ref":"way/1244892674"},
-      {"name":null,"center":[-49.341603,-25.228172],"radiusM":125.5,"source":"osm","ref":"way/1244892591"},
       {"name":null,"center":[-49.341603,-25.228172],"radiusM":125.5,"source":"osm","ref":"relation/17132222"},
       {"name":null,"center":[-49.361519,-25.222556],"radiusM":133.5,"source":"osm","ref":"way/1244892845"},
       {"name":null,"center":[-49.329116,-25.234502],"radiusM":199.4,"source":"osm","ref":"way/1244893524"},
@@ -6486,7 +6474,6 @@
       {"name":"Parque e Centro de Eventos Manoel Marchetti","center":[-49.522294,-27.060929],"radiusM":50.2,"source":"osm","ref":"way/723595294"}
     ],
     "gn-3461588": [
-      {"name":null,"center":[-51.047658,-23.268354],"radiusM":48,"source":"osm","ref":"way/1583835371"},
       {"name":"Centro Poliesportivo Carecão","center":[-51.04911,-23.262035],"radiusM":65.4,"source":"osm","ref":"way/456073042"},
       {"name":"Praça Pio XII","center":[-51.047658,-23.268354],"radiusM":48,"source":"osm","ref":"way/454597345"}
     ],
@@ -7768,7 +7755,6 @@
     "gn-3466931": [],
     "gn-3466933": [
       {"name":"Parque Leandro Guerra","center":[-51.4922,-29.309159],"radiusM":106,"source":"osm","ref":"way/680442925"},
-      {"name":null,"center":[-51.503571,-29.311527],"radiusM":32.5,"source":"osm","ref":"way/486793383"},
       {"name":null,"center":[-51.503571,-29.311527],"radiusM":32.5,"source":"osm","ref":"relation/7157948"},
       {"name":null,"center":[-51.501155,-29.285506],"radiusM":62.8,"source":"osm","ref":"way/1208303899"},
       {"name":"Irwin","center":[-51.494485,-29.301855],"radiusM":51.8,"source":"osm","ref":"way/674437311"},
@@ -8065,7 +8051,6 @@
       {"name":"Praça Padre Estanislau","center":[-50.07737,-23.042484],"radiusM":28.4,"source":"osm","ref":"way/204841010"}
     ],
     "gn-3468014": [
-      {"name":"Parque Colina","center":[-51.811699,-30.836396],"radiusM":30.6,"source":"osm","ref":"way/797139228"},
       {"name":"Parque e Jockey Club Camaquense","center":[-51.810275,-30.842841],"radiusM":43.5,"source":"osm","ref":"way/797152355"},
       {"name":"Parque Nemo Pires","center":[-51.82638,-30.847606],"radiusM":36.8,"source":"osm","ref":"way/1420878519"},
       {"name":"Prainha","center":[-51.824842,-30.851592],"radiusM":29.9,"source":"osm","ref":"way/257799140"},
@@ -8213,7 +8198,6 @@
       {"name":null,"center":[-45.694201,-23.101867],"radiusM":149.5,"source":"osm","ref":"way/1283610469"},
       {"name":null,"center":[-45.715033,-23.104685],"radiusM":45.6,"source":"osm","ref":"way/498595114"},
       {"name":"Antigo Museu Roberto Lee","center":[-45.717445,-23.101446],"radiusM":39.4,"source":"osm","ref":"way/687874598"},
-      {"name":null,"center":[-45.717445,-23.101446],"radiusM":39.4,"source":"osm","ref":"way/840731999"},
       {"name":"Campo do Padre","center":[-45.707822,-23.09352],"radiusM":42.1,"source":"osm","ref":"way/461255453"}
     ],
     "gn-3468570": [
@@ -8439,7 +8423,6 @@
     "gn-3469989": [
       {"name":"Parque da Estação","center":[-50.355476,-21.296211],"radiusM":40.4,"source":"osm","ref":"way/562732878"},
       {"name":"Praça Ana Nunes Garcia","center":[-50.339479,-21.284815],"radiusM":29.5,"source":"osm","ref":"way/205673013"},
-      {"name":"Praça do Povo","center":[-50.339479,-21.284815],"radiusM":29.5,"source":"osm","ref":"way/566707820"},
       {"name":"Praça Raul Cardoso","center":[-50.350346,-21.298774],"radiusM":41.8,"source":"osm","ref":"way/205673010"},
       {"name":null,"center":[-50.330284,-21.288087],"radiusM":38.2,"source":"osm","ref":"way/202180257"},
       {"name":"Praça Doutor Gama","center":[-50.341266,-21.289171],"radiusM":28.6,"source":"osm","ref":"way/200351005"},
@@ -8562,8 +8545,7 @@
       {"name":"Parque Municipal Dom José","center":[-46.873632,-23.497502],"radiusM":46.5,"source":"osm","ref":"way/637959170"},
       {"name":null,"center":[-46.869507,-23.530361],"radiusM":135.7,"source":"osm","ref":"way/1119711367"},
       {"name":null,"center":[-46.847188,-23.479921],"radiusM":42.9,"source":"osm","ref":"way/1564255809"},
-      {"name":"Parque Municipal do Parque Santana","center":[-46.89667,-23.474723],"radiusM":36.7,"source":"osm","ref":"way/670826209"},
-      {"name":null,"center":[-46.858302,-23.487367],"radiusM":47.3,"source":"osm","ref":"way/1564777786"}
+      {"name":"Parque Municipal do Parque Santana","center":[-46.89667,-23.474723],"radiusM":36.7,"source":"osm","ref":"way/670826209"}
     ],
     "gn-3470369": [
       {"name":"Parque de Exposições Municipal de Barroso","center":[-43.969329,-21.185516],"radiusM":44.7,"source":"osm","ref":"way/220515397"}
@@ -8834,7 +8816,6 @@
       {"name":"Bosque dos 500 Anos","center":[-47.400148,-22.344345],"radiusM":67.4,"source":"osm","ref":"way/537805960"},
       {"name":null,"center":[-47.406777,-22.357243],"radiusM":61.8,"source":"osm","ref":"relation/11877204"},
       {"name":"Praça do Jd Rosana","center":[-47.409004,-22.348012],"radiusM":60.7,"source":"osm","ref":"way/1285327401"},
-      {"name":null,"center":[-47.409004,-22.348012],"radiusM":60.7,"source":"osm","ref":"way/1285327412"},
       {"name":"CEDINSA","center":[-47.404427,-22.348826],"radiusM":55.2,"source":"osm","ref":"way/708248122"},
       {"name":"Praça Barão de Araras (way/495018068)","center":[-47.383421,-22.35741],"radiusM":31,"source":"osm","ref":"way/495018068"}
     ],
@@ -9115,7 +9096,6 @@
       {"name":null,"center":[-49.312775,-25.307063],"radiusM":88.9,"source":"osm","ref":"way/1244929595"},
       {"name":null,"center":[-49.30065,-25.307586],"radiusM":87.3,"source":"osm","ref":"way/1244929594"},
       {"name":null,"center":[-49.327893,-25.337963],"radiusM":88.9,"source":"osm","ref":"relation/17133103"},
-      {"name":null,"center":[-49.294254,-25.320279],"radiusM":111.1,"source":"osm","ref":"way/1244929819"},
       {"name":null,"center":[-49.315081,-25.332136],"radiusM":90,"source":"osm","ref":"way/1244929810"},
       {"name":null,"center":[-49.296245,-25.330651],"radiusM":71.4,"source":"osm","ref":"way/1244929807"},
       {"name":null,"center":[-49.294221,-25.315463],"radiusM":69.6,"source":"osm","ref":"way/1244929847"},
@@ -9231,7 +9211,6 @@
     ],
     "gn-3473140": [
       {"name":"Praça Antônio Barros (way/1392975142)","center":[-38.118236,-10.536171],"radiusM":33.9,"source":"osm","ref":"way/1392975142"},
-      {"name":"Praça Antônio Barros (way/1393048000)","center":[-38.118236,-10.536171],"radiusM":33.9,"source":"osm","ref":"way/1393048000"},
       {"name":"Praça Alice Virgens Vidal","center":[-38.117139,-10.533264],"radiusM":30,"source":"osm","ref":"way/391845015"}
     ],
     "gn-3473157": [
@@ -9608,8 +9587,7 @@
     "gn-6316432": [],
     "gn-6316450": [
       {"name":"Horto florestal","center":[-53.529935,-24.399249],"radiusM":39.2,"source":"osm","ref":"way/550878954"},
-      {"name":"Praça Paris (way/557704612)","center":[-53.518539,-24.41425],"radiusM":36.6,"source":"osm","ref":"way/557704612"},
-      {"name":"Praça Paris (way/729708193)","center":[-53.518539,-24.41425],"radiusM":36.6,"source":"osm","ref":"way/729708193"}
+      {"name":"Praça Paris (way/557704612)","center":[-53.518539,-24.41425],"radiusM":36.6,"source":"osm","ref":"way/557704612"}
     ],
     "gn-6316465": [],
     "gn-6316471": [],
@@ -10243,8 +10221,7 @@
       {"name":"Jardins do Palácio do Catete","center":[-43.17563,-22.926052],"radiusM":29.4,"source":"osm","ref":"way/27592265"},
       {"name":null,"center":[-43.163947,-22.912891],"radiusM":35,"source":"osm","ref":"way/256284094"},
       {"name":null,"center":[-43.172849,-22.932375],"radiusM":42.3,"source":"osm","ref":"way/1448088988"},
-      {"name":"Praça Cuauhtémoc","center":[-43.173224,-22.937844],"radiusM":43.8,"source":"osm","ref":"way/1549525741"},
-      {"name":null,"center":[-43.173224,-22.937844],"radiusM":43.8,"source":"osm","ref":"way/29728600"}
+      {"name":"Praça Cuauhtémoc","center":[-43.173224,-22.937844],"radiusM":43.8,"source":"osm","ref":"way/1549525741"}
     ],
     "gn-7615192": [
       {"name":"Novo Recreio","center":[-46.564398,-23.467428],"radiusM":77.6,"source":"osm","ref":"way/822734014"},

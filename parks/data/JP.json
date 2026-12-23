@@ -828,7 +828,6 @@
       {"name":"稲美中央公園休憩所","center":[134.922802,34.749135],"radiusM":34,"source":"osm","ref":"way/578144717"}
     ],
     "gn-13132798": [
-      {"name":null,"center":[135.21607,35.073636],"radiusM":60.6,"source":"osm","ref":"way/445310158"},
       {"name":"篠山城跡","center":[135.21607,35.073636],"radiusM":60.6,"source":"osm","ref":"way/369701041"}
     ],
     "gn-13132799": [],
@@ -865,7 +864,6 @@
     "gn-13353695": [
       {"name":"皇居外苑 (relation/3551852)","center":[139.756802,35.680808],"radiusM":113,"source":"osm","ref":"relation/3551852"},
       {"name":"皇居東御苑","center":[139.75529,35.687159],"radiusM":66.1,"source":"osm","ref":"relation/5415394"},
-      {"name":"皇居外苑 (way/675408602)","center":[139.756802,35.680808],"radiusM":113,"source":"osm","ref":"way/675408602"},
       {"name":"北の丸公園","center":[139.75075,35.6916],"radiusM":71.9,"source":"osm","ref":"way/624081603"}
     ],
     "gn-13353696": [
@@ -940,7 +938,6 @@
     "gn-1848113": [],
     "gn-1848143": [
       {"name":"野田川運動公園","center":[135.093757,35.526146],"radiusM":46.6,"source":"osm","ref":"way/1125632389"},
-      {"name":"野田川グラウンド","center":[135.093757,35.526146],"radiusM":46.6,"source":"osm","ref":"way/1125632390"},
       {"name":"江陽中学校グラウンド","center":[135.103994,35.53256],"radiusM":50,"source":"osm","ref":"way/1131156940"},
       {"name":"幾地さんさんパーク","center":[135.087938,35.532337],"radiusM":42.7,"source":"osm","ref":"way/1112185245"}
     ],
@@ -1123,7 +1120,6 @@
     ],
     "gn-1848633": [
       {"name":"夢公園","center":[134.548406,35.004526],"radiusM":31.2,"source":"osm","ref":"way/552016477"},
-      {"name":null,"center":[134.548406,35.004526],"radiusM":31.2,"source":"osm","ref":"way/625594735"},
       {"name":null,"center":[134.550037,34.998372],"radiusM":28.6,"source":"osm","ref":"way/625518078"}
     ],
     "gn-1848689": [
@@ -1720,8 +1716,7 @@
     "gn-1851004": [
       {"name":"都幾川リバーサイドパーク","center":[139.400788,36.008664],"radiusM":78.6,"source":"osm","ref":"way/214067406"},
       {"name":"ばんどう山緑地","center":[139.379686,36.014984],"radiusM":32.2,"source":"osm","ref":"way/610086071"},
-      {"name":"千年谷公園","center":[139.383306,35.991008],"radiusM":50,"source":"osm","ref":"way/213740011"},
-      {"name":null,"center":[139.400788,36.008664],"radiusM":78.6,"source":"osm","ref":"way/214069122"}
+      {"name":"千年谷公園","center":[139.383306,35.991008],"radiusM":50,"source":"osm","ref":"way/213740011"}
     ],
     "gn-1851012": [
       {"name":"武庫川河川敷公園 (way/401427456)","center":[135.36653,34.795398],"radiusM":38.9,"source":"osm","ref":"way/401427456"},
@@ -2021,7 +2016,6 @@
       {"name":"新港の森 (way/191213062)","center":[137.089624,36.764308],"radiusM":78.4,"source":"osm","ref":"way/191213062"},
       {"name":null,"center":[137.092849,36.760383],"radiusM":69.3,"source":"osm","ref":"way/682621088"},
       {"name":null,"center":[137.06786,36.779623],"radiusM":39.6,"source":"osm","ref":"way/1105748672"},
-      {"name":null,"center":[137.079252,36.778399],"radiusM":40.6,"source":"osm","ref":"way/400223972"},
       {"name":"三日曽根公園","center":[137.079252,36.778399],"radiusM":40.6,"source":"osm","ref":"way/1001046466"},
       {"name":"緩衛緑地","center":[137.061374,36.79829],"radiusM":30.6,"source":"osm","ref":"way/547781966"},
       {"name":null,"center":[137.094396,36.780501],"radiusM":29.7,"source":"osm","ref":"way/1105748671"}
@@ -2226,8 +2220,7 @@
       {"name":"関宿にこにこ水辺公園","center":[139.783273,36.101547],"radiusM":35.7,"source":"osm","ref":"way/1340978769"},
       {"name":"中の島公園","center":[139.778978,36.102728],"radiusM":44.6,"source":"osm","ref":"way/1344574545"},
       {"name":null,"center":[139.784051,36.101124],"radiusM":47.4,"source":"osm","ref":"way/1340978789"},
-      {"name":"関宿あおぞら広場","center":[139.784619,36.091084],"radiusM":30.3,"source":"osm","ref":"relation/18326498"},
-      {"name":"多目的広場","center":[139.784619,36.091084],"radiusM":30.3,"source":"osm","ref":"way/1188258834"}
+      {"name":"関宿あおぞら広場","center":[139.784619,36.091084],"radiusM":30.3,"source":"osm","ref":"relation/18326498"}
     ],
     "gn-1853195": [
       {"name":"長居公園","center":[135.518489,34.610194],"radiusM":75.2,"source":"osm","ref":"way/1514023795"},
@@ -3271,7 +3264,6 @@
       {"name":"宮代町総合運動公園","center":[139.696994,36.055289],"radiusM":56.6,"source":"osm","ref":"way/548673849"},
       {"name":null,"center":[139.698069,36.054331],"radiusM":45.9,"source":"osm","ref":"way/548673874"},
       {"name":"青葉公園","center":[139.696139,36.071397],"radiusM":77.6,"source":"osm","ref":"way/553664303"},
-      {"name":null,"center":[139.696994,36.055289],"radiusM":56.6,"source":"osm","ref":"way/548673875"},
       {"name":null,"center":[139.657609,36.046593],"radiusM":37.1,"source":"osm","ref":"way/265010571"},
       {"name":null,"center":[139.652785,36.060426],"radiusM":37.1,"source":"osm","ref":"way/777649999"},
       {"name":"吉羽公園","center":[139.68689,36.066894],"radiusM":32.4,"source":"osm","ref":"way/727939982"}
@@ -3345,7 +3337,6 @@
     ],
     "gn-1858964": [
       {"name":"武蔵国分寺公園 (relation/5688104)","center":[139.472214,35.697819],"radiusM":91,"source":"osm","ref":"relation/5688104"},
-      {"name":"武蔵国分寺公園 (way/157348510)","center":[139.472214,35.697819],"radiusM":91,"source":"osm","ref":"way/157348510"},
       {"name":"武蔵国分寺史跡公園 (relation/5688103)","center":[139.47153,35.692248],"radiusM":34.2,"source":"osm","ref":"relation/5688103"},
       {"name":"けやき公園","center":[139.474655,35.710522],"radiusM":58,"source":"osm","ref":"way/295244357"},
       {"name":"府中公園","center":[139.482958,35.677051],"radiusM":50.4,"source":"osm","ref":"way/116888014"},
@@ -3570,7 +3561,6 @@
       {"name":"大沼運動公園","center":[139.748091,35.963475],"radiusM":78.4,"source":"osm","ref":"way/162124641"},
       {"name":"春日部夢の森公園・南側公園","center":[139.737324,35.953627],"radiusM":70.1,"source":"osm","ref":"way/915852549"},
       {"name":"はらっパーク宮代","center":[139.714924,36.005568],"radiusM":68.6,"source":"osm","ref":"relation/7383923"},
-      {"name":null,"center":[139.737784,35.955686],"radiusM":50.8,"source":"osm","ref":"relation/12431405"},
       {"name":"春日部夢の森公園・北側公園","center":[139.737784,35.955686],"radiusM":50.8,"source":"osm","ref":"way/915852548"},
       {"name":"牛島公園","center":[139.770924,35.986029],"radiusM":60,"source":"osm","ref":"way/459471562"},
       {"name":null,"center":[139.747532,35.951305],"radiusM":80.8,"source":"osm","ref":"way/905342646"},
@@ -3597,7 +3587,6 @@
     "gn-1859924": [
       {"name":"柏の葉公園","center":[139.938839,35.898412],"radiusM":97.1,"source":"osm","ref":"way/447001724"},
       {"name":"あけぼの山公園/あけぼの山農業公園","center":[140.008043,35.89896],"radiusM":80.7,"source":"osm","ref":"relation/14699698"},
-      {"name":"あけぼの山農業公園","center":[140.008043,35.89896],"radiusM":80.7,"source":"osm","ref":"way/1104201406"},
       {"name":"日立台公園","center":[139.973678,35.847928],"radiusM":160.8,"source":"osm","ref":"way/594178842"},
       {"name":"増尾城址総合公園","center":[139.986462,35.842889],"radiusM":42.3,"source":"osm","ref":"way/471831848"},
       {"name":"柏リフレッシュ公園","center":[139.973071,35.817174],"radiusM":35.3,"source":"osm","ref":"way/548865880"},
@@ -3918,7 +3907,6 @@
       {"name":"かぶと塚公園","center":[137.848292,34.726235],"radiusM":46.5,"source":"osm","ref":"way/250700616"},
       {"name":null,"center":[137.874524,34.69736],"radiusM":89.7,"source":"osm","ref":"way/529585505"},
       {"name":null,"center":[137.86934,34.714482],"radiusM":33.5,"source":"osm","ref":"way/537599784"},
-      {"name":"安久路公園 (way/819105080)","center":[137.871498,34.721294],"radiusM":68.4,"source":"osm","ref":"way/819105080"},
       {"name":"安久路公園 (way/263784021)","center":[137.871498,34.721294],"radiusM":68.4,"source":"osm","ref":"way/263784021"},
       {"name":null,"center":[137.851311,34.719271],"radiusM":61.8,"source":"osm","ref":"way/537921260"},
       {"name":null,"center":[137.855836,34.702297],"radiusM":30.5,"source":"osm","ref":"way/531144963"},
@@ -4544,9 +4532,7 @@
       {"name":"五本松公園","center":[133.367061,34.468486],"radiusM":65.7,"source":"osm","ref":"way/482625206"}
     ],
     "gn-1863945": [
-      {"name":null,"center":[137.905494,34.734848],"radiusM":49.7,"source":"osm","ref":"way/495482703"},
       {"name":"愛野公園","center":[137.942464,34.744408],"radiusM":34.5,"source":"osm","ref":"relation/7392036"},
-      {"name":"原野谷川親水公園","center":[137.943006,34.747551],"radiusM":55.5,"source":"osm","ref":"way/425533685"},
       {"name":null,"center":[137.935994,34.743642],"radiusM":37.6,"source":"osm","ref":"way/495482679"},
       {"name":"田原緑地","center":[137.905494,34.734848],"radiusM":49.7,"source":"osm","ref":"way/819099189"},
       {"name":null,"center":[137.894913,34.744466],"radiusM":32.9,"source":"osm","ref":"way/530557894"},
@@ -4609,7 +4595,6 @@
       {"name":null,"center":[139.823062,35.650283],"radiusM":104.3,"source":"osm","ref":"way/161392808"},
       {"name":"辰巳の森海浜公園 (way/845220285)","center":[139.814582,35.649116],"radiusM":105.9,"source":"osm","ref":"way/845220285"},
       {"name":"木場公園 (way/845051284)","center":[139.808249,35.672697],"radiusM":67.6,"source":"osm","ref":"way/845051284"},
-      {"name":"木場公園 (way/845051277)","center":[139.808086,35.678878],"radiusM":91.7,"source":"osm","ref":"way/845051277"},
       {"name":"猿江恩賜公園 (relation/10288254)","center":[139.818971,35.691492],"radiusM":35.1,"source":"osm","ref":"relation/10288254"},
       {"name":"猿江恩賜公園 (relation/10288221)","center":[139.818216,35.688486],"radiusM":30.2,"source":"osm","ref":"relation/10288221"},
       {"name":"辰巳の森海浜公園 (way/845220286)","center":[139.819163,35.647699],"radiusM":39,"source":"osm","ref":"way/845220286"},
@@ -4811,7 +4796,6 @@
       {"name":"わたらせ健幸緑地","center":[139.458092,36.318322],"radiusM":87.4,"source":"osm","ref":"way/498215016"},
       {"name":"本町緑地","center":[139.437292,36.333749],"radiusM":47.8,"source":"osm","ref":"way/479193296"},
       {"name":"借宿緑地","center":[139.42929,36.331723],"radiusM":35.2,"source":"osm","ref":"way/457790044"},
-      {"name":null,"center":[139.437292,36.333749],"radiusM":47.8,"source":"osm","ref":"way/554853073"},
       {"name":null,"center":[139.458374,36.326413],"radiusM":51.4,"source":"osm","ref":"way/553687453"},
       {"name":null,"center":[139.469663,36.313138],"radiusM":43.4,"source":"osm","ref":"way/146680058"},
       {"name":"山川公園","center":[139.479194,36.320293],"radiusM":48,"source":"osm","ref":"way/254142370"},
@@ -4822,7 +4806,6 @@
       {"name":"和田堀公園","center":[139.64803,35.685409],"radiusM":54.7,"source":"osm","ref":"relation/3974046"},
       {"name":"善福寺川緑地","center":[139.626296,35.691765],"radiusM":38.7,"source":"osm","ref":"relation/17376005"},
       {"name":"善福寺川公園","center":[139.631924,35.689664],"radiusM":50.3,"source":"osm","ref":"relation/18945218"},
-      {"name":"済美山運動広場","center":[139.64803,35.685409],"radiusM":54.7,"source":"osm","ref":"way/40268713"},
       {"name":"中野四季の森公園 (way/158710345)","center":[139.661197,35.707861],"radiusM":30.8,"source":"osm","ref":"way/158710345"},
       {"name":"立正中前広場","center":[139.647662,35.689675],"radiusM":36.2,"source":"osm","ref":"way/807531019"},
       {"name":null,"center":[139.658931,35.687317],"radiusM":50,"source":"osm","ref":"way/1019355756"}
@@ -4843,7 +4826,6 @@
       {"name":"西毛総合運動公園 (relation/7627819)","center":[138.913199,36.337319],"radiusM":76.7,"source":"osm","ref":"relation/7627819"},
       {"name":"ひさよし緑地公園","center":[138.911798,36.334826],"radiusM":54,"source":"osm","ref":"way/327462546"},
       {"name":"安中市スポーツセンター","center":[138.883841,36.334668],"radiusM":78.3,"source":"osm","ref":"way/353118743"},
-      {"name":"西毛総合運動公園 (way/343109986)","center":[138.913199,36.337319],"radiusM":76.7,"source":"osm","ref":"way/343109986"},
       {"name":"米山公園","center":[138.889441,36.331649],"radiusM":31.1,"source":"osm","ref":"way/157281157"},
       {"name":"安中ジャンボゴルフセンター","center":[138.91065,36.327454],"radiusM":41.8,"source":"osm","ref":"way/777226616"},
       {"name":"秋間農村公園","center":[138.88222,36.345393],"radiusM":29.4,"source":"osm","ref":"way/775527086"}
@@ -5062,7 +5044,6 @@
     ],
     "gn-1926099": [
       {"name":"松山総合公園 (relation/2030446)","center":[132.738524,33.843541],"radiusM":56.8,"source":"osm","ref":"relation/2030446"},
-      {"name":"松山総合公園 (way/150629605)","center":[132.738524,33.843541],"radiusM":56.8,"source":"osm","ref":"way/150629605"},
       {"name":"松山中央公園","center":[132.747488,33.808653],"radiusM":129.5,"source":"osm","ref":"way/588269694"},
       {"name":null,"center":[132.765063,33.827873],"radiusM":28.9,"source":"osm","ref":"relation/5813736"},
       {"name":"城山公園","center":[132.760401,33.84241],"radiusM":78.4,"source":"osm","ref":"way/215943030"},
@@ -5922,7 +5903,6 @@
     ],
     "gn-2128025": [
       {"name":null,"center":[142.394312,42.339267],"radiusM":85.8,"source":"osm","ref":"way/1219928851"},
-      {"name":null,"center":[142.387282,42.329923],"radiusM":83.6,"source":"osm","ref":"way/1382007181"},
       {"name":null,"center":[142.387282,42.329923],"radiusM":83.6,"source":"osm","ref":"relation/19053032"},
       {"name":null,"center":[142.391128,42.337252],"radiusM":83.3,"source":"osm","ref":"way/1219932179"},
       {"name":null,"center":[142.393823,42.333265],"radiusM":68,"source":"osm","ref":"way/1219683088"},
@@ -6538,7 +6518,6 @@
     "gn-6822137": [
       {"name":"江戸川運動公園","center":[139.890381,35.84923],"radiusM":74,"source":"osm","ref":"relation/16646437"},
       {"name":"半田公園","center":[139.874797,35.859312],"radiusM":95.3,"source":"osm","ref":"way/1452901983"},
-      {"name":"早稲田公園 (way/72602876)","center":[139.88432,35.851949],"radiusM":45.3,"source":"osm","ref":"way/72602876"},
       {"name":null,"center":[139.874958,35.859141],"radiusM":75.3,"source":"osm","ref":"way/1452901982"},
       {"name":"早稲田公園 (relation/1250902)","center":[139.88432,35.851949],"radiusM":45.3,"source":"osm","ref":"relation/1250902"}
     ],
@@ -7071,7 +7050,6 @@
       {"name":"篠崎公園 (way/151803210)","center":[139.897333,35.715298],"radiusM":140.8,"source":"osm","ref":"way/151803210"},
       {"name":"荒川グラウンド","center":[139.853981,35.701983],"radiusM":35.3,"source":"osm","ref":"way/681046362"},
       {"name":"都立汐入公園 (relation/11769725)","center":[139.8086,35.73642],"radiusM":54.4,"source":"osm","ref":"relation/11769725"},
-      {"name":"都立汐入公園 (way/30462674)","center":[139.8086,35.73642],"radiusM":54.4,"source":"osm","ref":"way/30462674"},
       {"name":"亀戸中央公園","center":[139.838523,35.699509],"radiusM":38.1,"source":"osm","ref":"relation/3942802"}
     ],
     "gn-8469285": [

@@ -189,7 +189,6 @@
       {"name":"জিয়া উদ্যান","center":[90.381157,23.766886],"radiusM":160.7,"source":"osm","ref":"way/24448418"},
       {"name":"Parliament Lawn","center":[90.381341,23.760101],"radiusM":130.8,"source":"osm","ref":"relation/18085268"},
       {"name":null,"center":[90.376463,23.759904],"radiusM":107.1,"source":"osm","ref":"relation/22182125"},
-      {"name":null,"center":[90.381341,23.760101],"radiusM":130.8,"source":"osm","ref":"relation/22182126"},
       {"name":null,"center":[90.3864,23.77014],"radiusM":88.7,"source":"osm","ref":"way/447841820"},
       {"name":"সংসদ ভবন পার্ক","center":[90.377107,23.763779],"radiusM":71.5,"source":"osm","ref":"way/24462930"},
       {"name":null,"center":[90.384422,23.76718],"radiusM":85.9,"source":"osm","ref":"way/223104556"},

@@ -26,7 +26,6 @@
     ],
     "gn-146268": [
       {"name":"Γραμμικό Πάρκο Πεδιαίου","center":[33.3505,35.168418],"radiusM":41,"source":"osm","ref":"relation/19371874"},
-      {"name":null,"center":[33.3505,35.168418],"radiusM":41,"source":"osm","ref":"way/5928051"},
       {"name":"Μετόχι Κύκκου","center":[33.340887,35.163181],"radiusM":70.2,"source":"osm","ref":"way/372969413"},
       {"name":null,"center":[33.355817,35.176008],"radiusM":38.7,"source":"osm","ref":"way/545226962"},
       {"name":"Δημοτικός Κήπος Λευκωσίας","center":[33.353826,35.173046],"radiusM":49,"source":"osm","ref":"way/22634563"},
@@ -55,7 +54,6 @@
       {"name":null,"center":[33.314242,35.331844],"radiusM":33.3,"source":"osm","ref":"way/435908887"}
     ],
     "gn-146516": [
-      {"name":null,"center":[33.001308,34.712173],"radiusM":133.3,"source":"osm","ref":"way/1121185777"},
       {"name":"Εθνικό Δασικό Πάρκο Πολεμιδιών","center":[33.001308,34.712173],"radiusM":133.3,"source":"osm","ref":"relation/14999128"},
       {"name":"Kale Vounari","center":[32.983401,34.698538],"radiusM":103.6,"source":"osm","ref":"way/596811543"},
       {"name":null,"center":[33.002007,34.685769],"radiusM":55.5,"source":"osm","ref":"way/112022909"},

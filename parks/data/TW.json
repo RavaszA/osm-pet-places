@@ -137,7 +137,6 @@
       {"name":"臺東森林公園","center":[121.159829,22.762616],"radiusM":64.8,"source":"osm","ref":"way/253330922"},
       {"name":"海濱公園(馬卡巴嗨公園)","center":[121.158834,22.750412],"radiusM":47.2,"source":"osm","ref":"way/253331468"},
       {"name":"濱海綠廊營造計畫","center":[121.162458,22.753871],"radiusM":59.3,"source":"osm","ref":"way/724751341"},
-      {"name":"大草原","center":[121.159829,22.762616],"radiusM":64.8,"source":"osm","ref":"way/429570769"},
       {"name":"台東公園","center":[121.14471,22.748586],"radiusM":64,"source":"osm","ref":"way/253330509"},
       {"name":"東海運動公園","center":[121.142202,22.744093],"radiusM":52.3,"source":"osm","ref":"way/253422826"},
       {"name":"生日蛋糕公園","center":[121.148727,22.765186],"radiusM":37.9,"source":"osm","ref":"way/253413459"},
@@ -147,7 +146,6 @@
     ],
     "gn-1668341": [
       {"name":"陽明山國家公園","center":[121.555472,25.172131],"radiusM":234.8,"source":"osm","ref":"relation/3518719"},
-      {"name":"七星山自然文化景觀特別景觀區","center":[121.555472,25.172131],"radiusM":234.8,"source":"osm","ref":"relation/7230692"},
       {"name":"大屯連峰自然文化景觀特別景觀區","center":[121.523481,25.173529],"radiusM":106.8,"source":"osm","ref":"relation/7230690"},
       {"name":"磺嘴山生態保護區","center":[121.607698,25.181261],"radiusM":176.9,"source":"osm","ref":"relation/7230695"},
       {"name":"磺嘴山大尖後山外圍特別景觀區","center":[121.611451,25.185777],"radiusM":159.1,"source":"osm","ref":"relation/7230693"},

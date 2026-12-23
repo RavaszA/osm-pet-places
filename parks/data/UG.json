@@ -65,7 +65,6 @@
     "gn-226835": [
       {"name":"Murchison Falls National Park","center":[31.506894,2.445248],"radiusM":475.8,"source":"osm","ref":"relation/2316689"},
       {"name":"Murchison Aswa Falls Conservancy (relation/19609051)","center":[31.514029,2.455663],"radiusM":435.9,"source":"osm","ref":"relation/19609051"},
-      {"name":"Murchison Aswa Falls Conservancy (relation/19747531)","center":[31.514029,2.455663],"radiusM":435.9,"source":"osm","ref":"relation/19747531"},
       {"name":null,"center":[31.518135,2.448942],"radiusM":126.7,"source":"osm","ref":"way/398847963"},
       {"name":null,"center":[31.512652,2.451109],"radiusM":41.4,"source":"osm","ref":"way/398847962"},
       {"name":null,"center":[31.51028,2.445463],"radiusM":76.9,"source":"osm","ref":"way/398627280"},

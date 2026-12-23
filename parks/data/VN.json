@@ -276,8 +276,7 @@
       {"name":null,"center":[105.781414,19.785656],"radiusM":31.7,"source":"osm","ref":"way/1545314190"},
       {"name":null,"center":[105.776636,19.77563],"radiusM":43.1,"source":"osm","ref":"way/1185213736"},
       {"name":null,"center":[105.777951,19.779518],"radiusM":39,"source":"osm","ref":"way/1105978778"},
-      {"name":null,"center":[105.79147,19.784685],"radiusM":28.4,"source":"osm","ref":"way/1132191760"},
-      {"name":null,"center":[105.79147,19.784685],"radiusM":28.4,"source":"osm","ref":"way/1132191761"}
+      {"name":null,"center":[105.79147,19.784685],"radiusM":28.4,"source":"osm","ref":"way/1132191760"}
     ],
     "gn-1566319": [
       {"name":null,"center":[105.83674,21.638884],"radiusM":35.5,"source":"osm","ref":"way/888768347"},
@@ -326,7 +325,6 @@
       {"name":null,"center":[105.480436,21.155061],"radiusM":36.3,"source":"osm","ref":"way/1380272077"}
     ],
     "gn-1567681": [
-      {"name":null,"center":[103.91045,21.325457],"radiusM":36.1,"source":"osm","ref":"way/1225629531"},
       {"name":"Công Viên 1","center":[103.91045,21.325457],"radiusM":36.1,"source":"osm","ref":"way/1595219642"}
     ],
     "gn-1567723": [],
@@ -408,7 +406,6 @@
     "gn-1570909": [],
     "gn-1571058": [
       {"name":"Công viên Đồi Dương","center":[108.115787,10.925491],"radiusM":57.5,"source":"osm","ref":"way/261042873"},
-      {"name":"Công viên Võ Văn Kiệt (way/669630370)","center":[108.107648,10.939953],"radiusM":46.1,"source":"osm","ref":"way/669630370"},
       {"name":"Công viên Võ Văn Kiệt (way/261181197)","center":[108.107648,10.939953],"radiusM":46.1,"source":"osm","ref":"way/261181197"},
       {"name":null,"center":[108.107691,10.939916],"radiusM":40.4,"source":"osm","ref":"way/620765871"},
       {"name":null,"center":[108.114079,10.947337],"radiusM":32.1,"source":"osm","ref":"way/541703661"},
@@ -809,7 +806,6 @@
     "gn-1586443": [
       {"name":"Công viên Đồi Chong Chóng","center":[105.183233,9.190707],"radiusM":44.5,"source":"osm","ref":"way/1024328493"},
       {"name":"Cánh đồng cỏ tranh","center":[105.166916,9.18789],"radiusM":42.8,"source":"osm","ref":"way/1024350674"},
-      {"name":null,"center":[105.183233,9.190707],"radiusM":44.5,"source":"osm","ref":"way/1259469580"},
       {"name":"Công viên Hùng Vương","center":[105.151583,9.178362],"radiusM":54.5,"source":"osm","ref":"way/541656717"},
       {"name":"Quảng trường Thanh Niên","center":[105.167275,9.186451],"radiusM":47.1,"source":"osm","ref":"way/1024350670"},
       {"name":"Công viên Hồng Bàng","center":[105.15099,9.17549],"radiusM":32.7,"source":"osm","ref":"way/441106932"}
@@ -1002,7 +998,6 @@
       {"name":"Công viên Thống Nhất","center":[105.845542,21.015933],"radiusM":126,"source":"osm","ref":"way/37933849"},
       {"name":"Công viên Võ Thị Sáu","center":[105.85543,21.00614],"radiusM":44.6,"source":"osm","ref":"way/1103182086"},
       {"name":null,"center":[105.883262,21.032859],"radiusM":39.5,"source":"osm","ref":"way/1216804011"},
-      {"name":null,"center":[105.85543,21.00614],"radiusM":44.6,"source":"osm","ref":"way/1196731931"},
       {"name":null,"center":[105.88257,21.03451],"radiusM":28.7,"source":"osm","ref":"way/1216804019"}
     ],
     "gn-8616216": [

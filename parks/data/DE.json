@@ -16,7 +16,6 @@
     ],
     "gn-11611400": [
       {"name":"Botanischer Garten der Universität Ulm","center":[9.966589,48.418481],"radiusM":46.6,"source":"osm","ref":"way/172199683"},
-      {"name":null,"center":[9.966589,48.418481],"radiusM":46.6,"source":"osm","ref":"way/47316253"},
       {"name":"Park Fort Unterer Eselsberg","center":[9.962161,48.409723],"radiusM":43.9,"source":"osm","ref":"way/32891283"},
       {"name":null,"center":[9.934261,48.414245],"radiusM":79.5,"source":"osm","ref":"way/300810946"},
       {"name":null,"center":[9.978357,48.410302],"radiusM":38,"source":"osm","ref":"way/225461429"},
@@ -131,7 +130,6 @@
       {"name":null,"center":[14.830652,50.89897],"radiusM":75.7,"source":"osm","ref":"way/773749849"}
     ],
     "gn-2804034": [
-      {"name":null,"center":[10.98081,49.447132],"radiusM":115,"source":"osm","ref":"way/92482120"},
       {"name":"Oberer Grund","center":[10.98081,49.447132],"radiusM":115,"source":"osm","ref":"relation/21116005"},
       {"name":null,"center":[10.986134,49.43898],"radiusM":111.5,"source":"osm","ref":"way/92482101"},
       {"name":null,"center":[10.938089,49.435065],"radiusM":70.4,"source":"osm","ref":"way/199422421"},
@@ -179,7 +177,6 @@
       {"name":"Am Spitzberg","center":[12.754705,51.389335],"radiusM":286.4,"source":"osm","ref":"way/109082997"},
       {"name":null,"center":[12.713587,51.370833],"radiusM":160.6,"source":"osm","ref":"way/89058740"},
       {"name":null,"center":[12.707558,51.373355],"radiusM":231.9,"source":"osm","ref":"way/106797503"},
-      {"name":null,"center":[12.754705,51.389335],"radiusM":286.4,"source":"osm","ref":"way/83504084"},
       {"name":"Wachtelberg-Mühlbachtal","center":[12.742434,51.351711],"radiusM":110.7,"source":"osm","ref":"relation/7081097"},
       {"name":null,"center":[12.705622,51.378833],"radiusM":152.5,"source":"osm","ref":"way/105768667"},
       {"name":"Stadtpark","center":[12.729727,51.377009],"radiusM":108.6,"source":"osm","ref":"way/67232080"},
@@ -272,7 +269,6 @@
     ],
     "gn-2806654": [
       {"name":"Rohrwiese","center":[10.774064,52.444208],"radiusM":78,"source":"osm","ref":"way/516976647"},
-      {"name":null,"center":[10.798797,52.420943],"radiusM":60.6,"source":"osm","ref":"way/202441242"},
       {"name":"Schlosspark","center":[10.806967,52.439607],"radiusM":36.3,"source":"osm","ref":"way/60307568"},
       {"name":null,"center":[10.793375,52.446707],"radiusM":64,"source":"osm","ref":"way/484035240"},
       {"name":null,"center":[10.798797,52.420943],"radiusM":60.6,"source":"osm","ref":"relation/2717697"},
@@ -414,7 +410,6 @@
     ],
     "gn-2807845": [
       {"name":"Ilmenau-Luhe-Niederung","center":[10.212209,53.369925],"radiusM":114.7,"source":"osm","ref":"relation/4242212"},
-      {"name":null,"center":[10.212209,53.369925],"radiusM":114.7,"source":"osm","ref":"relation/2154305"},
       {"name":null,"center":[10.242294,53.372259],"radiusM":133.2,"source":"osm","ref":"way/666978453"},
       {"name":null,"center":[10.200151,53.339816],"radiusM":54.7,"source":"osm","ref":"way/164580446"},
       {"name":null,"center":[10.195735,53.336619],"radiusM":87.9,"source":"osm","ref":"relation/2869289"},
@@ -440,7 +435,6 @@
       {"name":"Weißbachtal zwischen Wilgersdorf und Rudersdorf","center":[8.131728,50.82614],"radiusM":130.4,"source":"osm","ref":"way/1149757527"},
       {"name":null,"center":[8.102161,50.837721],"radiusM":160.2,"source":"osm","ref":"relation/3164945"},
       {"name":null,"center":[8.102094,50.805618],"radiusM":151.3,"source":"osm","ref":"way/236979566"},
-      {"name":null,"center":[8.131728,50.82614],"radiusM":130.4,"source":"osm","ref":"relation/12740371"},
       {"name":null,"center":[8.087046,50.812514],"radiusM":103,"source":"osm","ref":"way/957766895"},
       {"name":null,"center":[8.121007,50.829524],"radiusM":74.8,"source":"osm","ref":"way/945738673"},
       {"name":null,"center":[8.095638,50.811597],"radiusM":119,"source":"osm","ref":"way/957766882"},
@@ -498,7 +492,6 @@
     ],
     "gn-2809346": [
       {"name":"Rabengrund von Wiesbaden","center":[8.221921,50.116863],"radiusM":73.7,"source":"osm","ref":"relation/12249069"},
-      {"name":null,"center":[8.221921,50.116863],"radiusM":73.7,"source":"osm","ref":"relation/1619911"},
       {"name":null,"center":[8.192348,50.09848],"radiusM":102.8,"source":"osm","ref":"way/85424905"},
       {"name":"Kuranlagen","center":[8.258382,50.086485],"radiusM":55,"source":"osm","ref":"way/144805246"},
       {"name":"Hofwiese","center":[8.261379,50.09611],"radiusM":67.8,"source":"osm","ref":"way/487499913"},
@@ -1179,7 +1172,6 @@
       {"name":null,"center":[6.859253,52.028899],"radiusM":79.2,"source":"osm","ref":"way/154879298"}
     ],
     "gn-2816630": [
-      {"name":"Stadtwald Völklingen","center":[6.870315,49.268936],"radiusM":71.2,"source":"osm","ref":"way/830115302"},
       {"name":null,"center":[6.864467,49.231953],"radiusM":84,"source":"osm","ref":"way/314681834"},
       {"name":"Weltkulturerbe Völklinger Hütte","center":[6.844336,49.24929],"radiusM":81.7,"source":"osm","ref":"way/14383650"},
       {"name":"Wildpark Völklingen","center":[6.870315,49.268936],"radiusM":71.2,"source":"osm","ref":"way/94814979"},
@@ -1511,7 +1503,6 @@
       {"name":null,"center":[6.667296,49.761714],"radiusM":68.3,"source":"osm","ref":"way/388703109"},
       {"name":null,"center":[6.661484,49.73565],"radiusM":28.3,"source":"osm","ref":"way/473098550"},
       {"name":null,"center":[6.664257,49.759004],"radiusM":55.5,"source":"osm","ref":"way/158896873"},
-      {"name":null,"center":[6.609075,49.76856],"radiusM":54.7,"source":"osm","ref":"way/141770289"},
       {"name":null,"center":[6.643343,49.734707],"radiusM":37.5,"source":"osm","ref":"way/959089973"}
     ],
     "gn-2821515": [
@@ -1613,7 +1604,6 @@
       {"name":null,"center":[8.173935,50.150937],"radiusM":133,"source":"osm","ref":"way/463253866"},
       {"name":null,"center":[8.176569,50.158354],"radiusM":77.3,"source":"osm","ref":"way/479513613"},
       {"name":null,"center":[8.163988,50.147952],"radiusM":116.1,"source":"osm","ref":"way/463253885"},
-      {"name":null,"center":[8.148859,50.141876],"radiusM":86,"source":"osm","ref":"way/33850845"},
       {"name":"Naturschutzgebiet Natura 2000","center":[8.148859,50.141876],"radiusM":86,"source":"osm","ref":"way/634129218"},
       {"name":null,"center":[8.124292,50.158418],"radiusM":122.3,"source":"osm","ref":"way/446945600"},
       {"name":null,"center":[8.14167,50.171133],"radiusM":94.7,"source":"osm","ref":"way/455307452"},
@@ -2048,7 +2038,6 @@
       {"name":null,"center":[8.876282,49.232131],"radiusM":42,"source":"osm","ref":"relation/12235589"},
       {"name":null,"center":[8.855776,49.242319],"radiusM":47.2,"source":"osm","ref":"way/101971493"},
       {"name":"Brühlwiesen","center":[8.908173,49.246254],"radiusM":35.4,"source":"osm","ref":"way/825168664"},
-      {"name":null,"center":[8.854233,49.255741],"radiusM":39.2,"source":"osm","ref":"way/627121842"},
       {"name":null,"center":[8.857146,49.256093],"radiusM":43.6,"source":"osm","ref":"way/627603123"},
       {"name":null,"center":[8.873905,49.272363],"radiusM":38.5,"source":"osm","ref":"way/826263941"}
     ],
@@ -2205,7 +2194,6 @@
     "gn-2833592": [
       {"name":"ehem. Tierpark Seesen","center":[10.210983,51.886417],"radiusM":44,"source":"osm","ref":"way/95089412"},
       {"name":"Im Eickenrode","center":[10.193221,51.874593],"radiusM":90.9,"source":"osm","ref":"way/742802269"},
-      {"name":null,"center":[10.172538,51.892319],"radiusM":32,"source":"osm","ref":"way/35772921"},
       {"name":null,"center":[10.174835,51.89821],"radiusM":63.2,"source":"osm","ref":"way/783269596"},
       {"name":"Bärenhohl","center":[10.163701,51.909672],"radiusM":57.2,"source":"osm","ref":"way/777810589"},
       {"name":null,"center":[10.172538,51.892319],"radiusM":32,"source":"osm","ref":"relation/215363"},
@@ -2246,7 +2234,6 @@
       {"name":null,"center":[7.580539,51.437341],"radiusM":110.8,"source":"osm","ref":"way/739176568"},
       {"name":"In der Lake","center":[7.559991,51.423214],"radiusM":74.3,"source":"osm","ref":"relation/18706098"},
       {"name":null,"center":[7.572671,51.435441],"radiusM":92.7,"source":"osm","ref":"way/739176561"},
-      {"name":null,"center":[7.602702,51.449562],"radiusM":57.3,"source":"osm","ref":"way/739546172"},
       {"name":null,"center":[7.566768,51.425183],"radiusM":68.8,"source":"osm","ref":"way/31279252"}
     ],
     "gn-2834282": [
@@ -2536,8 +2523,6 @@
     "gn-2838201": [
       {"name":"Weinberg und Giebel bei Elm","center":[9.547454,50.364749],"radiusM":59.2,"source":"osm","ref":"relation/9883397"},
       {"name":"Lietebach und Kelterberg von Ahlersbach und Hohenzell","center":[9.552239,50.329037],"radiusM":31.7,"source":"osm","ref":"relation/6878182"},
-      {"name":null,"center":[9.552239,50.329037],"radiusM":31.7,"source":"osm","ref":"way/172512157"},
-      {"name":null,"center":[9.547454,50.364749],"radiusM":59.2,"source":"osm","ref":"way/710696821"},
       {"name":null,"center":[9.543486,50.347007],"radiusM":95.3,"source":"osm","ref":"way/1211332184"},
       {"name":null,"center":[9.543297,50.336035],"radiusM":106.4,"source":"osm","ref":"way/1420399541"},
       {"name":null,"center":[9.497216,50.33948],"radiusM":47.5,"source":"osm","ref":"way/128609811"},
@@ -2607,7 +2592,6 @@
     ],
     "gn-2841386": [
       {"name":"Leineaue zwischen Ruthe und Koldingen","center":[9.822595,52.252957],"radiusM":352.5,"source":"osm","ref":"way/32733327"},
-      {"name":null,"center":[9.822595,52.252957],"radiusM":352.5,"source":"osm","ref":"way/150366393"},
       {"name":null,"center":[9.834081,52.22496],"radiusM":42.7,"source":"osm","ref":"way/26833683"},
       {"name":null,"center":[9.821401,52.229336],"radiusM":129.3,"source":"osm","ref":"way/151472750"},
       {"name":null,"center":[9.827414,52.246779],"radiusM":60.4,"source":"osm","ref":"relation/15630070"},
@@ -2738,7 +2722,6 @@
       {"name":"Hochheimer Mainufer","center":[8.401234,49.997718],"radiusM":53.7,"source":"osm","ref":"relation/12240921"},
       {"name":"Mainvorland","center":[8.415944,49.998715],"radiusM":51.7,"source":"osm","ref":"way/416518885"},
       {"name":"Verna-Park / Stadtpark","center":[8.415917,49.99671],"radiusM":43.7,"source":"osm","ref":"way/23341153"},
-      {"name":null,"center":[8.439165,49.993229],"radiusM":34.4,"source":"osm","ref":"way/89022845"},
       {"name":null,"center":[8.452154,50.003883],"radiusM":36.1,"source":"osm","ref":"way/416326008"},
       {"name":null,"center":[8.388663,49.99719],"radiusM":61.8,"source":"osm","ref":"way/152235161"},
       {"name":null,"center":[8.435087,50.010817],"radiusM":41,"source":"osm","ref":"way/416488347"}
@@ -2925,7 +2908,6 @@
       {"name":"Wald-Grünlandkomplex bei Schloss Bentlage","center":[7.427436,52.296928],"radiusM":89.8,"source":"osm","ref":"relation/7931898"},
       {"name":"Waldhügel","center":[7.421931,52.260183],"radiusM":28.6,"source":"osm","ref":"way/555548548"},
       {"name":"Großes und kleines Unland","center":[7.407832,52.289031],"radiusM":59,"source":"osm","ref":"way/555569387"},
-      {"name":null,"center":[7.427436,52.296928],"radiusM":89.8,"source":"osm","ref":"way/132451613"},
       {"name":null,"center":[7.458319,52.264375],"radiusM":88.7,"source":"osm","ref":"way/89894943"},
       {"name":null,"center":[7.424218,52.291805],"radiusM":81.8,"source":"osm","ref":"way/71436316"},
       {"name":null,"center":[7.458902,52.270301],"radiusM":73.2,"source":"osm","ref":"way/46894815"},
@@ -2949,7 +2931,6 @@
       {"name":"Eifelfuss","center":[6.951536,50.612432],"radiusM":58.6,"source":"osm","ref":"relation/18823472"},
       {"name":null,"center":[6.94729,50.614069],"radiusM":120.7,"source":"osm","ref":"way/70563547"},
       {"name":"Freizeitpark (way/590293578)","center":[6.935975,50.619857],"radiusM":46.9,"source":"osm","ref":"way/590293578"},
-      {"name":null,"center":[6.951536,50.612432],"radiusM":58.6,"source":"osm","ref":"way/586095800"},
       {"name":"Freizeitpark (way/1147595486)","center":[6.934554,50.620064],"radiusM":42.4,"source":"osm","ref":"way/1147595486"},
       {"name":null,"center":[6.919146,50.635029],"radiusM":64.1,"source":"osm","ref":"way/104450249"},
       {"name":null,"center":[6.950075,50.617582],"radiusM":55.2,"source":"osm","ref":"way/586095796"},
@@ -3342,8 +3323,7 @@
       {"name":null,"center":[8.880615,52.244678],"radiusM":64.7,"source":"osm","ref":"way/37699992"},
       {"name":null,"center":[8.896543,52.240528],"radiusM":71.6,"source":"osm","ref":"way/37660391"},
       {"name":null,"center":[8.919367,52.248049],"radiusM":54.1,"source":"osm","ref":"way/127093822"},
-      {"name":null,"center":[8.899018,52.234176],"radiusM":74.3,"source":"osm","ref":"way/42382755"},
-      {"name":null,"center":[8.899224,52.236235],"radiusM":84,"source":"osm","ref":"way/95805579"}
+      {"name":null,"center":[8.899018,52.234176],"radiusM":74.3,"source":"osm","ref":"way/42382755"}
     ],
     "gn-2853209": [
       {"name":null,"center":[7.840429,51.205064],"radiusM":112.1,"source":"osm","ref":"relation/7439695"},
@@ -3526,7 +3506,6 @@
       {"name":"Steinbruch Ilse","center":[8.726978,51.694733],"radiusM":236.5,"source":"osm","ref":"way/169212546"},
       {"name":"Heinz-Nixdorf-Aue","center":[8.736527,51.727291],"radiusM":53.7,"source":"osm","ref":"relation/284604"},
       {"name":"Naherholungsgebiet Mönkeloh","center":[8.757947,51.694175],"radiusM":64.5,"source":"osm","ref":"way/84642859"},
-      {"name":"Auenpark (way/39585318)","center":[8.715382,51.741431],"radiusM":41.3,"source":"osm","ref":"way/39585318"},
       {"name":"Auenpark (relation/1311400)","center":[8.715382,51.741431],"radiusM":41.3,"source":"osm","ref":"relation/1311400"},
       {"name":null,"center":[8.778874,51.741185],"radiusM":127.4,"source":"osm","ref":"way/114925977"},
       {"name":"Monte Scherbelino","center":[8.756049,51.699495],"radiusM":115.6,"source":"osm","ref":"way/367097802"},
@@ -3689,7 +3668,6 @@
       {"name":"Cappelaue","center":[9.520265,49.195954],"radiusM":89.5,"source":"osm","ref":"way/370169058"},
       {"name":null,"center":[9.510561,49.210126],"radiusM":59,"source":"osm","ref":"way/90814868"},
       {"name":"Hofgarten","center":[9.502815,49.198784],"radiusM":57.6,"source":"osm","ref":"way/24511375"},
-      {"name":null,"center":[9.502815,49.198784],"radiusM":57.6,"source":"osm","ref":"relation/16375633"},
       {"name":"Hofgut Cappel","center":[9.521577,49.200272],"radiusM":42.4,"source":"osm","ref":"way/91218171"},
       {"name":null,"center":[9.518187,49.201963],"radiusM":36.4,"source":"osm","ref":"way/91218170"},
       {"name":null,"center":[9.496739,49.211153],"radiusM":97.6,"source":"osm","ref":"way/617486667"},
@@ -4185,7 +4163,6 @@
       {"name":null,"center":[11.494731,49.28997],"radiusM":118.6,"source":"osm","ref":"relation/16561330"},
       {"name":"Landesgartenschau-Gelände","center":[11.457213,49.289941],"radiusM":32.1,"source":"osm","ref":"way/23094374"},
       {"name":null,"center":[11.448895,49.285541],"radiusM":33.1,"source":"osm","ref":"way/410348700"},
-      {"name":null,"center":[11.487771,49.272175],"radiusM":75,"source":"osm","ref":"way/1173754967"},
       {"name":null,"center":[11.487771,49.272175],"radiusM":75,"source":"osm","ref":"relation/15867266"},
       {"name":null,"center":[11.473276,49.297431],"radiusM":60.8,"source":"osm","ref":"way/619797626"},
       {"name":null,"center":[11.49521,49.267324],"radiusM":45.3,"source":"osm","ref":"way/1173754943"},
@@ -4413,7 +4390,6 @@
       {"name":"Schutzgebiet Wasserwerk","center":[6.833256,51.444466],"radiusM":104.2,"source":"osm","ref":"relation/76265"},
       {"name":null,"center":[6.871299,51.433261],"radiusM":59.3,"source":"osm","ref":"relation/6413485"},
       {"name":"Ruhrweiden","center":[6.836296,51.441907],"radiusM":58.9,"source":"osm","ref":"relation/155465"},
-      {"name":null,"center":[6.88242,51.409973],"radiusM":134.8,"source":"osm","ref":"way/25217372"},
       {"name":"MüGa - Mülheimer Landesgartenschau","center":[6.870151,51.427503],"radiusM":40.7,"source":"osm","ref":"relation/5392127"},
       {"name":null,"center":[6.84855,51.442755],"radiusM":28.4,"source":"osm","ref":"relation/155469"},
       {"name":null,"center":[6.916982,51.449227],"radiusM":63.5,"source":"osm","ref":"way/407753905"}
@@ -4574,7 +4550,6 @@
       {"name":null,"center":[8.929153,52.293938],"radiusM":93.6,"source":"osm","ref":"way/39460290"},
       {"name":null,"center":[8.945638,52.276773],"radiusM":60.4,"source":"osm","ref":"way/462126267"},
       {"name":null,"center":[8.925161,52.268116],"radiusM":59.9,"source":"osm","ref":"relation/1721691"},
-      {"name":"Weserglacis (way/18075637)","center":[8.916729,52.284207],"radiusM":45.7,"source":"osm","ref":"way/18075637"},
       {"name":"Weserglacis (relation/6481173)","center":[8.916729,52.284207],"radiusM":45.7,"source":"osm","ref":"relation/6481173"},
       {"name":"Botanischer Garten","center":[8.90722,52.289836],"radiusM":100.5,"source":"osm","ref":"way/18621402"},
       {"name":null,"center":[8.923127,52.283908],"radiusM":81.8,"source":"osm","ref":"way/494220181"},
@@ -4623,7 +4598,6 @@
       {"name":"Ruhrmäander bei Laer","center":[8.252553,51.348524],"radiusM":72.9,"source":"osm","ref":"relation/19284840"},
       {"name":null,"center":[8.306068,51.35359],"radiusM":180.9,"source":"osm","ref":"way/262038361"},
       {"name":null,"center":[8.300679,51.334823],"radiusM":178.4,"source":"osm","ref":"relation/14442715"},
-      {"name":null,"center":[8.31341,51.37074],"radiusM":89.6,"source":"osm","ref":"way/261686545"},
       {"name":null,"center":[8.31052,51.364497],"radiusM":62.2,"source":"osm","ref":"relation/13046231"},
       {"name":null,"center":[8.290588,51.329949],"radiusM":83.4,"source":"osm","ref":"way/254850885"},
       {"name":null,"center":[8.252561,51.348522],"radiusM":72.9,"source":"osm","ref":"way/249012101"},
@@ -4658,7 +4632,6 @@
       {"name":"Untere Haseniederung","center":[7.325624,52.685497],"radiusM":132.7,"source":"osm","ref":"relation/19268829"},
       {"name":"Meppener Kuhweide","center":[7.261868,52.6694],"radiusM":85.1,"source":"osm","ref":"way/97390838"},
       {"name":"Holte","center":[7.31558,52.6902],"radiusM":50.6,"source":"osm","ref":"way/223176801"},
-      {"name":"Puntkers Hook","center":[7.325624,52.685497],"radiusM":132.7,"source":"osm","ref":"way/218210652"},
       {"name":null,"center":[7.269947,52.674012],"radiusM":63.1,"source":"osm","ref":"way/98780292"},
       {"name":"Haseschleife Wekenborg","center":[7.325072,52.685405],"radiusM":123.9,"source":"osm","ref":"way/1165011828"},
       {"name":null,"center":[7.263983,52.67172],"radiusM":44.9,"source":"osm","ref":"way/109580268"},
@@ -4927,8 +4900,7 @@
       {"name":"Klosterbergegarten","center":[11.633704,52.1139],"radiusM":112.4,"source":"osm","ref":"relation/349325"},
       {"name":null,"center":[11.653239,52.110848],"radiusM":60,"source":"osm","ref":"relation/5658342"},
       {"name":"Glacis (relation/5299258)","center":[11.618297,52.12664],"radiusM":48.9,"source":"osm","ref":"relation/5299258"},
-      {"name":"Nordpark","center":[11.644429,52.142578],"radiusM":117.4,"source":"osm","ref":"relation/71388"},
-      {"name":null,"center":[11.61023,52.157313],"radiusM":105.7,"source":"osm","ref":"way/25869778"}
+      {"name":"Nordpark","center":[11.644429,52.142578],"radiusM":117.4,"source":"osm","ref":"relation/71388"}
     ],
     "gn-2874946": [
       {"name":"Dellwiger Bachtal","center":[7.361881,51.511561],"radiusM":46.4,"source":"osm","ref":"relation/12954560"},
@@ -4989,7 +4961,6 @@
     ],
     "gn-2875392": [
       {"name":"Favoritepark (way/25158585)","center":[9.192346,48.907624],"radiusM":41.8,"source":"osm","ref":"way/25158585"},
-      {"name":"Favoritepark (way/1210957689)","center":[9.192346,48.907624],"radiusM":41.8,"source":"osm","ref":"way/1210957689"},
       {"name":"Naturpark West","center":[9.16812,48.900954],"radiusM":152.6,"source":"osm","ref":"relation/18204905"},
       {"name":"Blühendes Barock","center":[9.195208,48.897063],"radiusM":50.1,"source":"osm","ref":"way/10870895"},
       {"name":null,"center":[9.181444,48.902835],"radiusM":70.7,"source":"osm","ref":"relation/10604435"},
@@ -5182,7 +5153,6 @@
       {"name":"Lusebredde","center":[8.320682,51.668042],"radiusM":208.8,"source":"osm","ref":"relation/3725475"},
       {"name":"Lippeaue Lipperode - Esbeck","center":[8.367596,51.680771],"radiusM":113.1,"source":"osm","ref":"way/118166861"},
       {"name":null,"center":[8.318438,51.670989],"radiusM":116.8,"source":"osm","ref":"relation/6148992"},
-      {"name":null,"center":[8.36155,51.678881],"radiusM":169.9,"source":"osm","ref":"relation/1773210"},
       {"name":null,"center":[8.321626,51.672936],"radiusM":115.3,"source":"osm","ref":"relation/905487"},
       {"name":null,"center":[8.317479,51.668278],"radiusM":136.9,"source":"osm","ref":"way/98008523"},
       {"name":"Im Grünen Winkel","center":[8.356147,51.678352],"radiusM":68.5,"source":"osm","ref":"relation/399774"},
@@ -5258,8 +5228,7 @@
       {"name":null,"center":[8.883393,53.12681],"radiusM":73,"source":"osm","ref":"way/287203144"},
       {"name":null,"center":[8.917959,53.129399],"radiusM":138.5,"source":"osm","ref":"way/170756049"},
       {"name":null,"center":[8.91031,53.161378],"radiusM":184.4,"source":"osm","ref":"relation/3930607"},
-      {"name":null,"center":[8.93641,53.148931],"radiusM":98.5,"source":"osm","ref":"way/172718135"},
-      {"name":null,"center":[8.928823,53.131025],"radiusM":234.9,"source":"osm","ref":"way/170759254"}
+      {"name":null,"center":[8.93641,53.148931],"radiusM":98.5,"source":"osm","ref":"way/172718135"}
     ],
     "gn-2878074": [
       {"name":null,"center":[11.050658,50.149324],"radiusM":126.2,"source":"osm","ref":"way/1221288862"},
@@ -5474,7 +5443,6 @@
       {"name":null,"center":[13.785706,51.505147],"radiusM":40.9,"source":"osm","ref":"way/1534061738"}
     ],
     "gn-2881062": [
-      {"name":null,"center":[9.757441,52.428234],"radiusM":80.5,"source":"osm","ref":"way/9388252"},
       {"name":"Wietzepark","center":[9.767363,52.457219],"radiusM":124.5,"source":"osm","ref":"way/8795419"},
       {"name":"Stadtpark (relation/408377)","center":[9.744984,52.443502],"radiusM":93.5,"source":"osm","ref":"relation/408377"},
       {"name":null,"center":[9.709984,52.452924],"radiusM":102.1,"source":"osm","ref":"relation/21822409"},
@@ -5900,7 +5868,6 @@
     ],
     "gn-2887716": [
       {"name":"Kleines Lautertal","center":[9.881094,48.440447],"radiusM":56.3,"source":"osm","ref":"relation/374356"},
-      {"name":null,"center":[9.881094,48.440447],"radiusM":56.3,"source":"osm","ref":"way/874828225"},
       {"name":null,"center":[9.886072,48.428857],"radiusM":51.9,"source":"osm","ref":"way/865749743"},
       {"name":null,"center":[9.904935,48.412336],"radiusM":94.5,"source":"osm","ref":"way/863403603"},
       {"name":null,"center":[9.94031,48.434716],"radiusM":59,"source":"osm","ref":"way/525052119"},
@@ -6014,7 +5981,6 @@
       {"name":"Kerpener Bruch sowie die südlich angrenzenden Freiflächen und ehemaligen Abgrabungsbereiche","center":[6.715325,50.863547],"radiusM":127.4,"source":"osm","ref":"way/1359912559"},
       {"name":"Bürgewald Dickbusch und Lörsfelder Busch","center":[6.678445,50.88667],"radiusM":107.2,"source":"osm","ref":"relation/13828850"},
       {"name":"Parrig","center":[6.710756,50.889909],"radiusM":114.6,"source":"osm","ref":"relation/3654260"},
-      {"name":null,"center":[6.715325,50.863547],"radiusM":127.4,"source":"osm","ref":"way/172297614"},
       {"name":"Kernzone Erftaue Gymnich","center":[6.731688,50.851282],"radiusM":55.9,"source":"osm","ref":"relation/20113918"},
       {"name":null,"center":[6.727527,50.865418],"radiusM":109.7,"source":"osm","ref":"way/38538256"},
       {"name":null,"center":[6.693972,50.891625],"radiusM":81.5,"source":"osm","ref":"way/106265022"},
@@ -6166,7 +6132,6 @@
     ],
     "gn-2893264": [
       {"name":"Zechen Park","center":[6.549769,51.494759],"radiusM":84.2,"source":"osm","ref":"relation/12024406"},
-      {"name":null,"center":[6.539706,51.496214],"radiusM":47.6,"source":"osm","ref":"way/84920901"},
       {"name":null,"center":[6.55234,51.526212],"radiusM":105.6,"source":"osm","ref":"way/97164746"},
       {"name":null,"center":[6.579876,51.502342],"radiusM":95.7,"source":"osm","ref":"way/1360114254"},
       {"name":null,"center":[6.563942,51.486651],"radiusM":95.3,"source":"osm","ref":"way/225684079"},
@@ -6262,7 +6227,6 @@
     "gn-2895044": [
       {"name":"Kernberge und Wöllmisse bei Jena","center":[11.623565,50.914209],"radiusM":144.6,"source":"osm","ref":"way/1161616758"},
       {"name":"Windknollen","center":[11.579011,50.950384],"radiusM":186,"source":"osm","ref":"way/58414360"},
-      {"name":null,"center":[11.623565,50.914209],"radiusM":144.6,"source":"osm","ref":"way/254049140"},
       {"name":"Volkspark Oberaue","center":[11.587789,50.92208],"radiusM":118.7,"source":"osm","ref":"relation/17054392"},
       {"name":"Hufeisen-Jenzig","center":[11.624866,50.938389],"radiusM":64.7,"source":"osm","ref":"way/1179814005"},
       {"name":null,"center":[11.605947,50.941461],"radiusM":89,"source":"osm","ref":"relation/18466711"},
@@ -6403,7 +6367,6 @@
     ],
     "gn-2897132": [
       {"name":null,"center":[9.022417,54.495046],"radiusM":139.1,"source":"osm","ref":"way/179113295"},
-      {"name":null,"center":[9.019859,54.480355],"radiusM":97,"source":"osm","ref":"way/674598483"},
       {"name":null,"center":[9.019859,54.480355],"radiusM":97,"source":"osm","ref":"way/179113294"},
       {"name":null,"center":[9.040709,54.497733],"radiusM":161.7,"source":"osm","ref":"way/115098762"},
       {"name":null,"center":[9.022642,54.499899],"radiusM":174.1,"source":"osm","ref":"way/276141880"},
@@ -6441,7 +6404,6 @@
       {"name":"Nordenholzer Moor","center":[8.489465,53.108297],"radiusM":166.6,"source":"osm","ref":"way/1180028515"},
       {"name":null,"center":[8.501253,53.118829],"radiusM":133.9,"source":"osm","ref":"relation/19052939"},
       {"name":null,"center":[8.47911,53.127134],"radiusM":90.9,"source":"osm","ref":"way/261108889"},
-      {"name":null,"center":[8.489465,53.108297],"radiusM":166.6,"source":"osm","ref":"way/237538832"},
       {"name":null,"center":[8.492481,53.113838],"radiusM":150.9,"source":"osm","ref":"way/237206387"},
       {"name":null,"center":[8.460914,53.123984],"radiusM":104.5,"source":"osm","ref":"way/237206384"},
       {"name":null,"center":[8.486074,53.103302],"radiusM":92.4,"source":"osm","ref":"way/219444936"},
@@ -6491,7 +6453,6 @@
       {"name":null,"center":[9.402603,51.772596],"radiusM":106.8,"source":"osm","ref":"way/898486668"},
       {"name":"Finkenbruch","center":[9.407447,51.76607],"radiusM":53.8,"source":"osm","ref":"way/1429514432"},
       {"name":null,"center":[9.383541,51.772051],"radiusM":35.2,"source":"osm","ref":"way/40405361"},
-      {"name":null,"center":[9.36845,51.753],"radiusM":50.2,"source":"osm","ref":"relation/12168108"},
       {"name":null,"center":[9.378299,51.762203],"radiusM":35.9,"source":"osm","ref":"relation/12225974"},
       {"name":null,"center":[9.369299,51.796486],"radiusM":49,"source":"osm","ref":"way/392820655"},
       {"name":null,"center":[9.367727,51.786873],"radiusM":58.7,"source":"osm","ref":"way/633476755"},
@@ -6668,7 +6629,6 @@
       {"name":null,"center":[8.72977,52.31685],"radiusM":285.5,"source":"osm","ref":"relation/19245660"},
       {"name":"Großes Torfmoor","center":[8.722113,52.327075],"radiusM":85.3,"source":"osm","ref":"way/36742658"},
       {"name":"Neuenbaumer Moor","center":[8.716299,52.332989],"radiusM":71,"source":"osm","ref":"way/39349088"},
-      {"name":null,"center":[8.716299,52.332989],"radiusM":71,"source":"osm","ref":"relation/2163821"},
       {"name":null,"center":[8.764658,52.339315],"radiusM":137.3,"source":"osm","ref":"way/561600270"},
       {"name":null,"center":[8.721658,52.325381],"radiusM":68.2,"source":"osm","ref":"way/135424972"},
       {"name":null,"center":[8.74743,52.343323],"radiusM":87.5,"source":"osm","ref":"way/609020625"},
@@ -7077,7 +7037,6 @@
       {"name":"Boomberge","center":[8.238376,51.952588],"radiusM":63.3,"source":"osm","ref":"relation/18782682"},
       {"name":"Moddenbachtal","center":[8.221282,51.96437],"radiusM":50.4,"source":"osm","ref":"relation/1241466"},
       {"name":null,"center":[8.220443,51.981161],"radiusM":120.8,"source":"osm","ref":"way/631339262"},
-      {"name":null,"center":[8.238376,51.952588],"radiusM":63.3,"source":"osm","ref":"way/82657034"},
       {"name":null,"center":[8.216613,51.956695],"radiusM":62.1,"source":"osm","ref":"way/140536201"},
       {"name":null,"center":[8.24263,51.953783],"radiusM":51.6,"source":"osm","ref":"way/82657044"},
       {"name":null,"center":[8.242682,51.980552],"radiusM":87.7,"source":"osm","ref":"way/169746066"},
@@ -7295,7 +7254,6 @@
       {"name":"Stadtpark","center":[8.393735,51.898833],"radiusM":46.1,"source":"osm","ref":"relation/7666092"},
       {"name":"Mohns Park","center":[8.381442,51.918556],"radiusM":64.4,"source":"osm","ref":"way/24731015"},
       {"name":"Grünanlage Schlingbreede","center":[8.410123,51.916896],"radiusM":73.5,"source":"osm","ref":"way/125333242"},
-      {"name":"Botanischer Garten","center":[8.393735,51.898833],"radiusM":46.1,"source":"osm","ref":"way/24179008"},
       {"name":null,"center":[8.353306,51.907935],"radiusM":53.4,"source":"osm","ref":"way/650964667"},
       {"name":null,"center":[8.401451,51.895666],"radiusM":48.1,"source":"osm","ref":"way/168216094"},
       {"name":null,"center":[8.374759,51.923138],"radiusM":52.4,"source":"osm","ref":"way/668492564"},
@@ -7665,7 +7623,6 @@
       {"name":"NSG Allertal zwischen Gifhorn und Wolfsburg","center":[10.572568,52.493729],"radiusM":177.1,"source":"osm","ref":"relation/5683629"},
       {"name":"Allertal","center":[10.518087,52.480118],"radiusM":107.8,"source":"osm","ref":"relation/5683683"},
       {"name":"Allertal im städtischen Bereich von Gifhorn","center":[10.53084,52.480964],"radiusM":125.7,"source":"osm","ref":"relation/12304425"},
-      {"name":null,"center":[10.572568,52.493729],"radiusM":177.1,"source":"osm","ref":"way/27218807"},
       {"name":null,"center":[10.518073,52.480122],"radiusM":107.6,"source":"osm","ref":"way/262438517"},
       {"name":"Ise mit Nebenbächen","center":[10.557497,52.493556],"radiusM":42.9,"source":"osm","ref":"relation/12275773"},
       {"name":null,"center":[10.527021,52.476039],"radiusM":114.3,"source":"osm","ref":"way/27382156"},
@@ -7988,7 +7945,6 @@
     ],
     "gn-2923625": [
       {"name":"Amperauen mit Leitenwälder zwischen Fürstenfeldbruck und Schöngeising","center":[11.238564,48.159783],"radiusM":96.3,"source":"osm","ref":"relation/14862314"},
-      {"name":null,"center":[11.238564,48.159783],"radiusM":96.3,"source":"osm","ref":"way/91291077"},
       {"name":null,"center":[11.242926,48.16512],"radiusM":80.6,"source":"osm","ref":"way/91291063"},
       {"name":null,"center":[11.228906,48.181715],"radiusM":34.1,"source":"osm","ref":"way/94783918"},
       {"name":null,"center":[11.241004,48.1858],"radiusM":58.1,"source":"osm","ref":"way/199526230"},
@@ -8013,7 +7969,6 @@
       {"name":"Ostholzbachtal","center":[7.735269,51.491003],"radiusM":36.9,"source":"osm","ref":"way/402533770"},
       {"name":"Kiebitzwiese","center":[7.802944,51.47421],"radiusM":57.2,"source":"osm","ref":"way/227357547"},
       {"name":null,"center":[7.780075,51.467904],"radiusM":133,"source":"osm","ref":"way/401416057"},
-      {"name":null,"center":[7.802944,51.47421],"radiusM":57.2,"source":"osm","ref":"way/402086667"},
       {"name":null,"center":[7.800189,51.465405],"radiusM":112.5,"source":"osm","ref":"way/401395418"},
       {"name":null,"center":[7.73528,51.467828],"radiusM":42.5,"source":"osm","ref":"relation/6034336"},
       {"name":null,"center":[7.755685,51.465474],"radiusM":99.8,"source":"osm","ref":"way/402323134"},
@@ -8613,7 +8568,6 @@
       {"name":"Haderaue-Königsklinger Aue","center":[8.123244,50.018153],"radiusM":168.7,"source":"osm","ref":"way/947040834"},
       {"name":"Lennebergwald","center":[8.132622,50.009407],"radiusM":93.2,"source":"osm","ref":"relation/12756050"},
       {"name":"Mariannenaue","center":[8.089571,50.014336],"radiusM":101.6,"source":"osm","ref":"way/900848524"},
-      {"name":null,"center":[8.123244,50.018153],"radiusM":168.7,"source":"osm","ref":"relation/448817"},
       {"name":null,"center":[8.095587,50.039212],"radiusM":58.7,"source":"osm","ref":"way/199044073"},
       {"name":null,"center":[8.137846,50.018309],"radiusM":49.2,"source":"osm","ref":"way/224698076"},
       {"name":null,"center":[8.151307,50.031026],"radiusM":39.5,"source":"osm","ref":"relation/2684010"},
@@ -9112,7 +9066,6 @@
       {"name":"Braunsche Hau","center":[12.248892,51.859624],"radiusM":159.9,"source":"osm","ref":"way/210908176"},
       {"name":null,"center":[12.269587,51.817603],"radiusM":85.9,"source":"osm","ref":"way/688014947"},
       {"name":"Schillerpark","center":[12.248763,51.847592],"radiusM":29,"source":"osm","ref":"relation/12031779"},
-      {"name":null,"center":[12.248763,51.847592],"radiusM":29,"source":"osm","ref":"way/4396638"},
       {"name":"Försteracker","center":[12.263406,51.849748],"radiusM":81.6,"source":"osm","ref":"way/26981309"},
       {"name":null,"center":[12.269088,51.850809],"radiusM":98.6,"source":"osm","ref":"way/955229506"}
     ],
@@ -9134,7 +9087,6 @@
       {"name":null,"center":[12.352004,51.507708],"radiusM":99.2,"source":"osm","ref":"way/44779096"},
       {"name":null,"center":[12.348729,51.538036],"radiusM":121.8,"source":"osm","ref":"way/125456423"},
       {"name":"Stadtpark","center":[12.334274,51.526824],"radiusM":60,"source":"osm","ref":"way/37754558"},
-      {"name":null,"center":[12.334274,51.526824],"radiusM":60,"source":"osm","ref":"relation/19416789"},
       {"name":null,"center":[12.340702,51.542148],"radiusM":104.7,"source":"osm","ref":"way/125456418"},
       {"name":null,"center":[12.35087,51.509865],"radiusM":92.1,"source":"osm","ref":"way/1434322866"},
       {"name":null,"center":[12.335558,51.541786],"radiusM":60.5,"source":"osm","ref":"relation/15323313"},
@@ -9548,7 +9500,6 @@
       {"name":"Freizeitwiese Brühl-Süd","center":[6.905072,50.815423],"radiusM":72,"source":"osm","ref":"way/25616144"},
       {"name":null,"center":[6.896802,50.847581],"radiusM":50.7,"source":"osm","ref":"way/1065462777"},
       {"name":"KarlsBad","center":[6.906637,50.836926],"radiusM":57.4,"source":"osm","ref":"way/38190215"},
-      {"name":null,"center":[6.911839,50.827157],"radiusM":43.2,"source":"osm","ref":"way/1229053905"},
       {"name":"Otto-Maigler-Wiese","center":[6.874585,50.817543],"radiusM":34.2,"source":"osm","ref":"way/405385030"}
     ],
     "gn-2943336": [
@@ -9650,7 +9601,6 @@
       {"name":"Westliches Hollerland","center":[8.884467,53.116691],"radiusM":84.3,"source":"osm","ref":"relation/4659098"},
       {"name":"Ochtumniederung bei Brokhuchting","center":[8.737066,53.065066],"radiusM":67.9,"source":"osm","ref":"way/60491647"},
       {"name":null,"center":[8.852317,53.124596],"radiusM":30.1,"source":"osm","ref":"relation/5330705"},
-      {"name":null,"center":[8.884467,53.116691],"radiusM":84.3,"source":"osm","ref":"way/287203143"},
       {"name":"Bürgerpark","center":[8.822926,53.090401],"radiusM":61.5,"source":"osm","ref":"way/664446849"},
       {"name":null,"center":[8.821719,53.124113],"radiusM":104.7,"source":"osm","ref":"relation/3816984"}
     ],
@@ -9708,7 +9658,6 @@
       {"name":null,"center":[8.466249,53.340064],"radiusM":229.5,"source":"osm","ref":"way/225552388"},
       {"name":null,"center":[8.461227,53.311484],"radiusM":70.8,"source":"osm","ref":"relation/3696957"},
       {"name":"Unterwesermarsch","center":[8.50685,53.312397],"radiusM":172.4,"source":"osm","ref":"relation/18953530"},
-      {"name":null,"center":[8.512918,53.316442],"radiusM":190.2,"source":"osm","ref":"way/225158143"},
       {"name":null,"center":[8.475625,53.347714],"radiusM":262.5,"source":"osm","ref":"way/225552655"},
       {"name":null,"center":[8.449767,53.331754],"radiusM":271.2,"source":"osm","ref":"relation/3696955"},
       {"name":null,"center":[8.461276,53.35436],"radiusM":155.8,"source":"osm","ref":"way/223275276"},
@@ -10213,7 +10162,6 @@
     "gn-2953197": [
       {"name":null,"center":[8.36421,48.502759],"radiusM":90.1,"source":"osm","ref":"way/444363921"},
       {"name":null,"center":[8.359945,48.522651],"radiusM":85.2,"source":"osm","ref":"way/1027350025"},
-      {"name":null,"center":[8.372433,48.516741],"radiusM":81.7,"source":"osm","ref":"way/1067619847"},
       {"name":null,"center":[8.379771,48.521734],"radiusM":124.4,"source":"osm","ref":"way/569680486"},
       {"name":null,"center":[8.371122,48.514077],"radiusM":75,"source":"osm","ref":"way/251948516"},
       {"name":null,"center":[8.372433,48.516741],"radiusM":81.7,"source":"osm","ref":"relation/14228025"},
@@ -10345,7 +10293,6 @@
       {"name":"Salzetal","center":[8.75622,52.10379],"radiusM":46.4,"source":"osm","ref":"relation/20055940"},
       {"name":null,"center":[8.75586,52.095468],"radiusM":93,"source":"osm","ref":"way/36907977"},
       {"name":"In der Masch","center":[8.717431,52.088828],"radiusM":182.1,"source":"osm","ref":"way/1465112746"},
-      {"name":null,"center":[8.75622,52.10379],"radiusM":46.4,"source":"osm","ref":"way/130533030"},
       {"name":null,"center":[8.717374,52.089191],"radiusM":93.7,"source":"osm","ref":"way/130896598"},
       {"name":null,"center":[8.747961,52.074363],"radiusM":97.1,"source":"osm","ref":"way/344853267"},
       {"name":null,"center":[8.733934,52.082581],"radiusM":106.2,"source":"osm","ref":"way/130897842"},
@@ -10427,7 +10374,6 @@
     ],
     "gn-2953389": [
       {"name":"Saalewiesen zwischen Bad Neustadt und Salz","center":[10.202831,50.31094],"radiusM":248.3,"source":"osm","ref":"relation/6313576"},
-      {"name":null,"center":[10.202831,50.31094],"radiusM":248.3,"source":"osm","ref":"way/424823287"},
       {"name":null,"center":[10.189961,50.307052],"radiusM":193.6,"source":"osm","ref":"way/774658819"},
       {"name":null,"center":[10.187675,50.332659],"radiusM":109.6,"source":"osm","ref":"way/767581355"},
       {"name":null,"center":[10.184322,50.304622],"radiusM":89.4,"source":"osm","ref":"way/774658815"},
@@ -10457,7 +10403,6 @@
       {"name":"Kiesgrube Laukertsberg bei Nieder-Mörlen","center":[8.74058,50.384829],"radiusM":53.6,"source":"osm","ref":"way/904120000"},
       {"name":null,"center":[8.759702,50.355368],"radiusM":47.8,"source":"osm","ref":"way/58425152"},
       {"name":null,"center":[8.77046,50.37795],"radiusM":103.3,"source":"osm","ref":"way/244632621"},
-      {"name":"Südpark","center":[8.742169,50.359093],"radiusM":73.1,"source":"osm","ref":"way/8056155"},
       {"name":"Südpark Bad Nauheim","center":[8.742169,50.359093],"radiusM":73.1,"source":"osm","ref":"relation/85695"},
       {"name":null,"center":[8.730896,50.35411],"radiusM":48.1,"source":"osm","ref":"way/32145567"}
     ],
@@ -10776,7 +10721,6 @@
       {"name":null,"center":[9.126278,49.957643],"radiusM":61.4,"source":"osm","ref":"way/162657629"},
       {"name":null,"center":[9.17564,49.955331],"radiusM":87.1,"source":"osm","ref":"relation/2146868"},
       {"name":"Hofgarten / Schöntal","center":[9.153119,49.975112],"radiusM":51.5,"source":"osm","ref":"way/4082007"},
-      {"name":null,"center":[9.174537,49.980905],"radiusM":62.5,"source":"osm","ref":"way/778046423"},
       {"name":null,"center":[9.174631,49.985788],"radiusM":49.7,"source":"osm","ref":"way/267417459"},
       {"name":null,"center":[9.183561,49.975202],"radiusM":34.5,"source":"osm","ref":"relation/6743512"}
     ],
@@ -11135,7 +11079,6 @@
       {"name":null,"center":[8.502609,49.838879],"radiusM":63,"source":"osm","ref":"way/537276106"},
       {"name":null,"center":[8.504665,49.85185],"radiusM":64.6,"source":"osm","ref":"way/537245519"},
       {"name":null,"center":[8.520105,49.835061],"radiusM":46.6,"source":"osm","ref":"way/537276104"},
-      {"name":null,"center":[8.464901,49.830659],"radiusM":53.1,"source":"osm","ref":"relation/9725107"},
       {"name":null,"center":[8.529057,49.843617],"radiusM":86.7,"source":"osm","ref":"way/1220160549"},
       {"name":null,"center":[8.508276,49.85342],"radiusM":77.2,"source":"osm","ref":"way/537245518"},
       {"name":null,"center":[8.506805,49.855919],"radiusM":39.7,"source":"osm","ref":"way/537245526"},
@@ -11210,8 +11153,7 @@
       {"name":"Fritschlach","center":[8.32019,48.989436],"radiusM":53.4,"source":"osm","ref":"relation/11316266"},
       {"name":null,"center":[8.320797,48.985577],"radiusM":153.2,"source":"osm","ref":"way/22997401"},
       {"name":null,"center":[8.328464,48.989024],"radiusM":105.8,"source":"osm","ref":"way/22997402"},
-      {"name":null,"center":[8.29867,48.975721],"radiusM":93.7,"source":"osm","ref":"relation/13542103"},
-      {"name":null,"center":[8.276176,48.954502],"radiusM":79,"source":"osm","ref":"way/304593087"}
+      {"name":null,"center":[8.29867,48.975721],"radiusM":93.7,"source":"osm","ref":"relation/13542103"}
     ],
     "gn-7284571": [
       {"name":"Stadtpark","center":[11.548763,51.522773],"radiusM":79.6,"source":"osm","ref":"way/148958788"},

@@ -406,7 +406,6 @@
       {"name":null,"center":[16.941114,47.240874],"radiusM":92.1,"source":"osm","ref":"relation/7339784"},
       {"name":"Sárvári arborétum természetvédelmi terület","center":[16.942278,47.25351],"radiusM":55.5,"source":"osm","ref":"relation/22828696"},
       {"name":"Tót-dűlő","center":[16.925325,47.23948],"radiusM":106.5,"source":"osm","ref":"relation/7898587"},
-      {"name":"Sárvári Arborétum","center":[16.942278,47.25351],"radiusM":55.5,"source":"osm","ref":"way/307673190"},
       {"name":null,"center":[16.930195,47.247984],"radiusM":105.8,"source":"osm","ref":"way/305876913"},
       {"name":null,"center":[16.938323,47.250942],"radiusM":31.2,"source":"osm","ref":"relation/3564312"},
       {"name":null,"center":[16.906995,47.243977],"radiusM":39.8,"source":"osm","ref":"way/228353510"},
@@ -577,7 +576,6 @@
     ],
     "gn-3047206": [
       {"name":"Ócsai Tájvédelmi Körzet","center":[19.219398,47.281917],"radiusM":439.8,"source":"osm","ref":"relation/21864100"},
-      {"name":null,"center":[19.219398,47.281917],"radiusM":439.8,"source":"osm","ref":"relation/21864099"},
       {"name":null,"center":[19.24031,47.279778],"radiusM":248.1,"source":"osm","ref":"relation/12234754"},
       {"name":null,"center":[19.21585,47.290518],"radiusM":176.8,"source":"osm","ref":"relation/12130286"},
       {"name":null,"center":[19.223905,47.283317],"radiusM":82.8,"source":"osm","ref":"relation/12134845"},
@@ -942,10 +940,8 @@
       {"name":null,"center":[19.416411,47.534023],"radiusM":201.3,"source":"osm","ref":"relation/17873574"},
       {"name":null,"center":[19.374565,47.531872],"radiusM":108.6,"source":"osm","ref":"relation/6296977"},
       {"name":"Gödöllői Dombvidék Tájvédelmi Körzet (way/1574440206)","center":[19.369463,47.537471],"radiusM":46.5,"source":"osm","ref":"way/1574440206"},
-      {"name":null,"center":[19.369463,47.537471],"radiusM":46.5,"source":"osm","ref":"way/1574815628"},
       {"name":null,"center":[19.409784,47.526548],"radiusM":87.7,"source":"osm","ref":"relation/17873607"},
       {"name":null,"center":[19.38848,47.536944],"radiusM":33.5,"source":"osm","ref":"relation/18132494"},
-      {"name":null,"center":[19.400658,47.518826],"radiusM":36,"source":"osm","ref":"way/579940412"},
       {"name":null,"center":[19.369458,47.520749],"radiusM":46.3,"source":"osm","ref":"way/579887208"}
     ],
     "gn-3051621": [
@@ -990,8 +986,7 @@
       {"name":null,"center":[19.402335,47.439933],"radiusM":40.4,"source":"osm","ref":"way/414788792"},
       {"name":null,"center":[19.39723,47.420812],"radiusM":34.3,"source":"osm","ref":"way/1446768237"},
       {"name":null,"center":[19.397061,47.414313],"radiusM":31.5,"source":"osm","ref":"way/215105508"},
-      {"name":"Központi Park","center":[19.394246,47.422097],"radiusM":42.4,"source":"osm","ref":"relation/7353253"},
-      {"name":null,"center":[19.394246,47.422097],"radiusM":42.4,"source":"osm","ref":"relation/7353254"}
+      {"name":"Központi Park","center":[19.394246,47.422097],"radiusM":42.4,"source":"osm","ref":"relation/7353253"}
     ],
     "gn-3052101": [
       {"name":null,"center":[19.230313,47.399943],"radiusM":149.2,"source":"osm","ref":"way/1268717515"},
@@ -1119,7 +1114,6 @@
       {"name":null,"center":[18.898074,46.812797],"radiusM":31.9,"source":"osm","ref":"relation/15922524"}
     ],
     "gn-3053562": [
-      {"name":"Fokozottan védett természeti terület","center":[18.755314,47.73922],"radiusM":351,"source":"osm","ref":"relation/15685628"},
       {"name":"Duna-Ipoly Nemzeti Park","center":[18.755314,47.73922],"radiusM":351,"source":"osm","ref":"relation/6106836"},
       {"name":null,"center":[18.743998,47.736011],"radiusM":104.9,"source":"osm","ref":"relation/13782243"},
       {"name":null,"center":[18.75053,47.729507],"radiusM":121.6,"source":"osm","ref":"way/619793205"},
@@ -1202,7 +1196,6 @@
       {"name":"Vértesi Tájvédelmi Körzet","center":[18.483001,47.379725],"radiusM":512.9,"source":"osm","ref":"relation/22318857"},
       {"name":null,"center":[18.453069,47.374751],"radiusM":308.2,"source":"osm","ref":"relation/5645758"},
       {"name":null,"center":[18.434233,47.389846],"radiusM":85.1,"source":"osm","ref":"relation/22318482"},
-      {"name":null,"center":[18.483001,47.379725],"radiusM":512.9,"source":"osm","ref":"relation/22318856"},
       {"name":null,"center":[18.461162,47.400296],"radiusM":257.3,"source":"osm","ref":"relation/4432511"},
       {"name":null,"center":[18.44103,47.411226],"radiusM":103.3,"source":"osm","ref":"relation/4432510"},
       {"name":null,"center":[18.448631,47.408244],"radiusM":100.4,"source":"osm","ref":"relation/4432507"},
@@ -1288,7 +1281,6 @@
       {"name":"Nyakaskő-Ürgehegy Helyi TT","center":[18.829441,47.454764],"radiusM":128.2,"source":"osm","ref":"relation/7648468"},
       {"name":null,"center":[18.829794,47.454599],"radiusM":143.8,"source":"osm","ref":"way/228385744"},
       {"name":"Bolha-hegy Helyi TT","center":[18.811568,47.449506],"radiusM":150.9,"source":"osm","ref":"relation/10986228"},
-      {"name":null,"center":[18.811568,47.449506],"radiusM":150.9,"source":"osm","ref":"relation/11133112"},
       {"name":null,"center":[18.808954,47.474688],"radiusM":44,"source":"osm","ref":"way/777839257"},
       {"name":null,"center":[18.836575,47.48378],"radiusM":45.2,"source":"osm","ref":"relation/4741268"},
       {"name":null,"center":[18.842451,47.474366],"radiusM":53.3,"source":"osm","ref":"way/228383911"},
@@ -1705,7 +1697,6 @@
       {"name":null,"center":[21.139856,47.859314],"radiusM":325.6,"source":"osm","ref":"relation/2601058"},
       {"name":null,"center":[21.09783,47.875511],"radiusM":258.4,"source":"osm","ref":"relation/2601052"},
       {"name":null,"center":[21.149023,47.882119],"radiusM":86,"source":"osm","ref":"way/193126761"},
-      {"name":null,"center":[21.111742,47.881315],"radiusM":47.8,"source":"osm","ref":"relation/4537969"},
       {"name":null,"center":[21.10096,47.853693],"radiusM":112.4,"source":"osm","ref":"way/867735327"},
       {"name":"Polgári Strandfürdő és Kemping","center":[21.111742,47.881315],"radiusM":47.8,"source":"osm","ref":"way/293832939"},
       {"name":null,"center":[21.114919,47.861973],"radiusM":32.7,"source":"osm","ref":"way/868010796"},
@@ -1997,8 +1988,7 @@
       {"name":null,"center":[21.431834,47.831632],"radiusM":38.2,"source":"osm","ref":"relation/15632174"},
       {"name":"Liget","center":[21.442975,47.848469],"radiusM":48.1,"source":"osm","ref":"relation/18506372"},
       {"name":null,"center":[21.427674,47.872192],"radiusM":28.2,"source":"osm","ref":"relation/15599488"},
-      {"name":null,"center":[21.443751,47.870483],"radiusM":46.9,"source":"osm","ref":"relation/15599474"},
-      {"name":null,"center":[21.442975,47.848469],"radiusM":48.1,"source":"osm","ref":"relation/15632209"}
+      {"name":null,"center":[21.443751,47.870483],"radiusM":46.9,"source":"osm","ref":"relation/15599474"}
     ],
     "gn-720287": [
       {"name":null,"center":[21.656571,47.699833],"radiusM":33,"source":"osm","ref":"relation/21437775"},
@@ -2223,7 +2213,6 @@
     "gn-7284912": [
       {"name":"Gödöllői Tájvédelmi Körzet","center":[19.288615,47.580251],"radiusM":108,"source":"osm","ref":"relation/3425724"},
       {"name":null,"center":[19.268886,47.559888],"radiusM":157.4,"source":"osm","ref":"relation/7252563"},
-      {"name":null,"center":[19.288615,47.580251],"radiusM":108,"source":"osm","ref":"way/416435558"},
       {"name":null,"center":[19.312665,47.569352],"radiusM":97.2,"source":"osm","ref":"way/493408213"},
       {"name":"Szilasligeti Nagyrét","center":[19.270025,47.56674],"radiusM":84,"source":"osm","ref":"relation/18526305"},
       {"name":null,"center":[19.309494,47.567831],"radiusM":81.2,"source":"osm","ref":"way/493408214"},

@@ -105,7 +105,6 @@
       {"name":null,"center":[129.049734,35.356966],"radiusM":68.7,"source":"osm","ref":"way/672433787"},
       {"name":"남부유수지체육공원","center":[129.023796,35.32833],"radiusM":76.2,"source":"osm","ref":"way/472063100"},
       {"name":"동면체육공원","center":[129.058925,35.325458],"radiusM":55.5,"source":"osm","ref":"way/892513882"},
-      {"name":null,"center":[129.071435,35.312052],"radiusM":55.9,"source":"osm","ref":"way/1343789281"},
       {"name":"금산근린공원","center":[129.02603,35.308946],"radiusM":56.3,"source":"osm","ref":"way/471335238"},
       {"name":"수학체험공원","center":[129.006919,35.31913],"radiusM":51.9,"source":"osm","ref":"way/1307631059"}
     ],
@@ -717,7 +716,6 @@
     "gn-1843082": [
       {"name":"자라섬 공원","center":[127.523109,37.818216],"radiusM":50.4,"source":"osm","ref":"way/1289814941"},
       {"name":null,"center":[127.527322,37.817321],"radiusM":102.8,"source":"osm","ref":"way/1290142983"},
-      {"name":null,"center":[127.523109,37.818216],"radiusM":50.4,"source":"osm","ref":"way/1290142991"},
       {"name":"자라섬 이화원","center":[127.518604,37.81818],"radiusM":45.8,"source":"osm","ref":"way/1289822683"},
       {"name":"가평생활체육공원","center":[127.508654,37.823119],"radiusM":49.3,"source":"osm","ref":"way/694540854"},
       {"name":"가평추모공원","center":[127.497451,37.83056],"radiusM":29,"source":"osm","ref":"way/1296348275"}

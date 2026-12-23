@@ -31,8 +31,7 @@
       {"name":"Pasonanca Park","center":[122.073122,6.952816],"radiusM":58.6,"source":"osm","ref":"way/425274538"},
       {"name":null,"center":[122.066725,6.922599],"radiusM":49.4,"source":"osm","ref":"way/310027665"},
       {"name":"Paseo del Mar","center":[122.08125,6.900669],"radiusM":36.1,"source":"osm","ref":"way/849990745"},
-      {"name":null,"center":[122.062024,6.921747],"radiusM":34.7,"source":"osm","ref":"way/310023920"},
-      {"name":null,"center":[122.08125,6.900669],"radiusM":36.1,"source":"osm","ref":"way/277752469"}
+      {"name":null,"center":[122.062024,6.921747],"radiusM":34.7,"source":"osm","ref":"way/310023920"}
     ],
     "gn-1679678": [],
     "gn-1679802": [],
@@ -557,7 +556,6 @@
       {"name":null,"center":[121.063316,14.717646],"radiusM":43.5,"source":"osm","ref":"way/589477833"},
       {"name":"Casa Milan","center":[121.057542,14.721042],"radiusM":50,"source":"osm","ref":"way/591881086"},
       {"name":"Lagro Centennial Park","center":[121.066572,14.718053],"radiusM":40.8,"source":"osm","ref":"way/353764309"},
-      {"name":null,"center":[121.027586,14.736795],"radiusM":35.1,"source":"osm","ref":"way/1047850085"},
       {"name":null,"center":[121.027586,14.736795],"radiusM":35.1,"source":"osm","ref":"way/589906029"},
       {"name":null,"center":[121.05771,14.731371],"radiusM":36,"source":"osm","ref":"way/975857347"},
       {"name":null,"center":[121.057687,14.730438],"radiusM":36.7,"source":"osm","ref":"way/975857348"},

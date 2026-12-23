@@ -706,7 +706,6 @@
       {"name":"St Pauls Pioneer Park","center":[146.369017,-41.177247],"radiusM":51.2,"source":"osm","ref":"way/249158042"}
     ],
     "gn-2171085": [
-      {"name":null,"center":[153.133486,-30.300071],"radiusM":50.6,"source":"osm","ref":"relation/16213751"},
       {"name":"Solitary Islands Marine Park","center":[153.133486,-30.300071],"radiusM":50.6,"source":"osm","ref":"relation/16213754"},
       {"name":"North Coast Regional Botanic Garden","center":[153.125694,-30.294948],"radiusM":105.5,"source":"osm","ref":"way/152265316"},
       {"name":"York Street Oval","center":[153.137842,-30.282343],"radiusM":100.1,"source":"osm","ref":"way/4298529"},
@@ -934,7 +933,6 @@
     ],
     "gn-6354957": [
       {"name":"Hervey Bay - Tin Can Bay Dugong Protection Area","center":[152.769331,-25.266903],"radiusM":194.5,"source":"osm","ref":"relation/16298526"},
-      {"name":"Great Sandy Marine Park","center":[152.769331,-25.266903],"radiusM":194.5,"source":"osm","ref":"relation/16298529"},
       {"name":"Arkarra Lagoons","center":[152.763632,-25.277647],"radiusM":52.3,"source":"osm","ref":"way/1576940842"},
       {"name":"Brennan Park","center":[152.757148,-25.268859],"radiusM":48.7,"source":"osm","ref":"way/1165378699"},
       {"name":"Mungomery Vine Forest","center":[152.765284,-25.270363],"radiusM":86.6,"source":"osm","ref":"way/1165655845"},
@@ -975,7 +973,6 @@
     ],
     "gn-7302628": [
       {"name":"Morialta Conservation Park (relation/552035)","center":[138.713841,-34.902372],"radiusM":579.4,"source":"osm","ref":"relation/552035"},
-      {"name":"Morialta Conservation Park (way/55070696)","center":[138.713841,-34.902372],"radiusM":579.4,"source":"osm","ref":"way/55070696"},
       {"name":"Giles Conservation Park","center":[138.717814,-34.930423],"radiusM":180.6,"source":"osm","ref":"relation/582162"},
       {"name":null,"center":[138.716227,-34.913784],"radiusM":92.8,"source":"osm","ref":"way/219223462"},
       {"name":"Windmill Reserve","center":[138.694438,-34.909079],"radiusM":104.1,"source":"osm","ref":"way/650857150"},

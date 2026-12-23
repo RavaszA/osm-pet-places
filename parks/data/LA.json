@@ -7,14 +7,11 @@
       {"name":null,"center":[100.095841,20.341385],"radiusM":40.3,"source":"osm","ref":"way/1350378840"}
     ],
     "gn-1651944": [
-      {"name":null,"center":[102.553543,17.99505],"radiusM":177.2,"source":"osm","ref":"way/745475349"},
       {"name":null,"center":[102.553543,17.99505],"radiusM":177.2,"source":"osm","ref":"relation/10298423"},
-      {"name":null,"center":[102.550097,18.001883],"radiusM":55.6,"source":"osm","ref":"way/747854823"},
       {"name":null,"center":[102.602658,17.960493],"radiusM":157.3,"source":"osm","ref":"relation/20046437"},
       {"name":null,"center":[102.550097,18.001883],"radiusM":55.6,"source":"osm","ref":"relation/10322491"},
       {"name":"ສວນເຈົ້າອະນຸວົງ","center":[102.608494,17.961326],"radiusM":65.4,"source":"osm","ref":"relation/1376580"},
       {"name":null,"center":[102.585078,17.965745],"radiusM":80.1,"source":"osm","ref":"relation/19988635"},
-      {"name":null,"center":[102.571993,17.977221],"radiusM":67.9,"source":"osm","ref":"way/745475367"},
       {"name":null,"center":[102.571993,17.977221],"radiusM":67.9,"source":"osm","ref":"relation/10305456"},
       {"name":null,"center":[102.563883,17.984964],"radiusM":60.8,"source":"osm","ref":"way/745475350"}
     ],
