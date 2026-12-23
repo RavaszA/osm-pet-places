@@ -149,7 +149,7 @@ The numbers are in `parks/params.json`.
 - circles listed in `scripts/parks-exclude.json` (`excludeRefs`: `[{ "ref": "way/123", "reason": "..." }]`, empty by default). A malformed entry is an error; a ref that is not found is only a warning (a ref that an earlier run already removed is reported this way too);
 - circles with the same centre within a city: one is kept - a named one first, then the larger radius, then the smaller OSM number.
 
-The same rules can be applied to the committed files without a download or a database: `node parks/scripts/clean-parks.mjs`. It rewrites only the countries in which a circle was removed, leaves `version` as it is, and prints the before / after count per country.
+The same rules can be applied to the committed files without a download or a database: `node parks/scripts/clean-parks.mjs`. It rewrites only the countries in which a circle was removed, raises `version` by one there, and prints the before / after count per country.
 The data files have no free-distance figure, so the spot-check list of a page rebuilt this way holds the smallest circles only (the map is complete).
 
 How to run: **Actions** -> **parks** -> **Run workflow**, pick a group (same groups as for the pet places), wait for the commit. The run has three stages like the pet-places workflow:

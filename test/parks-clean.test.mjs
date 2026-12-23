@@ -77,7 +77,7 @@ const read = (dir, f) => readFileSync(path.join(dir, f), 'utf-8');
 const runClean = (dir) => spawnSync('node', [path.join(ROOT, 'parks/scripts/clean-parks.mjs'), '--data-dir', path.join(dir, 'data'), '--out-dir', path.join(dir, 'out'),
   '--cities-dir', path.join(dir, 'cities'), '--exclude-file', path.join(dir, 'exclude.json')], { encoding: 'utf-8' });
 
-test('clean-parks: rewrites only changed countries, keeps the version, warns on an unknown ref; a second run changes nothing', () => {
+test('clean-parks: rewrites only changed countries and raises their version, warns on an unknown ref; a second run changes nothing', () => {
   const dir = sample([{ ref: 'way/3', reason: 'fenced off' }, { ref: 'way/777', reason: 'typo' }]);
   const at = read(dir, 'data/AT.json');
   const first = runClean(dir);
@@ -88,7 +88,8 @@ test('clean-parks: rewrites only changed countries, keeps the version, warns on 
   assert.match(first.stderr, /way\/777 was not found/);
   assert.doesNotMatch(first.stderr, /way\/3 /);
   const hu = JSON.parse(read(dir, 'data/HU.json'));
-  assert.equal(hu.version, 3);
+  assert.equal(hu.version, 4);
+  assert.equal(hu.source, 'test');
   assert.deepEqual([refs(hu.cities.x), refs(hu.cities.y)], [['way/2'], ['way/1']]);
   assert.equal(read(dir, 'data/AT.json'), at);
   assert.equal(read(dir, 'out/AT.html'), 'old page');
