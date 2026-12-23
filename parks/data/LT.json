@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "LT",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -100,7 +100,6 @@
       {"name":null,"center":[21.812574,55.901879],"radiusM":69.1,"source":"osm","ref":"relation/21047928"},
       {"name":null,"center":[21.854496,55.920207],"radiusM":46,"source":"osm","ref":"way/584329009"},
       {"name":null,"center":[21.821696,55.899194],"radiusM":102.6,"source":"osm","ref":"relation/19849713"},
-      {"name":null,"center":[21.84454,55.918498],"radiusM":70.2,"source":"osm","ref":"relation/4757420"},
       {"name":null,"center":[21.819087,55.917018],"radiusM":52.8,"source":"osm","ref":"way/1253174475"},
       {"name":null,"center":[21.829468,55.900921],"radiusM":70.3,"source":"osm","ref":"way/1304532952"},
       {"name":null,"center":[21.838901,55.905998],"radiusM":71,"source":"osm","ref":"relation/17888311"},
@@ -112,7 +111,6 @@
       {"name":"Skaistakalnio parkas","center":[24.384284,55.736462],"radiusM":52.5,"source":"osm","ref":"relation/4277218"},
       {"name":"Kultūros ir poilsio parkas","center":[24.337277,55.734649],"radiusM":40.3,"source":"osm","ref":"relation/8115212"},
       {"name":null,"center":[24.387358,55.751664],"radiusM":74.9,"source":"osm","ref":"relation/7810083"},
-      {"name":null,"center":[24.337277,55.734649],"radiusM":40.3,"source":"osm","ref":"relation/8115210"},
       {"name":null,"center":[24.385476,55.727345],"radiusM":79.1,"source":"osm","ref":"relation/3373120"},
       {"name":null,"center":[24.362446,55.735571],"radiusM":44.8,"source":"osm","ref":"relation/1960415"},
       {"name":null,"center":[24.339537,55.719544],"radiusM":95.1,"source":"osm","ref":"relation/20664369"},
@@ -128,7 +126,6 @@
       {"name":null,"center":[21.077125,55.930778],"radiusM":51,"source":"osm","ref":"relation/6250556"},
       {"name":null,"center":[21.090623,55.937184],"radiusM":72,"source":"osm","ref":"relation/6253322"},
       {"name":null,"center":[21.093335,55.934039],"radiusM":34.2,"source":"osm","ref":"relation/8492870"},
-      {"name":null,"center":[21.05678,55.907418],"radiusM":33.5,"source":"osm","ref":"relation/2182522"},
       {"name":null,"center":[21.073177,55.938598],"radiusM":56.2,"source":"osm","ref":"relation/6252936"}
     ],
     "gn-597188": [
@@ -233,7 +230,6 @@
       {"name":"Jaunimo parkas","center":[24.029871,54.405461],"radiusM":36.8,"source":"osm","ref":"relation/15574738"},
       {"name":"Likiškių parkas","center":[24.013278,54.401222],"radiusM":42.3,"source":"osm","ref":"way/628608325"},
       {"name":null,"center":[24.01815,54.402981],"radiusM":109.8,"source":"osm","ref":"relation/19861825"},
-      {"name":null,"center":[24.029871,54.405461],"radiusM":36.8,"source":"osm","ref":"relation/20785340"},
       {"name":null,"center":[24.0153,54.406312],"radiusM":65.2,"source":"osm","ref":"way/1547294128"},
       {"name":null,"center":[24.028032,54.409665],"radiusM":38.7,"source":"osm","ref":"relation/17954341"},
       {"name":null,"center":[24.073619,54.403601],"radiusM":75.3,"source":"osm","ref":"relation/20784493"},

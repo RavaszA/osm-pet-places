@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "UY",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -66,8 +66,7 @@
       {"name":"Plaza 18 de Julio","center":[-57.960578,-31.3886],"radiusM":48.7,"source":"osm","ref":"way/546694073"},
       {"name":"Plaza de Deportes","center":[-57.951503,-31.386345],"radiusM":49.3,"source":"osm","ref":"way/675811020"},
       {"name":"Plaza 33 Orientales","center":[-57.97017,-31.387553],"radiusM":44.8,"source":"osm","ref":"way/546444654"},
-      {"name":"Plaza General Flores","center":[-57.968562,-31.379697],"radiusM":37,"source":"osm","ref":"way/1003984403"},
-      {"name":null,"center":[-57.968562,-31.379697],"radiusM":37,"source":"osm","ref":"way/428495757"}
+      {"name":"Plaza General Flores","center":[-57.968562,-31.379697],"radiusM":37,"source":"osm","ref":"way/1003984403"}
     ],
     "gn-3440777": [
       {"name":"Parque Zelmar Michelini","center":[-54.343076,-34.492218],"radiusM":32.9,"source":"osm","ref":"way/1470915657"},

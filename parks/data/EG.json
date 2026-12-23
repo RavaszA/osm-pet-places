@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "EG",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -37,8 +37,7 @@
     "gn-347542": [],
     "gn-347591": [
       {"name":"شجرة الدر","center":[31.364809,31.046855],"radiusM":66.3,"source":"osm","ref":"way/256122482"},
-      {"name":"Happy Land","center":[31.388476,31.048575],"radiusM":33.8,"source":"osm","ref":"way/180179457"},
-      {"name":"land escape element","center":[31.388476,31.048575],"radiusM":33.8,"source":"osm","ref":"way/939083658"}
+      {"name":"Happy Land","center":[31.388476,31.048575],"radiusM":33.8,"source":"osm","ref":"way/180179457"}
     ],
     "gn-347612": [],
     "gn-347634": [],

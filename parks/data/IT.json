@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "IT",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -9,7 +9,6 @@
       {"name":"Parco dei Fumetti","center":[12.425873,41.797858],"radiusM":136.2,"source":"osm","ref":"relation/2567985"},
       {"name":null,"center":[12.439606,41.78993],"radiusM":122.1,"source":"osm","ref":"way/172048813"},
       {"name":"Parco Campagna","center":[12.443018,41.781541],"radiusM":69.5,"source":"osm","ref":"relation/16892382"},
-      {"name":null,"center":[12.425873,41.797858],"radiusM":136.2,"source":"osm","ref":"relation/17005514"},
       {"name":"Parco del Risaro","center":[12.431955,41.775384],"radiusM":107.7,"source":"osm","ref":"way/611993817"},
       {"name":null,"center":[12.428621,41.777432],"radiusM":59.4,"source":"osm","ref":"way/158856310"},
       {"name":null,"center":[12.424279,41.795464],"radiusM":53.7,"source":"osm","ref":"relation/17001607"}
@@ -525,7 +524,6 @@
       {"name":"Parco di Villa Gallarati Scotti","center":[9.354406,45.619206],"radiusM":37.2,"source":"osm","ref":"relation/4646096"},
       {"name":null,"center":[9.347679,45.621936],"radiusM":52.2,"source":"osm","ref":"way/534240164"},
       {"name":"Parco Gussi","center":[9.370054,45.617222],"radiusM":71.2,"source":"osm","ref":"way/380978695"},
-      {"name":null,"center":[9.354406,45.619206],"radiusM":37.2,"source":"osm","ref":"relation/8525255"},
       {"name":null,"center":[9.348081,45.606522],"radiusM":49.9,"source":"osm","ref":"relation/3755868"},
       {"name":"Giardino pubblico Borromeo","center":[9.347919,45.617942],"radiusM":43.8,"source":"osm","ref":"way/410101952"},
       {"name":null,"center":[9.342079,45.617226],"radiusM":43,"source":"osm","ref":"way/501171821"},
@@ -591,7 +589,6 @@
     ],
     "gn-3164433": [
       {"name":"Parco Naturale di Migliarino San Rossore Massaciuccoli","center":[10.24619,43.845394],"radiusM":105.1,"source":"osm","ref":"relation/3591293"},
-      {"name":"Riserva della Lecciona","center":[10.24619,43.845394],"radiusM":105.1,"source":"osm","ref":"relation/5657287"},
       {"name":"Parco Pineta di Ponente","center":[10.241622,43.877139],"radiusM":130.6,"source":"osm","ref":"relation/2421734"},
       {"name":null,"center":[10.277838,43.870519],"radiusM":83.6,"source":"osm","ref":"relation/2578813"},
       {"name":null,"center":[10.279539,43.863886],"radiusM":39.6,"source":"osm","ref":"way/191211599"},
@@ -712,7 +709,6 @@
     ],
     "gn-3164954": [
       {"name":null,"center":[11.279355,45.644417],"radiusM":152.7,"source":"osm","ref":"relation/5171043"},
-      {"name":null,"center":[11.322066,45.64845],"radiusM":90.6,"source":"osm","ref":"way/346691030"},
       {"name":null,"center":[11.322066,45.64845],"radiusM":90.6,"source":"osm","ref":"relation/5171026"},
       {"name":null,"center":[11.284666,45.627407],"radiusM":95.4,"source":"osm","ref":"relation/5171038"},
       {"name":null,"center":[11.279753,45.639483],"radiusM":87.7,"source":"osm","ref":"relation/5171041"},
@@ -746,7 +742,6 @@
       {"name":null,"center":[13.793381,45.638879],"radiusM":31.3,"source":"osm","ref":"way/795405380"},
       {"name":"Vivai comunali - Giardino di Villa Sartorio","center":[13.801714,45.635812],"radiusM":46,"source":"osm","ref":"way/726770821"},
       {"name":null,"center":[13.76954,45.676605],"radiusM":30.2,"source":"osm","ref":"way/1173670564"},
-      {"name":null,"center":[13.788972,45.664457],"radiusM":29.1,"source":"osm","ref":"way/666736920"},
       {"name":null,"center":[13.788972,45.664457],"radiusM":29.1,"source":"osm","ref":"relation/9269336"}
     ],
     "gn-3165198": [
@@ -858,7 +853,6 @@
       {"name":"Parco dell'Arrivore","center":[7.714043,45.10211],"radiusM":162,"source":"osm","ref":"way/108460797"},
       {"name":"Riserva Naturale del Meisino","center":[7.725284,45.086883],"radiusM":178.7,"source":"osm","ref":"way/110331656"},
       {"name":"Parco Pietro Colletta","center":[7.721506,45.079234],"radiusM":187,"source":"osm","ref":"way/257920545"},
-      {"name":"Parco Vittime del rogo del 6/12/2007 Thyssenkrupp","center":[7.632781,45.089414],"radiusM":185.4,"source":"osm","ref":"way/657218255"},
       {"name":"Parco Mario Carrara","center":[7.64589,45.087273],"radiusM":157.9,"source":"osm","ref":"way/37522626"},
       {"name":"Parco agricolo laghetti Falchera","center":[7.722282,45.135381],"radiusM":144.4,"source":"osm","ref":"relation/11924930"}
     ],
@@ -1015,7 +1009,6 @@
     "gn-3166574": [
       {"name":"Parco Naturale Bosco delle Querce","center":[9.151128,45.645948],"radiusM":64.6,"source":"osm","ref":"way/56645081"},
       {"name":null,"center":[9.146183,45.651162],"radiusM":67.4,"source":"osm","ref":"way/751010851"},
-      {"name":null,"center":[9.151128,45.645948],"radiusM":64.6,"source":"osm","ref":"way/633880003"},
       {"name":null,"center":[9.132984,45.641844],"radiusM":55.3,"source":"osm","ref":"relation/7371312"},
       {"name":null,"center":[9.135382,45.640279],"radiusM":41.1,"source":"osm","ref":"way/41536144"},
       {"name":null,"center":[9.13129,45.627983],"radiusM":45.2,"source":"osm","ref":"way/979873532"},
@@ -2993,7 +2986,6 @@
     ],
     "gn-3176059": [
       {"name":"Villa Comunale di Giugliano (way/491215395)","center":[14.190585,40.929496],"radiusM":38.2,"source":"osm","ref":"way/491215395"},
-      {"name":"Villa Comunale di Giugliano (way/812639489)","center":[14.190585,40.929496],"radiusM":38.2,"source":"osm","ref":"way/812639489"},
       {"name":null,"center":[14.20074,40.922947],"radiusM":34.9,"source":"osm","ref":"way/491247219"},
       {"name":null,"center":[14.206232,40.93064],"radiusM":36.9,"source":"osm","ref":"way/490410604"},
       {"name":null,"center":[14.209992,40.921966],"radiusM":37.2,"source":"osm","ref":"way/491468574"}
@@ -3350,7 +3342,6 @@
       {"name":null,"center":[10.924286,43.715331],"radiusM":43,"source":"osm","ref":"way/80583028"},
       {"name":"Piazza Giacomo Matteotti","center":[10.944092,43.721533],"radiusM":28.7,"source":"osm","ref":"relation/2689052"},
       {"name":null,"center":[10.952614,43.72658],"radiusM":55.5,"source":"osm","ref":"way/27923237"},
-      {"name":null,"center":[10.944092,43.721533],"radiusM":28.7,"source":"osm","ref":"way/444641212"},
       {"name":"Parco Mariambini","center":[10.949472,43.723053],"radiusM":38.1,"source":"osm","ref":"way/605700158"},
       {"name":"Area Fluviale - Fiume Arno (way/1501459327)","center":[10.928594,43.72575],"radiusM":30.2,"source":"osm","ref":"way/1501459327"},
       {"name":"Parco Cascine","center":[10.942125,43.713126],"radiusM":34.7,"source":"osm","ref":"way/679334718"}
@@ -3520,7 +3511,6 @@
       {"name":"Parco San Maurizio","center":[9.2626,45.544384],"radiusM":148.4,"source":"osm","ref":"way/176679647"},
       {"name":"Parco Adriano","center":[9.252177,45.518751],"radiusM":87.8,"source":"osm","ref":"way/182849663"},
       {"name":"Parco della Bergamella","center":[9.25498,45.522421],"radiusM":105.2,"source":"osm","ref":"way/558338880"},
-      {"name":null,"center":[9.2626,45.544384],"radiusM":148.4,"source":"osm","ref":"way/42317233"},
       {"name":null,"center":[9.297933,45.528634],"radiusM":49.9,"source":"osm","ref":"relation/14037350"},
       {"name":null,"center":[9.254867,45.516161],"radiusM":58.7,"source":"osm","ref":"relation/13985916"},
       {"name":null,"center":[9.264043,45.52983],"radiusM":61.5,"source":"osm","ref":"way/545929130"}
@@ -4270,8 +4260,7 @@
       {"name":"Giardini De Nittis","center":[16.278721,41.316918],"radiusM":41.7,"source":"osm","ref":"way/44785625"},
       {"name":null,"center":[16.290721,41.321422],"radiusM":42.6,"source":"osm","ref":"way/926264256"},
       {"name":"Orto Botanico","center":[16.279681,41.312769],"radiusM":42.8,"source":"osm","ref":"way/137837287"},
-      {"name":"Parco Mennea (way/389746613)","center":[16.276023,41.323024],"radiusM":35.4,"source":"osm","ref":"way/389746613"},
-      {"name":"Parco Mennea (way/1181739029)","center":[16.276023,41.323024],"radiusM":35.4,"source":"osm","ref":"way/1181739029"}
+      {"name":"Parco Mennea (way/389746613)","center":[16.276023,41.323024],"radiusM":35.4,"source":"osm","ref":"way/389746613"}
     ],
     "gn-3182351": [
       {"name":null,"center":[16.897924,41.100715],"radiusM":97.6,"source":"osm","ref":"way/30843357"},

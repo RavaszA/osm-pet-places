@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "CU",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -196,7 +196,6 @@
       {"name":null,"center":[-75.983213,20.199462],"radiusM":31.4,"source":"osm","ref":"way/919233083"}
     ],
     "gn-3545841": [
-      {"name":null,"center":[-77.282724,21.537665],"radiusM":196.3,"source":"osm","ref":"way/958024763"},
       {"name":null,"center":[-77.282724,21.537665],"radiusM":196.3,"source":"osm","ref":"relation/15668590"},
       {"name":null,"center":[-77.273445,21.563356],"radiusM":119.1,"source":"osm","ref":"way/776367971"},
       {"name":null,"center":[-77.244493,21.556621],"radiusM":135.9,"source":"osm","ref":"way/1486180442"},

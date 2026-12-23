@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "BA",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -98,7 +98,6 @@
       {"name":null,"center":[18.532586,44.531724],"radiusM":48.5,"source":"osm","ref":"way/163271452"}
     ],
     "gn-3199145": [
-      {"name":"Buffer zone - Vrelo Bosne Nature Monument","center":[18.292096,43.827099],"radiusM":303.8,"source":"osm","ref":"way/1223385258"},
       {"name":"Vrelo Bosne Nature Monument","center":[18.292096,43.827099],"radiusM":303.8,"source":"osm","ref":"relation/19184759"},
       {"name":null,"center":[18.293825,43.845183],"radiusM":174.9,"source":"osm","ref":"way/835755518"},
       {"name":null,"center":[18.300743,43.847374],"radiusM":164.9,"source":"osm","ref":"way/835763573"},

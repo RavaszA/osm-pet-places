@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "ET",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -212,7 +212,6 @@
     "gn-339666": [
       {"name":"Harer ber youth center (way/1038333115)","center":[39.000525,8.736118],"radiusM":224.5,"source":"osm","ref":"way/1038333115"},
       {"name":"youth center","center":[38.993778,8.739069],"radiusM":32.1,"source":"osm","ref":"way/1039984829"},
-      {"name":"Harer ber youth center (way/1040097255)","center":[38.993778,8.739069],"radiusM":32.1,"source":"osm","ref":"way/1040097255"},
       {"name":"HAGEMAF Recreation center","center":[38.946475,8.760476],"radiusM":85.9,"source":"osm","ref":"way/1039987057"},
       {"name":null,"center":[38.963453,8.754634],"radiusM":34.3,"source":"osm","ref":"way/852309293"},
       {"name":null,"center":[38.975223,8.741368],"radiusM":34.5,"source":"osm","ref":"way/1021351433"},

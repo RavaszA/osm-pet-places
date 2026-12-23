@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "FR",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -406,7 +406,6 @@
       {"name":null,"center":[4.90779,45.793605],"radiusM":191.4,"source":"osm","ref":"way/19788981"},
       {"name":null,"center":[4.953928,45.795679],"radiusM":88.2,"source":"osm","ref":"relation/9111329"},
       {"name":null,"center":[4.933584,45.773446],"radiusM":32.3,"source":"osm","ref":"way/1320708498"},
-      {"name":null,"center":[4.934286,45.805491],"radiusM":50.1,"source":"osm","ref":"way/939429679"},
       {"name":null,"center":[4.934286,45.805491],"radiusM":50.1,"source":"osm","ref":"relation/12671524"},
       {"name":"Parc Municipal Elsa Triolet","center":[4.919511,45.787627],"radiusM":65.5,"source":"osm","ref":"way/125202175"},
       {"name":null,"center":[4.902296,45.788552],"radiusM":31.4,"source":"osm","ref":"way/1293353055"},
@@ -964,8 +963,6 @@
       {"name":null,"center":[4.952244,45.691334],"radiusM":58.5,"source":"osm","ref":"way/200985999"},
       {"name":null,"center":[4.922879,45.704391],"radiusM":42.8,"source":"osm","ref":"way/535200463"},
       {"name":"Prairie de Feuilly","center":[4.931492,45.70765],"radiusM":60.8,"source":"osm","ref":"way/321603321"},
-      {"name":null,"center":[4.967052,45.697534],"radiusM":41.9,"source":"osm","ref":"way/429269880"},
-      {"name":null,"center":[4.944889,45.691075],"radiusM":53.1,"source":"osm","ref":"way/200985998"},
       {"name":null,"center":[4.94782,45.718425],"radiusM":59.1,"source":"osm","ref":"way/179244864"},
       {"name":null,"center":[4.950723,45.686727],"radiusM":47,"source":"osm","ref":"way/628069880"}
     ],
@@ -981,7 +978,6 @@
     ],
     "gn-2977491": [
       {"name":"Espace naturel sensible de l'Île de la Métairie","center":[0.767663,47.405242],"radiusM":49.4,"source":"osm","ref":"relation/11371612"},
-      {"name":null,"center":[0.767663,47.405242],"radiusM":49.4,"source":"osm","ref":"way/832950630"},
       {"name":null,"center":[0.775534,47.372758],"radiusM":74,"source":"osm","ref":"way/738855794"},
       {"name":null,"center":[0.749727,47.396601],"radiusM":57.2,"source":"osm","ref":"way/1319901715"},
       {"name":null,"center":[0.727002,47.400487],"radiusM":42.5,"source":"osm","ref":"way/1068542990"},
@@ -1222,7 +1218,6 @@
       {"name":"Parc François Mitterrand","center":[4.392793,45.450838],"radiusM":119.2,"source":"osm","ref":"way/56204262"}
     ],
     "gn-2980340": [
-      {"name":null,"center":[-0.623439,45.757354],"radiusM":142.3,"source":"osm","ref":"relation/12121585"},
       {"name":"La Prée Basse","center":[-0.627169,45.751767],"radiusM":98.2,"source":"osm","ref":"way/380562108"},
       {"name":"Prairie de la Palu","center":[-0.635636,45.736902],"radiusM":178.7,"source":"osm","ref":"way/273055035"},
       {"name":"Prairie de Saint-Vivien","center":[-0.623439,45.757354],"radiusM":142.3,"source":"osm","ref":"way/380562109"},
@@ -1525,7 +1520,6 @@
       {"name":"Promenade Villa El Salvador","center":[-1.564784,47.192106],"radiusM":41.5,"source":"osm","ref":"way/222047277"},
       {"name":null,"center":[-1.577037,47.178296],"radiusM":44.6,"source":"osm","ref":"way/276610837"},
       {"name":"Parc de La Maison Radieuse","center":[-1.569649,47.187245],"radiusM":59.5,"source":"osm","ref":"relation/12695921"},
-      {"name":null,"center":[-1.540308,47.19132],"radiusM":39.7,"source":"osm","ref":"way/1233529604"},
       {"name":null,"center":[-1.583351,47.186184],"radiusM":46.9,"source":"osm","ref":"way/1334510517"},
       {"name":null,"center":[-1.538409,47.189755],"radiusM":33.5,"source":"osm","ref":"way/1233529603"}
     ],
@@ -1923,8 +1917,7 @@
     "gn-2990189": [
       {"name":"Parc départemental de la Haute-Île","center":[2.562125,48.857756],"radiusM":178.7,"source":"osm","ref":"way/230599024"},
       {"name":null,"center":[2.571228,48.856729],"radiusM":54,"source":"osm","ref":"way/1072735317"},
-      {"name":"Parcelle Y","center":[2.589171,48.840106],"radiusM":33.9,"source":"osm","ref":"way/982188435"},
-      {"name":null,"center":[2.589171,48.840106],"radiusM":33.9,"source":"osm","ref":"way/245812081"}
+      {"name":"Parcelle Y","center":[2.589171,48.840106],"radiusM":33.9,"source":"osm","ref":"way/982188435"}
     ],
     "gn-2990192": [
       {"name":"Base de loisirs de l'Île de Vaires","center":[2.632918,48.858726],"radiusM":74,"source":"osm","ref":"way/230463851"},
@@ -1940,7 +1933,6 @@
     ],
     "gn-2990265": [
       {"name":"Bois de Vincennes","center":[2.460885,48.82875],"radiusM":79.7,"source":"osm","ref":"relation/18047835"},
-      {"name":null,"center":[2.460885,48.82875],"radiusM":79.7,"source":"osm","ref":"way/142107768"},
       {"name":"Parc des Artistes","center":[2.487068,48.834377],"radiusM":108.7,"source":"osm","ref":"way/34871331"},
       {"name":"Écoparc des Carrières","center":[2.467849,48.851401],"radiusM":31.6,"source":"osm","ref":"way/159360642"},
       {"name":"Parc des Épivans","center":[2.482667,48.846776],"radiusM":41.4,"source":"osm","ref":"way/36931109"}
@@ -2500,7 +2492,6 @@
       {"name":null,"center":[2.070674,48.86191],"radiusM":43.3,"source":"osm","ref":"way/954328700"}
     ],
     "gn-2995750": [
-      {"name":"Étang de Bolmon et Paluns","center":[5.188588,43.40314],"radiusM":267.7,"source":"osm","ref":"way/1344396981"},
       {"name":"Palun de Marignane - Aire de l'Aiguette","center":[5.188588,43.40314],"radiusM":267.7,"source":"osm","ref":"way/1331088701"},
       {"name":null,"center":[5.219611,43.4305],"radiusM":65,"source":"osm","ref":"way/230589171"},
       {"name":null,"center":[5.195728,43.430147],"radiusM":157.1,"source":"osm","ref":"relation/18083300"},
@@ -2803,7 +2794,6 @@
       {"name":null,"center":[2.337381,48.774944],"radiusM":28.8,"source":"osm","ref":"way/989859321"}
     ],
     "gn-2998854": [
-      {"name":"Parc des Ibis","center":[2.129176,48.898778],"radiusM":38.9,"source":"osm","ref":"way/172317995"},
       {"name":"Grande Pelouse","center":[2.122611,48.894377],"radiusM":50.2,"source":"osm","ref":"relation/19844285"},
       {"name":"Parc Robert de Montesquiou","center":[2.126826,48.883195],"radiusM":38.6,"source":"osm","ref":"way/1112730019"},
       {"name":"Île des Ibis","center":[2.129176,48.898778],"radiusM":38.9,"source":"osm","ref":"way/109173508"},
@@ -2839,7 +2829,6 @@
     ],
     "gn-3000060": [
       {"name":"Parc Pierre Bérégovoy (relation/10023248)","center":[2.509481,48.917993],"radiusM":42.2,"source":"osm","ref":"relation/10023248"},
-      {"name":"Parc Pierre Bérégovoy (way/723477179)","center":[2.509481,48.917993],"radiusM":42.2,"source":"osm","ref":"way/723477179"},
       {"name":null,"center":[2.533917,48.903],"radiusM":30.8,"source":"osm","ref":"way/1368069824"},
       {"name":null,"center":[2.536882,48.900844],"radiusM":29.6,"source":"osm","ref":"way/1368069826"},
       {"name":null,"center":[2.534822,48.901818],"radiusM":37.4,"source":"osm","ref":"way/1368070508"},
@@ -2886,7 +2875,6 @@
       {"name":null,"center":[3.861584,45.035723],"radiusM":194.1,"source":"osm","ref":"way/41817774"},
       {"name":null,"center":[3.9098,45.044248],"radiusM":60.9,"source":"osm","ref":"way/1215942599"},
       {"name":null,"center":[3.869207,45.040218],"radiusM":95.6,"source":"osm","ref":"way/1215969951"},
-      {"name":null,"center":[3.875254,45.036115],"radiusM":104.8,"source":"osm","ref":"way/1221772713"},
       {"name":null,"center":[3.875254,45.036115],"radiusM":104.8,"source":"osm","ref":"relation/18031541"},
       {"name":null,"center":[3.90521,45.040835],"radiusM":70.3,"source":"osm","ref":"way/822286545"},
       {"name":null,"center":[3.904425,45.054176],"radiusM":91.3,"source":"osm","ref":"way/1216596490"},
@@ -2938,7 +2926,6 @@
     "gn-3003093": [
       {"name":null,"center":[2.827012,50.422938],"radiusM":42.5,"source":"osm","ref":"way/684932402"},
       {"name":"Parc des Berges de la Souchez","center":[2.862394,50.435866],"radiusM":39.2,"source":"osm","ref":"relation/18216717"},
-      {"name":null,"center":[2.862394,50.435866],"radiusM":39.2,"source":"osm","ref":"way/1257537209"},
       {"name":null,"center":[2.845773,50.431909],"radiusM":42.3,"source":"osm","ref":"way/1208725955"},
       {"name":null,"center":[2.852313,50.445343],"radiusM":51,"source":"osm","ref":"way/1462606453"},
       {"name":null,"center":[2.862354,50.434315],"radiusM":56.8,"source":"osm","ref":"way/1206357429"}
@@ -3229,7 +3216,6 @@
     "gn-3010529": [
       {"name":"Parc du Château de la Celle","center":[2.137534,48.851101],"radiusM":45,"source":"osm","ref":"way/435336192"},
       {"name":"Parc Aubert","center":[2.122982,48.832796],"radiusM":78,"source":"osm","ref":"way/52414179"},
-      {"name":null,"center":[2.137534,48.851101],"radiusM":45,"source":"osm","ref":"way/849570686"},
       {"name":null,"center":[2.11574,48.844736],"radiusM":28.1,"source":"osm","ref":"way/433018659"},
       {"name":"Parc du Bel Air","center":[2.13139,48.831565],"radiusM":31.3,"source":"osm","ref":"way/173696830"},
       {"name":"Parc de la Grande Terre","center":[2.133667,48.846773],"radiusM":49,"source":"osm","ref":"way/170299735"}
@@ -4228,7 +4214,6 @@
       {"name":null,"center":[2.217321,48.957671],"radiusM":49.5,"source":"osm","ref":"way/796503856"}
     ],
     "gn-3023763": [
-      {"name":null,"center":[2.482199,48.622696],"radiusM":59.6,"source":"osm","ref":"way/842018434"},
       {"name":"Parc François Mitterrand","center":[2.497876,48.60947],"radiusM":40.2,"source":"osm","ref":"way/26545632"},
       {"name":null,"center":[2.487656,48.596786],"radiusM":71.6,"source":"osm","ref":"way/842018459"},
       {"name":null,"center":[2.482199,48.622696],"radiusM":59.6,"source":"osm","ref":"way/214483705"},
@@ -4441,8 +4426,7 @@
       {"name":"Parc Henri Matisse","center":[2.292649,48.799932],"radiusM":42.8,"source":"osm","ref":"way/27521401"}
     ],
     "gn-3026108": [
-      {"name":"Domaine Départemental de la Vallée-aux-Loups","center":[2.270931,48.770421],"radiusM":55.6,"source":"osm","ref":"relation/18217065"},
-      {"name":"Arboretum du Parc de la Vallée-aux-Loups","center":[2.270931,48.770421],"radiusM":55.6,"source":"osm","ref":"way/58534937"}
+      {"name":"Domaine Départemental de la Vallée-aux-Loups","center":[2.270931,48.770421],"radiusM":55.6,"source":"osm","ref":"relation/18217065"}
     ],
     "gn-3026141": [
       {"name":null,"center":[0.551493,46.835084],"radiusM":185.3,"source":"osm","ref":"way/541889545"},
@@ -4737,7 +4721,6 @@
     "gn-3029030": [
       {"name":"Réserve naturelle régionale de l'Escaut-rivière","center":[3.200401,50.166441],"radiusM":32.9,"source":"osm","ref":"way/588140403"},
       {"name":"Jardin Public de Cambrai","center":[3.239785,50.169856],"radiusM":28.3,"source":"osm","ref":"way/199691025"},
-      {"name":"Jardin des Grottes","center":[3.239785,50.169856],"radiusM":28.3,"source":"osm","ref":"way/1448684351"},
       {"name":"Domaine du Château de la Motte Fénelon","center":[3.249242,50.192498],"radiusM":36.7,"source":"osm","ref":"way/1482684802"},
       {"name":"Parc du Bois des Sources","center":[3.214247,50.164046],"radiusM":38.6,"source":"osm","ref":"way/1123328182"},
       {"name":null,"center":[3.237246,50.192015],"radiusM":48.4,"source":"osm","ref":"way/1123430771"},

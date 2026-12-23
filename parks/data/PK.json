@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "PK",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -121,7 +121,6 @@
     "gn-1165486": [],
     "gn-1165507": [],
     "gn-1165569": [
-      {"name":null,"center":[73.486593,31.575456],"radiusM":68.6,"source":"osm","ref":"way/1107407915"},
       {"name":"Quaid e Azam Sports Complex","center":[73.486593,31.575456],"radiusM":68.6,"source":"osm","ref":"way/1107407916"},
       {"name":null,"center":[73.471617,31.572629],"radiusM":53.7,"source":"osm","ref":"way/1107945068"},
       {"name":null,"center":[73.469209,31.575136],"radiusM":28.8,"source":"osm","ref":"way/1107944602"}
@@ -239,7 +238,6 @@
       {"name":"Wazir Bagh","center":[71.574576,33.995937],"radiusM":119.8,"source":"osm","ref":"way/320995262"},
       {"name":"Bagh-e-Naran","center":[71.444641,33.977495],"radiusM":118.4,"source":"osm","ref":"way/106474426"},
       {"name":"Tatara Park","center":[71.444141,33.981175],"radiusM":91.8,"source":"osm","ref":"way/106474423"},
-      {"name":"Tatara Park Hayatabad","center":[71.444141,33.981175],"radiusM":91.8,"source":"osm","ref":"way/273254970"},
       {"name":"ڈیفنس کالونی پارک","center":[71.535688,34.010933],"radiusM":55.6,"source":"osm","ref":"way/106370292"}
     ],
     "gn-1168226": [],

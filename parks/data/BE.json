@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "BE",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -67,7 +67,6 @@
       {"name":"Wormelaar - Dalemansbos","center":[4.442975,50.982201],"radiusM":132.9,"source":"osm","ref":"way/24361800"},
       {"name":"Kesterbeek - Lareveld","center":[4.4301,50.984895],"radiusM":59.5,"source":"osm","ref":"way/1349781401"},
       {"name":"Zennebeemden / Bos Technopolis","center":[4.469404,50.999281],"radiusM":37.4,"source":"osm","ref":"way/1069393585"},
-      {"name":null,"center":[4.442975,50.982201],"radiusM":132.8,"source":"osm","ref":"way/1006839181"},
       {"name":null,"center":[4.454972,50.997389],"radiusM":105.9,"source":"osm","ref":"way/135259693"},
       {"name":null,"center":[4.460518,50.992259],"radiusM":80.7,"source":"osm","ref":"way/135259697"},
       {"name":null,"center":[4.482444,50.971192],"radiusM":103.3,"source":"osm","ref":"way/206334537"},
@@ -270,13 +269,11 @@
       {"name":null,"center":[5.71582,50.722831],"radiusM":87,"source":"osm","ref":"way/121374203"}
     ],
     "gn-2784604": [
-      {"name":null,"center":[4.403499,50.913782],"radiusM":71.7,"source":"osm","ref":"way/1067590739"},
       {"name":"Park Drie Fonteinen","center":[4.403499,50.913782],"radiusM":71.7,"source":"osm","ref":"relation/16610859"},
       {"name":"Tangebeekbos","center":[4.399614,50.921037],"radiusM":64.7,"source":"osm","ref":"way/35958399"},
       {"name":"Domein Ter Tommen","center":[4.406584,50.931558],"radiusM":94.3,"source":"osm","ref":"way/1487244655"},
       {"name":"Dorent-Nelebroek","center":[4.444306,50.949387],"radiusM":72,"source":"osm","ref":"relation/19937605"},
       {"name":"Forges de Clabecq","center":[4.416593,50.932764],"radiusM":170.2,"source":"osm","ref":"way/48533872"},
-      {"name":"Nelebroek","center":[4.444306,50.949387],"radiusM":72,"source":"osm","ref":"way/1457150988"},
       {"name":"Kanaalpark","center":[4.422461,50.923913],"radiusM":48.1,"source":"osm","ref":"way/1128296927"},
       {"name":null,"center":[4.44615,50.938431],"radiusM":101.3,"source":"osm","ref":"way/35064682"},
       {"name":"Park Rolleveld (Park Poot)","center":[4.44136,50.938539],"radiusM":54.3,"source":"osm","ref":"way/41376637"}
@@ -666,8 +663,7 @@
       {"name":null,"center":[3.093378,50.951955],"radiusM":61.9,"source":"osm","ref":"way/315621360"},
       {"name":null,"center":[3.095985,50.955604],"radiusM":66.4,"source":"osm","ref":"way/315621353"},
       {"name":null,"center":[3.149335,50.956278],"radiusM":41.5,"source":"osm","ref":"way/280015695"},
-      {"name":null,"center":[3.10365,50.942481],"radiusM":44.8,"source":"osm","ref":"way/278717481"},
-      {"name":null,"center":[3.137639,50.927704],"radiusM":53.7,"source":"osm","ref":"way/578235281"}
+      {"name":null,"center":[3.10365,50.942481],"radiusM":44.8,"source":"osm","ref":"way/278717481"}
     ],
     "gn-2787989": [
       {"name":"Le Carpu","center":[4.506533,50.717018],"radiusM":99,"source":"osm","ref":"way/40290951"},
@@ -1033,7 +1029,6 @@
       {"name":"De Nekker","center":[4.499457,51.02333],"radiusM":85.2,"source":"osm","ref":"way/30605950"},
       {"name":"Robbroek","center":[4.445092,51.021125],"radiusM":111.6,"source":"osm","ref":"way/1232763167"},
       {"name":"Mechels Broek","center":[4.506565,51.026728],"radiusM":120,"source":"osm","ref":"way/56302305"},
-      {"name":null,"center":[4.462183,51.021367],"radiusM":48.4,"source":"osm","ref":"way/1479982531"},
       {"name":null,"center":[4.505896,51.029431],"radiusM":93.6,"source":"osm","ref":"way/32552627"},
       {"name":"Tivolipark","center":[4.471224,51.047486],"radiusM":75.1,"source":"osm","ref":"way/29996862"},
       {"name":null,"center":[4.443498,51.030665],"radiusM":79.8,"source":"osm","ref":"way/31564087"},
@@ -1355,7 +1350,6 @@
       {"name":null,"center":[4.756502,50.905843],"radiusM":76,"source":"osm","ref":"way/180171125"}
     ],
     "gn-2794663": [
-      {"name":"Verblijfsdomein De Hoge Rielen","center":[4.931494,51.241139],"radiusM":60.1,"source":"osm","ref":"way/708675299"},
       {"name":null,"center":[4.992413,51.236852],"radiusM":79.6,"source":"osm","ref":"way/127267006"},
       {"name":null,"center":[4.959394,51.253285],"radiusM":132.7,"source":"osm","ref":"way/128050170"},
       {"name":null,"center":[4.931867,51.235229],"radiusM":85.9,"source":"osm","ref":"way/127530213"},
@@ -1679,7 +1673,6 @@
       {"name":"Klein Hoogveld","center":[4.382779,50.912044],"radiusM":33.1,"source":"osm","ref":"way/1124389389"},
       {"name":null,"center":[4.361548,50.9213],"radiusM":56.2,"source":"osm","ref":"way/668389025"},
       {"name":null,"center":[4.374181,50.919346],"radiusM":115.6,"source":"osm","ref":"way/1447186764"},
-      {"name":null,"center":[4.385937,50.947393],"radiusM":34.7,"source":"osm","ref":"way/150041939"},
       {"name":"Spaanse Linde","center":[4.369387,50.919395],"radiusM":68.3,"source":"osm","ref":"way/908072535"}
     ],
     "gn-2797532": [
@@ -1694,7 +1687,6 @@
       {"name":null,"center":[3.902474,50.789426],"radiusM":168.6,"source":"osm","ref":"way/186477283"},
       {"name":null,"center":[3.893357,50.767485],"radiusM":80.9,"source":"osm","ref":"way/186353052"},
       {"name":null,"center":[3.902566,50.770435],"radiusM":104.7,"source":"osm","ref":"way/186353113"},
-      {"name":null,"center":[3.895871,50.787896],"radiusM":121.6,"source":"osm","ref":"way/186467979"},
       {"name":null,"center":[3.857881,50.790296],"radiusM":114,"source":"osm","ref":"way/496880239"},
       {"name":null,"center":[3.863162,50.752285],"radiusM":44.1,"source":"osm","ref":"way/185056923"},
       {"name":null,"center":[3.894254,50.785354],"radiusM":86.4,"source":"osm","ref":"way/186477327"},
@@ -1714,7 +1706,6 @@
       {"name":"Blaarmeersen","center":[3.685995,51.045831],"radiusM":60.9,"source":"osm","ref":"way/24025075"},
       {"name":"De Assels (relation/12616340)","center":[3.673292,51.037791],"radiusM":48.7,"source":"osm","ref":"relation/12616340"},
       {"name":"De Assels (way/369266339)","center":[3.6705,51.047338],"radiusM":73.8,"source":"osm","ref":"way/369266339"},
-      {"name":null,"center":[3.673292,51.037791],"radiusM":48.7,"source":"osm","ref":"way/241253019"},
       {"name":"Rijvissche","center":[3.699112,51.013746],"radiusM":64.9,"source":"osm","ref":"way/1451035078"},
       {"name":"Hoge Lake","center":[3.659369,51.04228],"radiusM":48.8,"source":"osm","ref":"way/118632643"},
       {"name":"Citadelpark","center":[3.722015,51.038945],"radiusM":50.2,"source":"osm","ref":"way/111682785"}
@@ -1906,7 +1897,6 @@
     "gn-2799365": [
       {"name":null,"center":[4.249949,50.858547],"radiusM":97.9,"source":"osm","ref":"way/1423483142"},
       {"name":"Wolfsputten","center":[4.255965,50.850842],"radiusM":64.3,"source":"osm","ref":"relation/7709586"},
-      {"name":null,"center":[4.255965,50.850842],"radiusM":64.3,"source":"osm","ref":"relation/13475232"},
       {"name":null,"center":[4.259024,50.826511],"radiusM":107,"source":"osm","ref":"way/39328533"},
       {"name":null,"center":[4.284471,50.841496],"radiusM":53.5,"source":"osm","ref":"way/35151187"},
       {"name":null,"center":[4.24237,50.829208],"radiusM":70.2,"source":"osm","ref":"way/978685217"},
@@ -1928,7 +1918,6 @@
     "gn-2799397": [
       {"name":"Natuurreservaat Webbekomsbroek-Borchbeemden","center":[5.079499,50.985577],"radiusM":166,"source":"osm","ref":"relation/15669848"},
       {"name":"Citadel","center":[5.043389,50.982343],"radiusM":68.3,"source":"osm","ref":"way/159232341"},
-      {"name":null,"center":[5.079499,50.985577],"radiusM":166,"source":"osm","ref":"way/220101317"},
       {"name":null,"center":[5.069624,50.985575],"radiusM":100.7,"source":"osm","ref":"way/220101260"},
       {"name":"Provinciedomein De Halve Maan","center":[5.064152,50.982021],"radiusM":70.5,"source":"osm","ref":"way/245442528"},
       {"name":"Natuurreservaat Dassenaarde","center":[5.035905,51.00887],"radiusM":73,"source":"osm","ref":"way/1158727459"},
@@ -2149,7 +2138,6 @@
       {"name":null,"center":[3.126867,51.302546],"radiusM":39.2,"source":"osm","ref":"relation/5671304"},
       {"name":null,"center":[3.119619,51.298094],"radiusM":54.4,"source":"osm","ref":"relation/5671303"},
       {"name":null,"center":[3.13489,51.291958],"radiusM":52.1,"source":"osm","ref":"relation/5758803"},
-      {"name":null,"center":[3.124599,51.294226],"radiusM":72.8,"source":"osm","ref":"relation/5758806"},
       {"name":null,"center":[3.121408,51.296169],"radiusM":31,"source":"osm","ref":"relation/5758805"}
     ],
     "gn-2801922": [
@@ -2282,7 +2270,6 @@
       {"name":"Assebroekse Meersen","center":[3.287903,51.184414],"radiusM":103.4,"source":"osm","ref":"way/747817403"},
       {"name":"Gemene en Loweiden (way/319536472)","center":[3.262506,51.18863],"radiusM":124.9,"source":"osm","ref":"way/319536472"},
       {"name":"Gemene Weidebeek","center":[3.266792,51.196159],"radiusM":90.6,"source":"osm","ref":"way/307773013"},
-      {"name":null,"center":[3.266792,51.196159],"radiusM":90.6,"source":"osm","ref":"relation/4110233"},
       {"name":null,"center":[3.254732,51.175712],"radiusM":90.6,"source":"osm","ref":"way/314701603"},
       {"name":null,"center":[3.264851,51.172839],"radiusM":116.8,"source":"osm","ref":"way/319370335"},
       {"name":null,"center":[3.255922,51.183401],"radiusM":96.3,"source":"osm","ref":"way/314701606"},

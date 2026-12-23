@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "IR",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -37,7 +37,6 @@
     ],
     "gn-111421": [
       {"name":"پارک شهید (relation/18976467)","center":[56.581652,30.79742],"radiusM":114.5,"source":"osm","ref":"relation/18976467"},
-      {"name":"پارک شهید (way/118594324)","center":[56.581652,30.79742],"radiusM":114.5,"source":"osm","ref":"way/118594324"},
       {"name":"شهربازی زرند","center":[56.587129,30.799489],"radiusM":49.4,"source":"osm","ref":"way/118594846"},
       {"name":"ورزشگاه شهید عرب نژاد","center":[56.585163,30.798514],"radiusM":37.4,"source":"osm","ref":"way/628643442"},
       {"name":null,"center":[56.57064,30.821399],"radiusM":39.1,"source":"osm","ref":"way/474060451"},
@@ -860,7 +859,6 @@
     ],
     "gn-122491": [
       {"name":"پارک سرچشمه","center":[51.922957,33.492771],"radiusM":57.4,"source":"osm","ref":"way/347722181"},
-      {"name":null,"center":[51.922957,33.492771],"radiusM":57.4,"source":"osm","ref":"relation/7699137"},
       {"name":null,"center":[51.928993,33.490382],"radiusM":28.4,"source":"osm","ref":"way/724079935"}
     ],
     "gn-122544": [
@@ -2272,8 +2270,7 @@
     ],
     "gn-145427": [
       {"name":"پارک ملت","center":[53.275323,31.127193],"radiusM":74.3,"source":"osm","ref":"way/464615052"},
-      {"name":"اثر طبیعی ملی سرو ابرکوه","center":[53.279574,31.122168],"radiusM":45.1,"source":"osm","ref":"relation/13034903"},
-      {"name":"سرو ابرکوه","center":[53.279574,31.122168],"radiusM":45.1,"source":"osm","ref":"relation/13034904"}
+      {"name":"اثر طبیعی ملی سرو ابرکوه","center":[53.279574,31.122168],"radiusM":45.1,"source":"osm","ref":"relation/13034903"}
     ],
     "gn-145449": [
       {"name":"پارک مشاهیر","center":[52.669363,31.154546],"radiusM":231.4,"source":"osm","ref":"relation/12440100"},

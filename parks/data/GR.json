@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "GR",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -10,7 +10,6 @@
     "gn-2463679": [
       {"name":"Μον Ρεπό","center":[19.925017,39.607185],"radiusM":124.3,"source":"osm","ref":"way/345329533"},
       {"name":"Σπιανάδα","center":[19.924781,39.622737],"radiusM":37,"source":"osm","ref":"relation/15587148"},
-      {"name":"Πάνω Πλατεία","center":[19.924781,39.622737],"radiusM":37,"source":"osm","ref":"relation/15897767"},
       {"name":null,"center":[19.912715,39.603032],"radiusM":42,"source":"osm","ref":"way/1130612977"},
       {"name":null,"center":[19.910425,39.611375],"radiusM":35.9,"source":"osm","ref":"way/1130322826"}
     ],

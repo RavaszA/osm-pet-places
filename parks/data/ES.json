@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "ES",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -713,7 +713,6 @@
     ],
     "gn-2514169": [
       {"name":"Vigil de Quiñones","center":[-4.897892,36.514586],"radiusM":30.2,"source":"osm","ref":"way/394967760"},
-      {"name":null,"center":[-4.892161,36.50826],"radiusM":28.8,"source":"osm","ref":"way/48689107"},
       {"name":"Parque de la Constitución","center":[-4.892161,36.50826],"radiusM":28.8,"source":"osm","ref":"relation/8067486"},
       {"name":null,"center":[-4.854033,36.516404],"radiusM":31.5,"source":"osm","ref":"way/1235592987"}
     ],
@@ -1141,7 +1140,6 @@
     "gn-2518794": [
       {"name":"Parque Forestal Dehesa Doña María","center":[-5.935602,37.301261],"radiusM":92.6,"source":"osm","ref":"relation/6130130"},
       {"name":"Parque Dehesa Doña María (Sur)","center":[-5.937866,37.298241],"radiusM":85.2,"source":"osm","ref":"way/338371995"},
-      {"name":"Parque Dehesa Doña María (Norte)","center":[-5.935602,37.301261],"radiusM":92.6,"source":"osm","ref":"way/409314850"},
       {"name":"Parque de la Alquería del Pilar","center":[-5.921486,37.28824],"radiusM":52,"source":"osm","ref":"relation/6116302"},
       {"name":"Parque Francisca Mejías Alonso","center":[-5.92315,37.302809],"radiusM":100.3,"source":"osm","ref":"way/1568609910"},
       {"name":"Parque Francisco Caro Rivero","center":[-5.910996,37.277057],"radiusM":30,"source":"osm","ref":"way/40234409"},
@@ -1743,7 +1741,6 @@
     "gn-2567529": [
       {"name":"Marjal dels Moros","center":[-0.248448,39.632851],"radiusM":465.9,"source":"osm","ref":"relation/1188416"},
       {"name":null,"center":[-0.266305,39.630322],"radiusM":43.2,"source":"osm","ref":"way/77898461"},
-      {"name":null,"center":[-0.266305,39.630322],"radiusM":43.2,"source":"osm","ref":"way/226441797"},
       {"name":"Parc de la Gerència","center":[-0.223578,39.659038],"radiusM":81.5,"source":"osm","ref":"way/1458486121"},
       {"name":"Microreserva de Flora Marjal dels Moros-A","center":[-0.254081,39.623747],"radiusM":73.4,"source":"osm","ref":"way/1134646172"},
       {"name":null,"center":[-0.224722,39.657521],"radiusM":71.4,"source":"osm","ref":"way/1458486255"},
@@ -1796,7 +1793,6 @@
       {"name":null,"center":[-7.615512,43.658554],"radiusM":56.5,"source":"osm","ref":"way/596203974"}
     ],
     "gn-3104499": [
-      {"name":"Salburuko parkea","center":[-2.627927,42.859024],"radiusM":185.7,"source":"osm","ref":"way/27083922"},
       {"name":"Salburua","center":[-2.627927,42.859024],"radiusM":185.7,"source":"osm","ref":"relation/14650853"},
       {"name":"Zabalganeko parkea","center":[-2.712625,42.836459],"radiusM":106.3,"source":"osm","ref":"way/587305695"},
       {"name":"Olarizuko lorategi botanikoa","center":[-2.65924,42.829031],"radiusM":74.6,"source":"osm","ref":"way/45099839"},
@@ -2120,7 +2116,6 @@
       {"name":"Prado Bonal","center":[-4.102197,40.926929],"radiusM":142.4,"source":"osm","ref":"way/165352850"},
       {"name":"Parque de la Dehesa del Alto Clamores","center":[-4.10534,40.932433],"radiusM":57.8,"source":"osm","ref":"way/152665775"},
       {"name":"Parque del Cementerio","center":[-4.111243,40.949055],"radiusM":50.4,"source":"osm","ref":"relation/18302153"},
-      {"name":null,"center":[-4.130872,40.953034],"radiusM":41.1,"source":"osm","ref":"way/71808403"},
       {"name":"Parque de San José","center":[-4.106551,40.933534],"radiusM":56.7,"source":"osm","ref":"way/544578434"},
       {"name":"Huerta del Rey","center":[-4.130872,40.953034],"radiusM":41.1,"source":"osm","ref":"way/1424287678"},
       {"name":"Parque de la Dehesa","center":[-4.111009,40.935825],"radiusM":36,"source":"osm","ref":"way/47806118"},
@@ -2203,8 +2198,6 @@
     ],
     "gn-3109897": [
       {"name":"ZEC Complexo Húmido de Corrubedo","center":[-9.019487,42.540758],"radiusM":155.4,"source":"osm","ref":"relation/11957743"},
-      {"name":"Parque Natural do Complexo Dunar de Corrubedo e Lagoas do Carregal e Vixán","center":[-9.019487,42.540758],"radiusM":155.4,"source":"osm","ref":"way/290520341"},
-      {"name":"ZEPA Complexo Litoral de Corrubedo","center":[-9.019487,42.540758],"radiusM":155.4,"source":"osm","ref":"way/877298215"},
       {"name":"Parque Periurbano de San Roque","center":[-9.001895,42.558982],"radiusM":119.4,"source":"osm","ref":"way/498680964"}
     ],
     "gn-3109981": [
@@ -2252,7 +2245,6 @@
       {"name":"Parque Mnunicipal Parque Blanco","center":[-3.582867,40.202366],"radiusM":37.3,"source":"osm","ref":"way/440468435"},
       {"name":"Parque Av Comunidad de Madrid","center":[-3.581073,40.21554],"radiusM":34.5,"source":"osm","ref":"way/474811481"},
       {"name":"Parte de atras del campo de futbol","center":[-3.567595,40.216778],"radiusM":33.1,"source":"osm","ref":"way/550874175"},
-      {"name":null,"center":[-3.58337,40.208995],"radiusM":28.8,"source":"osm","ref":"way/550906263"},
       {"name":"Parque de las Culturas","center":[-3.58337,40.208995],"radiusM":28.8,"source":"osm","ref":"way/232810394"}
     ],
     "gn-3110458": [
@@ -2354,8 +2346,7 @@
       {"name":"Parc de Sant Martí (way/48707760)","center":[2.195659,41.420475],"radiusM":71.3,"source":"osm","ref":"way/48707760"},
       {"name":null,"center":[2.231517,41.418494],"radiusM":44.1,"source":"osm","ref":"relation/2785801"},
       {"name":null,"center":[2.229676,41.414851],"radiusM":65.6,"source":"osm","ref":"relation/2785798"},
-      {"name":"Parc de Diagonal Mar","center":[2.214183,41.409486],"radiusM":32.4,"source":"osm","ref":"relation/9811351"},
-      {"name":null,"center":[2.214183,41.409486],"radiusM":32.4,"source":"osm","ref":"way/24220712"}
+      {"name":"Parc de Diagonal Mar","center":[2.214183,41.409486],"radiusM":32.4,"source":"osm","ref":"relation/9811351"}
     ],
     "gn-3110962": [
       {"name":null,"center":[-5.66997,43.275457],"radiusM":75.9,"source":"osm","ref":"way/302511931"},
@@ -3122,7 +3113,6 @@
       {"name":null,"center":[-5.643065,43.510991],"radiusM":157.7,"source":"osm","ref":"way/665509184"},
       {"name":"Parque fluvial del Rio Piles","center":[-5.653116,43.522176],"radiusM":52.5,"source":"osm","ref":"relation/1280725"},
       {"name":"Jardín Botánico Atlántico","center":[-5.620135,43.520545],"radiusM":47.8,"source":"osm","ref":"relation/3726422"},
-      {"name":null,"center":[-5.641812,43.53777],"radiusM":28.4,"source":"osm","ref":"relation/19682031"},
       {"name":null,"center":[-5.628548,43.503592],"radiusM":104.8,"source":"osm","ref":"way/1497615402"},
       {"name":"Parque de Isabel la Católica","center":[-5.641812,43.53777],"radiusM":28.4,"source":"osm","ref":"relation/1266706"},
       {"name":null,"center":[-5.682681,43.500231],"radiusM":111.9,"source":"osm","ref":"way/511924546"},
@@ -3752,7 +3742,6 @@
       {"name":"Parque lineal del Arroyo Butarque","center":[-3.789471,40.357489],"radiusM":81.5,"source":"osm","ref":"way/28813709"}
     ],
     "gn-3130583": [
-      {"name":"Parque Forestal Princesa Leonor (way/1530541551)","center":[-3.667324,40.555188],"radiusM":216.5,"source":"osm","ref":"way/1530541551"},
       {"name":"Parque Forestal Princesa Leonor (way/1529726945)","center":[-3.667324,40.555188],"radiusM":216.5,"source":"osm","ref":"way/1529726945"},
       {"name":null,"center":[-3.663885,40.52949],"radiusM":75.7,"source":"osm","ref":"way/276167729"},
       {"name":"Parque de Andalucía","center":[-3.644696,40.539333],"radiusM":68.7,"source":"osm","ref":"way/9636157"},

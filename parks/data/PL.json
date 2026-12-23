@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "PL",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -496,7 +496,6 @@
       {"name":null,"center":[17.086906,52.428053],"radiusM":36.6,"source":"osm","ref":"way/798872304"}
     ],
     "gn-3084241": [
-      {"name":null,"center":[15.614562,52.064134],"radiusM":57.9,"source":"osm","ref":"way/857638622"},
       {"name":null,"center":[15.637102,52.077792],"radiusM":144.7,"source":"osm","ref":"way/423722984"},
       {"name":"Park Kościuszki","center":[15.619858,52.086894],"radiusM":59.1,"source":"osm","ref":"way/261192095"},
       {"name":"Park Żołnierzy Niezłomnych","center":[15.612647,52.085143],"radiusM":52.2,"source":"osm","ref":"way/342023248"},
@@ -529,7 +528,6 @@
     "gn-3084826": [
       {"name":"Obszar Natura 2000 Dolina Wierzycy","center":[18.50882,53.969845],"radiusM":76.1,"source":"osm","ref":"way/1334493674"},
       {"name":"Park Miejski","center":[18.528635,53.968321],"radiusM":66.2,"source":"osm","ref":"way/149570300"},
-      {"name":null,"center":[18.50882,53.969845],"radiusM":76.1,"source":"osm","ref":"way/1382842032"},
       {"name":null,"center":[18.496831,53.949607],"radiusM":51.9,"source":"osm","ref":"way/1356158092"},
       {"name":null,"center":[18.493713,53.966658],"radiusM":56.9,"source":"osm","ref":"way/395205012"},
       {"name":null,"center":[18.510735,53.971696],"radiusM":44,"source":"osm","ref":"way/395205015"},
@@ -745,8 +743,7 @@
       {"name":null,"center":[18.898504,50.382604],"radiusM":77.4,"source":"osm","ref":"relation/17126519"},
       {"name":null,"center":[18.911998,50.39532],"radiusM":51.6,"source":"osm","ref":"way/181112270"},
       {"name":null,"center":[18.886881,50.40147],"radiusM":71.1,"source":"osm","ref":"way/177187632"},
-      {"name":null,"center":[18.888769,50.398462],"radiusM":77.5,"source":"osm","ref":"way/177201738"},
-      {"name":null,"center":[18.914574,50.393561],"radiusM":66.9,"source":"osm","ref":"way/1172396072"}
+      {"name":null,"center":[18.888769,50.398462],"radiusM":77.5,"source":"osm","ref":"way/177201738"}
     ],
     "gn-3087497": [
       {"name":null,"center":[19.442003,51.086445],"radiusM":170.6,"source":"osm","ref":"relation/3461808"},
@@ -823,7 +820,6 @@
     "gn-3088171": [
       {"name":"Obszar Natura 2000 Fortyfikacje w Poznaniu","center":[16.933601,52.422792],"radiusM":67.9,"source":"osm","ref":"relation/14090686"},
       {"name":"Szachty (way/450817470)","center":[16.859165,52.37008],"radiusM":130,"source":"osm","ref":"way/450817470"},
-      {"name":"Park Cytadela","center":[16.933601,52.422792],"radiusM":67.9,"source":"osm","ref":"way/23003645"},
       {"name":"Wilczy Młyn","center":[16.962879,52.434377],"radiusM":87.3,"source":"osm","ref":"relation/6297560"},
       {"name":"Dębina I","center":[16.93441,52.381092],"radiusM":43.3,"source":"osm","ref":"way/423721935"},
       {"name":null,"center":[16.957643,52.425848],"radiusM":123.2,"source":"osm","ref":"way/436362697"},
@@ -1002,7 +998,6 @@
       {"name":"Park Nad Stawami","center":[17.380927,51.21529],"radiusM":37.8,"source":"osm","ref":"way/430209333"},
       {"name":null,"center":[17.418346,51.226494],"radiusM":40.5,"source":"osm","ref":"way/616133254"},
       {"name":null,"center":[17.360359,51.205657],"radiusM":47.9,"source":"osm","ref":"way/361170659"},
-      {"name":null,"center":[17.409705,51.213059],"radiusM":45.3,"source":"osm","ref":"way/1442306905"},
       {"name":null,"center":[17.377211,51.213274],"radiusM":39.4,"source":"osm","ref":"way/454376882"},
       {"name":null,"center":[17.409705,51.213059],"radiusM":45.3,"source":"osm","ref":"relation/19717140"},
       {"name":null,"center":[17.40962,51.221137],"radiusM":36.8,"source":"osm","ref":"way/1123844337"},
@@ -1148,7 +1143,6 @@
       {"name":null,"center":[15.584684,52.448026],"radiusM":44,"source":"osm","ref":"way/564413593"}
     ],
     "gn-3092472": [
-      {"name":null,"center":[19.040058,54.042075],"radiusM":44.9,"source":"osm","ref":"way/1509491255"},
       {"name":null,"center":[19.051187,54.045513],"radiusM":64.7,"source":"osm","ref":"way/385449774"},
       {"name":"Plac Świętej Urszuli Ledóchowskiej","center":[19.037216,54.021235],"radiusM":65.8,"source":"osm","ref":"way/1030955948"},
       {"name":null,"center":[19.031368,54.040051],"radiusM":28.1,"source":"osm","ref":"way/1306240433"},
@@ -1694,7 +1688,6 @@
       {"name":null,"center":[15.238478,52.716388],"radiusM":28.4,"source":"osm","ref":"way/891558874"}
     ],
     "gn-3098966": [
-      {"name":null,"center":[14.80089,53.571048],"radiusM":43,"source":"osm","ref":"way/869138156"},
       {"name":"Park 750-lecia Goleniowa","center":[14.822472,53.556385],"radiusM":54.4,"source":"osm","ref":"way/437681825"},
       {"name":"Park im. Ignacego Jana Paderewskiego","center":[14.840287,53.556421],"radiusM":65.6,"source":"osm","ref":"way/471250689"},
       {"name":"Łąki koło Krzewna","center":[14.837762,53.542155],"radiusM":62.2,"source":"osm","ref":"way/1044038712"},
@@ -1940,7 +1933,6 @@
     "gn-3101795": [
       {"name":"Chełmiński Park Krajobrazowy","center":[18.45259,53.367891],"radiusM":327.1,"source":"osm","ref":"relation/2627096"},
       {"name":"Nadwiślański Park Krajobrazowy","center":[18.425475,53.363224],"radiusM":265.2,"source":"osm","ref":"relation/2552829"},
-      {"name":"Zespół Parków Krajobrazowych nad Dolną Wisłą","center":[18.425475,53.363224],"radiusM":265.2,"source":"osm","ref":"relation/2627097"},
       {"name":null,"center":[18.418824,53.354206],"radiusM":91.1,"source":"osm","ref":"way/1376695664"},
       {"name":"Nad Jeziorem Starogrodzkim","center":[18.389522,53.34133],"radiusM":77.4,"source":"osm","ref":"way/1287048374"},
       {"name":null,"center":[18.422195,53.354855],"radiusM":71.5,"source":"osm","ref":"way/1376695665"},
@@ -2837,8 +2829,7 @@
     "gn-764484": [
       {"name":"Rezerwat Jeziorko Czerniakowskie","center":[21.072502,52.19659],"radiusM":71.3,"source":"osm","ref":"way/158703123"},
       {"name":"Arkadia","center":[21.028156,52.1905],"radiusM":99.1,"source":"osm","ref":"way/113858166"},
-      {"name":null,"center":[20.997629,52.167344],"radiusM":134.4,"source":"osm","ref":"way/435831323"},
-      {"name":"Zespół przyrodniczo-krajobrazowy Arkadia","center":[21.028156,52.1905],"radiusM":99.1,"source":"osm","ref":"way/437095696"}
+      {"name":null,"center":[20.997629,52.167344],"radiusM":134.4,"source":"osm","ref":"way/435831323"}
     ],
     "gn-764634": [
       {"name":"Ostoja rzeki Seracz","center":[20.376142,53.100459],"radiusM":30.1,"source":"osm","ref":"way/423711786"},
@@ -3393,7 +3384,6 @@
     ],
     "gn-776337": [
       {"name":"Park Elżbiety","center":[20.815078,54.257978],"radiusM":64.5,"source":"osm","ref":"way/127347200"},
-      {"name":null,"center":[20.824276,54.243814],"radiusM":49.1,"source":"osm","ref":"way/543922503"},
       {"name":null,"center":[20.81061,54.255737],"radiusM":62.7,"source":"osm","ref":"way/1392763919"},
       {"name":null,"center":[20.824276,54.243814],"radiusM":49.2,"source":"osm","ref":"way/1387068069"},
       {"name":"Park Miejski zasłużonego Obywatela Miasta Bartoszyce Kazimierza Szpury","center":[20.81259,54.248946],"radiusM":55,"source":"osm","ref":"way/543880406"},
@@ -3429,7 +3419,6 @@
     "gn-8425966": [
       {"name":"Park Zachodni","center":[16.969694,51.132113],"radiusM":182,"source":"osm","ref":"relation/17744293"},
       {"name":"Las Pilczycki","center":[16.957261,51.148411],"radiusM":96.4,"source":"osm","ref":"way/1415855991"},
-      {"name":"Park Popowicki","center":[16.995378,51.128489],"radiusM":59.8,"source":"osm","ref":"way/556105654"},
       {"name":null,"center":[17.00118,51.141296],"radiusM":100.2,"source":"osm","ref":"way/1148291714"},
       {"name":"Polanka Popowicka","center":[16.995378,51.128489],"radiusM":59.8,"source":"osm","ref":"way/24472149"},
       {"name":null,"center":[16.983842,51.142687],"radiusM":38.2,"source":"osm","ref":"way/318150345"},

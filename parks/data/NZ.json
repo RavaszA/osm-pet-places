@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "NZ",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -264,12 +264,10 @@
       {"name":"Hagley Park","center":[172.624233,-43.52508],"radiusM":202.2,"source":"osm","ref":"relation/19140268"},
       {"name":"Canterbury Agricultural Park","center":[172.584393,-43.552315],"radiusM":153.3,"source":"osm","ref":"relation/11382452"},
       {"name":"Montgomery Spur Reserve","center":[172.677474,-43.576967],"radiusM":248.4,"source":"osm","ref":"way/41889993"},
-      {"name":"Hagley Park North","center":[172.624233,-43.52508],"radiusM":202.2,"source":"osm","ref":"way/27167078"},
       {"name":"Mount Vernon Farm Park","center":[172.665615,-43.577757],"radiusM":173.6,"source":"osm","ref":"way/26488688"},
       {"name":"Hagley Park South","center":[172.614852,-43.534754],"radiusM":125.2,"source":"osm","ref":"way/41654585"},
       {"name":"Avon Corridor 8","center":[172.67665,-43.500076],"radiusM":50.7,"source":"osm","ref":"way/330606277"},
       {"name":"Avon Corridor 4 (relation/1740802)","center":[172.669327,-43.51614],"radiusM":39.3,"source":"osm","ref":"relation/1740802"},
-      {"name":"Avon Corridor 4 (way/151801179)","center":[172.669327,-43.51614],"radiusM":39.3,"source":"osm","ref":"way/151801179"},
       {"name":"Avon Corridor 7","center":[172.680925,-43.50663],"radiusM":61.2,"source":"osm","ref":"way/1363691122"}
     ],
     "gn-2193703": [
@@ -424,7 +422,6 @@
     "gn-6232064": [
       {"name":"Mountfort Park","center":[174.882687,-37.030944],"radiusM":100.8,"source":"osm","ref":"relation/21145317"},
       {"name":"Auckland Botanic Gardens (relation/11248549)","center":[174.903967,-37.007404],"radiusM":77,"source":"osm","ref":"relation/11248549"},
-      {"name":"Auckland Botanic Gardens (way/44393572)","center":[174.903967,-37.007404],"radiusM":77,"source":"osm","ref":"way/44393572"},
       {"name":"Laurie Gibbons Park","center":[174.855956,-37.032376],"radiusM":77.1,"source":"osm","ref":"way/61559841"},
       {"name":"Te Pae Maumahara / Manurewa War Memorial Park","center":[174.882851,-37.013445],"radiusM":107.7,"source":"osm","ref":"way/62062041"},
       {"name":"Wai-hīrea / Wattle Farm Reserve","center":[174.893241,-37.039743],"radiusM":40.9,"source":"osm","ref":"way/61560408"},

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "AR",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -700,7 +700,6 @@
       {"name":"Rotonda virgan del Rosaario","center":[-59.242603,-29.136992],"radiusM":79.3,"source":"osm","ref":"way/544015079"},
       {"name":"Mz316","center":[-59.269029,-29.148171],"radiusM":52,"source":"osm","ref":"way/1115245961"},
       {"name":"Mz.","center":[-59.251281,-29.139505],"radiusM":56.2,"source":"osm","ref":"way/1110018996"},
-      {"name":"Mz.99","center":[-59.251281,-29.139505],"radiusM":56.2,"source":"osm","ref":"way/1111047437"},
       {"name":"Mz.100","center":[-59.251506,-29.140519],"radiusM":57.6,"source":"osm","ref":"way/1111049204"},
       {"name":"Mz.94","center":[-59.254014,-29.156289],"radiusM":47.9,"source":"osm","ref":"way/1111043110"},
       {"name":"Plaza San Martin","center":[-59.259926,-29.140077],"radiusM":51.6,"source":"osm","ref":"way/1099431614"},
@@ -783,7 +782,6 @@
       {"name":null,"center":[-58.524363,-34.836471],"radiusM":98.3,"source":"osm","ref":"relation/11322787"},
       {"name":null,"center":[-58.533496,-34.831282],"radiusM":95.6,"source":"osm","ref":"way/156146896"},
       {"name":null,"center":[-58.527334,-34.830644],"radiusM":66.9,"source":"osm","ref":"relation/11322788"},
-      {"name":null,"center":[-58.527334,-34.830644],"radiusM":66.9,"source":"osm","ref":"way/827929855"},
       {"name":null,"center":[-58.528899,-34.830801],"radiusM":43.9,"source":"osm","ref":"way/1559950848"},
       {"name":null,"center":[-58.524861,-34.854721],"radiusM":54.1,"source":"osm","ref":"way/49304916"},
       {"name":null,"center":[-58.530651,-34.830608],"radiusM":47,"source":"osm","ref":"way/1559950838"},
@@ -807,7 +805,6 @@
       {"name":"Plaza Belgrano","center":[-54.197512,-27.297541],"radiusM":31.8,"source":"osm","ref":"way/193281663"}
     ],
     "gn-3434509": [
-      {"name":null,"center":[-58.611206,-34.628453],"radiusM":185.5,"source":"osm","ref":"way/1390866376"},
       {"name":"Reserva natural El Palomar","center":[-58.611206,-34.628453],"radiusM":185.5,"source":"osm","ref":"way/1429231792"},
       {"name":null,"center":[-58.605952,-34.616146],"radiusM":111.1,"source":"osm","ref":"way/1430293488"},
       {"name":null,"center":[-58.608406,-34.614331],"radiusM":134.3,"source":"osm","ref":"relation/19608696"},
@@ -1804,7 +1801,6 @@
     "gn-3841956": [
       {"name":"Parque Urquiza","center":[-60.536166,-31.717275],"radiusM":61.6,"source":"osm","ref":"relation/19656588"},
       {"name":null,"center":[-60.546503,-31.714305],"radiusM":148.6,"source":"osm","ref":"way/318226986"},
-      {"name":"Parque Urquiza - Costanera Alta","center":[-60.536166,-31.717275],"radiusM":61.6,"source":"osm","ref":"way/576713423"},
       {"name":null,"center":[-60.551212,-31.71901],"radiusM":56.4,"source":"osm","ref":"way/473466202"},
       {"name":"Parque Urquiza - Costanera Media","center":[-60.532429,-31.719104],"radiusM":43.8,"source":"osm","ref":"way/1433771116"},
       {"name":"Parque Urquiza - Costanera Baja","center":[-60.525672,-31.719787],"radiusM":44.8,"source":"osm","ref":"way/1433771117"},
@@ -1828,7 +1824,6 @@
     "gn-3842670": [
       {"name":"Parque Helios Eseverri","center":[-60.307306,-36.877964],"radiusM":115.8,"source":"osm","ref":"relation/17797343"},
       {"name":"Camino Costero","center":[-60.345285,-36.902313],"radiusM":78.1,"source":"osm","ref":"relation/17807673"},
-      {"name":"Parque Raúl Alfonsín","center":[-60.345285,-36.902313],"radiusM":78.1,"source":"osm","ref":"relation/17807676"},
       {"name":"Parque Cerrito","center":[-60.308214,-36.875758],"radiusM":80.3,"source":"osm","ref":"relation/17797342"},
       {"name":"Parque Eva Perón","center":[-60.338536,-36.885314],"radiusM":37.6,"source":"osm","ref":"way/129708821"},
       {"name":null,"center":[-60.333651,-36.881308],"radiusM":31,"source":"osm","ref":"way/1192722646"},
@@ -1928,16 +1923,13 @@
       {"name":null,"center":[-64.798784,-23.811493],"radiusM":53,"source":"osm","ref":"way/513214807"},
       {"name":"Plaza General San Martín","center":[-64.792857,-23.81524],"radiusM":41.2,"source":"osm","ref":"way/180368430"},
       {"name":null,"center":[-64.790292,-23.830073],"radiusM":39,"source":"osm","ref":"way/513206658"},
-      {"name":null,"center":[-64.798119,-23.816765],"radiusM":31.1,"source":"osm","ref":"way/513222855"},
       {"name":null,"center":[-64.795301,-23.805073],"radiusM":51,"source":"osm","ref":"way/513210723"},
       {"name":"Plaza de las Madres","center":[-64.791918,-23.834162],"radiusM":30.7,"source":"osm","ref":"way/329057543"},
       {"name":"Plaza Cristo de la Hermandad","center":[-64.798119,-23.816765],"radiusM":31.1,"source":"osm","ref":"way/275756504"},
-      {"name":null,"center":[-64.803061,-23.814939],"radiusM":31.8,"source":"osm","ref":"way/1584569866"},
-      {"name":null,"center":[-64.791918,-23.834162],"radiusM":30.7,"source":"osm","ref":"way/513219492"}
+      {"name":null,"center":[-64.803061,-23.814939],"radiusM":31.8,"source":"osm","ref":"way/1584569866"}
     ],
     "gn-3847613": [
       {"name":"Parque Club Mitre","center":[-62.703273,-31.876818],"radiusM":48.5,"source":"osm","ref":"way/810024660"},
-      {"name":null,"center":[-62.703273,-31.876818],"radiusM":48.5,"source":"osm","ref":"way/294855305"},
       {"name":"Hipico Las Varillas","center":[-62.734696,-31.879735],"radiusM":66.6,"source":"osm","ref":"way/810016288"},
       {"name":null,"center":[-62.700946,-31.874491],"radiusM":101.2,"source":"osm","ref":"way/853359835"},
       {"name":"Circuito Automovilistico","center":[-62.738216,-31.885162],"radiusM":30.5,"source":"osm","ref":"way/810120459"},
@@ -2357,8 +2349,7 @@
       {"name":"Plaza Colón","center":[-61.181349,-33.048372],"radiusM":41.8,"source":"osm","ref":"way/173874989"},
       {"name":null,"center":[-61.161985,-33.03891],"radiusM":41.3,"source":"osm","ref":"way/173875448"},
       {"name":null,"center":[-61.176105,-33.036102],"radiusM":42.8,"source":"osm","ref":"way/440952739"},
-      {"name":"Plaza de los Mástiles","center":[-61.164095,-33.043855],"radiusM":35.7,"source":"osm","ref":"way/1228960356"},
-      {"name":"Plaza de la Rotonda","center":[-61.16446,-33.045338],"radiusM":36.2,"source":"osm","ref":"way/1228960354"}
+      {"name":"Plaza de los Mástiles","center":[-61.164095,-33.043855],"radiusM":35.7,"source":"osm","ref":"way/1228960356"}
     ],
     "gn-3862583": [
       {"name":null,"center":[-62.965681,-40.79484],"radiusM":52.7,"source":"osm","ref":"way/371835638"},
@@ -2398,7 +2389,6 @@
     "gn-3862981": [
       {"name":"Plaza Eva Perón","center":[-61.40035,-32.825763],"radiusM":40.4,"source":"osm","ref":"relation/3648769"},
       {"name":"Parque Municipal","center":[-61.40706,-32.809479],"radiusM":120,"source":"osm","ref":"relation/3648771"},
-      {"name":"Parque municipal","center":[-61.40706,-32.809479],"radiusM":120,"source":"osm","ref":"way/700240748"},
       {"name":null,"center":[-61.413132,-32.816817],"radiusM":81.5,"source":"osm","ref":"way/335988386"},
       {"name":"Parque Ferroviario","center":[-61.386917,-32.815103],"radiusM":37.2,"source":"osm","ref":"way/517483889"},
       {"name":null,"center":[-61.39595,-32.823843],"radiusM":55.6,"source":"osm","ref":"relation/3648772"},

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "RO",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -139,7 +139,6 @@
       {"name":null,"center":[25.442257,44.945869],"radiusM":220.7,"source":"osm","ref":"way/86944434"},
       {"name":null,"center":[25.486352,44.930105],"radiusM":161.9,"source":"osm","ref":"way/1130565107"},
       {"name":null,"center":[25.487125,44.924657],"radiusM":95.2,"source":"osm","ref":"way/88109018"},
-      {"name":"Parcul Chindia (way/41678079)","center":[25.461916,44.934339],"radiusM":38.6,"source":"osm","ref":"way/41678079"},
       {"name":"Parcul Chindia (relation/1250552)","center":[25.461916,44.934339],"radiusM":38.6,"source":"osm","ref":"relation/1250552"},
       {"name":null,"center":[25.458493,44.938832],"radiusM":92.1,"source":"osm","ref":"way/1130564034"},
       {"name":"Parcul Mitropoliei","center":[25.460189,44.925946],"radiusM":52.9,"source":"osm","ref":"relation/14219819"},
@@ -349,7 +348,6 @@
     "gn-670609": [
       {"name":null,"center":[24.864696,44.826352],"radiusM":220.2,"source":"osm","ref":"way/86929273"},
       {"name":"Lunca Argeșului","center":[24.869528,44.869962],"radiusM":123.8,"source":"osm","ref":"way/524769567"},
-      {"name":null,"center":[24.884894,44.858756],"radiusM":69.7,"source":"osm","ref":"relation/7023661"},
       {"name":"Parcul Ștrand","center":[24.884894,44.858756],"radiusM":69.7,"source":"osm","ref":"way/88344087"},
       {"name":null,"center":[24.862071,44.876168],"radiusM":94,"source":"osm","ref":"way/86934508"},
       {"name":"Parcul Tineretului","center":[24.883733,44.845169],"radiusM":33.5,"source":"osm","ref":"way/1053881356"},
@@ -393,7 +391,6 @@
     "gn-671382": [
       {"name":"Parcul Pantelimon","center":[26.203413,44.437244],"radiusM":176.5,"source":"osm","ref":"way/23581105"},
       {"name":null,"center":[26.173386,44.450997],"radiusM":82.9,"source":"osm","ref":"way/1214604520"},
-      {"name":"Parcul Morarilor (way/23581184)","center":[26.170971,44.438657],"radiusM":51.1,"source":"osm","ref":"way/23581184"},
       {"name":"Parcul Morarilor (relation/1250926)","center":[26.170971,44.438657],"radiusM":51.1,"source":"osm","ref":"relation/1250926"},
       {"name":null,"center":[26.227708,44.454368],"radiusM":72.8,"source":"osm","ref":"way/832771046"},
       {"name":"Parcul Sticlăriei","center":[26.175509,44.437313],"radiusM":29.2,"source":"osm","ref":"way/23739420"},
@@ -484,7 +481,6 @@
     ],
     "gn-673441": [
       {"name":null,"center":[25.788457,46.334221],"radiusM":312.8,"source":"osm","ref":"way/87096612"},
-      {"name":null,"center":[25.829096,46.33115],"radiusM":264.1,"source":"osm","ref":"way/87623015"},
       {"name":null,"center":[25.829096,46.33115],"radiusM":264.1,"source":"osm","ref":"relation/20302803"},
       {"name":null,"center":[25.829605,46.369071],"radiusM":225.2,"source":"osm","ref":"way/87888793"},
       {"name":null,"center":[25.799891,46.3299],"radiusM":209.1,"source":"osm","ref":"way/87888069"},

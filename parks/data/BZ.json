@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "BZ",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -22,7 +22,6 @@
       {"name":null,"center":[-89.057262,17.179104],"radiusM":191.5,"source":"osm","ref":"way/596184905"},
       {"name":null,"center":[-89.056401,17.159062],"radiusM":104.7,"source":"osm","ref":"way/1052272381"},
       {"name":null,"center":[-89.089175,17.140973],"radiusM":143.9,"source":"osm","ref":"way/698422176"},
-      {"name":null,"center":[-89.055153,17.139861],"radiusM":246.5,"source":"osm","ref":"way/652533188"},
       {"name":null,"center":[-89.071985,17.170577],"radiusM":76.5,"source":"osm","ref":"way/597134207"},
       {"name":null,"center":[-89.088143,17.147463],"radiusM":73.4,"source":"osm","ref":"way/700549131"},
       {"name":null,"center":[-89.082475,17.175889],"radiusM":163.2,"source":"osm","ref":"way/1354697950"}

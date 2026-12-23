@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "MG",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -94,7 +94,6 @@
       {"name":null,"center":[47.077864,-21.453322],"radiusM":38,"source":"osm","ref":"way/245759678"},
       {"name":null,"center":[47.101155,-21.433083],"radiusM":42.9,"source":"osm","ref":"way/393958361"},
       {"name":null,"center":[47.11221,-21.43887],"radiusM":50.9,"source":"osm","ref":"way/368025157"},
-      {"name":null,"center":[47.071348,-21.460318],"radiusM":29.8,"source":"osm","ref":"way/385359019"},
       {"name":"Jardin botanique Anosy","center":[47.071348,-21.460318],"radiusM":29.8,"source":"osm","ref":"way/1184472203"}
     ],
     "gn-1064978": [],

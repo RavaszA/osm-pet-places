@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "CO",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -360,7 +360,6 @@
       {"name":null,"center":[-75.130561,10.492873],"radiusM":42.8,"source":"osm","ref":"way/88595082"},
       {"name":null,"center":[-75.125025,10.490474],"radiusM":31.4,"source":"osm","ref":"way/191844241"},
       {"name":null,"center":[-75.122017,10.490117],"radiusM":36.3,"source":"osm","ref":"way/191844230"},
-      {"name":null,"center":[-75.125025,10.490474],"radiusM":31.4,"source":"osm","ref":"way/191844242"},
       {"name":null,"center":[-75.121563,10.491552],"radiusM":32.6,"source":"osm","ref":"way/88587723"}
     ],
     "gn-3671091": [],
@@ -413,7 +412,6 @@
     ],
     "gn-3671437": [
       {"name":"Zona Verde Cándido Leguízamo","center":[-74.778407,-0.19197],"radiusM":56,"source":"osm","ref":"way/707657327"},
-      {"name":null,"center":[-74.780945,-0.195332],"radiusM":35.7,"source":"osm","ref":"way/303266792"},
       {"name":"Parque principal Caucaya","center":[-74.780945,-0.195332],"radiusM":35.7,"source":"osm","ref":"way/707505599"},
       {"name":null,"center":[-74.786552,-0.189817],"radiusM":29.4,"source":"osm","ref":"way/446720671"}
     ],
@@ -662,7 +660,6 @@
     "gn-3675409": [],
     "gn-3675443": [
       {"name":"Bosque Popular El Prado","center":[-75.474665,5.035124],"radiusM":96.1,"source":"osm","ref":"way/45665804"},
-      {"name":null,"center":[-75.474665,5.035124],"radiusM":96.1,"source":"osm","ref":"way/116077830"},
       {"name":null,"center":[-75.481018,5.035931],"radiusM":71.1,"source":"osm","ref":"way/116077813"},
       {"name":null,"center":[-75.514392,5.020286],"radiusM":63.2,"source":"osm","ref":"way/1047752267"},
       {"name":null,"center":[-75.503473,5.021054],"radiusM":87.2,"source":"osm","ref":"way/1043608619"},
@@ -961,8 +958,7 @@
       {"name":null,"center":[-74.896566,4.145641],"radiusM":31.4,"source":"osm","ref":"way/1034811493"},
       {"name":null,"center":[-74.898584,4.15589],"radiusM":31.3,"source":"osm","ref":"way/364434014"},
       {"name":null,"center":[-74.876852,4.165384],"radiusM":35.1,"source":"osm","ref":"way/731983189"},
-      {"name":"parque deportivo","center":[-74.88944,4.153667],"radiusM":34.1,"source":"osm","ref":"way/733398878"},
-      {"name":"zona verde","center":[-74.88944,4.153667],"radiusM":34.1,"source":"osm","ref":"way/733398879"}
+      {"name":"parque deportivo","center":[-74.88944,4.153667],"radiusM":34.1,"source":"osm","ref":"way/733398878"}
     ],
     "gn-3682631": [
       {"name":"reserva natural \" bosque pico manzanillo\"","center":[-75.618101,6.18236],"radiusM":307.7,"source":"osm","ref":"way/133395893"},
@@ -1261,7 +1257,6 @@
     "gn-3689206": [],
     "gn-3689235": [
       {"name":"Parque espejo de agua","center":[-74.914753,10.80312],"radiusM":46.3,"source":"osm","ref":"way/660336575"},
-      {"name":"Parque Espejo de Agua","center":[-74.914753,10.80312],"radiusM":46.3,"source":"osm","ref":"way/677517259"},
       {"name":"La caimanera","center":[-74.912837,10.781557],"radiusM":51.9,"source":"osm","ref":"way/1216292463"},
       {"name":null,"center":[-74.913204,10.780502],"radiusM":30.7,"source":"osm","ref":"way/1216292462"}
     ],

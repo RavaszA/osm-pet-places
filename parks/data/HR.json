@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "HR",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -231,7 +231,6 @@
       {"name":null,"center":[16.869875,45.896736],"radiusM":119.7,"source":"osm","ref":"way/1049193102"},
       {"name":null,"center":[16.843232,45.880248],"radiusM":84.7,"source":"osm","ref":"way/1049203764"},
       {"name":null,"center":[16.871219,45.901941],"radiusM":68.4,"source":"osm","ref":"way/1049193110"},
-      {"name":null,"center":[16.839608,45.877854],"radiusM":45.7,"source":"osm","ref":"way/1049203772"},
       {"name":"Brezovačko polje","center":[16.839608,45.877854],"radiusM":45.7,"source":"osm","ref":"way/1181416066"},
       {"name":"Zorike","center":[16.825254,45.892177],"radiusM":70.1,"source":"osm","ref":"way/1049191263"}
     ],

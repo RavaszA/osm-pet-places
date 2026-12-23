@@ -144,6 +144,14 @@ The numbers are in `parks/params.json`.
   The output is deterministic; `version` only increases when the content changes.
 - `parks/out/<COUNTRY>.html` - a standalone spot-check map (Leaflet + OpenStreetMap tiles) with the smallest and the tightest circles listed.
 
+**Cleaning.** The last step of the merge (full runs and `cities` patches alike) removes two kinds of circles, so a city can end up with fewer of them; the file format does not change:
+
+- circles listed in `scripts/parks-exclude.json` (`excludeRefs`: `[{ "ref": "way/123", "reason": "..." }]`, empty by default). A malformed entry is an error; a ref that is not found is only a warning (a ref that an earlier run already removed is reported this way too);
+- circles with the same centre within a city: one is kept - a named one first, then the larger radius, then the smaller OSM number.
+
+The same rules can be applied to the committed files without a download or a database: `node parks/scripts/clean-parks.mjs`. It rewrites only the countries in which a circle was removed, raises `version` by one there, and prints the before / after count per country.
+The data files have no free-distance figure, so the spot-check list of a page rebuilt this way holds the smallest circles only (the map is complete).
+
 How to run: **Actions** -> **parks** -> **Run workflow**, pick a group (same groups as for the pet places), wait for the commit. The run has three stages like the pet-places workflow:
 `plan` lists the regions as a job matrix (a region of one country, or one attributed to a country in the `assign` map of `scripts/regions.json`, and only if `parks/cities/<COUNTRY>.json` exists;
 the others are logged as `Not used`), `build` runs one matrix job per region (at most 4 at a time, 350 minute limit), `merge` runs only if every `build` succeeded, merges the parts per country and commits

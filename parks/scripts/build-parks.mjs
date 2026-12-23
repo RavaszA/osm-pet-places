@@ -16,8 +16,9 @@
 //     --city-seq-dir keeps the per-city GeoJSON sequences (<id>.geojsonseq) for checks. (--batch and --strategy of the former extract-based version are ignored.)
 //  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html (per country: parts merged, a green area shared by cities kept once; a city in several parts gets the union
 //     of their circles, ranked as usual, at most maxPerCity; a part in which the city timed out adds nothing and does not remove the circles of another part)
-//     node parks/scripts/build-parks.mjs --merge --parts-dir work/parts [--data-dir parks/data] [--out-dir parks/out] [--countries HU,GB] [--allow-shrink] [--patch]
-//     --patch: the parts hold only some cities (a --only run): ONLY those cities are replaced in the EXISTING data/<COUNTRY>.json, every other city stays byte for byte;
+//     node parks/scripts/build-parks.mjs --merge --parts-dir work/parts [--data-dir parks/data] [--out-dir parks/out] [--countries HU,GB] [--allow-shrink] [--patch] [--exclude-file scripts/parks-exclude.json]
+//     Both paths (full and --patch) end with the cleaning of parks-lib.mjs cleanParks: the refs of the exclusion list are dropped and one circle per centre is kept within a city.
+//     --patch: the parts hold only some cities (a --only run): ONLY those cities are replaced in the EXISTING data/<COUNTRY>.json, every other city stays byte for byte (unless the cleaning removes a circle of it, e.g. after a new exclusion);
 //     a city that hit the statement timeout keeps its existing circles. A green area already held by an untouched city stays with it (the new city does not take it over).
 //
 // Needs `osmium` (osmium-tool) for REGION. The pg package (parks/package.json) and a PostGIS database whose name contains scratch, tmp, temp or parks
@@ -34,14 +35,13 @@ import {
   OSMIUM_FILTERS, classifyGeoJsonLines, computeCircles, cityBbox, mergeParts, dedupeSharedParks, buildCountryFile, renderCountryFile,
   validateParams, parseCityList, assertScratchDatabase, ODBL_NOTICE, isStatementTimeout, wktBytes,
   splitParents, isSplitRegion, readPbfBoxes, citiesInBoxes, parseShard, selectShard, shardedPartName, partsForMerge, maxCitiesFor,
-  loadFeatureTable, dropFeatureTable, featureLinesInBox, FEATURE_TABLE,
+  loadFeatureTable, dropFeatureTable, featureLinesInBox, FEATURE_TABLE, cleanParks, readParkExcludeFile, unknownExcludeRefs,
 } from './parks-lib.mjs';
-import { renderParksHtml, suggestSpotChecks } from './parks-html.mjs';
+import { renderCountryPage } from './parks-html.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PARKS_DIR = path.join(__dirname, '..');
 const FLAGS = new Set(['merge', 'allow-shrink', 'patch']);
-const SPOT_CHECKS = 10;
 const ONLY_RE = /^[a-z0-9-]+(,[a-z0-9-]+)*$/;
 
 export function parseArgs(argv) {
@@ -214,7 +214,7 @@ export function patchCities({ existing, parts, cities, params }) {
 }
 
 /** Builds one country's file and spot-check page from its parts. @returns { file, text, stats, dataFile } (null with `patch` when no city was replaced) */
-export function buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink, patch = false }) {
+export function buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink, patch = false, excludeRefs = new Set() }) {
   const dataFile = path.join(dataDir, `${country}.json`);
   const existing = existsSync(dataFile) ? JSON.parse(readFileSync(dataFile, 'utf-8')) : null;
   let byCity, dropped, patched = null;
@@ -232,6 +232,8 @@ export function buildCountry({ country, parts, cities, params, dataDir, outDir, 
     const centers = new Map(cities.map((c) => [c.id, [c.lon, c.lat]]));
     ({ byCity, dropped } = dedupeSharedParks(merged, centers));
   }
+  const cleaned = cleanParks(byCity, excludeRefs);
+  byCity = cleaned.byCity;
   const file = buildCountryFile(existing, country, byCity);
   const count = (f) => Object.values(f.cities).reduce((n, l) => n + l.length, 0);
   if (!allowShrink && existing && count(existing) > 0 && count(file) * 2 < count(existing)) {
@@ -241,23 +243,21 @@ export function buildCountry({ country, parts, cities, params, dataDir, outDir, 
   const stats = Object.fromEntries(SUM_KEYS.map((k) => [k, 0]));
   for (const p of parts) for (const v of Object.values(p.cities)) for (const k of SUM_KEYS) stats[k] += v.stats?.[k] ?? 0;
   stats.sharedWithOtherCity = dropped;
+  stats.excluded = cleaned.excluded;
+  stats.sameCenter = cleaned.sameCenter;
   stats.circles = count(file);
   stats.cities = cities.length;
   mkdirSync(dataDir, { recursive: true });
   mkdirSync(outDir, { recursive: true });
   writeFileSync(dataFile, text);
-  const rows = [];
   const spotInput = [];
   for (const c of [...cities].sort((a, b) => (a.id < b.id ? -1 : 1))) {
-    const circles = byCity[c.id] ?? [];
-    rows.push({ id: c.id, lat: c.lat, lon: c.lon, parks: circles.map((x) => ({ name: x.name, ref: x.ref, center: x.center, radiusM: x.radiusM })) });
     if (patched && !patched.replaced.includes(c.id)) continue; // untouched cities carry no clearance figure: the spot-check list covers the replaced ones
-    for (const x of patched ? patched.merged[c.id] ?? [] : circles) spotInput.push({ cityId: c.id, name: x.name, ref: x.ref, radiusM: x.radiusM, clearanceM: x.clearanceM });
+    for (const x of byCity[c.id] ?? []) spotInput.push({ cityId: c.id, name: x.name, ref: x.ref, radiusM: x.radiusM, clearanceM: x.clearanceM });
   }
-  const countryName = (() => { try { return new Intl.DisplayNames(['en'], { type: 'region' }).of(country) ?? country; } catch { return country; } })();
-  const spot = suggestSpotChecks(spotInput, SPOT_CHECKS);
-  writeFileSync(path.join(outDir, `${country}.html`), renderParksHtml({ country, countryName, cities: rows, spot, totals: { cities: cities.length, circles: stats.circles } }));
-  return { file, text, stats, dataFile, spot };
+  const { html, spot } = renderCountryPage({ country, cities, byCity, spotInput, circles: stats.circles });
+  writeFileSync(path.join(outDir, `${country}.html`), html);
+  return { file, text, stats, dataFile, spot, removedRefs: cleaned.removedRefs };
 }
 
 function mergeMode(args) {
@@ -275,17 +275,22 @@ function mergeMode(args) {
   }
   if (byCountry.size === 0) throw new Error('There is no part file in --parts-dir.');
   const only = args.countries ? new Set(args.countries.split(',')) : null;
+  const excludeRefs = readParkExcludeFile(args['exclude-file'] ?? path.join(PARKS_DIR, '..', 'scripts', 'parks-exclude.json'));
+  const removedRefs = new Set();
   for (const [country, parts] of byCountry) {
     if (only && !only.has(country)) continue;
     const cities = parseCityList(JSON.parse(readFileSync(path.join(citiesDir, `${country}.json`), 'utf-8')));
-    const r = buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink: args['allow-shrink'] === true, patch: args.patch === true });
+    const r = buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink: args['allow-shrink'] === true, patch: args.patch === true, excludeRefs });
     if (!r) { console.log(`${country}: no city of this country in the parts - files unchanged.`); continue; }
     const s = r.stats;
+    for (const ref of r.removedRefs) removedRefs.add(ref);
     console.log(`${country}: ${s.circles} circles in ${s.cities} cities (version ${r.file.version}, ${(Buffer.byteLength(r.text) / 1e3).toFixed(1)} kB). ${ODBL_NOTICE}`);
     console.log(`  green areas found ${s.parksFound}: too small ${s.belowMinArea}, fully excluded ${s.fullyExcluded}, no room for a circle ${s.tooSmall}, over the per-city limit ${s.droppedByMaxPerCity}, kept by a nearer city ${s.sharedWithOtherCity}; input lines ${s.lines}, bad ${s.bad}, cities skipped by timeout ${s.timeout}`);
+    console.log(`  cleaned: ${s.excluded} excluded by the list, ${s.sameCenter} with the same centre as a kept circle`);
     console.log(`  parts: ${parts.map((p) => p.region).join(', ')}`);
     console.log(`  spot-check suggestions:\n${r.spot.map((x) => `    ${x.cityId} / ${x.label} (${x.radiusM} m, free: ${x.clearanceM ?? '-'} m; ${x.why})`).join('\n')}`);
   }
+  for (const ref of unknownExcludeRefs(excludeRefs, dataDir, removedRefs)) console.warn(`WARNING: excluded ref ${ref} was not found (a wrong identifier, or already removed).`);
 }
 
 async function main() {

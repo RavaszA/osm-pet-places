@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "FI",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -101,7 +101,6 @@
       {"name":null,"center":[25.008027,60.413233],"radiusM":93.1,"source":"osm","ref":"way/125082416"},
       {"name":"Rykmentinpuisto","center":[25.045583,60.395006],"radiusM":39.5,"source":"osm","ref":"way/738511509"},
       {"name":"Puustellinniitty","center":[25.044143,60.400035],"radiusM":38.6,"source":"osm","ref":"way/1182935603"},
-      {"name":null,"center":[25.044143,60.400035],"radiusM":38.6,"source":"osm","ref":"relation/17918309"},
       {"name":"Sarvikallio","center":[25.036169,60.425773],"radiusM":43.3,"source":"osm","ref":"relation/1438169"},
       {"name":null,"center":[25.046525,60.420463],"radiusM":54.5,"source":"osm","ref":"way/353947796"},
       {"name":"Fjällbo","center":[25.043495,60.423024],"radiusM":38.2,"source":"osm","ref":"way/662177682"},
@@ -722,13 +721,11 @@
       {"name":"Soisalmensuon luonnonsuojelualue","center":[25.519384,60.999143],"radiusM":116.2,"source":"osm","ref":"way/171299475"}
     ],
     "gn-658225": [
-      {"name":null,"center":[25.007353,60.212303],"radiusM":265.3,"source":"osm","ref":"way/442456092"},
       {"name":"Viikin–Vanhankaupunginlahden luonnonsuojelualue","center":[25.007353,60.212303],"radiusM":265.3,"source":"osm","ref":"relation/1393738"},
       {"name":"Helsingin keskuspuisto","center":[24.912267,60.225535],"radiusM":70.4,"source":"osm","ref":"way/208985860"},
       {"name":"Laajalahden luonnonsuojelualue","center":[24.823297,60.197167],"radiusM":281.1,"source":"osm","ref":"relation/15066869"},
       {"name":"Talin kartanopuisto","center":[24.855883,60.210738],"radiusM":111.8,"source":"osm","ref":"way/1417152224"},
       {"name":"Vallisaaren luonnonsuojelualue","center":[25.003334,60.136023],"radiusM":48.7,"source":"osm","ref":"relation/13947602"},
-      {"name":null,"center":[25.003334,60.136023],"radiusM":48.7,"source":"osm","ref":"way/1042356391"},
       {"name":"Vermonpuisto","center":[24.840831,60.208595],"radiusM":77.5,"source":"osm","ref":"way/1383958759"},
       {"name":"Henrik Borgströmin puisto","center":[25.030467,60.180581],"radiusM":47.5,"source":"osm","ref":"relation/20948024"},
       {"name":null,"center":[24.858158,60.204933],"radiusM":53.9,"source":"osm","ref":"way/1386944788"}
@@ -758,7 +755,6 @@
       {"name":null,"center":[25.346042,65.181148],"radiusM":43.8,"source":"osm","ref":"relation/2539613"}
     ],
     "gn-659169": [
-      {"name":null,"center":[27.212552,60.572134],"radiusM":278.6,"source":"osm","ref":"way/1546368907"},
       {"name":"Kirkkojärvi","center":[27.212552,60.572134],"radiusM":278.6,"source":"osm","ref":"way/103875674"},
       {"name":"Pappilansaari-Lupinlahti","center":[27.213186,60.55461],"radiusM":287.7,"source":"osm","ref":"relation/13948974"},
       {"name":null,"center":[27.22016,60.575704],"radiusM":74.8,"source":"osm","ref":"way/1128396227"},
@@ -797,7 +793,6 @@
       {"name":"Espoon keskuspuisto","center":[24.683812,60.189507],"radiusM":95,"source":"osm","ref":"relation/6680197"},
       {"name":"Bembölen ulkoilualue","center":[24.657199,60.240698],"radiusM":45.8,"source":"osm","ref":"way/100673855"},
       {"name":"Oittaan ulkoilualue (way/100673679)","center":[24.643163,60.243929],"radiusM":30.9,"source":"osm","ref":"way/100673679"},
-      {"name":"Träskändanpuisto","center":[24.709064,60.236144],"radiusM":52.7,"source":"osm","ref":"way/425747432"},
       {"name":"Träskändan kartanon puisto","center":[24.709064,60.236144],"radiusM":52.7,"source":"osm","ref":"way/96808986"},
       {"name":"Latokaskenniitty","center":[24.673595,60.173417],"radiusM":78.8,"source":"osm","ref":"relation/21361910"},
       {"name":"Vantinlaakso","center":[24.620529,60.184104],"radiusM":44,"source":"osm","ref":"way/212007628"},
@@ -842,7 +837,6 @@
       {"name":null,"center":[22.33058,60.295621],"radiusM":35.1,"source":"osm","ref":"way/1535543441"}
     ],
     "gn-8198723": [
-      {"name":null,"center":[22.928781,61.353681],"radiusM":42.5,"source":"osm","ref":"way/1282231845"},
       {"name":null,"center":[22.928781,61.353681],"radiusM":42.5,"source":"osm","ref":"relation/17586160"},
       {"name":null,"center":[22.89912,61.357648],"radiusM":55.7,"source":"osm","ref":"way/1293123686"},
       {"name":null,"center":[22.929723,61.35087],"radiusM":29.3,"source":"osm","ref":"way/1282231840"},

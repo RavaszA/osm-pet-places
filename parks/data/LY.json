@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "LY",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -47,7 +47,6 @@
     ],
     "gn-2210554": [
       {"name":"منتزه سرت العائلي (relation/15000469)","center":[16.574146,31.201056],"radiusM":67.6,"source":"osm","ref":"relation/15000469"},
-      {"name":"منتزه سرت العائلي (way/1237352080)","center":[16.574146,31.201056],"radiusM":67.6,"source":"osm","ref":"way/1237352080"},
       {"name":"حديقة رقم3","center":[16.58976,31.20397],"radiusM":65.7,"source":"osm","ref":"way/491364822"},
       {"name":null,"center":[16.590375,31.192374],"radiusM":38.1,"source":"osm","ref":"way/491440673"},
       {"name":null,"center":[16.593236,31.191993],"radiusM":47.2,"source":"osm","ref":"way/491440674"},

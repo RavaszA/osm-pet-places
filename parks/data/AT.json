@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "AT",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -90,7 +90,6 @@
       {"name":"Felmayergarten","center":[16.475974,48.134964],"radiusM":44,"source":"osm","ref":"way/30549274"},
       {"name":"Schwechater Bad","center":[16.469982,48.138061],"radiusM":62.3,"source":"osm","ref":"way/30798140"},
       {"name":"Kellerberg","center":[16.482013,48.135671],"radiusM":39.9,"source":"osm","ref":"way/150508990"},
-      {"name":null,"center":[16.482013,48.135671],"radiusM":39.9,"source":"osm","ref":"way/724715879"},
       {"name":"Park der Ruhe und Kraft","center":[16.445971,48.151841],"radiusM":77.6,"source":"osm","ref":"way/223848372"}
     ],
     "gn-2766429": [

@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "country": "GB",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -121,7 +121,6 @@
     ],
     "gn-13353776": [
       {"name":"Nene Washes","center":[-0.113694,52.576769],"radiusM":135.4,"source":"osm","ref":"relation/10699243"},
-      {"name":null,"center":[-0.113694,52.576769],"radiusM":135.4,"source":"osm","ref":"way/854214186"},
       {"name":null,"center":[-0.123646,52.573599],"radiusM":101.2,"source":"osm","ref":"way/852322593"},
       {"name":"Lattersey LNR","center":[-0.109849,52.553095],"radiusM":58,"source":"osm","ref":"way/878974954"},
       {"name":null,"center":[-0.077686,52.565321],"radiusM":131.9,"source":"osm","ref":"way/1278792724"},
@@ -139,7 +138,6 @@
       {"name":"Walmgate Stray","center":[-1.059485,53.942207],"radiusM":79.8,"source":"osm","ref":"way/126304423"},
       {"name":"Clifton Backies Local Nature Reserve","center":[-1.091691,53.983053],"radiusM":71.9,"source":"osm","ref":"way/1176703813"},
       {"name":"22 Acres","center":[-1.050972,53.939505],"radiusM":115.7,"source":"osm","ref":"way/114797975"},
-      {"name":null,"center":[-1.085864,53.985213],"radiusM":87.4,"source":"osm","ref":"relation/19311138"},
       {"name":"Clifton Park","center":[-1.10719,53.971026],"radiusM":82.7,"source":"osm","ref":"way/129693965"},
       {"name":"Middlethorpe Ings","center":[-1.078004,53.931178],"radiusM":125.4,"source":"osm","ref":"way/969579398"}
     ],
@@ -217,7 +215,6 @@
       {"name":"Manton Pit Wood","center":[-1.086851,53.291485],"radiusM":28.5,"source":"osm","ref":"way/1182866877"},
       {"name":null,"center":[-1.133898,53.286469],"radiusM":94.2,"source":"osm","ref":"way/335914829"},
       {"name":null,"center":[-1.108102,53.288578],"radiusM":70.7,"source":"osm","ref":"way/491014489"},
-      {"name":null,"center":[-1.086851,53.291485],"radiusM":28.5,"source":"osm","ref":"relation/4750342"},
       {"name":"Farr Field","center":[-1.130971,53.300025],"radiusM":74.9,"source":"osm","ref":"way/402905004"},
       {"name":null,"center":[-1.092709,53.30295],"radiusM":42.2,"source":"osm","ref":"way/335822203"},
       {"name":null,"center":[-1.124414,53.286612],"radiusM":86.1,"source":"osm","ref":"way/1461958814"},
@@ -239,7 +236,6 @@
     "gn-2633561": [
       {"name":"Nonsuch Park","center":[-0.231108,51.359199],"radiusM":110.2,"source":"osm","ref":"way/5010076"},
       {"name":"Hogsmill Open Space","center":[-0.265883,51.358693],"radiusM":63.9,"source":"osm","ref":"relation/9424097"},
-      {"name":null,"center":[-0.265883,51.358693],"radiusM":63.9,"source":"osm","ref":"way/28016451"},
       {"name":"Sir Joseph Hood Memorial Playing Fields","center":[-0.237017,51.391811],"radiusM":114.5,"source":"osm","ref":"way/24492053"},
       {"name":"Mayflower Park","center":[-0.233767,51.384205],"radiusM":49.5,"source":"osm","ref":"way/24585005"},
       {"name":"Manor Park Recreation Ground","center":[-0.251928,51.386978],"radiusM":55.7,"source":"osm","ref":"way/28037427"},
@@ -290,7 +286,6 @@
       {"name":"Fowler's Field","center":[-2.119041,52.599979],"radiusM":97.6,"source":"osm","ref":"way/150531711"},
       {"name":"East Park","center":[-2.100594,52.580668],"radiusM":62.1,"source":"osm","ref":"way/42919398"},
       {"name":"West Park","center":[-2.138382,52.587824],"radiusM":96.5,"source":"osm","ref":"way/23151545"},
-      {"name":"West Park Black Country Geosite","center":[-2.138382,52.587824],"radiusM":96.5,"source":"osm","ref":"way/1240811881"},
       {"name":"Sedgley Beacon & Beacon Hill Quarries SINC Black Country Geosite","center":[-2.120556,52.552455],"radiusM":76.4,"source":"osm","ref":"way/1240811880"},
       {"name":"Bantock Park","center":[-2.158096,52.5795],"radiusM":95.8,"source":"osm","ref":"way/23151422"},
       {"name":null,"center":[-2.145245,52.604069],"radiusM":139.5,"source":"osm","ref":"way/296310650"},
@@ -316,7 +311,6 @@
       {"name":"Mimbridge Meadow","center":[-0.574876,51.338615],"radiusM":58.5,"source":"osm","ref":"way/273618328"},
       {"name":null,"center":[-0.524848,51.316665],"radiusM":83,"source":"osm","ref":"way/1125384624"},
       {"name":null,"center":[-0.53345,51.30369],"radiusM":76,"source":"osm","ref":"way/225143727"},
-      {"name":null,"center":[-0.545013,51.301311],"radiusM":51.6,"source":"osm","ref":"way/1240732915"},
       {"name":"Millmoor Common (CL52)","center":[-0.545013,51.301311],"radiusM":51.6,"source":"osm","ref":"way/26240549"},
       {"name":null,"center":[-0.577925,51.299431],"radiusM":68.6,"source":"osm","ref":"way/1133256497"}
     ],
@@ -529,7 +523,6 @@
       {"name":"Derwent Walk Country Park","center":[-1.696797,54.950032],"radiusM":77.2,"source":"osm","ref":"relation/10121737"},
       {"name":"Derwenthaugh Country Park","center":[-1.700853,54.948196],"radiusM":57,"source":"osm","ref":"relation/10151926"},
       {"name":"Cross Lane Meadows nature reserve","center":[-1.668369,54.952784],"radiusM":143.8,"source":"osm","ref":"way/814643734"},
-      {"name":null,"center":[-1.668369,54.952784],"radiusM":143.8,"source":"osm","ref":"way/1013828970"},
       {"name":null,"center":[-1.689105,54.941822],"radiusM":81.6,"source":"osm","ref":"way/445022939"},
       {"name":"Dunston Park","center":[-1.645641,54.95281],"radiusM":80.6,"source":"osm","ref":"way/30195646"},
       {"name":"Chase Park","center":[-1.674382,54.944322],"radiusM":61.8,"source":"osm","ref":"way/444912341"},
@@ -612,7 +605,6 @@
     ],
     "gn-2634491": [
       {"name":"Priory Woods & Sandwell Valley Local Nature Reserve/ Black Country Geosite","center":[-1.961224,52.521136],"radiusM":105.5,"source":"osm","ref":"relation/5716006"},
-      {"name":"Sandwell Valley Country Park","center":[-1.961224,52.521136],"radiusM":105.5,"source":"osm","ref":"way/384208592"},
       {"name":"Water Lane Pastures","center":[-1.972592,52.537534],"radiusM":148,"source":"osm","ref":"way/100759615"},
       {"name":"Dartmouth Park","center":[-1.981586,52.518602],"radiusM":89.4,"source":"osm","ref":"way/147121785"},
       {"name":null,"center":[-1.966416,52.530571],"radiusM":67.1,"source":"osm","ref":"way/109473218"},
@@ -1024,7 +1016,6 @@
     "gn-2635785": [
       {"name":"Wren's Nest National Nature Reserve Black Country Geosite","center":[-2.097757,52.529327],"radiusM":42.8,"source":"osm","ref":"relation/5474047"},
       {"name":"Sheepwash Park Local Nature Reserve (relation/17586267)","center":[-2.036857,52.525528],"radiusM":43.1,"source":"osm","ref":"relation/17586267"},
-      {"name":"Sheepwash Park Local Nature Reserve (way/296470754)","center":[-2.036857,52.525528],"radiusM":43.1,"source":"osm","ref":"way/296470754"},
       {"name":"Weddell Wynd","center":[-2.065241,52.547111],"radiusM":112.4,"source":"osm","ref":"relation/17987286"},
       {"name":"The Cracker","center":[-2.068737,52.536819],"radiusM":77.2,"source":"osm","ref":"relation/5606987"},
       {"name":"Victoria Park","center":[-2.060513,52.524807],"radiusM":89.9,"source":"osm","ref":"way/26534453"},
@@ -1061,7 +1052,6 @@
       {"name":"Nunnery Lakes Nature Reserve","center":[0.745397,52.396946],"radiusM":95.4,"source":"osm","ref":"way/318422443"},
       {"name":null,"center":[0.740941,52.402287],"radiusM":120.4,"source":"osm","ref":"way/92908206"},
       {"name":"Abbey Meadows (way/573283423)","center":[0.738455,52.41585],"radiusM":42.1,"source":"osm","ref":"way/573283423"},
-      {"name":null,"center":[0.738455,52.41585],"radiusM":42.1,"source":"osm","ref":"way/94932642"},
       {"name":null,"center":[0.746158,52.42222],"radiusM":96.9,"source":"osm","ref":"way/78178023"},
       {"name":"Elm Road Recreation Area","center":[0.730426,52.400721],"radiusM":55.3,"source":"osm","ref":"way/573324693"},
       {"name":"Abbey Meadows (way/573283422)","center":[0.736199,52.414346],"radiusM":28.1,"source":"osm","ref":"way/573283422"},
@@ -1209,10 +1199,8 @@
       {"name":null,"center":[-1.261036,53.137418],"radiusM":55.5,"source":"osm","ref":"way/34572914"}
     ],
     "gn-2636486": [
-      {"name":"Sutton Park National Nature Reserve","center":[-1.85291,52.563471],"radiusM":201.9,"source":"osm","ref":"way/1355154361"},
       {"name":"Sutton Park","center":[-1.85291,52.563471],"radiusM":201.9,"source":"osm","ref":"relation/2634482"},
       {"name":"New Hall Valley Country Park","center":[-1.804433,52.553927],"radiusM":94.9,"source":"osm","ref":"relation/2060762"},
-      {"name":null,"center":[-1.804433,52.553927],"radiusM":94.9,"source":"osm","ref":"way/2921254"},
       {"name":"Rectory Park","center":[-1.8086,52.563036],"radiusM":75.7,"source":"osm","ref":"way/2921263"},
       {"name":null,"center":[-1.808418,52.54458],"radiusM":71.7,"source":"osm","ref":"way/152346661"},
       {"name":"Sutton Coldfield Rugby Football Club","center":[-1.793722,52.545429],"radiusM":103.1,"source":"osm","ref":"way/168609918"},
@@ -1230,7 +1218,6 @@
     ],
     "gn-2636531": [
       {"name":"Tunstall Hills Local Nature Reserve","center":[-1.386149,54.879957],"radiusM":144,"source":"osm","ref":"relation/10180270"},
-      {"name":null,"center":[-1.386149,54.879957],"radiusM":144,"source":"osm","ref":"relation/15746789"},
       {"name":"Barnes Park","center":[-1.408599,54.8952],"radiusM":60.6,"source":"osm","ref":"way/34079872"},
       {"name":"Fulwell Quarry Local Nature Reserve","center":[-1.403376,54.932276],"radiusM":172.8,"source":"osm","ref":"relation/10782818"},
       {"name":"Backhouse Park","center":[-1.378841,54.893912],"radiusM":59.7,"source":"osm","ref":"way/476901893"},
@@ -2119,7 +2106,6 @@
       {"name":"Valley Park","center":[-1.319569,53.430579],"radiusM":106.1,"source":"osm","ref":"way/257244816"},
       {"name":"Blackburn Meadows Nature Reserve","center":[-1.386544,53.424328],"radiusM":83.3,"source":"osm","ref":"way/23322747"},
       {"name":"Bradgate Park","center":[-1.382659,53.434046],"radiusM":92.8,"source":"osm","ref":"way/32451879"},
-      {"name":null,"center":[-1.37061,53.423619],"radiusM":41.8,"source":"osm","ref":"way/386378914"},
       {"name":"Centenary Riverside Nature Park","center":[-1.37061,53.423619],"radiusM":41.8,"source":"osm","ref":"way/302941941"},
       {"name":"Boston Park","center":[-1.352353,53.418211],"radiusM":39.9,"source":"osm","ref":"way/38301049"},
       {"name":null,"center":[-1.345958,53.44008],"radiusM":60.8,"source":"osm","ref":"way/303048110"}
@@ -2131,7 +2117,6 @@
       {"name":"Roke Common Meadow","center":[-1.510443,50.998026],"radiusM":51.5,"source":"osm","ref":"way/1299357714"},
       {"name":"Further Sparshot Common","center":[-1.530811,50.986494],"radiusM":73.6,"source":"osm","ref":"way/1299366834"},
       {"name":"Botley Road Park","center":[-1.478277,50.987046],"radiusM":39.6,"source":"osm","ref":"way/198975635"},
-      {"name":null,"center":[-1.478277,50.987046],"radiusM":39.6,"source":"osm","ref":"way/988398605"},
       {"name":null,"center":[-1.517613,50.999941],"radiusM":29.6,"source":"osm","ref":"way/991445539"},
       {"name":null,"center":[-1.488878,50.985048],"radiusM":60.4,"source":"osm","ref":"way/204394233"},
       {"name":"Outer Seven Acres","center":[-1.465149,50.993284],"radiusM":64.8,"source":"osm","ref":"way/1299259321"}
@@ -2281,7 +2266,6 @@
     ],
     "gn-2639506": [
       {"name":"Reigate Heath","center":[-0.234717,51.236595],"radiusM":68.6,"source":"osm","ref":"relation/17950878"},
-      {"name":null,"center":[-0.234717,51.236595],"radiusM":68.6,"source":"osm","ref":"way/1308808252"},
       {"name":"Priory Park","center":[-0.20684,51.234105],"radiusM":76.6,"source":"osm","ref":"way/3995827"},
       {"name":null,"center":[-0.216809,51.235841],"radiusM":88.7,"source":"osm","ref":"way/880301862"},
       {"name":null,"center":[-0.230203,51.235306],"radiusM":50.8,"source":"osm","ref":"way/1308808257"},
@@ -2668,8 +2652,7 @@
       {"name":null,"center":[-1.321658,54.759484],"radiusM":47,"source":"osm","ref":"way/1442543854"},
       {"name":null,"center":[-1.342722,54.751273],"radiusM":69.5,"source":"osm","ref":"way/1448693152"},
       {"name":null,"center":[-1.325756,54.7529],"radiusM":30,"source":"osm","ref":"way/1434907982"},
-      {"name":null,"center":[-1.345243,54.753194],"radiusM":34.1,"source":"osm","ref":"way/1448693154"},
-      {"name":"Limekiln Gill Local Nature Reserve","center":[-1.300267,54.75861],"radiusM":46.8,"source":"osm","ref":"relation/10118964"}
+      {"name":null,"center":[-1.345243,54.753194],"radiusM":34.1,"source":"osm","ref":"way/1448693154"}
     ],
     "gn-2640351": [
       {"name":"Dales Park","center":[-1.806353,57.495903],"radiusM":29.3,"source":"osm","ref":"way/631381689"},
@@ -2788,7 +2771,6 @@
       {"name":"Burgess Field","center":[-1.279571,51.774528],"radiusM":153.7,"source":"osm","ref":"way/20871821"},
       {"name":"Christ Church Meadow","center":[-1.251187,51.745729],"radiusM":129.1,"source":"osm","ref":"relation/1102976"},
       {"name":"University Parks","center":[-1.254539,51.762315],"radiusM":76.8,"source":"osm","ref":"relation/12532311"},
-      {"name":null,"center":[-1.254539,51.762315],"radiusM":76.8,"source":"osm","ref":"relation/12631655"},
       {"name":"Hinksey Heights Nature Park","center":[-1.280414,51.736597],"radiusM":42.4,"source":"osm","ref":"relation/11924707"},
       {"name":"South Park","center":[-1.232196,51.751295],"radiusM":95.8,"source":"osm","ref":"way/23945602"},
       {"name":null,"center":[-1.250056,51.745583],"radiusM":122.6,"source":"osm","ref":"way/3662825"}
@@ -2883,8 +2865,7 @@
       {"name":"University of Nottingham","center":[-1.199653,52.940844],"radiusM":74.8,"source":"osm","ref":"way/16478993"},
       {"name":"Colwick Woods Local Nature Reserve","center":[-1.104661,52.95449],"radiusM":88.2,"source":"osm","ref":"way/166856912"},
       {"name":"Forest Recreation Ground","center":[-1.159188,52.96644],"radiusM":84.3,"source":"osm","ref":"way/14452775"},
-      {"name":"Highfields Park","center":[-1.189021,52.938156],"radiusM":35.3,"source":"osm","ref":"way/12342743"},
-      {"name":null,"center":[-1.104661,52.95449],"radiusM":88.2,"source":"osm","ref":"way/64613145"}
+      {"name":"Highfields Park","center":[-1.189021,52.938156],"radiusM":35.3,"source":"osm","ref":"way/12342743"}
     ],
     "gn-2641181": [
       {"name":"Eaton Park","center":[1.2552,52.619658],"radiusM":114.6,"source":"osm","ref":"way/31791648"},
@@ -2917,7 +2898,6 @@
     "gn-2641290": [
       {"name":"Horsenden Hill Open Space","center":[-0.335582,51.546511],"radiusM":97.9,"source":"osm","ref":"way/818883557"},
       {"name":"Rectory Park","center":[-0.385939,51.534736],"radiusM":118.9,"source":"osm","ref":"way/8916888"},
-      {"name":"Rectory Fields","center":[-0.385939,51.534736],"radiusM":118.9,"source":"osm","ref":"way/222377638"},
       {"name":"Islip Manor Meadows","center":[-0.388134,51.547397],"radiusM":86.3,"source":"osm","ref":"way/9170993"},
       {"name":"Northala Fields","center":[-0.37339,51.540045],"radiusM":75.7,"source":"osm","ref":"way/25035359"},
       {"name":"Paradise Fields","center":[-0.340529,51.545287],"radiusM":60.4,"source":"osm","ref":"way/24655141"},
@@ -2939,7 +2919,6 @@
       {"name":"Abington Park","center":[-0.861488,52.245697],"radiusM":161.1,"source":"osm","ref":"way/31002955"},
       {"name":"The Racecourse","center":[-0.891963,52.24788],"radiusM":195.5,"source":"osm","ref":"way/28164588"},
       {"name":null,"center":[-0.934579,52.259788],"radiusM":216.6,"source":"osm","ref":"way/528759289"},
-      {"name":"Brackmills Country Park","center":[-0.846921,52.219],"radiusM":88.7,"source":"osm","ref":"way/490849083"},
       {"name":"Eastfield Park","center":[-0.860585,52.263411],"radiusM":135.7,"source":"osm","ref":"way/64228251"},
       {"name":"Brackmills Wood","center":[-0.846921,52.219],"radiusM":88.7,"source":"osm","ref":"way/463040540"},
       {"name":null,"center":[-0.868132,52.233902],"radiusM":44.5,"source":"osm","ref":"way/1490256261"}
@@ -2975,8 +2954,7 @@
       {"name":null,"center":[-5.940669,54.665401],"radiusM":83.5,"source":"osm","ref":"relation/16519042"},
       {"name":null,"center":[-5.930437,54.674288],"radiusM":92.7,"source":"osm","ref":"way/842766184"},
       {"name":"Rathcoole Leisure park","center":[-5.922881,54.666943],"radiusM":98,"source":"osm","ref":"way/134397068"},
-      {"name":null,"center":[-5.915224,54.664808],"radiusM":75,"source":"osm","ref":"way/133484039"},
-      {"name":null,"center":[-5.915224,54.664808],"radiusM":75,"source":"osm","ref":"way/561983132"}
+      {"name":null,"center":[-5.915224,54.664808],"radiusM":75,"source":"osm","ref":"way/133484039"}
     ],
     "gn-2641544": [
       {"name":null,"center":[-4.305026,55.759267],"radiusM":202.4,"source":"osm","ref":"way/752996154"},
@@ -3682,7 +3660,6 @@
     ],
     "gn-2643743": [
       {"name":"Wimbledon Common (relation/4285108)","center":[-0.228232,51.43538],"radiusM":113.5,"source":"osm","ref":"relation/4285108"},
-      {"name":"Wimbledon Common (relation/4285358)","center":[-0.228232,51.43538],"radiusM":113.5,"source":"osm","ref":"relation/4285358"},
       {"name":"Putney Heath","center":[-0.250196,51.435827],"radiusM":135.3,"source":"osm","ref":"relation/7333569"}
     ],
     "gn-2643776": [
@@ -4018,7 +3995,6 @@
       {"name":null,"center":[-0.361746,53.776594],"radiusM":90.7,"source":"osm","ref":"way/24995371"},
       {"name":"Pearson Park","center":[-0.354162,53.758835],"radiusM":96.1,"source":"osm","ref":"way/151613969"},
       {"name":"Rockford Fields LNR","center":[-0.31706,53.768292],"radiusM":79.4,"source":"osm","ref":"way/1339272165"},
-      {"name":null,"center":[-0.31706,53.768292],"radiusM":79.4,"source":"osm","ref":"way/201168521"},
       {"name":null,"center":[-0.32499,53.77805],"radiusM":62.3,"source":"osm","ref":"way/302255809"}
     ],
     "gn-2645456": [
@@ -4097,7 +4073,6 @@
       {"name":"Wicksteed Park","center":[-0.711263,52.37949],"radiusM":164.7,"source":"osm","ref":"way/23659476"},
       {"name":null,"center":[-0.704868,52.387628],"radiusM":59.5,"source":"osm","ref":"way/941057213"},
       {"name":"Weekley Glebe Playing Fields","center":[-0.706775,52.413605],"radiusM":85.1,"source":"osm","ref":"way/506195439"},
-      {"name":null,"center":[-0.704712,52.393998],"radiusM":67.7,"source":"osm","ref":"way/941057211"},
       {"name":null,"center":[-0.699528,52.40932],"radiusM":132.6,"source":"osm","ref":"way/1007488812"},
       {"name":null,"center":[-0.705446,52.399716],"radiusM":71,"source":"osm","ref":"way/704276764"},
       {"name":null,"center":[-0.756636,52.399677],"radiusM":84.6,"source":"osm","ref":"way/766662924"},
@@ -4234,7 +4209,6 @@
       {"name":"Manor Floods Local Nature Reserve","center":[-1.326647,52.978474],"radiusM":118.7,"source":"osm","ref":"way/372268840"},
       {"name":"Pewit Coronation Meadows Local Nature Reserve","center":[-1.321278,52.968918],"radiusM":71.7,"source":"osm","ref":"way/1412943616"},
       {"name":null,"center":[-1.321206,52.968783],"radiusM":66.2,"source":"osm","ref":"way/58717272"},
-      {"name":null,"center":[-1.336354,52.986945],"radiusM":147.6,"source":"osm","ref":"way/404113619"},
       {"name":"Pewit Carr Local Nature Reserve","center":[-1.328353,52.973686],"radiusM":37.8,"source":"osm","ref":"way/57953581"},
       {"name":null,"center":[-1.290013,52.9558],"radiusM":101.7,"source":"osm","ref":"way/590295194"},
       {"name":"Rutland Sports Park","center":[-1.316838,52.969175],"radiusM":98.5,"source":"osm","ref":"way/58717275"},
@@ -4649,7 +4623,6 @@
       {"name":"Hawarden Park","center":[-3.02521,53.178113],"radiusM":99.1,"source":"osm","ref":"way/301327775"},
       {"name":null,"center":[-3.051297,53.177515],"radiusM":116.3,"source":"osm","ref":"way/190530112"},
       {"name":null,"center":[-3.009519,53.178035],"radiusM":63.4,"source":"osm","ref":"way/301347085"},
-      {"name":"Gladstone park","center":[-3.036345,53.187977],"radiusM":76.7,"source":"osm","ref":"way/561008130"},
       {"name":null,"center":[-2.998679,53.182581],"radiusM":99.7,"source":"osm","ref":"way/301347052"},
       {"name":"Gladstone Playing Fields","center":[-3.036345,53.187977],"radiusM":76.7,"source":"osm","ref":"way/39703033"},
       {"name":null,"center":[-3.01728,53.180656],"radiusM":43.2,"source":"osm","ref":"way/301619924"},
@@ -4673,7 +4646,6 @@
       {"name":"Southmoor Nature Reserve","center":[-0.992983,50.840431],"radiusM":94.8,"source":"osm","ref":"relation/12310565"},
       {"name":null,"center":[-1.019082,50.858667],"radiusM":146.4,"source":"osm","ref":"way/1319002262"},
       {"name":null,"center":[-1.019275,50.853894],"radiusM":133.5,"source":"osm","ref":"way/1048478006"},
-      {"name":"High Lawn","center":[-0.979475,50.874217],"radiusM":111.6,"source":"osm","ref":"way/900381914"},
       {"name":null,"center":[-1.014362,50.848134],"radiusM":91.6,"source":"osm","ref":"way/89900633"},
       {"name":"Thicket Lawn","center":[-0.983678,50.87612],"radiusM":109.1,"source":"osm","ref":"way/895959518"},
       {"name":"Staunton Farm and Gardens","center":[-0.976073,50.872692],"radiusM":52.5,"source":"osm","ref":"way/914290433"},
@@ -4820,7 +4792,6 @@
     ],
     "gn-2647632": [
       {"name":null,"center":[-1.838603,53.707122],"radiusM":177.1,"source":"osm","ref":"way/913152086"},
-      {"name":"Shibden Park (way/910161905)","center":[-1.837577,53.728897],"radiusM":74.6,"source":"osm","ref":"way/910161905"},
       {"name":"Shibden Park (way/36913964)","center":[-1.837577,53.728897],"radiusM":74.6,"source":"osm","ref":"way/36913964"},
       {"name":"Skircoat Moor","center":[-1.873408,53.710761],"radiusM":164.3,"source":"osm","ref":"way/116721534"},
       {"name":null,"center":[-1.823734,53.707674],"radiusM":89.2,"source":"osm","ref":"way/913802459"},
@@ -4904,7 +4875,6 @@
       {"name":"Surrey Sports Park","center":[-0.609114,51.235804],"radiusM":73.4,"source":"osm","ref":"way/35205705"},
       {"name":"Merrow Downs","center":[-0.544202,51.238308],"radiusM":99.8,"source":"osm","ref":"way/75768256"},
       {"name":null,"center":[-0.558563,51.249024],"radiusM":74,"source":"osm","ref":"way/258781796"},
-      {"name":"Stoke Water Meadows","center":[-0.566803,51.251343],"radiusM":104.5,"source":"osm","ref":"way/1055840359"},
       {"name":null,"center":[-0.573722,51.218928],"radiusM":80,"source":"osm","ref":"way/409261351"}
     ],
     "gn-2647878": [
@@ -5273,7 +5243,6 @@
       {"name":"Duke Street Park","center":[-3.06652,53.553069],"radiusM":62.6,"source":"osm","ref":"way/49030926"},
       {"name":null,"center":[-3.065348,53.537062],"radiusM":28.7,"source":"osm","ref":"way/1157504800"},
       {"name":null,"center":[-3.047309,53.561784],"radiusM":51,"source":"osm","ref":"way/1256092639"},
-      {"name":null,"center":[-3.054797,53.563252],"radiusM":73.5,"source":"osm","ref":"way/1436984996"},
       {"name":null,"center":[-3.051947,53.56609],"radiusM":34.2,"source":"osm","ref":"way/1436984999"},
       {"name":null,"center":[-3.080588,53.548147],"radiusM":35.4,"source":"osm","ref":"way/1254648797"}
     ],
@@ -5395,8 +5364,7 @@
       {"name":null,"center":[-2.413291,53.553118],"radiusM":87.6,"source":"osm","ref":"way/544281664"},
       {"name":"Ashtons Field","center":[-2.404862,53.53526],"radiusM":32.3,"source":"osm","ref":"way/329769532"},
       {"name":"Farnworth Park","center":[-2.398968,53.551243],"radiusM":68.5,"source":"osm","ref":"way/54979671"},
-      {"name":null,"center":[-2.373033,53.553097],"radiusM":65.7,"source":"osm","ref":"way/554507489"},
-      {"name":null,"center":[-2.388014,53.561495],"radiusM":69.1,"source":"osm","ref":"way/687105987"}
+      {"name":null,"center":[-2.373033,53.553097],"radiusM":65.7,"source":"osm","ref":"way/554507489"}
     ],
     "gn-2649660": [
       {"name":"Farnham Park","center":[-0.796049,51.227219],"radiusM":153.4,"source":"osm","ref":"way/27050082"},
@@ -5746,7 +5714,6 @@
       {"name":null,"center":[-1.55275,54.797294],"radiusM":120.6,"source":"osm","ref":"relation/11896622"},
       {"name":"Aykley Woods Local Nature Reserve","center":[-1.576267,54.787051],"radiusM":71.1,"source":"osm","ref":"relation/11022484"},
       {"name":"Pelaw Woods Local Nature Reserve","center":[-1.554194,54.774259],"radiusM":44.9,"source":"osm","ref":"relation/15396702"},
-      {"name":null,"center":[-1.576267,54.787051],"radiusM":71.1,"source":"osm","ref":"relation/11022483"},
       {"name":"Durham University Botanic Garden","center":[-1.578047,54.7616],"radiusM":58.5,"source":"osm","ref":"relation/10275875"},
       {"name":null,"center":[-1.560092,54.757514],"radiusM":116.2,"source":"osm","ref":"relation/11573618"},
       {"name":null,"center":[-1.559139,54.785617],"radiusM":124.3,"source":"osm","ref":"way/87599608"},
@@ -5819,7 +5786,6 @@
       {"name":"Saltwells National Nature Reserve Black Country Geosite","center":[-2.09647,52.490656],"radiusM":152.9,"source":"osm","ref":"relation/17044391"},
       {"name":"Barrow Hill Local Nature Reserve Black Country Geosite","center":[-2.123,52.506721],"radiusM":69.1,"source":"osm","ref":"way/386745410"},
       {"name":"Rowley Hills Black Country Geosite","center":[-2.042346,52.498079],"radiusM":146.2,"source":"osm","ref":"way/1240646220"},
-      {"name":"Rowley Hills","center":[-2.042346,52.498084],"radiusM":146.4,"source":"osm","ref":"way/255606287"},
       {"name":"Rowley Hills Nature Reserve","center":[-2.042346,52.498084],"radiusM":146.4,"source":"osm","ref":"way/168807169"},
       {"name":"Warrens Hall Nature Reserve Black Country Geosite (way/45373246)","center":[-2.066486,52.495276],"radiusM":41.3,"source":"osm","ref":"way/45373246"},
       {"name":"Bumble Hole Nature Reserve Black Country Geosite","center":[-2.071595,52.495717],"radiusM":69,"source":"osm","ref":"way/170371802"},
@@ -6153,7 +6119,6 @@
     ],
     "gn-2652191": [
       {"name":"Shotover Country Park","center":[-1.194856,51.742935],"radiusM":45.9,"source":"osm","ref":"relation/73210"},
-      {"name":"Brasenose Wood and Shotover Hill","center":[-1.194856,51.742935],"radiusM":45.9,"source":"osm","ref":"relation/12547688"},
       {"name":null,"center":[-1.185554,51.740378],"radiusM":181.8,"source":"osm","ref":"way/309706912"},
       {"name":null,"center":[-1.178375,51.741945],"radiusM":132.2,"source":"osm","ref":"way/309706908"},
       {"name":"Blackbird Leys Park","center":[-1.197877,51.721251],"radiusM":72.7,"source":"osm","ref":"way/23485848"},
@@ -6304,7 +6269,6 @@
       {"name":null,"center":[-0.44238,51.315935],"radiusM":151.3,"source":"osm","ref":"way/1377488378"},
       {"name":null,"center":[-0.445501,51.331524],"radiusM":120.7,"source":"osm","ref":"relation/13947989"},
       {"name":null,"center":[-0.4083,51.319418],"radiusM":153.8,"source":"osm","ref":"way/380991998"},
-      {"name":null,"center":[-0.428003,51.330348],"radiusM":82.6,"source":"osm","ref":"way/200205420"},
       {"name":"Knowle Hill Park","center":[-0.386472,51.325622],"radiusM":97.2,"source":"osm","ref":"way/265261508"},
       {"name":null,"center":[-0.422704,51.316499],"radiusM":125.6,"source":"osm","ref":"way/381235921"},
       {"name":null,"center":[-0.379249,51.323049],"radiusM":80.1,"source":"osm","ref":"way/379784637"},
@@ -6448,7 +6412,6 @@
       {"name":"Queen Mary Sports Ground","center":[0.083348,51.416412],"radiusM":88.1,"source":"osm","ref":"way/190936019"},
       {"name":"Sidcup Place","center":[0.101786,51.422743],"radiusM":34.7,"source":"osm","ref":"relation/13909640"},
       {"name":null,"center":[0.085018,51.423034],"radiusM":66.6,"source":"osm","ref":"way/190936022"},
-      {"name":null,"center":[0.09945,51.412985],"radiusM":106.3,"source":"osm","ref":"way/1149677758"},
       {"name":"Flamingo Park","center":[0.08276,51.429043],"radiusM":76.6,"source":"osm","ref":"way/190936021"},
       {"name":null,"center":[0.077247,51.422987],"radiusM":43.4,"source":"osm","ref":"way/1038724166"},
       {"name":"Sidcup Sports Club","center":[0.093108,51.425055],"radiusM":71.3,"source":"osm","ref":"way/201092726"}
@@ -6924,7 +6887,6 @@
       {"name":null,"center":[-0.156855,50.943608],"radiusM":128.3,"source":"osm","ref":"way/608998168"},
       {"name":"Nightingale Lane Meadows Nature Conservation Site","center":[-0.136743,50.943343],"radiusM":105.6,"source":"osm","ref":"way/54294314"},
       {"name":"Batchelors Farm Nature Conservation Site","center":[-0.131711,50.942854],"radiusM":113.9,"source":"osm","ref":"way/54294311"},
-      {"name":null,"center":[-0.103726,50.955607],"radiusM":126.1,"source":"osm","ref":"way/469721121"},
       {"name":null,"center":[-0.099299,50.949048],"radiusM":53.9,"source":"osm","ref":"way/469721111"},
       {"name":"Fairfield Road Recreation Ground","center":[-0.143742,50.960047],"radiusM":50.9,"source":"osm","ref":"way/54517722"}
     ],
@@ -6995,7 +6957,6 @@
       {"name":"Berry Head National Nature Reserve","center":[-3.490739,50.395134],"radiusM":99.6,"source":"osm","ref":"way/27301932"},
       {"name":"Lupton Park","center":[-3.544003,50.382158],"radiusM":70.7,"source":"osm","ref":"way/48446825"},
       {"name":"Sharkham Point National Nature Reserve","center":[-3.499704,50.381949],"radiusM":136.5,"source":"osm","ref":"way/46270787"},
-      {"name":null,"center":[-3.544321,50.387476],"radiusM":37.5,"source":"osm","ref":"way/1038812174"},
       {"name":null,"center":[-3.519458,50.375131],"radiusM":123.3,"source":"osm","ref":"way/946040650"},
       {"name":null,"center":[-3.544321,50.387476],"radiusM":37.5,"source":"osm","ref":"relation/13908486"},
       {"name":null,"center":[-3.518755,50.373079],"radiusM":109.6,"source":"osm","ref":"way/946040647"},
@@ -7087,7 +7048,6 @@
     "gn-2654782": [
       {"name":null,"center":[0.305073,51.632297],"radiusM":123.9,"source":"osm","ref":"way/310135345"},
       {"name":"The Park","center":[0.27265,51.625511],"radiusM":106.1,"source":"osm","ref":"way/765447902"},
-      {"name":null,"center":[0.27265,51.625511],"radiusM":106.1,"source":"osm","ref":"way/527474320"},
       {"name":null,"center":[0.338794,51.641195],"radiusM":152.3,"source":"osm","ref":"way/278197970"},
       {"name":null,"center":[0.291122,51.64108],"radiusM":72.6,"source":"osm","ref":"way/261120041"},
       {"name":null,"center":[0.28216,51.607788],"radiusM":160.1,"source":"osm","ref":"way/164248214"},
@@ -7161,7 +7121,6 @@
       {"name":"Poole Rocks Marine Conservation Zone","center":[-1.876559,50.69349],"radiusM":227.3,"source":"osm","ref":"way/486385504"},
       {"name":"Slades Farm","center":[-1.897578,50.748517],"radiusM":117.5,"source":"osm","ref":"way/184936256"},
       {"name":"Kings Park (relation/1636077)","center":[-1.841187,50.73391],"radiusM":78.4,"source":"osm","ref":"relation/1636077"},
-      {"name":"Kings Park (way/22495422)","center":[-1.841187,50.73391],"radiusM":78.4,"source":"osm","ref":"way/22495422"},
       {"name":"Meyrick Park","center":[-1.882921,50.728678],"radiusM":53.8,"source":"osm","ref":"way/4812589"},
       {"name":null,"center":[-1.899727,50.73649],"radiusM":104,"source":"osm","ref":"way/252583864"},
       {"name":"Winton Recreation Ground","center":[-1.868362,50.73986],"radiusM":63.1,"source":"osm","ref":"way/4807604"},
@@ -7264,7 +7223,6 @@
     ],
     "gn-2655329": [
       {"name":"Rough Wood Chase","center":[-2.023629,52.601581],"radiusM":34.9,"source":"osm","ref":"way/60150952"},
-      {"name":"Rough Wood Country Park","center":[-2.017996,52.611572],"radiusM":53.1,"source":"osm","ref":"relation/17949427"},
       {"name":"Goscote Park","center":[-1.976489,52.61001],"radiusM":87,"source":"osm","ref":"relation/11781203"},
       {"name":"King George 5th (Memorial) Playing Fields","center":[-2.009085,52.622695],"radiusM":93.8,"source":"osm","ref":"way/48452218"},
       {"name":null,"center":[-1.986661,52.63883],"radiusM":104.1,"source":"osm","ref":"way/257766667"},
@@ -7399,7 +7357,6 @@
     "gn-2655672": [
       {"name":"Mill Meadows Nature Reserve","center":[0.425454,51.620753],"radiusM":42,"source":"osm","ref":"way/639530686"},
       {"name":"Queens Park","center":[0.41531,51.64397],"radiusM":54.6,"source":"osm","ref":"way/759360763"},
-      {"name":null,"center":[0.39253,51.638227],"radiusM":82.2,"source":"osm","ref":"way/311612455"},
       {"name":null,"center":[0.454298,51.638292],"radiusM":102.1,"source":"osm","ref":"way/414411893"},
       {"name":null,"center":[0.399626,51.640656],"radiusM":153.8,"source":"osm","ref":"way/1475213527"},
       {"name":"Lake Meadows","center":[0.421258,51.634408],"radiusM":81.7,"source":"osm","ref":"way/4337447"},
@@ -7495,7 +7452,6 @@
       {"name":null,"center":[-0.556353,51.768449],"radiusM":88.2,"source":"osm","ref":"way/1037166264"},
       {"name":null,"center":[-0.567606,51.771419],"radiusM":146.4,"source":"osm","ref":"way/1053622071"},
       {"name":"Berkhamsted School Playing Fields","center":[-0.570221,51.753901],"radiusM":123.7,"source":"osm","ref":"way/284591215"},
-      {"name":null,"center":[-0.551894,51.777084],"radiusM":39.4,"source":"osm","ref":"way/1037324814"},
       {"name":null,"center":[-0.556421,51.777564],"radiusM":92.3,"source":"osm","ref":"way/1037172223"},
       {"name":null,"center":[-0.551894,51.777084],"radiusM":39.4,"source":"osm","ref":"relation/13892372"},
       {"name":null,"center":[-0.552699,51.773675],"radiusM":106.2,"source":"osm","ref":"way/1037172224"},
@@ -7543,7 +7499,6 @@
     ],
     "gn-2656031": [
       {"name":"Miners' Welfare Park","center":[-1.470404,52.474388],"radiusM":163.3,"source":"osm","ref":"relation/18792523"},
-      {"name":null,"center":[-1.454706,52.475345],"radiusM":121.2,"source":"osm","ref":"way/301946141"},
       {"name":null,"center":[-1.454706,52.475345],"radiusM":121.2,"source":"osm","ref":"relation/3120477"},
       {"name":null,"center":[-1.467131,52.466151],"radiusM":93.4,"source":"osm","ref":"way/1222812896"},
       {"name":null,"center":[-1.448848,52.460326],"radiusM":147,"source":"osm","ref":"way/232465214"},
@@ -7653,7 +7608,6 @@
     "gn-2656194": [
       {"name":null,"center":[0.432585,51.54938],"radiusM":150.8,"source":"osm","ref":"way/385397024"},
       {"name":"Gloucester Park","center":[0.452514,51.57733],"radiusM":113.7,"source":"osm","ref":"way/8659559"},
-      {"name":"Willow Park (way/909377904)","center":[0.436842,51.561251],"radiusM":70.2,"source":"osm","ref":"way/909377904"},
       {"name":"Willow Park (relation/18932)","center":[0.436842,51.561251],"radiusM":70.2,"source":"osm","ref":"relation/18932"},
       {"name":null,"center":[0.47642,51.593301],"radiusM":162,"source":"osm","ref":"way/382073202"},
       {"name":null,"center":[0.434605,51.580216],"radiusM":53.4,"source":"osm","ref":"way/479267512"},
@@ -8013,7 +7967,6 @@
       {"name":null,"center":[-2.348672,53.400327],"radiusM":86.1,"source":"osm","ref":"way/517067761"},
       {"name":"Stamford Brook Community Woodland","center":[-2.366741,53.408914],"radiusM":38.1,"source":"osm","ref":"way/1418151273"},
       {"name":"North Cestrian School Playing Fields","center":[-2.362882,53.393774],"radiusM":87.1,"source":"osm","ref":"relation/13625764"},
-      {"name":null,"center":[-2.366741,53.408914],"radiusM":38.1,"source":"osm","ref":"way/600070674"},
       {"name":"Devisdale","center":[-2.366328,53.382086],"radiusM":67,"source":"osm","ref":"way/41985193"},
       {"name":null,"center":[-2.377718,53.401937],"radiusM":58.8,"source":"osm","ref":"way/600826278"},
       {"name":"Stamford Park","center":[-2.342186,53.383967],"radiusM":73.5,"source":"osm","ref":"way/6151656"}
@@ -8213,7 +8166,6 @@
     "gn-3345439": [
       {"name":"Telford Town Park","center":[-2.444591,52.670901],"radiusM":73.3,"source":"osm","ref":"way/542662784"},
       {"name":"Granville Country Park","center":[-2.422692,52.702817],"radiusM":73.4,"source":"osm","ref":"way/1434193351"},
-      {"name":null,"center":[-2.441061,52.657145],"radiusM":148.8,"source":"osm","ref":"way/1526778883"},
       {"name":null,"center":[-2.441061,52.657145],"radiusM":148.8,"source":"osm","ref":"way/885978900"},
       {"name":"Newdale park","center":[-2.477964,52.681656],"radiusM":34.7,"source":"osm","ref":"way/675971976"},
       {"name":null,"center":[-2.404719,52.669082],"radiusM":124.3,"source":"osm","ref":"way/868576885"},
@@ -8560,7 +8512,6 @@
       {"name":"Kyo Bogs Local Nature Reserve","center":[-1.733854,54.862103],"radiusM":90.9,"source":"osm","ref":"way/1043572203"},
       {"name":null,"center":[-1.675479,54.887158],"radiusM":59.9,"source":"osm","ref":"way/227646745"},
       {"name":null,"center":[-1.725426,54.866398],"radiusM":125.7,"source":"osm","ref":"way/1254568219"},
-      {"name":null,"center":[-1.699063,54.885312],"radiusM":89.7,"source":"osm","ref":"way/1251098262"},
       {"name":null,"center":[-1.68608,54.885352],"radiusM":77.7,"source":"osm","ref":"way/1105445098"},
       {"name":null,"center":[-1.693283,54.884935],"radiusM":105.4,"source":"osm","ref":"way/1105716867"},
       {"name":null,"center":[-1.696484,54.847237],"radiusM":120,"source":"osm","ref":"way/424730827"},

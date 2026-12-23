@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "UA",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -179,7 +179,6 @@
       {"name":null,"center":[30.499173,50.591702],"radiusM":34,"source":"osm","ref":"way/675972257"}
     ],
     "gn-688746": [
-      {"name":"Чорна Гора","center":[23.062309,48.140302],"radiusM":38.1,"source":"osm","ref":"relation/11096442"},
       {"name":"Карпатський біосферний заповідник","center":[23.062309,48.140302],"radiusM":38.1,"source":"osm","ref":"relation/1463495"},
       {"name":"Парк Перені","center":[23.044022,48.138021],"radiusM":111,"source":"osm","ref":"relation/14693080"},
       {"name":null,"center":[23.058011,48.12412],"radiusM":64.6,"source":"osm","ref":"relation/15353870"},
@@ -307,7 +306,6 @@
       {"name":null,"center":[30.198147,48.741717],"radiusM":78.3,"source":"osm","ref":"way/1466109377"},
       {"name":null,"center":[30.212227,48.768423],"radiusM":75.1,"source":"osm","ref":"way/289369347"},
       {"name":"Хащі","center":[30.21788,48.739715],"radiusM":32.2,"source":"osm","ref":"way/1088793236"},
-      {"name":null,"center":[30.235902,48.764436],"radiusM":36.1,"source":"osm","ref":"relation/7357440"},
       {"name":null,"center":[30.227983,48.763133],"radiusM":29.2,"source":"osm","ref":"relation/5412412"}
     ],
     "gn-691016": [
@@ -987,7 +985,6 @@
       {"name":null,"center":[29.202809,48.687432],"radiusM":31.1,"source":"osm","ref":"way/711808679"}
     ],
     "gn-703448": [
-      {"name":"Регіональний ландшафтний парк «Дніпровські острови»","center":[30.583282,50.435897],"radiusM":280.6,"source":"osm","ref":"relation/13439980"},
       {"name":null,"center":[30.557534,50.461608],"radiusM":356.6,"source":"osm","ref":"relation/1909828"},
       {"name":"Ландшафтний заказник місцевого значення «Троєщинські луки»","center":[30.641245,50.520111],"radiusM":361.8,"source":"osm","ref":"relation/17023153"},
       {"name":"Ландшафтний заказник місцевого значення «Пуща-Водиця»","center":[30.33589,50.534719],"radiusM":34.2,"source":"osm","ref":"relation/16694585"},
@@ -1054,7 +1051,6 @@
     "gn-704362": [
       {"name":null,"center":[33.798104,45.960833],"radiusM":93,"source":"osm","ref":"way/90991896"},
       {"name":null,"center":[33.788674,45.966928],"radiusM":49.9,"source":"osm","ref":"way/268080109"},
-      {"name":null,"center":[33.788674,45.966928],"radiusM":49.9,"source":"osm","ref":"way/1017667719"},
       {"name":null,"center":[33.790561,45.959268],"radiusM":33.1,"source":"osm","ref":"way/1017667695"}
     ],
     "gn-704388": [
@@ -1499,7 +1495,6 @@
       {"name":"Парк iм. Шевченка","center":[35.070148,48.462343],"radiusM":109.6,"source":"osm","ref":"relation/15610114"},
       {"name":"парк Зелений Гай","center":[35.007511,48.434056],"radiusM":52.3,"source":"osm","ref":"way/144067451"},
       {"name":"парк Лазаря Глоби","center":[35.033386,48.469096],"radiusM":83.5,"source":"osm","ref":"relation/14102972"},
-      {"name":"парк Шевченка","center":[35.070148,48.462343],"radiusM":109.6,"source":"osm","ref":"relation/15610124"},
       {"name":"парк Сагайдак","center":[35.059058,48.485203],"radiusM":84.3,"source":"osm","ref":"way/105861781"},
       {"name":"Ботанічний сад ДНУ","center":[35.042972,48.435228],"radiusM":150.8,"source":"osm","ref":"way/86700458"},
       {"name":"Студентський парк","center":[35.039965,48.431554],"radiusM":121.2,"source":"osm","ref":"way/27455110"},
@@ -1726,7 +1721,6 @@
     ],
     "gn-712631": [
       {"name":null,"center":[30.377907,50.481356],"radiusM":273.5,"source":"osm","ref":"way/1231707968"},
-      {"name":"Міська зона відпочинку \"Мир\"","center":[30.331498,50.456817],"radiusM":39,"source":"osm","ref":"way/1060953770"},
       {"name":null,"center":[30.316984,50.463526],"radiusM":62,"source":"osm","ref":"way/345763004"},
       {"name":null,"center":[30.347437,50.452795],"radiusM":59.4,"source":"osm","ref":"way/318106247"},
       {"name":"Сквер Героїв ОУН","center":[30.353219,50.4559],"radiusM":52.9,"source":"osm","ref":"way/152922698"},

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "NI",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -36,7 +36,6 @@
     ],
     "gn-3617459": [
       {"name":"Polideportivo Alexis Argüello","center":[-84.453968,11.687685],"radiusM":33.6,"source":"osm","ref":"way/590558601"},
-      {"name":null,"center":[-84.451116,11.69675],"radiusM":30.5,"source":"osm","ref":"way/591309253"},
       {"name":null,"center":[-84.451116,11.69675],"radiusM":30.5,"source":"osm","ref":"way/383986707"}
     ],
     "gn-3617513": [

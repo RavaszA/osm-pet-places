@@ -19,9 +19,26 @@ export function suggestSpotChecks(circles, n) {
   return [...bySmall.map((c) => ({ ...c, label: label(c), why: 'smallest radius' })), ...byClear.map((c) => ({ ...c, label: label(c), why: 'closest to an excluded feature' }))];
 }
 
-/** @param {{ country: string, countryName: string, cities: { id: string, lat: number, lon: number, parks: object[] }[], spot: object[], totals: object }} d */
+const SPOT_CHECKS = 10;
+
+/**
+ * The page of one country from its city list and circles.
+ * @param {{ country: string, cities: { id: string, lat: number, lon: number }[], byCity: Record<string, object[]>, spotInput: object[], circles: number }} d
+ * @returns {{ html: string, spot: object[] }}
+ */
+export function renderCountryPage({ country, cities, byCity, spotInput, circles }) {
+  const rows = [...cities].sort((a, b) => (a.id < b.id ? -1 : 1))
+    .map((c) => ({ id: c.id, lat: c.lat, lon: c.lon, parks: (byCity[c.id] ?? []).map((x) => ({ name: x.name, ref: x.ref, center: x.center, radiusM: x.radiusM })) }));
+  const countryName = (() => { try { return new Intl.DisplayNames(['en'], { type: 'region' }).of(country) ?? country; } catch { return country; } })();
+  const spot = suggestSpotChecks(spotInput, SPOT_CHECKS);
+  return { html: renderParksHtml({ country, countryName, cities: rows, spot, totals: { cities: cities.length, circles } }), spot };
+}
+
+/** @param {{ country: string, countryName: string, cities: { id: string, lat: number, lon: number, parks: object[] }[], spot: object[], totals: object }} d
+ * Without any free-distance figure (a page rebuilt from the data file alone) the list has only the smallest circles and no "Free (m)" column. */
 export function renderParksHtml(d) {
   const json = JSON.stringify({ cities: d.cities, spot: d.spot }).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+  const hasFree = d.spot.some((s) => s.clearanceM !== null && s.clearanceM !== undefined);
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -55,8 +72,8 @@ export function renderParksHtml(d) {
   <h3>Circles in the city</h3>
   <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
   <h3>Spot-check suggestions</h3>
-  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
-  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+  <p class="muted">${hasFree ? 'The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land).' : 'The smallest circles.'} Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th>${hasFree ? '<th>Free (m)</th>' : ''}</tr></thead><tbody></tbody></table>
  </aside>
  <div id="map"></div>
 </main>
@@ -96,7 +113,7 @@ export function renderParksHtml(d) {
   var sb = document.querySelector('#spot tbody');
   D.spot.forEach(function (s) {
     var tr = document.createElement('tr'); tr.className = 'go';
-    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM)));${hasFree ? " tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));" : ''}
     tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
   });
   fillCities();
