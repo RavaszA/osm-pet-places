@@ -6,6 +6,8 @@
 // No other geometry library is used.
 // Data: (c) OpenStreetMap contributors, ODbL - the output is a derived database.
 import { spawnSync } from 'node:child_process';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import path from 'node:path';
 
 export const ODBL_NOTICE = 'Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)';
 
@@ -461,6 +463,62 @@ export function dedupeSharedParks(byCity, centers) {
     out[id] = circles.filter((c) => { const keep = owner.get(circleKey(c)).id === id; if (!keep) dropped++; return keep; });
   }
   return { byCity: out, dropped };
+}
+
+// ---------- cleaning: the exclusion list and circles with the same centre ----------
+export const PARK_REF_RE = /^(way|relation)\/[1-9]\d*$/;
+
+/** The exclusion list (scripts/parks-exclude.json: `excludeRefs` = [{ ref, reason }]) -> Set of refs. A malformed entry is an error. */
+export function parseParkExcludeList(json) {
+  const bad = (what) => { throw new Error(`parks-exclude.json: ${what}`); };
+  if (json === null || typeof json !== 'object' || !Array.isArray(json.excludeRefs)) bad('excludeRefs must be a list of { "ref": "way/123", "reason": "..." } entries.');
+  return new Set(json.excludeRefs.map((e, i) => {
+    if (e === null || typeof e !== 'object' || typeof e.ref !== 'string' || !PARK_REF_RE.test(e.ref)) bad(`entry ${i + 1} (${JSON.stringify(e)}): "ref" must look like way/123 or relation/456.`);
+    if (typeof e.reason !== 'string' || e.reason.trim() === '') bad(`entry ${i + 1} (${e.ref}): a non-empty "reason" is required.`);
+    return e.ref;
+  }));
+}
+
+/** The exclusion list of a file; a missing file is an empty list. */
+export const readParkExcludeFile = (file) => (existsSync(file) ? parseParkExcludeList(JSON.parse(readFileSync(file, 'utf-8'))) : new Set());
+
+/** Listed refs that are neither in a data file of `dataDir` nor were just removed (a wrong identifier, or a circle that an earlier run already removed). */
+export function unknownExcludeRefs(excludeRefs, dataDir, removedRefs = new Set()) {
+  const unknown = new Set([...excludeRefs].filter((r) => !removedRefs.has(r)));
+  if (unknown.size === 0 || !existsSync(dataDir)) return [...unknown];
+  for (const f of readdirSync(dataDir).filter((n) => n.endsWith('.json'))) {
+    for (const list of Object.values(JSON.parse(readFileSync(path.join(dataDir, f), 'utf-8')).cities)) for (const c of list) unknown.delete(c.ref);
+  }
+  return [...unknown];
+}
+
+/** The order of preference among circles with one centre: named, then the larger radius, then the smaller OSM number, then the element type. */
+function preferredFirst(a, b) {
+  const [typeA = '', numA = Infinity] = a.ref?.split('/') ?? [];
+  const [typeB = '', numB = Infinity] = b.ref?.split('/') ?? [];
+  return Number(Boolean(b.name)) - Number(Boolean(a.name)) || b.radiusM - a.radiusM || Number(numA) - Number(numB) || (typeA < typeB ? -1 : typeA > typeB ? 1 : 0);
+}
+
+/**
+ * Drops the excluded circles, then keeps one circle per centre within a city (the same rounded coordinate pair as written to the file).
+ * The kept circles stay in their order; the same circle in another city is not affected.
+ * @returns {{ byCity: Record<string, object[]>, excluded: number, sameCenter: number, removedRefs: Set<string> }} removedRefs: the excluded refs that were found
+ */
+export function cleanParks(byCity, excludeRefs = new Set()) {
+  const out = {}; const removedRefs = new Set(); let excluded = 0, sameCenter = 0;
+  for (const [id, circles] of Object.entries(byCity)) {
+    const listed = circles.filter((c) => { const hit = excludeRefs.has(c.ref); if (hit) { excluded++; removedRefs.add(c.ref); } return !hit; });
+    const best = new Map();
+    for (const c of listed) {
+      const key = `${c.center[0]},${c.center[1]}`;
+      const cur = best.get(key);
+      if (!cur || preferredFirst(c, cur) < 0) best.set(key, c);
+    }
+    const kept = new Set(best.values());
+    out[id] = listed.filter((c) => kept.has(c));
+    sameCenter += listed.length - out[id].length;
+  }
+  return { byCity: out, excluded, sameCenter, removedRefs };
 }
 
 /** The version: the existing file's if the cities did not change, one higher if they did, 1 without a file. */

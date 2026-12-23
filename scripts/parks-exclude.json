@@ -1,0 +1,4 @@
+{
+  "_comment": "Park circles found to be wrong during manual spot checks, by OSM identifier and with the reason, e.g. { \"ref\": \"way/123\", \"reason\": \"private garden\" } (ref: way/<n> or relation/<n>). The merge skips them; after editing run: node parks/scripts/clean-parks.mjs",
+  "excludeRefs": []
+}
