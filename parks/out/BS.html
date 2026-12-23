@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - BS</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Bahamas (BS)</h1>
+ <div>4 cities, 22 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-3571824","lat":25.0582,"lon":-77.3431,"parks":[{"name":"Nassau Botanical Gardens","ref":"way/1169663168","center":[-77.357748,25.074935],"radiusM":49.5},{"name":null,"ref":"way/1113045084","center":[-77.357975,25.077895],"radiusM":57.9},{"name":"Public Park & Beach","ref":"way/375187179","center":[-77.367314,25.079734],"radiusM":62.5},{"name":"The Retreat Gardens","ref":"way/369926099","center":[-77.310783,25.063615],"radiusM":91.9},{"name":null,"ref":"way/191814889","center":[-77.357368,25.076877],"radiusM":32.9},{"name":null,"ref":"way/375341052","center":[-77.331233,25.061258],"radiusM":31.4},{"name":"Young Women’s Christian Association (YWCA) HQ","ref":"way/440752879","center":[-77.376501,25.061149],"radiusM":29.9},{"name":null,"ref":"way/522240096","center":[-77.330784,25.027203],"radiusM":42.1},{"name":null,"ref":"way/722809447","center":[-77.325532,25.052756],"radiusM":36.4},{"name":null,"ref":"way/722809448","center":[-77.330178,25.052064],"radiusM":38.5}]},{"id":"gn-3571971","lat":26.5333,"lon":-78.6667,"parks":[{"name":"Rand Nature Centre","ref":"way/199561574","center":[-78.675435,26.536786],"radiusM":41.5},{"name":"Independance Park","ref":"way/199573359","center":[-78.671363,26.521653],"radiusM":52.5},{"name":"Richard Gaitor Community Park","ref":"way/648583082","center":[-78.672974,26.534851],"radiusM":36},{"name":"Heroes Park","ref":"way/692782399","center":[-78.674376,26.523654],"radiusM":29.2},{"name":"Gladstone \"Moon\" McPhee Community Park","ref":"way/1544359885","center":[-78.659221,26.533957],"radiusM":29.1}]},{"id":"gn-3572106","lat":25.05,"lon":-77.4167,"parks":[{"name":null,"ref":"way/916021052","center":[-77.399848,25.061878],"radiusM":32},{"name":null,"ref":"way/916011322","center":[-77.396064,25.06335],"radiusM":28.3}]},{"id":"gn-3572375","lat":26.5333,"lon":-78.7,"parks":[{"name":null,"ref":"way/199352008","center":[-78.690576,26.553248],"radiusM":277.4},{"name":null,"ref":"way/199351722","center":[-78.703595,26.55196],"radiusM":239.6},{"name":null,"ref":"way/199351717","center":[-78.69845,26.555038],"radiusM":79.6},{"name":null,"ref":"way/1527258860","center":[-78.6891,26.52787],"radiusM":31.7},{"name":null,"ref":"way/667332980","center":[-78.703529,26.530043],"radiusM":33.8}]}],"spot":[{"cityId":"gn-3572106","name":null,"ref":"way/916011322","radiusM":28.3,"clearanceM":15.1,"label":"way/916011322","why":"smallest radius"},{"cityId":"gn-3571971","name":"Gladstone \"Moon\" McPhee Community Park","ref":"way/1544359885","radiusM":29.1,"clearanceM":15,"label":"Gladstone \"Moon\" McPhee Community Park","why":"smallest radius"},{"cityId":"gn-3571971","name":"Heroes Park","ref":"way/692782399","radiusM":29.2,"clearanceM":15.2,"label":"Heroes Park","why":"smallest radius"},{"cityId":"gn-3571824","name":"Young Women’s Christian Association (YWCA) HQ","ref":"way/440752879","radiusM":29.9,"clearanceM":15,"label":"Young Women’s Christian Association (YWCA) HQ","why":"smallest radius"},{"cityId":"gn-3571824","name":null,"ref":"way/375341052","radiusM":31.4,"clearanceM":15,"label":"way/375341052","why":"smallest radius"},{"cityId":"gn-3571824","name":null,"ref":"way/1113045084","radiusM":57.9,"clearanceM":14.9,"label":"way/1113045084","why":"closest to an excluded feature"},{"cityId":"gn-3571824","name":"Nassau Botanical Gardens","ref":"way/1169663168","radiusM":49.5,"clearanceM":15,"label":"Nassau Botanical Gardens","why":"closest to an excluded feature"},{"cityId":"gn-3571824","name":null,"ref":"way/191814889","radiusM":32.9,"clearanceM":15,"label":"way/191814889","why":"closest to an excluded feature"},{"cityId":"gn-3571824","name":"The Retreat Gardens","ref":"way/369926099","radiusM":91.9,"clearanceM":15,"label":"The Retreat Gardens","why":"closest to an excluded feature"},{"cityId":"gn-3571824","name":"Public Park & Beach","ref":"way/375187179","radiusM":62.5,"clearanceM":15,"label":"Public Park & Beach","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

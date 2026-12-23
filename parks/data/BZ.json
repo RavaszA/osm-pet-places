@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "country": "BZ",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3581164": [
+      {"name":null,"center":[-87.978077,17.899753],"radiusM":90.6,"source":"osm","ref":"way/889978730"},
+      {"name":null,"center":[-87.976068,17.901862],"radiusM":36.5,"source":"osm","ref":"way/888995737"},
+      {"name":null,"center":[-87.974523,17.906269],"radiusM":51.2,"source":"osm","ref":"way/914756158"},
+      {"name":null,"center":[-87.971744,17.909332],"radiusM":29.7,"source":"osm","ref":"way/914756161"},
+      {"name":null,"center":[-87.976332,17.931555],"radiusM":63.2,"source":"osm","ref":"way/916848998"},
+      {"name":null,"center":[-87.956807,17.93077],"radiusM":28.8,"source":"osm","ref":"way/1118706746"},
+      {"name":null,"center":[-87.963889,17.917048],"radiusM":32.9,"source":"osm","ref":"way/916735439"},
+      {"name":null,"center":[-87.972905,17.934134],"radiusM":51.6,"source":"osm","ref":"way/1133029718"},
+      {"name":null,"center":[-87.978104,17.911238],"radiusM":46.9,"source":"osm","ref":"way/889016972"},
+      {"name":null,"center":[-87.953885,17.933666],"radiusM":40.9,"source":"osm","ref":"way/1133030523"}
+    ],
+    "gn-3581194": [
+      {"name":null,"center":[-89.055153,17.139861],"radiusM":246.5,"source":"osm","ref":"relation/9705040"},
+      {"name":null,"center":[-89.08807,17.174817],"radiusM":153.5,"source":"osm","ref":"relation/8382363"},
+      {"name":null,"center":[-89.067887,17.176323],"radiusM":169,"source":"osm","ref":"way/595932893"},
+      {"name":null,"center":[-89.057262,17.179104],"radiusM":191.5,"source":"osm","ref":"way/596184905"},
+      {"name":null,"center":[-89.056401,17.159062],"radiusM":104.7,"source":"osm","ref":"way/1052272381"},
+      {"name":null,"center":[-89.089175,17.140973],"radiusM":143.9,"source":"osm","ref":"way/698422176"},
+      {"name":null,"center":[-89.055153,17.139861],"radiusM":246.5,"source":"osm","ref":"way/652533188"},
+      {"name":null,"center":[-89.071985,17.170577],"radiusM":76.5,"source":"osm","ref":"way/597134207"},
+      {"name":null,"center":[-89.088143,17.147463],"radiusM":73.4,"source":"osm","ref":"way/700549131"},
+      {"name":null,"center":[-89.082475,17.175889],"radiusM":163.2,"source":"osm","ref":"way/1354697950"}
+    ],
+    "gn-3581514": [
+      {"name":null,"center":[-88.578966,18.068494],"radiusM":137,"source":"osm","ref":"way/1083827774"},
+      {"name":null,"center":[-88.570722,18.095262],"radiusM":166.7,"source":"osm","ref":"way/1124857773"},
+      {"name":null,"center":[-88.546389,18.091525],"radiusM":83,"source":"osm","ref":"way/872035784"},
+      {"name":null,"center":[-88.57366,18.081597],"radiusM":101.6,"source":"osm","ref":"way/1124857771"},
+      {"name":null,"center":[-88.573862,18.064178],"radiusM":97.4,"source":"osm","ref":"way/1083901394"},
+      {"name":null,"center":[-88.540707,18.070177],"radiusM":99.7,"source":"osm","ref":"way/871993657"},
+      {"name":null,"center":[-88.556858,18.059994],"radiusM":63.6,"source":"osm","ref":"way/1124857768"},
+      {"name":null,"center":[-88.575598,18.101659],"radiusM":79.6,"source":"osm","ref":"way/1083276446"},
+      {"name":null,"center":[-88.570291,18.059331],"radiusM":60.5,"source":"osm","ref":"way/1083901389"},
+      {"name":null,"center":[-88.577129,18.081224],"radiusM":68.6,"source":"osm","ref":"way/1086553345"}
+    ],
+    "gn-3582677": [
+      {"name":null,"center":[-88.208291,17.48176],"radiusM":176.3,"source":"osm","ref":"way/742736464"},
+      {"name":"Krooman Public Reserve","center":[-88.209268,17.496801],"radiusM":71,"source":"osm","ref":"way/1257060120"},
+      {"name":null,"center":[-88.220268,17.491063],"radiusM":92.9,"source":"osm","ref":"way/742736463"},
+      {"name":null,"center":[-88.20552,17.483052],"radiusM":105.9,"source":"osm","ref":"way/1115560247"},
+      {"name":null,"center":[-88.194881,17.513746],"radiusM":126.5,"source":"osm","ref":"way/870944951"},
+      {"name":null,"center":[-88.182358,17.500275],"radiusM":80.6,"source":"osm","ref":"way/1118966735"},
+      {"name":null,"center":[-88.215232,17.508991],"radiusM":28.2,"source":"osm","ref":"way/948280951"},
+      {"name":"MCC Grounds","center":[-88.189339,17.504374],"radiusM":58.7,"source":"osm","ref":"way/1118966738"},
+      {"name":null,"center":[-88.198137,17.505051],"radiusM":35.4,"source":"osm","ref":"way/1126817932"},
+      {"name":null,"center":[-88.183887,17.499605],"radiusM":42.1,"source":"osm","ref":"way/1354787774"}
+    ]
+  }
+}

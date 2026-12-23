@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "country": "HN",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3600026": [
+      {"name":"Parque Central de Puerto Cortés (way/263406588)","center":[-87.943753,15.845302],"radiusM":40.5,"source":"osm","ref":"way/263406588"},
+      {"name":"Parque Central de Puerto Cortés (way/920944320)","center":[-87.943753,15.845302],"radiusM":40.5,"source":"osm","ref":"way/920944320"}
+    ],
+    "gn-3600195": [
+      {"name":"Parque Cabañas","center":[-87.127434,15.143359],"radiusM":33.1,"source":"osm","ref":"way/1200889476"},
+      {"name":"Parque Lomita de Santiago","center":[-87.122483,15.137196],"radiusM":32.7,"source":"osm","ref":"way/1200850977"}
+    ],
+    "gn-3600199": [],
+    "gn-3600254": [],
+    "gn-3600327": [
+      {"name":null,"center":[-87.99083,15.32119],"radiusM":46.1,"source":"osm","ref":"way/883355697"},
+      {"name":null,"center":[-87.991427,15.323845],"radiusM":46.8,"source":"osm","ref":"way/883355694"},
+      {"name":null,"center":[-87.984317,15.322715],"radiusM":46.3,"source":"osm","ref":"way/883355692"},
+      {"name":null,"center":[-87.985015,15.320362],"radiusM":39.5,"source":"osm","ref":"way/883355693"},
+      {"name":"Parque Morazán","center":[-87.985567,15.318501],"radiusM":33.6,"source":"osm","ref":"way/787822016"}
+    ],
+    "gn-3600340": [],
+    "gn-3600358": [],
+    "gn-3600704": [
+      {"name":"Area verde","center":[-86.008602,15.661086],"radiusM":29.3,"source":"osm","ref":"way/810377759"}
+    ],
+    "gn-3600841": [],
+    "gn-3600931": [
+      {"name":"Jardín Botánico Lancetilla","center":[-87.455841,15.767821],"radiusM":89.6,"source":"osm","ref":"way/1242306103"},
+      {"name":"Área Verde los Dodgers","center":[-87.469011,15.779002],"radiusM":44.2,"source":"osm","ref":"way/820349014"},
+      {"name":"Área Verde y de Juegos 19 de julio","center":[-87.465726,15.773788],"radiusM":46.3,"source":"osm","ref":"way/820349418"}
+    ],
+    "gn-3600949": [
+      {"name":"Parque Naciones Unidas El Picacho","center":[-87.195182,14.126375],"radiusM":539.4,"source":"osm","ref":"way/34317542"},
+      {"name":null,"center":[-87.201849,14.072225],"radiusM":35.4,"source":"osm","ref":"way/1205360586"},
+      {"name":"Club del BCIE","center":[-87.204857,14.075705],"radiusM":101.2,"source":"osm","ref":"way/34685053"},
+      {"name":null,"center":[-87.199108,14.071114],"radiusM":42.3,"source":"osm","ref":"way/1205360619"},
+      {"name":null,"center":[-87.156462,14.079203],"radiusM":57.6,"source":"osm","ref":"relation/16316913"},
+      {"name":"Parque Centroamérica","center":[-87.23603,14.09155],"radiusM":59.8,"source":"osm","ref":"way/1205032510"},
+      {"name":null,"center":[-87.231308,14.081295],"radiusM":64.4,"source":"osm","ref":"relation/16326942"},
+      {"name":"Parque Cerrito de la Felicidad","center":[-87.182563,14.06486],"radiusM":56.2,"source":"osm","ref":"relation/16264499"},
+      {"name":"Parque Honduras","center":[-87.174129,14.056373],"radiusM":56.1,"source":"osm","ref":"way/1214669884"},
+      {"name":null,"center":[-87.218967,14.05727],"radiusM":28.1,"source":"osm","ref":"way/798119652"}
+    ],
+    "gn-3601159": [],
+    "gn-3601211": [],
+    "gn-3601311": [
+      {"name":"Reserva Natural Bosque Calanterique","center":[-87.852012,14.606113],"radiusM":347.9,"source":"osm","ref":"way/1530949319"},
+      {"name":"area verde (way/825569281)","center":[-87.844943,14.591379],"radiusM":113.4,"source":"osm","ref":"way/825569281"},
+      {"name":"area verde CAMPOS DEPORTIVOS.","center":[-87.838982,14.590061],"radiusM":83.2,"source":"osm","ref":"way/825569277"},
+      {"name":"area verde (way/825569280)","center":[-87.845743,14.594408],"radiusM":52.7,"source":"osm","ref":"way/825569280"},
+      {"name":"area verde (way/825569278)","center":[-87.840155,14.592646],"radiusM":40.1,"source":"osm","ref":"way/825569278"},
+      {"name":"area verde protegida de quebrada.","center":[-87.826705,14.594515],"radiusM":32.1,"source":"osm","ref":"way/825569263"},
+      {"name":"area verde (way/825569269)","center":[-87.832727,14.595438],"radiusM":32.7,"source":"osm","ref":"way/825569269"},
+      {"name":"area verde (way/825569279)","center":[-87.841749,14.593265],"radiusM":33.5,"source":"osm","ref":"way/825569279"},
+      {"name":"Área verde","center":[-87.837669,14.594935],"radiusM":31.3,"source":"osm","ref":"way/836167463"}
+    ],
+    "gn-3601403": [],
+    "gn-3601494": [
+      {"name":"Parque Infantil","center":[-88.783676,14.770107],"radiusM":29.4,"source":"osm","ref":"way/1197792709"}
+    ],
+    "gn-3601516": [
+      {"name":"Parque Central de Santa Rita","center":[-87.880935,15.196184],"radiusM":33.6,"source":"osm","ref":"way/764001564"}
+    ],
+    "gn-3601627": [],
+    "gn-3601691": [
+      {"name":null,"center":[-88.241136,14.942706],"radiusM":31.7,"source":"osm","ref":"relation/16220829"},
+      {"name":"Centro de Exposición Ganadera (AGASBA)","center":[-88.233153,14.922687],"radiusM":32.3,"source":"osm","ref":"way/1200025693"}
+    ],
+    "gn-3601782": [
+      {"name":"Reserva Natural Campisa","center":[-87.985095,15.534939],"radiusM":519.3,"source":"osm","ref":"way/1432092131"},
+      {"name":null,"center":[-87.992601,15.500592],"radiusM":140.4,"source":"osm","ref":"way/709664348"},
+      {"name":null,"center":[-87.967135,15.472108],"radiusM":150.8,"source":"osm","ref":"way/1474021240"},
+      {"name":null,"center":[-88.027926,15.467039],"radiusM":94.1,"source":"osm","ref":"way/559272134"},
+      {"name":null,"center":[-88.02479,15.465019],"radiusM":119.4,"source":"osm","ref":"way/559272133"},
+      {"name":"plaza Agas.","center":[-88.02642,15.45881],"radiusM":34.7,"source":"osm","ref":"way/821361797"},
+      {"name":null,"center":[-87.999178,15.546057],"radiusM":82.5,"source":"osm","ref":"way/1471093176"},
+      {"name":"Parque Mackay","center":[-88.033892,15.555524],"radiusM":79.5,"source":"osm","ref":"way/1471782847"},
+      {"name":null,"center":[-88.036862,15.479013],"radiusM":43.8,"source":"osm","ref":"way/551085124"},
+      {"name":"Parque Salamanca 3","center":[-87.978437,15.514606],"radiusM":49.3,"source":"osm","ref":"way/1469552016"}
+    ],
+    "gn-3601787": [],
+    "gn-3601932": [],
+    "gn-3601977": [
+      {"name":"Parque Armando Reyes Baca","center":[-87.447892,13.419588],"radiusM":31.2,"source":"osm","ref":"way/688981664"}
+    ],
+    "gn-3601999": [],
+    "gn-3602097": [],
+    "gn-3602272": [],
+    "gn-3602444": [],
+    "gn-3602680": [],
+    "gn-3602952": [],
+    "gn-3603330": [],
+    "gn-3604229": [],
+    "gn-3604251": [
+      {"name":"Plaza Cívica","center":[-86.564314,15.476901],"radiusM":35.6,"source":"osm","ref":"way/763490114"},
+      {"name":"Parque Bella Vista","center":[-86.577427,15.485909],"radiusM":37.4,"source":"osm","ref":"way/763909781"}
+    ],
+    "gn-3604579": [],
+    "gn-3605000": [
+      {"name":"Parque PMA","center":[-87.294497,13.295594],"radiusM":32.1,"source":"osm","ref":"way/496864063"}
+    ],
+    "gn-3605186": [],
+    "gn-3606048": [],
+    "gn-3607254": [
+      {"name":"Parque Los Enamorados","center":[-87.677155,14.318582],"radiusM":43.8,"source":"osm","ref":"way/761783811"},
+      {"name":"Parque La Chácara","center":[-87.680905,14.326214],"radiusM":29.3,"source":"osm","ref":"way/761783810"}
+    ],
+    "gn-3607294": [],
+    "gn-3607511": [
+      {"name":null,"center":[-87.930063,15.446144],"radiusM":44.7,"source":"osm","ref":"way/1590940409"},
+      {"name":null,"center":[-87.92502,15.454379],"radiusM":86.8,"source":"osm","ref":"way/1487864006"},
+      {"name":null,"center":[-87.932525,15.443319],"radiusM":43.9,"source":"osm","ref":"way/1590940410"},
+      {"name":null,"center":[-87.924095,15.452973],"radiusM":44.3,"source":"osm","ref":"way/1590940406"},
+      {"name":null,"center":[-87.922435,15.454876],"radiusM":44.5,"source":"osm","ref":"way/1590940407"},
+      {"name":null,"center":[-87.905568,15.441576],"radiusM":46.5,"source":"osm","ref":"way/881638257"},
+      {"name":"Parque Central de La Lima","center":[-87.928894,15.439795],"radiusM":39.6,"source":"osm","ref":"way/576398843"}
+    ],
+    "gn-3607728": [],
+    "gn-3608248": [
+      {"name":"Parque Nacional Pico Bonito","center":[-86.769725,15.745098],"radiusM":698.5,"source":"osm","ref":"relation/5263941"},
+      {"name":null,"center":[-86.805238,15.769364],"radiusM":92.6,"source":"osm","ref":"way/119109378"},
+      {"name":"Club Deportivo y Social Vida","center":[-86.764483,15.77907],"radiusM":88.2,"source":"osm","ref":"way/1193046832"},
+      {"name":"Jardín Botánico","center":[-86.781457,15.783],"radiusM":95,"source":"osm","ref":"way/37113596"},
+      {"name":"Universidad Católica de Honduras - Campus San Isidro","center":[-86.799911,15.766806],"radiusM":63.4,"source":"osm","ref":"way/118898745"},
+      {"name":"Parque Los Maestros","center":[-86.799059,15.781815],"radiusM":43.4,"source":"osm","ref":"way/1192974025"},
+      {"name":null,"center":[-86.787543,15.771803],"radiusM":45.5,"source":"osm","ref":"way/1193024659"},
+      {"name":"Research Standard Fruit Company","center":[-86.785213,15.781829],"radiusM":42.8,"source":"osm","ref":"way/37113586"},
+      {"name":"Parque Sutrasfco","center":[-86.801165,15.77821],"radiusM":29.2,"source":"osm","ref":"way/1192980502"},
+      {"name":"Parque Central Francisco Morazán","center":[-86.791824,15.783683],"radiusM":32.3,"source":"osm","ref":"way/37112683"}
+    ],
+    "gn-3608503": [
+      {"name":"Plaza Central Francisco de Paula Flores","center":[-86.218909,14.671089],"radiusM":28.9,"source":"osm","ref":"way/1199659258"}
+    ],
+    "gn-3608822": [],
+    "gn-3609389": [],
+    "gn-3609742": [],
+    "gn-3609775": [],
+    "gn-3610380": [],
+    "gn-3610613": [
+      {"name":null,"center":[-87.808583,15.40649],"radiusM":51,"source":"osm","ref":"way/821740332"},
+      {"name":"Plaza verde Carretera Hacia Hospital.","center":[-87.795528,15.395227],"radiusM":29.8,"source":"osm","ref":"way/822444972"},
+      {"name":"Parque y museo Ferroviario","center":[-87.81025,15.394287],"radiusM":35.9,"source":"osm","ref":"way/819699613"},
+      {"name":"plaza de juegos","center":[-87.809986,15.392643],"radiusM":45.3,"source":"osm","ref":"way/821729133"},
+      {"name":"area verde la fragua","center":[-87.814345,15.396818],"radiusM":32.1,"source":"osm","ref":"way/825613974"},
+      {"name":null,"center":[-87.813717,15.3968],"radiusM":29.1,"source":"osm","ref":"way/825613972"}
+    ],
+    "gn-3610965": [
+      {"name":"Parque Ramón Ignacio Días","center":[-86.553056,13.86136],"radiusM":31.1,"source":"osm","ref":"way/667618426"},
+      {"name":"Parque Central Ramón Rosa","center":[-86.551133,13.859827],"radiusM":30.6,"source":"osm","ref":"way/576550410"}
+    ],
+    "gn-3611150": [
+      {"name":"Parque Central El Negrito","center":[-87.698049,15.313398],"radiusM":31.2,"source":"osm","ref":"way/763392034"}
+    ],
+    "gn-3612810": [],
+    "gn-3612907": [
+      {"name":null,"center":[-86.572248,14.031417],"radiusM":43.7,"source":"osm","ref":"way/782270460"},
+      {"name":"Parque San Sebastian","center":[-86.569081,14.032398],"radiusM":29.4,"source":"osm","ref":"relation/10432928"},
+      {"name":null,"center":[-86.572452,14.032333],"radiusM":32.6,"source":"osm","ref":"way/944373573"}
+    ],
+    "gn-3613015": [],
+    "gn-3613171": [],
+    "gn-3613321": [
+      {"name":"Antiguo parque Infantil","center":[-87.643924,14.45201],"radiusM":74.3,"source":"osm","ref":"way/1525965073"},
+      {"name":"Parque Infantil Tenguaje","center":[-87.629798,14.439625],"radiusM":38.1,"source":"osm","ref":"way/1197140386"},
+      {"name":"Parque Casa Blanca","center":[-87.649678,14.461769],"radiusM":28.8,"source":"osm","ref":"way/327520669"},
+      {"name":"Plaza Central León Alvarado","center":[-87.641517,14.460174],"radiusM":28.3,"source":"osm","ref":"way/485602820"}
+    ],
+    "gn-3613361": [],
+    "gn-3613394": [],
+    "gn-3613528": [
+      {"name":"Plaza de la Solidaridad","center":[-87.191111,13.30258],"radiusM":34.9,"source":"osm","ref":"way/311442659"},
+      {"name":"Parque Cabañas","center":[-87.190591,13.299768],"radiusM":31.2,"source":"osm","ref":"way/283740124"},
+      {"name":"Cancha Suyapa","center":[-87.172338,13.314638],"radiusM":32,"source":"osm","ref":"way/493338320"},
+      {"name":"Cancha Las Colinas","center":[-87.167949,13.30951],"radiusM":38.4,"source":"osm","ref":"way/493340086"}
+    ],
+    "gn-3613533": [
+      {"name":"Parque principal Colonia Canada","center":[-87.955078,15.605912],"radiusM":42.4,"source":"osm","ref":"way/913692886"},
+      {"name":"Parque Central de Choloma","center":[-87.951765,15.612266],"radiusM":28.2,"source":"osm","ref":"way/370785871"}
+    ],
+    "gn-3613974": [
+      {"name":"Polideportivo Ramón Díaz López","center":[-85.888304,14.847758],"radiusM":101.1,"source":"osm","ref":"way/681654904"},
+      {"name":"Parque Cultural","center":[-85.900027,14.851517],"radiusM":57.1,"source":"osm","ref":"way/681655387"},
+      {"name":"Parque Central Félix Reyes","center":[-85.897888,14.852089],"radiusM":31.4,"source":"osm","ref":"way/322991309"},
+      {"name":"Parque Agaco","center":[-85.898918,14.844802],"radiusM":32.4,"source":"osm","ref":"way/716993738"}
+    ],
+    "gn-3614797": [],
+    "gn-3614975": [],
+    "gn-3615028": [],
+    "gn-3615069": [],
+    "gn-8556321": [
+      {"name":null,"center":[-86.826772,15.760517],"radiusM":31.8,"source":"osm","ref":"way/1193444508"}
+    ]
+  }
+}

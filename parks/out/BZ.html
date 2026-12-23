@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - BZ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Belize (BZ)</h1>
+ <div>4 cities, 40 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-3581164","lat":17.916,"lon":-87.9659,"parks":[{"name":null,"ref":"way/889978730","center":[-87.978077,17.899753],"radiusM":90.6},{"name":null,"ref":"way/888995737","center":[-87.976068,17.901862],"radiusM":36.5},{"name":null,"ref":"way/914756158","center":[-87.974523,17.906269],"radiusM":51.2},{"name":null,"ref":"way/914756161","center":[-87.971744,17.909332],"radiusM":29.7},{"name":null,"ref":"way/916848998","center":[-87.976332,17.931555],"radiusM":63.2},{"name":null,"ref":"way/1118706746","center":[-87.956807,17.93077],"radiusM":28.8},{"name":null,"ref":"way/916735439","center":[-87.963889,17.917048],"radiusM":32.9},{"name":null,"ref":"way/1133029718","center":[-87.972905,17.934134],"radiusM":51.6},{"name":null,"ref":"way/889016972","center":[-87.978104,17.911238],"radiusM":46.9},{"name":null,"ref":"way/1133030523","center":[-87.953885,17.933666],"radiusM":40.9}]},{"id":"gn-3581194","lat":17.1588,"lon":-89.0696,"parks":[{"name":null,"ref":"relation/9705040","center":[-89.055153,17.139861],"radiusM":246.5},{"name":null,"ref":"relation/8382363","center":[-89.08807,17.174817],"radiusM":153.5},{"name":null,"ref":"way/595932893","center":[-89.067887,17.176323],"radiusM":169},{"name":null,"ref":"way/596184905","center":[-89.057262,17.179104],"radiusM":191.5},{"name":null,"ref":"way/1052272381","center":[-89.056401,17.159062],"radiusM":104.7},{"name":null,"ref":"way/698422176","center":[-89.089175,17.140973],"radiusM":143.9},{"name":null,"ref":"way/652533188","center":[-89.055153,17.139861],"radiusM":246.5},{"name":null,"ref":"way/597134207","center":[-89.071985,17.170577],"radiusM":76.5},{"name":null,"ref":"way/700549131","center":[-89.088143,17.147463],"radiusM":73.4},{"name":null,"ref":"way/1354697950","center":[-89.082475,17.175889],"radiusM":163.2}]},{"id":"gn-3581514","lat":18.0812,"lon":-88.5633,"parks":[{"name":null,"ref":"way/1083827774","center":[-88.578966,18.068494],"radiusM":137},{"name":null,"ref":"way/1124857773","center":[-88.570722,18.095262],"radiusM":166.7},{"name":null,"ref":"way/872035784","center":[-88.546389,18.091525],"radiusM":83},{"name":null,"ref":"way/1124857771","center":[-88.57366,18.081597],"radiusM":101.6},{"name":null,"ref":"way/1083901394","center":[-88.573862,18.064178],"radiusM":97.4},{"name":null,"ref":"way/871993657","center":[-88.540707,18.070177],"radiusM":99.7},{"name":null,"ref":"way/1124857768","center":[-88.556858,18.059994],"radiusM":63.6},{"name":null,"ref":"way/1083276446","center":[-88.575598,18.101659],"radiusM":79.6},{"name":null,"ref":"way/1083901389","center":[-88.570291,18.059331],"radiusM":60.5},{"name":null,"ref":"way/1086553345","center":[-88.577129,18.081224],"radiusM":68.6}]},{"id":"gn-3582677","lat":17.4995,"lon":-88.1976,"parks":[{"name":null,"ref":"way/742736464","center":[-88.208291,17.48176],"radiusM":176.3},{"name":"Krooman Public Reserve","ref":"way/1257060120","center":[-88.209268,17.496801],"radiusM":71},{"name":null,"ref":"way/742736463","center":[-88.220268,17.491063],"radiusM":92.9},{"name":null,"ref":"way/1115560247","center":[-88.20552,17.483052],"radiusM":105.9},{"name":null,"ref":"way/870944951","center":[-88.194881,17.513746],"radiusM":126.5},{"name":null,"ref":"way/1118966735","center":[-88.182358,17.500275],"radiusM":80.6},{"name":null,"ref":"way/948280951","center":[-88.215232,17.508991],"radiusM":28.2},{"name":"MCC Grounds","ref":"way/1118966738","center":[-88.189339,17.504374],"radiusM":58.7},{"name":null,"ref":"way/1126817932","center":[-88.198137,17.505051],"radiusM":35.4},{"name":null,"ref":"way/1354787774","center":[-88.183887,17.499605],"radiusM":42.1}]}],"spot":[{"cityId":"gn-3582677","name":null,"ref":"way/948280951","radiusM":28.2,"clearanceM":15.1,"label":"way/948280951","why":"smallest radius"},{"cityId":"gn-3581164","name":null,"ref":"way/1118706746","radiusM":28.8,"clearanceM":15,"label":"way/1118706746","why":"smallest radius"},{"cityId":"gn-3581164","name":null,"ref":"way/914756161","radiusM":29.7,"clearanceM":15,"label":"way/914756161","why":"smallest radius"},{"cityId":"gn-3581164","name":null,"ref":"way/916735439","radiusM":32.9,"clearanceM":15.2,"label":"way/916735439","why":"smallest radius"},{"cityId":"gn-3582677","name":null,"ref":"way/1126817932","radiusM":35.4,"clearanceM":15,"label":"way/1126817932","why":"smallest radius"},{"cityId":"gn-3581164","name":null,"ref":"way/914756158","radiusM":51.2,"clearanceM":14.9,"label":"way/914756158","why":"closest to an excluded feature"},{"cityId":"gn-3581164","name":null,"ref":"way/1133029718","radiusM":51.6,"clearanceM":15,"label":"way/1133029718","why":"closest to an excluded feature"},{"cityId":"gn-3581164","name":null,"ref":"way/1133030523","radiusM":40.9,"clearanceM":15,"label":"way/1133030523","why":"closest to an excluded feature"},{"cityId":"gn-3581164","name":null,"ref":"way/888995737","radiusM":36.5,"clearanceM":15,"label":"way/888995737","why":"closest to an excluded feature"},{"cityId":"gn-3581164","name":null,"ref":"way/889016972","radiusM":46.9,"clearanceM":15,"label":"way/889016972","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

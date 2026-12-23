@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - PA</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Panama (PA)</h1>
+ <div>20 cities, 73 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-3700164","lat":8.8932,"lon":-79.6234,"parks":[]},{"id":"gn-3700563","lat":9.0894,"lon":-79.3831,"parks":[{"name":null,"ref":"way/669421817","center":[-79.37689,9.086754],"radiusM":89.8},{"name":null,"ref":"way/669421816","center":[-79.375936,9.088945],"radiusM":127.8},{"name":null,"ref":"way/669421818","center":[-79.380847,9.082474],"radiusM":32},{"name":null,"ref":"way/1275869701","center":[-79.381129,9.069569],"radiusM":65.2},{"name":null,"ref":"way/1279197726","center":[-79.391586,9.068753],"radiusM":92.5},{"name":null,"ref":"way/1576660758","center":[-79.383633,9.074429],"radiusM":76.8},{"name":null,"ref":"way/1356273398","center":[-79.385265,9.075169],"radiusM":30.3},{"name":null,"ref":"way/1575699939","center":[-79.396282,9.070275],"radiusM":70.8},{"name":null,"ref":"way/1356273407","center":[-79.382388,9.070434],"radiusM":57.2},{"name":null,"ref":"way/1356273406","center":[-79.382883,9.072581],"radiusM":42.7}]},{"id":"gn-3701117","lat":8.1,"lon":-80.9833,"parks":[{"name":null,"ref":"way/819203974","center":[-80.982877,8.086841],"radiusM":63.6},{"name":null,"ref":"way/797603650","center":[-80.974472,8.112571],"radiusM":49.6},{"name":null,"ref":"way/799466588","center":[-80.980224,8.101971],"radiusM":37.5},{"name":"San Martín","ref":"way/884490789","center":[-80.964436,8.110076],"radiusM":34.8},{"name":"MIDA","ref":"way/891040215","center":[-80.973148,8.101635],"radiusM":38.3}]},{"id":"gn-3701329","lat":9.0503,"lon":-79.4707,"parks":[{"name":"Parque Felipe Motta","ref":"way/386233386","center":[-79.470991,9.013823],"radiusM":155.8},{"name":null,"ref":"way/734695184","center":[-79.486541,9.050355],"radiusM":108.3},{"name":null,"ref":"relation/17933274","center":[-79.467025,9.032264],"radiusM":42.9},{"name":null,"ref":"way/734695176","center":[-79.481296,9.048774],"radiusM":43.4}]},{"id":"gn-3701682","lat":9.3452,"lon":-79.8054,"parks":[]},{"id":"gn-3703068","lat":8.5189,"lon":-80.3573,"parks":[{"name":"Reserva Forestal Cerro Centenario","ref":"way/550983395","center":[-80.349287,8.504139],"radiusM":62.8},{"name":"Reserva Forestal Hnos. Arias Madrid.","ref":"way/550981806","center":[-80.356616,8.525245],"radiusM":34.6}]},{"id":"gn-3703229","lat":8.377,"lon":-82.4295,"parks":[{"name":null,"ref":"relation/12856222","center":[-82.40952,8.358275],"radiusM":298.9},{"name":null,"ref":"relation/16615713","center":[-82.449754,8.396312],"radiusM":205.2},{"name":null,"ref":"relation/16615704","center":[-82.42972,8.395424],"radiusM":129.1},{"name":"Eco Parque Los Manglares","ref":"relation/14878362","center":[-82.430399,8.388178],"radiusM":45.7}]},{"id":"gn-3703443","lat":8.9936,"lon":-79.5197,"parks":[{"name":"Parque Nacional Camino de Cruces","ref":"relation/22577914","center":[-79.54194,9.034368],"radiusM":42.8},{"name":"Reserva Marino Costera Manglares de Panamá Viejo","ref":"way/1478721554","center":[-79.490512,9.002337],"radiusM":320.8},{"name":"Parque Recreativo y Cultural Omar","ref":"way/204080447","center":[-79.50843,9.003121],"radiusM":119.8},{"name":"Conjunto Monumental de Panama Viejo","ref":"way/317525706","center":[-79.484376,9.007053],"radiusM":139.2},{"name":"Explora - Centro de Ciencias y Arte","ref":"way/468472246","center":[-79.527993,9.033722],"radiusM":28.9},{"name":null,"ref":"way/1285343032","center":[-79.504842,8.98619],"radiusM":71.1},{"name":null,"ref":"way/1283023438","center":[-79.563069,8.99701],"radiusM":59.1},{"name":"Casa Club de la Contraloría","ref":"way/499390027","center":[-79.514252,9.028571],"radiusM":61.4},{"name":null,"ref":"way/1346286540","center":[-79.562224,8.997851],"radiusM":34.2}]},{"id":"gn-3707899","lat":8.5167,"lon":-82.6239,"parks":[{"name":null,"ref":"way/1153128733","center":[-82.609002,8.52524],"radiusM":201.1}]},{"id":"gn-3707961","lat":8.8776,"lon":-79.7801,"parks":[{"name":null,"ref":"way/716761359","center":[-79.775445,8.887459],"radiusM":47.6},{"name":null,"ref":"way/683727531","center":[-79.762707,8.881795],"radiusM":45.6}]},{"id":"gn-3708306","lat":9.0406,"lon":-79.4408,"parks":[{"name":"Refugio de Vida Silvestre Humedal de Bahía de Panamá","ref":"way/723549086","center":[-79.429853,9.020113],"radiusM":255},{"name":null,"ref":"way/1434508433","center":[-79.428568,9.037927],"radiusM":131.9},{"name":null,"ref":"way/1434508441","center":[-79.436234,9.036917],"radiusM":127.7},{"name":null,"ref":"way/1277957167","center":[-79.432466,9.030449],"radiusM":152.6},{"name":null,"ref":"way/1428184600","center":[-79.424427,9.038957],"radiusM":69.7},{"name":"Parque Comunidad de Villa Las Acacias","ref":"way/592150117","center":[-79.42098,9.042349],"radiusM":46.2},{"name":null,"ref":"way/1290134075","center":[-79.457256,9.029661],"radiusM":46.2},{"name":null,"ref":"way/1435556605","center":[-79.441674,9.035443],"radiusM":60.8},{"name":null,"ref":"way/1277954174","center":[-79.444631,9.018239],"radiusM":48},{"name":null,"ref":"way/1290134070","center":[-79.460166,9.029454],"radiusM":32.2}]},{"id":"gn-3711668","lat":8.4273,"lon":-82.4309,"parks":[{"name":null,"ref":"relation/16238807","center":[-82.444975,8.446718],"radiusM":336},{"name":"Parque Metropolitano de David","ref":"relation/17061432","center":[-82.437385,8.441867],"radiusM":51.3},{"name":"Parque Omar Torrijos Herrera","ref":"relation/18019603","center":[-82.436759,8.418826],"radiusM":41.4},{"name":"Parque Miguel de Cervantes Saavedra","ref":"way/31551541","center":[-82.425442,8.428051],"radiusM":36},{"name":null,"ref":"way/233699590","center":[-82.441515,8.435786],"radiusM":38.7}]},{"id":"gn-3711699","lat":8.9709,"lon":-79.5461,"parks":[{"name":"Parque Urracá","ref":"way/73319743","center":[-79.527946,8.975344],"radiusM":54.7},{"name":"Parque Electoral","ref":"way/1584322649","center":[-79.546977,8.967427],"radiusM":42.2},{"name":null,"ref":"way/1582535778","center":[-79.546062,8.971408],"radiusM":34.1},{"name":"Iron City Park Feria","ref":"way/1491866496","center":[-79.550075,8.978313],"radiusM":32.9}]},{"id":"gn-3712076","lat":9.3603,"lon":-79.9002,"parks":[{"name":null,"ref":"way/1097756593","center":[-79.897906,9.365758],"radiusM":76},{"name":"Parque de la Juventud","ref":"way/30687065","center":[-79.902862,9.366681],"radiusM":36},{"name":null,"ref":"way/1097707997","center":[-79.894365,9.361935],"radiusM":30.8},{"name":null,"ref":"relation/22792529","center":[-79.895679,9.356603],"radiusM":34.3}]},{"id":"gn-3712455","lat":9.154,"lon":-79.6202,"parks":[{"name":"Parque Nacional Soberanía","ref":"relation/11768940","center":[-79.631545,9.137399],"radiusM":332.6},{"name":null,"ref":"way/834520950","center":[-79.627029,9.155282],"radiusM":31.9}]},{"id":"gn-3712560","lat":9.43,"lon":-82.52,"parks":[{"name":"Area Verde en el Antiguo Meandro del Rio Changuinola","ref":"relation/11930725","center":[-82.499963,9.436305],"radiusM":33.6},{"name":null,"ref":"way/883295066","center":[-82.524016,9.416808],"radiusM":48.3}]},{"id":"gn-3712884","lat":9.3622,"lon":-79.8323,"parks":[{"name":null,"ref":"relation/11875030","center":[-79.842779,9.36382],"radiusM":214.4},{"name":null,"ref":"relation/11891774","center":[-79.838414,9.384233],"radiusM":46.8}]},{"id":"gn-3714637","lat":8.9398,"lon":-79.6404,"parks":[]},{"id":"gn-3714734","lat":8.9602,"lon":-79.5514,"parks":[{"name":"Parque Torrijos-Carter.","ref":"way/548767572","center":[-79.550803,8.93809],"radiusM":38.2},{"name":null,"ref":"way/695502386","center":[-79.556384,8.96333],"radiusM":51.2},{"name":null,"ref":"way/1500256635","center":[-79.555059,8.964781],"radiusM":28.6},{"name":"Airport plaza park","ref":"way/495097062","center":[-79.561078,8.970549],"radiusM":56.5},{"name":null,"ref":"way/679924088","center":[-79.552937,8.961053],"radiusM":30.8},{"name":null,"ref":"way/679924097","center":[-79.544982,8.958581],"radiusM":28.1},{"name":null,"ref":"way/679627801","center":[-79.555753,8.959433],"radiusM":28.6}]},{"id":"gn-3714932","lat":9.1227,"lon":-79.5567,"parks":[]}],"spot":[{"cityId":"gn-3714734","name":null,"ref":"way/679924097","radiusM":28.1,"clearanceM":15,"label":"way/679924097","why":"smallest radius"},{"cityId":"gn-3714734","name":null,"ref":"way/1500256635","radiusM":28.6,"clearanceM":15,"label":"way/1500256635","why":"smallest radius"},{"cityId":"gn-3714734","name":null,"ref":"way/679627801","radiusM":28.6,"clearanceM":15,"label":"way/679627801","why":"smallest radius"},{"cityId":"gn-3703443","name":"Explora - Centro de Ciencias y Arte","ref":"way/468472246","radiusM":28.9,"clearanceM":15,"label":"Explora - Centro de Ciencias y Arte","why":"smallest radius"},{"cityId":"gn-3700563","name":null,"ref":"way/1356273398","radiusM":30.3,"clearanceM":15,"label":"way/1356273398","why":"smallest radius"},{"cityId":"gn-3700563","name":null,"ref":"way/1575699939","radiusM":70.8,"clearanceM":14.9,"label":"way/1575699939","why":"closest to an excluded feature"},{"cityId":"gn-3707961","name":null,"ref":"way/683727531","radiusM":45.6,"clearanceM":14.9,"label":"way/683727531","why":"closest to an excluded feature"},{"cityId":"gn-3700563","name":null,"ref":"way/1279197726","radiusM":92.5,"clearanceM":15,"label":"way/1279197726","why":"closest to an excluded feature"},{"cityId":"gn-3700563","name":null,"ref":"way/1356273406","radiusM":42.7,"clearanceM":15,"label":"way/1356273406","why":"closest to an excluded feature"},{"cityId":"gn-3700563","name":null,"ref":"way/1576660758","radiusM":76.8,"clearanceM":15,"label":"way/1576660758","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "country": "SR",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3383330": [
+      {"name":null,"center":[-55.189266,5.867881],"radiusM":185.3,"source":"osm","ref":"way/464381911"},
+      {"name":null,"center":[-55.183473,5.87819],"radiusM":322.3,"source":"osm","ref":"way/304650340"},
+      {"name":null,"center":[-55.191087,5.853614],"radiusM":177.6,"source":"osm","ref":"way/229502580"},
+      {"name":null,"center":[-55.18824,5.873024],"radiusM":164.9,"source":"osm","ref":"way/464381914"},
+      {"name":null,"center":[-55.138714,5.883191],"radiusM":120.8,"source":"osm","ref":"way/467642354"},
+      {"name":null,"center":[-55.186775,5.863484],"radiusM":71.6,"source":"osm","ref":"way/661835779"},
+      {"name":null,"center":[-55.19229,5.882459],"radiusM":207.7,"source":"osm","ref":"way/309442173"},
+      {"name":null,"center":[-55.197745,5.878147],"radiusM":201.5,"source":"osm","ref":"way/304650348"},
+      {"name":null,"center":[-55.19824,5.871916],"radiusM":201.9,"source":"osm","ref":"way/304650353"},
+      {"name":null,"center":[-55.179825,5.882249],"radiusM":29.5,"source":"osm","ref":"way/309519294"}
+    ],
+    "gn-3383714": [
+      {"name":null,"center":[-55.220344,5.708469],"radiusM":126.9,"source":"osm","ref":"way/1344928021"},
+      {"name":null,"center":[-55.224805,5.718733],"radiusM":105.9,"source":"osm","ref":"way/1320513718"},
+      {"name":null,"center":[-55.253396,5.696685],"radiusM":76.1,"source":"osm","ref":"way/310417259"},
+      {"name":null,"center":[-55.248963,5.69551],"radiusM":69.8,"source":"osm","ref":"way/310417215"},
+      {"name":null,"center":[-55.230811,5.721219],"radiusM":77,"source":"osm","ref":"way/1323731419"},
+      {"name":null,"center":[-55.229882,5.717119],"radiusM":81.7,"source":"osm","ref":"way/1344907415"},
+      {"name":null,"center":[-55.226956,5.715871],"radiusM":77.8,"source":"osm","ref":"way/1344916923"},
+      {"name":null,"center":[-55.217928,5.70521],"radiusM":74.6,"source":"osm","ref":"way/1344928029"},
+      {"name":null,"center":[-55.237417,5.716314],"radiusM":94.5,"source":"osm","ref":"way/310198411"},
+      {"name":null,"center":[-55.234666,5.715055],"radiusM":69.8,"source":"osm","ref":"way/1344907410"}
+    ]
+  }
+}

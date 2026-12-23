@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free circles in green areas - NI</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+ body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1c1c1c; background: #fff; }
+ header { padding: 12px 16px; background: #10150a; color: #e9f5c4; }
+ header h1 { margin: 0 0 4px; font-size: 18px; }
+ main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; height: calc(100vh - 78px); }
+ aside { overflow: auto; padding: 8px 12px; border-right: 1px solid #ccc; }
+ #map { height: 100%; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ td, th { border-bottom: 1px solid #ddd; padding: 3px 4px; text-align: left; vertical-align: top; }
+ tr.go { cursor: pointer; } tr.go:hover { background: #f2f7e0; }
+ .muted { color: #666; } select, input { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+ @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } #map { height: 60vh; } aside { border-right: 0; } }
+</style>
+</head>
+<body>
+<header>
+ <h1>Free circles in green areas - Nicaragua (NI)</h1>
+ <div>37 cities, 82 circles. Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)</div>
+</header>
+<main>
+ <aside>
+  <label>City <input id="q" placeholder="filter by id"></label>
+  <select id="city" size="1"></select>
+  <h3>Circles in the city</h3>
+  <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
+  <h3>Spot-check suggestions</h3>
+  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+ </aside>
+ <div id="map"></div>
+</main>
+<script id="data" type="application/json">{"cities":[{"id":"gn-3616035","lat":12.1973,"lon":-86.0971,"parks":[{"name":null,"ref":"way/706103598","center":[-86.090844,12.186456],"radiusM":60.1},{"name":"Colegio","ref":"way/550929089","center":[-86.090778,12.19539],"radiusM":65.2},{"name":"Quibor","ref":"way/550929087","center":[-86.098887,12.188199],"radiusM":53.7}]},{"id":"gn-3616232","lat":13.4841,"lon":-86.5823,"parks":[]},{"id":"gn-3616234","lat":13.0439,"lon":-86.9051,"parks":[]},{"id":"gn-3616253","lat":13.7332,"lon":-84.7772,"parks":[]},{"id":"gn-3616594","lat":11.8485,"lon":-86.4384,"parks":[]},{"id":"gn-3616682","lat":11.9095,"lon":-86.2035,"parks":[]},{"id":"gn-3617052","lat":11.4398,"lon":-85.8275,"parks":[{"name":null,"ref":"way/160211989","center":[-85.822998,11.453307],"radiusM":59},{"name":null,"ref":"way/417639467","center":[-85.831483,11.442646],"radiusM":41.6},{"name":null,"ref":"way/570161753","center":[-85.829917,11.443935],"radiusM":43.4}]},{"id":"gn-3617069","lat":12.9344,"lon":-85.2235,"parks":[{"name":"Reserva Natural Cerro Musún","ref":"relation/14765395","center":[-85.215878,12.951802],"radiusM":558.1},{"name":null,"ref":"way/293186026","center":[-85.21613,12.9257],"radiusM":66.4},{"name":null,"ref":"way/293908934","center":[-85.232277,12.941665],"radiusM":30.6}]},{"id":"gn-3617095","lat":12.1596,"lon":-84.2195,"parks":[]},{"id":"gn-3617154","lat":14.0351,"lon":-83.3888,"parks":[{"name":null,"ref":"way/874161393","center":[-83.400138,14.046373],"radiusM":139.9},{"name":null,"ref":"way/310880599","center":[-83.380302,14.045151],"radiusM":82.4},{"name":null,"ref":"way/310880597","center":[-83.375809,14.04473],"radiusM":80.7},{"name":"Parque Central de Bilwi","ref":"way/310318814","center":[-83.382284,14.028348],"radiusM":29.5},{"name":"Patio","ref":"way/311834218","center":[-83.379195,14.041929],"radiusM":28.2}]},{"id":"gn-3617448","lat":13.6322,"lon":-86.474,"parks":[{"name":"Parque Central","ref":"way/42157026","center":[-86.474425,13.631824],"radiusM":30.6}]},{"id":"gn-3617459","lat":11.6876,"lon":-84.4562,"parks":[{"name":"Polideportivo Alexis Argüello","ref":"way/590558601","center":[-84.453968,11.687685],"radiusM":33.6},{"name":null,"ref":"way/591309253","center":[-84.451116,11.69675],"radiusM":30.5},{"name":null,"ref":"way/383986707","center":[-84.451116,11.69675],"radiusM":30.5}]},{"id":"gn-3617513","lat":11.757,"lon":-86.0529,"parks":[{"name":null,"ref":"way/159513941","center":[-86.061939,11.754779],"radiusM":108},{"name":null,"ref":"way/1533576718","center":[-86.056233,11.750608],"radiusM":38.1}]},{"id":"gn-3617522","lat":12.2659,"lon":-86.5647,"parks":[]},{"id":"gn-3617697","lat":12.2351,"lon":-86.4281,"parks":[{"name":null,"ref":"way/398082105","center":[-86.40815,12.23372],"radiusM":135}]},{"id":"gn-3617708","lat":12.9279,"lon":-85.9191,"parks":[{"name":"Reserva Natural Cerro Apanate","ref":"relation/15074472","center":[-85.897384,12.915544],"radiusM":285.7},{"name":"Cerro El Calvario","ref":"way/576485106","center":[-85.931904,12.927393],"radiusM":250.3},{"name":"Parque Natural, Cerro Apante.","ref":"way/687886025","center":[-85.913218,12.908581],"radiusM":134.8},{"name":"Parque Ecologico, Cerro Apante","ref":"way/632638578","center":[-85.926,12.930476],"radiusM":30.7},{"name":"Elías Alonso","ref":"way/652966420","center":[-85.919424,12.933662],"radiusM":45.1},{"name":"Parque Los Monos","ref":"way/223935269","center":[-85.917082,12.935191],"radiusM":44.3},{"name":"Quinta Méndez","ref":"way/576483759","center":[-85.915148,12.93557],"radiusM":42.4},{"name":"5 de junio","ref":"way/461418154","center":[-85.911111,12.928816],"radiusM":30.4}]},{"id":"gn-3617723","lat":11.9732,"lon":-86.0959,"parks":[{"name":"Parque Nacional Volcán Masaya","ref":"relation/5739981","center":[-86.119852,11.995688],"radiusM":274.4},{"name":null,"ref":"way/1197844360","center":[-86.070079,11.978578],"radiusM":73.9},{"name":null,"ref":"way/1197844357","center":[-86.069938,11.982193],"radiusM":58.4},{"name":null,"ref":"way/1197844365","center":[-86.071567,11.978079],"radiusM":60.7},{"name":"Parque Villa San Jerónimo y Bosco Monge","ref":"way/344430248","center":[-86.080652,11.980779],"radiusM":33.3}]},{"id":"gn-3617725","lat":11.9145,"lon":-86.1446,"parks":[]},{"id":"gn-3617763","lat":12.1328,"lon":-86.2504,"parks":[{"name":"Reserva Natural Laguna de Nejapa","ref":"relation/5838238","center":[-86.321982,12.128524],"radiusM":101.1},{"name":"Reserva Natural Laguna de Asososca","ref":"relation/20109064","center":[-86.321496,12.136765],"radiusM":103.1},{"name":null,"ref":"way/476340669","center":[-86.178566,12.137882],"radiusM":73.8},{"name":null,"ref":"way/491832306","center":[-86.306559,12.114751],"radiusM":140.5},{"name":"Feria Ganadera","ref":"way/1421564759","center":[-86.244351,12.103322],"radiusM":128.6},{"name":"Parque Luis Alfonso Velásquez Flores","ref":"way/255735229","center":[-86.272129,12.151733],"radiusM":78.3},{"name":null,"ref":"relation/5841541","center":[-86.306802,12.130899],"radiusM":28.2},{"name":"Sector Catedral","ref":"relation/5849832","center":[-86.265091,12.131507],"radiusM":39.2},{"name":null,"ref":"way/476340672","center":[-86.18061,12.143241],"radiusM":96.6},{"name":null,"ref":"relation/5850215","center":[-86.283284,12.127228],"radiusM":90.1}]},{"id":"gn-3618030","lat":12.4353,"lon":-86.8786,"parks":[{"name":null,"ref":"way/462845821","center":[-86.871109,12.443796],"radiusM":78.2},{"name":"Parque de la Cultura","ref":"way/538364593","center":[-86.869839,12.417725],"radiusM":43.5},{"name":null,"ref":"way/462846133","center":[-86.869831,12.443289],"radiusM":41.6}]},{"id":"gn-3618411","lat":12.34,"lon":-86.6753,"parks":[]},{"id":"gn-3618908","lat":12.1059,"lon":-85.3655,"parks":[{"name":"PRODESA","ref":"way/209298304","center":[-85.37645,12.103224],"radiusM":36.6}]},{"id":"gn-3618926","lat":11.8483,"lon":-86.1992,"parks":[{"name":null,"ref":"way/1529900360","center":[-86.196245,11.863795],"radiusM":36.3}]},{"id":"gn-3618929","lat":13.091,"lon":-86.0023,"parks":[{"name":null,"ref":"way/886529825","center":[-85.996997,13.088765],"radiusM":77.8},{"name":null,"ref":"way/629799227","center":[-85.999942,13.102859],"radiusM":67.5},{"name":"Parque Apapuerta de Xinotecatl","ref":"way/772544337","center":[-85.992736,13.087446],"radiusM":38.9},{"name":"Estadio Moisés Palacios Escorcia","ref":"way/200502271","center":[-85.994733,13.087092],"radiusM":44.2}]},{"id":"gn-3618954","lat":13.9222,"lon":-86.1235,"parks":[{"name":null,"ref":"way/250851998","center":[-86.131223,13.916025],"radiusM":45.9},{"name":null,"ref":"way/250852485","center":[-86.129573,13.916667],"radiusM":32.8},{"name":null,"ref":"way/250852172","center":[-86.130565,13.91572],"radiusM":32.2}]},{"id":"gn-3619136","lat":11.9306,"lon":-85.9537,"parks":[{"name":"Parque Urbano de Granada (way/97841804)","ref":"way/97841804","center":[-85.942615,11.915913],"radiusM":258},{"name":null,"ref":"way/16945766","center":[-85.938359,11.916662],"radiusM":181.6},{"name":null,"ref":"way/96965472","center":[-85.951599,11.910613],"radiusM":176.9},{"name":"Parque Urbano de Granada (way/97107938)","ref":"way/97107938","center":[-85.945496,11.924579],"radiusM":230.1},{"name":null,"ref":"way/97121253","center":[-85.967641,11.927288],"radiusM":57.5},{"name":"Parque Sandino","ref":"way/27527491","center":[-85.955761,11.937286],"radiusM":36.3},{"name":null,"ref":"way/27619849","center":[-85.954843,11.939277],"radiusM":36.3},{"name":null,"ref":"way/262313837","center":[-85.949123,11.943024],"radiusM":32.9}]},{"id":"gn-3619194","lat":13.0929,"lon":-86.3559,"parks":[{"name":"Vivero Municipal","ref":"way/45775748","center":[-86.361012,13.095702],"radiusM":105.2},{"name":"Campo Deportivo (way/45855039)","ref":"way/45855039","center":[-86.362296,13.089133],"radiusM":95.1},{"name":"Campo Deportivo (way/46100655)","ref":"way/46100655","center":[-86.346268,13.088297],"radiusM":28.8},{"name":"Campo Deportivo (Upoli)","ref":"way/46100651","center":[-86.344199,13.082824],"radiusM":32.2},{"name":"Plaza Domingo Gadea","ref":"way/45774258","center":[-86.353794,13.096508],"radiusM":30.3},{"name":"Parque Central de Estelí","ref":"way/36877525","center":[-86.356302,13.09291],"radiusM":28.9}]},{"id":"gn-3619267","lat":12.6635,"lon":-87.1666,"parks":[]},{"id":"gn-3619853","lat":11.9901,"lon":-86.3095,"parks":[]},{"id":"gn-3620170","lat":11.8581,"lon":-86.2392,"parks":[{"name":null,"ref":"way/160089492","center":[-86.242326,11.859808],"radiusM":29.8}]},{"id":"gn-3620269","lat":12.4825,"lon":-87.173,"parks":[]},{"id":"gn-3620381","lat":12.6295,"lon":-87.1313,"parks":[{"name":"Estadio Efraín Tijerino","ref":"way/548571358","center":[-87.140504,12.637774],"radiusM":64.7},{"name":"Parque Infantil","ref":"way/265148887","center":[-87.135704,12.630355],"radiusM":36.5},{"name":"Parque Central","ref":"way/251082947","center":[-87.134785,12.631182],"radiusM":43.1}]},{"id":"gn-3620390","lat":12.5704,"lon":-87.028,"parks":[{"name":"Plaza-Parque Rubén Darío","ref":"way/315563251","center":[-87.027983,12.570396],"radiusM":28.4}]},{"id":"gn-3620544","lat":12.3838,"lon":-85.5128,"parks":[]},{"id":"gn-3620674","lat":12.4726,"lon":-85.6596,"parks":[]},{"id":"gn-3620680","lat":12.0129,"lon":-83.7645,"parks":[{"name":"Parque Central de Bluefields","ref":"way/268204671","center":[-83.764955,12.013067],"radiusM":37.2},{"name":null,"ref":"way/398404338","center":[-83.759663,12.012592],"radiusM":29.8}]},{"id":"gn-3828262","lat":12.1589,"lon":-86.3442,"parks":[{"name":null,"ref":"way/1211905135","center":[-86.357263,12.153329],"radiusM":176.4},{"name":null,"ref":"way/570063134","center":[-86.356426,12.147233],"radiusM":36.7},{"name":null,"ref":"way/398368081","center":[-86.350419,12.180834],"radiusM":57.8},{"name":"Parque de la Zona 6","ref":"way/315503789","center":[-86.359795,12.160996],"radiusM":41.5},{"name":"Plaza Padre Miguel","ref":"way/113063246","center":[-86.348645,12.165731],"radiusM":33.9}]}],"spot":[{"cityId":"gn-3617154","name":"Patio","ref":"way/311834218","radiusM":28.2,"clearanceM":15,"label":"Patio","why":"smallest radius"},{"cityId":"gn-3617763","name":null,"ref":"relation/5841541","radiusM":28.2,"clearanceM":20.8,"label":"relation/5841541","why":"smallest radius"},{"cityId":"gn-3620390","name":"Plaza-Parque Rubén Darío","ref":"way/315563251","radiusM":28.4,"clearanceM":15,"label":"Plaza-Parque Rubén Darío","why":"smallest radius"},{"cityId":"gn-3619194","name":"Campo Deportivo (way/46100655)","ref":"way/46100655","radiusM":28.8,"clearanceM":15,"label":"Campo Deportivo (way/46100655)","why":"smallest radius"},{"cityId":"gn-3619194","name":"Parque Central de Estelí","ref":"way/36877525","radiusM":28.9,"clearanceM":15,"label":"Parque Central de Estelí","why":"smallest radius"},{"cityId":"gn-3617763","name":"Reserva Natural Laguna de Asososca","ref":"relation/20109064","radiusM":103.1,"clearanceM":14.9,"label":"Reserva Natural Laguna de Asososca","why":"closest to an excluded feature"},{"cityId":"gn-3617763","name":"Reserva Natural Laguna de Nejapa","ref":"relation/5838238","radiusM":101.1,"clearanceM":14.9,"label":"Reserva Natural Laguna de Nejapa","why":"closest to an excluded feature"},{"cityId":"gn-3619136","name":"Parque Urbano de Granada (way/97107938)","ref":"way/97107938","radiusM":230.1,"clearanceM":14.9,"label":"Parque Urbano de Granada (way/97107938)","why":"closest to an excluded feature"},{"cityId":"gn-3619136","name":"Parque Urbano de Granada (way/97841804)","ref":"way/97841804","radiusM":258,"clearanceM":14.9,"label":"Parque Urbano de Granada (way/97841804)","why":"closest to an excluded feature"},{"cityId":"gn-3620170","name":null,"ref":"way/160089492","radiusM":29.8,"clearanceM":14.9,"label":"way/160089492","why":"closest to an excluded feature"}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var map = L.map('map').setView([47, 19], 7);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors (ODbL)' }).addTo(map);
+  var layer = L.layerGroup().addTo(map);
+  var sel = document.getElementById('city'), q = document.getElementById('q');
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function label(p) { return p.name === null ? p.ref : p.name; }
+  function fillCities() {
+    var f = q.value.toLowerCase(); sel.innerHTML = '';
+    D.cities.filter(function (c) { return !f || c.id.toLowerCase().indexOf(f) >= 0; }).forEach(function (c) {
+      var o = el('option', c.id + ' (' + c.parks.length + ')'); o.value = c.id; sel.appendChild(o);
+    });
+    if (sel.options.length) show(sel.value);
+  }
+  function show(id, focus) {
+    var c = D.cities.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    layer.clearLayers(); var tb = document.querySelector('#parks tbody'); tb.innerHTML = '';
+    c.parks.forEach(function (p) {
+      var ci = L.circle([p.center[1], p.center[0]], { radius: p.radiusM, color: '#2b8a3e', weight: 2, fillOpacity: 0.25 }).addTo(layer);
+      ci.bindTooltip(label(p) + ' - ' + p.radiusM + ' m');
+      var tr = document.createElement('tr'); tr.className = 'go';
+      tr.appendChild(el('td', label(p))); tr.appendChild(el('td', String(p.radiusM)));
+      tr.onclick = function () { map.setView([p.center[1], p.center[0]], 17); };
+      tb.appendChild(tr);
+    });
+    if (focus) map.setView([focus.center[1], focus.center[0]], 17);
+    else if (c.parks.length) map.fitBounds(L.featureGroup(layer.getLayers()).getBounds().pad(0.2)); else map.setView([c.lat, c.lon], 12);
+  }
+  sel.onchange = function () { show(sel.value); }; q.oninput = fillCities;
+  var sb = document.querySelector('#spot tbody');
+  D.spot.forEach(function (s) {
+    var tr = document.createElement('tr'); tr.className = 'go';
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
+  });
+  fillCities();
+})();
+</script>
+</body>
+</html>

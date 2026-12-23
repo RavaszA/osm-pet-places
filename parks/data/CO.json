@@ -1,0 +1,1379 @@
+{
+  "version": 1,
+  "country": "CO",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3665542": [
+      {"name":null,"center":[-74.02675,5.017172],"radiusM":84.7,"source":"osm","ref":"way/1593259666"},
+      {"name":"Parque la Esperanza","center":[-74.000403,5.021097],"radiusM":60,"source":"osm","ref":"way/116947704"},
+      {"name":null,"center":[-74.028459,5.021002],"radiusM":59,"source":"osm","ref":"way/1592048377"},
+      {"name":"Seminario Mayor San José","center":[-73.996701,5.013005],"radiusM":61.2,"source":"osm","ref":"way/1534397055"},
+      {"name":null,"center":[-73.989394,5.011593],"radiusM":48.6,"source":"osm","ref":"way/1316789100"},
+      {"name":"Julio Caro","center":[-73.997398,5.015021],"radiusM":44.9,"source":"osm","ref":"way/639249819"}
+    ],
+    "gn-3665559": [
+      {"name":"Parque Postobón","center":[-76.065767,4.400095],"radiusM":42.6,"source":"osm","ref":"way/665455037"},
+      {"name":"Zona recreativa Libraida","center":[-76.074607,4.396757],"radiusM":31.2,"source":"osm","ref":"way/613904976"}
+    ],
+    "gn-3665566": [],
+    "gn-3665657": [
+      {"name":"Polideportivo","center":[-76.489906,3.564216],"radiusM":60.8,"source":"osm","ref":"way/232194640"},
+      {"name":"Pista de ciclomontañismo","center":[-76.486465,3.597648],"radiusM":39,"source":"osm","ref":"way/396638170"},
+      {"name":"Parque Infantil","center":[-76.498654,3.564489],"radiusM":33.7,"source":"osm","ref":"way/728238974"},
+      {"name":null,"center":[-76.480506,3.571134],"radiusM":30.9,"source":"osm","ref":"way/238264897"}
+    ],
+    "gn-3665688": [
+      {"name":null,"center":[-72.37099,5.310174],"radiusM":438.2,"source":"osm","ref":"way/175157811"},
+      {"name":null,"center":[-72.370928,5.362474],"radiusM":299.7,"source":"osm","ref":"way/1462766873"},
+      {"name":null,"center":[-72.412316,5.34263],"radiusM":230.9,"source":"osm","ref":"way/1461985581"},
+      {"name":null,"center":[-72.399291,5.309635],"radiusM":129.3,"source":"osm","ref":"way/1462732930"},
+      {"name":null,"center":[-72.410374,5.31538],"radiusM":145.1,"source":"osm","ref":"way/171142974"},
+      {"name":null,"center":[-72.407759,5.344591],"radiusM":147.3,"source":"osm","ref":"way/1462737324"},
+      {"name":null,"center":[-72.42021,5.327972],"radiusM":162.1,"source":"osm","ref":"way/1462481645"},
+      {"name":null,"center":[-72.417657,5.321633],"radiusM":133,"source":"osm","ref":"way/1462500432"},
+      {"name":null,"center":[-72.38191,5.309976],"radiusM":321.7,"source":"osm","ref":"way/175157812"},
+      {"name":null,"center":[-72.397954,5.352542],"radiusM":69.2,"source":"osm","ref":"way/1462742719"}
+    ],
+    "gn-3665691": [],
+    "gn-3665741": [],
+    "gn-3665895": [
+      {"name":"Parque de Villeta","center":[-74.470243,5.011187],"radiusM":28.2,"source":"osm","ref":"way/223782595"}
+    ],
+    "gn-3665900": [
+      {"name":null,"center":[-73.616163,4.163245],"radiusM":101.3,"source":"osm","ref":"way/669415881"},
+      {"name":null,"center":[-73.643915,4.141724],"radiusM":62.6,"source":"osm","ref":"way/107194475"},
+      {"name":"Humedal Aguas Claras","center":[-73.618777,4.121067],"radiusM":30,"source":"osm","ref":"way/1309485092"},
+      {"name":"Los Fundadores","center":[-73.641903,4.122521],"radiusM":76.7,"source":"osm","ref":"way/37794926"},
+      {"name":"Parque de la Vida COFREM","center":[-73.621609,4.14597],"radiusM":95.7,"source":"osm","ref":"way/106983314"},
+      {"name":"Sikuani La Llanura","center":[-73.620771,4.136884],"radiusM":83.3,"source":"osm","ref":"way/107379154"},
+      {"name":null,"center":[-73.639533,4.128706],"radiusM":89.4,"source":"osm","ref":"way/1213696438"},
+      {"name":null,"center":[-73.640939,4.131654],"radiusM":85.4,"source":"osm","ref":"way/1213696436"},
+      {"name":"Complejo Deportivo","center":[-73.634815,4.147528],"radiusM":45.9,"source":"osm","ref":"way/107143133"},
+      {"name":"Parque de la Memoria Histórica","center":[-73.622324,4.137253],"radiusM":45.6,"source":"osm","ref":"way/107379153"}
+    ],
+    "gn-3665913": [
+      {"name":"Parque Grancolombiano","center":[-72.46253,7.833587],"radiusM":36.1,"source":"osm","ref":"way/46906450"},
+      {"name":null,"center":[-72.481467,7.820246],"radiusM":48.8,"source":"osm","ref":"way/1051594129"},
+      {"name":null,"center":[-72.470766,7.823497],"radiusM":43.9,"source":"osm","ref":"way/773914185"},
+      {"name":null,"center":[-72.468483,7.838608],"radiusM":29.8,"source":"osm","ref":"way/74434341"},
+      {"name":null,"center":[-72.463539,7.833273],"radiusM":44.3,"source":"osm","ref":"way/929947117"},
+      {"name":"Parque Los Libertadores","center":[-72.47157,7.833078],"radiusM":30.3,"source":"osm","ref":"way/930496151"},
+      {"name":"plaza de eventos San Martín","center":[-72.474869,7.83427],"radiusM":32.3,"source":"osm","ref":"way/46406257"}
+    ],
+    "gn-3665934": [
+      {"name":null,"center":[-72.980959,10.615164],"radiusM":271.4,"source":"osm","ref":"way/371658922"},
+      {"name":"Antiguo IDEMA","center":[-72.984951,10.599762],"radiusM":75.7,"source":"osm","ref":"way/371658531"},
+      {"name":null,"center":[-72.990295,10.603368],"radiusM":49.7,"source":"osm","ref":"way/371657996"},
+      {"name":"Lote","center":[-72.983503,10.599241],"radiusM":50.7,"source":"osm","ref":"way/371658637"}
+    ],
+    "gn-3665951": [
+      {"name":null,"center":[-71.9693,5.28068],"radiusM":563.9,"source":"osm","ref":"way/1545943845"},
+      {"name":null,"center":[-71.970432,5.294752],"radiusM":373.2,"source":"osm","ref":"way/1545943840"},
+      {"name":null,"center":[-71.965174,5.303757],"radiusM":220.8,"source":"osm","ref":"way/1545943841"},
+      {"name":null,"center":[-71.967104,5.288814],"radiusM":351.9,"source":"osm","ref":"way/1477335578"},
+      {"name":null,"center":[-71.961175,5.299554],"radiusM":259.7,"source":"osm","ref":"way/1474346365"},
+      {"name":null,"center":[-71.949656,5.263892],"radiusM":224.8,"source":"osm","ref":"way/1489358891"},
+      {"name":null,"center":[-71.946246,5.278169],"radiusM":211.2,"source":"osm","ref":"way/1489358889"},
+      {"name":null,"center":[-71.961171,5.273709],"radiusM":239.6,"source":"osm","ref":"way/1489358890"},
+      {"name":null,"center":[-71.951876,5.288656],"radiusM":185.5,"source":"osm","ref":"way/1489358887"},
+      {"name":null,"center":[-71.95711,5.298311],"radiusM":196.2,"source":"osm","ref":"way/1477335580"}
+    ],
+    "gn-3665973": [
+      {"name":null,"center":[-75.505223,5.034495],"radiusM":78.2,"source":"osm","ref":"way/1047532660"},
+      {"name":null,"center":[-75.513485,5.02654],"radiusM":58.9,"source":"osm","ref":"way/987206826"},
+      {"name":null,"center":[-75.504678,5.029446],"radiusM":76.5,"source":"osm","ref":"way/1066993629"},
+      {"name":null,"center":[-75.523826,5.033229],"radiusM":104.5,"source":"osm","ref":"way/987032169"},
+      {"name":null,"center":[-75.506423,5.025025],"radiusM":51.4,"source":"osm","ref":"way/1051409703"},
+      {"name":null,"center":[-75.499991,5.032631],"radiusM":32.8,"source":"osm","ref":"way/985373071"},
+      {"name":null,"center":[-75.495367,5.029727],"radiusM":59.5,"source":"osm","ref":"way/984005391"},
+      {"name":null,"center":[-75.506537,5.032968],"radiusM":56.6,"source":"osm","ref":"way/1067396239"},
+      {"name":null,"center":[-75.493736,5.032022],"radiusM":58.9,"source":"osm","ref":"way/552704135"},
+      {"name":null,"center":[-75.515305,5.024807],"radiusM":48.6,"source":"osm","ref":"way/987032884"}
+    ],
+    "gn-3666232": [
+      {"name":"Parque Pérez","center":[-73.671762,6.017503],"radiusM":38.3,"source":"osm","ref":"way/771214669"}
+    ],
+    "gn-3666304": [
+      {"name":null,"center":[-73.249236,10.444901],"radiusM":81.2,"source":"osm","ref":"way/1021525120"},
+      {"name":"Bosque","center":[-73.266319,10.442151],"radiusM":123.5,"source":"osm","ref":"way/1444286717"},
+      {"name":"Feudo Andrés Rueda Valledupar","center":[-73.292307,10.454346],"radiusM":106.6,"source":"osm","ref":"way/485360848"},
+      {"name":"Parque de La Leyenda Vallenata - Consuelo Araújo Noguera","center":[-73.264154,10.497232],"radiusM":121.9,"source":"osm","ref":"way/1393222304"},
+      {"name":"Parque Algarrobillos","center":[-73.235644,10.457114],"radiusM":69.8,"source":"osm","ref":"way/687433849"},
+      {"name":"Pista de BMX","center":[-73.268962,10.442362],"radiusM":87.5,"source":"osm","ref":"way/1572061983"},
+      {"name":"Parque Don Alberto","center":[-73.281138,10.461109],"radiusM":37.5,"source":"osm","ref":"way/1188364615"},
+      {"name":"Parque de La Provincia","center":[-73.267032,10.500657],"radiusM":48,"source":"osm","ref":"way/1584746422"},
+      {"name":"Parque Don Carmelo","center":[-73.260853,10.442145],"radiusM":28.4,"source":"osm","ref":"way/1370759842"},
+      {"name":"005","center":[-73.259804,10.448119],"radiusM":57.6,"source":"osm","ref":"way/1431418537"}
+    ],
+    "gn-3666395": [
+      {"name":"Parque Principal","center":[-76.134504,6.316896],"radiusM":28.7,"source":"osm","ref":"way/389664507"}
+    ],
+    "gn-3666519": [
+      {"name":null,"center":[-73.819794,5.315764],"radiusM":182,"source":"osm","ref":"way/155055544"},
+      {"name":null,"center":[-73.823458,5.309684],"radiusM":75.4,"source":"osm","ref":"way/155057253"},
+      {"name":null,"center":[-73.823122,5.328619],"radiusM":96.5,"source":"osm","ref":"way/155057245"},
+      {"name":null,"center":[-73.8203,5.329689],"radiusM":65.4,"source":"osm","ref":"way/155057248"},
+      {"name":null,"center":[-73.824101,5.331023],"radiusM":81.1,"source":"osm","ref":"way/155057251"},
+      {"name":"Parque Infantil Elvira Mejia","center":[-73.805344,5.32283],"radiusM":70.4,"source":"osm","ref":"way/1570475696"},
+      {"name":null,"center":[-73.822512,5.30603],"radiusM":37.4,"source":"osm","ref":"way/1381814005"},
+      {"name":null,"center":[-73.823968,5.322567],"radiusM":42.2,"source":"osm","ref":"way/155055543"},
+      {"name":"Cancha Simón Bolivar","center":[-73.814693,5.314114],"radiusM":33,"source":"osm","ref":"way/1477339167"},
+      {"name":"Parque Juan José Neira","center":[-73.814316,5.30865],"radiusM":34.9,"source":"osm","ref":"way/1014487793"}
+    ],
+    "gn-3666570": [
+      {"name":"Parque Tomas Corpas","center":[-76.72499,8.09415],"radiusM":28.2,"source":"osm","ref":"way/795834087"}
+    ],
+    "gn-3666577": [],
+    "gn-3666582": [],
+    "gn-3666608": [
+      {"name":null,"center":[-73.35385,5.530017],"radiusM":83.2,"source":"osm","ref":"way/1262402726"},
+      {"name":null,"center":[-73.355605,5.531587],"radiusM":76.9,"source":"osm","ref":"way/1262402720"},
+      {"name":"Parque Recreacional del Norte","center":[-73.357735,5.546524],"radiusM":75,"source":"osm","ref":"way/518086884"},
+      {"name":null,"center":[-73.351141,5.537684],"radiusM":83.1,"source":"osm","ref":"way/1262402707"},
+      {"name":null,"center":[-73.351215,5.545625],"radiusM":39.1,"source":"osm","ref":"way/1042948494"},
+      {"name":"Parque Biblioteca Tunja","center":[-73.359215,5.546405],"radiusM":46.5,"source":"osm","ref":"way/655123754"},
+      {"name":"Multiparque Centenario","center":[-73.358505,5.518461],"radiusM":43.9,"source":"osm","ref":"way/524929550"},
+      {"name":null,"center":[-73.355424,5.532843],"radiusM":55.2,"source":"osm","ref":"way/1262402719"},
+      {"name":null,"center":[-73.34715,5.55019],"radiusM":46.4,"source":"osm","ref":"way/689976724"},
+      {"name":"Parque de ejercicios de la villa olimpica","center":[-73.352052,5.541319],"radiusM":64.4,"source":"osm","ref":"way/907907248"}
+    ],
+    "gn-3666640": [],
+    "gn-3666645": [
+      {"name":"Parque Recreacional Carlos Sarmiento Lora","center":[-76.192841,4.06322],"radiusM":117.6,"source":"osm","ref":"way/571122177"},
+      {"name":"Plaza Cívica Boyacá","center":[-76.197284,4.08561],"radiusM":31.5,"source":"osm","ref":"way/265727822"}
+    ],
+    "gn-3666936": [],
+    "gn-3666939": [],
+    "gn-3666997": [
+      {"name":"Parque de los Patos","center":[-73.915623,4.969075],"radiusM":64.9,"source":"osm","ref":"way/547824025"},
+      {"name":"Parque del Monumento a Miguel de Ibarra","center":[-73.917244,4.963455],"radiusM":32.5,"source":"osm","ref":"way/680478416"},
+      {"name":null,"center":[-73.901576,4.96831],"radiusM":30.7,"source":"osm","ref":"way/1313323107"}
+    ],
+    "gn-3667070": [],
+    "gn-3667158": [
+      {"name":null,"center":[-76.052,8.167653],"radiusM":127.8,"source":"osm","ref":"way/163842934"},
+      {"name":null,"center":[-76.073672,8.16028],"radiusM":58.6,"source":"osm","ref":"way/163250407"}
+    ],
+    "gn-3667355": [
+      {"name":null,"center":[-72.726817,5.011389],"radiusM":219.7,"source":"osm","ref":"way/1528924758"},
+      {"name":null,"center":[-72.745806,5.035625],"radiusM":255.3,"source":"osm","ref":"way/1537838750"},
+      {"name":null,"center":[-72.74608,5.029427],"radiusM":191.6,"source":"osm","ref":"way/1520616279"},
+      {"name":null,"center":[-72.729597,5.021647],"radiusM":94.2,"source":"osm","ref":"way/1528007747"},
+      {"name":null,"center":[-72.760921,5.004468],"radiusM":233.9,"source":"osm","ref":"way/1528926041"},
+      {"name":null,"center":[-72.75871,5.010998],"radiusM":109,"source":"osm","ref":"way/1528344259"},
+      {"name":null,"center":[-72.726664,5.025591],"radiusM":159.3,"source":"osm","ref":"way/1528008660"},
+      {"name":null,"center":[-72.740225,5.029384],"radiusM":188.2,"source":"osm","ref":"way/1524746345"},
+      {"name":null,"center":[-72.753387,5.000043],"radiusM":131.1,"source":"osm","ref":"way/1537838740"},
+      {"name":null,"center":[-72.73239,5.010861],"radiusM":108.5,"source":"osm","ref":"way/1537838742"}
+    ],
+    "gn-3667386": [],
+    "gn-3667478": [
+      {"name":"Parque central de Tame","center":[-71.731432,6.461357],"radiusM":37,"source":"osm","ref":"way/1459146266"}
+    ],
+    "gn-3667579": [],
+    "gn-3667697": [],
+    "gn-3667728": [],
+    "gn-3667773": [],
+    "gn-3667820": [],
+    "gn-3667849": [
+      {"name":null,"center":[-74.775248,10.89464],"radiusM":78,"source":"osm","ref":"way/971250039"},
+      {"name":null,"center":[-74.782706,10.88594],"radiusM":77.9,"source":"osm","ref":"way/971250036"},
+      {"name":null,"center":[-74.776787,10.89284],"radiusM":77.5,"source":"osm","ref":"way/971250033"},
+      {"name":"Parque Muvdi","center":[-74.784581,10.928725],"radiusM":63,"source":"osm","ref":"way/374618898"},
+      {"name":null,"center":[-74.781315,10.885167],"radiusM":47.1,"source":"osm","ref":"way/971250035"},
+      {"name":null,"center":[-74.777967,10.889064],"radiusM":46.7,"source":"osm","ref":"way/971250034"},
+      {"name":"Complejo Deportivo - El \"Pibe\" Valderrama","center":[-74.800325,10.929336],"radiusM":60.4,"source":"osm","ref":"way/1024061052"}
+    ],
+    "gn-3667873": [
+      {"name":"Reserva Natural Montecito","center":[-72.928321,5.697584],"radiusM":60.1,"source":"osm","ref":"way/842035428"},
+      {"name":"Humedal El Cortez","center":[-72.919571,5.705],"radiusM":80.4,"source":"osm","ref":"way/465546731"},
+      {"name":null,"center":[-72.949144,5.703312],"radiusM":49.4,"source":"osm","ref":"way/1276451218"},
+      {"name":"Parque Conchucua","center":[-72.923,5.710004],"radiusM":54.5,"source":"osm","ref":"way/456272067"},
+      {"name":"Parque Recreacional del Norte","center":[-72.921402,5.726018],"radiusM":53,"source":"osm","ref":"way/457099104"},
+      {"name":null,"center":[-72.94857,5.707514],"radiusM":40.4,"source":"osm","ref":"way/1276451219"},
+      {"name":"Parque del Laguito","center":[-72.9237,5.724192],"radiusM":30.1,"source":"osm","ref":"way/291706921"},
+      {"name":null,"center":[-72.94964,5.707903],"radiusM":36.3,"source":"osm","ref":"way/1276451220"}
+    ],
+    "gn-3667887": [
+      {"name":"Parque recreacional el intra","center":[-73.258945,6.463796],"radiusM":34.5,"source":"osm","ref":"way/846247060"}
+    ],
+    "gn-3667905": [
+      {"name":"Parque Canoas","center":[-74.263291,4.559372],"radiusM":378.3,"source":"osm","ref":"way/628421693"},
+      {"name":null,"center":[-74.252329,4.553225],"radiusM":300.4,"source":"osm","ref":"relation/6928936"},
+      {"name":"Hacienda Canoas","center":[-74.25722,4.571368],"radiusM":249.6,"source":"osm","ref":"way/980421282"},
+      {"name":null,"center":[-74.235498,4.586692],"radiusM":223.1,"source":"osm","ref":"way/482122726"},
+      {"name":"Parque Distrital Altos de La Estancia","center":[-74.173412,4.580176],"radiusM":165.7,"source":"osm","ref":"way/412825316"},
+      {"name":null,"center":[-74.243539,4.607949],"radiusM":249,"source":"osm","ref":"way/244490394"},
+      {"name":"Finca El Prado","center":[-74.226748,4.614996],"radiusM":152.5,"source":"osm","ref":"way/546443668"},
+      {"name":null,"center":[-74.210406,4.588492],"radiusM":86.2,"source":"osm","ref":"way/546443666"},
+      {"name":"Humedal del Neuta","center":[-74.230823,4.575052],"radiusM":181.7,"source":"osm","ref":"way/482122729"},
+      {"name":null,"center":[-74.203287,4.567133],"radiusM":139.3,"source":"osm","ref":"way/675905836"}
+    ],
+    "gn-3667918": [
+      {"name":null,"center":[-74.718658,10.769662],"radiusM":28.9,"source":"osm","ref":"way/88316040"}
+    ],
+    "gn-3667983": [
+      {"name":null,"center":[-75.385719,9.316719],"radiusM":92.3,"source":"osm","ref":"way/637634206"},
+      {"name":"Centro y parque Comercial Guacarí","center":[-75.38282,9.301443],"radiusM":52.6,"source":"osm","ref":"relation/19425575"},
+      {"name":null,"center":[-75.3771,9.308458],"radiusM":39.9,"source":"osm","ref":"way/299159367"},
+      {"name":null,"center":[-75.376567,9.30606],"radiusM":41,"source":"osm","ref":"way/299159366"},
+      {"name":"Parque el Maizal","center":[-75.411671,9.275097],"radiusM":36.9,"source":"osm","ref":"way/1419392253"},
+      {"name":null,"center":[-75.407039,9.29057],"radiusM":48.8,"source":"osm","ref":"way/299588009"},
+      {"name":null,"center":[-75.38807,9.303347],"radiusM":47.9,"source":"osm","ref":"way/550743528"},
+      {"name":null,"center":[-75.398003,9.298379],"radiusM":50.6,"source":"osm","ref":"way/298169176"},
+      {"name":null,"center":[-75.409137,9.278297],"radiusM":63.3,"source":"osm","ref":"way/1419400898"},
+      {"name":null,"center":[-75.406707,9.284142],"radiusM":30.8,"source":"osm","ref":"way/1419400901"}
+    ],
+    "gn-3667991": [],
+    "gn-3668012": [],
+    "gn-3668028": [],
+    "gn-3668087": [
+      {"name":"Parque Ecológico El Frailejón","center":[-74.269737,4.488795],"radiusM":108.6,"source":"osm","ref":"way/335063278"},
+      {"name":"El Frailejón (Canchas)","center":[-74.268782,4.492884],"radiusM":79.2,"source":"osm","ref":"way/675061833"},
+      {"name":null,"center":[-74.257332,4.482813],"radiusM":53.3,"source":"osm","ref":"way/980771704"},
+      {"name":null,"center":[-74.259658,4.497432],"radiusM":51.1,"source":"osm","ref":"way/1410979181"},
+      {"name":null,"center":[-74.256792,4.487763],"radiusM":65.7,"source":"osm","ref":"way/1194856770"},
+      {"name":null,"center":[-74.256271,4.4902],"radiusM":32.6,"source":"osm","ref":"way/980771701"},
+      {"name":null,"center":[-74.252859,4.499171],"radiusM":45,"source":"osm","ref":"way/657328730"}
+    ],
+    "gn-3668132": [
+      {"name":"Polideportivo","center":[-75.931362,4.271261],"radiusM":36.2,"source":"osm","ref":"way/324108822"},
+      {"name":"Parque Uribe Uribe","center":[-75.932026,4.263498],"radiusM":28.4,"source":"osm","ref":"way/324102030"}
+    ],
+    "gn-3668175": [],
+    "gn-3668302": [],
+    "gn-3668323": [],
+    "gn-3668332": [],
+    "gn-3668451": [
+      {"name":null,"center":[-75.457414,6.65187],"radiusM":36.6,"source":"osm","ref":"way/525716609"}
+    ],
+    "gn-3668454": [
+      {"name":"Toboganes","center":[-75.606261,4.867272],"radiusM":35.9,"source":"osm","ref":"way/802059393"},
+      {"name":"Parque de las Araucarias","center":[-75.621185,4.865053],"radiusM":31.1,"source":"osm","ref":"way/998065243"}
+    ],
+    "gn-3668472": [],
+    "gn-3668572": [
+      {"name":null,"center":[-76.469461,3.014033],"radiusM":138.6,"source":"osm","ref":"way/530330726"},
+      {"name":null,"center":[-76.470642,3.006355],"radiusM":88.9,"source":"osm","ref":"way/532015282"},
+      {"name":null,"center":[-76.466136,3.003386],"radiusM":150.4,"source":"osm","ref":"way/532015278"},
+      {"name":null,"center":[-76.466756,3.000594],"radiusM":58.8,"source":"osm","ref":"way/533398226"},
+      {"name":null,"center":[-76.46716,2.998283],"radiusM":48.3,"source":"osm","ref":"way/533398216"},
+      {"name":null,"center":[-76.469026,2.998321],"radiusM":48.8,"source":"osm","ref":"way/533398219"},
+      {"name":"Estadio Fabricio Cabrera","center":[-76.48981,3.007733],"radiusM":54.1,"source":"osm","ref":"way/1443596969"},
+      {"name":null,"center":[-76.473371,3.005152],"radiusM":43.5,"source":"osm","ref":"way/533839432"},
+      {"name":null,"center":[-76.4703,3.001745],"radiusM":31.4,"source":"osm","ref":"way/533426526"},
+      {"name":null,"center":[-76.471562,3.005564],"radiusM":30,"source":"osm","ref":"way/533839431"}
+    ],
+    "gn-3668605": [
+      {"name":null,"center":[-74.186866,11.225841],"radiusM":52.1,"source":"osm","ref":"way/728210806"},
+      {"name":"Parque de Villas de Alejandría","center":[-74.202074,11.229859],"radiusM":43.4,"source":"osm","ref":"way/666395539"},
+      {"name":"Parque del Agua","center":[-74.174656,11.223103],"radiusM":36.5,"source":"osm","ref":"way/549555172"},
+      {"name":"Parque de la Ciudadela","center":[-74.19714,11.224097],"radiusM":44.6,"source":"osm","ref":"way/836971303"}
+    ],
+    "gn-3668655": [],
+    "gn-3669087": [],
+    "gn-3669188": [],
+    "gn-3669218": [],
+    "gn-3669332": [
+      {"name":"villa olimpica","center":[-73.696979,3.706162],"radiusM":57.7,"source":"osm","ref":"way/906188169"},
+      {"name":null,"center":[-73.692211,3.703587],"radiusM":55.9,"source":"osm","ref":"way/204338652"},
+      {"name":"Parque principal","center":[-73.695985,3.69121],"radiusM":33.7,"source":"osm","ref":"way/1525796033"}
+    ],
+    "gn-3669346": [],
+    "gn-3669440": [],
+    "gn-3669454": [],
+    "gn-3669461": [],
+    "gn-3669469": [
+      {"name":"Parque Simón Bolivar","center":[-73.010801,10.769443],"radiusM":36,"source":"osm","ref":"way/286806801"}
+    ],
+    "gn-3669736": [],
+    "gn-3669808": [
+      {"name":"Parque La Libertad","center":[-73.133558,6.55484],"radiusM":32.7,"source":"osm","ref":"way/24723301"}
+    ],
+    "gn-3669929": [
+      {"name":null,"center":[-75.131373,10.40874],"radiusM":37,"source":"osm","ref":"way/135469608"}
+    ],
+    "gn-3669947": [],
+    "gn-3669997": [],
+    "gn-3670038": [],
+    "gn-3670199": [
+      {"name":null,"center":[-75.740553,9.373657],"radiusM":43.1,"source":"osm","ref":"way/155051719"}
+    ],
+    "gn-3670218": [
+      {"name":null,"center":[-81.701153,12.589737],"radiusM":34.4,"source":"osm","ref":"way/104163424"},
+      {"name":null,"center":[-81.700572,12.587997],"radiusM":60,"source":"osm","ref":"way/463762439"},
+      {"name":null,"center":[-81.702716,12.587922],"radiusM":29.3,"source":"osm","ref":"way/104163427"}
+    ],
+    "gn-3670280": [],
+    "gn-3670293": [],
+    "gn-3670350": [],
+    "gn-3670370": [],
+    "gn-3670419": [
+      {"name":"Centro de Eventos Pasa Tiempo","center":[-75.445605,8.942279],"radiusM":32.3,"source":"osm","ref":"way/364396917"},
+      {"name":"Cancha Caribe","center":[-75.457632,8.954018],"radiusM":28.9,"source":"osm","ref":"way/839160732"},
+      {"name":"Cancha Liceo Sahagún","center":[-75.436586,8.9469],"radiusM":29.9,"source":"osm","ref":"way/839358962"}
+    ],
+    "gn-3670502": [],
+    "gn-3670513": [],
+    "gn-3670520": [
+      {"name":"canca de futbol comuneros","center":[-73.502757,7.389804],"radiusM":34.1,"source":"osm","ref":"way/680741781"}
+    ],
+    "gn-3670587": [],
+    "gn-3670644": [
+      {"name":"Parque Recreacional de Roldanillo","center":[-76.153504,4.418865],"radiusM":62,"source":"osm","ref":"way/1125230951"},
+      {"name":"Parque Infantil de Transito","center":[-76.152046,4.418371],"radiusM":53.1,"source":"osm","ref":"way/1125230952"},
+      {"name":"Parque Elias Guerrero","center":[-76.154222,4.410586],"radiusM":28.3,"source":"osm","ref":"relation/6698733"}
+    ],
+    "gn-3670692": [
+      {"name":"Parque Central","center":[-75.257083,2.77765],"radiusM":28.6,"source":"osm","ref":"way/159114396"}
+    ],
+    "gn-3670719": [
+      {"name":null,"center":[-75.70414,5.424562],"radiusM":36.7,"source":"osm","ref":"way/575297254"},
+      {"name":"Plaza de la Candelaria","center":[-75.702543,5.420668],"radiusM":32.7,"source":"osm","ref":"way/508263502"}
+    ],
+    "gn-3670730": [
+      {"name":"Parque Recreativo Comfama Rionegro","center":[-75.380187,6.136992],"radiusM":92,"source":"osm","ref":"way/258585503"},
+      {"name":"Unidad Deportiva Liborio Mejía Gutiérrez","center":[-75.372764,6.147157],"radiusM":54.9,"source":"osm","ref":"way/136440240"},
+      {"name":"Parque de la Libertad","center":[-75.374253,6.15359],"radiusM":35.5,"source":"osm","ref":"way/88124253"}
+    ],
+    "gn-3670745": [
+      {"name":null,"center":[-72.917885,11.527095],"radiusM":50.9,"source":"osm","ref":"way/1047364090"},
+      {"name":null,"center":[-72.9041,11.518208],"radiusM":69,"source":"osm","ref":"way/456208045"},
+      {"name":null,"center":[-72.899732,11.518193],"radiusM":67.9,"source":"osm","ref":"way/456221724"},
+      {"name":null,"center":[-72.899915,11.551847],"radiusM":51.1,"source":"osm","ref":"way/419756983"},
+      {"name":"ZONAS VERDES","center":[-72.903251,11.540035],"radiusM":53,"source":"osm","ref":"way/419537804"},
+      {"name":"parque coquivacoa","center":[-72.920553,11.541404],"radiusM":47.8,"source":"osm","ref":"way/157083615"}
+    ],
+    "gn-3670764": [
+      {"name":null,"center":[-75.638364,3.529818],"radiusM":92.3,"source":"osm","ref":"way/906669069"},
+      {"name":null,"center":[-75.647915,3.528383],"radiusM":80.4,"source":"osm","ref":"way/906665489"},
+      {"name":null,"center":[-75.645199,3.533648],"radiusM":60.7,"source":"osm","ref":"way/906669076"},
+      {"name":null,"center":[-75.643987,3.526342],"radiusM":64.3,"source":"osm","ref":"way/906665496"}
+    ],
+    "gn-3670849": [],
+    "gn-3670855": [
+      {"name":"Manga de Coleo José Rarfel Piñeros","center":[-73.56075,4.261993],"radiusM":40.4,"source":"osm","ref":"way/1317449886"}
+    ],
+    "gn-3670874": [
+      {"name":null,"center":[-75.127182,10.490626],"radiusM":51.6,"source":"osm","ref":"way/88596998"},
+      {"name":null,"center":[-75.124077,10.489999],"radiusM":38,"source":"osm","ref":"way/191844236"},
+      {"name":null,"center":[-75.130561,10.492873],"radiusM":42.8,"source":"osm","ref":"way/88595082"},
+      {"name":null,"center":[-75.125025,10.490474],"radiusM":31.4,"source":"osm","ref":"way/191844241"},
+      {"name":null,"center":[-75.122017,10.490117],"radiusM":36.3,"source":"osm","ref":"way/191844230"},
+      {"name":null,"center":[-75.125025,10.490474],"radiusM":31.4,"source":"osm","ref":"way/191844242"},
+      {"name":null,"center":[-75.121563,10.491552],"radiusM":32.6,"source":"osm","ref":"way/88587723"}
+    ],
+    "gn-3671091": [],
+    "gn-3671098": [
+      {"name":null,"center":[-75.759972,4.629938],"radiusM":37.6,"source":"osm","ref":"way/727957221"},
+      {"name":null,"center":[-75.756663,4.622124],"radiusM":31.4,"source":"osm","ref":"way/437687696"}
+    ],
+    "gn-3671116": [
+      {"name":null,"center":[-76.634449,5.685631],"radiusM":70.4,"source":"osm","ref":"way/1023110565"}
+    ],
+    "gn-3671208": [
+      {"name":null,"center":[-74.942325,3.851414],"radiusM":88.6,"source":"osm","ref":"way/787205947"},
+      {"name":null,"center":[-74.952794,3.860026],"radiusM":82.7,"source":"osm","ref":"way/787512808"},
+      {"name":null,"center":[-74.94927,3.863067],"radiusM":36.5,"source":"osm","ref":"way/787530292"},
+      {"name":null,"center":[-74.952554,3.857804],"radiusM":29.2,"source":"osm","ref":"way/787299635"},
+      {"name":null,"center":[-74.947596,3.860659],"radiusM":69.2,"source":"osm","ref":"way/787530289"},
+      {"name":null,"center":[-74.948573,3.858849],"radiusM":58.3,"source":"osm","ref":"way/787299568"},
+      {"name":null,"center":[-74.939409,3.852571],"radiusM":50,"source":"osm","ref":"way/787205958"},
+      {"name":null,"center":[-74.936012,3.855593],"radiusM":53.3,"source":"osm","ref":"way/787545138"},
+      {"name":null,"center":[-74.937106,3.850001],"radiusM":42.3,"source":"osm","ref":"way/787175641"},
+      {"name":null,"center":[-74.931048,3.866376],"radiusM":33.5,"source":"osm","ref":"way/788060781"}
+    ],
+    "gn-3671228": [
+      {"name":null,"center":[-77.661945,0.863683],"radiusM":90,"source":"osm","ref":"way/1023821713"}
+    ],
+    "gn-3671287": [
+      {"name":"Parque Infantil","center":[-73.896138,7.348772],"radiusM":34.2,"source":"osm","ref":"way/695219934"},
+      {"name":"coopalma","center":[-73.895888,7.346476],"radiusM":28.1,"source":"osm","ref":"way/97765204"}
+    ],
+    "gn-3671308": [],
+    "gn-3671315": [
+      {"name":"Parque Principal Puerto Tejada","center":[-76.419198,3.228886],"radiusM":30.7,"source":"osm","ref":"way/128459873"}
+    ],
+    "gn-3671325": [
+      {"name":null,"center":[-72.385997,8.37081],"radiusM":254.2,"source":"osm","ref":"way/243617983"},
+      {"name":null,"center":[-72.423947,8.354441],"radiusM":181.5,"source":"osm","ref":"way/370606118"},
+      {"name":null,"center":[-72.394057,8.364697],"radiusM":107.2,"source":"osm","ref":"way/243615328"},
+      {"name":null,"center":[-72.395439,8.370081],"radiusM":111.8,"source":"osm","ref":"way/243615340"},
+      {"name":null,"center":[-72.385087,8.358453],"radiusM":163.3,"source":"osm","ref":"way/243617985"},
+      {"name":null,"center":[-72.391499,8.375035],"radiusM":152.8,"source":"osm","ref":"way/243617982"},
+      {"name":null,"center":[-72.39033,8.363596],"radiusM":158.3,"source":"osm","ref":"way/243617981"},
+      {"name":null,"center":[-72.38693,8.360541],"radiusM":132.3,"source":"osm","ref":"way/243617989"},
+      {"name":null,"center":[-72.393289,8.370887],"radiusM":68.9,"source":"osm","ref":"way/243615347"},
+      {"name":null,"center":[-72.389608,8.36929],"radiusM":133.7,"source":"osm","ref":"way/243617991"}
+    ],
+    "gn-3671330": [],
+    "gn-3671348": [],
+    "gn-3671418": [
+      {"name":"Parque central","center":[-72.95344,4.085065],"radiusM":31.6,"source":"osm","ref":"way/586674206"}
+    ],
+    "gn-3671437": [
+      {"name":"Zona Verde Cándido Leguízamo","center":[-74.778407,-0.19197],"radiusM":56,"source":"osm","ref":"way/707657327"},
+      {"name":null,"center":[-74.780945,-0.195332],"radiusM":35.7,"source":"osm","ref":"way/303266792"},
+      {"name":"Parque principal Caucaya","center":[-74.780945,-0.195332],"radiusM":35.7,"source":"osm","ref":"way/707505599"},
+      {"name":null,"center":[-74.786552,-0.189817],"radiusM":29.4,"source":"osm","ref":"way/446720671"}
+    ],
+    "gn-3671497": [
+      {"name":"Plaza Francisco Javier Cisneros","center":[-74.959686,10.988786],"radiusM":43.2,"source":"osm","ref":"way/788052414"}
+    ],
+    "gn-3671519": [
+      {"name":"Parque","center":[-67.48696,6.192694],"radiusM":30.4,"source":"osm","ref":"way/350278867"}
+    ],
+    "gn-3671531": [
+      {"name":"Club Mansarovar","center":[-74.583115,5.973335],"radiusM":46.4,"source":"osm","ref":"way/565938960"},
+      {"name":null,"center":[-74.579844,5.976926],"radiusM":67.6,"source":"osm","ref":"way/1580745010"},
+      {"name":null,"center":[-74.578618,5.97623],"radiusM":56.9,"source":"osm","ref":"way/1580745011"},
+      {"name":"Parque Jorge Eliecer Gaitán","center":[-74.591835,5.977265],"radiusM":42.9,"source":"osm","ref":"way/678275437"}
+    ],
+    "gn-3671540": [],
+    "gn-3671549": [
+      {"name":null,"center":[-76.486129,0.488666],"radiusM":109.7,"source":"osm","ref":"way/1280117808"},
+      {"name":null,"center":[-76.485278,0.484191],"radiusM":158.2,"source":"osm","ref":"way/1280118613"}
+    ],
+    "gn-3671615": [],
+    "gn-3671772": [
+      {"name":null,"center":[-76.242328,3.419659],"radiusM":32.8,"source":"osm","ref":"way/446923723"}
+    ],
+    "gn-3671916": [
+      {"name":null,"center":[-76.599762,2.457803],"radiusM":75.5,"source":"osm","ref":"way/713964283"},
+      {"name":"Parque del Morro","center":[-76.599509,2.444442],"radiusM":43.9,"source":"osm","ref":"way/567022711"},
+      {"name":"Parque Barrial Camilo Torres","center":[-76.621096,2.450939],"radiusM":61.2,"source":"osm","ref":"way/369766274"},
+      {"name":"Instituto Colombiano de Bienestar Familiar","center":[-76.622544,2.446457],"radiusM":50.3,"source":"osm","ref":"way/95174747"},
+      {"name":null,"center":[-76.591642,2.454233],"radiusM":54.6,"source":"osm","ref":"way/95170751"},
+      {"name":"Las Canchas de Pandiguando","center":[-76.616308,2.448341],"radiusM":49.3,"source":"osm","ref":"way/545123686"},
+      {"name":null,"center":[-76.605379,2.447878],"radiusM":40.4,"source":"osm","ref":"way/673624737"},
+      {"name":"Parque de Palacè","center":[-76.590086,2.459223],"radiusM":32.1,"source":"osm","ref":"way/654601004"},
+      {"name":null,"center":[-76.601986,2.454146],"radiusM":33.5,"source":"osm","ref":"way/1001208178"},
+      {"name":null,"center":[-76.61689,2.436862],"radiusM":28.9,"source":"osm","ref":"way/95177233"}
+    ],
+    "gn-3671936": [],
+    "gn-3671950": [],
+    "gn-3672068": [
+      {"name":null,"center":[-75.566374,8.403649],"radiusM":437.7,"source":"osm","ref":"way/245555018"},
+      {"name":null,"center":[-75.592407,8.397671],"radiusM":619.9,"source":"osm","ref":"way/245552010"},
+      {"name":null,"center":[-75.567771,8.417227],"radiusM":591.4,"source":"osm","ref":"way/245555940"},
+      {"name":null,"center":[-75.58636,8.424029],"radiusM":233.1,"source":"osm","ref":"way/245555020"},
+      {"name":null,"center":[-75.579008,8.423927],"radiusM":219.6,"source":"osm","ref":"way/245555797"},
+      {"name":null,"center":[-75.581336,8.419514],"radiusM":210.7,"source":"osm","ref":"way/245555019"}
+    ],
+    "gn-3672077": [
+      {"name":null,"center":[-75.642431,3.194382],"radiusM":39.9,"source":"osm","ref":"way/904875008"},
+      {"name":null,"center":[-75.647797,3.195857],"radiusM":56.3,"source":"osm","ref":"way/905055037"},
+      {"name":null,"center":[-75.647829,3.196982],"radiusM":30.7,"source":"osm","ref":"way/905054980"},
+      {"name":"Parque Principal","center":[-75.645334,3.195004],"radiusM":30.8,"source":"osm","ref":"way/712655495"}
+    ],
+    "gn-3672086": [
+      {"name":null,"center":[-77.367051,4.951705],"radiusM":40.1,"source":"osm","ref":"way/1339700630"}
+    ],
+    "gn-3672093": [],
+    "gn-3672110": [
+      {"name":"Parque Cálamo","center":[-76.050149,1.859274],"radiusM":31.3,"source":"osm","ref":"way/844689420"}
+    ],
+    "gn-3672197": [
+      {"name":null,"center":[-74.458872,8.903323],"radiusM":361.5,"source":"osm","ref":"way/592346525"},
+      {"name":null,"center":[-74.463328,8.898509],"radiusM":108.2,"source":"osm","ref":"way/592346524"}
+    ],
+    "gn-3672328": [
+      {"name":null,"center":[-73.07116,6.986102],"radiusM":84.8,"source":"osm","ref":"way/253072417"},
+      {"name":null,"center":[-73.050471,7.006245],"radiusM":66.2,"source":"osm","ref":"way/96197210"},
+      {"name":"Corregimiento Tablanca","center":[-73.063487,7.011231],"radiusM":38.3,"source":"osm","ref":"way/238000243"},
+      {"name":"Parque Deportivo Tierra Buena","center":[-73.06727,6.998996],"radiusM":33.5,"source":"osm","ref":"way/1531130314"},
+      {"name":"Parque Temático","center":[-73.051671,6.994507],"radiusM":60.8,"source":"osm","ref":"way/730817807"},
+      {"name":"Corregimiento de Tablanca (way/238000252)","center":[-73.060906,7.015175],"radiusM":37.3,"source":"osm","ref":"way/238000252"},
+      {"name":"Corregimiento de Tablanca (way/237999360)","center":[-73.059307,7.015272],"radiusM":47.2,"source":"osm","ref":"way/237999360"},
+      {"name":"Corregimiento de Tablanca (way/237999362)","center":[-73.058421,7.015011],"radiusM":37.8,"source":"osm","ref":"way/237999362"},
+      {"name":"Parque Principal de Piedecuesta","center":[-73.050746,6.985609],"radiusM":30.3,"source":"osm","ref":"way/558973499"}
+    ],
+    "gn-3672486": [
+      {"name":"Metroparque del Café","center":[-75.721279,4.810262],"radiusM":60.7,"source":"osm","ref":"relation/7623042"},
+      {"name":null,"center":[-75.73422,4.815165],"radiusM":54.3,"source":"osm","ref":"way/1019875597"},
+      {"name":"Sociedad de Mejoras de Pereira, Antiguo Zoológico","center":[-75.739065,4.816695],"radiusM":62.9,"source":"osm","ref":"relation/7439474"},
+      {"name":"Parque El Oso","center":[-75.73191,4.798211],"radiusM":45,"source":"osm","ref":"relation/7622628"},
+      {"name":null,"center":[-75.726179,4.812371],"radiusM":35.9,"source":"osm","ref":"way/540249333"},
+      {"name":"Centro Recreacional El Vergel","center":[-75.701326,4.799791],"radiusM":55.4,"source":"osm","ref":"relation/7811921"}
+    ],
+    "gn-3672653": [
+      {"name":null,"center":[-71.910163,5.881271],"radiusM":232.8,"source":"osm","ref":"way/1547404483"},
+      {"name":null,"center":[-71.876359,5.868342],"radiusM":230.2,"source":"osm","ref":"way/1547404487"},
+      {"name":null,"center":[-71.882402,5.900188],"radiusM":269.3,"source":"osm","ref":"way/1481669348"},
+      {"name":null,"center":[-71.874574,5.888398],"radiusM":200.2,"source":"osm","ref":"way/1547404486"},
+      {"name":null,"center":[-71.899357,5.890899],"radiusM":236.6,"source":"osm","ref":"way/1482094687"},
+      {"name":null,"center":[-71.879928,5.897022],"radiusM":118.2,"source":"osm","ref":"way/1547614806"},
+      {"name":null,"center":[-71.872126,5.885342],"radiusM":179.6,"source":"osm","ref":"way/1547610708"},
+      {"name":null,"center":[-71.890327,5.863211],"radiusM":191.1,"source":"osm","ref":"way/1547410390"},
+      {"name":null,"center":[-71.90315,5.888432],"radiusM":106.1,"source":"osm","ref":"way/1547404482"},
+      {"name":null,"center":[-71.91249,5.866409],"radiusM":147.2,"source":"osm","ref":"way/1548266613"}
+    ],
+    "gn-3672664": [
+      {"name":"CEMEX","center":[-75.107275,4.294033],"radiusM":160.3,"source":"osm","ref":"way/92878203"},
+      {"name":null,"center":[-75.095505,4.289611],"radiusM":36,"source":"osm","ref":"way/183871151"},
+      {"name":null,"center":[-75.100804,4.297094],"radiusM":32.3,"source":"osm","ref":"way/797007301"}
+    ],
+    "gn-3672761": [],
+    "gn-3672778": [
+      {"name":null,"center":[-77.277579,1.22502],"radiusM":210.5,"source":"osm","ref":"way/160068913"},
+      {"name":"Loma del Centenario","center":[-77.265676,1.209188],"radiusM":111.1,"source":"osm","ref":"way/751783839"},
+      {"name":"Parque Chapalito","center":[-77.274307,1.184854],"radiusM":69.1,"source":"osm","ref":"way/889431626"},
+      {"name":null,"center":[-77.295945,1.173483],"radiusM":93.5,"source":"osm","ref":"way/1362530198"},
+      {"name":null,"center":[-77.299389,1.20028],"radiusM":122.9,"source":"osm","ref":"way/957219907"},
+      {"name":"Parque Janacatú","center":[-77.266183,1.247587],"radiusM":81.1,"source":"osm","ref":"way/1454170660"},
+      {"name":null,"center":[-77.272511,1.219819],"radiusM":57.6,"source":"osm","ref":"way/160068915"},
+      {"name":null,"center":[-77.277071,1.200707],"radiusM":67.4,"source":"osm","ref":"way/90972271"},
+      {"name":null,"center":[-77.288015,1.212584],"radiusM":30.4,"source":"osm","ref":"way/92023663"},
+      {"name":null,"center":[-77.272452,1.187174],"radiusM":28.3,"source":"osm","ref":"way/1456236072"}
+    ],
+    "gn-3673045": [
+      {"name":"Parque Agueda Gallardo","center":[-72.648221,7.376409],"radiusM":42.3,"source":"osm","ref":"way/46931689"}
+    ],
+    "gn-3673164": [
+      {"name":"Centro Recreacional Municipal Palmira","center":[-76.285839,3.526959],"radiusM":40.5,"source":"osm","ref":"way/414285699"},
+      {"name":"Coliseo de Feria","center":[-76.294304,3.517848],"radiusM":84.9,"source":"osm","ref":"way/558947721"},
+      {"name":"Club Campestre","center":[-76.281075,3.538018],"radiusM":77.3,"source":"osm","ref":"way/501218818"},
+      {"name":null,"center":[-76.302179,3.512088],"radiusM":29.3,"source":"osm","ref":"way/558947748"},
+      {"name":"Parque Quintas de las Américas","center":[-76.296868,3.515805],"radiusM":95.4,"source":"osm","ref":"way/557129918"},
+      {"name":null,"center":[-76.308164,3.540988],"radiusM":51.1,"source":"osm","ref":"way/557796901"},
+      {"name":null,"center":[-76.285833,3.526994],"radiusM":40.4,"source":"osm","ref":"way/550764268"},
+      {"name":null,"center":[-76.2894,3.537762],"radiusM":40.9,"source":"osm","ref":"way/553109004"},
+      {"name":null,"center":[-76.292763,3.516172],"radiusM":55.2,"source":"osm","ref":"way/553111447"},
+      {"name":"Parque del Sur","center":[-76.305504,3.512886],"radiusM":50.9,"source":"osm","ref":"way/498933609"}
+    ],
+    "gn-3673220": [],
+    "gn-3673379": [],
+    "gn-3673398": [],
+    "gn-3673404": [],
+    "gn-3673424": [],
+    "gn-3673662": [
+      {"name":"Mega Parque","center":[-73.361266,8.255925],"radiusM":28.7,"source":"osm","ref":"way/565843700"},
+      {"name":"Plaza 29 de Mayo","center":[-73.353817,8.2354],"radiusM":35,"source":"osm","ref":"way/78177270"}
+    ],
+    "gn-3673756": [],
+    "gn-3673899": [
+      {"name":null,"center":[-75.29196,2.96054],"radiusM":80.3,"source":"osm","ref":"way/678271988"},
+      {"name":"Parque Barrios Unidos 2","center":[-75.250142,2.936318],"radiusM":153.4,"source":"osm","ref":"way/544200441"},
+      {"name":"Parque Barrios Unidos 1","center":[-75.258305,2.934328],"radiusM":86.3,"source":"osm","ref":"way/566767323"},
+      {"name":"Jardín Botánico","center":[-75.271936,2.898047],"radiusM":35,"source":"osm","ref":"way/308813013"},
+      {"name":"Reserva del Manpuesto","center":[-75.294012,2.972632],"radiusM":36.3,"source":"osm","ref":"way/1158879707"},
+      {"name":"Unidad Deportiva Villa Olimpica","center":[-75.280055,2.936106],"radiusM":104.1,"source":"osm","ref":"way/80354410"},
+      {"name":"Parque Biblioteca de Peño Redondo","center":[-75.268997,2.920036],"radiusM":106.3,"source":"osm","ref":"way/313449443"},
+      {"name":"Malecon Río Magdalena","center":[-75.295636,2.927824],"radiusM":33.7,"source":"osm","ref":"way/312711191"},
+      {"name":null,"center":[-75.266807,2.915655],"radiusM":70.1,"source":"osm","ref":"way/543974199"},
+      {"name":null,"center":[-75.276005,2.899839],"radiusM":44.4,"source":"osm","ref":"way/1158977064"}
+    ],
+    "gn-3673902": [],
+    "gn-3673976": [],
+    "gn-3674010": [],
+    "gn-3674292": [
+      {"name":null,"center":[-74.22889,4.685373],"radiusM":124.1,"source":"osm","ref":"way/936530922"},
+      {"name":null,"center":[-74.253861,4.705465],"radiusM":155.6,"source":"osm","ref":"way/942301018"},
+      {"name":null,"center":[-74.252706,4.702241],"radiusM":92.9,"source":"osm","ref":"way/942301024"},
+      {"name":null,"center":[-74.234458,4.696055],"radiusM":30.5,"source":"osm","ref":"way/935196913"},
+      {"name":null,"center":[-74.250684,4.690534],"radiusM":107.2,"source":"osm","ref":"way/938933168"},
+      {"name":"Parque de las Flores","center":[-74.249442,4.72254],"radiusM":60.8,"source":"osm","ref":"way/461499603"}
+    ],
+    "gn-3674412": [],
+    "gn-3674453": [
+      {"name":null,"center":[-75.894251,8.764989],"radiusM":72.7,"source":"osm","ref":"way/1479921778"},
+      {"name":"zona verde","center":[-75.843464,8.784064],"radiusM":62,"source":"osm","ref":"way/1483495796"},
+      {"name":null,"center":[-75.9117,8.752772],"radiusM":63.4,"source":"osm","ref":"way/1479911513"},
+      {"name":null,"center":[-75.865413,8.757372],"radiusM":50.1,"source":"osm","ref":"way/1479406834"},
+      {"name":null,"center":[-75.845132,8.780006],"radiusM":57,"source":"osm","ref":"way/1484151321"},
+      {"name":null,"center":[-75.847378,8.780476],"radiusM":52.6,"source":"osm","ref":"way/1484151320"},
+      {"name":null,"center":[-75.902621,8.757647],"radiusM":35.4,"source":"osm","ref":"way/1472459271"},
+      {"name":null,"center":[-75.901283,8.759121],"radiusM":36.2,"source":"osm","ref":"way/1472459288"},
+      {"name":null,"center":[-75.877455,8.743857],"radiusM":37.6,"source":"osm","ref":"way/604310142"},
+      {"name":"Parque Montería Moderna","center":[-75.881082,8.760303],"radiusM":31.1,"source":"osm","ref":"way/545321502"}
+    ],
+    "gn-3674463": [
+      {"name":"Parque de La Familia Javier Correa Zapata","center":[-75.757427,4.565276],"radiusM":63.7,"source":"osm","ref":"way/436322606"}
+    ],
+    "gn-3674470": [],
+    "gn-3674572": [
+      {"name":null,"center":[-73.569476,5.875815],"radiusM":72.8,"source":"osm","ref":"way/455568918"}
+    ],
+    "gn-3674597": [
+      {"name":null,"center":[-74.431861,9.25477],"radiusM":81.2,"source":"osm","ref":"way/1357656652"},
+      {"name":null,"center":[-74.422592,9.231993],"radiusM":49.6,"source":"osm","ref":"way/1357845705"},
+      {"name":null,"center":[-74.435444,9.261675],"radiusM":33.5,"source":"osm","ref":"way/1357656647"},
+      {"name":null,"center":[-74.431183,9.252673],"radiusM":65.3,"source":"osm","ref":"way/1357656654"},
+      {"name":"Parque el Titán","center":[-74.42417,9.235652],"radiusM":41.2,"source":"osm","ref":"way/1354791893"},
+      {"name":"Estadio de Beisbol Seis de Agosto","center":[-74.429845,9.242725],"radiusM":52.1,"source":"osm","ref":"way/195108105"},
+      {"name":null,"center":[-74.426387,9.239831],"radiusM":47.3,"source":"osm","ref":"way/1357570533"}
+    ],
+    "gn-3674603": [
+      {"name":null,"center":[-75.676357,9.241475],"radiusM":58.6,"source":"osm","ref":"way/132057324"},
+      {"name":"Centro Cultural del Bajo SINU","center":[-75.674298,9.239376],"radiusM":34.3,"source":"osm","ref":"way/132057323"}
+    ],
+    "gn-3674654": [
+      {"name":"Bosque natural","center":[-76.669603,1.149411],"radiusM":152,"source":"osm","ref":"way/544239516"},
+      {"name":null,"center":[-76.650638,1.162075],"radiusM":48.4,"source":"osm","ref":"way/484813909"},
+      {"name":null,"center":[-76.64245,1.150837],"radiusM":71.4,"source":"osm","ref":"relation/7142454"},
+      {"name":null,"center":[-76.652754,1.149713],"radiusM":42.8,"source":"osm","ref":"relation/7134279"},
+      {"name":null,"center":[-76.65089,1.155328],"radiusM":49,"source":"osm","ref":"way/485016569"},
+      {"name":null,"center":[-76.657439,1.150515],"radiusM":57.9,"source":"osm","ref":"relation/7134280"},
+      {"name":null,"center":[-76.649128,1.164858],"radiusM":37.7,"source":"osm","ref":"way/484813879"},
+      {"name":null,"center":[-76.658163,1.159878],"radiusM":40.9,"source":"osm","ref":"relation/7134523"}
+    ],
+    "gn-3674676": [],
+    "gn-3674702": [
+      {"name":null,"center":[-76.229116,3.25275],"radiusM":38.4,"source":"osm","ref":"way/29452633"}
+    ],
+    "gn-3674885": [
+      {"name":null,"center":[-74.657695,4.211088],"radiusM":50.8,"source":"osm","ref":"way/782414909"},
+      {"name":null,"center":[-74.618854,4.206089],"radiusM":74.3,"source":"osm","ref":"way/782261858"},
+      {"name":null,"center":[-74.65966,4.210902],"radiusM":56.2,"source":"osm","ref":"way/782519413"},
+      {"name":null,"center":[-74.65114,4.196821],"radiusM":49.3,"source":"osm","ref":"way/782261902"},
+      {"name":null,"center":[-74.658582,4.210041],"radiusM":56.6,"source":"osm","ref":"way/782427084"},
+      {"name":null,"center":[-74.66115,4.196972],"radiusM":43.2,"source":"osm","ref":"way/782545363"},
+      {"name":null,"center":[-74.646472,4.204814],"radiusM":33.6,"source":"osm","ref":"way/710511578"},
+      {"name":null,"center":[-74.629975,4.215079],"radiusM":29.4,"source":"osm","ref":"way/782210804"},
+      {"name":null,"center":[-74.623932,4.215145],"radiusM":36.5,"source":"osm","ref":"way/783181355"},
+      {"name":null,"center":[-74.627803,4.218651],"radiusM":38.7,"source":"osm","ref":"way/782210779"}
+    ],
+    "gn-3674962": [
+      {"name":"Unidad Deportiva Atanasio Girardot","center":[-75.588038,6.257423],"radiusM":120.5,"source":"osm","ref":"relation/7680489"},
+      {"name":null,"center":[-75.567054,6.288429],"radiusM":55.8,"source":"osm","ref":"way/75367655"},
+      {"name":"Parque Norte","center":[-75.568447,6.271053],"radiusM":62.3,"source":"osm","ref":"way/589704295"},
+      {"name":null,"center":[-75.621276,6.265044],"radiusM":79.2,"source":"osm","ref":"way/131602402"},
+      {"name":"Jardín Botánico","center":[-75.563717,6.270111],"radiusM":93,"source":"osm","ref":"way/28770266"}
+    ],
+    "gn-3675212": [
+      {"name":"Jardín Botánico Alejandro Humboldt","center":[-75.736523,4.936066],"radiusM":38.2,"source":"osm","ref":"way/357490967"}
+    ],
+    "gn-3675252": [
+      {"name":null,"center":[-74.885407,5.203196],"radiusM":74.4,"source":"osm","ref":"way/784062020"},
+      {"name":null,"center":[-74.887902,5.194332],"radiusM":75.8,"source":"osm","ref":"way/784062036"},
+      {"name":null,"center":[-74.884488,5.209633],"radiusM":44,"source":"osm","ref":"way/748706628"},
+      {"name":null,"center":[-74.887593,5.205388],"radiusM":68.6,"source":"osm","ref":"way/784062012"},
+      {"name":null,"center":[-74.8901,5.212353],"radiusM":43.4,"source":"osm","ref":"way/784062001"},
+      {"name":null,"center":[-74.886667,5.182866],"radiusM":51.3,"source":"osm","ref":"way/783479300"},
+      {"name":null,"center":[-74.903444,5.202498],"radiusM":33.5,"source":"osm","ref":"way/748665397"},
+      {"name":null,"center":[-74.888962,5.206322],"radiusM":60.3,"source":"osm","ref":"way/784062009"},
+      {"name":null,"center":[-74.886301,5.205841],"radiusM":32.9,"source":"osm","ref":"way/784062016"},
+      {"name":null,"center":[-74.892492,5.206959],"radiusM":48.9,"source":"osm","ref":"way/784061979"}
+    ],
+    "gn-3675263": [
+      {"name":"Jardín Botánico","center":[-75.33981,6.172736],"radiusM":31.7,"source":"osm","ref":"way/1372245567"}
+    ],
+    "gn-3675287": [],
+    "gn-3675409": [],
+    "gn-3675443": [
+      {"name":"Bosque Popular El Prado","center":[-75.474665,5.035124],"radiusM":96.1,"source":"osm","ref":"way/45665804"},
+      {"name":null,"center":[-75.474665,5.035124],"radiusM":96.1,"source":"osm","ref":"way/116077830"},
+      {"name":null,"center":[-75.481018,5.035931],"radiusM":71.1,"source":"osm","ref":"way/116077813"},
+      {"name":null,"center":[-75.514392,5.020286],"radiusM":63.2,"source":"osm","ref":"way/1047752267"},
+      {"name":null,"center":[-75.503473,5.021054],"radiusM":87.2,"source":"osm","ref":"way/1043608619"},
+      {"name":null,"center":[-75.501992,5.021708],"radiusM":69.1,"source":"osm","ref":"way/1043608618"}
+    ],
+    "gn-3675512": [],
+    "gn-3675595": [
+      {"name":null,"center":[-74.786546,10.878473],"radiusM":70.3,"source":"osm","ref":"way/971250040"},
+      {"name":null,"center":[-74.784235,10.88414],"radiusM":78.3,"source":"osm","ref":"way/971250037"},
+      {"name":null,"center":[-74.782403,10.88326],"radiusM":37.8,"source":"osm","ref":"way/971250041"},
+      {"name":null,"center":[-74.765754,10.879943],"radiusM":63.7,"source":"osm","ref":"way/89907185"},
+      {"name":"Piscinas De Robin","center":[-74.788446,10.848173],"radiusM":55.3,"source":"osm","ref":"way/1218110817"},
+      {"name":"Parque Favio Miranda Varela","center":[-74.775811,10.857763],"radiusM":30.5,"source":"osm","ref":"way/768008012"}
+    ],
+    "gn-3675605": [
+      {"name":"Plaza de Ferias","center":[-72.729175,6.697731],"radiusM":29.5,"source":"osm","ref":"way/678190519"}
+    ],
+    "gn-3675657": [
+      {"name":null,"center":[-72.241762,11.360708],"radiusM":52,"source":"osm","ref":"way/395314381"},
+      {"name":null,"center":[-72.245936,11.363031],"radiusM":44.7,"source":"osm","ref":"way/395314380"},
+      {"name":null,"center":[-72.247114,11.362586],"radiusM":39.9,"source":"osm","ref":"way/394435480"},
+      {"name":null,"center":[-72.245633,11.364654],"radiusM":34.2,"source":"osm","ref":"way/395314382"},
+      {"name":"parque centenario","center":[-72.253321,11.37778],"radiusM":33.3,"source":"osm","ref":"way/521675529"},
+      {"name":null,"center":[-72.246777,11.361868],"radiusM":28.3,"source":"osm","ref":"way/394435483"}
+    ],
+    "gn-3675668": [],
+    "gn-3675692": [
+      {"name":null,"center":[-74.770613,9.257485],"radiusM":33.8,"source":"osm","ref":"way/1164214036"},
+      {"name":"Parque de Las Americas","center":[-74.745623,9.23585],"radiusM":38.3,"source":"osm","ref":"way/135838578"},
+      {"name":"Parque Antonio De La Torre y Miranda","center":[-74.743034,9.235867],"radiusM":34.5,"source":"osm","ref":"way/776275646"},
+      {"name":"Parque verde Punta de Piedra","center":[-74.768461,9.241174],"radiusM":30.1,"source":"osm","ref":"way/1164214021"},
+      {"name":"Mirador de Punta de Piedra","center":[-74.765647,9.23943],"radiusM":30.4,"source":"osm","ref":"way/1029387645"}
+    ],
+    "gn-3675707": [
+      {"name":null,"center":[-74.250324,4.715317],"radiusM":191.3,"source":"osm","ref":"way/938933144"},
+      {"name":null,"center":[-74.25098,4.719649],"radiusM":231.5,"source":"osm","ref":"way/607799642"},
+      {"name":null,"center":[-74.274567,4.7487],"radiusM":183.6,"source":"osm","ref":"way/244479949"},
+      {"name":null,"center":[-74.242728,4.748074],"radiusM":182.1,"source":"osm","ref":"way/116825939"},
+      {"name":"Hacienda Casablanca","center":[-74.261813,4.719916],"radiusM":126.6,"source":"osm","ref":"way/638350241"},
+      {"name":null,"center":[-74.254275,4.713826],"radiusM":138.8,"source":"osm","ref":"way/942301013"},
+      {"name":null,"center":[-74.256876,4.711944],"radiusM":145,"source":"osm","ref":"way/942301012"},
+      {"name":null,"center":[-74.257019,4.706833],"radiusM":80.9,"source":"osm","ref":"way/942301016"},
+      {"name":null,"center":[-74.257451,4.715988],"radiusM":127.2,"source":"osm","ref":"way/942301010"}
+    ],
+    "gn-3675826": [],
+    "gn-3675975": [
+      {"name":null,"center":[-72.490456,7.850183],"radiusM":463.7,"source":"osm","ref":"way/69966362"},
+      {"name":"Cementerio Jardines de La Esperanza","center":[-72.500341,7.850702],"radiusM":67.8,"source":"osm","ref":"way/70930918"},
+      {"name":"Parque Cementerio Jardines de San José","center":[-72.50082,7.848609],"radiusM":58.8,"source":"osm","ref":"way/288633169"},
+      {"name":"Parque del Agua (Ecoparque Cúcuta)","center":[-72.502815,7.859885],"radiusM":52,"source":"osm","ref":"way/310089082"}
+    ],
+    "gn-3676397": [],
+    "gn-3676604": [
+      {"name":"monte tauro- pulmon de los libanenses","center":[-75.057299,4.938405],"radiusM":240.9,"source":"osm","ref":"way/428322807"},
+      {"name":"Villa Olimpica","center":[-75.057398,4.918315],"radiusM":89.5,"source":"osm","ref":"way/32270705"},
+      {"name":null,"center":[-75.069046,4.935511],"radiusM":68.2,"source":"osm","ref":"way/428379829"},
+      {"name":null,"center":[-75.075864,4.919031],"radiusM":66.9,"source":"osm","ref":"way/784635951"},
+      {"name":null,"center":[-75.071317,4.932513],"radiusM":52.9,"source":"osm","ref":"way/428379837"},
+      {"name":null,"center":[-75.072424,4.921463],"radiusM":65.1,"source":"osm","ref":"way/784214388"},
+      {"name":null,"center":[-75.076289,4.920394],"radiusM":54.9,"source":"osm","ref":"way/784214348"},
+      {"name":null,"center":[-75.047147,4.914867],"radiusM":43.8,"source":"osm","ref":"way/784629343"},
+      {"name":null,"center":[-75.050974,4.917433],"radiusM":47.5,"source":"osm","ref":"way/784610386"},
+      {"name":"Parque Isidro Parra","center":[-75.064673,4.922962],"radiusM":39.2,"source":"osm","ref":"way/24280956"}
+    ],
+    "gn-3676623": [
+      {"name":null,"center":[-69.94424,-4.200462],"radiusM":105.5,"source":"osm","ref":"way/678756037"},
+      {"name":null,"center":[-69.935389,-4.227898],"radiusM":31.9,"source":"osm","ref":"way/878366903"},
+      {"name":"Parque Orellana","center":[-69.943261,-4.216385],"radiusM":40.4,"source":"osm","ref":"way/500808760"}
+    ],
+    "gn-3676626": [
+      {"name":null,"center":[-74.901911,4.859257],"radiusM":166.2,"source":"osm","ref":"way/786337200"},
+      {"name":null,"center":[-74.910943,4.849673],"radiusM":31.8,"source":"osm","ref":"way/786006939"},
+      {"name":null,"center":[-74.907661,4.865664],"radiusM":39.9,"source":"osm","ref":"way/786587319"},
+      {"name":null,"center":[-74.910811,4.85254],"radiusM":40.2,"source":"osm","ref":"way/786011633"},
+      {"name":null,"center":[-74.915486,4.860017],"radiusM":40.1,"source":"osm","ref":"way/786208187"},
+      {"name":null,"center":[-74.913766,4.854261],"radiusM":38,"source":"osm","ref":"way/786007008"},
+      {"name":null,"center":[-74.9213,4.853924],"radiusM":32.2,"source":"osm","ref":"way/786024412"},
+      {"name":null,"center":[-74.908476,4.855133],"radiusM":29.4,"source":"osm","ref":"way/786244390"},
+      {"name":null,"center":[-74.908174,4.855701],"radiusM":34.3,"source":"osm","ref":"way/786244392"}
+    ],
+    "gn-3676720": [
+      {"name":null,"center":[-75.88626,4.902002],"radiusM":47.6,"source":"osm","ref":"way/521305978"}
+    ],
+    "gn-3676923": [
+      {"name":null,"center":[-75.357297,5.969886],"radiusM":50.1,"source":"osm","ref":"way/1539239661"}
+    ],
+    "gn-3676928": [],
+    "gn-3676934": [],
+    "gn-3677010": [
+      {"name":null,"center":[-75.765429,4.459653],"radiusM":88.2,"source":"osm","ref":"way/585948914"},
+      {"name":"Parque Recreacional y Deportivo Bonanza","center":[-75.779511,4.466528],"radiusM":57.8,"source":"osm","ref":"way/1323541020"},
+      {"name":null,"center":[-75.779694,4.450377],"radiusM":32.7,"source":"osm","ref":"way/303209403"},
+      {"name":null,"center":[-75.778267,4.449797],"radiusM":30.2,"source":"osm","ref":"way/303555459"},
+      {"name":"Parque Didáctico","center":[-75.791757,4.450289],"radiusM":29.6,"source":"osm","ref":"way/308813558"}
+    ],
+    "gn-3678097": [
+      {"name":null,"center":[-75.89714,2.385757],"radiusM":38.1,"source":"osm","ref":"way/410409711"},
+      {"name":"Centro Recreacional Rancho Tijuana","center":[-75.88249,2.405129],"radiusM":30.6,"source":"osm","ref":"way/550754778"}
+    ],
+    "gn-3678405": [],
+    "gn-3678674": [],
+    "gn-3679065": [
+      {"name":null,"center":[-75.640606,6.166729],"radiusM":31.5,"source":"osm","ref":"way/562629110"},
+      {"name":"Parque Recreativo Comfama La Estrella","center":[-75.654413,6.154576],"radiusM":101.2,"source":"osm","ref":"way/498111005"},
+      {"name":"Parque Ditaires","center":[-75.62763,6.16734],"radiusM":67.9,"source":"osm","ref":"way/553803506"},
+      {"name":null,"center":[-75.6506,6.173317],"radiusM":34.5,"source":"osm","ref":"way/561926384"},
+      {"name":"Parque El Paraíso","center":[-75.654138,6.17701],"radiusM":52.6,"source":"osm","ref":"way/458759327"},
+      {"name":"Unidad Deportiva Sur Sabaneta","center":[-75.621534,6.149547],"radiusM":48.7,"source":"osm","ref":"way/355655581"},
+      {"name":null,"center":[-75.636948,6.153364],"radiusM":37.4,"source":"osm","ref":"way/1286697167"},
+      {"name":"Inderes","center":[-75.64528,6.159495],"radiusM":43.7,"source":"osm","ref":"way/151945976"},
+      {"name":"Parque El Romeral","center":[-75.644993,6.155523],"radiusM":36.8,"source":"osm","ref":"way/1286700798"}
+    ],
+    "gn-3679277": [
+      {"name":null,"center":[-74.654886,5.442793],"radiusM":50.9,"source":"osm","ref":"way/112573913"},
+      {"name":"Parque Bolívar","center":[-74.663336,5.454437],"radiusM":30.9,"source":"osm","ref":"way/98789359"}
+    ],
+    "gn-3679554": [
+      {"name":"Unidad Deportiva Carlos Alberto Bernal","center":[-75.425892,6.029408],"radiusM":83,"source":"osm","ref":"way/396583800"},
+      {"name":"Unidad de Servicios COMFAMA","center":[-75.427017,6.028303],"radiusM":38.2,"source":"osm","ref":"way/386742328"},
+      {"name":"Parque principal de La Ceja","center":[-75.431757,6.030703],"radiusM":33,"source":"osm","ref":"way/386738418"}
+    ],
+    "gn-3680176": [],
+    "gn-3680387": [
+      {"name":"Parque Parque Natura","center":[-76.556016,3.261995],"radiusM":81.9,"source":"osm","ref":"relation/18305111"},
+      {"name":"Parque del Gato Recanto","center":[-76.55469,3.262973],"radiusM":37.3,"source":"osm","ref":"relation/18305187"},
+      {"name":"Parque principal Jamundi","center":[-76.540909,3.26173],"radiusM":30.4,"source":"osm","ref":"relation/7375211"},
+      {"name":null,"center":[-76.539688,3.265251],"radiusM":30,"source":"osm","ref":"way/555568408"}
+    ],
+    "gn-3680434": [],
+    "gn-3680450": [
+      {"name":null,"center":[-75.591395,6.212853],"radiusM":29.8,"source":"osm","ref":"way/1022436124"}
+    ],
+    "gn-3680539": [
+      {"name":null,"center":[-77.65419,0.826699],"radiusM":49.2,"source":"osm","ref":"way/171848859"},
+      {"name":null,"center":[-77.64813,0.832279],"radiusM":31.8,"source":"osm","ref":"way/171848856"}
+    ],
+    "gn-3680656": [
+      {"name":"Volcán Guacharacos","center":[-75.193972,4.407395],"radiusM":239.9,"source":"osm","ref":"way/445123755"},
+      {"name":"Jardín Botánico San Jorge Ibagué","center":[-75.219363,4.455025],"radiusM":333.2,"source":"osm","ref":"way/779451485"},
+      {"name":"Club Campestre de Ibagué","center":[-75.161443,4.396905],"radiusM":200.2,"source":"osm","ref":"way/30927829"},
+      {"name":"SUELO DE EXPANSION PREDIO LA PISTA SECTOR OESTE 35 HECTAREAS","center":[-75.163506,4.433743],"radiusM":165,"source":"osm","ref":"way/643745473"},
+      {"name":"Parque Deportivo de Ibagué","center":[-75.183899,4.427188],"radiusM":150.8,"source":"osm","ref":"way/30035684"},
+      {"name":"Coopentol","center":[-75.154213,4.455063],"radiusM":84.7,"source":"osm","ref":"way/81177963"},
+      {"name":"SECTOR RURAL PREDIO LA PISTA 20 HECTAREAS","center":[-75.151581,4.434746],"radiusM":125.9,"source":"osm","ref":"way/1250608459"},
+      {"name":null,"center":[-75.175157,4.452014],"radiusM":129.2,"source":"osm","ref":"way/752300798"},
+      {"name":null,"center":[-75.15245,4.410764],"radiusM":57.2,"source":"osm","ref":"way/807622973"},
+      {"name":null,"center":[-75.174828,4.455076],"radiusM":94.2,"source":"osm","ref":"way/752299221"}
+    ],
+    "gn-3680840": [
+      {"name":null,"center":[-74.730466,5.221769],"radiusM":52.6,"source":"osm","ref":"way/561977497"},
+      {"name":null,"center":[-74.723149,5.19799],"radiusM":39.7,"source":"osm","ref":"way/561972070"},
+      {"name":null,"center":[-74.729613,5.226163],"radiusM":66.9,"source":"osm","ref":"way/561978462"},
+      {"name":null,"center":[-74.723935,5.215727],"radiusM":46.8,"source":"osm","ref":"way/600092748"},
+      {"name":null,"center":[-74.729616,5.218392],"radiusM":65,"source":"osm","ref":"way/600097725"},
+      {"name":null,"center":[-74.732651,5.229394],"radiusM":71.6,"source":"osm","ref":"way/750596664"},
+      {"name":null,"center":[-74.757863,5.201571],"radiusM":53.4,"source":"osm","ref":"way/750505428"},
+      {"name":null,"center":[-74.75162,5.194642],"radiusM":33.6,"source":"osm","ref":"way/750505408"},
+      {"name":"cond.la trinidad","center":[-74.747109,5.203247],"radiusM":30,"source":"osm","ref":"way/750505498"},
+      {"name":null,"center":[-74.730277,5.222584],"radiusM":37,"source":"osm","ref":"way/561978159"}
+    ],
+    "gn-3680944": [
+      {"name":null,"center":[-72.771728,11.064956],"radiusM":72.7,"source":"osm","ref":"way/383711688"},
+      {"name":"cancha de beisbol","center":[-72.751947,11.069001],"radiusM":50.6,"source":"osm","ref":"way/409872039"},
+      {"name":"cancha de futbol","center":[-72.755161,11.068222],"radiusM":39.9,"source":"osm","ref":"way/409872040"}
+    ],
+    "gn-3681563": [
+      {"name":null,"center":[-74.987518,4.032734],"radiusM":209.4,"source":"osm","ref":"way/785975896"},
+      {"name":null,"center":[-74.966549,4.015223],"radiusM":148,"source":"osm","ref":"way/785975901"},
+      {"name":null,"center":[-74.958758,4.03754],"radiusM":162.8,"source":"osm","ref":"way/785944695"},
+      {"name":null,"center":[-74.982665,4.036803],"radiusM":140.5,"source":"osm","ref":"way/785975887"},
+      {"name":null,"center":[-74.978396,4.02578],"radiusM":123.4,"source":"osm","ref":"way/785969505"},
+      {"name":null,"center":[-74.959903,4.022089],"radiusM":155.7,"source":"osm","ref":"way/785220661"},
+      {"name":null,"center":[-74.986896,4.037902],"radiusM":95.4,"source":"osm","ref":"way/785975891"},
+      {"name":null,"center":[-74.961714,4.01892],"radiusM":120.4,"source":"osm","ref":"way/785220664"},
+      {"name":null,"center":[-74.975961,4.028146],"radiusM":119.1,"source":"osm","ref":"way/785969502"},
+      {"name":null,"center":[-74.965633,4.039647],"radiusM":49.8,"source":"osm","ref":"way/785929505"}
+    ],
+    "gn-3681596": [],
+    "gn-3681702": [
+      {"name":"Villa Olímpica","center":[-74.594207,5.063301],"radiusM":32.3,"source":"osm","ref":"way/1411363537"}
+    ],
+    "gn-3681733": [],
+    "gn-3681797": [],
+    "gn-3681957": [
+      {"name":"Parque de la Paz y la reconciliacion","center":[-73.71323,3.55421],"radiusM":109.6,"source":"osm","ref":"way/669213747"},
+      {"name":"Parque de Granada","center":[-73.708063,3.540964],"radiusM":43.3,"source":"osm","ref":"way/1040575914"}
+    ],
+    "gn-3682018": [
+      {"name":null,"center":[-73.169904,7.04538],"radiusM":93.7,"source":"osm","ref":"way/186031557"},
+      {"name":null,"center":[-73.174862,7.057792],"radiusM":71.7,"source":"osm","ref":"way/186076926"},
+      {"name":null,"center":[-73.170662,7.050476],"radiusM":98.7,"source":"osm","ref":"way/186076694"},
+      {"name":null,"center":[-73.181037,7.079904],"radiusM":198.7,"source":"osm","ref":"way/1583316830"},
+      {"name":null,"center":[-73.156383,7.067825],"radiusM":133.9,"source":"osm","ref":"way/162119270"},
+      {"name":null,"center":[-73.147505,7.067994],"radiusM":171.6,"source":"osm","ref":"way/1583413043"},
+      {"name":null,"center":[-73.154195,7.066777],"radiusM":110.9,"source":"osm","ref":"way/1583316814"},
+      {"name":null,"center":[-73.182956,7.05071],"radiusM":78.4,"source":"osm","ref":"way/186030687"},
+      {"name":null,"center":[-73.15401,7.070344],"radiusM":146.3,"source":"osm","ref":"way/1583316827"},
+      {"name":null,"center":[-73.179115,7.077406],"radiusM":54.9,"source":"osm","ref":"way/1583316833"}
+    ],
+    "gn-3682028": [
+      {"name":null,"center":[-74.803687,4.318993],"radiusM":38.2,"source":"osm","ref":"way/688274851"},
+      {"name":"cancha colegio departamental","center":[-74.802705,4.315071],"radiusM":31.6,"source":"osm","ref":"way/687251178"},
+      {"name":null,"center":[-74.805019,4.305006],"radiusM":29.7,"source":"osm","ref":"way/236349413"},
+      {"name":null,"center":[-74.804574,4.290017],"radiusM":33.7,"source":"osm","ref":"way/370828294"}
+    ],
+    "gn-3682047": [
+      {"name":"Parque Central","center":[-75.546884,2.388077],"radiusM":34.7,"source":"osm","ref":"way/665315606"}
+    ],
+    "gn-3682108": [
+      {"name":null,"center":[-75.628045,2.201407],"radiusM":51.8,"source":"osm","ref":"way/492434083"}
+    ],
+    "gn-3682232": [],
+    "gn-3682238": [
+      {"name":"Megaparque Mundo Feliz Galapa","center":[-74.885341,10.916868],"radiusM":34.8,"source":"osm","ref":"way/1177261388"},
+      {"name":"Cancha la Candelaria","center":[-74.883633,10.905685],"radiusM":32.7,"source":"osm","ref":"way/524258513"}
+    ],
+    "gn-3682274": [
+      {"name":null,"center":[-74.370356,4.348468],"radiusM":45.3,"source":"osm","ref":"way/1197150621"},
+      {"name":null,"center":[-74.375029,4.346379],"radiusM":76.3,"source":"osm","ref":"way/1408153909"},
+      {"name":null,"center":[-74.353162,4.336959],"radiusM":73,"source":"osm","ref":"way/1196568894"},
+      {"name":null,"center":[-74.360608,4.335499],"radiusM":64.3,"source":"osm","ref":"way/1196568896"},
+      {"name":"Parque Coburgo","center":[-74.360324,4.338994],"radiusM":36.5,"source":"osm","ref":"way/205861772"},
+      {"name":null,"center":[-74.377416,4.347467],"radiusM":40.9,"source":"osm","ref":"way/1392879011"},
+      {"name":null,"center":[-74.37465,4.339328],"radiusM":41.2,"source":"osm","ref":"way/1549491975"},
+      {"name":null,"center":[-74.378424,4.345122],"radiusM":31,"source":"osm","ref":"way/1351841419"},
+      {"name":null,"center":[-74.368021,4.338844],"radiusM":30.2,"source":"osm","ref":"way/1196889785"}
+    ],
+    "gn-3682281": [
+      {"name":"La Estancia","center":[-74.210452,4.699272],"radiusM":118.5,"source":"osm","ref":"way/42432317"},
+      {"name":"Parque Gualí","center":[-74.200268,4.700998],"radiusM":43.4,"source":"osm","ref":"way/836228061"},
+      {"name":"Parque Calabazal","center":[-74.191943,4.704022],"radiusM":62.6,"source":"osm","ref":"way/1225038018"},
+      {"name":"Villa Olímpica","center":[-74.206286,4.711172],"radiusM":39.3,"source":"osm","ref":"way/408497322"},
+      {"name":null,"center":[-74.214579,4.700349],"radiusM":42.9,"source":"osm","ref":"way/1224666277"},
+      {"name":"Parque Ciudad Sabana","center":[-74.228434,4.726738],"radiusM":30.5,"source":"osm","ref":"way/581438251"},
+      {"name":"Parque Rincón del Trébol","center":[-74.223166,4.707767],"radiusM":38.6,"source":"osm","ref":"way/421201420"},
+      {"name":null,"center":[-74.203184,4.714218],"radiusM":49,"source":"osm","ref":"way/1349282004"},
+      {"name":null,"center":[-74.224512,4.704517],"radiusM":52.9,"source":"osm","ref":"way/785257691"},
+      {"name":null,"center":[-74.217226,4.702534],"radiusM":31.4,"source":"osm","ref":"way/1224666280"}
+    ],
+    "gn-3682292": [
+      {"name":null,"center":[-74.205626,10.500436],"radiusM":242.3,"source":"osm","ref":"relation/17055115"},
+      {"name":null,"center":[-74.190344,10.514498],"radiusM":144.5,"source":"osm","ref":"way/163491035"},
+      {"name":"Polideportivo","center":[-74.202275,10.517289],"radiusM":57.3,"source":"osm","ref":"way/1331699830"},
+      {"name":"Parque 20 de Diciembre","center":[-74.192988,10.510883],"radiusM":46.2,"source":"osm","ref":"way/1219883204"}
+    ],
+    "gn-3682313": [],
+    "gn-3682330": [
+      {"name":null,"center":[-75.028517,5.148403],"radiusM":212.2,"source":"osm","ref":"way/941885903"},
+      {"name":null,"center":[-75.034194,5.148066],"radiusM":81.1,"source":"osm","ref":"way/945123657"},
+      {"name":null,"center":[-75.023702,5.151508],"radiusM":37.5,"source":"osm","ref":"way/941954465"},
+      {"name":null,"center":[-75.033764,5.160083],"radiusM":46.7,"source":"osm","ref":"way/945123697"},
+      {"name":null,"center":[-75.041883,5.152888],"radiusM":29.9,"source":"osm","ref":"way/945123637"},
+      {"name":null,"center":[-75.032429,5.157133],"radiusM":33.8,"source":"osm","ref":"way/945123690"},
+      {"name":null,"center":[-75.027472,5.152681],"radiusM":50.9,"source":"osm","ref":"way/941954462"},
+      {"name":null,"center":[-75.036463,5.149508],"radiusM":28.5,"source":"osm","ref":"way/945123658"}
+    ],
+    "gn-3682374": [],
+    "gn-3682385": [
+      {"name":null,"center":[-73.079619,7.088537],"radiusM":58.2,"source":"osm","ref":"relation/19977956"},
+      {"name":null,"center":[-73.078082,7.057394],"radiusM":80.1,"source":"osm","ref":"relation/20777518"},
+      {"name":"Centro Recreacional Comfenalco Santander - Floridablanca","center":[-73.077408,7.046387],"radiusM":43.5,"source":"osm","ref":"way/1337763780"},
+      {"name":"Jardín Botánico Eloy Valenzuela","center":[-73.088319,7.066841],"radiusM":73.2,"source":"osm","ref":"way/1427319769"},
+      {"name":"Parque Metropolitano de Las Mojarras","center":[-73.099307,7.096832],"radiusM":55.6,"source":"osm","ref":"way/96109789"},
+      {"name":"Centre Equestre","center":[-73.107783,7.058351],"radiusM":76.3,"source":"osm","ref":"way/124408023"},
+      {"name":"Parque de La Salud","center":[-73.109813,7.071307],"radiusM":35.2,"source":"osm","ref":"way/556538245"},
+      {"name":null,"center":[-73.095804,7.098508],"radiusM":30.8,"source":"osm","ref":"way/215109866"},
+      {"name":null,"center":[-73.090253,7.060645],"radiusM":28.9,"source":"osm","ref":"way/1466075733"}
+    ],
+    "gn-3682393": [
+      {"name":"Plaza Principal","center":[-76.236953,3.325885],"radiusM":33.4,"source":"osm","ref":"way/29390987"}
+    ],
+    "gn-3682426": [
+      {"name":null,"center":[-75.601458,1.601462],"radiusM":82.2,"source":"osm","ref":"way/596579364"},
+      {"name":"quiosco ecoturistico humedal","center":[-75.600263,1.598254],"radiusM":37.9,"source":"osm","ref":"way/596584471"},
+      {"name":"Parque Santander","center":[-75.61324,1.61495],"radiusM":28.6,"source":"osm","ref":"way/522719525"}
+    ],
+    "gn-3682458": [],
+    "gn-3682516": [
+      {"name":null,"center":[-74.365022,4.809496],"radiusM":219.4,"source":"osm","ref":"way/244464446"},
+      {"name":"Parque Arqueológico Nacional de Facatativá","center":[-74.348375,4.815247],"radiusM":63.6,"source":"osm","ref":"way/236666691"},
+      {"name":null,"center":[-74.368648,4.799977],"radiusM":127,"source":"osm","ref":"way/244464448"},
+      {"name":null,"center":[-74.356372,4.830847],"radiusM":132,"source":"osm","ref":"way/243852718"},
+      {"name":null,"center":[-74.342326,4.812389],"radiusM":142.6,"source":"osm","ref":"way/1329951407"},
+      {"name":null,"center":[-74.364918,4.829384],"radiusM":53.1,"source":"osm","ref":"way/243852719"},
+      {"name":null,"center":[-74.347233,4.809254],"radiusM":72.7,"source":"osm","ref":"way/1197510368"},
+      {"name":null,"center":[-74.363886,4.83976],"radiusM":62.1,"source":"osm","ref":"way/243865266"},
+      {"name":null,"center":[-74.363718,4.824737],"radiusM":51.6,"source":"osm","ref":"way/1220635201"},
+      {"name":null,"center":[-74.361692,4.822038],"radiusM":42.7,"source":"osm","ref":"way/1220635202"}
+    ],
+    "gn-3682573": [
+      {"name":null,"center":[-74.878222,4.162886],"radiusM":54,"source":"osm","ref":"way/704034969"},
+      {"name":null,"center":[-74.875957,4.162147],"radiusM":46.7,"source":"osm","ref":"way/704035003"},
+      {"name":null,"center":[-74.89683,4.147606],"radiusM":44.6,"source":"osm","ref":"way/731987083"},
+      {"name":null,"center":[-74.87772,4.163913],"radiusM":41.4,"source":"osm","ref":"way/704034973"},
+      {"name":"zona verde ITFIP","center":[-74.898605,4.155813],"radiusM":38.3,"source":"osm","ref":"way/685652612"},
+      {"name":null,"center":[-74.896566,4.145641],"radiusM":31.4,"source":"osm","ref":"way/1034811493"},
+      {"name":null,"center":[-74.898584,4.15589],"radiusM":31.3,"source":"osm","ref":"way/364434014"},
+      {"name":null,"center":[-74.876852,4.165384],"radiusM":35.1,"source":"osm","ref":"way/731983189"},
+      {"name":"parque deportivo","center":[-74.88944,4.153667],"radiusM":34.1,"source":"osm","ref":"way/733398878"},
+      {"name":"zona verde","center":[-74.88944,4.153667],"radiusM":34.1,"source":"osm","ref":"way/733398879"}
+    ],
+    "gn-3682631": [
+      {"name":"reserva natural \" bosque pico manzanillo\"","center":[-75.618101,6.18236],"radiusM":307.7,"source":"osm","ref":"way/133395893"},
+      {"name":"Club Campestre","center":[-75.575295,6.18995],"radiusM":40.7,"source":"osm","ref":"way/440087978"},
+      {"name":"Area Protegida Urbana Parque Lineal Ambiental La Heliodora","center":[-75.588371,6.16029],"radiusM":93.5,"source":"osm","ref":"way/518002010"},
+      {"name":"Parque Ambiental la Frontera","center":[-75.576439,6.185867],"radiusM":90.1,"source":"osm","ref":"way/560821081"},
+      {"name":"Polideportivo Sur","center":[-75.60045,6.163968],"radiusM":75.2,"source":"osm","ref":"way/343743385"},
+      {"name":"Cerro Tutelar","center":[-75.591964,6.153919],"radiusM":62.5,"source":"osm","ref":"relation/7501050"},
+      {"name":"Area Protegida Urbana Humedal el Trianon","center":[-75.590882,6.158837],"radiusM":64.4,"source":"osm","ref":"way/518002009"},
+      {"name":null,"center":[-75.6107,6.161717],"radiusM":33.7,"source":"osm","ref":"way/1286906443"},
+      {"name":null,"center":[-75.611382,6.157327],"radiusM":40.6,"source":"osm","ref":"way/432403562"},
+      {"name":"Unidad Deportiva Zona Norte","center":[-75.610752,6.157824],"radiusM":46.3,"source":"osm","ref":"way/133915317"}
+    ],
+    "gn-3682682": [
+      {"name":null,"center":[-72.606834,7.940083],"radiusM":66,"source":"osm","ref":"way/790832728"},
+      {"name":null,"center":[-72.605071,7.938262],"radiusM":46.2,"source":"osm","ref":"way/783156296"},
+      {"name":null,"center":[-72.60354,7.941243],"radiusM":31.4,"source":"osm","ref":"way/773581831"}
+    ],
+    "gn-3683233": [],
+    "gn-3684276": [],
+    "gn-3684452": [],
+    "gn-3684579": [],
+    "gn-3684615": [
+      {"name":"Parque Recreacional El Cerrito","center":[-76.301119,3.677947],"radiusM":41.1,"source":"osm","ref":"way/620155828"},
+      {"name":"Parque Rada","center":[-76.312466,3.683927],"radiusM":37.5,"source":"osm","ref":"way/294893530"}
+    ],
+    "gn-3684666": [
+      {"name":"Reserva Natural Los Halcones","center":[-75.113942,9.708354],"radiusM":48.4,"source":"osm","ref":"way/893802582"}
+    ],
+    "gn-3684689": [],
+    "gn-3684917": [
+      {"name":null,"center":[-73.973279,9.021385],"radiusM":239.8,"source":"osm","ref":"way/1183564974"},
+      {"name":null,"center":[-73.981393,8.990104],"radiusM":218.7,"source":"osm","ref":"way/1183510747"},
+      {"name":null,"center":[-73.992301,9.00751],"radiusM":184.1,"source":"osm","ref":"way/1183512818"},
+      {"name":null,"center":[-73.965462,9.002617],"radiusM":104.9,"source":"osm","ref":"way/1188713647"},
+      {"name":null,"center":[-73.978428,8.9989],"radiusM":147.4,"source":"osm","ref":"way/1183510742"},
+      {"name":null,"center":[-73.996209,9.004762],"radiusM":127.2,"source":"osm","ref":"way/1183512817"},
+      {"name":null,"center":[-73.98242,9.002712],"radiusM":67.8,"source":"osm","ref":"way/1183510755"},
+      {"name":null,"center":[-73.983232,9.009942],"radiusM":50.5,"source":"osm","ref":"way/1188381333"},
+      {"name":null,"center":[-73.986037,8.998577],"radiusM":42.3,"source":"osm","ref":"way/1183510753"},
+      {"name":null,"center":[-73.986142,8.993695],"radiusM":49.6,"source":"osm","ref":"way/1183510750"}
+    ],
+    "gn-3684945": [],
+    "gn-3685084": [
+      {"name":"Parque Simon Bolivar","center":[-73.021754,5.811054],"radiusM":48.1,"source":"osm","ref":"way/72941714"},
+      {"name":"sendero ecologico la trinidad","center":[-73.051179,5.828126],"radiusM":49.7,"source":"osm","ref":"way/455569049"},
+      {"name":"prado escarpado.","center":[-73.045479,5.822621],"radiusM":36.9,"source":"osm","ref":"way/455569054"},
+      {"name":null,"center":[-73.034607,5.803322],"radiusM":36.2,"source":"osm","ref":"way/77541904"},
+      {"name":"Parque de Los Enamorados","center":[-73.031226,5.834363],"radiusM":37.8,"source":"osm","ref":"way/745147315"}
+    ],
+    "gn-3685095": [
+      {"name":null,"center":[-75.658396,4.817023],"radiusM":148.5,"source":"osm","ref":"way/1551211852"},
+      {"name":null,"center":[-75.657221,4.819609],"radiusM":85.5,"source":"osm","ref":"way/1551210515"},
+      {"name":"Lago La Pradera","center":[-75.6721,4.826038],"radiusM":68,"source":"osm","ref":"relation/9589279"},
+      {"name":"Centro Recreativo La Rosa","center":[-75.678984,4.832347],"radiusM":67.5,"source":"osm","ref":"relation/7734761"},
+      {"name":null,"center":[-75.694518,4.824195],"radiusM":39.1,"source":"osm","ref":"way/1032388817"},
+      {"name":null,"center":[-75.661615,4.840781],"radiusM":29,"source":"osm","ref":"relation/12863319"}
+    ],
+    "gn-3685273": [],
+    "gn-3685295": [
+      {"name":null,"center":[-76.266619,7.001573],"radiusM":35.5,"source":"osm","ref":"way/838311885"}
+    ],
+    "gn-3685335": [
+      {"name":"Parque (way/232495624)","center":[-73.542636,9.195579],"radiusM":58.3,"source":"osm","ref":"way/232495624"},
+      {"name":"Parque San Vicente","center":[-73.533458,9.203377],"radiusM":29.7,"source":"osm","ref":"way/617905535"}
+    ],
+    "gn-3685435": [
+      {"name":null,"center":[-69.792109,4.44546],"radiusM":40.7,"source":"osm","ref":"way/169267708"},
+      {"name":null,"center":[-69.799538,4.44531],"radiusM":31.2,"source":"osm","ref":"way/169267707"}
+    ],
+    "gn-3685533": [
+      {"name":null,"center":[-72.513863,7.935687],"radiusM":235.4,"source":"osm","ref":"way/116745374"},
+      {"name":null,"center":[-72.450764,7.894402],"radiusM":173.2,"source":"osm","ref":"way/252843155"},
+      {"name":null,"center":[-72.46136,7.945818],"radiusM":270.4,"source":"osm","ref":"way/934964254"},
+      {"name":null,"center":[-72.449159,7.901064],"radiusM":253.4,"source":"osm","ref":"way/252838808"},
+      {"name":null,"center":[-72.4823,7.868965],"radiusM":213.9,"source":"osm","ref":"way/74446184"},
+      {"name":null,"center":[-72.454474,7.90943],"radiusM":172.3,"source":"osm","ref":"way/252838576"},
+      {"name":null,"center":[-72.488842,7.928189],"radiusM":86.8,"source":"osm","ref":"way/303692993"},
+      {"name":null,"center":[-72.497635,7.924517],"radiusM":131.8,"source":"osm","ref":"way/166184739"},
+      {"name":null,"center":[-72.451237,7.883714],"radiusM":152.5,"source":"osm","ref":"way/252844189"}
+    ],
+    "gn-3685724": [],
+    "gn-3685733": [
+      {"name":null,"center":[-74.109108,4.794969],"radiusM":274.2,"source":"osm","ref":"way/244220824"},
+      {"name":null,"center":[-74.098622,4.796815],"radiusM":178.6,"source":"osm","ref":"way/244226790"},
+      {"name":null,"center":[-74.104924,4.792563],"radiusM":202.1,"source":"osm","ref":"way/244220821"},
+      {"name":null,"center":[-74.095799,4.79051],"radiusM":149.5,"source":"osm","ref":"way/244220819"},
+      {"name":"Campo Deportivo de Cota","center":[-74.0984,4.818504],"radiusM":105.4,"source":"osm","ref":"way/834350090"},
+      {"name":null,"center":[-74.11455,4.802141],"radiusM":51.9,"source":"osm","ref":"way/244222454"},
+      {"name":"Bioparque La Reserva","center":[-74.117191,4.808082],"radiusM":36.2,"source":"osm","ref":"way/1511706702"}
+    ],
+    "gn-3685823": [],
+    "gn-3685871": [],
+    "gn-3685949": [
+      {"name":"Polideportivo IDEM","center":[-75.517266,6.345178],"radiusM":59.8,"source":"osm","ref":"way/140273445"}
+    ],
+    "gn-3686013": [],
+    "gn-3686233": [
+      {"name":"Reserva Natural Barbas Bremen","center":[-75.620575,4.639375],"radiusM":241,"source":"osm","ref":"way/1016991317"},
+      {"name":"Centro de Convenciones Ebenezer","center":[-75.637089,4.603655],"radiusM":37.4,"source":"osm","ref":"way/1382004151"},
+      {"name":null,"center":[-75.642015,4.619419],"radiusM":35.5,"source":"osm","ref":"way/438906548"}
+    ],
+    "gn-3686255": [],
+    "gn-3686272": [],
+    "gn-3686279": [
+      {"name":null,"center":[-74.235582,11.010546],"radiusM":91.7,"source":"osm","ref":"way/684609311"}
+    ],
+    "gn-3686445": [],
+    "gn-3686479": [],
+    "gn-3686513": [
+      {"name":"Parque Juan Pablo II","center":[-73.811984,5.609786],"radiusM":39.6,"source":"osm","ref":"way/556328217"},
+      {"name":null,"center":[-73.811325,5.616967],"radiusM":47.6,"source":"osm","ref":"way/1539196768"},
+      {"name":"Monumento a la Virgen","center":[-73.825744,5.611039],"radiusM":41,"source":"osm","ref":"way/587477838"},
+      {"name":"Parque David Guarin","center":[-73.81243,5.618224],"radiusM":41.1,"source":"osm","ref":"way/556326608"},
+      {"name":"Zona verde","center":[-73.814233,5.620637],"radiusM":32.1,"source":"osm","ref":"way/1539197188"},
+      {"name":"Parque Julio Flores","center":[-73.815648,5.615907],"radiusM":29.4,"source":"osm","ref":"way/556334997"}
+    ],
+    "gn-3686540": [],
+    "gn-3686561": [
+      {"name":"Plaza de Bolívar","center":[-75.60541,4.983008],"radiusM":29.5,"source":"osm","ref":"way/536162400"}
+    ],
+    "gn-3686585": [],
+    "gn-3686636": [],
+    "gn-3686675": [
+      {"name":"Parque Hipódromo de los Andes","center":[-74.037596,4.850586],"radiusM":194,"source":"osm","ref":"way/1177651594"},
+      {"name":null,"center":[-74.05869,4.878204],"radiusM":121.3,"source":"osm","ref":"way/1385955645"},
+      {"name":null,"center":[-74.073727,4.876534],"radiusM":92.2,"source":"osm","ref":"way/1386778992"},
+      {"name":null,"center":[-74.069189,4.879395],"radiusM":73,"source":"osm","ref":"way/1385955668"},
+      {"name":null,"center":[-74.063113,4.880496],"radiusM":80.3,"source":"osm","ref":"way/1385955643"},
+      {"name":null,"center":[-74.068846,4.858245],"radiusM":100.3,"source":"osm","ref":"way/244106208"},
+      {"name":"Hacienda Villa La MG","center":[-74.046893,4.840631],"radiusM":37.1,"source":"osm","ref":"way/1449546120"},
+      {"name":null,"center":[-74.035122,4.858961],"radiusM":73.8,"source":"osm","ref":"way/1343000072"},
+      {"name":null,"center":[-74.071705,4.881633],"radiusM":86.4,"source":"osm","ref":"way/1382654741"},
+      {"name":null,"center":[-74.073147,4.87906],"radiusM":82.3,"source":"osm","ref":"way/1382654745"}
+    ],
+    "gn-3686793": [
+      {"name":null,"center":[-75.473363,3.714222],"radiusM":56.8,"source":"osm","ref":"way/953838297"},
+      {"name":null,"center":[-75.469523,3.713585],"radiusM":45.2,"source":"osm","ref":"way/953838428"}
+    ],
+    "gn-3686922": [
+      {"name":null,"center":[-75.789873,8.885631],"radiusM":28.9,"source":"osm","ref":"way/1455373370"}
+    ],
+    "gn-3687025": [],
+    "gn-3687230": [
+      {"name":null,"center":[-75.91511,4.761935],"radiusM":100.2,"source":"osm","ref":"way/1355701697"},
+      {"name":"Parque de la Isleta","center":[-75.909926,4.752004],"radiusM":47,"source":"osm","ref":"relation/10817729"},
+      {"name":"Parque de la Salud","center":[-75.91425,4.740309],"radiusM":40.1,"source":"osm","ref":"way/677173687"},
+      {"name":"Centro Recreacional Villa Sol","center":[-75.915188,4.729326],"radiusM":62.6,"source":"osm","ref":"way/1305319659"},
+      {"name":"Parque Bolívar","center":[-75.913189,4.749682],"radiusM":41.9,"source":"osm","ref":"relation/10817533"}
+    ],
+    "gn-3687238": [
+      {"name":null,"center":[-75.481141,10.440582],"radiusM":297,"source":"osm","ref":"way/108400833"},
+      {"name":"Reserva de Manglar","center":[-75.544642,10.359783],"radiusM":111.4,"source":"osm","ref":"way/102119749"},
+      {"name":null,"center":[-75.497818,10.46288],"radiusM":149.8,"source":"osm","ref":"way/104224732"},
+      {"name":null,"center":[-75.552269,10.35698],"radiusM":115.4,"source":"osm","ref":"way/102375131"},
+      {"name":null,"center":[-75.46017,10.460736],"radiusM":128.3,"source":"osm","ref":"way/117213807"},
+      {"name":"Villa Olimpica de Cartagena","center":[-75.496963,10.405243],"radiusM":134.9,"source":"osm","ref":"way/48870620"},
+      {"name":"Isla Cocosola","center":[-75.514269,10.352204],"radiusM":128.9,"source":"osm","ref":"relation/9354986"},
+      {"name":"Parque Chambacú","center":[-75.543728,10.427762],"radiusM":41.6,"source":"osm","ref":"way/49600262"},
+      {"name":null,"center":[-75.500787,10.339835],"radiusM":64.2,"source":"osm","ref":"way/103252214"},
+      {"name":null,"center":[-75.494093,10.350945],"radiusM":50.6,"source":"osm","ref":"way/97724977"}
+    ],
+    "gn-3687318": [],
+    "gn-3687634": [
+      {"name":null,"center":[-74.878995,10.453715],"radiusM":48.5,"source":"osm","ref":"way/87520769"}
+    ],
+    "gn-3687644": [
+      {"name":null,"center":[-76.347244,3.409161],"radiusM":30.5,"source":"osm","ref":"way/206146756"}
+    ],
+    "gn-3687758": [
+      {"name":null,"center":[-74.872646,10.378818],"radiusM":51.6,"source":"osm","ref":"way/87611104"}
+    ],
+    "gn-3687806": [],
+    "gn-3687925": [
+      {"name":"Ecoparque Cerro de las Tres Cruces","center":[-76.538563,3.495867],"radiusM":424,"source":"osm","ref":"relation/6247560"},
+      {"name":"Ecoparque La Bandera","center":[-76.564299,3.397793],"radiusM":398.2,"source":"osm","ref":"relation/6247628"},
+      {"name":null,"center":[-76.470303,3.387145],"radiusM":536.8,"source":"osm","ref":"way/660070223"},
+      {"name":"Ecoparque Cristo Rey","center":[-76.562011,3.43645],"radiusM":306.2,"source":"osm","ref":"relation/6616206"},
+      {"name":"Club Farallones","center":[-76.540436,3.324812],"radiusM":368.5,"source":"osm","ref":"relation/10229626"},
+      {"name":"Ecoparque Río Pance","center":[-76.571794,3.347094],"radiusM":138.3,"source":"osm","ref":"relation/6616209"},
+      {"name":"Ecoparque Bataclan","center":[-76.539451,3.463164],"radiusM":182.6,"source":"osm","ref":"relation/6247539"},
+      {"name":null,"center":[-76.570927,3.353165],"radiusM":166.7,"source":"osm","ref":"way/601883704"},
+      {"name":"Parque Corredor Rio Lili","center":[-76.542334,3.36551],"radiusM":49.6,"source":"osm","ref":"relation/7950240"},
+      {"name":null,"center":[-76.557603,3.347116],"radiusM":137.9,"source":"osm","ref":"way/660343651"}
+    ],
+    "gn-3687952": [
+      {"name":null,"center":[-75.632525,6.09157],"radiusM":72.6,"source":"osm","ref":"way/1501143096"}
+    ],
+    "gn-3687964": [
+      {"name":"Jardín Botánico del Quindío","center":[-75.651303,4.511202],"radiusM":99.8,"source":"osm","ref":"way/203138769"},
+      {"name":"Centro Recreacional Alto del Río","center":[-75.647232,4.538713],"radiusM":38.1,"source":"osm","ref":"way/450887189"},
+      {"name":null,"center":[-75.641844,4.54665],"radiusM":55.9,"source":"osm","ref":"way/1371194109"},
+      {"name":null,"center":[-75.641088,4.54734],"radiusM":52.5,"source":"osm","ref":"way/1371194110"},
+      {"name":"Club Deportivo América 27","center":[-75.639789,4.518687],"radiusM":36.5,"source":"osm","ref":"way/508037358"},
+      {"name":null,"center":[-75.64653,4.50822],"radiusM":35.1,"source":"osm","ref":"way/321916811"},
+      {"name":null,"center":[-75.64482,4.513472],"radiusM":30.8,"source":"osm","ref":"way/321916832"}
+    ],
+    "gn-3688006": [
+      {"name":"Club Campestre la Hacienda","center":[-74.032085,4.914784],"radiusM":94.9,"source":"osm","ref":"way/1321738820"},
+      {"name":"Tierra para ganaderia","center":[-74.030701,4.923334],"radiusM":58.8,"source":"osm","ref":"way/940780144"},
+      {"name":null,"center":[-74.025462,4.912224],"radiusM":69.3,"source":"osm","ref":"way/1449855063"},
+      {"name":"Finca Santa Cecilia","center":[-74.027864,4.907952],"radiusM":56.6,"source":"osm","ref":"way/1532417822"},
+      {"name":"Parque Polideportivo Tairona","center":[-74.037135,4.931403],"radiusM":41.8,"source":"osm","ref":"way/232456956"},
+      {"name":null,"center":[-74.019824,4.93657],"radiusM":33.1,"source":"osm","ref":"way/1532053510"},
+      {"name":null,"center":[-74.032084,4.917813],"radiusM":38.2,"source":"osm","ref":"way/1321757614"},
+      {"name":null,"center":[-74.032395,4.914301],"radiusM":41.2,"source":"osm","ref":"way/1321757621"},
+      {"name":null,"center":[-74.026498,4.930517],"radiusM":33.6,"source":"osm","ref":"way/1531750836"},
+      {"name":null,"center":[-74.021212,4.939092],"radiusM":35,"source":"osm","ref":"way/854993241"}
+    ],
+    "gn-3688071": [
+      {"name":null,"center":[-75.834809,4.354609],"radiusM":58,"source":"osm","ref":"way/819997421"},
+      {"name":"Estadio Ciudadela","center":[-75.821981,4.336198],"radiusM":42.3,"source":"osm","ref":"way/612403273"}
+    ],
+    "gn-3688256": [
+      {"name":"Club Comfenalco Guadalajara","center":[-76.30282,3.892629],"radiusM":84.7,"source":"osm","ref":"way/239022326"},
+      {"name":"Polideportivo del Norte","center":[-76.290215,3.919316],"radiusM":37.9,"source":"osm","ref":"way/550744962"},
+      {"name":"parque bio saludable","center":[-76.288371,3.89087],"radiusM":47.9,"source":"osm","ref":"way/550747512"},
+      {"name":"Parque Recreacional El Jardín","center":[-76.297241,3.915945],"radiusM":36.2,"source":"osm","ref":"way/550744960"},
+      {"name":"Parque Simón Bolívar","center":[-76.302097,3.894181],"radiusM":40.2,"source":"osm","ref":"way/236011884"},
+      {"name":"Parque Ricaurte","center":[-76.304021,3.902593],"radiusM":37.7,"source":"osm","ref":"way/235160871"},
+      {"name":"Cementerio Central de Buga","center":[-76.305055,3.903086],"radiusM":40.6,"source":"osm","ref":"way/441853335"},
+      {"name":"Parque La Revolución","center":[-76.290214,3.900061],"radiusM":30.9,"source":"osm","ref":"way/239022641"},
+      {"name":"Parque Los Rosales","center":[-76.292718,3.919064],"radiusM":33.9,"source":"osm","ref":"way/550745352"},
+      {"name":"Parque José María Cabal","center":[-76.302041,3.899886],"radiusM":35.3,"source":"osm","ref":"way/235158879"}
+    ],
+    "gn-3688266": [],
+    "gn-3688451": [],
+    "gn-3688452": [],
+    "gn-3688465": [
+      {"name":null,"center":[-73.122478,7.162915],"radiusM":178.4,"source":"osm","ref":"way/136027089"},
+      {"name":null,"center":[-73.146458,7.077765],"radiusM":73.6,"source":"osm","ref":"way/1583316825"},
+      {"name":null,"center":[-73.120067,7.156022],"radiusM":103.7,"source":"osm","ref":"way/177745797"},
+      {"name":null,"center":[-73.132566,7.078763],"radiusM":80.6,"source":"osm","ref":"way/1583413046"},
+      {"name":null,"center":[-73.163346,7.15173],"radiusM":107.4,"source":"osm","ref":"way/135178059"},
+      {"name":null,"center":[-73.12568,7.156447],"radiusM":52.4,"source":"osm","ref":"way/136027074"},
+      {"name":null,"center":[-73.156762,7.145396],"radiusM":62,"source":"osm","ref":"way/135180747"},
+      {"name":null,"center":[-73.155254,7.167392],"radiusM":60.2,"source":"osm","ref":"way/135520620"},
+      {"name":null,"center":[-73.172494,7.143397],"radiusM":67.8,"source":"osm","ref":"way/135174775"}
+    ],
+    "gn-3688566": [
+      {"name":"Estadio Municipal Bosconia","center":[-73.881728,9.97872],"radiusM":88.6,"source":"osm","ref":"way/1065767424"},
+      {"name":null,"center":[-73.881198,9.975273],"radiusM":31.5,"source":"osm","ref":"way/1557206650"}
+    ],
+    "gn-3688689": [
+      {"name":"Reserva Forestal Bosque Oriental de Bogotá","center":[-74.020651,4.567704],"radiusM":654.3,"source":"osm","ref":"relation/13780896"},
+      {"name":"Parque Ecológico Entrenubes","center":[-74.103366,4.52425],"radiusM":462.5,"source":"osm","ref":"relation/10288032"},
+      {"name":"Parque de La Florida","center":[-74.142444,4.732708],"radiusM":202.7,"source":"osm","ref":"way/28442676"},
+      {"name":"Parque Metropolitano Simón Bolívar","center":[-74.091144,4.661357],"radiusM":89,"source":"osm","ref":"way/23592328"},
+      {"name":null,"center":[-74.13733,4.686347],"radiusM":134.1,"source":"osm","ref":"relation/5485996"},
+      {"name":"Parque Ecológico Cantarrana","center":[-74.123299,4.498497],"radiusM":133.9,"source":"osm","ref":"relation/10483557"},
+      {"name":null,"center":[-74.139969,4.727287],"radiusM":219.4,"source":"osm","ref":"way/1590201567"},
+      {"name":null,"center":[-74.123557,4.691554],"radiusM":64.6,"source":"osm","ref":"way/369232916"},
+      {"name":null,"center":[-74.128731,4.55019],"radiusM":140.9,"source":"osm","ref":"way/727171941"}
+    ],
+    "gn-3688840": [],
+    "gn-3688928": [
+      {"name":null,"center":[-75.553616,6.327854],"radiusM":55.7,"source":"osm","ref":"way/1468356806"},
+      {"name":"Unidad Deportiva Tulio Ospina","center":[-75.54631,6.334966],"radiusM":71.7,"source":"osm","ref":"way/52300844"},
+      {"name":"Cerro la Meseta","center":[-75.569214,6.333786],"radiusM":118.7,"source":"osm","ref":"way/1194541389"},
+      {"name":"Unidad deportiva de Castilla \"José René Higuita\"","center":[-75.571223,6.298032],"radiusM":67.2,"source":"osm","ref":"way/214032571"},
+      {"name":"Comfama","center":[-75.566876,6.335652],"radiusM":55.5,"source":"osm","ref":"way/323906647"},
+      {"name":null,"center":[-75.5398,6.304949],"radiusM":82.8,"source":"osm","ref":"way/1442200333"},
+      {"name":null,"center":[-75.537677,6.301339],"radiusM":70.9,"source":"osm","ref":"way/1442240719"},
+      {"name":null,"center":[-75.538375,6.306626],"radiusM":67.7,"source":"osm","ref":"way/1441742894"}
+    ],
+    "gn-3688989": [],
+    "gn-3689026": [
+      {"name":"Plaza Rosso Machado","center":[-73.281107,9.707003],"radiusM":54.2,"source":"osm","ref":"way/1316299479"},
+      {"name":"Parque 6 de Enero","center":[-73.273324,9.704904],"radiusM":32.3,"source":"osm","ref":"way/170283660"}
+    ],
+    "gn-3689147": [
+      {"name":"Vía Parque Isla de Salamanca","center":[-74.744085,10.986363],"radiusM":694.7,"source":"osm","ref":"way/59062529"},
+      {"name":"Pastizal Malecón del Río","center":[-74.787022,11.012283],"radiusM":74.9,"source":"osm","ref":"way/1578424968"},
+      {"name":"Reserva Natural Alameda del Río","center":[-74.85413,10.989088],"radiusM":157.6,"source":"osm","ref":"way/921761234"},
+      {"name":"Gran Malecón de Barranquilla (way/742908692)","center":[-74.787786,11.014792],"radiusM":52,"source":"osm","ref":"way/742908692"},
+      {"name":"Parque Puerta Dorada","center":[-74.83047,10.926549],"radiusM":39.1,"source":"osm","ref":"relation/17841273"}
+    ],
+    "gn-3689162": [
+      {"name":"Parque Romero Gámez y Redondo","center":[-72.791234,10.95563],"radiusM":34.1,"source":"osm","ref":"way/781316900"}
+    ],
+    "gn-3689169": [
+      {"name":null,"center":[-73.852699,7.049257],"radiusM":254.6,"source":"osm","ref":"relation/19755754"},
+      {"name":null,"center":[-73.836423,7.052664],"radiusM":240.7,"source":"osm","ref":"relation/21141542"},
+      {"name":null,"center":[-73.86951,7.042994],"radiusM":267.2,"source":"osm","ref":"way/86171753"},
+      {"name":null,"center":[-73.874082,7.047629],"radiusM":226.7,"source":"osm","ref":"way/86171750"},
+      {"name":"Parque Recreacional Club Infantas","center":[-73.859543,7.073036],"radiusM":63.3,"source":"osm","ref":"way/1012222595"},
+      {"name":"Club Miramar","center":[-73.870758,7.072791],"radiusM":55.3,"source":"osm","ref":"way/1018385353"},
+      {"name":"Parque Recreacional","center":[-73.863763,7.06973],"radiusM":75.5,"source":"osm","ref":"way/95898033"},
+      {"name":"Parque Inscredial","center":[-73.858458,7.055696],"radiusM":50.4,"source":"osm","ref":"way/456182178"},
+      {"name":null,"center":[-73.844276,7.061353],"radiusM":57.2,"source":"osm","ref":"way/456181697"},
+      {"name":null,"center":[-73.843875,7.070464],"radiusM":51.8,"source":"osm","ref":"way/456182025"}
+    ],
+    "gn-3689205": [
+      {"name":"Cerro de La Virgen","center":[-75.328562,6.438106],"radiusM":66.8,"source":"osm","ref":"relation/19350593"}
+    ],
+    "gn-3689206": [],
+    "gn-3689235": [
+      {"name":"Parque espejo de agua","center":[-74.914753,10.80312],"radiusM":46.3,"source":"osm","ref":"way/660336575"},
+      {"name":"Parque Espejo de Agua","center":[-74.914753,10.80312],"radiusM":46.3,"source":"osm","ref":"way/677517259"},
+      {"name":"La caimanera","center":[-74.912837,10.781557],"radiusM":51.9,"source":"osm","ref":"way/1216292463"},
+      {"name":null,"center":[-74.913204,10.780502],"radiusM":30.7,"source":"osm","ref":"way/1216292462"}
+    ],
+    "gn-3689292": [],
+    "gn-3689381": [],
+    "gn-3689458": [],
+    "gn-3689560": [
+      {"name":"El Bosque","center":[-75.68015,4.536921],"radiusM":42.4,"source":"osm","ref":"way/183040917"},
+      {"name":"Parque de los Sueños","center":[-75.680409,4.545104],"radiusM":35.9,"source":"osm","ref":"way/318443904"},
+      {"name":"Corporación Bolo Club","center":[-75.665907,4.545626],"radiusM":33.1,"source":"osm","ref":"way/296990178"},
+      {"name":null,"center":[-75.693933,4.519061],"radiusM":48.2,"source":"osm","ref":"way/334614334"},
+      {"name":null,"center":[-75.698717,4.515994],"radiusM":38,"source":"osm","ref":"way/306473608"}
+    ],
+    "gn-3689570": [
+      {"name":null,"center":[-75.346236,10.257137],"radiusM":31,"source":"osm","ref":"way/556402604"}
+    ],
+    "gn-3689589": [],
+    "gn-3689718": [
+      {"name":null,"center":[-70.753008,7.07369],"radiusM":69,"source":"osm","ref":"way/324782859"},
+      {"name":"Malecón Ecoturístico","center":[-70.755961,7.094915],"radiusM":28.3,"source":"osm","ref":"way/322901516"},
+      {"name":null,"center":[-70.759389,7.07594],"radiusM":94.8,"source":"osm","ref":"way/324774196"},
+      {"name":"Centro recreacional los araguatos","center":[-70.743097,7.072678],"radiusM":55.4,"source":"osm","ref":"way/1052182557"},
+      {"name":null,"center":[-70.758748,7.074629],"radiusM":55.9,"source":"osm","ref":"way/324774197"},
+      {"name":"Las Corocoras","center":[-70.763978,7.085833],"radiusM":43.1,"source":"osm","ref":"way/264693074"},
+      {"name":"Parque de la Juventud","center":[-70.748553,7.080898],"radiusM":48,"source":"osm","ref":"way/77659101"},
+      {"name":"De la Paz","center":[-70.765131,7.083398],"radiusM":31,"source":"osm","ref":"way/322951214"}
+    ],
+    "gn-3689759": [
+      {"name":null,"center":[-74.187366,10.585045],"radiusM":168.4,"source":"osm","ref":"relation/19799435"}
+    ],
+    "gn-3689798": [
+      {"name":"Hogar Juvenil Campesino","center":[-76.634131,7.890392],"radiusM":44.1,"source":"osm","ref":"way/454574731"}
+    ],
+    "gn-3689816": [],
+    "gn-3689833": [],
+    "gn-3689899": [
+      {"name":null,"center":[-75.875919,5.653688],"radiusM":39.8,"source":"osm","ref":"way/758749891"}
+    ],
+    "gn-3689905": [],
+    "gn-3689952": [],
+    "gn-3690250": [
+      {"name":null,"center":[-72.608497,11.147551],"radiusM":46.7,"source":"osm","ref":"way/288582171"},
+      {"name":null,"center":[-72.610195,11.156148],"radiusM":35.6,"source":"osm","ref":"way/396619394"}
+    ],
+    "gn-3690316": [
+      {"name":null,"center":[-72.528983,5.179505],"radiusM":376.1,"source":"osm","ref":"way/1466534994"},
+      {"name":null,"center":[-72.561919,5.191617],"radiusM":362.8,"source":"osm","ref":"way/1466361227"},
+      {"name":null,"center":[-72.56582,5.165945],"radiusM":391.9,"source":"osm","ref":"way/1466183981"},
+      {"name":null,"center":[-72.533978,5.15457],"radiusM":406.7,"source":"osm","ref":"way/1466153458"},
+      {"name":null,"center":[-72.555017,5.167494],"radiusM":230.8,"source":"osm","ref":"way/1466145884"},
+      {"name":null,"center":[-72.565349,5.172273],"radiusM":283.9,"source":"osm","ref":"way/1466175987"},
+      {"name":null,"center":[-72.545505,5.184964],"radiusM":117.3,"source":"osm","ref":"way/1466174762"},
+      {"name":"Parque del Arroz","center":[-72.545343,5.182029],"radiusM":63.3,"source":"osm","ref":"way/1553040141"},
+      {"name":null,"center":[-72.538298,5.164303],"radiusM":127.9,"source":"osm","ref":"way/1466156937"},
+      {"name":null,"center":[-72.555891,5.170797],"radiusM":115.5,"source":"osm","ref":"way/1466145883"}
+    ],
+    "gn-3690431": [
+      {"name":null,"center":[-75.446344,5.601968],"radiusM":69.6,"source":"osm","ref":"way/1106983443"},
+      {"name":null,"center":[-75.445625,5.598589],"radiusM":41.5,"source":"osm","ref":"way/1106983442"},
+      {"name":null,"center":[-75.446159,5.597222],"radiusM":53.3,"source":"osm","ref":"way/1097022653"},
+      {"name":null,"center":[-75.449226,5.599908],"radiusM":43.4,"source":"osm","ref":"way/1106983441"}
+    ],
+    "gn-3690465": [
+      {"name":null,"center":[-73.606996,8.29584],"radiusM":602.6,"source":"osm","ref":"way/117426311"},
+      {"name":null,"center":[-73.598168,8.32647],"radiusM":291.1,"source":"osm","ref":"way/118248199"},
+      {"name":null,"center":[-73.632668,8.299656],"radiusM":328.3,"source":"osm","ref":"way/117995411"},
+      {"name":null,"center":[-73.596541,8.293788],"radiusM":290.2,"source":"osm","ref":"way/117593482"},
+      {"name":null,"center":[-73.613269,8.288096],"radiusM":237.8,"source":"osm","ref":"way/117590750"},
+      {"name":"finca","center":[-73.633448,8.287938],"radiusM":218.3,"source":"osm","ref":"way/117007091"},
+      {"name":null,"center":[-73.637384,8.317766],"radiusM":210.4,"source":"osm","ref":"way/117995164"},
+      {"name":null,"center":[-73.596105,8.309544],"radiusM":136.2,"source":"osm","ref":"way/400627961"},
+      {"name":null,"center":[-73.622487,8.292423],"radiusM":89.1,"source":"osm","ref":"way/117590754"},
+      {"name":null,"center":[-73.63885,8.310287],"radiusM":48.7,"source":"osm","ref":"way/117994514"}
+    ],
+    "gn-3690577": [
+      {"name":"Cancha de Futbol Barrio La Independencia","center":[-73.778167,3.983767],"radiusM":37,"source":"osm","ref":"way/1281966251"},
+      {"name":"Parque Principal","center":[-73.758113,3.985929],"radiusM":37.2,"source":"osm","ref":"way/664730792"},
+      {"name":null,"center":[-73.7781,3.983686],"radiusM":29.3,"source":"osm","ref":"way/241995052"},
+      {"name":"Parque recreativo y deportivo Nuevo Jeruzalem","center":[-73.774094,3.993273],"radiusM":28.7,"source":"osm","ref":"way/553172205"}
+    ],
+    "gn-3690592": [],
+    "gn-3770718": [],
+    "gn-3770955": [],
+    "gn-3780602": [],
+    "gn-3781636": [],
+    "gn-3792375": [
+      {"name":"Parque de la Zona Rosa","center":[-76.65534,7.755819],"radiusM":28.9,"source":"osm","ref":"way/1322645498"}
+    ],
+    "gn-3792376": [],
+    "gn-3792380": [],
+    "gn-3792383": [
+      {"name":"La Villa Olimpica","center":[-73.2425,10.040447],"radiusM":107.8,"source":"osm","ref":"way/345302677"},
+      {"name":"Cancha Francisco \"Pacho\" Gonzàlez","center":[-73.244327,10.04064],"radiusM":32.6,"source":"osm","ref":"way/1363007416"}
+    ],
+    "gn-3792385": [
+      {"name":null,"center":[-73.508456,8.00079],"radiusM":71.8,"source":"osm","ref":"way/172672835"}
+    ],
+    "gn-3792389": [],
+    "gn-3792392": [],
+    "gn-3828545": [
+      {"name":null,"center":[-72.633141,2.57813],"radiusM":126.9,"source":"osm","ref":"way/169168020"},
+      {"name":null,"center":[-72.647881,2.55904],"radiusM":127.2,"source":"osm","ref":"way/205714026"},
+      {"name":"estadio","center":[-72.638866,2.564894],"radiusM":97.1,"source":"osm","ref":"way/153699380"},
+      {"name":null,"center":[-72.626235,2.565518],"radiusM":85.9,"source":"osm","ref":"way/169163310"},
+      {"name":"Hospital de San José","center":[-72.642123,2.565939],"radiusM":75.8,"source":"osm","ref":"way/62076433"},
+      {"name":null,"center":[-72.650615,2.564988],"radiusM":59.2,"source":"osm","ref":"way/205714145"},
+      {"name":"Parque de la Vida","center":[-72.64018,2.569712],"radiusM":56.5,"source":"osm","ref":"way/62076429"},
+      {"name":null,"center":[-72.6381,2.584751],"radiusM":33.9,"source":"osm","ref":"way/169168018"},
+      {"name":"Parque La Paz","center":[-72.631852,2.57632],"radiusM":42.1,"source":"osm","ref":"way/240058236"},
+      {"name":"Parque de la Constitución","center":[-72.642694,2.571767],"radiusM":37.9,"source":"osm","ref":"way/62076434"}
+    ],
+    "gn-3829343": [],
+    "gn-8633918": []
+  }
+}

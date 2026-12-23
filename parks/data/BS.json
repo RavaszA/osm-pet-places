@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "country": "BS",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3571824": [
+      {"name":"Nassau Botanical Gardens","center":[-77.357748,25.074935],"radiusM":49.5,"source":"osm","ref":"way/1169663168"},
+      {"name":null,"center":[-77.357975,25.077895],"radiusM":57.9,"source":"osm","ref":"way/1113045084"},
+      {"name":"Public Park & Beach","center":[-77.367314,25.079734],"radiusM":62.5,"source":"osm","ref":"way/375187179"},
+      {"name":"The Retreat Gardens","center":[-77.310783,25.063615],"radiusM":91.9,"source":"osm","ref":"way/369926099"},
+      {"name":null,"center":[-77.357368,25.076877],"radiusM":32.9,"source":"osm","ref":"way/191814889"},
+      {"name":null,"center":[-77.331233,25.061258],"radiusM":31.4,"source":"osm","ref":"way/375341052"},
+      {"name":"Young Women’s Christian Association (YWCA) HQ","center":[-77.376501,25.061149],"radiusM":29.9,"source":"osm","ref":"way/440752879"},
+      {"name":null,"center":[-77.330784,25.027203],"radiusM":42.1,"source":"osm","ref":"way/522240096"},
+      {"name":null,"center":[-77.325532,25.052756],"radiusM":36.4,"source":"osm","ref":"way/722809447"},
+      {"name":null,"center":[-77.330178,25.052064],"radiusM":38.5,"source":"osm","ref":"way/722809448"}
+    ],
+    "gn-3571971": [
+      {"name":"Rand Nature Centre","center":[-78.675435,26.536786],"radiusM":41.5,"source":"osm","ref":"way/199561574"},
+      {"name":"Independance Park","center":[-78.671363,26.521653],"radiusM":52.5,"source":"osm","ref":"way/199573359"},
+      {"name":"Richard Gaitor Community Park","center":[-78.672974,26.534851],"radiusM":36,"source":"osm","ref":"way/648583082"},
+      {"name":"Heroes Park","center":[-78.674376,26.523654],"radiusM":29.2,"source":"osm","ref":"way/692782399"},
+      {"name":"Gladstone \"Moon\" McPhee Community Park","center":[-78.659221,26.533957],"radiusM":29.1,"source":"osm","ref":"way/1544359885"}
+    ],
+    "gn-3572106": [
+      {"name":null,"center":[-77.399848,25.061878],"radiusM":32,"source":"osm","ref":"way/916021052"},
+      {"name":null,"center":[-77.396064,25.06335],"radiusM":28.3,"source":"osm","ref":"way/916011322"}
+    ],
+    "gn-3572375": [
+      {"name":null,"center":[-78.690576,26.553248],"radiusM":277.4,"source":"osm","ref":"way/199352008"},
+      {"name":null,"center":[-78.703595,26.55196],"radiusM":239.6,"source":"osm","ref":"way/199351722"},
+      {"name":null,"center":[-78.69845,26.555038],"radiusM":79.6,"source":"osm","ref":"way/199351717"},
+      {"name":null,"center":[-78.6891,26.52787],"radiusM":31.7,"source":"osm","ref":"way/1527258860"},
+      {"name":null,"center":[-78.703529,26.530043],"radiusM":33.8,"source":"osm","ref":"way/667332980"}
+    ]
+  }
+}

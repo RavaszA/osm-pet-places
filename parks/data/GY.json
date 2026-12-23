@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "country": "GY",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3376762": [
+      {"name":null,"center":[-57.515545,6.257116],"radiusM":116.6,"source":"osm","ref":"way/817697882"},
+      {"name":"Esplanade Ground","center":[-57.51922,6.252595],"radiusM":75.8,"source":"osm","ref":"way/548140064"},
+      {"name":null,"center":[-57.517865,6.252258],"radiusM":44.1,"source":"osm","ref":"relation/11219291"},
+      {"name":null,"center":[-57.513358,6.236552],"radiusM":32.3,"source":"osm","ref":"way/817715814"},
+      {"name":"Berbice High Rec. Field","center":[-57.514269,6.255165],"radiusM":34.4,"source":"osm","ref":"way/548140065"},
+      {"name":"All Saints Recreation Ground","center":[-57.516941,6.251671],"radiusM":34.1,"source":"osm","ref":"way/548158917"}
+    ],
+    "gn-3377408": [
+      {"name":"Blueberry Hill Playground","center":[-58.315111,6.014299],"radiusM":40,"source":"osm","ref":"way/337511083"}
+    ],
+    "gn-3378644": [
+      {"name":"Guyana Botanical Gardens","center":[-58.138941,6.805361],"radiusM":80.6,"source":"osm","ref":"way/1379117411"},
+      {"name":"Guyana National Park","center":[-58.149561,6.822176],"radiusM":108.2,"source":"osm","ref":"way/56176578"},
+      {"name":"D'Urban Park","center":[-58.144823,6.803355],"radiusM":77,"source":"osm","ref":"way/87323463"},
+      {"name":null,"center":[-58.15157,6.819297],"radiusM":59.2,"source":"osm","ref":"way/408021841"},
+      {"name":"Promenade Gardens","center":[-58.161633,6.816821],"radiusM":68.8,"source":"osm","ref":"way/31047741"},
+      {"name":null,"center":[-58.181631,6.805919],"radiusM":47.5,"source":"osm","ref":"way/407975935"},
+      {"name":"Eve Leary Sports Ground","center":[-58.159246,6.821946],"radiusM":56.8,"source":"osm","ref":"way/403113847"},
+      {"name":null,"center":[-58.161808,6.815487],"radiusM":47.2,"source":"osm","ref":"way/452575637"},
+      {"name":null,"center":[-58.152753,6.823933],"radiusM":49,"source":"osm","ref":"way/176141731"},
+      {"name":null,"center":[-58.15201,6.791348],"radiusM":41.6,"source":"osm","ref":"way/1464230047"}
+    ]
+  }
+}

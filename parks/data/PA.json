@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "country": "PA",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3700164": [],
+    "gn-3700563": [
+      {"name":null,"center":[-79.37689,9.086754],"radiusM":89.8,"source":"osm","ref":"way/669421817"},
+      {"name":null,"center":[-79.375936,9.088945],"radiusM":127.8,"source":"osm","ref":"way/669421816"},
+      {"name":null,"center":[-79.380847,9.082474],"radiusM":32,"source":"osm","ref":"way/669421818"},
+      {"name":null,"center":[-79.381129,9.069569],"radiusM":65.2,"source":"osm","ref":"way/1275869701"},
+      {"name":null,"center":[-79.391586,9.068753],"radiusM":92.5,"source":"osm","ref":"way/1279197726"},
+      {"name":null,"center":[-79.383633,9.074429],"radiusM":76.8,"source":"osm","ref":"way/1576660758"},
+      {"name":null,"center":[-79.385265,9.075169],"radiusM":30.3,"source":"osm","ref":"way/1356273398"},
+      {"name":null,"center":[-79.396282,9.070275],"radiusM":70.8,"source":"osm","ref":"way/1575699939"},
+      {"name":null,"center":[-79.382388,9.070434],"radiusM":57.2,"source":"osm","ref":"way/1356273407"},
+      {"name":null,"center":[-79.382883,9.072581],"radiusM":42.7,"source":"osm","ref":"way/1356273406"}
+    ],
+    "gn-3701117": [
+      {"name":null,"center":[-80.982877,8.086841],"radiusM":63.6,"source":"osm","ref":"way/819203974"},
+      {"name":null,"center":[-80.974472,8.112571],"radiusM":49.6,"source":"osm","ref":"way/797603650"},
+      {"name":null,"center":[-80.980224,8.101971],"radiusM":37.5,"source":"osm","ref":"way/799466588"},
+      {"name":"San Martín","center":[-80.964436,8.110076],"radiusM":34.8,"source":"osm","ref":"way/884490789"},
+      {"name":"MIDA","center":[-80.973148,8.101635],"radiusM":38.3,"source":"osm","ref":"way/891040215"}
+    ],
+    "gn-3701329": [
+      {"name":"Parque Felipe Motta","center":[-79.470991,9.013823],"radiusM":155.8,"source":"osm","ref":"way/386233386"},
+      {"name":null,"center":[-79.486541,9.050355],"radiusM":108.3,"source":"osm","ref":"way/734695184"},
+      {"name":null,"center":[-79.467025,9.032264],"radiusM":42.9,"source":"osm","ref":"relation/17933274"},
+      {"name":null,"center":[-79.481296,9.048774],"radiusM":43.4,"source":"osm","ref":"way/734695176"}
+    ],
+    "gn-3701682": [],
+    "gn-3703068": [
+      {"name":"Reserva Forestal Cerro Centenario","center":[-80.349287,8.504139],"radiusM":62.8,"source":"osm","ref":"way/550983395"},
+      {"name":"Reserva Forestal Hnos. Arias Madrid.","center":[-80.356616,8.525245],"radiusM":34.6,"source":"osm","ref":"way/550981806"}
+    ],
+    "gn-3703229": [
+      {"name":null,"center":[-82.40952,8.358275],"radiusM":298.9,"source":"osm","ref":"relation/12856222"},
+      {"name":null,"center":[-82.449754,8.396312],"radiusM":205.2,"source":"osm","ref":"relation/16615713"},
+      {"name":null,"center":[-82.42972,8.395424],"radiusM":129.1,"source":"osm","ref":"relation/16615704"},
+      {"name":"Eco Parque Los Manglares","center":[-82.430399,8.388178],"radiusM":45.7,"source":"osm","ref":"relation/14878362"}
+    ],
+    "gn-3703443": [
+      {"name":"Parque Nacional Camino de Cruces","center":[-79.54194,9.034368],"radiusM":42.8,"source":"osm","ref":"relation/22577914"},
+      {"name":"Reserva Marino Costera Manglares de Panamá Viejo","center":[-79.490512,9.002337],"radiusM":320.8,"source":"osm","ref":"way/1478721554"},
+      {"name":"Parque Recreativo y Cultural Omar","center":[-79.50843,9.003121],"radiusM":119.8,"source":"osm","ref":"way/204080447"},
+      {"name":"Conjunto Monumental de Panama Viejo","center":[-79.484376,9.007053],"radiusM":139.2,"source":"osm","ref":"way/317525706"},
+      {"name":"Explora - Centro de Ciencias y Arte","center":[-79.527993,9.033722],"radiusM":28.9,"source":"osm","ref":"way/468472246"},
+      {"name":null,"center":[-79.504842,8.98619],"radiusM":71.1,"source":"osm","ref":"way/1285343032"},
+      {"name":null,"center":[-79.563069,8.99701],"radiusM":59.1,"source":"osm","ref":"way/1283023438"},
+      {"name":"Casa Club de la Contraloría","center":[-79.514252,9.028571],"radiusM":61.4,"source":"osm","ref":"way/499390027"},
+      {"name":null,"center":[-79.562224,8.997851],"radiusM":34.2,"source":"osm","ref":"way/1346286540"}
+    ],
+    "gn-3707899": [
+      {"name":null,"center":[-82.609002,8.52524],"radiusM":201.1,"source":"osm","ref":"way/1153128733"}
+    ],
+    "gn-3707961": [
+      {"name":null,"center":[-79.775445,8.887459],"radiusM":47.6,"source":"osm","ref":"way/716761359"},
+      {"name":null,"center":[-79.762707,8.881795],"radiusM":45.6,"source":"osm","ref":"way/683727531"}
+    ],
+    "gn-3708306": [
+      {"name":"Refugio de Vida Silvestre Humedal de Bahía de Panamá","center":[-79.429853,9.020113],"radiusM":255,"source":"osm","ref":"way/723549086"},
+      {"name":null,"center":[-79.428568,9.037927],"radiusM":131.9,"source":"osm","ref":"way/1434508433"},
+      {"name":null,"center":[-79.436234,9.036917],"radiusM":127.7,"source":"osm","ref":"way/1434508441"},
+      {"name":null,"center":[-79.432466,9.030449],"radiusM":152.6,"source":"osm","ref":"way/1277957167"},
+      {"name":null,"center":[-79.424427,9.038957],"radiusM":69.7,"source":"osm","ref":"way/1428184600"},
+      {"name":"Parque Comunidad de Villa Las Acacias","center":[-79.42098,9.042349],"radiusM":46.2,"source":"osm","ref":"way/592150117"},
+      {"name":null,"center":[-79.457256,9.029661],"radiusM":46.2,"source":"osm","ref":"way/1290134075"},
+      {"name":null,"center":[-79.441674,9.035443],"radiusM":60.8,"source":"osm","ref":"way/1435556605"},
+      {"name":null,"center":[-79.444631,9.018239],"radiusM":48,"source":"osm","ref":"way/1277954174"},
+      {"name":null,"center":[-79.460166,9.029454],"radiusM":32.2,"source":"osm","ref":"way/1290134070"}
+    ],
+    "gn-3711668": [
+      {"name":null,"center":[-82.444975,8.446718],"radiusM":336,"source":"osm","ref":"relation/16238807"},
+      {"name":"Parque Metropolitano de David","center":[-82.437385,8.441867],"radiusM":51.3,"source":"osm","ref":"relation/17061432"},
+      {"name":"Parque Omar Torrijos Herrera","center":[-82.436759,8.418826],"radiusM":41.4,"source":"osm","ref":"relation/18019603"},
+      {"name":"Parque Miguel de Cervantes Saavedra","center":[-82.425442,8.428051],"radiusM":36,"source":"osm","ref":"way/31551541"},
+      {"name":null,"center":[-82.441515,8.435786],"radiusM":38.7,"source":"osm","ref":"way/233699590"}
+    ],
+    "gn-3711699": [
+      {"name":"Parque Urracá","center":[-79.527946,8.975344],"radiusM":54.7,"source":"osm","ref":"way/73319743"},
+      {"name":"Parque Electoral","center":[-79.546977,8.967427],"radiusM":42.2,"source":"osm","ref":"way/1584322649"},
+      {"name":null,"center":[-79.546062,8.971408],"radiusM":34.1,"source":"osm","ref":"way/1582535778"},
+      {"name":"Iron City Park Feria","center":[-79.550075,8.978313],"radiusM":32.9,"source":"osm","ref":"way/1491866496"}
+    ],
+    "gn-3712076": [
+      {"name":null,"center":[-79.897906,9.365758],"radiusM":76,"source":"osm","ref":"way/1097756593"},
+      {"name":"Parque de la Juventud","center":[-79.902862,9.366681],"radiusM":36,"source":"osm","ref":"way/30687065"},
+      {"name":null,"center":[-79.894365,9.361935],"radiusM":30.8,"source":"osm","ref":"way/1097707997"},
+      {"name":null,"center":[-79.895679,9.356603],"radiusM":34.3,"source":"osm","ref":"relation/22792529"}
+    ],
+    "gn-3712455": [
+      {"name":"Parque Nacional Soberanía","center":[-79.631545,9.137399],"radiusM":332.6,"source":"osm","ref":"relation/11768940"},
+      {"name":null,"center":[-79.627029,9.155282],"radiusM":31.9,"source":"osm","ref":"way/834520950"}
+    ],
+    "gn-3712560": [
+      {"name":"Area Verde en el Antiguo Meandro del Rio Changuinola","center":[-82.499963,9.436305],"radiusM":33.6,"source":"osm","ref":"relation/11930725"},
+      {"name":null,"center":[-82.524016,9.416808],"radiusM":48.3,"source":"osm","ref":"way/883295066"}
+    ],
+    "gn-3712884": [
+      {"name":null,"center":[-79.842779,9.36382],"radiusM":214.4,"source":"osm","ref":"relation/11875030"},
+      {"name":null,"center":[-79.838414,9.384233],"radiusM":46.8,"source":"osm","ref":"relation/11891774"}
+    ],
+    "gn-3714637": [],
+    "gn-3714734": [
+      {"name":"Parque Torrijos-Carter.","center":[-79.550803,8.93809],"radiusM":38.2,"source":"osm","ref":"way/548767572"},
+      {"name":null,"center":[-79.556384,8.96333],"radiusM":51.2,"source":"osm","ref":"way/695502386"},
+      {"name":null,"center":[-79.555059,8.964781],"radiusM":28.6,"source":"osm","ref":"way/1500256635"},
+      {"name":"Airport plaza park","center":[-79.561078,8.970549],"radiusM":56.5,"source":"osm","ref":"way/495097062"},
+      {"name":null,"center":[-79.552937,8.961053],"radiusM":30.8,"source":"osm","ref":"way/679924088"},
+      {"name":null,"center":[-79.544982,8.958581],"radiusM":28.1,"source":"osm","ref":"way/679924097"},
+      {"name":null,"center":[-79.555753,8.959433],"radiusM":28.6,"source":"osm","ref":"way/679627801"}
+    ],
+    "gn-3714932": []
+  }
+}

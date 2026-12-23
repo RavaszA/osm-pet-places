@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "country": "GT",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-3587543": [],
+    "gn-3587587": [
+      {"name":"Parque Nacional Cerro Miramundo","center":[-89.545723,14.948583],"radiusM":258.7,"source":"osm","ref":"way/1185158290"}
+    ],
+    "gn-3587636": [
+      {"name":null,"center":[-90.959498,14.487195],"radiusM":182.7,"source":"osm","ref":"way/596666935"}
+    ],
+    "gn-3587902": [
+      {"name":"Parque Nacional Naciones Unidas","center":[-90.608033,14.497965],"radiusM":284.7,"source":"osm","ref":"way/1172328552"},
+      {"name":null,"center":[-90.600313,14.49401],"radiusM":153.3,"source":"osm","ref":"way/1101340258"},
+      {"name":null,"center":[-90.606817,14.504017],"radiusM":151.8,"source":"osm","ref":"way/1101340289"},
+      {"name":null,"center":[-90.576331,14.534272],"radiusM":82.6,"source":"osm","ref":"way/754812141"},
+      {"name":null,"center":[-90.52853,14.524015],"radiusM":126.4,"source":"osm","ref":"way/1092723828"},
+      {"name":null,"center":[-90.595815,14.487392],"radiusM":86.1,"source":"osm","ref":"way/1101340274"},
+      {"name":null,"center":[-90.596322,14.495338],"radiusM":148.2,"source":"osm","ref":"way/1101340291"}
+    ],
+    "gn-3587923": [
+      {"name":null,"center":[-90.549218,14.480069],"radiusM":369.6,"source":"osm","ref":"way/702160322"},
+      {"name":null,"center":[-90.551,14.460658],"radiusM":257,"source":"osm","ref":"way/1103080919"},
+      {"name":null,"center":[-90.553719,14.467751],"radiusM":158.6,"source":"osm","ref":"way/1103080927"},
+      {"name":null,"center":[-90.532994,14.458737],"radiusM":179.2,"source":"osm","ref":"way/1103065637"},
+      {"name":null,"center":[-90.530151,14.456106],"radiusM":169.7,"source":"osm","ref":"way/1103065644"},
+      {"name":null,"center":[-90.545398,14.466542],"radiusM":148.2,"source":"osm","ref":"way/1103080921"},
+      {"name":null,"center":[-90.535102,14.475044],"radiusM":140,"source":"osm","ref":"way/1103065630"},
+      {"name":null,"center":[-90.546544,14.456405],"radiusM":135.2,"source":"osm","ref":"way/1103080915"}
+    ],
+    "gn-3588258": [],
+    "gn-3588476": [
+      {"name":null,"center":[-91.001069,14.777438],"radiusM":208.7,"source":"osm","ref":"way/1182808607"},
+      {"name":"Parque Regional Municipal Astillero Municipal de Tecpán","center":[-91.014151,14.768498],"radiusM":135.2,"source":"osm","ref":"way/1182808605"},
+      {"name":"Centro Recreativo Xejuyu","center":[-91.00005,14.778374],"radiusM":41.3,"source":"osm","ref":"way/783156398"}
+    ],
+    "gn-3588653": [
+      {"name":"Parque Regional Municipal Astillero Municipal Sumpango, El Rejon, Chirres y Los Encuentros","center":[-90.713697,14.636506],"radiusM":77.7,"source":"osm","ref":"way/1179753028"}
+    ],
+    "gn-3588694": [],
+    "gn-3588698": [],
+    "gn-3589101": [],
+    "gn-3589105": [],
+    "gn-3589253": [
+      {"name":"Zona de Veda Definitiva Volcán Agua","center":[-90.725689,14.482575],"radiusM":535.7,"source":"osm","ref":"way/1179761937"}
+    ],
+    "gn-3589289": [],
+    "gn-3589404": [
+      {"name":null,"center":[-91.153882,15.010128],"radiusM":80.6,"source":"osm","ref":"way/953869641"},
+      {"name":"Campo de Educación Física Francisco Jimenez","center":[-91.145444,15.026107],"radiusM":38.5,"source":"osm","ref":"way/551367346"}
+    ],
+    "gn-3589452": [
+      {"name":null,"center":[-90.487685,14.588746],"radiusM":47.3,"source":"osm","ref":"way/378406787"},
+      {"name":"Polideportivo Cuchilla del Carmen","center":[-90.508482,14.567233],"radiusM":29,"source":"osm","ref":"way/895635108"}
+    ],
+    "gn-3589475": [],
+    "gn-3589548": [
+      {"name":null,"center":[-91.645407,14.545502],"radiusM":242.7,"source":"osm","ref":"relation/4586614"}
+    ],
+    "gn-3589626": [
+      {"name":"Parque Regional Municipal Astillero Municipal El Grande y Astillero Municipal Quiaquichum","center":[-91.739611,14.979235],"radiusM":124.3,"source":"osm","ref":"way/1192522370"},
+      {"name":null,"center":[-91.753101,14.967485],"radiusM":30.9,"source":"osm","ref":"way/447307220"}
+    ],
+    "gn-3589643": [],
+    "gn-3589646": [],
+    "gn-3589671": [],
+    "gn-3589805": [],
+    "gn-3589822": [],
+    "gn-3589852": [
+      {"name":null,"center":[-90.641258,14.628499],"radiusM":62,"source":"osm","ref":"way/1302036126"}
+    ],
+    "gn-3589885": [],
+    "gn-3589977": [],
+    "gn-3590197": [],
+    "gn-3590219": [],
+    "gn-3590288": [],
+    "gn-3590316": [
+      {"name":"Reserva Natural Privada Santa Isabel","center":[-90.457311,15.380449],"radiusM":154.7,"source":"osm","ref":"way/1191325340"},
+      {"name":"Petencito","center":[-90.469352,15.365116],"radiusM":64.8,"source":"osm","ref":"relation/10878794"},
+      {"name":"old soccer field","center":[-90.474603,15.36437],"radiusM":33.9,"source":"osm","ref":"way/190475774"}
+    ],
+    "gn-3590389": [
+      {"name":"Parque Regional Municipal Cuevas Actún-Kan","center":[-89.903592,16.89987],"radiusM":59.1,"source":"osm","ref":"way/1190502637"},
+      {"name":"Parque Regional Municipal La Caridad (way/1190502640)","center":[-89.919742,16.898712],"radiusM":111.6,"source":"osm","ref":"way/1190502640"},
+      {"name":"Parque Regional Municipal La Caridad (way/1190502639)","center":[-89.922825,16.899992],"radiusM":92.3,"source":"osm","ref":"way/1190502639"},
+      {"name":null,"center":[-89.903593,16.899869],"radiusM":59.1,"source":"osm","ref":"way/1297412461"},
+      {"name":"España Park","center":[-89.89939,16.914017],"radiusM":38.5,"source":"osm","ref":"way/992294386"}
+    ],
+    "gn-3590406": [],
+    "gn-3590520": [],
+    "gn-3590529": [
+      {"name":"FINCA LA LOMA Y AREA DE BOSQUE","center":[-90.841121,14.643952],"radiusM":77.8,"source":"osm","ref":"way/349938607"}
+    ],
+    "gn-3590605": [
+      {"name":null,"center":[-91.474093,14.873547],"radiusM":63.4,"source":"osm","ref":"way/1435703771"},
+      {"name":null,"center":[-91.475594,14.872471],"radiusM":53.2,"source":"osm","ref":"way/1435703769"}
+    ],
+    "gn-3590616": [
+      {"name":"Parque Regional Municipal Los Cerritos - El Portezuelo","center":[-90.303572,15.084878],"radiusM":294.9,"source":"osm","ref":"way/1185600157"}
+    ],
+    "gn-3590858": [
+      {"name":"Gran Nido 2","center":[-91.672136,14.53508],"radiusM":38.8,"source":"osm","ref":"way/624843125"},
+      {"name":"Mario Camposeco","center":[-91.680405,14.539891],"radiusM":57.5,"source":"osm","ref":"way/611678853"},
+      {"name":"La Colonia","center":[-91.676578,14.54339],"radiusM":29.2,"source":"osm","ref":"way/612724843"},
+      {"name":"EL KIOSCO","center":[-91.683454,14.536811],"radiusM":42.5,"source":"osm","ref":"way/610040238"},
+      {"name":null,"center":[-91.67253,14.533421],"radiusM":34.7,"source":"osm","ref":"way/615307816"},
+      {"name":"Parque Central Retalhuleu","center":[-91.678367,14.536284],"radiusM":35.7,"source":"osm","ref":"way/610040228"}
+    ],
+    "gn-3590924": [],
+    "gn-3590979": [
+      {"name":"Parque Nacional Cerro el Baúl","center":[-91.505607,14.828165],"radiusM":29.3,"source":"osm","ref":"way/726553446"},
+      {"name":"Cerro La pedrera","center":[-91.511344,14.821775],"radiusM":229.8,"source":"osm","ref":"way/985549878"},
+      {"name":null,"center":[-91.521063,14.815499],"radiusM":49,"source":"osm","ref":"way/1192777792"},
+      {"name":null,"center":[-91.495528,14.869897],"radiusM":82.8,"source":"osm","ref":"way/1180815989"},
+      {"name":"Zoológico Minerva","center":[-91.53353,14.846989],"radiusM":66.7,"source":"osm","ref":"way/50622156"},
+      {"name":null,"center":[-91.512257,14.843928],"radiusM":35.8,"source":"osm","ref":"way/985551046"},
+      {"name":null,"center":[-91.507526,14.86166],"radiusM":29.2,"source":"osm","ref":"way/1180815990"},
+      {"name":"Parque Benito Juárez","center":[-91.519799,14.843686],"radiusM":33.1,"source":"osm","ref":"way/35051315"}
+    ],
+    "gn-3591060": [
+      {"name":"Instituto Basico por Cooperativa","center":[-90.824147,13.92363],"radiusM":33.7,"source":"osm","ref":"way/558874637"}
+    ],
+    "gn-3591062": [
+      {"name":"Zona de Veda Definitiva Bahía de Santo Tomás","center":[-88.601587,15.705609],"radiusM":132.1,"source":"osm","ref":"way/1186986014"},
+      {"name":null,"center":[-88.5921,15.737809],"radiusM":48.1,"source":"osm","ref":"way/132436634"},
+      {"name":null,"center":[-88.586159,15.733402],"radiusM":47.2,"source":"osm","ref":"way/132436635"},
+      {"name":"Parque Reyna Barrios","center":[-88.596627,15.734014],"radiusM":41.9,"source":"osm","ref":"way/132451930"}
+    ],
+    "gn-3591093": [],
+    "gn-3591181": [
+      {"name":null,"center":[-89.409506,16.325608],"radiusM":69,"source":"osm","ref":"way/1305305354"},
+      {"name":null,"center":[-89.427895,16.325096],"radiusM":30.2,"source":"osm","ref":"way/1305305356"},
+      {"name":null,"center":[-89.411574,16.326828],"radiusM":29.1,"source":"osm","ref":"way/1305305355"},
+      {"name":null,"center":[-89.413584,16.333754],"radiusM":40.9,"source":"osm","ref":"way/880427161"}
+    ],
+    "gn-3591415": [
+      {"name":null,"center":[-90.562764,14.48641],"radiusM":174.6,"source":"osm","ref":"way/924445249"},
+      {"name":null,"center":[-90.562315,14.478668],"radiusM":163,"source":"osm","ref":"way/924445248"},
+      {"name":null,"center":[-90.561117,14.497351],"radiusM":91.7,"source":"osm","ref":"way/1092469855"},
+      {"name":null,"center":[-90.558397,14.518312],"radiusM":59.6,"source":"osm","ref":"way/1091045097"},
+      {"name":"area verde cañadas colonial","center":[-90.540134,14.506492],"radiusM":43.4,"source":"osm","ref":"way/555878082"},
+      {"name":null,"center":[-90.559094,14.516188],"radiusM":47.1,"source":"osm","ref":"way/1092702571"},
+      {"name":null,"center":[-90.573622,14.501454],"radiusM":71.9,"source":"osm","ref":"way/1091155801"},
+      {"name":"Parque Rivera Del Rio","center":[-90.543435,14.505758],"radiusM":34,"source":"osm","ref":"way/736637680"},
+      {"name":null,"center":[-90.585284,14.514166],"radiusM":67.6,"source":"osm","ref":"way/690983354"}
+    ],
+    "gn-3591512": [],
+    "gn-3591523": [
+      {"name":"Montaña El Soco","center":[-90.927074,14.619395],"radiusM":699.6,"source":"osm","ref":"relation/13486548"},
+      {"name":"Reserva Natural Privada El Pacaño","center":[-90.906919,14.620471],"radiusM":250.7,"source":"osm","ref":"way/1183213713"},
+      {"name":"Astillero Municipal de Patzicía","center":[-90.909419,14.611712],"radiusM":250.3,"source":"osm","ref":"way/795033617"}
+    ],
+    "gn-3591541": [],
+    "gn-3591676": [],
+    "gn-3591833": [],
+    "gn-3591851": [
+      {"name":"Turicentro El Castillo","center":[-90.357287,14.679231],"radiusM":34.3,"source":"osm","ref":"way/1464308212"},
+      {"name":"Villa Andrea","center":[-90.356638,14.676432],"radiusM":34.9,"source":"osm","ref":"way/1464311350"}
+    ],
+    "gn-3591997": [
+      {"name":"Parque Regional Municipal San Juan Ostuncalco","center":[-91.638664,14.861744],"radiusM":90,"source":"osm","ref":"way/1192523003"},
+      {"name":"Parque Regional Municipal Concepcion Chiquirichapa","center":[-91.621629,14.85278],"radiusM":96.4,"source":"osm","ref":"way/1192523446"}
+    ],
+    "gn-3592105": [
+      {"name":null,"center":[-91.694277,14.590949],"radiusM":37.2,"source":"osm","ref":"way/964831952"},
+      {"name":null,"center":[-91.692064,14.587005],"radiusM":77.7,"source":"osm","ref":"relation/14685228"},
+      {"name":null,"center":[-91.691558,14.590651],"radiusM":44.6,"source":"osm","ref":"way/964831940"}
+    ],
+    "gn-3592237": [
+      {"name":"Centro Recreativo Turi Fesa","center":[-91.143737,15.399661],"radiusM":62.3,"source":"osm","ref":"way/1104740893"},
+      {"name":"Campo de futbol","center":[-91.153808,15.400802],"radiusM":29.8,"source":"osm","ref":"way/1104721008"},
+      {"name":"Centro Recreativo Boxbolandia","center":[-91.147736,15.418043],"radiusM":50.5,"source":"osm","ref":"way/1104721794"},
+      {"name":"Boxbolandia","center":[-91.147683,15.418012],"radiusM":43.9,"source":"osm","ref":"way/955048445"},
+      {"name":"Complejo deortivo Municipal","center":[-91.14972,15.405653],"radiusM":31.6,"source":"osm","ref":"way/1104720536"}
+    ],
+    "gn-3592286": [],
+    "gn-3592362": [],
+    "gn-3592483": [],
+    "gn-3592519": [
+      {"name":null,"center":[-90.563773,14.64931],"radiusM":95.3,"source":"osm","ref":"way/1302139373"},
+      {"name":null,"center":[-90.593859,14.656235],"radiusM":72.9,"source":"osm","ref":"way/1301422038"},
+      {"name":"Parque Ciudad Satelite","center":[-90.613409,14.594836],"radiusM":89.8,"source":"osm","ref":"way/543967479"},
+      {"name":null,"center":[-90.590335,14.641029],"radiusM":117,"source":"osm","ref":"way/1301422063"},
+      {"name":null,"center":[-90.639157,14.635911],"radiusM":65.6,"source":"osm","ref":"way/1302036131"},
+      {"name":null,"center":[-90.625077,14.623813],"radiusM":48,"source":"osm","ref":"way/1301857268"},
+      {"name":null,"center":[-90.603323,14.63603],"radiusM":72.3,"source":"osm","ref":"way/1301879019"},
+      {"name":null,"center":[-90.603741,14.656465],"radiusM":50,"source":"osm","ref":"way/1302529087"},
+      {"name":null,"center":[-90.618353,14.665347],"radiusM":78.7,"source":"osm","ref":"way/1302529071"}
+    ],
+    "gn-3592609": [
+      {"name":null,"center":[-91.491357,14.532505],"radiusM":37,"source":"osm","ref":"way/283907883"},
+      {"name":"Área verde Interplaza Xela","center":[-91.494278,14.535945],"radiusM":34.2,"source":"osm","ref":"way/727875529"}
+    ],
+    "gn-3592642": [],
+    "gn-3592753": [],
+    "gn-3593376": [
+      {"name":"Área de Uso Múltiple Río Sarstún","center":[-88.771381,15.817288],"radiusM":252.6,"source":"osm","ref":"relation/552918"},
+      {"name":"Reserva Natural Privada Punta Herreria","center":[-88.735595,15.810076],"radiusM":224.8,"source":"osm","ref":"way/1186988793"},
+      {"name":null,"center":[-88.767503,15.82991],"radiusM":159.6,"source":"osm","ref":"way/1290324147"},
+      {"name":null,"center":[-88.763944,15.838773],"radiusM":38.7,"source":"osm","ref":"way/1290324137"},
+      {"name":null,"center":[-88.768531,15.839979],"radiusM":36.4,"source":"osm","ref":"way/1290324144"},
+      {"name":null,"center":[-88.760012,15.835118],"radiusM":28.6,"source":"osm","ref":"way/1290324138"},
+      {"name":null,"center":[-88.756442,15.822893],"radiusM":31.2,"source":"osm","ref":"way/1290324132"},
+      {"name":null,"center":[-88.765812,15.840021],"radiusM":36.5,"source":"osm","ref":"way/1290324136"}
+    ],
+    "gn-3594575": [
+      {"name":null,"center":[-91.061421,14.094913],"radiusM":92.2,"source":"osm","ref":"way/443536816"}
+    ],
+    "gn-3594703": [
+      {"name":"Seminario San Jose","center":[-91.549624,14.851797],"radiusM":90.1,"source":"osm","ref":"way/365886484"}
+    ],
+    "gn-3595069": [],
+    "gn-3595171": [
+      {"name":"Plazuela Municipal de Jocotenango","center":[-90.741443,14.574709],"radiusM":34.2,"source":"osm","ref":"way/128243462"},
+      {"name":null,"center":[-90.737049,14.578212],"radiusM":36.4,"source":"osm","ref":"way/808001511"}
+    ],
+    "gn-3595232": [],
+    "gn-3595237": [],
+    "gn-3595248": [],
+    "gn-3595416": [
+      {"name":"Zaculeu","center":[-91.49176,15.3319],"radiusM":63.3,"source":"osm","ref":"relation/19218487"},
+      {"name":"Parque Tipo Federal","center":[-91.476151,15.313699],"radiusM":63.4,"source":"osm","ref":"way/553161850"},
+      {"name":"Campo de la Feria","center":[-91.485902,15.334716],"radiusM":44.3,"source":"osm","ref":"way/1231242321"},
+      {"name":null,"center":[-91.466322,15.308899],"radiusM":30.5,"source":"osm","ref":"way/1104209551"},
+      {"name":"Area de recreacion vista bella","center":[-91.467472,15.310211],"radiusM":31.7,"source":"osm","ref":"way/792302805"},
+      {"name":null,"center":[-91.479117,15.316965],"radiusM":37.4,"source":"osm","ref":"way/604687771"},
+      {"name":null,"center":[-91.465899,15.303182],"radiusM":33.7,"source":"osm","ref":"way/1392728393"},
+      {"name":"Campus Universidad Mariano Gálvez","center":[-91.485131,15.316411],"radiusM":28.9,"source":"osm","ref":"way/606493746"}
+    ],
+    "gn-3595503": [],
+    "gn-3595560": [
+      {"name":"Parque y Area Verde Mayuelas","center":[-89.352734,15.131078],"radiusM":38.3,"source":"osm","ref":"way/775168736"},
+      {"name":"Parque y Area Verde La Pedrera","center":[-89.359042,15.109439],"radiusM":42.9,"source":"osm","ref":"way/775168570"},
+      {"name":"Parque Litegua Gualán","center":[-89.35877,15.115165],"radiusM":49.7,"source":"osm","ref":"way/775162597"}
+    ],
+    "gn-3595714": [],
+    "gn-3595725": [
+      {"name":null,"center":[-89.880426,16.907604],"radiusM":281.2,"source":"osm","ref":"way/1297412503"},
+      {"name":null,"center":[-89.879725,16.916021],"radiusM":69.4,"source":"osm","ref":"way/1258460577"},
+      {"name":null,"center":[-89.893983,16.905529],"radiusM":72,"source":"osm","ref":"way/1297412459"},
+      {"name":null,"center":[-89.897163,16.909973],"radiusM":62.8,"source":"osm","ref":"way/1258221988"},
+      {"name":null,"center":[-89.896957,16.94246],"radiusM":45.1,"source":"osm","ref":"way/1297412445"},
+      {"name":"Playa del Pueblo","center":[-89.885172,16.921688],"radiusM":41.1,"source":"osm","ref":"way/1258460590"},
+      {"name":null,"center":[-89.88279,16.918883],"radiusM":31.1,"source":"osm","ref":"way/1258460571"},
+      {"name":null,"center":[-89.883708,16.935692],"radiusM":41.4,"source":"osm","ref":"way/1297412447"},
+      {"name":null,"center":[-89.878942,16.917452],"radiusM":74.9,"source":"osm","ref":"way/113756282"},
+      {"name":null,"center":[-89.877274,16.916873],"radiusM":72.2,"source":"osm","ref":"way/113756273"}
+    ],
+    "gn-3595783": [
+      {"name":"Reserva de la Biosfera Trifinio","center":[-89.36835,14.553868],"radiusM":426.4,"source":"osm","ref":"relation/7162879"},
+      {"name":"Parque de la Basílica de Esquipulas","center":[-89.351491,14.56279],"radiusM":39,"source":"osm","ref":"way/201148339"},
+      {"name":null,"center":[-89.349089,14.564032],"radiusM":33.5,"source":"osm","ref":"way/747465170"}
+    ],
+    "gn-3595803": [
+      {"name":"Potreros San Luis","center":[-90.799823,14.289534],"radiusM":127.9,"source":"osm","ref":"way/1003828732"},
+      {"name":null,"center":[-90.791995,14.32829],"radiusM":47.5,"source":"osm","ref":"way/1153585873"},
+      {"name":"Campo la Industria","center":[-90.790073,14.298107],"radiusM":48,"source":"osm","ref":"way/671172133"}
+    ],
+    "gn-3596041": [
+      {"name":null,"center":[-90.811528,14.638583],"radiusM":49.2,"source":"osm","ref":"way/664645913"},
+      {"name":null,"center":[-90.810236,14.640079],"radiusM":51.2,"source":"osm","ref":"way/664645914"},
+      {"name":null,"center":[-90.799146,14.65531],"radiusM":32.8,"source":"osm","ref":"way/670764416"}
+    ],
+    "gn-3596421": [],
+    "gn-3596644": [
+      {"name":"Parque Nuevo Palmar","center":[-91.556164,14.646379],"radiusM":41.2,"source":"osm","ref":"way/417138815"}
+    ],
+    "gn-3597078": [],
+    "gn-3597587": [],
+    "gn-3597804": [
+      {"name":null,"center":[-90.296375,14.275168],"radiusM":32.6,"source":"osm","ref":"way/167409586"},
+      {"name":null,"center":[-90.307961,14.276014],"radiusM":32.3,"source":"osm","ref":"way/167409587"}
+    ],
+    "gn-3598025": [],
+    "gn-3598034": [
+      {"name":"Bosque Tzan Juyu","center":[-90.881972,14.735785],"radiusM":37.4,"source":"osm","ref":"way/964050181"},
+      {"name":"Parque Infantil San Antonio","center":[-90.892272,14.742919],"radiusM":37.2,"source":"osm","ref":"way/964050183"}
+    ],
+    "gn-3598073": [],
+    "gn-3598119": [
+      {"name":"Chajbaoc","center":[-90.360289,15.487637],"radiusM":203.3,"source":"osm","ref":"way/668993765"},
+      {"name":"Parque Ecológico Chivencorral","center":[-90.400287,15.46776],"radiusM":96.9,"source":"osm","ref":"way/908503343"},
+      {"name":"Instalaciones Deportivas y Recreativas Parque Bicentenario","center":[-90.370673,15.460177],"radiusM":61.6,"source":"osm","ref":"way/1353562090"}
+    ],
+    "gn-3598122": [
+      {"name":"Terreno de Maíz","center":[-91.864401,14.693737],"radiusM":181.6,"source":"osm","ref":"way/610289928"},
+      {"name":"Parque Ecológico","center":[-91.87145,14.696842],"radiusM":117.2,"source":"osm","ref":"way/610289926"},
+      {"name":"Terreno de la Usac","center":[-91.857705,14.70637],"radiusM":34.4,"source":"osm","ref":"way/610289936"}
+    ],
+    "gn-3598128": [],
+    "gn-3598132": [
+      {"name":"Parque Erick Barrondo","center":[-90.541117,14.63807],"radiusM":249.1,"source":"osm","ref":"way/81397149"},
+      {"name":"Campo Marte","center":[-90.507047,14.612999],"radiusM":95,"source":"osm","ref":"way/551107893"},
+      {"name":null,"center":[-90.456967,14.648848],"radiusM":61.5,"source":"osm","ref":"way/1301021647"},
+      {"name":null,"center":[-90.554855,14.681225],"radiusM":61.1,"source":"osm","ref":"way/1301220981"},
+      {"name":null,"center":[-90.529644,14.673464],"radiusM":85.7,"source":"osm","ref":"way/1301139334"}
+    ],
+    "gn-3598415": [],
+    "gn-3598465": [
+      {"name":"Pista Koriko","center":[-89.535186,14.811324],"radiusM":86.3,"source":"osm","ref":"way/236590246"},
+      {"name":"Parque Ismael Cerna","center":[-89.546022,14.800235],"radiusM":38.4,"source":"osm","ref":"way/193587693"}
+    ],
+    "gn-3598529": [
+      {"name":null,"center":[-90.516113,14.6915],"radiusM":78.6,"source":"osm","ref":"way/1301139315"},
+      {"name":null,"center":[-90.520237,14.696515],"radiusM":100.4,"source":"osm","ref":"way/1301221029"},
+      {"name":null,"center":[-90.495928,14.694948],"radiusM":80.9,"source":"osm","ref":"way/1300993631"},
+      {"name":null,"center":[-90.522861,14.705139],"radiusM":108.7,"source":"osm","ref":"way/1301221030"},
+      {"name":null,"center":[-90.519083,14.682014],"radiusM":72.4,"source":"osm","ref":"way/1301139333"},
+      {"name":null,"center":[-90.514079,14.689656],"radiusM":31.1,"source":"osm","ref":"way/1301139313"},
+      {"name":null,"center":[-90.51849,14.698485],"radiusM":52.5,"source":"osm","ref":"way/1301221028"},
+      {"name":null,"center":[-90.489628,14.694147],"radiusM":32.5,"source":"osm","ref":"way/852166293"}
+    ],
+    "gn-3598572": [
+      {"name":null,"center":[-90.829568,14.65001],"radiusM":225,"source":"osm","ref":"way/670761333"},
+      {"name":"Parque Nacional Los Aposentos","center":[-90.818291,14.637636],"radiusM":93.6,"source":"osm","ref":"way/313626788"},
+      {"name":"Estadio Municipal de Chimaltenango","center":[-90.813699,14.653331],"radiusM":51.6,"source":"osm","ref":"way/313585524"}
+    ],
+    "gn-3598655": [
+      {"name":"Casa Tzocoma parque ecológico","center":[-91.110886,14.950068],"radiusM":37.6,"source":"osm","ref":"way/736646001"}
+    ],
+    "gn-3598678": [],
+    "gn-3599069": [],
+    "gn-3599287": [],
+    "gn-3599582": [],
+    "gn-3599639": [
+      {"name":"Balneario Atatupa","center":[-89.706329,14.325185],"radiusM":33.2,"source":"osm","ref":"way/195632783"}
+    ],
+    "gn-3599699": [
+      {"name":"Santo Domingo del Cerro","center":[-90.721994,14.553488],"radiusM":61.7,"source":"osm","ref":"way/233335603"},
+      {"name":null,"center":[-90.729394,14.550179],"radiusM":73,"source":"osm","ref":"way/1058164560"},
+      {"name":null,"center":[-90.73068,14.562278],"radiusM":55.5,"source":"osm","ref":"way/1058103357"},
+      {"name":null,"center":[-90.728196,14.56207],"radiusM":39,"source":"osm","ref":"way/1058103356"},
+      {"name":null,"center":[-90.735651,14.552773],"radiusM":47.7,"source":"osm","ref":"way/1058164567"},
+      {"name":null,"center":[-90.714735,14.558917],"radiusM":32.8,"source":"osm","ref":"way/1482371370"},
+      {"name":"Plaza Mayor","center":[-90.733672,14.556856],"radiusM":33.3,"source":"osm","ref":"way/1116324166"},
+      {"name":"Paraje de San Jerónimo","center":[-90.73832,14.56034],"radiusM":30.7,"source":"osm","ref":"relation/8510056"}
+    ],
+    "gn-3599735": [
+      {"name":"Campos de la Cruz","center":[-90.616736,14.485756],"radiusM":71.4,"source":"osm","ref":"way/80478214"},
+      {"name":"Turicentro La Ceiba","center":[-90.635363,14.473833],"radiusM":48.3,"source":"osm","ref":"way/88966432"}
+    ],
+    "gn-3599788": [
+      {"name":"Zona de Veda Definitiva Volcán Acatenango","center":[-90.824479,14.495871],"radiusM":335.7,"source":"osm","ref":"way/1172498150"},
+      {"name":"Parque Regional Municipal Astillero Municipal Ox'ijuy'u","center":[-90.821008,14.465781],"radiusM":258.5,"source":"osm","ref":"way/1183101391"}
+    ]
+  }
+}

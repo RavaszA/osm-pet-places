@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "country": "UY",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-10098279": [],
+    "gn-3439525": [
+      {"name":null,"center":[-57.634127,-32.699558],"radiusM":42.5,"source":"osm","ref":"way/201165212"}
+    ],
+    "gn-3439748": [
+      {"name":"Parque Centenario","center":[-56.900725,-33.533655],"radiusM":94.5,"source":"osm","ref":"way/238763010"},
+      {"name":"Parque Lavalleja","center":[-56.904077,-33.520372],"radiusM":85.1,"source":"osm","ref":"way/238763011"},
+      {"name":"Plaza Flores","center":[-56.897694,-33.512017],"radiusM":33.6,"source":"osm","ref":"way/196668428"},
+      {"name":"Plaza Constitución","center":[-56.897979,-33.517374],"radiusM":32.5,"source":"osm","ref":"way/196668430"}
+    ],
+    "gn-3439781": [
+      {"name":"Parque Río Olimar","center":[-54.398207,-33.239788],"radiusM":121.5,"source":"osm","ref":"way/365931083"},
+      {"name":"Parque Dionisio Diaz","center":[-54.377578,-33.220157],"radiusM":83.3,"source":"osm","ref":"way/365932980"},
+      {"name":"Plaza 19 de Abril","center":[-54.386214,-33.231475],"radiusM":30.3,"source":"osm","ref":"way/203429028"},
+      {"name":"Parque La casa de Juan","center":[-54.402878,-33.235076],"radiusM":34.9,"source":"osm","ref":"way/1106650817"}
+    ],
+    "gn-3440034": [
+      {"name":"Parque 25 de Agosto","center":[-55.968258,-31.705285],"radiusM":72.4,"source":"osm","ref":"way/318025521"},
+      {"name":null,"center":[-55.978422,-31.731413],"radiusM":121.8,"source":"osm","ref":"way/650192627"},
+      {"name":null,"center":[-55.974246,-31.707192],"radiusM":51.3,"source":"osm","ref":"way/1230867650"},
+      {"name":"Centro de Barrio N°1","center":[-55.973712,-31.725277],"radiusM":53.8,"source":"osm","ref":"way/650099666"},
+      {"name":"Parque Rodo","center":[-55.975254,-31.707879],"radiusM":37.2,"source":"osm","ref":"way/99444385"},
+      {"name":"Centro de Barrio Numero 3","center":[-55.995433,-31.719126],"radiusM":38.3,"source":"osm","ref":"way/939062437"},
+      {"name":null,"center":[-55.977873,-31.728413],"radiusM":39.8,"source":"osm","ref":"way/650133425"},
+      {"name":"Plaza Bernabé Rivera","center":[-55.987425,-31.719064],"radiusM":34.9,"source":"osm","ref":"way/318019294"},
+      {"name":null,"center":[-55.991646,-31.722981],"radiusM":28.3,"source":"osm","ref":"way/689553905"},
+      {"name":"Plaza 19 de Abril","center":[-55.978865,-31.71118],"radiusM":34.4,"source":"osm","ref":"way/181183079"}
+    ],
+    "gn-3440571": [
+      {"name":"Quinta Capurro","center":[-56.382627,-34.450515],"radiusM":44.3,"source":"osm","ref":"way/1079669888"},
+      {"name":null,"center":[-56.404548,-34.455124],"radiusM":59.4,"source":"osm","ref":"way/1453725195"},
+      {"name":null,"center":[-56.39581,-34.445398],"radiusM":59.5,"source":"osm","ref":"way/1453725184"},
+      {"name":"Plaza Tomas Berreta","center":[-56.388797,-34.454996],"radiusM":37.7,"source":"osm","ref":"way/38092569"}
+    ],
+    "gn-3440639": [
+      {"name":"Parque Rodó","center":[-56.73154,-34.331218],"radiusM":65.7,"source":"osm","ref":"way/268035289"},
+      {"name":"Parque Camandu Gil","center":[-56.714639,-34.327627],"radiusM":47,"source":"osm","ref":"way/420538625"},
+      {"name":null,"center":[-56.708915,-34.348904],"radiusM":77.5,"source":"osm","ref":"way/649792616"},
+      {"name":null,"center":[-56.724483,-34.343564],"radiusM":35.7,"source":"osm","ref":"way/432416179"},
+      {"name":"Plaza 4 de Octubre","center":[-56.713642,-34.344929],"radiusM":41.6,"source":"osm","ref":"way/198931695"},
+      {"name":"Plaza Independencia","center":[-56.707319,-34.339416],"radiusM":43.6,"source":"osm","ref":"way/120329657"},
+      {"name":"Plaza Arriaga","center":[-56.706244,-34.333834],"radiusM":39.7,"source":"osm","ref":"way/198931694"},
+      {"name":"Plaza Juan Zorrilla de San Martín","center":[-56.705274,-34.342143],"radiusM":40,"source":"osm","ref":"way/120329208"},
+      {"name":"Plaza 33 Orientales","center":[-56.713816,-34.339539],"radiusM":42.8,"source":"osm","ref":"way/120306144"}
+    ],
+    "gn-3440696": [
+      {"name":"Parque San Carlos","center":[-54.903905,-34.792091],"radiusM":80.8,"source":"osm","ref":"way/228147077"},
+      {"name":"Parque Medina","center":[-54.89829,-34.796513],"radiusM":115.8,"source":"osm","ref":"way/562917638"},
+      {"name":"Zoológico Parque Medina","center":[-54.899817,-34.79396],"radiusM":45.8,"source":"osm","ref":"way/562912194"},
+      {"name":null,"center":[-54.900315,-34.792536],"radiusM":42.5,"source":"osm","ref":"way/1272355914"},
+      {"name":"Plaza 19 de Abril","center":[-54.9204,-34.792065],"radiusM":36.5,"source":"osm","ref":"way/181315515"},
+      {"name":null,"center":[-54.912437,-34.792394],"radiusM":36.4,"source":"osm","ref":"way/181315516"},
+      {"name":"Plaza 1º de Mayo","center":[-54.908125,-34.786288],"radiusM":34.6,"source":"osm","ref":"way/232490917"}
+    ],
+    "gn-3440714": [
+      {"name":"Parque Harriague","center":[-57.963554,-31.398411],"radiusM":84.1,"source":"osm","ref":"way/456807238"},
+      {"name":"Parque Benito Solari","center":[-57.947612,-31.379119],"radiusM":74.8,"source":"osm","ref":"way/206468371"},
+      {"name":"Parque Indígena Vaimaca Piru","center":[-57.976892,-31.373101],"radiusM":100.9,"source":"osm","ref":"way/428495750"},
+      {"name":null,"center":[-57.975659,-31.381029],"radiusM":35.7,"source":"osm","ref":"way/469530482"},
+      {"name":"Leandro Silva Delgado","center":[-57.951944,-31.37846],"radiusM":39.5,"source":"osm","ref":"way/998909382"},
+      {"name":"Plaza 18 de Julio","center":[-57.960578,-31.3886],"radiusM":48.7,"source":"osm","ref":"way/546694073"},
+      {"name":"Plaza de Deportes","center":[-57.951503,-31.386345],"radiusM":49.3,"source":"osm","ref":"way/675811020"},
+      {"name":"Plaza 33 Orientales","center":[-57.97017,-31.387553],"radiusM":44.8,"source":"osm","ref":"way/546444654"},
+      {"name":"Plaza General Flores","center":[-57.968562,-31.379697],"radiusM":37,"source":"osm","ref":"way/1003984403"},
+      {"name":null,"center":[-57.968562,-31.379697],"radiusM":37,"source":"osm","ref":"way/428495757"}
+    ],
+    "gn-3440777": [
+      {"name":"Parque Zelmar Michelini","center":[-54.343076,-34.492218],"radiusM":32.9,"source":"osm","ref":"way/1470915657"},
+      {"name":"Plaza Constancio Vigil","center":[-54.335856,-34.472246],"radiusM":35.5,"source":"osm","ref":"way/190505195"},
+      {"name":"Plaza de los Pinos","center":[-54.334854,-34.475326],"radiusM":31.4,"source":"osm","ref":"way/190505193"},
+      {"name":null,"center":[-54.341823,-34.480774],"radiusM":33.7,"source":"osm","ref":"way/895037389"},
+      {"name":"Plaza Ansina","center":[-54.330127,-34.484321],"radiusM":33,"source":"osm","ref":"way/181791724"},
+      {"name":"Plaza Congreso","center":[-54.330572,-34.480593],"radiusM":32.8,"source":"osm","ref":"way/181708975"},
+      {"name":"Plaza Independencia","center":[-54.336528,-34.481055],"radiusM":31,"source":"osm","ref":"way/220680405"},
+      {"name":null,"center":[-54.32461,-34.498229],"radiusM":31.2,"source":"osm","ref":"way/690850109"}
+    ],
+    "gn-3440781": [
+      {"name":"Parque Lineal José Batlle y Ordoñez","center":[-55.545345,-30.914906],"radiusM":180.7,"source":"osm","ref":"way/1463815508"},
+      {"name":null,"center":[-55.5271,-30.898259],"radiusM":99.7,"source":"osm","ref":"way/226639404"},
+      {"name":"Praça Internacional","center":[-55.535917,-30.895821],"radiusM":46.5,"source":"osm","ref":"way/226644540"},
+      {"name":"mirador cerro marconi","center":[-55.533947,-30.905484],"radiusM":41.2,"source":"osm","ref":"way/572246615"},
+      {"name":"Praça Oriovaldo Greceller","center":[-55.537413,-30.889539],"radiusM":43.7,"source":"osm","ref":"way/754089612"},
+      {"name":"Praça General Osório","center":[-55.531574,-30.889416],"radiusM":43.2,"source":"osm","ref":"way/263294820"},
+      {"name":"Plaza 18 de Julio","center":[-55.555171,-30.892366],"radiusM":35.1,"source":"osm","ref":"way/310998424"},
+      {"name":"Plaza Salesianos","center":[-55.535904,-30.90798],"radiusM":35.8,"source":"osm","ref":"way/572246614"},
+      {"name":"Plaza del Marco","center":[-55.541523,-30.894242],"radiusM":35.2,"source":"osm","ref":"way/391474287"},
+      {"name":"Plaza Flores","center":[-55.544,-30.904785],"radiusM":35.4,"source":"osm","ref":"way/249838346"}
+    ],
+    "gn-3440963": [
+      {"name":null,"center":[-56.225754,-34.680102],"radiusM":230.9,"source":"osm","ref":"way/724603152"},
+      {"name":null,"center":[-56.210781,-34.682855],"radiusM":189.3,"source":"osm","ref":"way/721973325"},
+      {"name":null,"center":[-56.2072,-34.678356],"radiusM":227.8,"source":"osm","ref":"way/724814543"},
+      {"name":null,"center":[-56.225454,-34.657416],"radiusM":82.9,"source":"osm","ref":"way/794792454"},
+      {"name":null,"center":[-56.213468,-34.686375],"radiusM":128.2,"source":"osm","ref":"way/1490583884"}
+    ],
+    "gn-3441243": [
+      {"name":"París Londres","center":[-58.081876,-32.338675],"radiusM":56.6,"source":"osm","ref":"way/1103750351"},
+      {"name":null,"center":[-58.095189,-32.308504],"radiusM":133.4,"source":"osm","ref":"way/492642518"},
+      {"name":null,"center":[-58.066862,-32.3251],"radiusM":81.3,"source":"osm","ref":"way/570472392"},
+      {"name":null,"center":[-58.097617,-32.31225],"radiusM":55.7,"source":"osm","ref":"way/570472402"},
+      {"name":"Plaza Artigas","center":[-58.094839,-32.314922],"radiusM":33.1,"source":"osm","ref":"relation/14359204"},
+      {"name":null,"center":[-58.091006,-32.299552],"radiusM":32.8,"source":"osm","ref":"way/247059834"},
+      {"name":"Plaza Rivera","center":[-58.074749,-32.31509],"radiusM":39,"source":"osm","ref":"way/593948592"},
+      {"name":"La Chapita","center":[-58.100387,-32.328564],"radiusM":34.8,"source":"osm","ref":"way/892776135"},
+      {"name":"Plaza Bella Vista","center":[-58.079709,-32.311489],"radiusM":36.5,"source":"osm","ref":"way/492643857"},
+      {"name":"Plaza Lavalleja","center":[-58.086306,-32.310517],"radiusM":36.1,"source":"osm","ref":"way/335446643"}
+    ],
+    "gn-3441292": [
+      {"name":null,"center":[-56.034599,-34.839335],"radiusM":90.6,"source":"osm","ref":"way/1302588849"},
+      {"name":null,"center":[-56.035186,-34.879337],"radiusM":106.3,"source":"osm","ref":"way/205236106"},
+      {"name":"Parque Fernando Garcia","center":[-56.061942,-34.865301],"radiusM":88.4,"source":"osm","ref":"way/205235361"},
+      {"name":"Parque Urbano Carrasco Norte (way/205234455)","center":[-56.062448,-34.873654],"radiusM":71.1,"source":"osm","ref":"way/205234455"},
+      {"name":"Espacio Libre Macedonia","center":[-56.057702,-34.873453],"radiusM":37.9,"source":"osm","ref":"way/205233598"},
+      {"name":"Plaza Doctor Carlos María Sorín","center":[-56.072141,-34.873822],"radiusM":28.7,"source":"osm","ref":"way/205233695"},
+      {"name":"Espacio Libre Pioneros Antarticos Uruguayos","center":[-56.052782,-34.880425],"radiusM":30.8,"source":"osm","ref":"way/205233612"},
+      {"name":null,"center":[-56.036721,-34.87456],"radiusM":33.3,"source":"osm","ref":"way/1307153599"},
+      {"name":"Parque Renacer","center":[-56.055403,-34.873356],"radiusM":29.1,"source":"osm","ref":"way/205234109"},
+      {"name":"Parque Urbano Carrasco Norte (way/205234799)","center":[-56.052248,-34.873106],"radiusM":29,"source":"osm","ref":"way/205234799"}
+    ],
+    "gn-3441354": [
+      {"name":"Parque Nacional General Artigas","center":[-55.944319,-34.703187],"radiusM":72.5,"source":"osm","ref":"relation/2586518"},
+      {"name":"Plaza de Deportes","center":[-55.957406,-34.723459],"radiusM":33,"source":"osm","ref":"way/128814999"},
+      {"name":null,"center":[-55.959686,-34.707072],"radiusM":35.8,"source":"osm","ref":"way/717583445"},
+      {"name":"Plaza Constitución","center":[-55.959385,-34.721546],"radiusM":34,"source":"osm","ref":"way/38308688"}
+    ],
+    "gn-3441575": [
+      {"name":"Parque Prado","center":[-56.206648,-34.860609],"radiusM":141.1,"source":"osm","ref":"relation/13552589"},
+      {"name":"Parque Rivera","center":[-56.093888,-34.88239],"radiusM":134.9,"source":"osm","ref":"way/205233657"},
+      {"name":null,"center":[-56.163156,-34.925742],"radiusM":78,"source":"osm","ref":"relation/4269580"},
+      {"name":"Parque Batlle","center":[-56.152683,-34.894432],"radiusM":116.8,"source":"osm","ref":"relation/7715277"},
+      {"name":null,"center":[-56.258635,-34.891815],"radiusM":223.5,"source":"osm","ref":"way/205236117"},
+      {"name":"Parque Rodó","center":[-56.167026,-34.916723],"radiusM":96.1,"source":"osm","ref":"way/36807838"},
+      {"name":"Parque Vaz Ferreira","center":[-56.259287,-34.896484],"radiusM":148.2,"source":"osm","ref":"way/205236013"},
+      {"name":null,"center":[-56.209033,-34.857753],"radiusM":73.3,"source":"osm","ref":"way/205234616"},
+      {"name":null,"center":[-56.201793,-34.862094],"radiusM":77.8,"source":"osm","ref":"way/205235772"},
+      {"name":"Jardín Botánico","center":[-56.20033,-34.860367],"radiusM":89.7,"source":"osm","ref":"way/205233646"}
+    ],
+    "gn-3441665": [
+      {"name":"Parque Rodó","center":[-55.219225,-34.362749],"radiusM":56.6,"source":"osm","ref":"way/176593808"},
+      {"name":"Parque Artigas","center":[-55.217078,-34.374781],"radiusM":50.2,"source":"osm","ref":"way/711872375"},
+      {"name":"Parque Zorrilla de San Martín","center":[-55.230833,-34.38342],"radiusM":29.6,"source":"osm","ref":"way/711869021"},
+      {"name":"Plaza de deportes n°1 Mtro. Fernando Luis Estevez","center":[-55.24743,-34.370154],"radiusM":29.4,"source":"osm","ref":"way/711909949"},
+      {"name":null,"center":[-55.224032,-34.365905],"radiusM":36,"source":"osm","ref":"way/238323868"},
+      {"name":"Plaza Rivera","center":[-55.243033,-34.375655],"radiusM":32,"source":"osm","ref":"way/176548250"},
+      {"name":"Plaza Libertad","center":[-55.238182,-34.377638],"radiusM":32.6,"source":"osm","ref":"way/176541939"}
+    ],
+    "gn-3441684": [
+      {"name":null,"center":[-58.023854,-33.24363],"radiusM":34.9,"source":"osm","ref":"way/194572222"},
+      {"name":"Plaza del Encuentro","center":[-58.022823,-33.243511],"radiusM":31.1,"source":"osm","ref":"way/194572214"},
+      {"name":null,"center":[-58.039626,-33.251683],"radiusM":35.8,"source":"osm","ref":"way/194573222"},
+      {"name":"Plaza Lavalleja","center":[-58.020868,-33.251362],"radiusM":36.1,"source":"osm","ref":"way/194572215"},
+      {"name":"Plaza Artigas","center":[-58.028306,-33.256416],"radiusM":35.9,"source":"osm","ref":"way/194572219"},
+      {"name":"Plaza Independencia","center":[-58.030197,-33.248195],"radiusM":32.2,"source":"osm","ref":"way/190858031"}
+    ],
+    "gn-3441702": [
+      {"name":"Parque Rivera","center":[-54.189655,-32.371941],"radiusM":96.8,"source":"osm","ref":"relation/19399842"},
+      {"name":"Paseo de la India","center":[-54.179796,-32.37452],"radiusM":92.9,"source":"osm","ref":"way/545026636"},
+      {"name":null,"center":[-54.170498,-32.384622],"radiusM":81.3,"source":"osm","ref":"way/639401947"},
+      {"name":"Costanera","center":[-54.176315,-32.377658],"radiusM":36.6,"source":"osm","ref":"way/545026641"},
+      {"name":"Parque Zorrilla","center":[-54.173236,-32.381093],"radiusM":57.7,"source":"osm","ref":"way/545026637"},
+      {"name":"Bosque","center":[-54.172069,-32.383018],"radiusM":72.2,"source":"osm","ref":"way/545026640"},
+      {"name":"Plaza Juan Pablo Segundo","center":[-54.160112,-32.3787],"radiusM":43.5,"source":"osm","ref":"way/639401946"},
+      {"name":"Parque OSE","center":[-54.176514,-32.376521],"radiusM":43.3,"source":"osm","ref":"way/598884702"},
+      {"name":"Plaza Constitución","center":[-54.168693,-32.373626],"radiusM":30.6,"source":"osm","ref":"way/131118808"},
+      {"name":null,"center":[-54.170202,-32.368092],"radiusM":35.4,"source":"osm","ref":"way/255039266"}
+    ],
+    "gn-3441894": [
+      {"name":null,"center":[-54.946674,-34.886331],"radiusM":71.4,"source":"osm","ref":"way/1232465317"},
+      {"name":"Parque La Loma","center":[-54.964598,-34.914184],"radiusM":41.8,"source":"osm","ref":"way/212505091"},
+      {"name":null,"center":[-54.924074,-34.904299],"radiusM":34.8,"source":"osm","ref":"way/1430033299"},
+      {"name":null,"center":[-54.960733,-34.898693],"radiusM":62.5,"source":"osm","ref":"way/228161614"},
+      {"name":"Nelson Mandela","center":[-54.948249,-34.915476],"radiusM":40.4,"source":"osm","ref":"way/227888833"},
+      {"name":null,"center":[-54.961946,-34.899477],"radiusM":47.6,"source":"osm","ref":"way/576080750"},
+      {"name":"Plaza Torre del Vigia","center":[-54.961371,-34.910614],"radiusM":30.4,"source":"osm","ref":"way/178119940"},
+      {"name":null,"center":[-54.960061,-34.914699],"radiusM":29.9,"source":"osm","ref":"way/230914520"},
+      {"name":"Plaza San Fernando","center":[-54.958172,-34.908786],"radiusM":31.5,"source":"osm","ref":"way/181384869"}
+    ],
+    "gn-3442057": [
+      {"name":null,"center":[-56.220575,-34.709591],"radiusM":147.2,"source":"osm","ref":"way/635788148"},
+      {"name":null,"center":[-56.23885,-34.71121],"radiusM":146.1,"source":"osm","ref":"way/945594807"},
+      {"name":null,"center":[-56.231685,-34.709031],"radiusM":142.5,"source":"osm","ref":"way/633961589"},
+      {"name":null,"center":[-56.234888,-34.711759],"radiusM":174.7,"source":"osm","ref":"way/633961587"},
+      {"name":null,"center":[-56.200822,-34.730494],"radiusM":107.9,"source":"osm","ref":"way/256283563"},
+      {"name":null,"center":[-56.211384,-34.7412],"radiusM":40.9,"source":"osm","ref":"way/625793083"},
+      {"name":null,"center":[-56.204935,-34.714555],"radiusM":75.7,"source":"osm","ref":"way/645645762"},
+      {"name":null,"center":[-56.2086,-34.737473],"radiusM":45.8,"source":"osm","ref":"way/625784395"},
+      {"name":null,"center":[-56.19425,-34.724315],"radiusM":69.6,"source":"osm","ref":"way/629973318"},
+      {"name":null,"center":[-56.201456,-34.726887],"radiusM":54.6,"source":"osm","ref":"way/619592937"}
+    ],
+    "gn-3442098": [
+      {"name":null,"center":[-56.236168,-34.762969],"radiusM":89.7,"source":"osm","ref":"way/1568619501"},
+      {"name":null,"center":[-56.226568,-34.746172],"radiusM":88.4,"source":"osm","ref":"way/573669341"},
+      {"name":null,"center":[-56.220498,-34.742317],"radiusM":49.8,"source":"osm","ref":"way/624731697"},
+      {"name":null,"center":[-56.213989,-34.747114],"radiusM":68.3,"source":"osm","ref":"way/624748257"},
+      {"name":null,"center":[-56.221857,-34.76608],"radiusM":47.8,"source":"osm","ref":"way/205235403"},
+      {"name":null,"center":[-56.22464,-34.74891],"radiusM":53.2,"source":"osm","ref":"way/573669340"},
+      {"name":null,"center":[-56.21268,-34.742372],"radiusM":54.3,"source":"osm","ref":"way/624748272"},
+      {"name":null,"center":[-56.217159,-34.746974],"radiusM":41.7,"source":"osm","ref":"way/624731731"},
+      {"name":null,"center":[-56.233791,-34.761936],"radiusM":34.3,"source":"osm","ref":"way/1568618316"}
+    ],
+    "gn-3442568": [
+      {"name":"Parque Roosevelt","center":[-58.316602,-33.114244],"radiusM":38.8,"source":"osm","ref":"way/625738235"},
+      {"name":"Plaza Constitución","center":[-58.313053,-33.116576],"radiusM":38.3,"source":"osm","ref":"way/186713675"},
+      {"name":"Plaza Artigas.","center":[-58.308312,-33.120321],"radiusM":34.7,"source":"osm","ref":"way/186713674"},
+      {"name":"Plaza Risso Canyaso","center":[-58.304438,-33.120819],"radiusM":34.8,"source":"osm","ref":"way/201591106"}
+    ],
+    "gn-3442585": [
+      {"name":"Parque Robaina","center":[-56.202303,-34.094326],"radiusM":150,"source":"osm","ref":"way/467492339"},
+      {"name":"Prado Piedra Alta","center":[-56.20526,-34.098094],"radiusM":31.2,"source":"osm","ref":"way/824400531"},
+      {"name":"Plaza Conde De Floridablanca","center":[-56.232055,-34.099363],"radiusM":30.8,"source":"osm","ref":"way/894737230"},
+      {"name":"Plaza General José Artigas","center":[-56.218598,-34.093841],"radiusM":34.4,"source":"osm","ref":"way/184852764"},
+      {"name":"Plaza de la Bandera","center":[-56.20425,-34.100679],"radiusM":28.2,"source":"osm","ref":"way/239341772"},
+      {"name":"Plaza Asamblea","center":[-56.21475,-34.100954],"radiusM":34.4,"source":"osm","ref":"way/1009556229"}
+    ],
+    "gn-3442727": [
+      {"name":null,"center":[-56.53421,-33.387104],"radiusM":66.4,"source":"osm","ref":"way/538056741"},
+      {"name":"Parque del Bicentenario","center":[-56.529648,-33.383985],"radiusM":37.8,"source":"osm","ref":"way/939386275"},
+      {"name":"Plaza Sarandí","center":[-56.525236,-33.377145],"radiusM":36.8,"source":"osm","ref":"way/201487147"},
+      {"name":"Plaza Independencia","center":[-56.522401,-33.380494],"radiusM":35.2,"source":"osm","ref":"way/184240970"},
+      {"name":null,"center":[-56.522966,-33.367742],"radiusM":32.9,"source":"osm","ref":"way/514236099"}
+    ],
+    "gn-3442750": [
+      {"name":"La Tablada","center":[-58.190389,-33.527918],"radiusM":30.2,"source":"osm","ref":"way/1078537478"},
+      {"name":null,"center":[-58.222701,-33.522153],"radiusM":35.1,"source":"osm","ref":"way/243204818"},
+      {"name":"Plaza Constitución","center":[-58.217073,-33.530126],"radiusM":34.5,"source":"osm","ref":"way/243204819"}
+    ],
+    "gn-3442778": [
+      {"name":null,"center":[-56.354095,-34.786304],"radiusM":39.1,"source":"osm","ref":"way/205235711"}
+    ],
+    "gn-3443013": [
+      {"name":"Parque Ferrando","center":[-57.82896,-34.466858],"radiusM":231.5,"source":"osm","ref":"way/179065822"},
+      {"name":null,"center":[-57.822882,-34.454023],"radiusM":103.3,"source":"osm","ref":"way/692931980"},
+      {"name":"Parque Otto Wulff","center":[-57.840768,-34.456597],"radiusM":103.2,"source":"osm","ref":"way/842481893"},
+      {"name":null,"center":[-57.840989,-34.444565],"radiusM":64.6,"source":"osm","ref":"way/694316491"},
+      {"name":"Parque Municipl AFE","center":[-57.85025,-34.473467],"radiusM":31.6,"source":"osm","ref":"way/265143659"},
+      {"name":null,"center":[-57.819241,-34.449769],"radiusM":76.3,"source":"osm","ref":"way/693004681"},
+      {"name":null,"center":[-57.818494,-34.44746],"radiusM":66.2,"source":"osm","ref":"way/1177756394"},
+      {"name":"Plaza 1° de Mayo","center":[-57.830751,-34.463293],"radiusM":50.4,"source":"osm","ref":"way/215438650"},
+      {"name":null,"center":[-57.820999,-34.458796],"radiusM":29,"source":"osm","ref":"way/692926085"},
+      {"name":null,"center":[-57.845781,-34.454165],"radiusM":42.7,"source":"osm","ref":"way/318106329"}
+    ],
+    "gn-3443341": [
+      {"name":"Parque de pinos Eduardo María Arbeleche Ércoli","center":[-58.290541,-34.013004],"radiusM":159.2,"source":"osm","ref":"way/215636436"},
+      {"name":"Víctor Diego Cairús Gómez","center":[-58.291046,-34.01408],"radiusM":62.3,"source":"osm","ref":"way/1464141400"},
+      {"name":"Plaza Independencia","center":[-58.284067,-33.996968],"radiusM":35.3,"source":"osm","ref":"way/151103648"},
+      {"name":"Plaza Artigas","center":[-58.287863,-33.999104],"radiusM":33.8,"source":"osm","ref":"way/151103646"},
+      {"name":"Plaza Saravia","center":[-58.292533,-33.995646],"radiusM":30.5,"source":"osm","ref":"way/151103650"}
+    ],
+    "gn-3443413": [
+      {"name":null,"center":[-56.269886,-34.526269],"radiusM":70.6,"source":"osm","ref":"way/114731402"},
+      {"name":"Criolla Tradicion Oriental","center":[-56.286313,-34.52593],"radiusM":41.2,"source":"osm","ref":"way/115028088"},
+      {"name":null,"center":[-56.282172,-34.517167],"radiusM":32.2,"source":"osm","ref":"way/115219326"},
+      {"name":"Plaza 18 de julio","center":[-56.28167,-34.524229],"radiusM":31.5,"source":"osm","ref":"way/110270106"}
+    ],
+    "gn-3443758": [
+      {"name":"Paseo 7 de Septiembre","center":[-56.45909,-30.392026],"radiusM":45.1,"source":"osm","ref":"way/446990909"},
+      {"name":null,"center":[-56.454111,-30.389909],"radiusM":34.5,"source":"osm","ref":"way/734588037"},
+      {"name":"Plaza de los Niños","center":[-56.462472,-30.40438],"radiusM":37,"source":"osm","ref":"way/436329295"},
+      {"name":"Plaza Catalá","center":[-56.468828,-30.393513],"radiusM":29.3,"source":"osm","ref":"way/436028609"},
+      {"name":"Plaza Artigas","center":[-56.463719,-30.3984],"radiusM":35.9,"source":"osm","ref":"way/249788919"}
+    ]
+  }
+}

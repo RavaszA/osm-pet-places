@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "country": "JM",
+  "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
+  "cities": {
+    "gn-10400280": [
+      {"name":null,"center":[-77.821418,18.509172],"radiusM":117,"source":"osm","ref":"way/373438961"},
+      {"name":null,"center":[-77.820037,18.506735],"radiusM":66.2,"source":"osm","ref":"way/373438960"},
+      {"name":null,"center":[-77.8168,18.508189],"radiusM":67,"source":"osm","ref":"way/373438959"},
+      {"name":null,"center":[-77.821467,18.517708],"radiusM":51.6,"source":"osm","ref":"way/373474764"},
+      {"name":null,"center":[-77.813436,18.510044],"radiusM":37.7,"source":"osm","ref":"way/373437185"},
+      {"name":null,"center":[-77.81647,18.519594],"radiusM":29.8,"source":"osm","ref":"way/373436575"},
+      {"name":null,"center":[-77.814393,18.506224],"radiusM":34.5,"source":"osm","ref":"way/373437176"},
+      {"name":null,"center":[-77.823951,18.513682],"radiusM":32.8,"source":"osm","ref":"way/373474767"},
+      {"name":null,"center":[-77.815295,18.516766],"radiusM":34.6,"source":"osm","ref":"way/373436581"},
+      {"name":null,"center":[-77.812777,18.516121],"radiusM":32.4,"source":"osm","ref":"way/373436582"}
+    ],
+    "gn-3488465": [
+      {"name":"Greendale Community Centre","center":[-76.944067,18.000598],"radiusM":30,"source":"osm","ref":"way/1355014241"}
+    ],
+    "gn-3488613": [
+      {"name":null,"center":[-78.125225,18.213354],"radiusM":64,"source":"osm","ref":"way/532430357"}
+    ],
+    "gn-3488981": [
+      {"name":"Portmore Resilience Park (Under Construction)","center":[-76.867887,17.972051],"radiusM":140,"source":"osm","ref":"way/601355994"},
+      {"name":"Marlin Avenue","center":[-76.896462,17.954138],"radiusM":43.6,"source":"osm","ref":"way/469633024"},
+      {"name":null,"center":[-76.882627,17.986293],"radiusM":37.6,"source":"osm","ref":"way/353893696"}
+    ],
+    "gn-3489227": [
+      {"name":"Marlie Technology Park","center":[-77.102657,17.9507],"radiusM":47.8,"source":"osm","ref":"way/1286362867"}
+    ],
+    "gn-3489239": [
+      {"name":"Konoko Falls & Park","center":[-77.105802,18.397894],"radiusM":54,"source":"osm","ref":"way/749075792"},
+      {"name":"Turtle River Park","center":[-77.105687,18.405793],"radiusM":37,"source":"osm","ref":"way/369125334"},
+      {"name":"Oceans On The Ridge","center":[-77.11085,18.400916],"radiusM":46.2,"source":"osm","ref":"way/748867280"},
+      {"name":null,"center":[-77.105241,18.409603],"radiusM":30.9,"source":"osm","ref":"way/373533622"}
+    ],
+    "gn-3489460": [
+      {"name":null,"center":[-77.926487,18.458992],"radiusM":81.1,"source":"osm","ref":"way/1258457816"},
+      {"name":null,"center":[-77.916908,18.452867],"radiusM":91.2,"source":"osm","ref":"way/1258457864"},
+      {"name":"Harmony Beach Park","center":[-77.92551,18.476227],"radiusM":77.1,"source":"osm","ref":"way/373357533"},
+      {"name":"Fairview Park","center":[-77.924918,18.454105],"radiusM":36,"source":"osm","ref":"way/1298130461"},
+      {"name":null,"center":[-77.917033,18.482924],"radiusM":70.9,"source":"osm","ref":"way/1259087923"},
+      {"name":null,"center":[-77.922711,18.459303],"radiusM":58.6,"source":"osm","ref":"way/1255032642"},
+      {"name":null,"center":[-77.92299,18.456126],"radiusM":75.8,"source":"osm","ref":"way/1258457899"},
+      {"name":"The Catherine Hall Entertainment Center","center":[-77.927053,18.462555],"radiusM":76.5,"source":"osm","ref":"way/307598974"},
+      {"name":"The Howard Cooke Park","center":[-77.927814,18.460889],"radiusM":85,"source":"osm","ref":"way/307599370"},
+      {"name":null,"center":[-77.914763,18.45317],"radiusM":61.8,"source":"osm","ref":"way/1259085991"}
+    ],
+    "gn-3489523": [],
+    "gn-3489577": [
+      {"name":"Brooks Park","center":[-77.516679,18.0413],"radiusM":80.1,"source":"osm","ref":"way/178782528"}
+    ],
+    "gn-3489760": [],
+    "gn-3489854": [
+      {"name":"Hope Royal Botanical Gardens","center":[-76.750484,18.02239],"radiusM":156.7,"source":"osm","ref":"way/64297037"},
+      {"name":null,"center":[-76.788451,17.935271],"radiusM":43.2,"source":"osm","ref":"way/1203407071"},
+      {"name":"National Heroes Park","center":[-76.789583,17.982803],"radiusM":82.5,"source":"osm","ref":"way/28048272"},
+      {"name":null,"center":[-76.7745,17.933399],"radiusM":71.6,"source":"osm","ref":"way/262203362"},
+      {"name":null,"center":[-76.793177,17.938716],"radiusM":56.3,"source":"osm","ref":"way/262203351"},
+      {"name":null,"center":[-76.742735,17.99817],"radiusM":80.6,"source":"osm","ref":"way/1150558083"},
+      {"name":null,"center":[-76.787537,17.936523],"radiusM":56.2,"source":"osm","ref":"way/262203355"},
+      {"name":"UWI (Mona) Garden & Ruins","center":[-76.748746,18.002956],"radiusM":76.5,"source":"osm","ref":"way/1049141740"},
+      {"name":null,"center":[-76.783161,17.934859],"radiusM":56.2,"source":"osm","ref":"way/262203354"}
+    ],
+    "gn-3490165": [
+      {"name":null,"center":[-76.782092,18.022172],"radiusM":164.4,"source":"osm","ref":"way/262243876"},
+      {"name":null,"center":[-76.789751,18.015084],"radiusM":50.2,"source":"osm","ref":"way/262243853"},
+      {"name":"Emancipation Park","center":[-76.789643,18.0028],"radiusM":71.5,"source":"osm","ref":"way/173106442"},
+      {"name":null,"center":[-76.814164,18.016599],"radiusM":31.6,"source":"osm","ref":"way/221244038"},
+      {"name":null,"center":[-76.786341,18.01691],"radiusM":41.3,"source":"osm","ref":"way/262244213"}
+    ]
+  }
+}
