@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "US",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -15285,7 +15285,18 @@
       {"name":"Garbutt Park","center":[-83.138817,42.44688],"radiusM":31.4,"source":"osm","ref":"way/554336192"},
       {"name":"Mack-Rowe Park","center":[-83.154888,42.450573],"radiusM":44.6,"source":"osm","ref":"way/648740998"}
     ],
-    "gn-4992982": [],
+    "gn-4992982": [
+      {"name":"Thread Lake Park","center":[-83.67176,42.99531],"radiusM":73,"source":"osm","ref":"way/670848308"},
+      {"name":"Happy Hollow Nature Area","center":[-83.699646,43.002618],"radiusM":96.5,"source":"osm","ref":"way/646588319"},
+      {"name":"Lincoln Park","center":[-83.699583,42.994069],"radiusM":190.1,"source":"osm","ref":"way/399684136"},
+      {"name":"Chevy Commons","center":[-83.704846,43.012548],"radiusM":97.3,"source":"osm","ref":"way/675491138"},
+      {"name":"Kearsley Park","center":[-83.675942,43.031044],"radiusM":76.7,"source":"osm","ref":"way/609386593"},
+      {"name":"Pierce Park","center":[-83.658763,43.014046],"radiusM":130.2,"source":"osm","ref":"way/293902562"},
+      {"name":"Vietnam Veterans Memorial Park","center":[-83.68256,43.033031],"radiusM":31.5,"source":"osm","ref":"way/609386591"},
+      {"name":"Applewood Estate","center":[-83.67336,43.022959],"radiusM":66.4,"source":"osm","ref":"way/626778715"},
+      {"name":null,"center":[-83.676121,43.020173],"radiusM":81.2,"source":"osm","ref":"way/609547039"},
+      {"name":"Cronin Derby Downs","center":[-83.697493,43.000834],"radiusM":88.6,"source":"osm","ref":"way/609364420"}
+    ],
     "gn-4993125": [
       {"name":"Chief Hazy Cloud Park","center":[-85.499895,42.97032],"radiusM":330.7,"source":"osm","ref":"way/533015661"},
       {"name":"Grand River Nature Area","center":[-85.472473,42.950464],"radiusM":192.1,"source":"osm","ref":"relation/16178964"},
@@ -15487,7 +15498,18 @@
       {"name":"Gluski Park","center":[-87.385353,46.554111],"radiusM":35.6,"source":"osm","ref":"way/1562227311"},
       {"name":"Hurley Field","center":[-87.400245,46.533577],"radiusM":29,"source":"osm","ref":"way/588785616"}
     ],
-    "gn-5001929": [],
+    "gn-5001929": [
+      {"name":"Chippewa Nature Center","center":[-84.25517,43.602835],"radiusM":162.6,"source":"osm","ref":"way/533946334"},
+      {"name":"Dow Gardens","center":[-84.252115,43.622823],"radiusM":64.7,"source":"osm","ref":"way/319472853"},
+      {"name":"Saint Charles Park","center":[-84.251283,43.607184],"radiusM":64.8,"source":"osm","ref":"way/321740952"},
+      {"name":"Fournie Park","center":[-84.218123,43.611819],"radiusM":32.8,"source":"osm","ref":"way/220505509"},
+      {"name":"Emerson Park","center":[-84.256782,43.619731],"radiusM":60.5,"source":"osm","ref":"way/319474690"},
+      {"name":"Smithfield Park","center":[-84.244306,43.607319],"radiusM":49.6,"source":"osm","ref":"relation/16068180"},
+      {"name":"Towsley Dike Park","center":[-84.248652,43.608485],"radiusM":86.4,"source":"osm","ref":"way/339254016"},
+      {"name":"Central Park","center":[-84.22932,43.619663],"radiusM":76.1,"source":"osm","ref":"way/311054404"},
+      {"name":"Chippewassee Park","center":[-84.252074,43.611519],"radiusM":123.4,"source":"osm","ref":"way/321739596"},
+      {"name":null,"center":[-84.248236,43.600946],"radiusM":37.7,"source":"osm","ref":"relation/16068183"}
+    ],
     "gn-5002344": [
       {"name":"Wm. C. Sterling State Park","center":[-83.372322,41.910693],"radiusM":176.5,"source":"osm","ref":"way/457695850"},
       {"name":"River Raisin National Battlefield Park","center":[-83.375827,41.913068],"radiusM":162.4,"source":"osm","ref":"way/399114526"},
