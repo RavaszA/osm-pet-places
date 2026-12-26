@@ -148,7 +148,7 @@ The numbers are in `parks/params.json`.
   The output is deterministic; `version` only increases when the content changes.
 - `parks/out/<COUNTRY>.html` - a standalone spot-check map (Leaflet + OpenStreetMap tiles) with the smallest and the tightest circles listed.
 
-**Summary.** The merge writes, to the log and to the run's summary page, the circles before and after per country, the number of cities without a circle and the cities that hit the statement timeout. A run that would leave a country with less than half of its circles stops, unless the `allow-shrink` box is ticked.
+**Summary.** The merge writes, to the log and to the run's summary page, the circles before and after per country, the number of cities without a circle, the cities that hit the statement timeout, the cities with a broken or contradicting coastline (with the circles they end up with) and the cities that lost all their circles (at most 50 names per country in the last two lists). A run that would leave a country with less than half of its circles stops, unless the `allow-shrink` box is ticked.
 
 **Cleaning.** Before the per-city limit, the merge (full runs and `cities` patches alike) removes two kinds of circles, so a city can end up with fewer of them; the file format does not change:
 

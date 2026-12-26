@@ -242,7 +242,7 @@ test('merge summary: before and after, empty and timed-out cities; written to GI
   const stopped = run();
   assert.equal(stopped.status, 1);
   assert.match(stopped.stderr, /less than half/);
-  assert.match(readFileSync(summary, 'utf-8'), /\| HU \(FAILED, not written\) \| 3 \| 3 \| 1 \| 1 \|/);
+  assert.match(readFileSync(summary, 'utf-8'), /\| HU \(FAILED, not written\) \| 3 \| 3 \| 1 \| 1 \| 0 \| 0 \|/);
   writeFileSync(summary, '');
   const ok = run('--allow-shrink');
   assert.equal(ok.status, 0, ok.stderr);
@@ -256,6 +256,43 @@ test('partial-run log: at most 40 circles per city, with the number of all', asy
   const build = await loadBuild(t); if (!build) return;
   const lines = build.circleLogLines('x', Array.from({ length: 45 }, (_, i) => circle(`way/${i + 1}`, 1000 + i, [19, 47], 'N')));
   assert.equal(lines.length, 41);
-  assert.match(lines[0], /45 candidate circles, the 40 largest areas/);
+  assert.match(lines[0], /45 candidate circles, the 40 largest areas \(sea pieces 0, broken coastline 0\)/);
+  assert.match(build.circleLogLines('x', [], { seaPieces: 3, seaConflicts: 1 })[0], /sea pieces 3, broken coastline 1/);
   assert.match(lines[1], /way\/45 "N" center 47,19 \(lat,lon\) radius 50 m area 1044 m2/);
+});
+
+test('merge summary: cities with a broken coastline (those left empty first, only the affected parts) and cities that lost all circles', async (t) => {
+  const build = await loadBuild(t); if (!build) return;
+  const dir = mkdtempSync(path.join(tmpdir(), 'parks-broken-'));
+  for (const d of ['parts', 'cities', 'data']) mkdirSync(path.join(dir, d));
+  const ids = ['a-kept', 'b-empty', 'c-lost', 'd-fine', 'e-new'];
+  writeFileSync(path.join(dir, 'cities', 'HU.json'), JSON.stringify(ids.map((id, i) => [id, i, 0, 2500])));
+  writeFileSync(path.join(dir, 'params.json'), JSON.stringify(PARAMS));
+  const old = (i) => [{ name: null, center: [i, 0], radiusM: 30, source: 'osm', ref: `way/${i + 1}` }];
+  writeFileSync(path.join(dir, 'data', 'HU.json'), JSON.stringify({ version: 1, country: 'HU', source: 's', cities: { 'a-kept': old(0), 'b-empty': old(1), 'c-lost': old(2), 'd-fine': old(3), 'e-new': [] } }));
+  const city = (circles, seaConflicts) => ({ circles, stats: seaConflicts === undefined ? {} : { seaPieces: 2, seaConflicts } });
+  const part = (name, cs) => writeFileSync(path.join(dir, 'parts', `${name}.json`), JSON.stringify({ region: `r/${name}`, country: 'HU', cities: cs }));
+  part('one', { 'a-kept': city([], 2), 'b-empty': city([], 1), 'c-lost': city([], 0), 'd-fine': city([circle('way/4', 9000, [3, 0])]), 'e-new': city([]) });
+  part('two', { 'a-kept': city([circle('way/1', 9000, [0, 0])], 0) });
+  const summary = path.join(dir, 'summary.md');
+  const run = spawnSync('node', [path.join(ROOT, 'parks/scripts/build-parks.mjs'), '--merge', '--parts-dir', path.join(dir, 'parts'), '--cities-dir', path.join(dir, 'cities'),
+    '--data-dir', path.join(dir, 'data'), '--out-dir', path.join(dir, 'out'), '--params', path.join(dir, 'params.json'), '--allow-shrink'], { encoding: 'utf-8', env: { ...process.env, GITHUB_STEP_SUMMARY: summary } });
+  assert.equal(run.status, 0, run.stderr);
+  const text = readFileSync(summary, 'utf-8');
+  assert.match(text, /\| HU \| 4 \| 2 \| 3 \| 0 \| 2 \| 2 \|/);
+  assert.match(text, /- HU: 2, without a circle 1\n  - \*\*b-empty: 0 circles\*\* - r\/one \(1\)\n  - a-kept: 1 circles - r\/one \(2\)\n/);
+  assert.match(text, /Cities that lost all circles:\n- HU: 2\n  - b-empty, c-lost\n/);
+});
+
+test('merge summary: the two city lists are cut to the limit, the numbers stay complete', async (t) => {
+  const build = await loadBuild(t); if (!build) return;
+  const ids = Array.from({ length: 7 }, (_, i) => `c${i}`);
+  const broken = build.brokenCoastCities([{ region: 'r', cities: Object.fromEntries(ids.map((id) => [id, { circles: [], stats: { seaConflicts: 1 } }])) }], { c6: [1] });
+  assert.equal(broken.at(-1).id, 'c6', 'a city with circles comes after the empty ones');
+  const text = build.mergeSummary([{ country: 'HU', before: 9, after: 1, empty: 6, timedOut: [], broken, lost: ids }], 5);
+  assert.match(text, /\| HU \| 9 \| 1 \| 6 \| 0 \| 7 \| 7 \|/);
+  assert.match(text, /- HU: 7, without a circle 6/);
+  assert.equal(text.match(/\*\*c\d: 0 circles/g).length, 5);
+  assert.match(text, /  - c0, c1, c2, c3, c4\n  - \.\.\. and 2 more/);
+  assert.equal(text.match(/and 2 more/g).length, 2);
 });

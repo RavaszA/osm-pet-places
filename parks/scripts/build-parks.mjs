@@ -17,7 +17,7 @@
 //     --city-seq-dir keeps the per-city GeoJSON sequences (<id>.geojsonseq) for checks. (--batch and --strategy of the former extract-based version are ignored.)
 //  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html. Per country, in this order: a city in several parts gets the union of their circles (a part in which the city
 //     timed out adds nothing and does not remove the circles of another part), a green area shared by cities stays with the nearest one, the cleaning, then the maxPerCity largest per city,
-//     then unique names. The summary (circles before / after per country, empty cities, timed-out cities) is logged and appended to GITHUB_STEP_SUMMARY when that is set.
+//     then unique names. The summary (circles before / after per country, empty cities, timed-out cities, cities with a broken coastline, cities that lost all circles) is logged and appended to GITHUB_STEP_SUMMARY when that is set.
 //     node parks/scripts/build-parks.mjs --merge --parts-dir work/parts [--data-dir parks/data] [--out-dir parks/out] [--countries HU,GB] [--allow-shrink] [--patch] [--exclude-file scripts/parks-exclude.json]
 //     Both paths (full and --patch) end with the cleaning of parks-lib.mjs cleanParks: the refs of the exclusion list are dropped and one circle per centre is kept within a city.
 //     --patch: the parts hold only some cities (a --only run): ONLY those cities are replaced in the EXISTING data/<COUNTRY>.json, every other city stays byte for byte (unless the cleaning removes a circle of it, e.g. after a new exclusion);
@@ -99,8 +99,9 @@ export async function* osmiumExportLines(pbf, spawnFn = spawn) {
 const LOG_CIRCLES = 40;
 
 /** The log lines of a city's circles for a partial run (largest area first, as the part lists them). */
-export function circleLogLines(cityId, circles, max = LOG_CIRCLES) {
-  const head = `  city ${cityId}: ${circles.length} candidate circles${circles.length > max ? `, the ${max} largest areas` : ''}:`;
+export function circleLogLines(cityId, circles, stats = {}, max = LOG_CIRCLES) {
+  const sea = `sea pieces ${stats.seaPieces ?? 0}, broken coastline ${stats.seaConflicts ?? 0}`;
+  const head = `  city ${cityId}: ${circles.length} candidate circles${circles.length > max ? `, the ${max} largest areas` : ''} (${sea}):`;
   return [head, ...[...circles].sort((a, b) => b.areaM2 - a.areaM2 || (a.ref < b.ref ? -1 : 1)).slice(0, max)
     .map((c) => `    ${c.ref} ${JSON.stringify(c.name)} center ${c.center[1]},${c.center[0]} (lat,lon) radius ${c.radiusM} m area ${c.areaM2} m2`)];
 }
@@ -186,7 +187,7 @@ async function regionMode(args) {
     let n = 0;
     for (const city of cities) {
       result[city.id] = await processCity({ client, city, params, citySeqDir: args['city-seq-dir'], statementTimeoutMs });
-      if (args.only) console.log(circleLogLines(city.id, result[city.id].circles).join('\n'));
+      if (args.only) console.log(circleLogLines(city.id, result[city.id].circles, result[city.id].stats).join('\n'));
       if (++n % 10 === 0 || n === cities.length) console.log(`  ${n}/${cities.length} cities done; ${resourceLine(workDir)}`);
     }
   } finally {
@@ -257,7 +258,9 @@ export function buildCountry({ country, parts, cities, params, dataDir, outDir, 
   const file = buildCountryFile(existing, country, byCity);
   const count = (f) => Object.values(f.cities).reduce((n, l) => n + l.length, 0);
   if (!allowShrink && existing && count(existing) > 0 && count(file) * 2 < count(existing)) {
-    throw new Error(`${country}: the new file (${count(file)} circles) is less than half of the existing one (${count(existing)}) - the input is probably incomplete (all parts of a country must be processed in ONE run). If the shrink is intended: --allow-shrink.`);
+    const err = new Error(`${country}: the new file (${count(file)} circles) is less than half of the existing one (${count(existing)}) - the input is probably incomplete (all parts of a country must be processed in ONE run). If the shrink is intended: --allow-shrink.`);
+    err.computedFile = file; // for the summary of the run
+    throw err;
   }
   const text = renderCountryFile(file);
   const stats = Object.fromEntries(SUM_KEYS.map((k) => [k, 0]));
@@ -281,20 +284,55 @@ export function buildCountry({ country, parts, cities, params, dataDir, outDir, 
   return { file, text, stats, dataFile, spot, removedRefs: cleaned.removedRefs };
 }
 
-/** The summary of a merge run (Markdown): circles before and after per country, empty cities and timed-out cities. */
-export function mergeSummary(rows) {
-  const sum = (k) => rows.reduce((n, r) => n + r[k], 0);
-  const out = ['## Parks merge', '', '| Country | Circles before | Circles after | Empty cities | Timed-out cities |', '|---|---:|---:|---:|---:|',
-    ...rows.map((r) => `| ${r.country} | ${r.before} | ${r.after} | ${r.empty} | ${r.timedOut.length} |`),
-    `| **Total** | ${sum('before')} | ${sum('after')} | ${sum('empty')} | ${rows.reduce((n, r) => n + r.timedOut.length, 0)} |`, ''];
+const SUMMARY_LIST = 50;
+const byId = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+
+/**
+ * The cities whose coastline was contradicting or broken in some part (that piece counted as sea), with the circles the merge leaves them; those left without one first.
+ * @returns { id, circles, regions: { region, pieces }[] }[] the regions are only those with the problem
+ */
+export function brokenCoastCities(parts, byCity) {
+  const found = new Map();
+  for (const p of parts) for (const [id, v] of Object.entries(p.cities)) {
+    if (!(v.stats?.seaConflicts > 0)) continue;
+    if (!found.has(id)) found.set(id, []);
+    found.get(id).push({ region: p.region, pieces: v.stats.seaConflicts });
+  }
+  return [...found].map(([id, regions]) => ({ id, circles: byCity[id]?.length ?? 0, regions: regions.sort((a, b) => byId(a.region, b.region)) }))
+    .sort((a, b) => Number(a.circles > 0) - Number(b.circles > 0) || byId(a.id, b.id));
+}
+
+/**
+ * The summary of a merge run (Markdown): circles before and after per country, empty cities, timed-out cities, cities with a broken coastline and cities that lost every circle.
+ * The two last lists name at most `max` cities per country; the numbers are always complete.
+ * @param rows [{ country, before, after, empty, timedOut: string[], broken: ReturnType<brokenCoastCities>, lost: string[] }]
+ */
+export function mergeSummary(rows, max = SUMMARY_LIST) {
+  const sum = (f) => rows.reduce((n, r) => n + f(r), 0);
+  const out = ['## Parks merge', '', '| Country | Circles before | Circles after | Empty cities | Timed-out cities | Broken coastline | Lost all circles |', '|---|---:|---:|---:|---:|---:|---:|',
+    ...rows.map((r) => `| ${r.country} | ${r.before} | ${r.after} | ${r.empty} | ${r.timedOut.length} | ${r.broken.length} | ${r.lost.length} |`),
+    `| **Total** | ${sum((r) => r.before)} | ${sum((r) => r.after)} | ${sum((r) => r.empty)} | ${sum((r) => r.timedOut.length)} | ${sum((r) => r.broken.length)} | ${sum((r) => r.lost.length)} |`, ''];
   const late = rows.filter((r) => r.timedOut.length);
   out.push(late.length ? 'Timed-out cities:' : 'No city hit the statement timeout.', ...late.map((r) => `- ${r.country}: ${r.timedOut.join(', ')}`), '');
+  const more = (list) => (list.length > max ? [`  - ... and ${list.length - max} more`] : []);
+  const broken = rows.filter((r) => r.broken.length);
+  out.push(broken.length ? 'Cities with a broken coastline (a piece counted as sea):' : 'No city had a broken coastline.',
+    ...broken.flatMap((r) => [`- ${r.country}: ${r.broken.length}, without a circle ${r.broken.filter((c) => c.circles === 0).length}`,
+      ...r.broken.slice(0, max).map((c) => {
+        const where = c.regions.map((x) => `${x.region} (${x.pieces})`).join(', ');
+        return c.circles === 0 ? `  - **${c.id}: 0 circles** - ${where}` : `  - ${c.id}: ${c.circles} circles - ${where}`;
+      }),
+      ...more(r.broken)]), '');
+  const lost = rows.filter((r) => r.lost.length);
+  out.push(lost.length ? 'Cities that lost all circles:' : 'No city lost all its circles.',
+    ...lost.flatMap((r) => [`- ${r.country}: ${r.lost.length}`, `  - ${r.lost.slice(0, max).join(', ')}`, ...more(r.lost)]), '');
   return out.join('\n');
 }
 
-/** Circle count and the number of listed cities without a circle, of a country's data file (null file: nothing). */
-function fileCounts(dataFile, cities) {
-  const data = existsSync(dataFile) ? JSON.parse(readFileSync(dataFile, 'utf-8')) : null;
+const readData = (dataFile) => (existsSync(dataFile) ? JSON.parse(readFileSync(dataFile, 'utf-8')) : null);
+
+/** Circle count and the number of listed cities without a circle, of a country's data (null: nothing). */
+function dataCounts(data, cities) {
   return { circles: data ? Object.values(data.cities).reduce((n, l) => n + l.length, 0) : 0, empty: cities.filter((c) => !data?.cities[c.id]?.length).length };
 }
 
@@ -321,13 +359,20 @@ function mergeMode(args) {
       if (only && !only.has(country)) continue;
       const cities = parseCityList(JSON.parse(readFileSync(path.join(citiesDir, `${country}.json`), 'utf-8')));
       const dataFile = path.join(dataDir, `${country}.json`);
-      const before = fileCounts(dataFile, cities).circles;
+      const old = readData(dataFile);
+      const before = dataCounts(old, cities).circles;
       const timedOut = [...new Set(parts.flatMap((p) => Object.entries(p.cities).filter(([, v]) => v.stats?.timeout).map(([id]) => id)))].sort();
-      const record = (note = '') => { const now = fileCounts(dataFile, cities); summary.push({ country: `${country}${note}`, before, after: now.circles, empty: now.empty, timedOut }); };
+      // computed: what the merge made (also when it was not written); the two lists are about that
+      const record = (computed, note = '') => {
+        const now = dataCounts(readData(dataFile), cities);
+        const byCity = (computed ?? old)?.cities ?? {};
+        const lost = cities.map((c) => c.id).filter((id) => old?.cities[id]?.length && !byCity[id]?.length).sort(byId);
+        summary.push({ country: `${country}${note}`, before, after: now.circles, empty: now.empty, timedOut, broken: brokenCoastCities(parts, byCity), lost });
+      };
       let r;
       try { r = buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink: args['allow-shrink'] === true, patch: args.patch === true, excludeRefs }); }
-      catch (err) { record(' (FAILED, not written)'); throw err; }
-      record();
+      catch (err) { record(err.computedFile, ' (FAILED, not written)'); throw err; }
+      record(r?.file);
       if (!r) { console.log(`${country}: no city of this country in the parts - files unchanged.`); continue; }
       const s = r.stats;
       for (const ref of r.removedRefs) removedRefs.add(ref);
