@@ -130,11 +130,14 @@ public green areas, away from roads, water, railways, schools, playgrounds, fore
 | Input | OSM tags |
 |---|---|
 | Green areas | `leisure=park`, `garden`, `recreation_ground`, `common`, `nature_reserve`, `dog_park`; `landuse=recreation_ground`, `village_green`, `grass`, `meadow` (not with `access=private` / `no`) |
-| Excluded features | `natural=water`; `natural=wetland`; the sea (from `natural=coastline`, see below); any `waterway`; `highway` except `footway`, `path`, `cycleway`, `pedestrian`, `track`; any `railway`; `amenity=school` / `kindergarten`; `leisure=playground`; `landuse=forest`, `natural=wood`; anything with `access=private` / `no` |
+| Excluded features | `natural=water`; `natural=wetland`; the sea (water polygons, see below); `natural=coastline`; any `waterway`; `highway` except `footway`, `path`, `cycleway`, `pedestrian`, `track`; any `railway`; `amenity=school` / `kindergarten`; `leisure=playground`; `landuse=forest`, `natural=wood`; anything with `access=private` / `no` |
 
 Roads, railways and waterways count as lines (a closed ring road is a ring, not a filled area); water, forests, schools and the like count as areas.
-**Sea.** OSM has no area for the sea, only the coastline, drawn with the land on its left and the water on its right. Per city the coastline and the edge of the loaded box cut the box into pieces; a piece on the water side is excluded like any water
-(the coastline itself is a line: the inside of an island is land). A piece that the coastline directions contradict (for example a gap in the line) counts as sea and is logged. A box without a coastline is not affected.
+
+**Sea.** OSM has no area for the sea, only the coastline, and a regional extract holds only its own part of it. The sea therefore comes from the world-wide
+[water polygons](https://osmdata.openstreetmap.de/data/water-polygons.html) (`water-polygons-split-4326.zip`, made from the OSM coastline, © OpenStreetMap contributors, ODbL).
+The `plan` job downloads them once per run; each build job loads the part near its cities (`--sea`) and stops if the file is missing or unreadable. The sea is excluded and buffered like any water,
+and the coastline of the extract is excluded as a line.
 
 Excluding features are cut to the loaded box before they are buffered, so a huge lake or reserve costs no more than its part near the city. Every excluding feature is buffered by `exclusionBufferM`; the circle is the maximum inscribed circle of what is left of a green area
 (computed with PostGIS on a throw-away database). Areas smaller than `minAreaM2` and circles smaller than `minRadiusM` are dropped; at most
@@ -148,7 +151,7 @@ The numbers are in `parks/params.json`.
   The output is deterministic; `version` only increases when the content changes.
 - `parks/out/<COUNTRY>.html` - a standalone spot-check map (Leaflet + OpenStreetMap tiles) with the smallest and the tightest circles listed.
 
-**Summary.** The merge writes, to the log and to the run's summary page, the circles before and after per country, the number of cities without a circle, the cities that hit the statement timeout, the cities with a broken or contradicting coastline (with the circles they end up with) and the cities that lost all their circles (at most 50 names per country in the last two lists). A run that would leave a country with less than half of its circles stops, unless the `allow-shrink` box is ticked.
+**Summary.** The merge writes, to the log and to the run's summary page, the circles before and after per country, the number of cities without a circle, the cities that hit the statement timeout and the cities that lost all their circles (at most 50 names per country in the last list). A run that would leave a country with less than half of its circles stops, unless the `allow-shrink` box is ticked.
 
 **Cleaning.** Before the per-city limit, the merge (full runs and `cities` patches alike) removes two kinds of circles, so a city can end up with fewer of them; the file format does not change:
 
@@ -177,16 +180,16 @@ the `americas` and `rest` groups add 165 countries (the largest IN 3,743, US 3,1
 (radius + `exclusionBufferM`) meets the bounding box in the header of the downloaded file (`osmium fileinfo -j`; a header without a bounding box is an error). A city near a border is computed in the parts on both sides; the merge
 takes the union of the circles of all parts (one per `ref`, the larger radius wins), then continues as described above. A city that hits the statement timeout in one part adds nothing from that part (a warning names it)
 and does not remove the circles of another part. A city that hits the timeout also has its five features with the most points logged. If a job has more cities than the limit of its country and no shard, the build logs a warning.
-Locally (needs `osmium`, the Node dependency of `parks/package.json` and a PostGIS database whose name contains `scratch`, `tmp`, `temp` or `parks`):
+Locally (needs `osmium`, `ogr2ogr` / `ogrinfo` from `gdal-bin`, the water polygons file, the Node dependency of `parks/package.json` and a PostGIS database whose name contains `scratch`, `tmp`, `temp` or `parks`):
 
 ```sh
 npm ci --prefix parks
-node parks/scripts/build-parks.mjs --region europe/hungary --index index-v1.json --pbf hungary-latest.osm.pbf --parts-dir work/parts --pg-url postgres://user:pass@localhost/parks_scratch
+node parks/scripts/build-parks.mjs --region europe/hungary --index index-v1.json --pbf hungary-latest.osm.pbf --sea water-polygons-split-4326.zip --parts-dir work/parts --pg-url postgres://user:pass@localhost/parks_scratch
 node parks/scripts/build-parks.mjs --merge --parts-dir work/parts
 ```
 
 Tests: `node --test test/*.test.mjs` (the parks tests that import `build-parks.mjs` need `npm ci --prefix parks`; they are skipped without it). The geometry tests of `test/parks-geo.test.mjs` also need PostGIS: set `PARKS_TEST_DATABASE_URL` to a scratch database, otherwise they are skipped.
-`parks/scripts/make-sample.mjs` writes a small synthetic OSM file (invented geometry) for trying the pipeline without a download.
+`--no-sea` replaces `--sea` for a local trial without the sea. `parks/scripts/make-sample.mjs` writes a small synthetic OSM file (invented geometry, and with `--sea-out` a matching sea file) for trying the pipeline without a download.
 The scripts `parks/scripts/*.mjs` use only `scripts/pet-places-lib.mjs` (region index parsing) besides Node.js built-ins and `pg`.
 
 ## Hiking trails

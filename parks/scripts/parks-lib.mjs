@@ -6,7 +6,7 @@
 // No other geometry library is used.
 // Data: (c) OpenStreetMap contributors, ODbL - the output is a derived database.
 import { spawnSync } from 'node:child_process';
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, mkdtempSync, rmSync } from 'node:fs';
 import path from 'node:path';
 
 export const ODBL_NOTICE = 'Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)';
@@ -28,7 +28,7 @@ export const OSMIUM_FILTERS = [
   `nwr/leisure=${PARK_TAGS.leisure.join(',')}`,
   `nwr/landuse=${[...PARK_TAGS.landuse, ...FOREST_TAGS.landuse].join(',')}`,
   `nwr/natural=water,wetland,${FOREST_TAGS.natural.join(',')}`,
-  'w/natural=coastline', // the sea has no area in OSM: it is derived from the coastline (see computeCircles)
+  'w/natural=coastline', // the shore line; the sea itself comes from the water polygons (see loadSea)
   'nwr/waterway',
   'w/highway',
   'nwr/railway',
@@ -272,6 +272,110 @@ export async function featureLinesInBox(client, box) {
   return r.rows.map((x) => `{"id":${JSON.stringify(x.id)},"properties":${x.props},"geometry":${x.g}}`);
 }
 
+// ---------- the sea ----------
+// OSM has no area for the sea, only the coastline, and a regional extract holds only its own part of it. The sea therefore comes from the world-wide water polygons
+// that are made from the OSM coastline (https://osmdata.openstreetmap.de, split version, EPSG:4326, ODbL): a file given to every build job.
+
+export const SEA_TABLE = 'osm_sea';
+export const SEA_TILE_VERTICES = 255;
+const SEA_CELL_DEG = 10;
+
+/** A box that reaches over the 180th meridian as its two halves within [-180, 180]; any other box as it is. */
+export function splitBoxAtMeridian([w, s, e, n]) {
+  if (w < -180) return [[w + 360, s, 180, n], [-180, s, e, n]];
+  if (e > 180) return [[w, s, 180, n], [-180, s, e - 360, n]];
+  return [[w, s, e, n]];
+}
+
+/** The boxes of a job grouped into the bounding boxes of 10 degree cells: the file is read for these instead of for one box around a scattered city list. */
+export function seaLoadBoxes(boxes) {
+  const cells = new Map();
+  for (const [w, s, e, n] of boxes.flatMap(splitBoxAtMeridian)) {
+    const key = `${Math.floor((w + e) / 2 / SEA_CELL_DEG)},${Math.floor((s + n) / 2 / SEA_CELL_DEG)}`;
+    const c = cells.get(key);
+    cells.set(key, c ? [Math.min(c[0], w), Math.min(c[1], s), Math.max(c[2], e), Math.max(c[3], n)] : [w, s, e, n]);
+  }
+  return [...cells.values()];
+}
+
+/** A postgres:// URL as the key=value string of ogr2ogr (GDAL appends its own keys to it) and the password, which goes by environment variable. */
+export function ogrPgTarget(pgUrl) {
+  const u = new URL(pgUrl);
+  const quote = (v) => `'${String(v).replace(/[\\']/g, '\\$&')}'`;
+  const keys = { host: u.hostname, port: u.port, dbname: decodeURIComponent(u.pathname.slice(1)), user: decodeURIComponent(u.username) };
+  return { dsn: `PG:${Object.entries(keys).filter(([, v]) => v !== '').map(([k, v]) => `${k}=${quote(v)}`).join(' ')}`, env: u.password ? { PGPASSWORD: decodeURIComponent(u.password) } : {} };
+}
+
+/** Runs a GDAL or unzip command; a missing program, a failure or an "ERROR" line of GDAL (it does not always set the exit code) is an error. @returns stdout */
+function runTool(cmd, args, run, env = {}) {
+  const r = run(cmd, args, { encoding: 'utf-8', maxBuffer: 64 * 1024 * 1024, env: { ...process.env, ...env } });
+  if (r.error?.code === 'ENOENT') throw new Error(`${cmd} was not found. Install: apt-get install -y ${cmd === 'unzip' ? 'unzip' : 'gdal-bin'}`);
+  if (r.error) throw r.error;
+  const stderr = String(r.stderr ?? '').trim();
+  if (r.status !== 0 || /^ERROR\b/m.test(stderr)) throw new Error(`${cmd} failed (exit code ${r.status}): ${stderr.slice(0, 1000)}`);
+  return String(r.stdout ?? '');
+}
+
+function findVectorFile(dir) {
+  const found = readdirSync(dir, { recursive: true }).map(String).filter((f) => /\.(shp|gpkg)$/i.test(f)).sort();
+  if (found.length !== 1) throw new Error(`The sea archive must hold exactly one .shp or .gpkg file, found ${found.length}.`);
+  return path.join(dir, found[0]);
+}
+
+/**
+ * Loads the water polygons that meet the boxes of the job's cities ONCE into an unlogged, indexed table of the scratch database, cut into small pieces.
+ * `file`: a .zip holding one shapefile / GeoPackage (unpacked into `workDir`, removed afterwards), or a file GDAL reads. An unreadable, empty or projected input is an error;
+ * no polygon near the cities is not (a landlocked country). Drop the table with dropSeaTable. @returns the number of pieces loaded
+ */
+export async function loadSea(client, pgUrl, file, boxes, { workDir, run = spawnSync } = {}) {
+  if (!existsSync(file)) throw new Error(`The sea file does not exist: ${file}`);
+  const unpacked = /\.zip$/i.test(file) ? mkdtempSync(path.join(workDir, 'sea-')) : null;
+  const raw = `${SEA_TABLE}_src`;
+  try {
+    let src = file;
+    if (unpacked) { runTool('unzip', ['-q', '-o', file, '-d', unpacked], run); src = findVectorFile(unpacked); }
+    const layer = /^1: (\S+)/m.exec(runTool('ogrinfo', ['-ro', '-q', src], run))?.[1];
+    if (!layer) throw new Error(`No layer found in the sea file ${file}.`);
+    const info = runTool('ogrinfo', ['-ro', '-so', src, layer], run);
+    const total = Number(/^Feature Count: (\d+)/m.exec(info)?.[1] ?? 0);
+    const extent = /^Extent: \(([-\d.]+), ([-\d.]+)\) - \(([-\d.]+), ([-\d.]+)\)/m.exec(info)?.slice(1).map(Number);
+    if (!(total > 0) || !extent) throw new Error(`The sea file ${file} holds no polygon.`);
+    if (extent[0] < -180.001 || extent[1] < -90.001 || extent[2] > 180.001 || extent[3] > 90.001) throw new Error(`The sea file ${file} is not in longitude / latitude (EPSG:4326): extent ${extent.join(', ')}.`);
+    // a spatial index next to the unpacked shapefile makes the reads by box fast; a file of the caller is not touched
+    if (unpacked && /\.shp$/i.test(src)) runTool('ogrinfo', ['-q', src, '-sql', `CREATE SPATIAL INDEX ON "${layer}"`], run);
+    await dropSeaTable(client);
+    await client.query(`CREATE UNLOGGED TABLE ${raw} (src_fid bigint, geom geometry(Geometry, 4326))`);
+    const target = ogrPgTarget(pgUrl);
+    for (const [w, s, e, n] of seaLoadBoxes(boxes)) {
+      runTool('ogr2ogr', ['--config', 'PG_USE_COPY', 'YES', '-f', 'PostgreSQL', target.dsn, src, '-append', '-nln', raw,
+        '-dialect', 'OGRSQL', '-sql', `SELECT FID AS src_fid FROM "${layer}"`, '-spat', String(w), String(s), String(e), String(n)], run, target.env);
+    }
+    await client.query(`CREATE UNLOGGED TABLE ${SEA_TABLE} (seq bigint GENERATED ALWAYS AS IDENTITY, geom geometry(Geometry, 4326) NOT NULL)`);
+    // a polygon met by two cells is taken once
+    await client.query(`INSERT INTO ${SEA_TABLE} (geom) SELECT ST_Subdivide(ST_CollectionExtract(ST_MakeValid(geom), 3), ${SEA_TILE_VERTICES})
+      FROM (SELECT DISTINCT ON (src_fid) src_fid, geom FROM ${raw} ORDER BY src_fid) u ORDER BY src_fid`);
+    await client.query(`CREATE INDEX ${SEA_TABLE}_geom ON ${SEA_TABLE} USING gist (geom)`);
+    await client.query(`ANALYZE ${SEA_TABLE}`);
+    return Number((await client.query(`SELECT count(*) AS n FROM ${SEA_TABLE}`)).rows[0].n);
+  } finally {
+    await client.query(`DROP TABLE IF EXISTS ${raw}`).catch(() => {});
+    if (unpacked) rmSync(unpacked, { recursive: true, force: true });
+  }
+}
+
+export const dropSeaTable = (client) => client.query(`DROP TABLE IF EXISTS ${SEA_TABLE}`);
+
+/** The sea within `box` ([minLon, minLat, maxLon, maxLat], may reach over the 180th meridian) as excluding features for computeCircles. */
+export async function seaFeaturesInBox(client, box) {
+  const out = [];
+  for (const part of splitBoxAtMeridian(box)) {
+    const env = `ST_MakeEnvelope($1::float8, $2::float8, $3::float8, $4::float8, 4326)`;
+    const r = await client.query(`SELECT ST_AsText((ST_Dump(ST_CollectionExtract(ST_Intersection(geom, ${env}), 3))).geom) AS wkt FROM ${SEA_TABLE} WHERE geom && ${env} ORDER BY seq`, part);
+    for (const x of r.rows) out.push({ ref: 'sea', kind: 'sea', wkt: x.wkt, rel: false, line: false });
+  }
+  return out;
+}
+
 // ---------- PostGIS ----------
 
 /** Output rounding: the circle stays inside the remainder after rounding. */
@@ -326,65 +430,12 @@ async function insertFeatures(client, table, feats, withLine) {
   }
 }
 
-const SEA_TILE_VERTICES = 255;
-const NODE_EPS = 1e-9; // degrees: a noded segment's midpoint lies on its source segment within float error
-
-/**
- * The sea parts of `box` ([minLon, minLat, maxLon, maxLat]) from the coastlines in cp_ex, as rows of a TEMP table cp_sea (degrees). The coastline and the box edge cut the box into
- * pieces; by the OSM rule the land is on the left of the coastline and the water on its right, so each piece is judged by the direction of the coastline segments on its boundary.
- * A piece that is on the water side of one segment and the land side of another, or that holds a coastline that does not separate it (a gap), counts as sea and as a conflict.
- * A box with no coastline through it has no sea piece. @returns { pieces: number, conflicts: number }
- */
-async function buildSeaPieces(client, box) {
-  const env = `ST_MakeEnvelope($1::float8, $2::float8, $3::float8, $4::float8, 4326)`;
-  await client.query(
-    `CREATE TEMP TABLE cp_cs ON COMMIT DROP AS
-     SELECT (ST_DumpSegments(ST_SetSRID(ST_GeomFromText(wkt), 4326))).geom AS s FROM cp_ex WHERE kind = 'coastline'`);
-  await client.query(`CREATE INDEX ON cp_cs USING gist (s)`);
-  // noded linework of the box edge and the parts of the coastline inside it
-  await client.query(
-    `CREATE TEMP TABLE cp_node ON COMMIT DROP AS
-     WITH inside AS (SELECT ST_CollectionExtract(ST_Intersection(s, ${env}), 2) AS l FROM cp_cs WHERE s && ${env})
-     SELECT (ST_Dump(ST_UnaryUnion(ST_Collect(l)))).geom AS l FROM (
-       SELECT l FROM inside WHERE NOT ST_IsEmpty(l)
-       UNION ALL SELECT ST_Boundary(${env}) WHERE EXISTS (SELECT 1 FROM inside WHERE NOT ST_IsEmpty(l))) x`, box);
-  // counter-clockwise shells and clockwise holes: the piece is on the LEFT of every ring segment
-  await client.query(
-    `CREATE TEMP TABLE cp_face ON COMMIT DROP AS
-     SELECT row_number() OVER () AS id, ST_ForcePolygonCCW(g) AS g FROM (SELECT (ST_Dump(ST_Polygonize(l))).geom AS g FROM cp_node) p`);
-  await client.query(
-    `CREATE TEMP TABLE cp_ring ON COMMIT DROP AS SELECT f.id, (ST_DumpSegments(f.g)).geom AS s FROM cp_face f`);
-  await client.query(`CREATE INDEX ON cp_ring USING gist (s)`);
-  await client.query(
-    `CREATE TEMP TABLE cp_vote ON COMMIT DROP AS
-     SELECT r.id, (ST_X(ST_EndPoint(r.s)) - ST_X(ST_StartPoint(r.s))) * (ST_X(ST_EndPoint(c.s)) - ST_X(ST_StartPoint(c.s)))
-                + (ST_Y(ST_EndPoint(r.s)) - ST_Y(ST_StartPoint(r.s))) * (ST_Y(ST_EndPoint(c.s)) - ST_Y(ST_StartPoint(c.s))) AS dot
-     FROM cp_ring r JOIN cp_cs c ON ST_DWithin(c.s, ST_LineInterpolatePoint(r.s, 0.5), ${NODE_EPS})`);
-  // coastline parts on no piece boundary (a dangling end): the piece around them has water and land on the same side
-  await client.query(
-    `CREATE TEMP TABLE cp_dangle ON COMMIT DROP AS
-     SELECT f.id FROM (
-       SELECT n.m FROM (
-         SELECT ST_LineInterpolatePoint(d.s, 0.5) AS m FROM (SELECT (ST_DumpSegments(l)).geom AS s FROM cp_node) d WHERE ST_Length(d.s) > 0) n
-       WHERE EXISTS (SELECT 1 FROM cp_cs c WHERE ST_DWithin(c.s, n.m, ${NODE_EPS}))
-         AND NOT EXISTS (SELECT 1 FROM cp_ring r WHERE ST_DWithin(r.s, n.m, ${NODE_EPS})) OFFSET 0) x
-     JOIN cp_face f ON ST_Contains(f.g, x.m)`);
-  await client.query(
-    `CREATE TEMP TABLE cp_sea ON COMMIT DROP AS
-     SELECT f.g, (v.water AND v.land) OR d.id IS NOT NULL AS conflict FROM cp_face f
-     LEFT JOIN (SELECT id, bool_or(dot < 0) AS water, bool_or(dot > 0) AS land FROM cp_vote GROUP BY id) v ON v.id = f.id
-     LEFT JOIN (SELECT DISTINCT id FROM cp_dangle) d ON d.id = f.id
-     WHERE v.water OR d.id IS NOT NULL`);
-  const r = (await client.query(`SELECT count(*) AS pieces, count(*) FILTER (WHERE conflict) AS conflicts FROM cp_sea`)).rows[0];
-  return { pieces: Number(r.pieces), conflicts: Number(r.conflicts) };
-}
-
 /**
  * One city, one transaction, TEMP tables (ON COMMIT DROP): nothing is stored permanently.
  * Green areas are cut to `clipBbox` (when given): only the part of a park that lies where the excluding features were loaded can hold a circle.
  * The excluding features are cut (in the projected plane) to `loadBbox` before they are buffered, so a huge lake or reserve costs no more than its part near the city;
  * `loadBbox` must be wider than `clipBbox` by more than the buffer (default: `clipBbox` widened by exclusionBufferM + 25 m; null: no cut). Nothing is cut without a `clipBbox`.
- * The sea (see buildSeaPieces) is derived inside `loadBbox` and excluded like water. All circles of all green areas are returned (the per-city limit is applied by the merge),
+ * The sea is not derived here: it comes in `features.excl` (kind "sea", see seaFeaturesInBox) and is excluded like water. All circles of all green areas are returned (the per-city limit is applied by the merge),
  * with the raw names (ensureUniqueNames runs at the end of the merge).
  * @param client pg client of a scratch database with PostGIS
  * @param {{ lat: number, lon: number }} city
@@ -425,20 +476,11 @@ export async function computeCircles(client, city, features, params, minRadiusM,
              CASE WHEN rel THEN (CASE WHEN line THEN ST_GeomFromText(wkt) ELSE ST_BuildArea(ST_UnaryUnion(ST_GeomFromText(wkt))) END) ELSE ST_GeomFromText(wkt) END, 4326), $1::text) AS gd
            FROM cp_ex OFFSET 0) r
          WHERE gd IS NOT NULL AND NOT ST_IsEmpty(gd) OFFSET 0) s`, [proj, params.exclusionBufferM, ...(cutBox ?? [])]);
-    let sea = null;
-    if (features.excl.some((f) => f.kind === 'coastline')) {
-      sea = await buildSeaPieces(client, loadBbox ?? widenBbox(clipBbox ?? cityBbox(city, city.radiusM, 0), margin));
-      // Not buffered: every edge of a sea piece is either the box edge (beyond the reach of a green area) or a coastline, which is buffered itself. Cut into small tiles,
-      // so that a green area is compared only with the sea near it (a sea piece with a long coastline and many islands is very large).
-      await client.query(
-        `INSERT INTO cp_e (ref, kind, gd, g, gb) SELECT 'sea', 'sea', t.g, t.g, t.g FROM (SELECT ST_Subdivide(ST_MakeValid(ST_Transform(g, $1::text)), ${SEA_TILE_VERTICES}) AS g FROM cp_sea OFFSET 0) t`, [proj]);
-    }
     await client.query(`CREATE INDEX ON cp_e USING gist (gb)`);
     await client.query(`CREATE INDEX ON cp_e USING gist (gd)`);
 
     const total = Number((await client.query(`SELECT count(*) AS n FROM cp_p`)).rows[0].n);
     const stats = { parksFound: total, belowMinArea: 0, fullyExcluded: 0, tooSmall: 0, kept: 0 };
-    if (sea) { stats.seaPieces = sea.pieces; stats.seaConflicts = sea.conflicts; }
 
     // park minus the buffered excluding features, computed ONCE per park (a big city has parks that meet thousands of buffers: the union and the difference are the costly part)
     await client.query(

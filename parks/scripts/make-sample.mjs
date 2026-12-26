@@ -1,6 +1,6 @@
 // parks/scripts/make-sample.mjs - writes a SYNTHETIC OSM XML file (invented geometry, not real OpenStreetMap data) for local tests of the parks pipeline.
 // The scene is centred on lat 47.5, lon 19.05; sizes are in metres. Usage:
-//   node parks/scripts/make-sample.mjs --out work/sample.osm
+//   node parks/scripts/make-sample.mjs --out work/sample.osm [--sea-out work/sample-sea.geojson]
 //   osmium sort work/sample.osm -o work/sample.osm.pbf --overwrite      (osmium needs sorted input)
 import { writeFileSync } from 'node:fs';
 
@@ -65,8 +65,15 @@ export function sampleOsmXml() {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<osm version="0.6" generator="synthetic sample">\n${[...nodeXml, ...wayXml, ...relXml].join('\n')}\n</osm>\n`;
 }
 
+/** The sea of the scene (invented): west of the coastline, as GeoJSON that stands for the world-wide water polygons (--sea). */
+export function sampleSeaGeoJson() {
+  return JSON.stringify({ type: 'FeatureCollection', features: [{ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [rect(-5650, 0, 8700, 10000)] } }] });
+}
+
 if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).href) {
   const i = process.argv.indexOf('--out');
   if (i < 0 || !process.argv[i + 1]) { console.error('Required: --out <file.osm>'); process.exit(1); }
   writeFileSync(process.argv[i + 1], sampleOsmXml());
+  const s = process.argv.indexOf('--sea-out');
+  if (s >= 0 && process.argv[s + 1]) writeFileSync(process.argv[s + 1], sampleSeaGeoJson());
 }
