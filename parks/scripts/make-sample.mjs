@@ -36,6 +36,11 @@ export function sampleScene() {
     { id: 2007, tags: { highway: 'tertiary' }, pts: rect(-900, -900, 120, 120) },
     // a second park far to the east, only inside the "far" city of the multi-city samples
     { id: 1014, tags: { leisure: 'park', name: 'Far East Park' }, pts: rect(4200, 0, 300, 300) },
+    // a coastline running south (land on its left = east, sea on its right = west) through a park, and a park with a marsh in it
+    { id: 2008, tags: { natural: 'coastline' }, pts: [P(-1300, 3000), P(-1300, -3000)] },
+    { id: 1015, tags: { leisure: 'park', name: 'Shore Park' }, pts: rect(-1300, 0, 300, 300) },
+    { id: 1016, tags: { leisure: 'park', name: 'Marsh Park' }, pts: rect(-1000, 700, 200, 200) },
+    { id: 2009, tags: { natural: 'wetland' }, pts: rect(-960, 700, 120, 200) },
     // members of the multipolygon (untagged)
     { id: 1301, tags: {}, pts: rect(0, 600, 260, 260) },
     { id: 1302, tags: {}, pts: rect(0, 600, 100, 100) },

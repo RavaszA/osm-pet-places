@@ -37,6 +37,11 @@ on:
         type: string
         required: false
         default: '900'
+      allow-shrink:
+        description: 'Let the merge write a country file with less than half of its previous circles (normally it stops: the input is probably incomplete)'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -245,11 +250,14 @@ jobs:
       - name: Merge parts per country
         env:
           CITIES: ${{ inputs.cities }}
+          ALLOW_SHRINK: ${{ inputs.allow-shrink }}
         run: |
           # a partial run (cities + commit) replaces only its cities in the existing files; countries without a part are not touched
           PATCH=()
           if [ -n "$CITIES" ]; then PATCH=(--patch); fi
-          node parks/scripts/build-parks.mjs --merge --parts-dir work/parts "${PATCH[@]}"
+          SHRINK=()
+          if [ "$ALLOW_SHRINK" = "true" ]; then SHRINK=(--allow-shrink); fi
+          node parks/scripts/build-parks.mjs --merge --parts-dir work/parts "${PATCH[@]}" "${SHRINK[@]}"
 
       - name: Commit and push
         env:

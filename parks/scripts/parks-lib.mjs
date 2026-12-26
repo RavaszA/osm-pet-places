@@ -27,7 +27,8 @@ export const FOREST_TAGS = { landuse: ['forest'], natural: ['wood'] };
 export const OSMIUM_FILTERS = [
   `nwr/leisure=${PARK_TAGS.leisure.join(',')}`,
   `nwr/landuse=${[...PARK_TAGS.landuse, ...FOREST_TAGS.landuse].join(',')}`,
-  `nwr/natural=water,${FOREST_TAGS.natural.join(',')}`,
+  `nwr/natural=water,wetland,${FOREST_TAGS.natural.join(',')}`,
+  'w/natural=coastline', // the sea has no area in OSM: it is derived from the coastline (see computeCircles)
   'nwr/waterway',
   'w/highway',
   'nwr/railway',
@@ -45,10 +46,14 @@ export function parkKind(tags) {
   return null;
 }
 
-/** @returns {string|null} why the feature excludes its surroundings (water | road | railway | school | playground | forest | private), or null */
+/** The coastline is always a LINE (also a closed one: the inside of an island is land); it is classified apart from the other exclusions. */
+export const isCoastline = (tags) => tags?.natural === 'coastline';
+
+/** @returns {string|null} why the feature excludes its surroundings (water | wetland | road | railway | school | playground | forest | private), or null; see isCoastline for the coastline */
 export function exclusionKind(tags) {
   if (!tags) return null;
   if (tags.natural === 'water' || tags.waterway) return 'water';
+  if (tags.natural === 'wetland') return 'wetland';
   if (tags.highway && !WALKABLE_HIGHWAYS.includes(tags.highway)) return 'road';
   if (tags.railway) return 'railway';
   if (SCHOOL_AMENITIES.includes(tags.amenity)) return 'school';
@@ -137,6 +142,7 @@ const cleanLine = (l) => l.replace(/^\u001e/, '').trim();
  * as an area if its tags say area (water, forest, school, ...), as a line otherwise (road, railway, waterway; a closed ring road stays a ring line,
  * although osmium also reports its inside as an area). A closed line whose tags say area is skipped (its area form is in the input); an unclosed one stays a line.
  * A green area is also an exclusion if its own tags say so; it keeps both roles.
+ * A `natural=coastline` way is taken in its line form only (kind "coastline"); its area form counts for its other tags alone.
  * @param {Iterable<string>} lines
  * @param {{ lat: number, lon: number, radiusM: number }} [within] only green areas within this distance of the centre are kept (excluding features are not limited)
  * @returns {{ parks: {ref,name,kind,wkt,rel}[], excl: {ref,kind,wkt,rel,line}[], stats: { lines: number, bad: number } }}
@@ -180,6 +186,7 @@ export function classifyGeoJsonLines(lines, within = null) {
       }
     }
     if (ek && !seen.has(`e:${ref}`)) { seen.add(`e:${ref}`); excl.push({ ref, kind: ek, wkt, rel: false, line: !id.area }); }
+    if (isLine && isCoastline(tags) && !seen.has(`c:${ref}`)) { seen.add(`c:${ref}`); excl.push({ ref, kind: 'coastline', wkt, rel: false, line: true }); }
   }
   const byRef = (a, b) => (a.ref < b.ref ? -1 : a.ref > b.ref ? 1 : 0);
   parks.sort(byRef);
@@ -207,7 +214,7 @@ export function parseLoadableLine(raw) {
   const isArea = g.type === 'Polygon' || g.type === 'MultiPolygon';
   const isLine = g.type === 'LineString' || g.type === 'MultiLineString';
   if (id.area !== isArea || (!isArea && !isLine) || geometryToWkt(g) === null) return { bad: true };
-  if (!(id.area && parkKind(tags)) && !exclusionKind(tags)) return { skip: true };
+  if (!(id.area && parkKind(tags)) && !exclusionKind(tags) && !(isLine && isCoastline(tags))) return { skip: true };
   return { row: { id: f.id, props: JSON.stringify(tags), geom: JSON.stringify(g) } };
 }
 
@@ -287,6 +294,21 @@ export function cityBbox({ lat, lon }, radiusM, marginM = 0) {
 /** True when a PostgreSQL error is a cancelled statement (statement_timeout). */
 export const isStatementTimeout = (err) => err?.code === '57014';
 
+/** The `n` features with the most points (for the log of a city that hit the timeout). @returns { ref, role, points }[] */
+export function largestFeatures(features, n = 5) {
+  return [...features.parks, ...features.excl]
+    .map((f) => ({ ref: f.ref, role: f.kind, points: (f.wkt.match(/,/g)?.length ?? 0) + 1 }))
+    .sort((a, b) => b.points - a.points || (a.ref < b.ref ? -1 : a.ref > b.ref ? 1 : 0))
+    .slice(0, n);
+}
+
+/** Widens a [minLon, minLat, maxLon, maxLat] box by `marginM` metres on every side. */
+function widenBbox([w, s, e, n], marginM) {
+  const dLat = marginM / 111320;
+  const dLon = marginM / (111320 * Math.cos((((s + n) / 2) * Math.PI) / 180));
+  return [w - dLon, s - dLat, e + dLon, n + dLat];
+}
+
 /** Total size in bytes of the WKT texts of a feature list (what is sent to PostGIS). */
 export const wktBytes = (feats) => feats.reduce((n, f) => n + Buffer.byteLength(f.wkt ?? ''), 0);
 
@@ -304,19 +326,78 @@ async function insertFeatures(client, table, feats, withLine) {
   }
 }
 
+const SEA_TILE_VERTICES = 255;
+const NODE_EPS = 1e-9; // degrees: a noded segment's midpoint lies on its source segment within float error
+
+/**
+ * The sea parts of `box` ([minLon, minLat, maxLon, maxLat]) from the coastlines in cp_ex, as rows of a TEMP table cp_sea (degrees). The coastline and the box edge cut the box into
+ * pieces; by the OSM rule the land is on the left of the coastline and the water on its right, so each piece is judged by the direction of the coastline segments on its boundary.
+ * A piece that is on the water side of one segment and the land side of another, or that holds a coastline that does not separate it (a gap), counts as sea and as a conflict.
+ * A box with no coastline through it has no sea piece. @returns { pieces: number, conflicts: number }
+ */
+async function buildSeaPieces(client, box) {
+  const env = `ST_MakeEnvelope($1::float8, $2::float8, $3::float8, $4::float8, 4326)`;
+  await client.query(
+    `CREATE TEMP TABLE cp_cs ON COMMIT DROP AS
+     SELECT (ST_DumpSegments(ST_SetSRID(ST_GeomFromText(wkt), 4326))).geom AS s FROM cp_ex WHERE kind = 'coastline'`);
+  await client.query(`CREATE INDEX ON cp_cs USING gist (s)`);
+  // noded linework of the box edge and the parts of the coastline inside it
+  await client.query(
+    `CREATE TEMP TABLE cp_node ON COMMIT DROP AS
+     WITH inside AS (SELECT ST_CollectionExtract(ST_Intersection(s, ${env}), 2) AS l FROM cp_cs WHERE s && ${env})
+     SELECT (ST_Dump(ST_UnaryUnion(ST_Collect(l)))).geom AS l FROM (
+       SELECT l FROM inside WHERE NOT ST_IsEmpty(l)
+       UNION ALL SELECT ST_Boundary(${env}) WHERE EXISTS (SELECT 1 FROM inside WHERE NOT ST_IsEmpty(l))) x`, box);
+  // counter-clockwise shells and clockwise holes: the piece is on the LEFT of every ring segment
+  await client.query(
+    `CREATE TEMP TABLE cp_face ON COMMIT DROP AS
+     SELECT row_number() OVER () AS id, ST_ForcePolygonCCW(g) AS g FROM (SELECT (ST_Dump(ST_Polygonize(l))).geom AS g FROM cp_node) p`);
+  await client.query(
+    `CREATE TEMP TABLE cp_ring ON COMMIT DROP AS SELECT f.id, (ST_DumpSegments(f.g)).geom AS s FROM cp_face f`);
+  await client.query(`CREATE INDEX ON cp_ring USING gist (s)`);
+  await client.query(
+    `CREATE TEMP TABLE cp_vote ON COMMIT DROP AS
+     SELECT r.id, (ST_X(ST_EndPoint(r.s)) - ST_X(ST_StartPoint(r.s))) * (ST_X(ST_EndPoint(c.s)) - ST_X(ST_StartPoint(c.s)))
+                + (ST_Y(ST_EndPoint(r.s)) - ST_Y(ST_StartPoint(r.s))) * (ST_Y(ST_EndPoint(c.s)) - ST_Y(ST_StartPoint(c.s))) AS dot
+     FROM cp_ring r JOIN cp_cs c ON ST_DWithin(c.s, ST_LineInterpolatePoint(r.s, 0.5), ${NODE_EPS})`);
+  // coastline parts on no piece boundary (a dangling end): the piece around them has water and land on the same side
+  await client.query(
+    `CREATE TEMP TABLE cp_dangle ON COMMIT DROP AS
+     SELECT f.id FROM (
+       SELECT n.m FROM (
+         SELECT ST_LineInterpolatePoint(d.s, 0.5) AS m FROM (SELECT (ST_DumpSegments(l)).geom AS s FROM cp_node) d WHERE ST_Length(d.s) > 0) n
+       WHERE EXISTS (SELECT 1 FROM cp_cs c WHERE ST_DWithin(c.s, n.m, ${NODE_EPS}))
+         AND NOT EXISTS (SELECT 1 FROM cp_ring r WHERE ST_DWithin(r.s, n.m, ${NODE_EPS})) OFFSET 0) x
+     JOIN cp_face f ON ST_Contains(f.g, x.m)`);
+  await client.query(
+    `CREATE TEMP TABLE cp_sea ON COMMIT DROP AS
+     SELECT f.g, (v.water AND v.land) OR d.id IS NOT NULL AS conflict FROM cp_face f
+     LEFT JOIN (SELECT id, bool_or(dot < 0) AS water, bool_or(dot > 0) AS land FROM cp_vote GROUP BY id) v ON v.id = f.id
+     LEFT JOIN (SELECT DISTINCT id FROM cp_dangle) d ON d.id = f.id
+     WHERE v.water OR d.id IS NOT NULL`);
+  const r = (await client.query(`SELECT count(*) AS pieces, count(*) FILTER (WHERE conflict) AS conflicts FROM cp_sea`)).rows[0];
+  return { pieces: Number(r.pieces), conflicts: Number(r.conflicts) };
+}
+
 /**
  * One city, one transaction, TEMP tables (ON COMMIT DROP): nothing is stored permanently.
  * Green areas are cut to `clipBbox` (when given): only the part of a park that lies where the excluding features were loaded can hold a circle.
+ * The excluding features are cut (in the projected plane) to `loadBbox` before they are buffered, so a huge lake or reserve costs no more than its part near the city;
+ * `loadBbox` must be wider than `clipBbox` by more than the buffer (default: `clipBbox` widened by exclusionBufferM + 25 m; null: no cut). Nothing is cut without a `clipBbox`.
+ * The sea (see buildSeaPieces) is derived inside `loadBbox` and excluded like water. All circles of all green areas are returned (the per-city limit is applied by the merge),
+ * with the raw names (ensureUniqueNames runs at the end of the merge).
  * @param client pg client of a scratch database with PostGIS
  * @param {{ lat: number, lon: number }} city
  * @param {{ parks: object[], excl: object[] }} features output of classifyGeoJsonLines
- * @param {{ minAreaM2: number, exclusionBufferM: number, maxPerCity: number }} params
+ * @param {{ minAreaM2: number, exclusionBufferM: number }} params
  * @param {number} minRadiusM smallest accepted circle radius
- * @param {{ clipBbox?: number[], statementTimeoutMs?: number }} [opts] statementTimeoutMs > 0: every statement of the city is cancelled after that long (the error has code 57014, see isStatementTimeout)
+ * @param {{ clipBbox?: number[], loadBbox?: number[]|null, statementTimeoutMs?: number }} [opts] statementTimeoutMs > 0: every statement of the city is cancelled after that long (the error has code 57014, see isStatementTimeout)
  * @returns {{ circles: { name: string|null, center: [number, number], radiusM: number, ref: string, areaM2: number, clearanceM: number|null }[], stats: object }}
  */
-export async function computeCircles(client, city, features, params, minRadiusM, { clipBbox = null, statementTimeoutMs = 0 } = {}) {
+export async function computeCircles(client, city, features, params, minRadiusM, { clipBbox = null, loadBbox, statementTimeoutMs = 0 } = {}) {
   const proj = projString(city.lat, city.lon);
+  const margin = params.exclusionBufferM + 25;
+  const cutBox = clipBbox && loadBbox !== null ? (loadBbox ?? widenBbox(clipBbox, margin)) : null;
   await client.query('BEGIN');
   try {
     if (statementTimeoutMs > 0) await client.query(`SELECT set_config('statement_timeout', $1::text, true)`, [String(Math.round(statementTimeoutMs))]); // local to this transaction
@@ -332,18 +413,32 @@ export async function computeCircles(client, city, features, params, minRadiusM,
          SELECT ref, name, kind, ST_Multi(ST_CollectionExtract(${clipped}, 3)) AS g FROM cp_park OFFSET 0) s
        WHERE g IS NOT NULL AND NOT ST_IsEmpty(g)`, clipBbox ? [proj, ...clipBbox] : [proj]);
     await client.query(`CREATE INDEX ON cp_p USING gist (g)`);
+    // gd: the whole feature (only for the free distance); g: the part of it that can reach a green area, which is buffered. Cutting comes before the buffer, in the same plane,
+    // so near the green areas nothing changes. Features within the box are not touched.
+    const env = cutBox ? `ST_Envelope(ST_Transform(ST_MakeEnvelope($3::float8, $4::float8, $5::float8, $6::float8, 4326), $1::text))` : null;
+    const cut = env ? `CASE WHEN gd @ ${env} THEN ST_MakeValid(gd) ELSE ST_MakeValid(ST_Intersection(CASE WHEN ST_IsValid(gd) THEN gd ELSE ST_MakeValid(gd) END, ${env})) END` : 'ST_MakeValid(gd)';
     await client.query(
       `CREATE TEMP TABLE cp_e ON COMMIT DROP AS
-       SELECT ref, kind, g, ST_Buffer(g, $2::float8) AS gb FROM (
-         SELECT ref, kind, ST_MakeValid(ST_Transform(ST_SetSRID(
-           CASE WHEN rel THEN (CASE WHEN line THEN ST_GeomFromText(wkt) ELSE ST_BuildArea(ST_UnaryUnion(ST_GeomFromText(wkt))) END) ELSE ST_GeomFromText(wkt) END, 4326), $1::text)) AS g
-         FROM cp_ex OFFSET 0) s
-       WHERE g IS NOT NULL AND NOT ST_IsEmpty(g)`, [proj, params.exclusionBufferM]);
+       SELECT ref, kind, gd, g, ST_Buffer(g, $2::float8) AS gb FROM (
+         SELECT ref, kind, gd, ${cut} AS g FROM (
+           SELECT ref, kind, ST_Transform(ST_SetSRID(
+             CASE WHEN rel THEN (CASE WHEN line THEN ST_GeomFromText(wkt) ELSE ST_BuildArea(ST_UnaryUnion(ST_GeomFromText(wkt))) END) ELSE ST_GeomFromText(wkt) END, 4326), $1::text) AS gd
+           FROM cp_ex OFFSET 0) r
+         WHERE gd IS NOT NULL AND NOT ST_IsEmpty(gd) OFFSET 0) s`, [proj, params.exclusionBufferM, ...(cutBox ?? [])]);
+    let sea = null;
+    if (features.excl.some((f) => f.kind === 'coastline')) {
+      sea = await buildSeaPieces(client, loadBbox ?? widenBbox(clipBbox ?? cityBbox(city, city.radiusM, 0), margin));
+      // Not buffered: every edge of a sea piece is either the box edge (beyond the reach of a green area) or a coastline, which is buffered itself. Cut into small tiles,
+      // so that a green area is compared only with the sea near it (a sea piece with a long coastline and many islands is very large).
+      await client.query(
+        `INSERT INTO cp_e (ref, kind, gd, g, gb) SELECT 'sea', 'sea', t.g, t.g, t.g FROM (SELECT ST_Subdivide(ST_MakeValid(ST_Transform(g, $1::text)), ${SEA_TILE_VERTICES}) AS g FROM cp_sea OFFSET 0) t`, [proj]);
+    }
     await client.query(`CREATE INDEX ON cp_e USING gist (gb)`);
-    await client.query(`CREATE INDEX ON cp_e USING gist (g)`);
+    await client.query(`CREATE INDEX ON cp_e USING gist (gd)`);
 
     const total = Number((await client.query(`SELECT count(*) AS n FROM cp_p`)).rows[0].n);
-    const stats = { parksFound: total, belowMinArea: 0, fullyExcluded: 0, tooSmall: 0, kept: 0, droppedByMaxPerCity: 0 };
+    const stats = { parksFound: total, belowMinArea: 0, fullyExcluded: 0, tooSmall: 0, kept: 0 };
+    if (sea) { stats.seaPieces = sea.pieces; stats.seaConflicts = sea.conflicts; }
 
     // park minus the buffered excluding features, computed ONCE per park (a big city has parks that meet thousands of buffers: the union and the difference are the costly part)
     await client.query(
@@ -364,28 +459,23 @@ export async function computeCircles(client, city, features, params, minRadiusM,
        best AS (SELECT DISTINCT ON (ref) ref, name, kind, area, center, radius FROM circ ORDER BY ref, radius DESC)
        SELECT b.ref, b.name, b.kind, b.area, b.radius,
               ST_X(ST_Transform(b.center, $2::text, 4326)) AS lon, ST_Y(ST_Transform(b.center, $2::text, 4326)) AS lat,
-              (SELECT min(ST_Distance(b.center, e.g)) FROM cp_e e WHERE ST_DWithin(b.center, e.g, 300)) AS clearance
+              (SELECT min(ST_Distance(b.center, e.gd)) FROM cp_e e WHERE ST_DWithin(b.center, e.gd, 300)) AS clearance
        FROM best b ORDER BY b.area DESC, b.ref`, [minRadiusM, proj]);
     const withCircle = new Map(res.rows.map((r) => [r.ref, r]));
     const remainingRefs = (await client.query(`SELECT ref, ST_IsEmpty(g) AS empty FROM cp_rem`)).rows;
     for (const r of remainingRefs) if (!withCircle.has(r.ref)) { if (r.empty) stats.fullyExcluded++; else stats.tooSmall++; }
     await client.query('COMMIT');
 
-    const nameCount = new Map();
-    for (const r of res.rows) { if (r.name) nameCount.set(r.name, (nameCount.get(r.name) ?? 0) + 1); }
     const all = res.rows.filter((r) => Number(r.radius) >= minRadiusM).map((r) => ({
-      // an unnamed green area has name null; a name shared by several areas of the city gets the OSM reference appended
-      name: r.name === null ? null : nameCount.get(r.name) === 1 ? r.name : `${r.name} (${r.ref})`,
+      name: r.name, // an unnamed green area has name null
       center: [round(Number(r.lon), OUT_FORMAT.centerDecimals), round(Number(r.lat), OUT_FORMAT.centerDecimals)],
       radiusM: formatRadius(Number(r.radius)), ref: r.ref, areaM2: Math.round(Number(r.area)),
       clearanceM: r.clearance === null ? null : Math.round((Number(r.clearance) - Number(r.radius)) * 10) / 10,
     }));
     const fitting = all.filter((c) => c.radiusM >= minRadiusM);
     stats.tooSmall += res.rows.length - fitting.length;
-    const kept = fitting.slice(0, params.maxPerCity);
-    stats.droppedByMaxPerCity = fitting.length - kept.length;
-    stats.kept = kept.length;
-    return { circles: kept, stats };
+    stats.kept = fitting.length;
+    return { circles: fitting, stats };
   } catch (err) {
     await client.query('ROLLBACK').catch(() => {});
     throw err;
@@ -403,22 +493,33 @@ export function ensureUniqueNames(circles) {
   return circles.map((c) => (c.name !== null && count.get(c.name) > 1 && !c.name.endsWith(`(${c.ref})`) ? { ...c, name: `${c.name} (${c.ref})` } : c));
 }
 
+/** The `maxPerCity` largest circles of every city (largest area first, then ref). @returns {{ byCity, dropped: number }} */
+export function capPerCity(byCity, maxPerCity) {
+  let dropped = 0;
+  const out = {};
+  for (const [id, list] of Object.entries(byCity)) {
+    out[id] = [...list].sort(byAreaThenRef).slice(0, maxPerCity);
+    dropped += list.length - out[id].length;
+  }
+  return { byCity: out, dropped };
+}
+
 /** The identity of a circle: its OSM `ref`; a circle without a ref is identified by its centre and radius. */
 export const circleKey = (c) => (c.ref ? `ref:${c.ref}` : `at:${c.center?.[0]},${c.center?.[1]}:${c.radiusM}`);
 
 /**
  * Merges the results of several region parts (a city can come from more than one part, e.g. a city on the border of two US states):
  * per city the union of the circles of all parts, one per circle (same `ref`, or without a ref the same centre and radius; for one `ref` the larger radius wins),
- * largest area first, at most `maxPerCity`. A part in which the city is empty or missing adds nothing, so it never removes the circles of another part.
+ * largest area first. Nothing is cut off here: the per-city limit (capPerCity) comes after shared parks have been given to the nearest city. A part in which the city is empty or missing adds nothing, so it never removes the circles of another part.
  * @param {Record<string, object[]>[]} parts @returns Record<cityId, circles>
  */
-export function mergeParts(parts, maxPerCity) {
+export function mergeParts(parts) {
   const ids = [...new Set(parts.flatMap((p) => Object.keys(p)))].sort();
   const out = {};
   for (const id of ids) {
     const byKey = new Map();
     for (const p of parts) for (const c of p[id] ?? []) { const k = circleKey(c); const cur = byKey.get(k); if (!cur || c.radiusM > cur.radiusM) byKey.set(k, c); }
-    out[id] = ensureUniqueNames([...byKey.values()].sort(byAreaThenRef).slice(0, maxPerCity));
+    out[id] = [...byKey.values()].sort(byAreaThenRef);
   }
   return out;
 }

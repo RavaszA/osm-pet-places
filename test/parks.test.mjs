@@ -8,7 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   parsePbfBoxes, readPbfBoxes, citiesInBoxes, parseShard, selectShard, shardCount, shardedPartName, buildMatrix, splitParents, isSplitRegion,
-  mergeParts, partsForMerge, circleKey, dedupeSharedParks, maxCitiesFor, parseCityList,
+  mergeParts, capPerCity, partsForMerge, circleKey, dedupeSharedParks, maxCitiesFor, parseCityList,
 } from '../parks/scripts/parks-lib.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -109,16 +109,17 @@ test('buildMatrix: only a large single-region country is sharded; the rest is ex
 });
 
 // ---- merging ----
-test('mergeParts: union over parts, one circle per ref (larger radius), ref-less by centre + radius, ranked, at most maxPerCity', () => {
+test('mergeParts: union over parts, one circle per ref (larger radius), ref-less by centre + radius, ranked; the limit is applied separately', () => {
   const a = { berlin: [circle('way/1', 50, 9000), circle('way/2', 40, 8000)] };
   const b = { berlin: [circle('way/1', 60, 9500), circle('way/3', 30, 7000), circle(undefined, 20, 6000, [1, 1]), circle(undefined, 20, 6000, [1, 1])] };
-  const m = mergeParts([a, b], 10).berlin;
+  const m = mergeParts([a, b]).berlin;
   assert.deepEqual(m.map((c) => [c.ref ?? 'none', c.radiusM]), [['way/1', 60], ['way/2', 40], ['way/3', 30], ['none', 20]]);
-  assert.equal(mergeParts([a, b], 2).berlin.length, 2);
-  assert.deepEqual(mergeParts([a, b], 2).berlin.map((c) => c.ref), ['way/1', 'way/2']);
+  const capped = capPerCity(mergeParts([a, b]), 2);
+  assert.deepEqual(capped.byCity.berlin.map((c) => c.ref), ['way/1', 'way/2']);
+  assert.equal(capped.dropped, 2);
   assert.notEqual(circleKey(circle(undefined, 20, 1, [1, 1])), circleKey(circle(undefined, 20, 1, [1, 2])));
-  assert.deepEqual(mergeParts([a, { berlin: [] }, { other: [circle('way/9', 5, 5)] }], 10).berlin.map((c) => c.ref), ['way/1', 'way/2'], 'an empty part removes nothing');
-  assert.deepEqual(Object.keys(mergeParts([a, { other: [] }], 10)), ['berlin', 'other']);
+  assert.deepEqual(mergeParts([a, { berlin: [] }, { other: [circle('way/9', 5, 5)] }]).berlin.map((c) => c.ref), ['way/1', 'way/2'], 'an empty part removes nothing');
+  assert.deepEqual(Object.keys(mergeParts([a, { other: [] }])), ['berlin', 'other']);
 });
 
 test('mergeParts: the dedupe keeps a shared park with the nearest city, also without a ref', () => {
@@ -137,7 +138,7 @@ test('partsForMerge: a city that timed out in one part keeps the good result of 
   ];
   const u = partsForMerge(parts);
   assert.deepEqual([...u.timedOut], [['x', ['r/one']], ['z', ['r/two']]]);
-  const m = mergeParts(u.circles, 10);
+  const m = mergeParts(u.circles);
   assert.deepEqual(m.x.map((c) => c.ref), ['way/2']);
   assert.deepEqual(m.y.map((c) => c.ref), ['way/1']);
   assert.equal(m.z, undefined, 'a city that timed out everywhere has no entry (the merge lists it as empty)');
