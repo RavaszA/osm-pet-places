@@ -2,11 +2,14 @@
 // schools, playgrounds, forests and private land), from a Geofabrik extract. Two modes (exactly one):
 //
 //  1) REGION: one downloaded region (.pbf) -> a part file in --parts-dir (the large .pbf can be deleted afterwards)
-//     node parks/scripts/build-parks.mjs --region europe/hungary --index work/index-v1.json --pbf hungary-latest.osm.pbf --parts-dir work/parts --pg-url postgres://.../parks_scratch
+//     node parks/scripts/build-parks.mjs --region europe/hungary --index work/index-v1.json --pbf hungary-latest.osm.pbf --sea water-polygons-split-4326.zip --parts-dir work/parts --pg-url postgres://.../parks_scratch
+//     --sea <file>: the sea polygons (water polygons made from the OSM coastline; a zip with one shapefile / GeoPackage, or a file GDAL reads; needs ogr2ogr and ogrinfo, for a zip also unzip).
+//     Only the part near the cities of the job is loaded, once. A missing or unreadable file stops the run; --no-sea (local trials only) computes without the sea.
 //       [--work-dir <dir>] [--only id1,id2] [--shard k/N] [--statement-timeout 300] [--city-seq-dir <dir>] [--cities-dir parks/cities] [--params parks/params.json]
 //     Steps: osmium tags-filter (green areas + excluding features) -> ONE `osmium export` of the whole filtered file (GeoJSON sequence, streamed) -> loaded once into an unlogged
 //     feature table of the scratch database with a GiST index (dropped at the end) -> per city: the features meeting the city's bounding box (the circle box + the exclusion buffer + 25 m,
 //     the same area the former per-city extract covered) -> classification -> PostGIS (TEMP tables) -> circles. No per-city osmium run: memory does not depend on the number of cities.
+//     The part holds EVERY circle of a city (no per-city limit). A --only run also logs the circles of each city (at most 40, largest area first).
 //     --only: just these city ids (a small trial run; only [a-z0-9-] and commas). --statement-timeout <seconds> (default 300; 0 = none): a city whose PostGIS work takes longer is skipped
 //     (stats.timeout = 1, no circles) and the run goes on. Every city is logged: loaded areas/excluding features, WKT size, PostGIS time.
 //     A SPLIT region (a sub-region of a `split` parent in scripts/regions.json, e.g. north-america/us/california) holds only part of its country: only the cities whose circle (radius + exclusion
@@ -14,8 +17,9 @@
 //     --shard k/N: only every N-th city of the (id-sorted) list, starting with the k-th; the part file is <region part>--s<k>of<N>.json. The plan sets it for countries longer than maxCitiesPerJob (or their maxCitiesPerJobByCountry entry, parks-config.json);
 //     a run without it warns when the region has more cities than that.
 //     --city-seq-dir keeps the per-city GeoJSON sequences (<id>.geojsonseq) for checks. (--batch and --strategy of the former extract-based version are ignored.)
-//  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html (per country: parts merged, a green area shared by cities kept once; a city in several parts gets the union
-//     of their circles, ranked as usual, at most maxPerCity; a part in which the city timed out adds nothing and does not remove the circles of another part)
+//  2) MERGE: the parts in --parts-dir -> data/<COUNTRY>.json and out/<COUNTRY>.html. Per country, in this order: a city in several parts gets the union of their circles (a part in which the city
+//     timed out adds nothing and does not remove the circles of another part), a green area shared by cities stays with the nearest one, the cleaning, then the maxPerCity largest per city,
+//     then unique names. The summary (circles before / after per country, empty cities, timed-out cities, cities that lost all circles) is logged and appended to GITHUB_STEP_SUMMARY when that is set.
 //     node parks/scripts/build-parks.mjs --merge --parts-dir work/parts [--data-dir parks/data] [--out-dir parks/out] [--countries HU,GB] [--allow-shrink] [--patch] [--exclude-file scripts/parks-exclude.json]
 //     Both paths (full and --patch) end with the cleaning of parks-lib.mjs cleanParks: the refs of the exclusion list are dropped and one circle per centre is kept within a city.
 //     --patch: the parts hold only some cities (a --only run): ONLY those cities are replaced in the EXISTING data/<COUNTRY>.json, every other city stays byte for byte (unless the cleaning removes a circle of it, e.g. after a new exclusion);
@@ -23,7 +27,7 @@
 //
 // Needs `osmium` (osmium-tool) for REGION. The pg package (parks/package.json) and a PostGIS database whose name contains scratch, tmp, temp or parks
 // (--pg-url or PARKS_DATABASE_URL). Output is deterministic. Data: (c) OpenStreetMap contributors, ODbL.
-import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, appendFileSync, mkdirSync, existsSync, rmSync, readdirSync, statSync } from 'node:fs';
 import { spawnSync, spawn } from 'node:child_process';
 import { createInterface } from 'node:readline';
 import os from 'node:os';
@@ -36,12 +40,13 @@ import {
   validateParams, parseCityList, assertScratchDatabase, ODBL_NOTICE, isStatementTimeout, wktBytes,
   splitParents, isSplitRegion, readPbfBoxes, citiesInBoxes, parseShard, selectShard, shardedPartName, partsForMerge, maxCitiesFor,
   loadFeatureTable, dropFeatureTable, featureLinesInBox, FEATURE_TABLE, cleanParks, readParkExcludeFile, unknownExcludeRefs,
+  capPerCity, ensureUniqueNames, largestFeatures, loadSea, dropSeaTable, seaFeaturesInBox,
 } from './parks-lib.mjs';
 import { renderCountryPage } from './parks-html.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PARKS_DIR = path.join(__dirname, '..');
-const FLAGS = new Set(['merge', 'allow-shrink', 'patch']);
+const FLAGS = new Set(['merge', 'allow-shrink', 'patch', 'no-sea']);
 const ONLY_RE = /^[a-z0-9-]+(,[a-z0-9-]+)*$/;
 
 export function parseArgs(argv) {
@@ -93,22 +98,37 @@ export async function* osmiumExportLines(pbf, spawnFn = spawn) {
   if (r.code !== 0) throw new Error(`osmium failed (osmium export, exit code ${r.code}): ${stderr.trim()}`);
 }
 
+const LOG_CIRCLES = 40;
+
+/** The log lines of a city's circles for a partial run (largest area first, as the part lists them). */
+export function circleLogLines(cityId, circles, stats = {}, max = LOG_CIRCLES) {
+  const sea = `sea pieces ${stats.seaPieces ?? 0}`;
+  const head = `  city ${cityId}: ${circles.length} candidate circles${circles.length > max ? `, the ${max} largest areas` : ''} (${sea}):`;
+  return [head, ...[...circles].sort((a, b) => b.areaM2 - a.areaM2 || (a.ref < b.ref ? -1 : 1)).slice(0, max)
+    .map((c) => `    ${c.ref} ${JSON.stringify(c.name)} center ${c.center[1]},${c.center[0]} (lat,lon) radius ${c.radiusM} m area ${c.areaM2} m2`)];
+}
+
 /** One city: its features from the region table, classification, PostGIS. @returns { circles, stats } */
-async function processCity({ client, city, params, citySeqDir, statementTimeoutMs }) {
+export async function processCity({ client, city, params, citySeqDir, statementTimeoutMs, sea = false }) {
   // the loaded area is wider than the analysed circle box by the exclusion buffer plus a safety margin: every excluding feature that can touch a clipped park is inside
   const margin = params.exclusionBufferM + 25;
-  const lines = await featureLinesInBox(client, cityBbox(city, city.radiusM, margin));
+  const loadBbox = cityBbox(city, city.radiusM, margin);
+  const lines = await featureLinesInBox(client, loadBbox);
   if (citySeqDir) { mkdirSync(citySeqDir, { recursive: true }); writeFileSync(path.join(citySeqDir, `${city.id}.geojsonseq`), lines.map((l) => `${l}\n`).join('')); }
   const feats = classifyGeoJsonLines(lines, { lat: city.lat, lon: city.lon, radiusM: city.radiusM });
+  const seaFeats = sea ? await seaFeaturesInBox(client, loadBbox) : [];
+  feats.excl.push(...seaFeats);
+  const seaStats = sea ? { seaPieces: seaFeats.length } : {};
   console.log(`  city ${city.id}: ${feats.parks.length} green areas, ${feats.excl.length} excluding features, WKT ${Math.round((wktBytes(feats.parks) + wktBytes(feats.excl)) / 1024)} kB; PostGIS ...`);
   const t0 = Date.now();
   try {
-    const r = await computeCircles(client, city, feats, params, params.minRadiusM, { clipBbox: cityBbox(city, city.radiusM, 0), statementTimeoutMs });
+    const r = await computeCircles(client, city, feats, params, params.minRadiusM, { clipBbox: cityBbox(city, city.radiusM, 0), loadBbox, statementTimeoutMs });
     console.log(`  city ${city.id}: ${r.circles.length} circles, PostGIS ${((Date.now() - t0) / 1000).toFixed(1)} s`);
-    return { circles: r.circles, stats: { ...r.stats, lines: feats.stats.lines, bad: feats.stats.bad } };
+    return { circles: r.circles, stats: { ...r.stats, ...seaStats, lines: feats.stats.lines, bad: feats.stats.bad } };
   } catch (err) {
     if (!isStatementTimeout(err)) throw err;
     console.warn(`  city ${city.id}: TIMEOUT after ${((Date.now() - t0) / 1000).toFixed(1)} s (statement timeout ${statementTimeoutMs / 1000} s) - skipped, no circles`);
+    console.warn(`  city ${city.id}: most points: ${largestFeatures(feats).map((f) => `${f.ref} (${f.role}, ${f.points} points)`).join('; ')}`);
     return { circles: [], stats: { timeout: 1, lines: feats.stats.lines, bad: feats.stats.bad } };
   }
 }
@@ -120,6 +140,10 @@ async function regionMode(args) {
   if (!REGION_PATH_RE.test(region)) throw new Error('--region must be a Geofabrik path (e.g. europe/hungary): lowercase letters, digits, hyphens, slashes.');
   for (const k of ['index', 'pbf', 'parts-dir']) if (!args[k]) throw new Error(`Required: --${k}`);
   if (!existsSync(args.pbf)) throw new Error(`The input file does not exist: ${args.pbf}`);
+  const noSea = args['no-sea'] === true;
+  if (noSea === (args.sea !== undefined)) throw new Error('Exactly one of --sea <water polygons file> or --no-sea is required.');
+  if (!noSea && !existsSync(args.sea)) throw new Error(`The sea file does not exist: ${args.sea}`);
+  if (noSea) console.warn('WARNING: --no-sea: the sea is NOT excluded, circles may lie on it. For local trials only.');
   const info = parseRegionIndex(JSON.parse(readFileSync(args.index, 'utf-8'))).get(region);
   if (!info) throw new Error(`Region ${region} is not in the Geofabrik index.`);
   const regionsFile = path.join(PARKS_DIR, '..', 'scripts', 'regions.json');
@@ -164,17 +188,26 @@ async function regionMode(args) {
   const result = {};
   try {
     await client.query('CREATE EXTENSION IF NOT EXISTS postgis');
+    if (!noSea) {
+      // first: a bad sea file stops the run before the long export
+      const tSea = Date.now();
+      const margin = params.exclusionBufferM + 25;
+      const pieces = await loadSea(client, pgUrl, args.sea, cities.map((c) => cityBbox(c, c.radiusM, margin)), { workDir });
+      console.log(`${region}: sea: ${pieces} pieces near the ${cities.length} cities, loaded in ${Math.round((Date.now() - tSea) / 1000)} s; ${resourceLine(workDir)}`);
+    }
     const tLoad = Date.now();
     const load = await loadFeatureTable(client, osmiumExportLines(filtered), { log: (m) => console.log(`${m}; ${resourceLine(workDir)}`) });
     const size = (await client.query(`SELECT pg_size_pretty(pg_total_relation_size('${FEATURE_TABLE}')) AS s`)).rows[0].s;
     console.log(`${region}: exported once: ${load.lines} lines, ${load.loaded} loaded into the feature table (${size}, indexed) in ${Math.round((Date.now() - tLoad) / 1000)} s; bad ${load.bad}, failed ${load.failed}; ${resourceLine(workDir)}`);
     let n = 0;
     for (const city of cities) {
-      result[city.id] = await processCity({ client, city, params, citySeqDir: args['city-seq-dir'], statementTimeoutMs });
+      result[city.id] = await processCity({ client, city, params, citySeqDir: args['city-seq-dir'], statementTimeoutMs, sea: !noSea });
+      if (args.only) console.log(circleLogLines(city.id, result[city.id].circles, result[city.id].stats).join('\n'));
       if (++n % 10 === 0 || n === cities.length) console.log(`  ${n}/${cities.length} cities done; ${resourceLine(workDir)}`);
     }
   } finally {
     await dropFeatureTable(client).catch(() => {});
+    await dropSeaTable(client).catch(() => {});
     await client.end();
     rmSync(filtered, { force: true });
   }
@@ -187,7 +220,7 @@ async function regionMode(args) {
   if (timedOut.length) console.warn(`${region}: ${timedOut.length} cities skipped by statement timeout: ${timedOut.join(', ')}`);
 }
 
-const SUM_KEYS = ['parksFound', 'belowMinArea', 'fullyExcluded', 'tooSmall', 'droppedByMaxPerCity', 'kept', 'lines', 'bad', 'timeout'];
+const SUM_KEYS = ['parksFound', 'belowMinArea', 'fullyExcluded', 'tooSmall', 'kept', 'lines', 'bad', 'timeout'];
 
 /**
  * --patch: the circles of the cities in `parts` replace those cities in the existing file; every other city is kept as it is.
@@ -202,7 +235,7 @@ export function patchCities({ existing, parts, cities, params }) {
     if (v.stats?.timeout) timedOut.add(id); else replaced.add(id);
   }
   for (const id of timedOut) replaced.delete(id);
-  const merged = mergeParts(parts.map((p) => Object.fromEntries(Object.entries(p.cities).filter(([id]) => replaced.has(id)).map(([id, v]) => [id, v.circles]))), params.maxPerCity);
+  const merged = mergeParts(parts.map((p) => Object.fromEntries(Object.entries(p.cities).filter(([id]) => replaced.has(id)).map(([id, v]) => [id, v.circles]))));
   for (const id of replaced) merged[id] ??= [];
   const untouched = Object.fromEntries(Object.entries(existing.cities).filter(([id]) => !replaced.has(id)));
   const held = new Set(Object.values(untouched).flat().map((c) => c.ref));
@@ -227,21 +260,28 @@ export function buildCountry({ country, parts, cities, params, dataDir, outDir, 
   } else {
     const usable = partsForMerge(parts);
     for (const [id, regions] of usable.timedOut) console.warn(`${country}: city ${id} hit the statement timeout in ${regions.join(', ')}${usable.circles.some((p) => id in p) ? ' - the circles of its other part(s) are kept, those of the timed-out part are missing' : ' - it has no circles'}`);
-    const merged = mergeParts(usable.circles, params.maxPerCity);
+    const merged = mergeParts(usable.circles);
     for (const c of cities) merged[c.id] ??= [];
     const centers = new Map(cities.map((c) => [c.id, [c.lon, c.lat]]));
     ({ byCity, dropped } = dedupeSharedParks(merged, centers));
   }
   const cleaned = cleanParks(byCity, excludeRefs);
   byCity = cleaned.byCity;
+  // the limit and the unique names come last, and only for the cities computed now (in a patch the others stay as they are)
+  const computed = patched ? patched.replaced : Object.keys(byCity);
+  const capped = capPerCity(Object.fromEntries(computed.map((id) => [id, byCity[id] ?? []])), params.maxPerCity);
+  for (const [id, list] of Object.entries(capped.byCity)) byCity[id] = ensureUniqueNames(list);
   const file = buildCountryFile(existing, country, byCity);
   const count = (f) => Object.values(f.cities).reduce((n, l) => n + l.length, 0);
   if (!allowShrink && existing && count(existing) > 0 && count(file) * 2 < count(existing)) {
-    throw new Error(`${country}: the new file (${count(file)} circles) is less than half of the existing one (${count(existing)}) - the input is probably incomplete (all parts of a country must be processed in ONE run). If the shrink is intended: --allow-shrink.`);
+    const err = new Error(`${country}: the new file (${count(file)} circles) is less than half of the existing one (${count(existing)}) - the input is probably incomplete (all parts of a country must be processed in ONE run). If the shrink is intended: --allow-shrink.`);
+    err.computedFile = file; // for the summary of the run
+    throw err;
   }
   const text = renderCountryFile(file);
   const stats = Object.fromEntries(SUM_KEYS.map((k) => [k, 0]));
   for (const p of parts) for (const v of Object.values(p.cities)) for (const k of SUM_KEYS) stats[k] += v.stats?.[k] ?? 0;
+  stats.droppedByMaxPerCity = capped.dropped;
   stats.sharedWithOtherCity = dropped;
   stats.excluded = cleaned.excluded;
   stats.sameCenter = cleaned.sameCenter;
@@ -258,6 +298,35 @@ export function buildCountry({ country, parts, cities, params, dataDir, outDir, 
   const { html, spot } = renderCountryPage({ country, cities, byCity, spotInput, circles: stats.circles });
   writeFileSync(path.join(outDir, `${country}.html`), html);
   return { file, text, stats, dataFile, spot, removedRefs: cleaned.removedRefs };
+}
+
+const SUMMARY_LIST = 50;
+const byId = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+
+/**
+ * The summary of a merge run (Markdown): circles before and after per country, empty cities, timed-out cities and cities that lost every circle.
+ * The last list names at most `max` cities per country; the numbers are always complete.
+ * @param rows [{ country, before, after, empty, timedOut: string[], lost: string[] }]
+ */
+export function mergeSummary(rows, max = SUMMARY_LIST) {
+  const sum = (f) => rows.reduce((n, r) => n + f(r), 0);
+  const out = ['## Parks merge', '', '| Country | Circles before | Circles after | Empty cities | Timed-out cities | Lost all circles |', '|---|---:|---:|---:|---:|---:|',
+    ...rows.map((r) => `| ${r.country} | ${r.before} | ${r.after} | ${r.empty} | ${r.timedOut.length} | ${r.lost.length} |`),
+    `| **Total** | ${sum((r) => r.before)} | ${sum((r) => r.after)} | ${sum((r) => r.empty)} | ${sum((r) => r.timedOut.length)} | ${sum((r) => r.lost.length)} |`, ''];
+  const late = rows.filter((r) => r.timedOut.length);
+  out.push(late.length ? 'Timed-out cities:' : 'No city hit the statement timeout.', ...late.map((r) => `- ${r.country}: ${r.timedOut.join(', ')}`), '');
+  const more = (list) => (list.length > max ? [`  - ... and ${list.length - max} more`] : []);
+  const lost = rows.filter((r) => r.lost.length);
+  out.push(lost.length ? 'Cities that lost all circles:' : 'No city lost all its circles.',
+    ...lost.flatMap((r) => [`- ${r.country}: ${r.lost.length}`, `  - ${r.lost.slice(0, max).join(', ')}`, ...more(r.lost)]), '');
+  return out.join('\n');
+}
+
+const readData = (dataFile) => (existsSync(dataFile) ? JSON.parse(readFileSync(dataFile, 'utf-8')) : null);
+
+/** Circle count and the number of listed cities without a circle, of a country's data (null: nothing). */
+function dataCounts(data, cities) {
+  return { circles: data ? Object.values(data.cities).reduce((n, l) => n + l.length, 0) : 0, empty: cities.filter((c) => !data?.cities[c.id]?.length).length };
 }
 
 function mergeMode(args) {
@@ -277,18 +346,42 @@ function mergeMode(args) {
   const only = args.countries ? new Set(args.countries.split(',')) : null;
   const excludeRefs = readParkExcludeFile(args['exclude-file'] ?? path.join(PARKS_DIR, '..', 'scripts', 'parks-exclude.json'));
   const removedRefs = new Set();
-  for (const [country, parts] of byCountry) {
-    if (only && !only.has(country)) continue;
-    const cities = parseCityList(JSON.parse(readFileSync(path.join(citiesDir, `${country}.json`), 'utf-8')));
-    const r = buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink: args['allow-shrink'] === true, patch: args.patch === true, excludeRefs });
-    if (!r) { console.log(`${country}: no city of this country in the parts - files unchanged.`); continue; }
-    const s = r.stats;
-    for (const ref of r.removedRefs) removedRefs.add(ref);
-    console.log(`${country}: ${s.circles} circles in ${s.cities} cities (version ${r.file.version}, ${(Buffer.byteLength(r.text) / 1e3).toFixed(1)} kB). ${ODBL_NOTICE}`);
-    console.log(`  green areas found ${s.parksFound}: too small ${s.belowMinArea}, fully excluded ${s.fullyExcluded}, no room for a circle ${s.tooSmall}, over the per-city limit ${s.droppedByMaxPerCity}, kept by a nearer city ${s.sharedWithOtherCity}; input lines ${s.lines}, bad ${s.bad}, cities skipped by timeout ${s.timeout}`);
-    console.log(`  cleaned: ${s.excluded} excluded by the list, ${s.sameCenter} with the same centre as a kept circle`);
-    console.log(`  parts: ${parts.map((p) => p.region).join(', ')}`);
-    console.log(`  spot-check suggestions:\n${r.spot.map((x) => `    ${x.cityId} / ${x.label} (${x.radiusM} m, free: ${x.clearanceM ?? '-'} m; ${x.why})`).join('\n')}`);
+  const summary = [];
+  try {
+    for (const [country, parts] of byCountry) {
+      if (only && !only.has(country)) continue;
+      const cities = parseCityList(JSON.parse(readFileSync(path.join(citiesDir, `${country}.json`), 'utf-8')));
+      const dataFile = path.join(dataDir, `${country}.json`);
+      const old = readData(dataFile);
+      const before = dataCounts(old, cities).circles;
+      const timedOut = [...new Set(parts.flatMap((p) => Object.entries(p.cities).filter(([, v]) => v.stats?.timeout).map(([id]) => id)))].sort();
+      // computed: what the merge made (also when it was not written); the lost cities are about that
+      const record = (computed, note = '') => {
+        const now = dataCounts(readData(dataFile), cities);
+        const byCity = (computed ?? old)?.cities ?? {};
+        const lost = cities.map((c) => c.id).filter((id) => old?.cities[id]?.length && !byCity[id]?.length).sort(byId);
+        summary.push({ country: `${country}${note}`, before, after: now.circles, empty: now.empty, timedOut, lost });
+      };
+      let r;
+      try { r = buildCountry({ country, parts, cities, params, dataDir, outDir, allowShrink: args['allow-shrink'] === true, patch: args.patch === true, excludeRefs }); }
+      catch (err) { record(err.computedFile, ' (FAILED, not written)'); throw err; }
+      record(r?.file);
+      if (!r) { console.log(`${country}: no city of this country in the parts - files unchanged.`); continue; }
+      const s = r.stats;
+      for (const ref of r.removedRefs) removedRefs.add(ref);
+      console.log(`${country}: ${s.circles} circles in ${s.cities} cities (version ${r.file.version}, ${(Buffer.byteLength(r.text) / 1e3).toFixed(1)} kB). ${ODBL_NOTICE}`);
+      console.log(`  green areas found ${s.parksFound}: too small ${s.belowMinArea}, fully excluded ${s.fullyExcluded}, no room for a circle ${s.tooSmall}, over the per-city limit ${s.droppedByMaxPerCity}, kept by a nearer city ${s.sharedWithOtherCity}; input lines ${s.lines}, bad ${s.bad}, cities skipped by timeout ${s.timeout}`);
+      console.log(`  cleaned: ${s.excluded} excluded by the list, ${s.sameCenter} with the same centre as a kept circle`);
+      console.log(`  parts: ${parts.map((p) => p.region).join(', ')}`);
+      console.log(`  spot-check suggestions:\n${r.spot.map((x) => `    ${x.cityId} / ${x.label} (${x.radiusM} m, free: ${x.clearanceM ?? '-'} m; ${x.why})`).join('\n')}`);
+    }
+  } finally {
+    // also written when a country fails (e.g. the shrink protection): the countries done so far are listed
+    if (summary.length) {
+      const text = mergeSummary(summary);
+      console.log(text);
+      if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${text}\n`);
+    }
   }
   for (const ref of unknownExcludeRefs(excludeRefs, dataDir, removedRefs)) console.warn(`WARNING: excluded ref ${ref} was not found (a wrong identifier, or already removed).`);
 }

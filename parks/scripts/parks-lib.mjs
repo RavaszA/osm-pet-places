@@ -6,7 +6,7 @@
 // No other geometry library is used.
 // Data: (c) OpenStreetMap contributors, ODbL - the output is a derived database.
 import { spawnSync } from 'node:child_process';
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, mkdtempSync, rmSync } from 'node:fs';
 import path from 'node:path';
 
 export const ODBL_NOTICE = 'Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)';
@@ -27,7 +27,8 @@ export const FOREST_TAGS = { landuse: ['forest'], natural: ['wood'] };
 export const OSMIUM_FILTERS = [
   `nwr/leisure=${PARK_TAGS.leisure.join(',')}`,
   `nwr/landuse=${[...PARK_TAGS.landuse, ...FOREST_TAGS.landuse].join(',')}`,
-  `nwr/natural=water,${FOREST_TAGS.natural.join(',')}`,
+  `nwr/natural=water,wetland,${FOREST_TAGS.natural.join(',')}`,
+  'w/natural=coastline', // the shore line; the sea itself comes from the water polygons (see loadSea)
   'nwr/waterway',
   'w/highway',
   'nwr/railway',
@@ -45,10 +46,14 @@ export function parkKind(tags) {
   return null;
 }
 
-/** @returns {string|null} why the feature excludes its surroundings (water | road | railway | school | playground | forest | private), or null */
+/** The coastline is always a LINE (also a closed one: the inside of an island is land); it is classified apart from the other exclusions. */
+export const isCoastline = (tags) => tags?.natural === 'coastline';
+
+/** @returns {string|null} why the feature excludes its surroundings (water | wetland | road | railway | school | playground | forest | private), or null; see isCoastline for the coastline */
 export function exclusionKind(tags) {
   if (!tags) return null;
   if (tags.natural === 'water' || tags.waterway) return 'water';
+  if (tags.natural === 'wetland') return 'wetland';
   if (tags.highway && !WALKABLE_HIGHWAYS.includes(tags.highway)) return 'road';
   if (tags.railway) return 'railway';
   if (SCHOOL_AMENITIES.includes(tags.amenity)) return 'school';
@@ -137,6 +142,7 @@ const cleanLine = (l) => l.replace(/^\u001e/, '').trim();
  * as an area if its tags say area (water, forest, school, ...), as a line otherwise (road, railway, waterway; a closed ring road stays a ring line,
  * although osmium also reports its inside as an area). A closed line whose tags say area is skipped (its area form is in the input); an unclosed one stays a line.
  * A green area is also an exclusion if its own tags say so; it keeps both roles.
+ * A `natural=coastline` way is taken in its line form only (kind "coastline"); its area form counts for its other tags alone.
  * @param {Iterable<string>} lines
  * @param {{ lat: number, lon: number, radiusM: number }} [within] only green areas within this distance of the centre are kept (excluding features are not limited)
  * @returns {{ parks: {ref,name,kind,wkt,rel}[], excl: {ref,kind,wkt,rel,line}[], stats: { lines: number, bad: number } }}
@@ -180,6 +186,7 @@ export function classifyGeoJsonLines(lines, within = null) {
       }
     }
     if (ek && !seen.has(`e:${ref}`)) { seen.add(`e:${ref}`); excl.push({ ref, kind: ek, wkt, rel: false, line: !id.area }); }
+    if (isLine && isCoastline(tags) && !seen.has(`c:${ref}`)) { seen.add(`c:${ref}`); excl.push({ ref, kind: 'coastline', wkt, rel: false, line: true }); }
   }
   const byRef = (a, b) => (a.ref < b.ref ? -1 : a.ref > b.ref ? 1 : 0);
   parks.sort(byRef);
@@ -207,7 +214,7 @@ export function parseLoadableLine(raw) {
   const isArea = g.type === 'Polygon' || g.type === 'MultiPolygon';
   const isLine = g.type === 'LineString' || g.type === 'MultiLineString';
   if (id.area !== isArea || (!isArea && !isLine) || geometryToWkt(g) === null) return { bad: true };
-  if (!(id.area && parkKind(tags)) && !exclusionKind(tags)) return { skip: true };
+  if (!(id.area && parkKind(tags)) && !exclusionKind(tags) && !(isLine && isCoastline(tags))) return { skip: true };
   return { row: { id: f.id, props: JSON.stringify(tags), geom: JSON.stringify(g) } };
 }
 
@@ -265,6 +272,110 @@ export async function featureLinesInBox(client, box) {
   return r.rows.map((x) => `{"id":${JSON.stringify(x.id)},"properties":${x.props},"geometry":${x.g}}`);
 }
 
+// ---------- the sea ----------
+// OSM has no area for the sea, only the coastline, and a regional extract holds only its own part of it. The sea therefore comes from the world-wide water polygons
+// that are made from the OSM coastline (https://osmdata.openstreetmap.de, split version, EPSG:4326, ODbL): a file given to every build job.
+
+export const SEA_TABLE = 'osm_sea';
+export const SEA_TILE_VERTICES = 255;
+const SEA_CELL_DEG = 10;
+
+/** A box that reaches over the 180th meridian as its two halves within [-180, 180]; any other box as it is. */
+export function splitBoxAtMeridian([w, s, e, n]) {
+  if (w < -180) return [[w + 360, s, 180, n], [-180, s, e, n]];
+  if (e > 180) return [[w, s, 180, n], [-180, s, e - 360, n]];
+  return [[w, s, e, n]];
+}
+
+/** The boxes of a job grouped into the bounding boxes of 10 degree cells: the file is read for these instead of for one box around a scattered city list. */
+export function seaLoadBoxes(boxes) {
+  const cells = new Map();
+  for (const [w, s, e, n] of boxes.flatMap(splitBoxAtMeridian)) {
+    const key = `${Math.floor((w + e) / 2 / SEA_CELL_DEG)},${Math.floor((s + n) / 2 / SEA_CELL_DEG)}`;
+    const c = cells.get(key);
+    cells.set(key, c ? [Math.min(c[0], w), Math.min(c[1], s), Math.max(c[2], e), Math.max(c[3], n)] : [w, s, e, n]);
+  }
+  return [...cells.values()];
+}
+
+/** A postgres:// URL as the key=value string of ogr2ogr (GDAL appends its own keys to it) and the password, which goes by environment variable. */
+export function ogrPgTarget(pgUrl) {
+  const u = new URL(pgUrl);
+  const quote = (v) => `'${String(v).replace(/[\\']/g, '\\$&')}'`;
+  const keys = { host: u.hostname, port: u.port, dbname: decodeURIComponent(u.pathname.slice(1)), user: decodeURIComponent(u.username) };
+  return { dsn: `PG:${Object.entries(keys).filter(([, v]) => v !== '').map(([k, v]) => `${k}=${quote(v)}`).join(' ')}`, env: u.password ? { PGPASSWORD: decodeURIComponent(u.password) } : {} };
+}
+
+/** Runs a GDAL or unzip command; a missing program, a failure or an "ERROR" line of GDAL (it does not always set the exit code) is an error. @returns stdout */
+function runTool(cmd, args, run, env = {}) {
+  const r = run(cmd, args, { encoding: 'utf-8', maxBuffer: 64 * 1024 * 1024, env: { ...process.env, ...env } });
+  if (r.error?.code === 'ENOENT') throw new Error(`${cmd} was not found. Install: apt-get install -y ${cmd === 'unzip' ? 'unzip' : 'gdal-bin'}`);
+  if (r.error) throw r.error;
+  const stderr = String(r.stderr ?? '').trim();
+  if (r.status !== 0 || /^ERROR\b/m.test(stderr)) throw new Error(`${cmd} failed (exit code ${r.status}): ${stderr.slice(0, 1000)}`);
+  return String(r.stdout ?? '');
+}
+
+function findVectorFile(dir) {
+  const found = readdirSync(dir, { recursive: true }).map(String).filter((f) => /\.(shp|gpkg)$/i.test(f)).sort();
+  if (found.length !== 1) throw new Error(`The sea archive must hold exactly one .shp or .gpkg file, found ${found.length}.`);
+  return path.join(dir, found[0]);
+}
+
+/**
+ * Loads the water polygons that meet the boxes of the job's cities ONCE into an unlogged, indexed table of the scratch database, cut into small pieces.
+ * `file`: a .zip holding one shapefile / GeoPackage (unpacked into `workDir`, removed afterwards), or a file GDAL reads. An unreadable, empty or projected input is an error;
+ * no polygon near the cities is not (a landlocked country). Drop the table with dropSeaTable. @returns the number of pieces loaded
+ */
+export async function loadSea(client, pgUrl, file, boxes, { workDir, run = spawnSync } = {}) {
+  if (!existsSync(file)) throw new Error(`The sea file does not exist: ${file}`);
+  const unpacked = /\.zip$/i.test(file) ? mkdtempSync(path.join(workDir, 'sea-')) : null;
+  const raw = `${SEA_TABLE}_src`;
+  try {
+    let src = file;
+    if (unpacked) { runTool('unzip', ['-q', '-o', file, '-d', unpacked], run); src = findVectorFile(unpacked); }
+    const layer = /^1: (\S+)/m.exec(runTool('ogrinfo', ['-ro', '-q', src], run))?.[1];
+    if (!layer) throw new Error(`No layer found in the sea file ${file}.`);
+    const info = runTool('ogrinfo', ['-ro', '-so', src, layer], run);
+    const total = Number(/^Feature Count: (\d+)/m.exec(info)?.[1] ?? 0);
+    const extent = /^Extent: \(([-\d.]+), ([-\d.]+)\) - \(([-\d.]+), ([-\d.]+)\)/m.exec(info)?.slice(1).map(Number);
+    if (!(total > 0) || !extent) throw new Error(`The sea file ${file} holds no polygon.`);
+    if (extent[0] < -180.001 || extent[1] < -90.001 || extent[2] > 180.001 || extent[3] > 90.001) throw new Error(`The sea file ${file} is not in longitude / latitude (EPSG:4326): extent ${extent.join(', ')}.`);
+    // a spatial index next to the unpacked shapefile makes the reads by box fast; a file of the caller is not touched
+    if (unpacked && /\.shp$/i.test(src)) runTool('ogrinfo', ['-q', src, '-sql', `CREATE SPATIAL INDEX ON "${layer}"`], run);
+    await dropSeaTable(client);
+    await client.query(`CREATE UNLOGGED TABLE ${raw} (src_fid bigint, geom geometry(Geometry, 4326))`);
+    const target = ogrPgTarget(pgUrl);
+    for (const [w, s, e, n] of seaLoadBoxes(boxes)) {
+      runTool('ogr2ogr', ['--config', 'PG_USE_COPY', 'YES', '-f', 'PostgreSQL', target.dsn, src, '-append', '-nln', raw,
+        '-dialect', 'OGRSQL', '-sql', `SELECT FID AS src_fid FROM "${layer}"`, '-spat', String(w), String(s), String(e), String(n)], run, target.env);
+    }
+    await client.query(`CREATE UNLOGGED TABLE ${SEA_TABLE} (seq bigint GENERATED ALWAYS AS IDENTITY, geom geometry(Geometry, 4326) NOT NULL)`);
+    // a polygon met by two cells is taken once
+    await client.query(`INSERT INTO ${SEA_TABLE} (geom) SELECT ST_Subdivide(ST_CollectionExtract(ST_MakeValid(geom), 3), ${SEA_TILE_VERTICES})
+      FROM (SELECT DISTINCT ON (src_fid) src_fid, geom FROM ${raw} ORDER BY src_fid) u ORDER BY src_fid`);
+    await client.query(`CREATE INDEX ${SEA_TABLE}_geom ON ${SEA_TABLE} USING gist (geom)`);
+    await client.query(`ANALYZE ${SEA_TABLE}`);
+    return Number((await client.query(`SELECT count(*) AS n FROM ${SEA_TABLE}`)).rows[0].n);
+  } finally {
+    await client.query(`DROP TABLE IF EXISTS ${raw}`).catch(() => {});
+    if (unpacked) rmSync(unpacked, { recursive: true, force: true });
+  }
+}
+
+export const dropSeaTable = (client) => client.query(`DROP TABLE IF EXISTS ${SEA_TABLE}`);
+
+/** The sea within `box` ([minLon, minLat, maxLon, maxLat], may reach over the 180th meridian) as excluding features for computeCircles. */
+export async function seaFeaturesInBox(client, box) {
+  const out = [];
+  for (const part of splitBoxAtMeridian(box)) {
+    const env = `ST_MakeEnvelope($1::float8, $2::float8, $3::float8, $4::float8, 4326)`;
+    const r = await client.query(`SELECT ST_AsText((ST_Dump(ST_CollectionExtract(ST_Intersection(geom, ${env}), 3))).geom) AS wkt FROM ${SEA_TABLE} WHERE geom && ${env} ORDER BY seq`, part);
+    for (const x of r.rows) out.push({ ref: 'sea', kind: 'sea', wkt: x.wkt, rel: false, line: false });
+  }
+  return out;
+}
+
 // ---------- PostGIS ----------
 
 /** Output rounding: the circle stays inside the remainder after rounding. */
@@ -287,6 +398,21 @@ export function cityBbox({ lat, lon }, radiusM, marginM = 0) {
 /** True when a PostgreSQL error is a cancelled statement (statement_timeout). */
 export const isStatementTimeout = (err) => err?.code === '57014';
 
+/** The `n` features with the most points (for the log of a city that hit the timeout). @returns { ref, role, points }[] */
+export function largestFeatures(features, n = 5) {
+  return [...features.parks, ...features.excl]
+    .map((f) => ({ ref: f.ref, role: f.kind, points: (f.wkt.match(/,/g)?.length ?? 0) + 1 }))
+    .sort((a, b) => b.points - a.points || (a.ref < b.ref ? -1 : a.ref > b.ref ? 1 : 0))
+    .slice(0, n);
+}
+
+/** Widens a [minLon, minLat, maxLon, maxLat] box by `marginM` metres on every side. */
+function widenBbox([w, s, e, n], marginM) {
+  const dLat = marginM / 111320;
+  const dLon = marginM / (111320 * Math.cos((((s + n) / 2) * Math.PI) / 180));
+  return [w - dLon, s - dLat, e + dLon, n + dLat];
+}
+
 /** Total size in bytes of the WKT texts of a feature list (what is sent to PostGIS). */
 export const wktBytes = (feats) => feats.reduce((n, f) => n + Buffer.byteLength(f.wkt ?? ''), 0);
 
@@ -307,16 +433,22 @@ async function insertFeatures(client, table, feats, withLine) {
 /**
  * One city, one transaction, TEMP tables (ON COMMIT DROP): nothing is stored permanently.
  * Green areas are cut to `clipBbox` (when given): only the part of a park that lies where the excluding features were loaded can hold a circle.
+ * The excluding features are cut (in the projected plane) to `loadBbox` before they are buffered, so a huge lake or reserve costs no more than its part near the city;
+ * `loadBbox` must be wider than `clipBbox` by more than the buffer (default: `clipBbox` widened by exclusionBufferM + 25 m; null: no cut). Nothing is cut without a `clipBbox`.
+ * The sea is not derived here: it comes in `features.excl` (kind "sea", see seaFeaturesInBox) and is excluded like water. All circles of all green areas are returned (the per-city limit is applied by the merge),
+ * with the raw names (ensureUniqueNames runs at the end of the merge).
  * @param client pg client of a scratch database with PostGIS
  * @param {{ lat: number, lon: number }} city
  * @param {{ parks: object[], excl: object[] }} features output of classifyGeoJsonLines
- * @param {{ minAreaM2: number, exclusionBufferM: number, maxPerCity: number }} params
+ * @param {{ minAreaM2: number, exclusionBufferM: number }} params
  * @param {number} minRadiusM smallest accepted circle radius
- * @param {{ clipBbox?: number[], statementTimeoutMs?: number }} [opts] statementTimeoutMs > 0: every statement of the city is cancelled after that long (the error has code 57014, see isStatementTimeout)
+ * @param {{ clipBbox?: number[], loadBbox?: number[]|null, statementTimeoutMs?: number }} [opts] statementTimeoutMs > 0: every statement of the city is cancelled after that long (the error has code 57014, see isStatementTimeout)
  * @returns {{ circles: { name: string|null, center: [number, number], radiusM: number, ref: string, areaM2: number, clearanceM: number|null }[], stats: object }}
  */
-export async function computeCircles(client, city, features, params, minRadiusM, { clipBbox = null, statementTimeoutMs = 0 } = {}) {
+export async function computeCircles(client, city, features, params, minRadiusM, { clipBbox = null, loadBbox, statementTimeoutMs = 0 } = {}) {
   const proj = projString(city.lat, city.lon);
+  const margin = params.exclusionBufferM + 25;
+  const cutBox = clipBbox && loadBbox !== null ? (loadBbox ?? widenBbox(clipBbox, margin)) : null;
   await client.query('BEGIN');
   try {
     if (statementTimeoutMs > 0) await client.query(`SELECT set_config('statement_timeout', $1::text, true)`, [String(Math.round(statementTimeoutMs))]); // local to this transaction
@@ -332,18 +464,23 @@ export async function computeCircles(client, city, features, params, minRadiusM,
          SELECT ref, name, kind, ST_Multi(ST_CollectionExtract(${clipped}, 3)) AS g FROM cp_park OFFSET 0) s
        WHERE g IS NOT NULL AND NOT ST_IsEmpty(g)`, clipBbox ? [proj, ...clipBbox] : [proj]);
     await client.query(`CREATE INDEX ON cp_p USING gist (g)`);
+    // gd: the whole feature (only for the free distance); g: the part of it that can reach a green area, which is buffered. Cutting comes before the buffer, in the same plane,
+    // so near the green areas nothing changes. Features within the box are not touched.
+    const env = cutBox ? `ST_Envelope(ST_Transform(ST_MakeEnvelope($3::float8, $4::float8, $5::float8, $6::float8, 4326), $1::text))` : null;
+    const cut = env ? `CASE WHEN gd @ ${env} THEN ST_MakeValid(gd) ELSE ST_MakeValid(ST_Intersection(CASE WHEN ST_IsValid(gd) THEN gd ELSE ST_MakeValid(gd) END, ${env})) END` : 'ST_MakeValid(gd)';
     await client.query(
       `CREATE TEMP TABLE cp_e ON COMMIT DROP AS
-       SELECT ref, kind, g, ST_Buffer(g, $2::float8) AS gb FROM (
-         SELECT ref, kind, ST_MakeValid(ST_Transform(ST_SetSRID(
-           CASE WHEN rel THEN (CASE WHEN line THEN ST_GeomFromText(wkt) ELSE ST_BuildArea(ST_UnaryUnion(ST_GeomFromText(wkt))) END) ELSE ST_GeomFromText(wkt) END, 4326), $1::text)) AS g
-         FROM cp_ex OFFSET 0) s
-       WHERE g IS NOT NULL AND NOT ST_IsEmpty(g)`, [proj, params.exclusionBufferM]);
+       SELECT ref, kind, gd, g, ST_Buffer(g, $2::float8) AS gb FROM (
+         SELECT ref, kind, gd, ${cut} AS g FROM (
+           SELECT ref, kind, ST_Transform(ST_SetSRID(
+             CASE WHEN rel THEN (CASE WHEN line THEN ST_GeomFromText(wkt) ELSE ST_BuildArea(ST_UnaryUnion(ST_GeomFromText(wkt))) END) ELSE ST_GeomFromText(wkt) END, 4326), $1::text) AS gd
+           FROM cp_ex OFFSET 0) r
+         WHERE gd IS NOT NULL AND NOT ST_IsEmpty(gd) OFFSET 0) s`, [proj, params.exclusionBufferM, ...(cutBox ?? [])]);
     await client.query(`CREATE INDEX ON cp_e USING gist (gb)`);
-    await client.query(`CREATE INDEX ON cp_e USING gist (g)`);
+    await client.query(`CREATE INDEX ON cp_e USING gist (gd)`);
 
     const total = Number((await client.query(`SELECT count(*) AS n FROM cp_p`)).rows[0].n);
-    const stats = { parksFound: total, belowMinArea: 0, fullyExcluded: 0, tooSmall: 0, kept: 0, droppedByMaxPerCity: 0 };
+    const stats = { parksFound: total, belowMinArea: 0, fullyExcluded: 0, tooSmall: 0, kept: 0 };
 
     // park minus the buffered excluding features, computed ONCE per park (a big city has parks that meet thousands of buffers: the union and the difference are the costly part)
     await client.query(
@@ -364,28 +501,23 @@ export async function computeCircles(client, city, features, params, minRadiusM,
        best AS (SELECT DISTINCT ON (ref) ref, name, kind, area, center, radius FROM circ ORDER BY ref, radius DESC)
        SELECT b.ref, b.name, b.kind, b.area, b.radius,
               ST_X(ST_Transform(b.center, $2::text, 4326)) AS lon, ST_Y(ST_Transform(b.center, $2::text, 4326)) AS lat,
-              (SELECT min(ST_Distance(b.center, e.g)) FROM cp_e e WHERE ST_DWithin(b.center, e.g, 300)) AS clearance
+              (SELECT min(ST_Distance(b.center, e.gd)) FROM cp_e e WHERE ST_DWithin(b.center, e.gd, 300)) AS clearance
        FROM best b ORDER BY b.area DESC, b.ref`, [minRadiusM, proj]);
     const withCircle = new Map(res.rows.map((r) => [r.ref, r]));
     const remainingRefs = (await client.query(`SELECT ref, ST_IsEmpty(g) AS empty FROM cp_rem`)).rows;
     for (const r of remainingRefs) if (!withCircle.has(r.ref)) { if (r.empty) stats.fullyExcluded++; else stats.tooSmall++; }
     await client.query('COMMIT');
 
-    const nameCount = new Map();
-    for (const r of res.rows) { if (r.name) nameCount.set(r.name, (nameCount.get(r.name) ?? 0) + 1); }
     const all = res.rows.filter((r) => Number(r.radius) >= minRadiusM).map((r) => ({
-      // an unnamed green area has name null; a name shared by several areas of the city gets the OSM reference appended
-      name: r.name === null ? null : nameCount.get(r.name) === 1 ? r.name : `${r.name} (${r.ref})`,
+      name: r.name, // an unnamed green area has name null
       center: [round(Number(r.lon), OUT_FORMAT.centerDecimals), round(Number(r.lat), OUT_FORMAT.centerDecimals)],
       radiusM: formatRadius(Number(r.radius)), ref: r.ref, areaM2: Math.round(Number(r.area)),
       clearanceM: r.clearance === null ? null : Math.round((Number(r.clearance) - Number(r.radius)) * 10) / 10,
     }));
     const fitting = all.filter((c) => c.radiusM >= minRadiusM);
     stats.tooSmall += res.rows.length - fitting.length;
-    const kept = fitting.slice(0, params.maxPerCity);
-    stats.droppedByMaxPerCity = fitting.length - kept.length;
-    stats.kept = kept.length;
-    return { circles: kept, stats };
+    stats.kept = fitting.length;
+    return { circles: fitting, stats };
   } catch (err) {
     await client.query('ROLLBACK').catch(() => {});
     throw err;
@@ -403,22 +535,33 @@ export function ensureUniqueNames(circles) {
   return circles.map((c) => (c.name !== null && count.get(c.name) > 1 && !c.name.endsWith(`(${c.ref})`) ? { ...c, name: `${c.name} (${c.ref})` } : c));
 }
 
+/** The `maxPerCity` largest circles of every city (largest area first, then ref). @returns {{ byCity, dropped: number }} */
+export function capPerCity(byCity, maxPerCity) {
+  let dropped = 0;
+  const out = {};
+  for (const [id, list] of Object.entries(byCity)) {
+    out[id] = [...list].sort(byAreaThenRef).slice(0, maxPerCity);
+    dropped += list.length - out[id].length;
+  }
+  return { byCity: out, dropped };
+}
+
 /** The identity of a circle: its OSM `ref`; a circle without a ref is identified by its centre and radius. */
 export const circleKey = (c) => (c.ref ? `ref:${c.ref}` : `at:${c.center?.[0]},${c.center?.[1]}:${c.radiusM}`);
 
 /**
  * Merges the results of several region parts (a city can come from more than one part, e.g. a city on the border of two US states):
  * per city the union of the circles of all parts, one per circle (same `ref`, or without a ref the same centre and radius; for one `ref` the larger radius wins),
- * largest area first, at most `maxPerCity`. A part in which the city is empty or missing adds nothing, so it never removes the circles of another part.
+ * largest area first. Nothing is cut off here: the per-city limit (capPerCity) comes after shared parks have been given to the nearest city. A part in which the city is empty or missing adds nothing, so it never removes the circles of another part.
  * @param {Record<string, object[]>[]} parts @returns Record<cityId, circles>
  */
-export function mergeParts(parts, maxPerCity) {
+export function mergeParts(parts) {
   const ids = [...new Set(parts.flatMap((p) => Object.keys(p)))].sort();
   const out = {};
   for (const id of ids) {
     const byKey = new Map();
     for (const p of parts) for (const c of p[id] ?? []) { const k = circleKey(c); const cur = byKey.get(k); if (!cur || c.radiusM > cur.radiusM) byKey.set(k, c); }
-    out[id] = ensureUniqueNames([...byKey.values()].sort(byAreaThenRef).slice(0, maxPerCity));
+    out[id] = [...byKey.values()].sort(byAreaThenRef);
   }
   return out;
 }

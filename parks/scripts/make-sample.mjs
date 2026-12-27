@@ -1,6 +1,6 @@
 // parks/scripts/make-sample.mjs - writes a SYNTHETIC OSM XML file (invented geometry, not real OpenStreetMap data) for local tests of the parks pipeline.
 // The scene is centred on lat 47.5, lon 19.05; sizes are in metres. Usage:
-//   node parks/scripts/make-sample.mjs --out work/sample.osm
+//   node parks/scripts/make-sample.mjs --out work/sample.osm [--sea-out work/sample-sea.geojson]
 //   osmium sort work/sample.osm -o work/sample.osm.pbf --overwrite      (osmium needs sorted input)
 import { writeFileSync } from 'node:fs';
 
@@ -36,6 +36,11 @@ export function sampleScene() {
     { id: 2007, tags: { highway: 'tertiary' }, pts: rect(-900, -900, 120, 120) },
     // a second park far to the east, only inside the "far" city of the multi-city samples
     { id: 1014, tags: { leisure: 'park', name: 'Far East Park' }, pts: rect(4200, 0, 300, 300) },
+    // a coastline running south (land on its left = east, sea on its right = west) through a park, and a park with a marsh in it
+    { id: 2008, tags: { natural: 'coastline' }, pts: [P(-1300, 3000), P(-1300, -3000)] },
+    { id: 1015, tags: { leisure: 'park', name: 'Shore Park' }, pts: rect(-1300, 0, 300, 300) },
+    { id: 1016, tags: { leisure: 'park', name: 'Marsh Park' }, pts: rect(-1000, 700, 200, 200) },
+    { id: 2009, tags: { natural: 'wetland' }, pts: rect(-960, 700, 120, 200) },
     // members of the multipolygon (untagged)
     { id: 1301, tags: {}, pts: rect(0, 600, 260, 260) },
     { id: 1302, tags: {}, pts: rect(0, 600, 100, 100) },
@@ -60,8 +65,15 @@ export function sampleOsmXml() {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<osm version="0.6" generator="synthetic sample">\n${[...nodeXml, ...wayXml, ...relXml].join('\n')}\n</osm>\n`;
 }
 
+/** The sea of the scene (invented): west of the coastline, as GeoJSON that stands for the world-wide water polygons (--sea). */
+export function sampleSeaGeoJson() {
+  return JSON.stringify({ type: 'FeatureCollection', features: [{ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [rect(-5650, 0, 8700, 10000)] } }] });
+}
+
 if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).href) {
   const i = process.argv.indexOf('--out');
   if (i < 0 || !process.argv[i + 1]) { console.error('Required: --out <file.osm>'); process.exit(1); }
   writeFileSync(process.argv[i + 1], sampleOsmXml());
+  const s = process.argv.indexOf('--sea-out');
+  if (s >= 0 && process.argv[s + 1]) writeFileSync(process.argv[s + 1], sampleSeaGeoJson());
 }

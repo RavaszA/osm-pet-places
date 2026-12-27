@@ -130,12 +130,19 @@ public green areas, away from roads, water, railways, schools, playgrounds, fore
 | Input | OSM tags |
 |---|---|
 | Green areas | `leisure=park`, `garden`, `recreation_ground`, `common`, `nature_reserve`, `dog_park`; `landuse=recreation_ground`, `village_green`, `grass`, `meadow` (not with `access=private` / `no`) |
-| Excluded features | `natural=water`; any `waterway`; `highway` except `footway`, `path`, `cycleway`, `pedestrian`, `track`; any `railway`; `amenity=school` / `kindergarten`; `leisure=playground`; `landuse=forest`, `natural=wood`; anything with `access=private` / `no` |
+| Excluded features | `natural=water`; `natural=wetland`; the sea (water polygons, see below); `natural=coastline`; any `waterway`; `highway` except `footway`, `path`, `cycleway`, `pedestrian`, `track`; any `railway`; `amenity=school` / `kindergarten`; `leisure=playground`; `landuse=forest`, `natural=wood`; anything with `access=private` / `no` |
 
 Roads, railways and waterways count as lines (a closed ring road is a ring, not a filled area); water, forests, schools and the like count as areas.
-Every excluding feature is buffered by `exclusionBufferM`; the circle is the maximum inscribed circle of what is left of a green area
+
+**Sea.** OSM has no area for the sea, only the coastline, and a regional extract holds only its own part of it. The sea therefore comes from the world-wide
+[water polygons](https://osmdata.openstreetmap.de/data/water-polygons.html) (`water-polygons-split-4326.zip`, made from the OSM coastline, © OpenStreetMap contributors, ODbL).
+The `plan` job downloads them once per run; each build job loads the part near its cities (`--sea`) and stops if the file is missing or unreadable. The sea is excluded and buffered like any water,
+and the coastline of the extract is excluded as a line.
+
+Excluding features are cut to the loaded box before they are buffered, so a huge lake or reserve costs no more than its part near the city. Every excluding feature is buffered by `exclusionBufferM`; the circle is the maximum inscribed circle of what is left of a green area
 (computed with PostGIS on a throw-away database). Areas smaller than `minAreaM2` and circles smaller than `minRadiusM` are dropped; at most
-`maxPerCity` circles are kept per city (largest area first). A green area inside the radius of several cities stays with the city whose centre is nearest to it.
+`maxPerCity` circles are kept per city (largest area first). A green area inside the radius of several cities stays with the city whose centre is nearest to it; this is decided first and the per-city limit is applied afterwards,
+so a city whose largest parks all belong to a neighbour keeps its own smaller ones.
 The numbers are in `parks/params.json`.
 
 - `parks/cities/<COUNTRY>.json` - one city per line: `[id, lon, lat, radiusM]`. The city centres come from [GeoNames](https://www.geonames.org) (CC BY 4.0).
@@ -144,7 +151,9 @@ The numbers are in `parks/params.json`.
   The output is deterministic; `version` only increases when the content changes.
 - `parks/out/<COUNTRY>.html` - a standalone spot-check map (Leaflet + OpenStreetMap tiles) with the smallest and the tightest circles listed.
 
-**Cleaning.** The last step of the merge (full runs and `cities` patches alike) removes two kinds of circles, so a city can end up with fewer of them; the file format does not change:
+**Summary.** The merge writes, to the log and to the run's summary page, the circles before and after per country, the number of cities without a circle, the cities that hit the statement timeout and the cities that lost all their circles (at most 50 names per country in the last list). A run that would leave a country with less than half of its circles stops, unless the `allow-shrink` box is ticked.
+
+**Cleaning.** Before the per-city limit, the merge (full runs and `cities` patches alike) removes two kinds of circles, so a city can end up with fewer of them; the file format does not change:
 
 - circles listed in `scripts/parks-exclude.json` (`excludeRefs`: `[{ "ref": "way/123", "reason": "..." }]`, empty by default). A malformed entry is an error; a ref that is not found is only a warning (a ref that an earlier run already removed is reported this way too);
 - circles with the same centre within a city: one is kept - a named one first, then the larger radius, then the smaller OSM number.
@@ -161,7 +170,7 @@ loads the features into an indexed table of the scratch database and computes th
 The country of `europe/ireland-and-northern-ireland` is `IE` and its cities are those of `parks/cities/IE.json` (city based, no subtraction needed); the cities of `GB` come from `europe/united-kingdom`.
 A very large city can be added or redone later without a full run: give `cities` (e.g. the id of London) and tick `commit`; `plan` then keeps only the regions whose country list holds one of those ids,
 only those cities are recomputed and patched into the existing `parks/data/<COUNTRY>.json` (all other cities stay as they are; a city that hits the timeout keeps its old circles), the html is regenerated and committed. Without `commit` a `cities` run is a trial
-that commits nothing. `statement-timeout` (seconds, default 900) is the limit of one PostGIS statement of a city; raise it for a huge city. Locally the same patch is `--merge --patch`.
+that commits nothing; its build log also lists the circles of each city (at most 40). `statement-timeout` (seconds, default 900) is the limit of one PostGIS statement of a city; raise it for a huge city. Locally the same patch is `--merge --patch`.
 All parts of a country must be processed in the same (full) run (a file may not shrink to less than half without `--allow-shrink`). The workflow is independent of the other two.
 The city lists (31,993 cities in 210 countries, all in `parks/cities/`) were exported with a script of the data owner: the `europe` group has about 6,800 cities in 45 countries (the largest DE 963, GB 804, FR 657, IT 598, ES 544);
 the `americas` and `rest` groups add 165 countries (the largest IN 3,743, US 3,126, BR 2,278, CN 2,105, JP 1,217, RU 981).
@@ -169,18 +178,18 @@ the `americas` and `rest` groups add 165 countries (the largest IN 3,743, US 3,1
 (`shard` k of N, matrix entries `shard` / `shards`; the part file is `<region>--s<k>of<N>.json`): each job computes every N-th city (sorted by id), the parts are merged as usual. A run with `cities` is never sharded.
 **Split regions.** In `scripts/regions.json` the `split` regions are replaced by their sub-regions (the US state by state); such a sub-region holds only part of its country, so its job computes only the cities whose circle
 (radius + `exclusionBufferM`) meets the bounding box in the header of the downloaded file (`osmium fileinfo -j`; a header without a bounding box is an error). A city near a border is computed in the parts on both sides; the merge
-takes the union of the circles of all parts (one per `ref`, the larger radius wins), ranks them as usual and keeps at most `maxPerCity`. A city that hits the statement timeout in one part adds nothing from that part (a warning names it)
-and does not remove the circles of another part. If a job has more cities than the limit of its country and no shard, the build logs a warning.
-Locally (needs `osmium`, the Node dependency of `parks/package.json` and a PostGIS database whose name contains `scratch`, `tmp`, `temp` or `parks`):
+takes the union of the circles of all parts (one per `ref`, the larger radius wins), then continues as described above. A city that hits the statement timeout in one part adds nothing from that part (a warning names it)
+and does not remove the circles of another part. A city that hits the timeout also has its five features with the most points logged. If a job has more cities than the limit of its country and no shard, the build logs a warning.
+Locally (needs `osmium`, `ogr2ogr` / `ogrinfo` from `gdal-bin`, the water polygons file, the Node dependency of `parks/package.json` and a PostGIS database whose name contains `scratch`, `tmp`, `temp` or `parks`):
 
 ```sh
 npm ci --prefix parks
-node parks/scripts/build-parks.mjs --region europe/hungary --index index-v1.json --pbf hungary-latest.osm.pbf --parts-dir work/parts --pg-url postgres://user:pass@localhost/parks_scratch
+node parks/scripts/build-parks.mjs --region europe/hungary --index index-v1.json --pbf hungary-latest.osm.pbf --sea water-polygons-split-4326.zip --parts-dir work/parts --pg-url postgres://user:pass@localhost/parks_scratch
 node parks/scripts/build-parks.mjs --merge --parts-dir work/parts
 ```
 
-Tests: `node --test test/*.test.mjs` (the parks tests that import `build-parks.mjs` need `npm ci --prefix parks`; they are skipped without it).
-`parks/scripts/make-sample.mjs` writes a small synthetic OSM file (invented geometry) for trying the pipeline without a download.
+Tests: `node --test test/*.test.mjs` (the parks tests that import `build-parks.mjs` need `npm ci --prefix parks`; they are skipped without it). The geometry tests of `test/parks-geo.test.mjs` also need PostGIS: set `PARKS_TEST_DATABASE_URL` to a scratch database, otherwise they are skipped.
+`--no-sea` replaces `--sea` for a local trial without the sea. `parks/scripts/make-sample.mjs` writes a small synthetic OSM file (invented geometry, and with `--sea-out` a matching sea file) for trying the pipeline without a download.
 The scripts `parks/scripts/*.mjs` use only `scripts/pet-places-lib.mjs` (region index parsing) besides Node.js built-ins and `pg`.
 
 ## Hiking trails
