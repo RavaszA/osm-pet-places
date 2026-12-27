@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "AT",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -20,14 +20,15 @@
       {"name":"Nationalpark Donau-Auen","center":[16.494028,48.182091],"radiusM":173.2,"source":"osm","ref":"relation/1773407"},
       {"name":"Prater","center":[16.402434,48.207469],"radiusM":86.6,"source":"osm","ref":"relation/1406382"},
       {"name":"Schlosspark Schönbrunn","center":[16.30535,48.184805],"radiusM":199.5,"source":"osm","ref":"relation/5183571"},
-      {"name":"Erholungsgebiet Wienerberg","center":[16.346474,48.161406],"radiusM":34.1,"source":"osm","ref":"way/8106126"},
+      {"name":"Erholungsgebiet Wienerberg","center":[16.346475,48.161442],"radiusM":32.1,"source":"osm","ref":"way/8106126"},
       {"name":null,"center":[16.448771,48.186704],"radiusM":298.2,"source":"osm","ref":"way/796513926"},
       {"name":"Erholungsgebiet Laaer Wald","center":[16.401355,48.162845],"radiusM":140.7,"source":"osm","ref":"relation/5913202"},
       {"name":"Naturschutzgebiet Breitenlee","center":[16.485947,48.2652],"radiusM":44.6,"source":"osm","ref":"relation/20711989"},
-      {"name":"Donaupark","center":[16.410659,48.238941],"radiusM":73.1,"source":"osm","ref":"way/26640483"}
+      {"name":"Donaupark","center":[16.410655,48.238938],"radiusM":73.2,"source":"osm","ref":"way/26640483"},
+      {"name":"Kurpark Oberlaa","center":[16.402429,48.145643],"radiusM":39.6,"source":"osm","ref":"relation/3612542"}
     ],
     "gn-2761524": [
-      {"name":"Volksgarten","center":[14.02152,48.152648],"radiusM":43.2,"source":"osm","ref":"relation/21522572"},
+      {"name":"Volksgarten","center":[14.021515,48.152664],"radiusM":43.2,"source":"osm","ref":"relation/21522572"},
       {"name":"Welldorado","center":[14.015167,48.148508],"radiusM":62.8,"source":"osm","ref":"way/143370226"},
       {"name":null,"center":[14.047891,48.18514],"radiusM":43.9,"source":"osm","ref":"way/168295136"},
       {"name":null,"center":[14.024531,48.148209],"radiusM":29.2,"source":"osm","ref":"way/198114258"},
@@ -90,7 +91,8 @@
       {"name":"Felmayergarten","center":[16.475974,48.134964],"radiusM":44,"source":"osm","ref":"way/30549274"},
       {"name":"Schwechater Bad","center":[16.469982,48.138061],"radiusM":62.3,"source":"osm","ref":"way/30798140"},
       {"name":"Kellerberg","center":[16.482013,48.135671],"radiusM":39.9,"source":"osm","ref":"way/150508990"},
-      {"name":"Park der Ruhe und Kraft","center":[16.445971,48.151841],"radiusM":77.6,"source":"osm","ref":"way/223848372"}
+      {"name":"Park der Ruhe und Kraft","center":[16.445971,48.151841],"radiusM":77.6,"source":"osm","ref":"way/223848372"},
+      {"name":"Rathauspark","center":[16.473412,48.139292],"radiusM":28.8,"source":"osm","ref":"way/30549273"}
     ],
     "gn-2766429": [
       {"name":"St. Pöltner Seen","center":[15.652211,48.222745],"radiusM":29.6,"source":"osm","ref":"way/1039559809"},
@@ -129,15 +131,16 @@
       {"name":"Burgwiese","center":[16.268551,48.092108],"radiusM":43.1,"source":"osm","ref":"way/96789072"}
     ],
     "gn-2772173": [
-      {"name":null,"center":[9.688645,47.431681],"radiusM":229.3,"source":"osm","ref":"way/1051271914"},
+      {"name":null,"center":[9.689235,47.430618],"radiusM":185.4,"source":"osm","ref":"way/1051271914"},
       {"name":null,"center":[9.679599,47.421386],"radiusM":131.5,"source":"osm","ref":"way/1051271915"},
       {"name":null,"center":[9.682506,47.440583],"radiusM":161.3,"source":"osm","ref":"way/1051269947"},
       {"name":null,"center":[9.652547,47.417198],"radiusM":64,"source":"osm","ref":"way/694211331"},
-      {"name":"Soren, Gleggen-Köblern, Schweizer Ried und Birken-Schwarzes Zeug","center":[9.690035,47.446821],"radiusM":124.9,"source":"osm","ref":"way/189749243"},
+      {"name":"Soren, Gleggen-Köblern, Schweizer Ried und Birken-Schwarzes Zeug","center":[9.676923,47.446754],"radiusM":90.4,"source":"osm","ref":"way/189749243"},
       {"name":null,"center":[9.64929,47.413667],"radiusM":92.4,"source":"osm","ref":"way/1156326721"},
       {"name":null,"center":[9.669149,47.406861],"radiusM":74.6,"source":"osm","ref":"way/1052380815"},
       {"name":null,"center":[9.666986,47.404831],"radiusM":98,"source":"osm","ref":"way/1052380816"},
-      {"name":null,"center":[9.680976,47.427034],"radiusM":90.2,"source":"osm","ref":"way/699113832"}
+      {"name":null,"center":[9.680976,47.427034],"radiusM":90.2,"source":"osm","ref":"way/699113832"},
+      {"name":null,"center":[9.681254,47.445362],"radiusM":85.9,"source":"osm","ref":"way/1076373167"}
     ],
     "gn-2772400": [
       {"name":null,"center":[14.303531,48.323545],"radiusM":99.7,"source":"osm","ref":"way/13654764"},
@@ -149,7 +152,7 @@
       {"name":null,"center":[14.265684,48.327168],"radiusM":66.9,"source":"osm","ref":"way/146613805"},
       {"name":"Bauernbergpark","center":[14.281611,48.295156],"radiusM":73,"source":"osm","ref":"way/19840042"},
       {"name":null,"center":[14.292316,48.329599],"radiusM":141.8,"source":"osm","ref":"way/147732644"},
-      {"name":null,"center":[14.289157,48.325494],"radiusM":32.9,"source":"osm","ref":"way/147534885"}
+      {"name":"ASKÖ-Sportanlage Linz-Urfahr","center":[14.277604,48.324017],"radiusM":74.2,"source":"osm","ref":"way/132520260"}
     ],
     "gn-2773549": [
       {"name":null,"center":[15.614962,48.400838],"radiusM":38.7,"source":"osm","ref":"way/466072054"},
@@ -190,7 +193,7 @@
     "gn-2775220": [
       {"name":null,"center":[11.377687,47.275104],"radiusM":93.7,"source":"osm","ref":"way/39847789"},
       {"name":null,"center":[11.381165,47.242083],"radiusM":69.3,"source":"osm","ref":"relation/12771721"},
-      {"name":"Ferrariwiese (way/303539682)","center":[11.392209,47.248802],"radiusM":111.4,"source":"osm","ref":"way/303539682"},
+      {"name":"Ferrariwiese","center":[11.392209,47.248802],"radiusM":111.4,"source":"osm","ref":"way/303539682"},
       {"name":null,"center":[11.374474,47.270177],"radiusM":69,"source":"osm","ref":"way/39847794"},
       {"name":"Hofgarten","center":[11.396672,47.270682],"radiusM":66.5,"source":"osm","ref":"way/7745439"},
       {"name":null,"center":[11.36219,47.249275],"radiusM":58.5,"source":"osm","ref":"way/570256251"},
@@ -236,13 +239,13 @@
       {"name":null,"center":[9.571206,47.249],"radiusM":69.9,"source":"osm","ref":"way/511306806"}
     ],
     "gn-2780741": [
-      {"name":null,"center":[9.712018,47.429122],"radiusM":249.2,"source":"osm","ref":"relation/14524417"},
+      {"name":null,"center":[9.711419,47.426785],"radiusM":203.8,"source":"osm","ref":"relation/14524417"},
       {"name":null,"center":[9.713012,47.402718],"radiusM":215.4,"source":"osm","ref":"way/1052410935"},
       {"name":null,"center":[9.713556,47.397015],"radiusM":141.7,"source":"osm","ref":"way/1052410936"},
       {"name":null,"center":[9.763063,47.422574],"radiusM":80.5,"source":"osm","ref":"way/1060834640"},
       {"name":null,"center":[9.768638,47.431027],"radiusM":131.6,"source":"osm","ref":"way/369337043"},
       {"name":null,"center":[9.714709,47.420781],"radiusM":147.4,"source":"osm","ref":"way/1052658835"},
-      {"name":null,"center":[9.73287,47.434077],"radiusM":65.9,"source":"osm","ref":"way/1051133389"},
+      {"name":null,"center":[9.736271,47.436185],"radiusM":63.8,"source":"osm","ref":"way/1051133389"},
       {"name":null,"center":[9.744109,47.435224],"radiusM":131.4,"source":"osm","ref":"way/1051133390"},
       {"name":null,"center":[9.717581,47.417992],"radiusM":79.8,"source":"osm","ref":"way/461364934"},
       {"name":null,"center":[9.716295,47.423564],"radiusM":100.3,"source":"osm","ref":"way/1051342233"}

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "PL",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -24,19 +24,20 @@
       {"name":null,"center":[18.704507,50.035954],"radiusM":43.9,"source":"osm","ref":"way/1072084054"},
       {"name":"Park Staromiejski","center":[18.69113,50.047482],"radiusM":37,"source":"osm","ref":"way/217932609"},
       {"name":null,"center":[18.680278,50.044628],"radiusM":37.8,"source":"osm","ref":"way/1300022628"},
-      {"name":null,"center":[18.696127,50.03005],"radiusM":32.8,"source":"osm","ref":"way/1265871197"}
+      {"name":null,"center":[18.696127,50.03005],"radiusM":32.8,"source":"osm","ref":"way/1265871197"},
+      {"name":null,"center":[18.69689,50.033826],"radiusM":31.2,"source":"osm","ref":"way/1073527748"}
     ],
     "gn-3080071": [
       {"name":"Półwysep Rybacki","center":[17.02923,53.364223],"radiusM":57.4,"source":"osm","ref":"way/461351554"},
       {"name":"Park Słoneczny","center":[17.026981,53.371787],"radiusM":51.6,"source":"osm","ref":"way/469377471"},
       {"name":null,"center":[17.014356,53.355938],"radiusM":46,"source":"osm","ref":"way/1234992089"},
       {"name":null,"center":[17.029372,53.367601],"radiusM":64.1,"source":"osm","ref":"way/469378659"},
-      {"name":null,"center":[17.034473,53.368007],"radiusM":35.9,"source":"osm","ref":"way/557486621"},
+      {"name":null,"center":[17.033763,53.367009],"radiusM":31.7,"source":"osm","ref":"way/557486621"},
       {"name":null,"center":[17.025499,53.36226],"radiusM":59.3,"source":"osm","ref":"way/564407042"},
       {"name":"Park Pamięci","center":[17.036343,53.356875],"radiusM":54,"source":"osm","ref":"way/461351552"},
-      {"name":null,"center":[17.050534,53.365729],"radiusM":31,"source":"osm","ref":"way/1234990034"},
       {"name":null,"center":[17.031489,53.378442],"radiusM":46,"source":"osm","ref":"way/564127170"},
-      {"name":"Park Miejski","center":[17.049134,53.361387],"radiusM":35.4,"source":"osm","ref":"way/479956404"}
+      {"name":"Park Miejski","center":[17.049134,53.361387],"radiusM":35.4,"source":"osm","ref":"way/479956404"},
+      {"name":null,"center":[17.018921,53.372654],"radiusM":47.9,"source":"osm","ref":"way/560097390"}
     ],
     "gn-3080074": [
       {"name":"Park Góra Mieszczańska","center":[15.933532,51.129832],"radiusM":154.6,"source":"osm","ref":"way/371718840"},
@@ -76,7 +77,7 @@
       {"name":"Park Miejski im. Tadeusza Kościuszki","center":[19.407674,51.859704],"radiusM":55.1,"source":"osm","ref":"way/119241342"},
       {"name":null,"center":[19.425279,51.861245],"radiusM":66.2,"source":"osm","ref":"way/230103883"},
       {"name":null,"center":[19.417856,51.861253],"radiusM":51.5,"source":"osm","ref":"way/1152756201"},
-      {"name":null,"center":[19.398586,51.875256],"radiusM":50,"source":"osm","ref":"way/453776204"},
+      {"name":null,"center":[19.398586,51.875257],"radiusM":50,"source":"osm","ref":"way/453776204"},
       {"name":null,"center":[19.387648,51.866218],"radiusM":61.7,"source":"osm","ref":"way/502185447"},
       {"name":null,"center":[19.385073,51.847294],"radiusM":60,"source":"osm","ref":"way/321272996"},
       {"name":"Rodzinny Ogród Działkowy \"Relaks\"","center":[19.422833,51.849316],"radiusM":67.1,"source":"osm","ref":"way/177016067"},
@@ -120,7 +121,7 @@
     "gn-3080866": [
       {"name":null,"center":[19.980882,49.30271],"radiusM":176.6,"source":"osm","ref":"way/962147985"},
       {"name":null,"center":[19.962741,49.318908],"radiusM":283.4,"source":"osm","ref":"way/788507948"},
-      {"name":null,"center":[19.972444,49.293989],"radiusM":107.9,"source":"osm","ref":"way/779676900"},
+      {"name":null,"center":[19.972411,49.29401],"radiusM":106.4,"source":"osm","ref":"way/779676900"},
       {"name":null,"center":[19.944487,49.316322],"radiusM":118.6,"source":"osm","ref":"way/784395818"},
       {"name":null,"center":[19.937171,49.288118],"radiusM":128.6,"source":"osm","ref":"way/774834005"},
       {"name":null,"center":[19.932397,49.27917],"radiusM":112.9,"source":"osm","ref":"relation/10740714"},
@@ -155,7 +156,7 @@
       {"name":null,"center":[16.822708,50.593279],"radiusM":71.8,"source":"osm","ref":"way/169779839"},
       {"name":null,"center":[16.807357,50.58598],"radiusM":28.8,"source":"osm","ref":"way/397199949"},
       {"name":null,"center":[16.821899,50.592115],"radiusM":31,"source":"osm","ref":"way/170982612"},
-      {"name":null,"center":[16.803716,50.598834],"radiusM":34.1,"source":"osm","ref":"way/1138057169"},
+      {"name":null,"center":[16.803719,50.59883],"radiusM":33.7,"source":"osm","ref":"way/1138057169"},
       {"name":null,"center":[16.819339,50.590416],"radiusM":28.8,"source":"osm","ref":"relation/13178744"},
       {"name":null,"center":[16.80161,50.598005],"radiusM":35.5,"source":"osm","ref":"way/1554749954"}
     ],
@@ -173,7 +174,15 @@
     ],
     "gn-3081368": [
       {"name":null,"center":[16.959629,51.089423],"radiusM":233.6,"source":"osm","ref":"way/1583184835"},
-      {"name":"tereny wodonośne Wrocławia","center":[17.116917,51.083115],"radiusM":117.7,"source":"osm","ref":"way/189086179"}
+      {"name":"tereny wodonośne Wrocławia","center":[17.117059,51.083113],"radiusM":112.3,"source":"osm","ref":"way/189086179"},
+      {"name":"Park Oporowski","center":[16.963403,51.086525],"radiusM":136.2,"source":"osm","ref":"way/1197290075"},
+      {"name":null,"center":[17.099561,51.077096],"radiusM":102,"source":"osm","ref":"way/269444566"},
+      {"name":null,"center":[17.111672,51.086373],"radiusM":103,"source":"osm","ref":"way/785562266"},
+      {"name":null,"center":[16.952368,51.090033],"radiusM":53.2,"source":"osm","ref":"way/310134673"},
+      {"name":null,"center":[17.103894,51.070853],"radiusM":56.3,"source":"osm","ref":"relation/15536494"},
+      {"name":null,"center":[17.099504,51.083932],"radiusM":37.4,"source":"osm","ref":"relation/3607682"},
+      {"name":null,"center":[17.114257,51.087531],"radiusM":63.5,"source":"osm","ref":"way/785562264"},
+      {"name":null,"center":[17.0011,51.150691],"radiusM":84.1,"source":"osm","ref":"way/1250019648"}
     ],
     "gn-3081677": [
       {"name":"Rodzinny Park Rozrywki „Trzy Wzgórza”","center":[18.454307,50.011462],"radiusM":60.4,"source":"osm","ref":"way/93216751"},
@@ -195,20 +204,20 @@
       {"name":null,"center":[19.047424,52.65833],"radiusM":31.9,"source":"osm","ref":"way/1196015654"},
       {"name":null,"center":[19.039289,52.652633],"radiusM":44.9,"source":"osm","ref":"way/340133541"},
       {"name":null,"center":[19.081676,52.640467],"radiusM":37.1,"source":"osm","ref":"way/805058821"},
-      {"name":null,"center":[19.077683,52.666868],"radiusM":37.6,"source":"osm","ref":"way/172199762"},
-      {"name":null,"center":[19.04755,52.649564],"radiusM":33.4,"source":"osm","ref":"way/1231939981"}
+      {"name":null,"center":[19.04755,52.649564],"radiusM":33.4,"source":"osm","ref":"way/1231939981"},
+      {"name":null,"center":[19.047638,52.649559],"radiusM":29,"source":"osm","ref":"way/1231939982"}
     ],
     "gn-3082197": [
       {"name":null,"center":[18.550303,51.216365],"radiusM":87,"source":"osm","ref":"way/249080900"},
       {"name":"Lasek Miejski im. Powstańców 1863r.","center":[18.538244,51.220561],"radiusM":28.3,"source":"osm","ref":"way/1382287230"},
-      {"name":null,"center":[18.570361,51.241281],"radiusM":73,"source":"osm","ref":"way/250858593"},
       {"name":null,"center":[18.581641,51.232806],"radiusM":93.5,"source":"osm","ref":"way/249927320"},
       {"name":null,"center":[18.578322,51.23513],"radiusM":71.8,"source":"osm","ref":"way/256703694"},
       {"name":null,"center":[18.577622,51.238258],"radiusM":63.1,"source":"osm","ref":"way/257611812"},
       {"name":null,"center":[18.536086,51.212919],"radiusM":76,"source":"osm","ref":"way/291982478"},
       {"name":null,"center":[18.603774,51.214352],"radiusM":50.6,"source":"osm","ref":"way/250759368"},
       {"name":null,"center":[18.60252,51.215919],"radiusM":49.6,"source":"osm","ref":"way/252086836"},
-      {"name":null,"center":[18.540295,51.215194],"radiusM":56.8,"source":"osm","ref":"way/249503998"}
+      {"name":null,"center":[18.540295,51.215194],"radiusM":56.8,"source":"osm","ref":"way/249503998"},
+      {"name":null,"center":[18.568786,51.208521],"radiusM":29.8,"source":"osm","ref":"way/968283563"}
     ],
     "gn-3082473": [
       {"name":"Trójmiejski Park Krajobrazowy","center":[18.227688,54.592149],"radiusM":68.6,"source":"osm","ref":"relation/4508301"},
@@ -239,12 +248,12 @@
       {"name":null,"center":[16.281663,50.754318],"radiusM":134.2,"source":"osm","ref":"way/829700786"},
       {"name":null,"center":[16.277426,50.796237],"radiusM":91,"source":"osm","ref":"way/1091072783"},
       {"name":null,"center":[16.277437,50.792997],"radiusM":67.3,"source":"osm","ref":"way/1091071666"},
+      {"name":null,"center":[16.323453,50.780846],"radiusM":46.2,"source":"osm","ref":"way/1597527628"},
       {"name":null,"center":[16.309405,50.790355],"radiusM":76.4,"source":"osm","ref":"way/291802614"},
       {"name":null,"center":[16.287495,50.751653],"radiusM":50.7,"source":"osm","ref":"way/829700788"},
       {"name":null,"center":[16.280664,50.760574],"radiusM":52.7,"source":"osm","ref":"way/243816799"},
       {"name":null,"center":[16.2536,50.762093],"radiusM":67.2,"source":"osm","ref":"way/829700794"},
-      {"name":null,"center":[16.303793,50.789814],"radiusM":46.9,"source":"osm","ref":"relation/4778031"},
-      {"name":null,"center":[16.322295,50.767959],"radiusM":54,"source":"osm","ref":"way/1448692702"}
+      {"name":null,"center":[16.303793,50.789814],"radiusM":46.9,"source":"osm","ref":"relation/4778031"}
     ],
     "gn-3082712": [
       {"name":"Wągrowiecka ostoja","center":[17.180468,52.802977],"radiusM":74.6,"source":"osm","ref":"way/423723093"},
@@ -287,7 +296,7 @@
       {"name":"Park Uzdrowiskowy","center":[16.866284,54.58814],"radiusM":52.8,"source":"osm","ref":"way/422300270"},
       {"name":null,"center":[16.865632,54.56335],"radiusM":36.7,"source":"osm","ref":"way/1213719120"},
       {"name":"Ośrodek Uroczysko","center":[16.842714,54.582007],"radiusM":60.7,"source":"osm","ref":"way/432255812"},
-      {"name":null,"center":[16.885131,54.58291],"radiusM":33.2,"source":"osm","ref":"way/582193940"},
+      {"name":null,"center":[16.886707,54.583181],"radiusM":32.4,"source":"osm","ref":"way/582193940"},
       {"name":null,"center":[16.857367,54.571482],"radiusM":61.5,"source":"osm","ref":"way/1189507152"},
       {"name":null,"center":[16.874225,54.574224],"radiusM":42.2,"source":"osm","ref":"way/1318828082"},
       {"name":null,"center":[16.8998,54.580259],"radiusM":54.1,"source":"osm","ref":"way/270244320"}
@@ -373,19 +382,20 @@
       {"name":null,"center":[18.882527,50.444248],"radiusM":68.9,"source":"osm","ref":"way/113795399"},
       {"name":null,"center":[18.895686,50.442158],"radiusM":40.2,"source":"osm","ref":"way/227205640"},
       {"name":null,"center":[18.840376,50.437471],"radiusM":63.4,"source":"osm","ref":"way/1315783670"},
-      {"name":null,"center":[18.875758,50.437201],"radiusM":55.6,"source":"osm","ref":"way/229970107"}
+      {"name":null,"center":[18.875758,50.437201],"radiusM":55.6,"source":"osm","ref":"way/229970107"},
+      {"name":"Park Redena","center":[18.842618,50.452308],"radiusM":41.3,"source":"osm","ref":"way/45825582"}
     ],
     "gn-3083826": [
-      {"name":"Szuwary nad jeziorem Wielimie","center":[16.699857,53.72479],"radiusM":205.9,"source":"osm","ref":"relation/6297514"},
       {"name":null,"center":[16.731968,53.717085],"radiusM":72.4,"source":"osm","ref":"way/1473451970"},
       {"name":null,"center":[16.72856,53.695322],"radiusM":80.9,"source":"osm","ref":"way/1470378556"},
-      {"name":null,"center":[16.722246,53.721486],"radiusM":76.3,"source":"osm","ref":"way/366501782"},
+      {"name":null,"center":[16.722294,53.721423],"radiusM":75.6,"source":"osm","ref":"way/366501782"},
       {"name":null,"center":[16.686015,53.693975],"radiusM":43.8,"source":"osm","ref":"way/350597208"},
       {"name":null,"center":[16.667671,53.72218],"radiusM":49.6,"source":"osm","ref":"way/360503105"},
       {"name":null,"center":[16.702956,53.70777],"radiusM":40.8,"source":"osm","ref":"way/293326687"},
-      {"name":null,"center":[16.728497,53.698032],"radiusM":62.1,"source":"osm","ref":"way/1471786205"},
+      {"name":null,"center":[16.728593,53.697976],"radiusM":56,"source":"osm","ref":"way/1471786205"},
       {"name":null,"center":[16.734836,53.696775],"radiusM":40.7,"source":"osm","ref":"way/1471774906"},
-      {"name":null,"center":[16.733553,53.716407],"radiusM":44,"source":"osm","ref":"way/1473451959"}
+      {"name":null,"center":[16.733553,53.716407],"radiusM":44,"source":"osm","ref":"way/1473451959"},
+      {"name":null,"center":[16.698051,53.711618],"radiusM":42.8,"source":"osm","ref":"way/267694941"}
     ],
     "gn-3083829": [
       {"name":"Cmentarz Centralny","center":[14.512238,53.417795],"radiusM":297.7,"source":"osm","ref":"way/23487743"},
@@ -402,14 +412,14 @@
     "gn-3083878": [
       {"name":null,"center":[16.579844,52.628045],"radiusM":116.1,"source":"osm","ref":"way/358525428"},
       {"name":"Park im. Zofii i Michała Mycielskich","center":[16.566583,52.600464],"radiusM":28.9,"source":"osm","ref":"relation/6825259"},
-      {"name":null,"center":[16.576559,52.591947],"radiusM":34.7,"source":"osm","ref":"way/526215795"},
-      {"name":null,"center":[16.570809,52.602681],"radiusM":72.2,"source":"osm","ref":"way/526215772"},
+      {"name":null,"center":[16.576555,52.591953],"radiusM":34.7,"source":"osm","ref":"way/526215795"},
+      {"name":null,"center":[16.570889,52.602754],"radiusM":62.6,"source":"osm","ref":"way/526215772"},
       {"name":"Park Zamkowy","center":[16.578983,52.615205],"radiusM":50.8,"source":"osm","ref":"way/172510328"},
-      {"name":null,"center":[16.580976,52.593401],"radiusM":91.8,"source":"osm","ref":"way/526215796"},
-      {"name":"Park Jana III Sobieskiego","center":[16.575654,52.611412],"radiusM":31.8,"source":"osm","ref":"way/409064307"},
+      {"name":null,"center":[16.580945,52.593428],"radiusM":78.1,"source":"osm","ref":"way/526215796"},
+      {"name":"Park Jana III Sobieskiego","center":[16.575657,52.611414],"radiusM":31.8,"source":"osm","ref":"way/409064307"},
       {"name":null,"center":[16.577099,52.606501],"radiusM":65.7,"source":"osm","ref":"way/445486644"},
       {"name":null,"center":[16.581634,52.634046],"radiusM":45.7,"source":"osm","ref":"way/483494010"},
-      {"name":null,"center":[16.563582,52.605884],"radiusM":29.6,"source":"osm","ref":"way/526215780"}
+      {"name":null,"center":[16.581234,52.614583],"radiusM":51.7,"source":"osm","ref":"way/471952899"}
     ],
     "gn-3083955": [
       {"name":null,"center":[14.216422,53.906401],"radiusM":58.6,"source":"osm","ref":"way/181347843"},
@@ -430,15 +440,15 @@
     ],
     "gn-3084062": [
       {"name":null,"center":[15.565392,52.250151],"radiusM":125.3,"source":"osm","ref":"way/335706955"},
-      {"name":null,"center":[15.540751,52.255103],"radiusM":99.3,"source":"osm","ref":"way/233605863"},
+      {"name":null,"center":[15.545448,52.256628],"radiusM":64.8,"source":"osm","ref":"way/233605863"},
       {"name":null,"center":[15.569121,52.254238],"radiusM":78.9,"source":"osm","ref":"way/233664561"},
-      {"name":null,"center":[15.503256,52.241212],"radiusM":86.1,"source":"osm","ref":"way/263471170"},
+      {"name":null,"center":[15.502607,52.241263],"radiusM":51.5,"source":"osm","ref":"way/263471170"},
       {"name":null,"center":[15.542894,52.238136],"radiusM":108.4,"source":"osm","ref":"way/233627164"},
-      {"name":null,"center":[15.551823,52.251195],"radiusM":74.8,"source":"osm","ref":"relation/5792166"},
+      {"name":null,"center":[15.552018,52.251149],"radiusM":67.3,"source":"osm","ref":"relation/5792166"},
       {"name":"Dolina Strugi Świebodzińskiej","center":[15.521931,52.249389],"radiusM":47.5,"source":"osm","ref":"relation/11593025"},
       {"name":null,"center":[15.545825,52.236474],"radiusM":49.7,"source":"osm","ref":"way/307485654"},
-      {"name":null,"center":[15.512683,52.24886],"radiusM":70.5,"source":"osm","ref":"way/254666288"},
-      {"name":null,"center":[15.518702,52.25022],"radiusM":47.9,"source":"osm","ref":"way/233961182"}
+      {"name":"Dolina Wójcika","center":[15.515437,52.244664],"radiusM":75.5,"source":"osm","ref":"way/253977961"},
+      {"name":null,"center":[15.549454,52.255004],"radiusM":62.3,"source":"osm","ref":"way/312574446"}
     ],
     "gn-3084074": [
       {"name":"Obszar Natura 2000 Solecka Dolina Wisły","center":[18.467275,53.40152],"radiusM":184.7,"source":"osm","ref":"way/1296473711"},
@@ -447,7 +457,10 @@
       {"name":null,"center":[18.437918,53.403507],"radiusM":70.6,"source":"osm","ref":"way/535473922"},
       {"name":null,"center":[18.476236,53.412485],"radiusM":58.7,"source":"osm","ref":"way/531688309"},
       {"name":null,"center":[18.458953,53.408546],"radiusM":64.7,"source":"osm","ref":"way/249738882"},
-      {"name":null,"center":[18.443472,53.415204],"radiusM":77.2,"source":"osm","ref":"way/1265118864"}
+      {"name":null,"center":[18.443472,53.415204],"radiusM":77.2,"source":"osm","ref":"way/1265118864"},
+      {"name":null,"center":[18.42945,53.400677],"radiusM":78.1,"source":"osm","ref":"way/535478887"},
+      {"name":null,"center":[18.468891,53.411078],"radiusM":45.5,"source":"osm","ref":"way/269819284"},
+      {"name":null,"center":[18.427551,53.412756],"radiusM":50.2,"source":"osm","ref":"way/1347262914"}
     ],
     "gn-3084084": [
       {"name":"Książański Park Krajobrazowy","center":[16.305458,50.842432],"radiusM":114.4,"source":"osm","ref":"relation/4522349"},
@@ -527,17 +540,18 @@
     ],
     "gn-3084826": [
       {"name":"Obszar Natura 2000 Dolina Wierzycy","center":[18.50882,53.969845],"radiusM":76.1,"source":"osm","ref":"way/1334493674"},
-      {"name":"Park Miejski","center":[18.528635,53.968321],"radiusM":66.2,"source":"osm","ref":"way/149570300"},
-      {"name":null,"center":[18.496831,53.949607],"radiusM":51.9,"source":"osm","ref":"way/1356158092"},
+      {"name":"Park Miejski","center":[18.528748,53.968388],"radiusM":60.7,"source":"osm","ref":"way/149570300"},
+      {"name":null,"center":[18.497002,53.949602],"radiusM":44.8,"source":"osm","ref":"way/1356158092"},
       {"name":null,"center":[18.493713,53.966658],"radiusM":56.9,"source":"osm","ref":"way/395205012"},
       {"name":null,"center":[18.510735,53.971696],"radiusM":44,"source":"osm","ref":"way/395205015"},
       {"name":null,"center":[18.540707,53.975264],"radiusM":57.1,"source":"osm","ref":"way/1348246048"},
       {"name":null,"center":[18.545959,53.969554],"radiusM":38.3,"source":"osm","ref":"way/395405578"},
       {"name":null,"center":[18.542225,53.969909],"radiusM":60.8,"source":"osm","ref":"way/279285537"},
-      {"name":null,"center":[18.543439,53.947007],"radiusM":35.2,"source":"osm","ref":"way/1364004641"}
+      {"name":null,"center":[18.543439,53.947007],"radiusM":35.2,"source":"osm","ref":"way/1364004641"},
+      {"name":null,"center":[18.512077,53.947705],"radiusM":33,"source":"osm","ref":"way/1356150901"}
     ],
     "gn-3084840": [
-      {"name":null,"center":[15.066801,53.344013],"radiusM":113.7,"source":"osm","ref":"way/389663623"},
+      {"name":null,"center":[15.066807,53.344011],"radiusM":113.7,"source":"osm","ref":"way/389663623"},
       {"name":null,"center":[15.042264,53.358012],"radiusM":94.9,"source":"osm","ref":"way/389844354"},
       {"name":null,"center":[15.050881,53.351101],"radiusM":133,"source":"osm","ref":"way/389844355"},
       {"name":"Park Bolesława Chrobrego","center":[15.043474,53.34142],"radiusM":53.8,"source":"osm","ref":"relation/12365323"},
@@ -553,16 +567,16 @@
       {"name":null,"center":[17.300697,52.214651],"radiusM":76.1,"source":"osm","ref":"way/1030776151"},
       {"name":null,"center":[17.304291,52.213958],"radiusM":55,"source":"osm","ref":"way/1150239139"},
       {"name":"Park Strzelecki","center":[17.274408,52.241191],"radiusM":43,"source":"osm","ref":"way/382275887"},
-      {"name":null,"center":[17.240708,52.22748],"radiusM":49.8,"source":"osm","ref":"way/265295802"},
+      {"name":null,"center":[17.240599,52.227447],"radiusM":43.1,"source":"osm","ref":"way/265295802"},
       {"name":null,"center":[17.272908,52.230805],"radiusM":30.9,"source":"osm","ref":"way/188841004"},
-      {"name":"Park imienia Franciszka Mertensa","center":[17.293374,52.238935],"radiusM":36.2,"source":"osm","ref":"way/196780179"},
+      {"name":"Park imienia Franciszka Mertensa","center":[17.293396,52.238747],"radiusM":32.8,"source":"osm","ref":"way/196780179"},
       {"name":null,"center":[17.281387,52.229311],"radiusM":37.1,"source":"osm","ref":"way/232282082"},
-      {"name":null,"center":[17.255077,52.224104],"radiusM":30.7,"source":"osm","ref":"way/1037279520"},
-      {"name":null,"center":[17.294293,52.213008],"radiusM":39.6,"source":"osm","ref":"way/1030777155"}
+      {"name":null,"center":[17.294293,52.213008],"radiusM":39.6,"source":"osm","ref":"way/1030777155"},
+      {"name":null,"center":[17.293366,52.225832],"radiusM":34,"source":"osm","ref":"way/196780172"}
     ],
     "gn-3085056": [
-      {"name":"Rogaliński Park Krajobrazowy","center":[17.00705,52.106615],"radiusM":255.1,"source":"osm","ref":"relation/4522378"},
-      {"name":null,"center":[17.030587,52.108483],"radiusM":143.8,"source":"osm","ref":"way/1315573634"},
+      {"name":"Rogaliński Park Krajobrazowy","center":[17.022599,52.109048],"radiusM":234.4,"source":"osm","ref":"relation/4522378"},
+      {"name":null,"center":[17.03061,52.108483],"radiusM":143.8,"source":"osm","ref":"way/1315573634"},
       {"name":"Miejski Park Ekologiczny im. Włodzimierza Puchalskiego","center":[17.006072,52.085377],"radiusM":150.5,"source":"osm","ref":"way/273077921"},
       {"name":null,"center":[17.033474,52.088701],"radiusM":40.5,"source":"osm","ref":"way/1315568914"},
       {"name":"Bagienko","center":[17.006586,52.086041],"radiusM":97,"source":"osm","ref":"way/423721733"},
@@ -573,19 +587,21 @@
     ],
     "gn-3085128": [
       {"name":"Zespół Przyrodniczo-Krajobrazowy \"Szopienice-Borki\"","center":[19.114933,50.268958],"radiusM":45.9,"source":"osm","ref":"relation/13589931"},
-      {"name":"Bulwary nad rzeką Brynica - Stawiki","center":[19.105503,50.275405],"radiusM":70.4,"source":"osm","ref":"relation/6620922"},
+      {"name":"Bulwary nad rzeką Brynica - Stawiki","center":[19.105335,50.27543],"radiusM":65.7,"source":"osm","ref":"relation/6620922"},
       {"name":"Park Sielecki","center":[19.142139,50.283272],"radiusM":82.1,"source":"osm","ref":"relation/11624973"},
       {"name":"Bulwar Platerański","center":[19.13628,50.278384],"radiusM":60.9,"source":"osm","ref":"relation/13794252"},
       {"name":"Park im. Porucznika Pilota Jana Fusińskiego","center":[19.103223,50.280315],"radiusM":54,"source":"osm","ref":"way/254172134"},
       {"name":null,"center":[19.145251,50.296699],"radiusM":37.5,"source":"osm","ref":"way/180845075"},
-      {"name":"Park Schöna","center":[19.142427,50.300117],"radiusM":75.5,"source":"osm","ref":"way/73055449"}
+      {"name":"Park Schöna","center":[19.142427,50.300117],"radiusM":75.5,"source":"osm","ref":"way/73055449"},
+      {"name":"Park Dietla","center":[19.13624,50.28512],"radiusM":51.5,"source":"osm","ref":"way/84761313"},
+      {"name":null,"center":[19.120509,50.268496],"radiusM":41.6,"source":"osm","ref":"way/253976156"},
+      {"name":"Kruszczyk Szerokolistny w Lasku Stawiki","center":[19.105389,50.275717],"radiusM":55.8,"source":"osm","ref":"way/445117369"}
     ],
     "gn-3085151": [
       {"name":"Park Północny","center":[18.566369,54.449588],"radiusM":51.5,"source":"osm","ref":"way/27734671"},
       {"name":"Sopockie Błonia","center":[18.577385,54.432116],"radiusM":28.8,"source":"osm","ref":"way/374073484"},
       {"name":"Łysa Polana","center":[18.541762,54.442369],"radiusM":45,"source":"osm","ref":"way/125419180"},
       {"name":"Park na Goyki","center":[18.559669,54.449199],"radiusM":33.8,"source":"osm","ref":"way/986028831"},
-      {"name":null,"center":[18.574546,54.421642],"radiusM":31.4,"source":"osm","ref":"way/1357940074"},
       {"name":"Skwer Arkadiusza Rybickiego","center":[18.564992,54.439236],"radiusM":29.2,"source":"osm","ref":"way/25226146"},
       {"name":null,"center":[18.545596,54.438789],"radiusM":33.7,"source":"osm","ref":"way/1547568371"}
     ],
@@ -609,28 +625,28 @@
       {"name":null,"center":[17.030583,54.452923],"radiusM":38,"source":"osm","ref":"way/1347184394"}
     ],
     "gn-3085495": [
-      {"name":null,"center":[14.570718,52.337596],"radiusM":395.8,"source":"osm","ref":"relation/4285888"},
-      {"name":null,"center":[14.588638,52.35789],"radiusM":213.5,"source":"osm","ref":"relation/2006642"},
-      {"name":null,"center":[14.54794,52.37157],"radiusM":199.2,"source":"osm","ref":"relation/1410728"},
+      {"name":null,"center":[14.570729,52.33752],"radiusM":389.7,"source":"osm","ref":"relation/4285888"},
+      {"name":null,"center":[14.588427,52.357726],"radiusM":207.6,"source":"osm","ref":"relation/2006642"},
+      {"name":null,"center":[14.547933,52.37157],"radiusM":199.2,"source":"osm","ref":"relation/1410728"},
       {"name":null,"center":[14.556248,52.357385],"radiusM":117.8,"source":"osm","ref":"relation/4285894"},
       {"name":"Ziegenwerder","center":[14.559177,52.335006],"radiusM":97.4,"source":"osm","ref":"relation/1389012"},
       {"name":null,"center":[14.547535,52.331642],"radiusM":85.7,"source":"osm","ref":"relation/1642971"},
       {"name":null,"center":[14.577021,52.364717],"radiusM":73,"source":"osm","ref":"way/100411106"},
-      {"name":null,"center":[14.542102,52.370432],"radiusM":65.2,"source":"osm","ref":"way/93054100"},
+      {"name":null,"center":[14.542095,52.37043],"radiusM":65.3,"source":"osm","ref":"way/93054100"},
       {"name":null,"center":[14.55518,52.372197],"radiusM":37.1,"source":"osm","ref":"relation/3308017"},
       {"name":"Kleistpark","center":[14.538273,52.344003],"radiusM":110.6,"source":"osm","ref":"way/28254355"}
     ],
     "gn-3085807": [
-      {"name":"Bielańsko-Tyniecki Park Krajobrazowy","center":[19.802986,49.995656],"radiusM":157.3,"source":"osm","ref":"relation/19586590"},
+      {"name":"Bielańsko-Tyniecki Park Krajobrazowy","center":[19.802787,49.995758],"radiusM":146.2,"source":"osm","ref":"relation/19586590"},
       {"name":null,"center":[19.840168,49.98883],"radiusM":111.1,"source":"osm","ref":"way/447278997"},
       {"name":"Park Miejski im. Józefa Piłsudskiego","center":[19.823457,49.97385],"radiusM":41.6,"source":"osm","ref":"way/309785502"},
       {"name":null,"center":[19.843561,49.964856],"radiusM":52.7,"source":"osm","ref":"way/682772953"},
       {"name":null,"center":[19.855244,49.978495],"radiusM":76.9,"source":"osm","ref":"way/895340502"},
-      {"name":null,"center":[19.812215,49.993313],"radiusM":78.1,"source":"osm","ref":"way/719282126"},
+      {"name":null,"center":[19.812346,49.993379],"radiusM":67.7,"source":"osm","ref":"way/719282126"},
       {"name":null,"center":[19.839152,49.959502],"radiusM":38.6,"source":"osm","ref":"way/750308649"},
-      {"name":null,"center":[19.846892,49.987239],"radiusM":61.6,"source":"osm","ref":"way/574609756"},
+      {"name":null,"center":[19.846894,49.987221],"radiusM":61.6,"source":"osm","ref":"way/574609756"},
       {"name":null,"center":[19.861519,49.978799],"radiusM":59.5,"source":"osm","ref":"way/895340503"},
-      {"name":null,"center":[19.817811,49.994608],"radiusM":54.7,"source":"osm","ref":"way/719282118"}
+      {"name":null,"center":[19.81781,49.994608],"radiusM":54.7,"source":"osm","ref":"way/719282118"}
     ],
     "gn-3085941": [
       {"name":null,"center":[19.700152,52.8686],"radiusM":33,"source":"osm","ref":"way/639324239"},
@@ -638,14 +654,14 @@
       {"name":null,"center":[19.676659,52.846382],"radiusM":54.9,"source":"osm","ref":"way/627761912"},
       {"name":null,"center":[19.634685,52.863281],"radiusM":59.2,"source":"osm","ref":"way/564943736"},
       {"name":null,"center":[19.666913,52.835144],"radiusM":42.7,"source":"osm","ref":"way/406243612"},
-      {"name":null,"center":[19.658891,52.859853],"radiusM":43.8,"source":"osm","ref":"way/1018296831"},
+      {"name":null,"center":[19.658887,52.85976],"radiusM":38.5,"source":"osm","ref":"way/1018296831"},
       {"name":null,"center":[19.669106,52.849307],"radiusM":36.1,"source":"osm","ref":"way/237638244"},
       {"name":null,"center":[19.670425,52.83634],"radiusM":32,"source":"osm","ref":"way/407979690"},
       {"name":null,"center":[19.63841,52.864164],"radiusM":35.6,"source":"osm","ref":"way/1329197428"},
       {"name":null,"center":[19.699727,52.851879],"radiusM":28.8,"source":"osm","ref":"way/641203391"}
     ],
     "gn-3085978": [
-      {"name":"Nadwarciański Obszar Chronionego Krajobrazu","center":[18.751915,51.60795],"radiusM":430,"source":"osm","ref":"relation/19350169"},
+      {"name":"Nadwarciański Obszar Chronionego Krajobrazu","center":[18.750045,51.606857],"radiusM":404.2,"source":"osm","ref":"relation/19350169"},
       {"name":null,"center":[18.746964,51.605345],"radiusM":283,"source":"osm","ref":"way/177337764"},
       {"name":null,"center":[18.759418,51.602323],"radiusM":299.1,"source":"osm","ref":"way/149578468"},
       {"name":"Park im. Adama Mickiewicza","center":[18.755801,51.596661],"radiusM":163.7,"source":"osm","ref":"relation/20968561"},
@@ -665,10 +681,11 @@
       {"name":"Obszar Chronionego Krajobrazu Brynicka terasa","center":[19.045335,50.348423],"radiusM":43.3,"source":"osm","ref":"relation/6297278"},
       {"name":"Strzelnica Myśliwska","center":[19.02469,50.317421],"radiusM":56.4,"source":"osm","ref":"way/40894749"},
       {"name":null,"center":[19.031676,50.314595],"radiusM":109.2,"source":"osm","ref":"way/224613159"},
-      {"name":"Michałkowicka Kępa","center":[19.008347,50.32793],"radiusM":74.1,"source":"osm","ref":"way/423722326"}
+      {"name":"Michałkowicka Kępa","center":[19.008347,50.32793],"radiusM":74.1,"source":"osm","ref":"way/423722326"},
+      {"name":null,"center":[19.002134,50.342072],"radiusM":82,"source":"osm","ref":"way/197138251"}
     ],
     "gn-3086511": [
-      {"name":null,"center":[19.403668,53.062836],"radiusM":58.8,"source":"osm","ref":"way/809817311"},
+      {"name":null,"center":[19.403668,53.062834],"radiusM":58.8,"source":"osm","ref":"way/809817311"},
       {"name":null,"center":[19.401913,53.066962],"radiusM":77.8,"source":"osm","ref":"way/809817310"},
       {"name":null,"center":[19.423085,53.068993],"radiusM":28.8,"source":"osm","ref":"way/1424072311"},
       {"name":null,"center":[19.40203,53.064029],"radiusM":37.4,"source":"osm","ref":"way/1556653441"}
@@ -689,29 +706,31 @@
       {"name":"Rybnickie Błonia (way/358842283)","center":[18.578586,50.098766],"radiusM":36.1,"source":"osm","ref":"way/358842283"},
       {"name":null,"center":[18.519515,50.099137],"radiusM":41.4,"source":"osm","ref":"way/217488834"},
       {"name":"Park tematyczny nad Nacyną imienia Adama Fudalego","center":[18.536996,50.100356],"radiusM":30.2,"source":"osm","ref":"way/304370556"},
-      {"name":null,"center":[18.554739,50.119134],"radiusM":51.2,"source":"osm","ref":"way/1240995864"}
+      {"name":null,"center":[18.554739,50.119134],"radiusM":51.2,"source":"osm","ref":"way/1240995864"},
+      {"name":null,"center":[18.573733,50.099733],"radiusM":35.8,"source":"osm","ref":"way/358842279"}
     ],
     "gn-3086706": [
       {"name":null,"center":[18.417941,54.580445],"radiusM":60.9,"source":"osm","ref":"way/1454670877"},
-      {"name":null,"center":[18.41996,54.584237],"radiusM":52.3,"source":"osm","ref":"way/1454670873"},
+      {"name":null,"center":[18.420254,54.584121],"radiusM":43.6,"source":"osm","ref":"way/1454670873"},
       {"name":null,"center":[18.422256,54.577489],"radiusM":33.9,"source":"osm","ref":"way/230681971"},
       {"name":null,"center":[18.365228,54.584422],"radiusM":39.2,"source":"osm","ref":"way/1451578111"},
       {"name":null,"center":[18.423382,54.576038],"radiusM":47.9,"source":"osm","ref":"way/230681968"},
       {"name":null,"center":[18.41786,54.558062],"radiusM":56.5,"source":"osm","ref":"way/1344376641"},
       {"name":null,"center":[18.425916,54.57495],"radiusM":31.4,"source":"osm","ref":"way/230681964"},
       {"name":null,"center":[18.404481,54.578262],"radiusM":46,"source":"osm","ref":"way/582457957"},
-      {"name":null,"center":[18.402237,54.586807],"radiusM":36.3,"source":"osm","ref":"way/1503973971"}
+      {"name":null,"center":[18.402237,54.586807],"radiusM":36.3,"source":"osm","ref":"way/1503973971"},
+      {"name":null,"center":[18.415895,54.557384],"radiusM":29.3,"source":"osm","ref":"way/1187650065"}
     ],
     "gn-3086800": [
       {"name":"Strefa Aktywności Rodzinnej Bykowina","center":[18.890651,50.266731],"radiusM":63.6,"source":"osm","ref":"way/168672476"},
       {"name":"Góra Antonia","center":[18.864821,50.278312],"radiusM":94.1,"source":"osm","ref":"way/770676523"},
       {"name":null,"center":[18.884,50.265218],"radiusM":33.6,"source":"osm","ref":"way/169313353"},
-      {"name":"GKS Grunwald Ruda Śląska","center":[18.847546,50.241515],"radiusM":39.4,"source":"osm","ref":"way/1111135737"},
-      {"name":null,"center":[18.84394,50.241575],"radiusM":47.9,"source":"osm","ref":"way/1111121027"},
+      {"name":"GKS Grunwald Ruda Śląska","center":[18.848685,50.241231],"radiusM":39.3,"source":"osm","ref":"way/1111135737"},
       {"name":null,"center":[18.889371,50.247356],"radiusM":30.5,"source":"osm","ref":"way/1358699408"},
       {"name":null,"center":[18.877154,50.280988],"radiusM":54.6,"source":"osm","ref":"way/173112030"},
+      {"name":null,"center":[18.84394,50.241575],"radiusM":47.9,"source":"osm","ref":"way/1111121027"},
       {"name":null,"center":[18.888246,50.274212],"radiusM":39.7,"source":"osm","ref":"way/1192067488"},
-      {"name":null,"center":[18.844958,50.237931],"radiusM":46.7,"source":"osm","ref":"way/1030724944"},
+      {"name":null,"center":[18.845092,50.237916],"radiusM":39.5,"source":"osm","ref":"way/1030724944"},
       {"name":null,"center":[18.876392,50.273234],"radiusM":34.8,"source":"osm","ref":"way/167785405"}
     ],
     "gn-3087281": [
@@ -743,7 +762,10 @@
       {"name":null,"center":[18.898504,50.382604],"radiusM":77.4,"source":"osm","ref":"relation/17126519"},
       {"name":null,"center":[18.911998,50.39532],"radiusM":51.6,"source":"osm","ref":"way/181112270"},
       {"name":null,"center":[18.886881,50.40147],"radiusM":71.1,"source":"osm","ref":"way/177187632"},
-      {"name":null,"center":[18.888769,50.398462],"radiusM":77.5,"source":"osm","ref":"way/177201738"}
+      {"name":null,"center":[18.888769,50.398462],"radiusM":77.5,"source":"osm","ref":"way/177201738"},
+      {"name":null,"center":[18.88817,50.389872],"radiusM":44.1,"source":"osm","ref":"way/177626236"},
+      {"name":"Klub Jeździecki Lider","center":[18.920502,50.406284],"radiusM":49.1,"source":"osm","ref":"way/180947087"},
+      {"name":null,"center":[18.879679,50.412289],"radiusM":55.3,"source":"osm","ref":"way/180917448"}
     ],
     "gn-3087497": [
       {"name":null,"center":[19.442003,51.086445],"radiusM":170.6,"source":"osm","ref":"relation/3461808"},
@@ -773,7 +795,8 @@
       {"name":null,"center":[18.232946,50.104504],"radiusM":67.2,"source":"osm","ref":"way/183055411"},
       {"name":null,"center":[18.191725,50.08436],"radiusM":63.6,"source":"osm","ref":"way/218925343"},
       {"name":null,"center":[18.212723,50.097318],"radiusM":47.8,"source":"osm","ref":"way/104392524"},
-      {"name":null,"center":[18.235523,50.103448],"radiusM":40.6,"source":"osm","ref":"way/1469894698"}
+      {"name":null,"center":[18.235523,50.103448],"radiusM":40.6,"source":"osm","ref":"way/1469894698"},
+      {"name":null,"center":[18.248576,50.095986],"radiusM":55.4,"source":"osm","ref":"way/217625633"}
     ],
     "gn-3087628": [
       {"name":null,"center":[18.60157,50.387926],"radiusM":108.1,"source":"osm","ref":"way/534621876"},
@@ -783,7 +806,7 @@
       {"name":null,"center":[18.645242,50.392248],"radiusM":65.1,"source":"osm","ref":"way/485810465"},
       {"name":null,"center":[18.616659,50.416733],"radiusM":93.3,"source":"osm","ref":"way/274937444"},
       {"name":"Plac Dożynkowy","center":[18.62405,50.40295],"radiusM":67.2,"source":"osm","ref":"way/27011036"},
-      {"name":null,"center":[18.657511,50.409694],"radiusM":28.8,"source":"osm","ref":"way/374053834"},
+      {"name":null,"center":[18.657511,50.409695],"radiusM":28.8,"source":"osm","ref":"way/374053834"},
       {"name":null,"center":[18.622192,50.398952],"radiusM":35.6,"source":"osm","ref":"way/1202795034"},
       {"name":null,"center":[18.613097,50.417722],"radiusM":28.8,"source":"osm","ref":"way/274937470"}
     ],
@@ -819,13 +842,15 @@
     ],
     "gn-3088171": [
       {"name":"Obszar Natura 2000 Fortyfikacje w Poznaniu","center":[16.933601,52.422792],"radiusM":67.9,"source":"osm","ref":"relation/14090686"},
-      {"name":"Szachty (way/450817470)","center":[16.859165,52.37008],"radiusM":130,"source":"osm","ref":"way/450817470"},
+      {"name":"Szachty","center":[16.859165,52.37008],"radiusM":130,"source":"osm","ref":"way/450817470"},
       {"name":"Wilczy Młyn","center":[16.962879,52.434377],"radiusM":87.3,"source":"osm","ref":"relation/6297560"},
       {"name":"Dębina I","center":[16.93441,52.381092],"radiusM":43.3,"source":"osm","ref":"way/423721935"},
       {"name":null,"center":[16.957643,52.425848],"radiusM":123.2,"source":"osm","ref":"way/436362697"},
       {"name":null,"center":[16.855169,52.432738],"radiusM":89.1,"source":"osm","ref":"way/1025788854"},
       {"name":null,"center":[16.949129,52.421236],"radiusM":39.1,"source":"osm","ref":"relation/6583424"},
-      {"name":"Łęgi Potoku Różanego","center":[16.969445,52.449529],"radiusM":84.7,"source":"osm","ref":"way/1056050165"}
+      {"name":"Łęgi Potoku Różanego","center":[16.969541,52.448844],"radiusM":61.2,"source":"osm","ref":"way/1056050165"},
+      {"name":null,"center":[17.008004,52.396732],"radiusM":74.2,"source":"osm","ref":"relation/7596802"},
+      {"name":"Park Nad Wartą","center":[16.942229,52.396404],"radiusM":112.1,"source":"osm","ref":"way/349582305"}
     ],
     "gn-3088435": [
       {"name":null,"center":[16.084077,51.50107],"radiusM":87.7,"source":"osm","ref":"way/372832663"},
@@ -836,7 +861,7 @@
       {"name":"Park Ewangelicki","center":[16.06723,51.499291],"radiusM":31.1,"source":"osm","ref":"way/364622054"}
     ],
     "gn-3088461": [
-      {"name":null,"center":[14.588046,53.548429],"radiusM":212,"source":"osm","ref":"way/550439267"},
+      {"name":null,"center":[14.588042,53.548437],"radiusM":212,"source":"osm","ref":"way/550439267"},
       {"name":"Zakład wodociągowy","center":[14.560666,53.536141],"radiusM":51.9,"source":"osm","ref":"relation/7036983"},
       {"name":null,"center":[14.554243,53.563801],"radiusM":115.1,"source":"osm","ref":"way/506347895"},
       {"name":null,"center":[14.536483,53.563569],"radiusM":39.7,"source":"osm","ref":"way/550584605"},
@@ -866,7 +891,6 @@
       {"name":null,"center":[17.790065,51.884534],"radiusM":36.1,"source":"osm","ref":"way/1056031062"}
     ],
     "gn-3088972": [
-      {"name":"Użytek ekologiczny „Nad Bugajem”","center":[19.733978,51.409039],"radiusM":61.4,"source":"osm","ref":"way/423724077"},
       {"name":null,"center":[19.687681,51.384319],"radiusM":141.3,"source":"osm","ref":"way/426120358"},
       {"name":null,"center":[19.690732,51.386811],"radiusM":101.7,"source":"osm","ref":"way/426120357"},
       {"name":"Park im. ks. Józefa Poniatowskiego","center":[19.692793,51.40054],"radiusM":71.6,"source":"osm","ref":"way/9216214"},
@@ -875,7 +899,8 @@
       {"name":null,"center":[19.670218,51.406406],"radiusM":38.2,"source":"osm","ref":"way/662950470"},
       {"name":null,"center":[19.678145,51.398238],"radiusM":59.2,"source":"osm","ref":"way/1301634147"},
       {"name":null,"center":[19.673586,51.400283],"radiusM":69.6,"source":"osm","ref":"way/1301633656"},
-      {"name":null,"center":[19.734087,51.40572],"radiusM":30.8,"source":"osm","ref":"way/1552509744"}
+      {"name":null,"center":[19.734087,51.40572],"radiusM":30.8,"source":"osm","ref":"way/1552509744"},
+      {"name":null,"center":[19.66849,51.400021],"radiusM":43.5,"source":"osm","ref":"way/1301634149"}
     ],
     "gn-3089033": [
       {"name":"Bulwary Europejskie","center":[16.743004,53.157273],"radiusM":70.7,"source":"osm","ref":"way/1030416594"},
@@ -893,12 +918,18 @@
       {"name":"Kocie Górki","center":[18.917572,50.381311],"radiusM":84.4,"source":"osm","ref":"way/1075828326"},
       {"name":null,"center":[18.917009,50.381225],"radiusM":93.7,"source":"osm","ref":"way/181126115"},
       {"name":null,"center":[18.9034,50.367378],"radiusM":89.9,"source":"osm","ref":"way/178138341"},
-      {"name":null,"center":[18.957388,50.374882],"radiusM":59.8,"source":"osm","ref":"way/228363320"}
+      {"name":null,"center":[18.957654,50.374355],"radiusM":59.5,"source":"osm","ref":"way/228363320"},
+      {"name":null,"center":[18.935212,50.367547],"radiusM":68.1,"source":"osm","ref":"way/356042996"},
+      {"name":null,"center":[18.910232,50.38317],"radiusM":49,"source":"osm","ref":"way/1062059049"},
+      {"name":null,"center":[18.912172,50.364615],"radiusM":75.4,"source":"osm","ref":"way/178142366"},
+      {"name":null,"center":[18.898265,50.373731],"radiusM":46.3,"source":"osm","ref":"relation/4113386"},
+      {"name":null,"center":[18.942382,50.401015],"radiusM":34.2,"source":"osm","ref":"way/180959433"},
+      {"name":null,"center":[18.912346,50.38157],"radiusM":69.7,"source":"osm","ref":"way/1062059050"}
     ],
     "gn-3089578": [
       {"name":null,"center":[19.3623,51.673104],"radiusM":112.4,"source":"osm","ref":"way/138464707"},
       {"name":"MOSiR \"Businka\"","center":[19.374973,51.647325],"radiusM":80.8,"source":"osm","ref":"way/62004032"},
-      {"name":null,"center":[19.364838,51.65008],"radiusM":110,"source":"osm","ref":"way/149818563"},
+      {"name":null,"center":[19.364828,51.650025],"radiusM":108.9,"source":"osm","ref":"way/149818563"},
       {"name":null,"center":[19.370609,51.655174],"radiusM":28.2,"source":"osm","ref":"way/1223283700"},
       {"name":null,"center":[19.37591,51.654751],"radiusM":42.1,"source":"osm","ref":"way/1274648818"},
       {"name":null,"center":[19.380976,51.666136],"radiusM":30.3,"source":"osm","ref":"way/188635733"},
@@ -950,13 +981,14 @@
     "gn-3089823": [
       {"name":null,"center":[18.433337,54.442954],"radiusM":32,"source":"osm","ref":"way/1057942748"},
       {"name":"Tasza","center":[18.478963,54.446047],"radiusM":60.5,"source":"osm","ref":"way/27741187"},
-      {"name":null,"center":[18.458211,54.434881],"radiusM":35.4,"source":"osm","ref":"way/551982293"},
       {"name":null,"center":[18.464531,54.438643],"radiusM":64.4,"source":"osm","ref":"way/1150581152"},
       {"name":null,"center":[18.492667,54.442969],"radiusM":34.4,"source":"osm","ref":"way/397425114"},
       {"name":null,"center":[18.45897,54.452488],"radiusM":36.2,"source":"osm","ref":"way/1454681413"},
       {"name":null,"center":[18.450116,54.44622],"radiusM":38.7,"source":"osm","ref":"way/1333948594"},
       {"name":null,"center":[18.459051,54.431285],"radiusM":46.9,"source":"osm","ref":"way/1594993396"},
-      {"name":null,"center":[18.489212,54.430022],"radiusM":48,"source":"osm","ref":"way/140784361"}
+      {"name":null,"center":[18.489091,54.428859],"radiusM":37.3,"source":"osm","ref":"way/140784359"},
+      {"name":null,"center":[18.461823,54.451218],"radiusM":31.6,"source":"osm","ref":"way/402626264"},
+      {"name":null,"center":[18.431152,54.424579],"radiusM":30.3,"source":"osm","ref":"way/1595157616"}
     ],
     "gn-3089965": [
       {"name":null,"center":[18.755505,50.163761],"radiusM":32,"source":"osm","ref":"way/400898972"},
@@ -972,7 +1004,7 @@
       {"name":null,"center":[17.91334,50.660925],"radiusM":61.9,"source":"osm","ref":"relation/5388866"},
       {"name":null,"center":[17.953446,50.67795],"radiusM":83.5,"source":"osm","ref":"way/544286883"},
       {"name":null,"center":[17.919375,50.645902],"radiusM":41.7,"source":"osm","ref":"way/230016440"},
-      {"name":null,"center":[17.904506,50.681231],"radiusM":47.2,"source":"osm","ref":"relation/14999416"},
+      {"name":null,"center":[17.9045,50.681261],"radiusM":46.5,"source":"osm","ref":"relation/14999416"},
       {"name":null,"center":[17.953444,50.677953],"radiusM":83.6,"source":"osm","ref":"way/224158840"},
       {"name":null,"center":[17.942395,50.654594],"radiusM":57.8,"source":"osm","ref":"way/300965561"},
       {"name":"Park 800-lecia Opola","center":[17.915963,50.657719],"radiusM":122.4,"source":"osm","ref":"way/220513946"},
@@ -987,7 +1019,7 @@
       {"name":null,"center":[19.55734,50.267575],"radiusM":169.1,"source":"osm","ref":"way/177143278"},
       {"name":null,"center":[19.573711,50.285271],"radiusM":105.2,"source":"osm","ref":"way/338406905"},
       {"name":null,"center":[19.555248,50.260252],"radiusM":156.1,"source":"osm","ref":"way/235873903"},
-      {"name":null,"center":[19.569301,50.282852],"radiusM":78,"source":"osm","ref":"way/338318640"},
+      {"name":null,"center":[19.569398,50.283112],"radiusM":63.8,"source":"osm","ref":"way/338318640"},
       {"name":null,"center":[19.556433,50.262976],"radiusM":93.9,"source":"osm","ref":"way/178494080"},
       {"name":null,"center":[19.588399,50.27912],"radiusM":53.2,"source":"osm","ref":"way/177892577"},
       {"name":null,"center":[19.576276,50.278169],"radiusM":85,"source":"osm","ref":"way/177511221"}
@@ -1001,7 +1033,8 @@
       {"name":null,"center":[17.377211,51.213274],"radiusM":39.4,"source":"osm","ref":"way/454376882"},
       {"name":null,"center":[17.409705,51.213059],"radiusM":45.3,"source":"osm","ref":"relation/19717140"},
       {"name":null,"center":[17.40962,51.221137],"radiusM":36.8,"source":"osm","ref":"way/1123844337"},
-      {"name":null,"center":[17.398919,51.228515],"radiusM":40.1,"source":"osm","ref":"way/337803822"}
+      {"name":null,"center":[17.398919,51.228515],"radiusM":40.1,"source":"osm","ref":"way/337803822"},
+      {"name":null,"center":[17.405352,51.226477],"radiusM":60.3,"source":"osm","ref":"way/1422486281"}
     ],
     "gn-3090205": [
       {"name":null,"center":[17.300827,50.951679],"radiusM":115.3,"source":"osm","ref":"way/170648575"},
@@ -1042,13 +1075,13 @@
       {"name":null,"center":[16.140494,52.316731],"radiusM":31.2,"source":"osm","ref":"way/194644204"}
     ],
     "gn-3090558": [
-      {"name":"Szuwary Nowogardzkie","center":[15.122611,53.672771],"radiusM":121.9,"source":"osm","ref":"way/423722811"},
+      {"name":"Szuwary Nowogardzkie","center":[15.12403,53.671309],"radiusM":54.1,"source":"osm","ref":"way/423722811"},
       {"name":null,"center":[15.090207,53.685617],"radiusM":43.4,"source":"osm","ref":"way/865164518"},
       {"name":null,"center":[15.114781,53.671331],"radiusM":58.3,"source":"osm","ref":"way/648719905"},
       {"name":null,"center":[15.092069,53.686784],"radiusM":55.8,"source":"osm","ref":"way/1091187612"},
-      {"name":null,"center":[15.10106,53.683655],"radiusM":56.5,"source":"osm","ref":"way/817820670"},
+      {"name":null,"center":[15.100942,53.683547],"radiusM":55.2,"source":"osm","ref":"way/817820670"},
       {"name":null,"center":[15.131907,53.686907],"radiusM":49.3,"source":"osm","ref":"way/1091104668"},
-      {"name":null,"center":[15.09866,53.691583],"radiusM":75.3,"source":"osm","ref":"way/1091114698"},
+      {"name":null,"center":[15.098718,53.691667],"radiusM":70.3,"source":"osm","ref":"way/1091114698"},
       {"name":null,"center":[15.111022,53.660229],"radiusM":51.6,"source":"osm","ref":"way/779845959"},
       {"name":null,"center":[15.084674,53.681162],"radiusM":41.7,"source":"osm","ref":"way/167503161"},
       {"name":null,"center":[15.088623,53.686437],"radiusM":40.3,"source":"osm","ref":"way/1091177830"}
@@ -1138,7 +1171,7 @@
       {"name":null,"center":[15.559682,52.442461],"radiusM":47.8,"source":"osm","ref":"way/1355696456"},
       {"name":null,"center":[15.557357,52.441944],"radiusM":45.7,"source":"osm","ref":"way/1355696458"},
       {"name":"Park Miejski","center":[15.585018,52.442425],"radiusM":38.9,"source":"osm","ref":"way/294495096"},
-      {"name":null,"center":[15.570609,52.448599],"radiusM":36.3,"source":"osm","ref":"way/262641129"},
+      {"name":null,"center":[15.570816,52.448544],"radiusM":34.2,"source":"osm","ref":"way/262641129"},
       {"name":null,"center":[15.583464,52.447682],"radiusM":39.7,"source":"osm","ref":"way/1551608306"},
       {"name":null,"center":[15.584684,52.448026],"radiusM":44,"source":"osm","ref":"way/564413593"}
     ],
@@ -1157,7 +1190,8 @@
       {"name":null,"center":[16.895744,52.355236],"radiusM":43.5,"source":"osm","ref":"way/1573823951"},
       {"name":null,"center":[16.914112,52.369007],"radiusM":39.7,"source":"osm","ref":"way/176367792"},
       {"name":null,"center":[16.875466,52.355037],"radiusM":39.7,"source":"osm","ref":"way/680308503"},
-      {"name":null,"center":[16.873506,52.354897],"radiusM":47.6,"source":"osm","ref":"way/680217197"}
+      {"name":null,"center":[16.873506,52.354897],"radiusM":47.6,"source":"osm","ref":"way/680217197"},
+      {"name":"Park Bambrów Poznańskich","center":[16.91115,52.364511],"radiusM":39,"source":"osm","ref":"way/728997876"}
     ],
     "gn-3092906": [
       {"name":null,"center":[18.71311,50.68403],"radiusM":316.7,"source":"osm","ref":"way/588696085"},
@@ -1196,7 +1230,7 @@
       {"name":null,"center":[15.311318,51.106055],"radiusM":98.1,"source":"osm","ref":"way/370752310"}
     ],
     "gn-3093066": [
-      {"name":null,"center":[19.922123,52.112819],"radiusM":301.8,"source":"osm","ref":"way/113984116"},
+      {"name":null,"center":[19.920446,52.115],"radiusM":182.4,"source":"osm","ref":"way/113984116"},
       {"name":null,"center":[19.955056,52.094158],"radiusM":68.3,"source":"osm","ref":"relation/1322233"},
       {"name":"Błonie Bohaterów Września 1939 r.","center":[19.93603,52.109908],"radiusM":71.8,"source":"osm","ref":"way/28643082"},
       {"name":null,"center":[19.946952,52.10204],"radiusM":65,"source":"osm","ref":"way/31956707"},
@@ -1259,7 +1293,7 @@
       {"name":null,"center":[19.130047,50.145458],"radiusM":95.9,"source":"osm","ref":"way/430021701"},
       {"name":null,"center":[19.141853,50.145767],"radiusM":61.7,"source":"osm","ref":"way/430021857"},
       {"name":null,"center":[19.138432,50.142778],"radiusM":38.6,"source":"osm","ref":"way/430021736"},
-      {"name":null,"center":[19.097606,50.138805],"radiusM":40.5,"source":"osm","ref":"way/460222423"},
+      {"name":null,"center":[19.097596,50.138826],"radiusM":38.5,"source":"osm","ref":"way/460222423"},
       {"name":null,"center":[19.101421,50.138586],"radiusM":39.4,"source":"osm","ref":"way/460366222"},
       {"name":null,"center":[19.098254,50.142156],"radiusM":31.8,"source":"osm","ref":"way/758526390"},
       {"name":null,"center":[19.097471,50.14305],"radiusM":30.1,"source":"osm","ref":"way/758526387"}
@@ -1267,7 +1301,7 @@
     "gn-3093726": [
       {"name":null,"center":[19.191948,52.045138],"radiusM":66.6,"source":"osm","ref":"relation/20142167"},
       {"name":null,"center":[19.198549,52.042132],"radiusM":121,"source":"osm","ref":"way/1471540234"},
-      {"name":null,"center":[19.216769,52.05514],"radiusM":109.4,"source":"osm","ref":"way/1553125109"},
+      {"name":null,"center":[19.216904,52.055087],"radiusM":102,"source":"osm","ref":"way/1553125109"},
       {"name":null,"center":[19.177523,52.044025],"radiusM":86,"source":"osm","ref":"way/835103635"},
       {"name":"Park im. Józefa Piłsudskiego","center":[19.206739,52.059386],"radiusM":65,"source":"osm","ref":"way/258870474"},
       {"name":null,"center":[19.199143,52.038116],"radiusM":45.4,"source":"osm","ref":"way/1471548152"},
@@ -1291,14 +1325,14 @@
     "gn-3093785": [
       {"name":"Ośrodek Rekreacyjno-Sportowy \"Żabka\"","center":[18.853333,50.157299],"radiusM":43,"source":"osm","ref":"way/1156549445"},
       {"name":null,"center":[18.847304,50.160966],"radiusM":30.3,"source":"osm","ref":"way/845655605"},
-      {"name":null,"center":[18.854281,50.140665],"radiusM":36.3,"source":"osm","ref":"way/802268676"},
+      {"name":null,"center":[18.854199,50.140671],"radiusM":32.4,"source":"osm","ref":"way/802268676"},
       {"name":"Pozostałości parku pałacowego","center":[18.868061,50.138473],"radiusM":34.1,"source":"osm","ref":"way/264034210"}
     ],
     "gn-3093902": [
       {"name":"Zespół Przyrodniczo - Krajobrazowy \"Dolina Grabi\"","center":[19.109488,51.587604],"radiusM":296.1,"source":"osm","ref":"way/927613465"},
       {"name":"Park Miejski Imienia Rodu Łaskich","center":[19.134798,51.59682],"radiusM":78.1,"source":"osm","ref":"way/167676136"},
       {"name":"Centrum Sportu i Rekreacji w Łasku","center":[19.138941,51.594413],"radiusM":99.8,"source":"osm","ref":"way/1453759585"},
-      {"name":null,"center":[19.138,51.600342],"radiusM":69.4,"source":"osm","ref":"way/1524392288"},
+      {"name":null,"center":[19.138674,51.600901],"radiusM":65.4,"source":"osm","ref":"way/1524392288"},
       {"name":null,"center":[19.151404,51.572033],"radiusM":58,"source":"osm","ref":"way/1524744704"},
       {"name":null,"center":[19.147039,51.599769],"radiusM":51.1,"source":"osm","ref":"way/1524392289"},
       {"name":null,"center":[19.11408,51.606551],"radiusM":38.5,"source":"osm","ref":"way/1524744530"},
@@ -1356,10 +1390,14 @@
     "gn-3094802": [
       {"name":"Uroczysko w Rząsce","center":[19.856699,50.095524],"radiusM":82.6,"source":"osm","ref":"relation/6297227"},
       {"name":"Las Łęgowy na Zwierzyńcu im. Kazimierza Walasza","center":[19.875261,50.043407],"radiusM":55.1,"source":"osm","ref":"way/1460332347"},
-      {"name":"Park Zakrzówek","center":[19.914483,50.039432],"radiusM":73.6,"source":"osm","ref":"relation/16949356"},
-      {"name":"Park Miejski Bagry Wielkie","center":[19.986748,50.031581],"radiusM":49.1,"source":"osm","ref":"way/1473988053"},
+      {"name":"Park Zakrzówek","center":[19.914483,50.039432],"radiusM":73.7,"source":"osm","ref":"relation/16949356"},
+      {"name":"Park Miejski Bagry Wielkie","center":[19.986794,50.031578],"radiusM":48.1,"source":"osm","ref":"way/1473988053"},
       {"name":"Błonia Krakowskie","center":[19.910921,50.05931],"radiusM":197.2,"source":"osm","ref":"way/25113592"},
-      {"name":"Skałki Twardowskiego","center":[19.904444,50.042601],"radiusM":39.6,"source":"osm","ref":"way/237880616"}
+      {"name":"Skałki Twardowskiego","center":[19.904444,50.042601],"radiusM":39.6,"source":"osm","ref":"way/237880616"},
+      {"name":"Park Jordana","center":[19.915008,50.063076],"radiusM":87.5,"source":"osm","ref":"way/25113939"},
+      {"name":"Zakrzówek","center":[19.91616,50.035022],"radiusM":43,"source":"osm","ref":"way/1460614954"},
+      {"name":"Park Solvay","center":[19.925483,50.014151],"radiusM":28.6,"source":"osm","ref":"way/1456936869"},
+      {"name":"Słona Woda","center":[20.00076,50.004221],"radiusM":30.3,"source":"osm","ref":"way/1178274882"}
     ],
     "gn-3095049": [
       {"name":"Ujęcie Wody w Koszalinie","center":[16.200554,54.183366],"radiusM":102.3,"source":"osm","ref":"way/183206609"},
@@ -1376,18 +1414,18 @@
     "gn-3095057": [
       {"name":"Park Krajobrazowy Ujście Warty","center":[14.621313,52.585593],"radiusM":184.3,"source":"osm","ref":"relation/4512881"},
       {"name":null,"center":[14.661256,52.606062],"radiusM":109.3,"source":"osm","ref":"relation/3560863"},
-      {"name":null,"center":[14.683267,52.589344],"radiusM":144.1,"source":"osm","ref":"way/1474224865"},
+      {"name":null,"center":[14.682607,52.590299],"radiusM":101,"source":"osm","ref":"way/1474224865"},
       {"name":null,"center":[14.677462,52.596125],"radiusM":118.1,"source":"osm","ref":"way/1474224862"},
       {"name":"Twierdza Kostrzyn","center":[14.637327,52.578394],"radiusM":114.4,"source":"osm","ref":"way/88014194"},
       {"name":null,"center":[14.643854,52.567673],"radiusM":117.6,"source":"osm","ref":"way/1306868892"},
-      {"name":null,"center":[14.656565,52.565362],"radiusM":79.2,"source":"osm","ref":"way/508246212"},
+      {"name":null,"center":[14.65664,52.565411],"radiusM":71.4,"source":"osm","ref":"way/508246212"},
       {"name":null,"center":[14.647179,52.58674],"radiusM":48.5,"source":"osm","ref":"way/364164375"},
       {"name":"Park Miejski","center":[14.651361,52.587828],"radiusM":67.1,"source":"osm","ref":"way/125235328"},
       {"name":null,"center":[14.681606,52.597015],"radiusM":59.3,"source":"osm","ref":"way/1474224860"}
     ],
     "gn-3095126": [
       {"name":null,"center":[17.985359,54.130242],"radiusM":61.4,"source":"osm","ref":"way/226716869"},
-      {"name":null,"center":[17.969365,54.102554],"radiusM":74.1,"source":"osm","ref":"way/816295068"},
+      {"name":null,"center":[17.969293,54.102554],"radiusM":72.4,"source":"osm","ref":"way/816295068"},
       {"name":null,"center":[17.984621,54.124126],"radiusM":50,"source":"osm","ref":"way/226715853"},
       {"name":null,"center":[17.995604,54.100296],"radiusM":49.6,"source":"osm","ref":"relation/11191115"},
       {"name":null,"center":[17.965114,54.118365],"radiusM":33.3,"source":"osm","ref":"way/370725394"},
@@ -1407,9 +1445,9 @@
       {"name":null,"center":[19.318409,51.734039],"radiusM":146.9,"source":"osm","ref":"way/138358652"},
       {"name":null,"center":[19.334686,51.728741],"radiusM":100.9,"source":"osm","ref":"way/108043113"},
       {"name":null,"center":[19.301523,51.742747],"radiusM":102.7,"source":"osm","ref":"way/138361456"},
-      {"name":null,"center":[19.319125,51.756948],"radiusM":107.6,"source":"osm","ref":"way/1307060342"},
       {"name":null,"center":[19.318707,51.73657],"radiusM":36.5,"source":"osm","ref":"way/138640502"},
       {"name":null,"center":[19.326541,51.744343],"radiusM":69.9,"source":"osm","ref":"way/500436136"},
+      {"name":null,"center":[19.320414,51.758912],"radiusM":48.7,"source":"osm","ref":"relation/23162945"},
       {"name":null,"center":[19.318199,51.742612],"radiusM":42.7,"source":"osm","ref":"way/138640500"},
       {"name":"Park Miejski","center":[19.311806,51.751303],"radiusM":83,"source":"osm","ref":"way/37216908"}
     ],
@@ -1422,12 +1460,12 @@
       {"name":null,"center":[18.285771,52.225162],"radiusM":56.5,"source":"osm","ref":"way/584221628"},
       {"name":null,"center":[18.266066,52.213317],"radiusM":111.2,"source":"osm","ref":"way/1445833265"},
       {"name":null,"center":[18.263505,52.222066],"radiusM":65,"source":"osm","ref":"way/1374069665"},
-      {"name":null,"center":[18.265362,52.216827],"radiusM":74.5,"source":"osm","ref":"way/1445833256"},
-      {"name":null,"center":[18.268211,52.216437],"radiusM":91.4,"source":"osm","ref":"way/1445833260"}
+      {"name":null,"center":[18.265407,52.216914],"radiusM":69.8,"source":"osm","ref":"way/1445833256"},
+      {"name":null,"center":[18.268113,52.21651],"radiusM":77.6,"source":"osm","ref":"way/1445833260"}
     ],
     "gn-3095795": [
       {"name":"Maćkowe Łąki","center":[15.608681,54.169292],"radiusM":147.2,"source":"osm","ref":"way/150521382"},
-      {"name":"Ekopark Wschodni","center":[15.619829,54.186438],"radiusM":126.4,"source":"osm","ref":"relation/6297322"},
+      {"name":"Ekopark Wschodni","center":[15.619883,54.186569],"radiusM":122.8,"source":"osm","ref":"relation/6297322"},
       {"name":null,"center":[15.619851,54.183438],"radiusM":125,"source":"osm","ref":"way/189672107"},
       {"name":null,"center":[15.604121,54.158637],"radiusM":32.5,"source":"osm","ref":"way/867483366"},
       {"name":null,"center":[15.557663,54.161806],"radiusM":90.8,"source":"osm","ref":"way/315421273"},
@@ -1438,11 +1476,11 @@
       {"name":"Park Rekreacyjno-Wypoczynkowy Bolesława Krzywoustego","center":[15.600261,54.165582],"radiusM":32.9,"source":"osm","ref":"way/249669712"}
     ],
     "gn-3095797": [
-      {"name":null,"center":[18.61418,52.198781],"radiusM":179.5,"source":"osm","ref":"relation/14936640"},
+      {"name":null,"center":[18.614361,52.198731],"radiusM":179.6,"source":"osm","ref":"relation/14936640"},
       {"name":null,"center":[18.65246,52.181261],"radiusM":162.6,"source":"osm","ref":"way/463918597"},
-      {"name":null,"center":[18.608714,52.193425],"radiusM":140.1,"source":"osm","ref":"way/474001759"},
+      {"name":null,"center":[18.612953,52.189705],"radiusM":130.3,"source":"osm","ref":"way/474001759"},
       {"name":null,"center":[18.64543,52.178762],"radiusM":112.6,"source":"osm","ref":"relation/14419658"},
-      {"name":null,"center":[18.64367,52.191495],"radiusM":121.1,"source":"osm","ref":"way/1082125351"},
+      {"name":null,"center":[18.645999,52.191325],"radiusM":73.8,"source":"osm","ref":"way/1082125351"},
       {"name":null,"center":[18.629114,52.191653],"radiusM":89.8,"source":"osm","ref":"way/463701807"},
       {"name":null,"center":[18.64162,52.185988],"radiusM":171.8,"source":"osm","ref":"way/463701846"},
       {"name":null,"center":[18.613669,52.205316],"radiusM":136.3,"source":"osm","ref":"relation/14936719"},
@@ -1467,7 +1505,7 @@
       {"name":null,"center":[18.195912,50.970171],"radiusM":52.2,"source":"osm","ref":"way/1580273923"},
       {"name":null,"center":[18.208855,50.960194],"radiusM":29.6,"source":"osm","ref":"way/1589177102"},
       {"name":null,"center":[18.212711,50.979142],"radiusM":48.4,"source":"osm","ref":"way/829384306"},
-      {"name":null,"center":[18.242251,50.967446],"radiusM":37.3,"source":"osm","ref":"way/1580273896"}
+      {"name":null,"center":[18.246167,50.976792],"radiusM":34.3,"source":"osm","ref":"relation/23146582"}
     ],
     "gn-3096053": [
       {"name":null,"center":[16.684763,50.424524],"radiusM":246.6,"source":"osm","ref":"way/181021899"},
@@ -1501,7 +1539,7 @@
       {"name":null,"center":[18.210059,50.359089],"radiusM":50.1,"source":"osm","ref":"way/181678018"},
       {"name":null,"center":[18.204148,50.349427],"radiusM":29.1,"source":"osm","ref":"way/147710607"},
       {"name":"Park im. Lotników 15 Armii Powietrznej Stanów Zjednoczonych","center":[18.25937,50.35462],"radiusM":50.6,"source":"osm","ref":"way/539634882"},
-      {"name":"Park Pojednania","center":[18.212747,50.346639],"radiusM":46.7,"source":"osm","ref":"way/149869315"},
+      {"name":"Park Pojednania","center":[18.212749,50.346638],"radiusM":46.7,"source":"osm","ref":"way/149869315"},
       {"name":null,"center":[18.258166,50.356451],"radiusM":48.5,"source":"osm","ref":"way/560278085"},
       {"name":null,"center":[18.23879,50.365134],"radiusM":38.2,"source":"osm","ref":"way/188142974"}
     ],
@@ -1514,11 +1552,12 @@
       {"name":"Park przy ul. Leopolda","center":[19.049378,50.272444],"radiusM":41.7,"source":"osm","ref":"way/1163479435"},
       {"name":"Park Alojzego Budnioka","center":[19.014521,50.267562],"radiusM":53.1,"source":"osm","ref":"way/179154588"},
       {"name":null,"center":[19.043264,50.247406],"radiusM":51.5,"source":"osm","ref":"relation/6073984"},
-      {"name":"Park Bogucki","center":[19.037195,50.264315],"radiusM":40.5,"source":"osm","ref":"relation/12906146"}
+      {"name":"Park Bogucki","center":[19.037195,50.264315],"radiusM":40.5,"source":"osm","ref":"relation/12906146"},
+      {"name":null,"center":[19.031173,50.243265],"radiusM":56.5,"source":"osm","ref":"way/389640326"}
     ],
     "gn-3096525": [
       {"name":"Kaszubski Park Krajobrazowy","center":[18.160681,54.312435],"radiusM":76.8,"source":"osm","ref":"relation/4508275"},
-      {"name":null,"center":[18.209939,54.335708],"radiusM":82.9,"source":"osm","ref":"way/450108466"},
+      {"name":null,"center":[18.209909,54.335779],"radiusM":78.4,"source":"osm","ref":"way/450108466"},
       {"name":null,"center":[18.174241,54.339029],"radiusM":29.9,"source":"osm","ref":"way/1306124151"},
       {"name":"Park „Solidarności”","center":[18.194444,54.33486],"radiusM":42.2,"source":"osm","ref":"way/1032723700"}
     ],
@@ -1555,7 +1594,8 @@
       {"name":null,"center":[15.760005,50.90706],"radiusM":75.1,"source":"osm","ref":"way/628772741"},
       {"name":null,"center":[15.728476,50.90892],"radiusM":99.5,"source":"osm","ref":"way/1548344891"},
       {"name":null,"center":[15.737759,50.889326],"radiusM":38.7,"source":"osm","ref":"way/1370897755"},
-      {"name":null,"center":[15.740155,50.908861],"radiusM":53.8,"source":"osm","ref":"way/281889414"}
+      {"name":null,"center":[15.740155,50.908861],"radiusM":53.8,"source":"osm","ref":"way/281889414"},
+      {"name":null,"center":[15.740479,50.908822],"radiusM":48.1,"source":"osm","ref":"relation/19651794"}
     ],
     "gn-3097333": [
       {"name":"Zrekultywowana hałda Kopalni Piłsudski","center":[19.281517,50.186619],"radiusM":142.4,"source":"osm","ref":"relation/19845214"},
@@ -1567,7 +1607,7 @@
       {"name":"Koło","center":[19.281381,50.21824],"radiusM":144.3,"source":"osm","ref":"way/1050082389"},
       {"name":null,"center":[19.276068,50.218782],"radiusM":78.1,"source":"osm","ref":"way/200245726"},
       {"name":"Wypas Owiec","center":[19.275328,50.224399],"radiusM":120.4,"source":"osm","ref":"way/436261308"},
-      {"name":null,"center":[19.263601,50.22359],"radiusM":74.1,"source":"osm","ref":"relation/19902499"}
+      {"name":null,"center":[19.263613,50.223587],"radiusM":74.2,"source":"osm","ref":"relation/19902499"}
     ],
     "gn-3097367": [
       {"name":"Park Miejski","center":[16.192985,51.039338],"radiusM":89.7,"source":"osm","ref":"way/183069587"},
@@ -1608,7 +1648,7 @@
     "gn-3097902": [],
     "gn-3098130": [
       {"name":null,"center":[14.703391,51.933],"radiusM":75.7,"source":"osm","ref":"relation/2129083"},
-      {"name":null,"center":[14.697533,51.961049],"radiusM":68.4,"source":"osm","ref":"relation/1723296"},
+      {"name":null,"center":[14.697524,51.96105],"radiusM":68.2,"source":"osm","ref":"relation/1723296"},
       {"name":"Stadtpark","center":[14.695664,51.949787],"radiusM":119.6,"source":"osm","ref":"way/70410490"},
       {"name":null,"center":[14.75074,51.948267],"radiusM":70.7,"source":"osm","ref":"way/158477143"},
       {"name":null,"center":[14.735002,51.944324],"radiusM":53.2,"source":"osm","ref":"way/547533812"},
@@ -1627,11 +1667,10 @@
       {"name":null,"center":[19.988553,50.084001],"radiusM":49.3,"source":"osm","ref":"way/428642766"},
       {"name":"Ogród Doświadczeń im. Stanisława Lema","center":[19.99799,50.067487],"radiusM":28.2,"source":"osm","ref":"way/26003892"},
       {"name":null,"center":[19.971105,50.053287],"radiusM":39.1,"source":"osm","ref":"way/84461458"},
-      {"name":"Park Kleparski","center":[19.937537,50.076364],"radiusM":42.7,"source":"osm","ref":"way/26532982"},
-      {"name":null,"center":[19.987976,50.066853],"radiusM":36.7,"source":"osm","ref":"way/306739769"}
+      {"name":null,"center":[19.987976,50.066853],"radiusM":36.7,"source":"osm","ref":"way/306739769"},
+      {"name":null,"center":[19.998249,50.07085],"radiusM":40.3,"source":"osm","ref":"way/1117567971"}
     ],
     "gn-3098200": [
-      {"name":"Park Krajobrazowy Dolina Dolnej Odry","center":[14.479236,53.272252],"radiusM":289.7,"source":"osm","ref":"relation/369993"},
       {"name":"Górka Miłości","center":[14.492206,53.241541],"radiusM":45.1,"source":"osm","ref":"way/180551311"},
       {"name":null,"center":[14.483126,53.246113],"radiusM":74.9,"source":"osm","ref":"way/709967259"},
       {"name":null,"center":[14.493038,53.240625],"radiusM":38.8,"source":"osm","ref":"way/762622147"}
@@ -1651,12 +1690,14 @@
     "gn-3098218": [
       {"name":null,"center":[18.735528,53.486905],"radiusM":169.3,"source":"osm","ref":"way/358188439"},
       {"name":null,"center":[18.762068,53.500242],"radiusM":59.5,"source":"osm","ref":"way/178334012"},
-      {"name":"Park Miejski - część leśna (way/147489433)","center":[18.766589,53.467937],"radiusM":165.4,"source":"osm","ref":"way/147489433"},
+      {"name":"Park Miejski - część leśna","center":[18.766589,53.467937],"radiusM":165.4,"source":"osm","ref":"way/147489433"},
       {"name":"Park Miejski imienia Piotra Janowskiego (way/171966437)","center":[18.758738,53.477025],"radiusM":113.3,"source":"osm","ref":"way/171966437"},
       {"name":null,"center":[18.734655,53.484139],"radiusM":99.8,"source":"osm","ref":"way/255186286"},
       {"name":"Park Miejski imienia Piotra Janowskiego (way/147489431)","center":[18.76342,53.471974],"radiusM":73.4,"source":"osm","ref":"way/147489431"},
       {"name":null,"center":[18.78447,53.478378],"radiusM":36.5,"source":"osm","ref":"relation/15347883"},
-      {"name":null,"center":[18.789939,53.48349],"radiusM":57.2,"source":"osm","ref":"way/178978385"}
+      {"name":null,"center":[18.789939,53.48349],"radiusM":57.2,"source":"osm","ref":"way/178978385"},
+      {"name":null,"center":[18.768326,53.472478],"radiusM":43.4,"source":"osm","ref":"way/147489427"},
+      {"name":null,"center":[18.780687,53.477254],"radiusM":55.1,"source":"osm","ref":"way/178272039"}
     ],
     "gn-3098619": [
       {"name":null,"center":[19.484,52.432326],"radiusM":57.7,"source":"osm","ref":"way/578635757"},
@@ -1681,11 +1722,11 @@
       {"name":null,"center":[15.186116,52.734513],"radiusM":80,"source":"osm","ref":"way/889033649"},
       {"name":null,"center":[15.192199,52.729739],"radiusM":88.1,"source":"osm","ref":"way/1226535983"},
       {"name":null,"center":[15.244803,52.737536],"radiusM":65.1,"source":"osm","ref":"way/261271119"},
-      {"name":null,"center":[15.224054,52.757299],"radiusM":81.4,"source":"osm","ref":"way/1161528092"},
+      {"name":null,"center":[15.22482,52.757361],"radiusM":74.4,"source":"osm","ref":"way/1161528092"},
       {"name":null,"center":[15.231222,52.713889],"radiusM":28.8,"source":"osm","ref":"way/1051267317"},
       {"name":null,"center":[15.243812,52.715295],"radiusM":82.2,"source":"osm","ref":"way/1481319936"},
       {"name":null,"center":[15.206375,52.723757],"radiusM":32.7,"source":"osm","ref":"way/890330685"},
-      {"name":null,"center":[15.238478,52.716388],"radiusM":28.4,"source":"osm","ref":"way/891558874"}
+      {"name":null,"center":[15.238517,52.716402],"radiusM":28.4,"source":"osm","ref":"way/891558874"}
     ],
     "gn-3098966": [
       {"name":"Park 750-lecia Goleniowa","center":[14.822472,53.556385],"radiusM":54.4,"source":"osm","ref":"way/437681825"},
@@ -1706,8 +1747,8 @@
       {"name":null,"center":[17.551192,52.535153],"radiusM":30.5,"source":"osm","ref":"way/813285750"},
       {"name":null,"center":[17.577035,52.521677],"radiusM":49.9,"source":"osm","ref":"way/496289920"},
       {"name":null,"center":[17.601243,52.550397],"radiusM":30.6,"source":"osm","ref":"way/757980110"},
-      {"name":null,"center":[17.599004,52.520059],"radiusM":40.6,"source":"osm","ref":"way/422718477"},
-      {"name":null,"center":[17.583996,52.551406],"radiusM":60.6,"source":"osm","ref":"way/820592734"}
+      {"name":null,"center":[17.599003,52.52006],"radiusM":40.6,"source":"osm","ref":"way/422718477"},
+      {"name":null,"center":[17.584001,52.551386],"radiusM":60.1,"source":"osm","ref":"way/820592734"}
     ],
     "gn-3099169": [
       {"name":"Park Krajobrazowy Góry Opawskie","center":[17.382735,50.295279],"radiusM":222.5,"source":"osm","ref":"relation/4522295"},
@@ -1743,8 +1784,8 @@
       {"name":"Plac Grunwaldzki","center":[18.651766,50.291119],"radiusM":89.8,"source":"osm","ref":"way/32981417"},
       {"name":"Park Chopina","center":[18.670064,50.299953],"radiusM":71.9,"source":"osm","ref":"way/89815934"},
       {"name":null,"center":[18.689133,50.320597],"radiusM":28.9,"source":"osm","ref":"way/270439323"},
-      {"name":"Skwer Franza Honioka","center":[18.688259,50.313335],"radiusM":40.6,"source":"osm","ref":"way/156446904"},
       {"name":null,"center":[18.684858,50.296909],"radiusM":40.6,"source":"osm","ref":"way/889278108"},
+      {"name":"Skwer Franza Honioka","center":[18.68826,50.313335],"radiusM":40.6,"source":"osm","ref":"way/156446904"},
       {"name":null,"center":[18.645216,50.301232],"radiusM":35.5,"source":"osm","ref":"way/468699907"}
     ],
     "gn-3099424": [
@@ -1758,7 +1799,12 @@
       {"name":null,"center":[18.70362,54.317974],"radiusM":83.2,"source":"osm","ref":"way/1266601088"},
       {"name":"Park im. Steffensów","center":[18.634032,54.368448],"radiusM":107.5,"source":"osm","ref":"relation/16898254"},
       {"name":null,"center":[18.658369,54.338722],"radiusM":37.2,"source":"osm","ref":"way/60900768"},
-      {"name":"Park Akademicki","center":[18.621891,54.372392],"radiusM":59.1,"source":"osm","ref":"way/88383692"}
+      {"name":"Park Akademicki","center":[18.621891,54.372392],"radiusM":59.1,"source":"osm","ref":"way/88383692"},
+      {"name":"Park Generała Józefa Bema","center":[18.632292,54.352721],"radiusM":66.4,"source":"osm","ref":"way/104353773"},
+      {"name":"Park im. Daniela Gralatha","center":[18.630097,54.36728],"radiusM":55.1,"source":"osm","ref":"way/95698828"},
+      {"name":null,"center":[18.728913,54.339484],"radiusM":72.5,"source":"osm","ref":"way/377838598"},
+      {"name":null,"center":[18.706393,54.320279],"radiusM":32.6,"source":"osm","ref":"way/1264557092"},
+      {"name":null,"center":[18.679466,54.324499],"radiusM":33.7,"source":"osm","ref":"way/377805473"}
     ],
     "gn-3099654": [
       {"name":"Dolina Śmierci","center":[18.141153,53.158683],"radiusM":103,"source":"osm","ref":"way/406009579"},
@@ -1767,10 +1813,12 @@
       {"name":null,"center":[18.164801,53.13636],"radiusM":61.4,"source":"osm","ref":"way/907506794"},
       {"name":null,"center":[18.153085,53.164978],"radiusM":60.3,"source":"osm","ref":"way/863537443"},
       {"name":null,"center":[18.163388,53.162866],"radiusM":57.8,"source":"osm","ref":"way/397743604"},
-      {"name":null,"center":[18.152571,53.162744],"radiusM":48.2,"source":"osm","ref":"way/389735735"}
+      {"name":null,"center":[18.152571,53.162744],"radiusM":48.2,"source":"osm","ref":"way/389735735"},
+      {"name":"Teren zielony w okolicy Wyszogrodu","center":[18.153817,53.140802],"radiusM":43.3,"source":"osm","ref":"way/1021888939"},
+      {"name":null,"center":[18.181828,53.153089],"radiusM":54.3,"source":"osm","ref":"way/938069005"},
+      {"name":null,"center":[18.15657,53.164826],"radiusM":41.5,"source":"osm","ref":"way/962878958"}
     ],
     "gn-3099759": [
-      {"name":null,"center":[19.400599,54.131623],"radiusM":219,"source":"osm","ref":"way/965223892"},
       {"name":null,"center":[19.408795,54.129891],"radiusM":56.4,"source":"osm","ref":"way/973311682"},
       {"name":"Park Dolinka","center":[19.42251,54.171123],"radiusM":54.6,"source":"osm","ref":"way/238397460"},
       {"name":null,"center":[19.409601,54.128792],"radiusM":75.1,"source":"osm","ref":"way/973311690"},
@@ -1779,7 +1827,8 @@
       {"name":null,"center":[19.443007,54.142297],"radiusM":87.7,"source":"osm","ref":"way/587656167"},
       {"name":null,"center":[19.442266,54.139094],"radiusM":66.6,"source":"osm","ref":"way/587673739"},
       {"name":null,"center":[19.385375,54.135955],"radiusM":39.6,"source":"osm","ref":"way/814943681"},
-      {"name":"Park Traugutta","center":[19.411716,54.160262],"radiusM":46.4,"source":"osm","ref":"way/232441173"}
+      {"name":"Park Traugutta","center":[19.411716,54.160262],"radiusM":46.4,"source":"osm","ref":"way/232441173"},
+      {"name":null,"center":[19.43437,54.168909],"radiusM":88,"source":"osm","ref":"way/636079878"}
     ],
     "gn-3099828": [
       {"name":null,"center":[16.646511,50.737075],"radiusM":66.7,"source":"osm","ref":"way/311083270"},
@@ -1795,11 +1844,11 @@
     "gn-3100796": [
       {"name":null,"center":[19.193194,50.346219],"radiusM":29,"source":"osm","ref":"relation/2436193"},
       {"name":"Park Zielona","center":[19.183534,50.341554],"radiusM":118.3,"source":"osm","ref":"way/39261880"},
-      {"name":"Pogoria II","center":[19.22385,50.35502],"radiusM":117.7,"source":"osm","ref":"way/423699169"},
+      {"name":"Pogoria II","center":[19.22427,50.354977],"radiusM":99.4,"source":"osm","ref":"way/423699169"},
       {"name":"Park Generała Józefa Hallera","center":[19.189223,50.323182],"radiusM":63.7,"source":"osm","ref":"relation/17133759"},
       {"name":null,"center":[19.174534,50.338083],"radiusM":132.9,"source":"osm","ref":"relation/2673219"},
       {"name":"Uroczysko Zielona","center":[19.185214,50.339463],"radiusM":92.9,"source":"osm","ref":"way/423722971"},
-      {"name":null,"center":[19.223849,50.355023],"radiusM":117.8,"source":"osm","ref":"way/85472670"},
+      {"name":null,"center":[19.224258,50.35488],"radiusM":107.5,"source":"osm","ref":"way/85472670"},
       {"name":null,"center":[19.232973,50.348564],"radiusM":56.5,"source":"osm","ref":"way/1381556865"},
       {"name":null,"center":[19.225815,50.346159],"radiusM":38.8,"source":"osm","ref":"way/1381556868"},
       {"name":null,"center":[19.173995,50.343819],"radiusM":38.7,"source":"osm","ref":"way/292644315"}
@@ -1827,11 +1876,13 @@
       {"name":"Park Pszczelnik","center":[19.044727,50.306335],"radiusM":59.8,"source":"osm","ref":"way/224714308"},
       {"name":"Park Grabek","center":[19.06825,50.309592],"radiusM":46.9,"source":"osm","ref":"way/518129813"},
       {"name":"Park Jordana","center":[19.073915,50.306264],"radiusM":76.5,"source":"osm","ref":"way/173475854"},
-      {"name":"Park Alfred","center":[19.068539,50.302788],"radiusM":101.7,"source":"osm","ref":"way/173486674"},
+      {"name":"Park Alfred","center":[19.068569,50.302813],"radiusM":100.2,"source":"osm","ref":"way/173486674"},
       {"name":"Park Prochownia","center":[19.099407,50.307911],"radiusM":57.2,"source":"osm","ref":"way/173475807"},
       {"name":"Park im.Tadeusza Kościuszki","center":[19.069626,50.314931],"radiusM":29.8,"source":"osm","ref":"way/173035719"},
       {"name":null,"center":[19.078371,50.304899],"radiusM":68,"source":"osm","ref":"way/211797502"},
-      {"name":null,"center":[19.048952,50.308026],"radiusM":63.9,"source":"osm","ref":"way/899813136"}
+      {"name":null,"center":[19.048952,50.308026],"radiusM":63.9,"source":"osm","ref":"way/899813136"},
+      {"name":null,"center":[19.068993,50.305259],"radiusM":75.7,"source":"osm","ref":"way/173035767"},
+      {"name":null,"center":[19.087312,50.330702],"radiusM":45.6,"source":"osm","ref":"way/242832300"}
     ],
     "gn-3101076": [
       {"name":null,"center":[19.021672,49.932209],"radiusM":40.3,"source":"osm","ref":"way/396526017"},
@@ -1870,20 +1921,20 @@
       {"name":null,"center":[15.660429,50.854872],"radiusM":48.9,"source":"osm","ref":"way/145007295"}
     ],
     "gn-3101547": [
-      {"name":null,"center":[19.433237,50.14212],"radiusM":115.3,"source":"osm","ref":"way/744323581"},
+      {"name":null,"center":[19.433238,50.14212],"radiusM":115.3,"source":"osm","ref":"way/744323581"},
       {"name":null,"center":[19.400457,50.12524],"radiusM":73,"source":"osm","ref":"way/1018803269"},
       {"name":"Park pałacowy z 1 połowy XIX w","center":[19.416668,50.135163],"radiusM":56.3,"source":"osm","ref":"way/135215579"},
       {"name":null,"center":[19.416395,50.151764],"radiusM":39.7,"source":"osm","ref":"way/784693835"},
       {"name":null,"center":[19.420649,50.133893],"radiusM":44.5,"source":"osm","ref":"way/148969357"},
       {"name":null,"center":[19.412656,50.127085],"radiusM":32.2,"source":"osm","ref":"way/954041020"},
       {"name":"Park Miejski 100-lecia Odzyskania Niepodległości","center":[19.400839,50.142965],"radiusM":61.5,"source":"osm","ref":"way/136778729"},
-      {"name":null,"center":[19.390092,50.123543],"radiusM":30.3,"source":"osm","ref":"way/1435753823"},
       {"name":"Stadion Miejski w Chrzanowie","center":[19.382622,50.143603],"radiusM":43.7,"source":"osm","ref":"way/909324992"},
-      {"name":null,"center":[19.399107,50.129435],"radiusM":37.6,"source":"osm","ref":"way/785156309"}
+      {"name":null,"center":[19.399107,50.129435],"radiusM":37.6,"source":"osm","ref":"way/785156309"},
+      {"name":null,"center":[19.420931,50.141043],"radiusM":38.9,"source":"osm","ref":"way/384413766"}
     ],
     "gn-3101613": [
       {"name":null,"center":[15.427015,53.178732],"radiusM":104.1,"source":"osm","ref":"way/362849258"},
-      {"name":null,"center":[15.399675,53.173381],"radiusM":106.4,"source":"osm","ref":"way/362969095"},
+      {"name":null,"center":[15.399667,53.173381],"radiusM":106.4,"source":"osm","ref":"way/362969095"},
       {"name":null,"center":[15.444799,53.161926],"radiusM":98.6,"source":"osm","ref":"way/196700409"},
       {"name":null,"center":[15.443679,53.178852],"radiusM":121.1,"source":"osm","ref":"way/495222176"},
       {"name":null,"center":[15.452035,53.16419],"radiusM":94.1,"source":"osm","ref":"way/196700396"},
@@ -1895,25 +1946,26 @@
     ],
     "gn-3101619": [
       {"name":"Park Śląski","center":[18.991616,50.283624],"radiusM":102.4,"source":"osm","ref":"relation/3836676"},
-      {"name":"Żabie Doły","center":[18.952347,50.328258],"radiusM":84.9,"source":"osm","ref":"way/40503591"},
+      {"name":"Żabie Doły","center":[18.954094,50.326868],"radiusM":77.5,"source":"osm","ref":"way/40503591"},
       {"name":null,"center":[18.974486,50.294009],"radiusM":66.1,"source":"osm","ref":"way/916656475"},
       {"name":"Dolina Górnika","center":[18.960962,50.323142],"radiusM":124.8,"source":"osm","ref":"way/122191038"},
       {"name":"Park Róż","center":[18.953142,50.288358],"radiusM":62.6,"source":"osm","ref":"way/179174445"},
       {"name":"Park Góra Redena","center":[18.966159,50.294819],"radiusM":34.8,"source":"osm","ref":"way/164050275"},
       {"name":"Park Bytkowski","center":[18.999288,50.304679],"radiusM":50.4,"source":"osm","ref":"way/174598553"},
       {"name":null,"center":[18.968299,50.31012],"radiusM":46.2,"source":"osm","ref":"way/180802658"},
-      {"name":null,"center":[18.975349,50.326914],"radiusM":63,"source":"osm","ref":"way/224357006"}
+      {"name":null,"center":[18.975349,50.326914],"radiusM":63,"source":"osm","ref":"way/224357006"},
+      {"name":null,"center":[18.96694,50.297949],"radiusM":36.6,"source":"osm","ref":"way/1248794797"}
     ],
     "gn-3101672": [
       {"name":null,"center":[17.562349,53.68669],"radiusM":59.9,"source":"osm","ref":"way/474874484"},
       {"name":"Park 1000-lecia","center":[17.562634,53.690829],"radiusM":41.9,"source":"osm","ref":"way/46670242"},
-      {"name":null,"center":[17.561342,53.705251],"radiusM":95,"source":"osm","ref":"relation/8285543"},
-      {"name":null,"center":[17.564516,53.706493],"radiusM":85.5,"source":"osm","ref":"way/452325492"},
+      {"name":null,"center":[17.561484,53.705227],"radiusM":93.1,"source":"osm","ref":"relation/8285543"},
+      {"name":null,"center":[17.564518,53.706495],"radiusM":85.6,"source":"osm","ref":"way/452325492"},
       {"name":null,"center":[17.53197,53.701212],"radiusM":68.7,"source":"osm","ref":"way/1352530480"},
       {"name":null,"center":[17.533375,53.680824],"radiusM":68.9,"source":"osm","ref":"way/536381802"},
       {"name":null,"center":[17.563287,53.684813],"radiusM":29.1,"source":"osm","ref":"way/820363888"},
       {"name":null,"center":[17.535205,53.694959],"radiusM":29.8,"source":"osm","ref":"relation/12422357"},
-      {"name":null,"center":[17.565724,53.714865],"radiusM":56.9,"source":"osm","ref":"way/817917142"},
+      {"name":null,"center":[17.565543,53.71492],"radiusM":55.5,"source":"osm","ref":"way/817917142"},
       {"name":null,"center":[17.537411,53.68065],"radiusM":37.5,"source":"osm","ref":"way/620383397"}
     ],
     "gn-3101680": [
@@ -1938,7 +1990,9 @@
       {"name":null,"center":[18.422195,53.354855],"radiusM":71.5,"source":"osm","ref":"way/1376695665"},
       {"name":null,"center":[18.458524,53.361849],"radiusM":57.2,"source":"osm","ref":"way/1138291653"},
       {"name":null,"center":[18.452955,53.346209],"radiusM":59.5,"source":"osm","ref":"way/1352073519"},
-      {"name":"Planty (way/46979928)","center":[18.428025,53.352167],"radiusM":45.8,"source":"osm","ref":"way/46979928"}
+      {"name":"Planty","center":[18.428025,53.352167],"radiusM":45.8,"source":"osm","ref":"way/46979928"},
+      {"name":null,"center":[18.446448,53.357578],"radiusM":62.8,"source":"osm","ref":"way/1138293987"},
+      {"name":null,"center":[18.447453,53.361017],"radiusM":68.5,"source":"osm","ref":"way/1138366542"}
     ],
     "gn-3101943": [
       {"name":null,"center":[17.454524,54.157283],"radiusM":64.3,"source":"osm","ref":"way/1030951640"},
@@ -1960,7 +2014,9 @@
       {"name":null,"center":[18.963791,50.351087],"radiusM":135.6,"source":"osm","ref":"way/179426149"},
       {"name":null,"center":[18.963391,50.369089],"radiusM":167.5,"source":"osm","ref":"way/197532000"},
       {"name":"Park Adama Mickiewicza","center":[18.937135,50.333383],"radiusM":105.4,"source":"osm","ref":"way/38208541"},
-      {"name":null,"center":[18.960351,50.353288],"radiusM":114.8,"source":"osm","ref":"way/179416569"}
+      {"name":null,"center":[18.960351,50.353288],"radiusM":114.8,"source":"osm","ref":"way/179416569"},
+      {"name":"Park Amendy","center":[18.921005,50.325721],"radiusM":93.9,"source":"osm","ref":"way/167904650"},
+      {"name":null,"center":[18.962562,50.356038],"radiusM":92.7,"source":"osm","ref":"way/179426148"}
     ],
     "gn-3102014": [
       {"name":"Leśny Park Kultury i Wypoczynku \"Myślęcinek\"","center":[18.039947,53.163847],"radiusM":106,"source":"osm","ref":"way/183596103"},
@@ -1970,7 +2026,9 @@
       {"name":null,"center":[17.985497,53.09601],"radiusM":119.9,"source":"osm","ref":"way/293807995"},
       {"name":null,"center":[18.063524,53.133189],"radiusM":135.5,"source":"osm","ref":"way/491634001"},
       {"name":null,"center":[17.989533,53.09635],"radiusM":119.9,"source":"osm","ref":"way/293807993"},
-      {"name":null,"center":[17.961696,53.094005],"radiusM":120.1,"source":"osm","ref":"way/293807996"}
+      {"name":null,"center":[17.961696,53.094005],"radiusM":120.1,"source":"osm","ref":"way/293807996"},
+      {"name":"Park Centralny","center":[18.030822,53.118979],"radiusM":34,"source":"osm","ref":"relation/19705722"},
+      {"name":"Park Wolności","center":[18.02004,53.117056],"radiusM":29.3,"source":"osm","ref":"way/84598935"}
     ],
     "gn-3102459": [
       {"name":"Stobrawski Park Krajobrazowy","center":[17.494619,50.863363],"radiusM":178.7,"source":"osm","ref":"relation/4524560"},
@@ -1985,7 +2043,7 @@
       {"name":null,"center":[17.49706,50.848501],"radiusM":44.1,"source":"osm","ref":"way/301117981"}
     ],
     "gn-3102627": [
-      {"name":null,"center":[19.411707,53.25617],"radiusM":60.4,"source":"osm","ref":"way/299589682"},
+      {"name":null,"center":[19.411681,53.256195],"radiusM":57.6,"source":"osm","ref":"way/299589682"},
       {"name":"Park Jana Pawła II","center":[19.398598,53.25567],"radiusM":33.3,"source":"osm","ref":"way/237526763"},
       {"name":null,"center":[19.421122,53.275302],"radiusM":93.3,"source":"osm","ref":"way/1046295063"},
       {"name":null,"center":[19.369833,53.257346],"radiusM":48.2,"source":"osm","ref":"way/1051132889"},
@@ -2117,14 +2175,13 @@
       {"name":null,"center":[19.352161,49.840398],"radiusM":43.5,"source":"osm","ref":"way/606025749"}
     ],
     "gn-3104132": [
-      {"name":"Rezerwat Torfowisko Rąbień","center":[19.296212,51.803256],"radiusM":153.3,"source":"osm","ref":"way/203040655"},
       {"name":"korty tenisowe bratoszewskiego","center":[19.316837,51.814829],"radiusM":32.9,"source":"osm","ref":"way/979558432"},
       {"name":null,"center":[19.281597,51.826808],"radiusM":35,"source":"osm","ref":"way/951251972"},
       {"name":"Park 200-lecia Aleksandrowa Łódzkiego","center":[19.306903,51.826767],"radiusM":32.5,"source":"osm","ref":"way/165518421"}
     ],
     "gn-6545326": [
       {"name":"Dolinka Służewska","center":[21.02076,52.166961],"radiusM":51.8,"source":"osm","ref":"way/23518638"},
-      {"name":null,"center":[21.013308,52.157886],"radiusM":198.9,"source":"osm","ref":"relation/6463545"},
+      {"name":null,"center":[21.013303,52.157776],"radiusM":197.6,"source":"osm","ref":"relation/6463545"},
       {"name":"Park Wilanowski","center":[21.089207,52.163509],"radiusM":102.3,"source":"osm","ref":"way/8106730"},
       {"name":"Rezerwat Skarpa Ursynowska","center":[21.053861,52.164644],"radiusM":46.2,"source":"osm","ref":"way/158703423"},
       {"name":"Park im. Cichociemnych Spadochroniarzy AK","center":[21.044026,52.136794],"radiusM":110.3,"source":"osm","ref":"way/96463165"},
@@ -2132,39 +2189,45 @@
       {"name":null,"center":[21.010704,52.149623],"radiusM":85.9,"source":"osm","ref":"relation/13056434"},
       {"name":"Park Rozkosz","center":[21.050207,52.164061],"radiusM":72.3,"source":"osm","ref":"way/888450364"},
       {"name":"Park Polskich Wynalazców","center":[21.052405,52.152681],"radiusM":58.9,"source":"osm","ref":"way/827729404"},
-      {"name":"Park nad Stawem Służewieckim","center":[21.012473,52.169182],"radiusM":44.9,"source":"osm","ref":"way/161716377"}
+      {"name":null,"center":[21.042205,52.131716],"radiusM":50.9,"source":"osm","ref":"way/276131179"}
     ],
     "gn-6545347": [
       {"name":"Park Skaryszewski","center":[21.053222,52.241114],"radiusM":175.5,"source":"osm","ref":"relation/9465346"},
       {"name":"Park Praski","center":[21.026274,52.253059],"radiusM":160.4,"source":"osm","ref":"way/39498915"},
-      {"name":"Ogród Krasińskich","center":[21.002736,52.248825],"radiusM":75.2,"source":"osm","ref":"way/18467869"},
-      {"name":null,"center":[21.016456,52.257126],"radiusM":38.9,"source":"osm","ref":"relation/9413793"},
-      {"name":"Skwer 1 Dywizji Pancernej WP","center":[21.012375,52.253107],"radiusM":45.5,"source":"osm","ref":"way/26020105"}
+      {"name":null,"center":[21.016458,52.257126],"radiusM":38.8,"source":"osm","ref":"relation/9413793"},
+      {"name":"Skwer 1 Dywizji Pancernej WP","center":[21.012375,52.253107],"radiusM":45.5,"source":"osm","ref":"way/26020105"},
+      {"name":null,"center":[21.053912,52.242094],"radiusM":69.3,"source":"osm","ref":"relation/20797896"},
+      {"name":"Skwer Stanisława Jankowskiego „Agatona”","center":[21.021581,52.243159],"radiusM":46,"source":"osm","ref":"way/20933545"},
+      {"name":null,"center":[21.061427,52.243026],"radiusM":28.1,"source":"osm","ref":"relation/14644592"},
+      {"name":null,"center":[21.054156,52.244305],"radiusM":29.1,"source":"osm","ref":"way/418367912"},
+      {"name":null,"center":[21.051476,52.240325],"radiusM":36.1,"source":"osm","ref":"relation/20784536"},
+      {"name":null,"center":[21.044957,52.241851],"radiusM":43.8,"source":"osm","ref":"way/435894508"}
     ],
     "gn-6545348": [
-      {"name":"Zakole Wawerskie","center":[21.120271,52.228413],"radiusM":91.2,"source":"osm","ref":"way/326214244"},
+      {"name":"Zakole Wawerskie","center":[21.120166,52.228154],"radiusM":61.6,"source":"osm","ref":"way/326214244"},
       {"name":"Kamionkowskie Błonia Elekcyjne","center":[21.064406,52.243186],"radiusM":86.8,"source":"osm","ref":"way/5173797"},
       {"name":"Park Nad Balatonem","center":[21.08752,52.230413],"radiusM":30.1,"source":"osm","ref":"way/173211407"},
       {"name":"Park Pułkownika Jana Szypowskiego \"Leśnika\"","center":[21.111992,52.241358],"radiusM":50.8,"source":"osm","ref":"way/22965086"},
-      {"name":null,"center":[21.053912,52.242094],"radiusM":69.3,"source":"osm","ref":"relation/20797896"},
       {"name":null,"center":[21.064198,52.243264],"radiusM":76.7,"source":"osm","ref":"relation/14644591"},
       {"name":"Park Józefa Polińskiego","center":[21.090674,52.248281],"radiusM":44,"source":"osm","ref":"way/23030513"},
-      {"name":null,"center":[21.127879,52.233156],"radiusM":28.5,"source":"osm","ref":"way/827870454"}
+      {"name":null,"center":[21.127879,52.233156],"radiusM":28.5,"source":"osm","ref":"way/827870454"},
+      {"name":"Park Obwodu Praga AK","center":[21.073642,52.246754],"radiusM":52.7,"source":"osm","ref":"way/24925213"},
+      {"name":null,"center":[21.071777,52.266068],"radiusM":34.8,"source":"osm","ref":"way/1091082615"},
+      {"name":"Sinfonia Varsovia","center":[21.070726,52.247903],"radiusM":30.5,"source":"osm","ref":"way/1256654113"}
     ],
     "gn-7303641": [
       {"name":"Rezerwat Łacha Jelcz","center":[17.320354,51.007173],"radiusM":50.9,"source":"osm","ref":"way/404634351"},
       {"name":null,"center":[17.292059,51.037141],"radiusM":60.5,"source":"osm","ref":"way/590937242"},
-      {"name":null,"center":[17.29038,51.015805],"radiusM":39.6,"source":"osm","ref":"way/1568340392"},
-      {"name":null,"center":[17.295941,51.018148],"radiusM":47.5,"source":"osm","ref":"way/1568340409"},
+      {"name":null,"center":[17.290381,51.015805],"radiusM":39.6,"source":"osm","ref":"way/1568340392"},
+      {"name":null,"center":[17.295875,51.018065],"radiusM":41.2,"source":"osm","ref":"way/1568340409"},
       {"name":null,"center":[17.334966,51.029157],"radiusM":45.1,"source":"osm","ref":"way/507623861"}
     ],
     "gn-752967": [
       {"name":"Park im. Karola Augusta Dittricha","center":[20.432918,52.056667],"radiusM":34.5,"source":"osm","ref":"way/196601098"},
       {"name":"Park rekreacyjno-sportowy","center":[20.425906,52.058575],"radiusM":39.5,"source":"osm","ref":"way/1106375439"},
       {"name":"Eko-park im. Zbigniewa Religi","center":[20.433475,52.069894],"radiusM":41.3,"source":"osm","ref":"way/982247562"},
-      {"name":null,"center":[20.433946,52.037949],"radiusM":31,"source":"osm","ref":"way/423724067"},
       {"name":null,"center":[20.430333,52.069103],"radiusM":41.3,"source":"osm","ref":"way/1360203298"},
-      {"name":"Skwer przy stawie św. Jana","center":[20.442827,52.046819],"radiusM":49.7,"source":"osm","ref":"way/856517784"},
+      {"name":"Skwer przy stawie św. Jana","center":[20.442837,52.046823],"radiusM":49.7,"source":"osm","ref":"way/856517784"},
       {"name":"Kapielisko Zalew Żyrardowski","center":[20.45206,52.036745],"radiusM":35.6,"source":"osm","ref":"way/903713185"},
       {"name":"Hufiec ZHP Żyrardów im. Harcerzy Młodego Lasu","center":[20.429513,52.050527],"radiusM":39.8,"source":"osm","ref":"way/962606494"}
     ],
@@ -2175,7 +2238,10 @@
       {"name":"Park Traugutta","center":[21.007195,52.258544],"radiusM":58.7,"source":"osm","ref":"relation/15992521"},
       {"name":"Park Fosa","center":[21.002618,52.259898],"radiusM":29,"source":"osm","ref":"way/326736657"},
       {"name":null,"center":[21.000892,52.286892],"radiusM":51.7,"source":"osm","ref":"way/680399298"},
-      {"name":"Park Kaskada","center":[20.969848,52.27411],"radiusM":38.3,"source":"osm","ref":"relation/14430691"}
+      {"name":"Park Kaskada","center":[20.969848,52.27411],"radiusM":38.3,"source":"osm","ref":"relation/14430691"},
+      {"name":"Park Sady Żoliborskie","center":[20.970889,52.267284],"radiusM":56.3,"source":"osm","ref":"way/48166420"},
+      {"name":null,"center":[20.994964,52.278682],"radiusM":47.2,"source":"osm","ref":"way/368846599"},
+      {"name":"Szkolny Park Sportowy imienia Janusza Kusocińskiego","center":[20.998549,52.256806],"radiusM":50,"source":"osm","ref":"way/38790605"}
     ],
     "gn-753276": [
       {"name":null,"center":[21.182911,52.317414],"radiusM":41.3,"source":"osm","ref":"way/461510287"},
@@ -2208,24 +2274,22 @@
     "gn-754351": [
       {"name":null,"center":[21.081861,52.299577],"radiusM":103.9,"source":"osm","ref":"way/1148898960"},
       {"name":null,"center":[21.084351,52.301132],"radiusM":45.3,"source":"osm","ref":"way/1148898950"},
-      {"name":null,"center":[21.111389,52.300857],"radiusM":34.8,"source":"osm","ref":"way/1325161732"},
-      {"name":null,"center":[21.117955,52.313721],"radiusM":46.1,"source":"osm","ref":"way/919373312"}
+      {"name":null,"center":[21.111389,52.300857],"radiusM":34.8,"source":"osm","ref":"way/1325161732"}
     ],
     "gn-754454": [
       {"name":"Park Miejski imienia Karola Ferdynanda Wazy","center":[21.454214,52.591314],"radiusM":84.2,"source":"osm","ref":"way/40622346"},
       {"name":null,"center":[21.439855,52.588222],"radiusM":90.8,"source":"osm","ref":"way/1451041201"},
-      {"name":null,"center":[21.468541,52.594609],"radiusM":46.4,"source":"osm","ref":"way/1321864652"},
+      {"name":null,"center":[21.468536,52.594529],"radiusM":40.1,"source":"osm","ref":"way/1321864652"},
       {"name":null,"center":[21.467165,52.572855],"radiusM":94.8,"source":"osm","ref":"way/488812260"},
       {"name":null,"center":[21.462036,52.594501],"radiusM":41.4,"source":"osm","ref":"way/1321864642"},
       {"name":"Park pałacowy","center":[21.442062,52.58243],"radiusM":56.2,"source":"osm","ref":"way/1251998188"},
       {"name":null,"center":[21.44319,52.583876],"radiusM":46.9,"source":"osm","ref":"way/1252007068"},
       {"name":"Plac Miejski","center":[21.451613,52.593459],"radiusM":44.3,"source":"osm","ref":"way/695816985"},
       {"name":null,"center":[21.433074,52.579631],"radiusM":37.9,"source":"osm","ref":"way/498756775"},
-      {"name":null,"center":[21.466021,52.595327],"radiusM":28.8,"source":"osm","ref":"way/1321864651"}
+      {"name":null,"center":[21.445641,52.575338],"radiusM":28.6,"source":"osm","ref":"way/488899157"}
     ],
     "gn-754800": [
       {"name":null,"center":[21.276493,52.347729],"radiusM":157.4,"source":"osm","ref":"way/498024802"},
-      {"name":"Rezerwat Grabicz","center":[21.232959,52.325158],"radiusM":142.8,"source":"osm","ref":"way/158703080"},
       {"name":null,"center":[21.267644,52.349587],"radiusM":84.8,"source":"osm","ref":"way/1466598186"},
       {"name":null,"center":[21.276134,52.334978],"radiusM":47.8,"source":"osm","ref":"way/497984865"},
       {"name":null,"center":[21.264021,52.348545],"radiusM":28.6,"source":"osm","ref":"way/497580017"}
@@ -2238,7 +2302,9 @@
       {"name":"Park Józefa Sowińskiego","center":[20.94785,52.23168],"radiusM":32.7,"source":"osm","ref":"way/34966187"},
       {"name":"WRKS Olimpia","center":[20.953588,52.239651],"radiusM":38.1,"source":"osm","ref":"way/333505581"},
       {"name":null,"center":[20.920491,52.227858],"radiusM":68.8,"source":"osm","ref":"way/34988641"},
-      {"name":"Polanka","center":[20.920767,52.225733],"radiusM":59.6,"source":"osm","ref":"way/34988640"}
+      {"name":"Polanka","center":[20.920767,52.225733],"radiusM":59.6,"source":"osm","ref":"way/34988640"},
+      {"name":null,"center":[20.960606,52.24918],"radiusM":35.9,"source":"osm","ref":"way/406777310"},
+      {"name":null,"center":[20.945682,52.210348],"radiusM":39.1,"source":"osm","ref":"relation/14458438"}
     ],
     "gn-755475": [
       {"name":null,"center":[20.963773,52.164405],"radiusM":199.6,"source":"osm","ref":"way/862976276"},
@@ -2271,7 +2337,15 @@
     ],
     "gn-756135": [
       {"name":"Rezerwat Morysin","center":[21.097994,52.171953],"radiusM":48.1,"source":"osm","ref":"way/158703175"},
-      {"name":null,"center":[21.112324,52.193699],"radiusM":112.3,"source":"osm","ref":"relation/9353209"}
+      {"name":null,"center":[21.112324,52.193699],"radiusM":112.3,"source":"osm","ref":"relation/9353209"},
+      {"name":null,"center":[21.122219,52.184482],"radiusM":117.3,"source":"osm","ref":"relation/9359577"},
+      {"name":"Dawny 4 batalion radiotechniczny WATu (JW 2471)","center":[20.861072,52.258958],"radiusM":39.3,"source":"osm","ref":"way/116459018"},
+      {"name":"Ogród Saski","center":[21.007366,52.239914],"radiusM":124.3,"source":"osm","ref":"way/4943389"},
+      {"name":null,"center":[20.977422,52.16174],"radiusM":82.3,"source":"osm","ref":"way/307281915"},
+      {"name":null,"center":[21.105123,52.185593],"radiusM":83.8,"source":"osm","ref":"relation/20407557"},
+      {"name":null,"center":[20.980218,52.153172],"radiusM":91.2,"source":"osm","ref":"way/241718550"},
+      {"name":null,"center":[20.977588,52.15135],"radiusM":91.3,"source":"osm","ref":"way/96558527"},
+      {"name":null,"center":[21.122993,52.173154],"radiusM":28.3,"source":"osm","ref":"relation/14139174"}
     ],
     "gn-756320": [
       {"name":"Park Kombatantów","center":[20.912974,52.206923],"radiusM":69,"source":"osm","ref":"way/23771865"},
@@ -2283,7 +2357,7 @@
       {"name":null,"center":[20.901671,52.183527],"radiusM":30.1,"source":"osm","ref":"way/1375971857"},
       {"name":null,"center":[20.875235,52.201968],"radiusM":39.8,"source":"osm","ref":"way/119426082"},
       {"name":null,"center":[20.915407,52.188186],"radiusM":36.7,"source":"osm","ref":"way/799455336"},
-      {"name":null,"center":[20.918845,52.188548],"radiusM":28.8,"source":"osm","ref":"way/799455300"}
+      {"name":null,"center":[20.916432,52.189669],"radiusM":30,"source":"osm","ref":"way/799458979"}
     ],
     "gn-756867": [
       {"name":null,"center":[20.004615,51.543147],"radiusM":59.9,"source":"osm","ref":"way/209548198"},
@@ -2309,14 +2383,14 @@
     ],
     "gn-757033": [
       {"name":"Zespół przyrodniczo-krajobrazowy Las Zwierzyniec","center":[21.708251,50.588411],"radiusM":68.8,"source":"osm","ref":"way/1011494772"},
-      {"name":null,"center":[21.663545,50.57345],"radiusM":64.5,"source":"osm","ref":"way/1353025807"},
+      {"name":null,"center":[21.663547,50.573449],"radiusM":64.6,"source":"osm","ref":"way/1353025807"},
       {"name":"Park Tarnowskich","center":[21.676565,50.580803],"radiusM":97.8,"source":"osm","ref":"way/188622059"},
       {"name":null,"center":[21.702718,50.56699],"radiusM":79.4,"source":"osm","ref":"way/296138556"},
       {"name":null,"center":[21.695614,50.563151],"radiusM":71.1,"source":"osm","ref":"relation/3967221"},
       {"name":null,"center":[21.697277,50.559534],"radiusM":83,"source":"osm","ref":"relation/7087045"},
       {"name":null,"center":[21.671478,50.551397],"radiusM":93.7,"source":"osm","ref":"way/318355051"},
       {"name":null,"center":[21.656234,50.566498],"radiusM":68.5,"source":"osm","ref":"way/288304809"},
-      {"name":null,"center":[21.683555,50.581757],"radiusM":63.3,"source":"osm","ref":"way/288902209"},
+      {"name":null,"center":[21.68346,50.581673],"radiusM":59.9,"source":"osm","ref":"way/288902209"},
       {"name":null,"center":[21.698117,50.579606],"radiusM":67.5,"source":"osm","ref":"way/1016820018"}
     ],
     "gn-757065": [
@@ -2327,7 +2401,9 @@
       {"name":"Park Magiczna","center":[21.059248,52.312005],"radiusM":28.3,"source":"osm","ref":"way/424804134"},
       {"name":null,"center":[21.047566,52.302643],"radiusM":33.6,"source":"osm","ref":"way/333369637"},
       {"name":null,"center":[21.032662,52.311658],"radiusM":35,"source":"osm","ref":"way/403473513"},
-      {"name":null,"center":[21.041639,52.285507],"radiusM":37.2,"source":"osm","ref":"way/1044552505"}
+      {"name":null,"center":[21.041639,52.285507],"radiusM":37.2,"source":"osm","ref":"way/1044552505"},
+      {"name":null,"center":[21.036397,52.302358],"radiusM":34.1,"source":"osm","ref":"way/403445454"},
+      {"name":null,"center":[21.039697,52.307536],"radiusM":50.7,"source":"osm","ref":"way/990931352"}
     ],
     "gn-757357": [
       {"name":"Puszcza Napiwodzko-Ramucka","center":[20.960659,53.547508],"radiusM":106.2,"source":"osm","ref":"relation/19979310"},
@@ -2374,15 +2450,14 @@
       {"name":null,"center":[21.182024,50.568708],"radiusM":118,"source":"osm","ref":"way/1154266988"},
       {"name":"Park Miejski im. Górników Siarkowych","center":[21.185808,50.559246],"radiusM":76.3,"source":"osm","ref":"way/665850708"},
       {"name":null,"center":[21.181438,50.572021],"radiusM":131.8,"source":"osm","ref":"way/1022774029"},
-      {"name":null,"center":[21.171368,50.577314],"radiusM":63.1,"source":"osm","ref":"way/1023346815"},
-      {"name":null,"center":[21.167281,50.575308],"radiusM":74.2,"source":"osm","ref":"way/1023346828"},
+      {"name":null,"center":[21.17138,50.577287],"radiusM":60.9,"source":"osm","ref":"way/1023346815"},
+      {"name":null,"center":[21.167406,50.575196],"radiusM":69.9,"source":"osm","ref":"way/1023346828"},
       {"name":null,"center":[21.198488,50.553714],"radiusM":82,"source":"osm","ref":"way/1006263787"},
       {"name":null,"center":[21.162117,50.580289],"radiusM":52.1,"source":"osm","ref":"way/1023346846"},
       {"name":null,"center":[21.165644,50.54135],"radiusM":77.8,"source":"osm","ref":"way/1158583943"}
     ],
     "gn-758390": [
       {"name":null,"center":[21.087813,51.020272],"radiusM":65.4,"source":"osm","ref":"way/431984148"},
-      {"name":"Użytek ekologiczny im. Bolesława Kazimierza Stanislawa Papi","center":[21.048127,51.053361],"radiusM":61.8,"source":"osm","ref":"way/423722983"},
       {"name":null,"center":[21.084387,51.052667],"radiusM":30.7,"source":"osm","ref":"way/243069203"},
       {"name":null,"center":[21.049579,51.040061],"radiusM":30.4,"source":"osm","ref":"way/890976456"},
       {"name":null,"center":[21.073403,51.050896],"radiusM":32.2,"source":"osm","ref":"way/223717156"},
@@ -2405,11 +2480,14 @@
     "gn-758470": [
       {"name":"Łazienki Królewskie","center":[21.033408,52.214633],"radiusM":116,"source":"osm","ref":"relation/19860651"},
       {"name":"Park im. Marszałka Edwarda Rydza-Śmigłego","center":[21.031675,52.227287],"radiusM":81,"source":"osm","ref":"relation/13057766"},
-      {"name":"Ogród Saski","center":[21.007366,52.239914],"radiusM":124.3,"source":"osm","ref":"way/4943389"},
       {"name":"Park na Książęcem","center":[21.028945,52.2323],"radiusM":88,"source":"osm","ref":"way/23041563"},
       {"name":"Park Ujazdowski","center":[21.025579,52.222108],"radiusM":39.9,"source":"osm","ref":"way/5081164"},
-      {"name":"Park Tadeusza Mazowieckiego","center":[21.032269,52.221758],"radiusM":44.4,"source":"osm","ref":"way/30859479"},
-      {"name":"Park Jazdów","center":[21.029003,52.21895],"radiusM":28.2,"source":"osm","ref":"way/390489496"}
+      {"name":"Park Tadeusza Mazowieckiego","center":[21.032271,52.221758],"radiusM":44.5,"source":"osm","ref":"way/30859479"},
+      {"name":"Park Jazdów","center":[21.029003,52.21895],"radiusM":28.2,"source":"osm","ref":"way/390489496"},
+      {"name":"Park Agrykola","center":[21.031893,52.218665],"radiusM":48.8,"source":"osm","ref":"way/390489497"},
+      {"name":"Park Kazimierzowski","center":[21.021505,52.240414],"radiusM":45.3,"source":"osm","ref":"way/20933417"},
+      {"name":"Park Janiny Porazińskiej","center":[21.031945,52.232825],"radiusM":44.7,"source":"osm","ref":"way/89173277"},
+      {"name":null,"center":[21.011695,52.212698],"radiusM":58.9,"source":"osm","ref":"way/338954415"}
     ],
     "gn-758626": [
       {"name":"Park im. Michała Kleofasa księcia Ogińskiego","center":[22.220947,52.414278],"radiusM":69,"source":"osm","ref":"way/1594323772"},
@@ -2460,7 +2538,7 @@
       {"name":null,"center":[20.149068,51.975782],"radiusM":37.3,"source":"osm","ref":"way/194713468"}
     ],
     "gn-759141": [
-      {"name":null,"center":[20.871737,51.10528],"radiusM":118.7,"source":"osm","ref":"way/424779825"},
+      {"name":null,"center":[20.870284,51.107017],"radiusM":56.4,"source":"osm","ref":"way/424779825"},
       {"name":null,"center":[20.836641,51.104312],"radiusM":56.3,"source":"osm","ref":"way/446178185"},
       {"name":null,"center":[20.848001,51.10613],"radiusM":43.5,"source":"osm","ref":"way/427363580"},
       {"name":null,"center":[20.887347,51.134435],"radiusM":47.4,"source":"osm","ref":"way/425837039"},
@@ -2566,7 +2644,7 @@
       {"name":null,"center":[21.107948,51.427926],"radiusM":64.4,"source":"osm","ref":"way/594760780"}
     ],
     "gn-760917": [
-      {"name":"Nadbużanski Park Krajobrazowy","center":[21.113928,52.721368],"radiusM":399,"source":"osm","ref":"relation/4520067"},
+      {"name":"Nadbużanski Park Krajobrazowy","center":[21.109319,52.72189],"radiusM":341.1,"source":"osm","ref":"relation/4520067"},
       {"name":"Księża Kępa","center":[21.109031,52.707386],"radiusM":77.5,"source":"osm","ref":"way/394742208"},
       {"name":"Dom Polonii","center":[21.093566,52.703993],"radiusM":47.5,"source":"osm","ref":"way/281186352"},
       {"name":null,"center":[21.089019,52.714719],"radiusM":56.1,"source":"osm","ref":"way/753775567"},
@@ -2578,7 +2656,6 @@
     ],
     "gn-760924": [
       {"name":"Park Czartoryskich","center":[21.960282,51.411811],"radiusM":37.2,"source":"osm","ref":"way/32281113"},
-      {"name":"Błonia","center":[21.989598,51.416468],"radiusM":44.2,"source":"osm","ref":"way/32280721"},
       {"name":"Skwer Niepodległości","center":[21.962665,51.41467],"radiusM":36.5,"source":"osm","ref":"way/812634205"},
       {"name":"Park Solidarności","center":[21.959136,51.419845],"radiusM":43.9,"source":"osm","ref":"relation/8389707"}
     ],
@@ -2610,12 +2687,12 @@
       {"name":null,"center":[20.909351,53.032454],"radiusM":69.3,"source":"osm","ref":"way/1331704302"},
       {"name":null,"center":[20.885785,53.007907],"radiusM":64.6,"source":"osm","ref":"way/1330409893"},
       {"name":null,"center":[20.889003,53.015133],"radiusM":59.7,"source":"osm","ref":"way/1066760640"},
-      {"name":null,"center":[20.909879,53.004759],"radiusM":31.1,"source":"osm","ref":"way/1066760753"},
       {"name":null,"center":[20.877785,53.026131],"radiusM":45.5,"source":"osm","ref":"way/1331107370"},
-      {"name":null,"center":[20.909148,53.029653],"radiusM":51.1,"source":"osm","ref":"way/1331704227"}
+      {"name":null,"center":[20.909148,53.029653],"radiusM":51.1,"source":"osm","ref":"way/1331704227"},
+      {"name":null,"center":[20.915376,53.00983],"radiusM":30.9,"source":"osm","ref":"way/1333010778"}
     ],
     "gn-761228": [
-      {"name":"Park Potulickich","center":[20.809622,52.16556],"radiusM":80.6,"source":"osm","ref":"way/32779025"},
+      {"name":"Park Potulickich","center":[20.809423,52.165519],"radiusM":75.9,"source":"osm","ref":"way/32779025"},
       {"name":"Park Kultury i Wypoczynku Mazowsze","center":[20.802524,52.183259],"radiusM":47.1,"source":"osm","ref":"way/33175702"},
       {"name":null,"center":[20.845271,52.1619],"radiusM":59.1,"source":"osm","ref":"way/968033129"},
       {"name":"Park Tadeusza Kościuszki","center":[20.802254,52.165537],"radiusM":43.5,"source":"osm","ref":"way/30906227"},
@@ -2685,7 +2762,8 @@
       {"name":null,"center":[21.225566,52.103067],"radiusM":56.5,"source":"osm","ref":"way/398173814"},
       {"name":null,"center":[21.25663,52.087867],"radiusM":47,"source":"osm","ref":"way/589024750"},
       {"name":null,"center":[21.270395,52.101722],"radiusM":41.2,"source":"osm","ref":"way/900764949"},
-      {"name":null,"center":[21.258458,52.084598],"radiusM":34.7,"source":"osm","ref":"way/618605763"}
+      {"name":null,"center":[21.258458,52.084598],"radiusM":34.7,"source":"osm","ref":"way/618605763"},
+      {"name":null,"center":[21.234367,52.097149],"radiusM":32.5,"source":"osm","ref":"way/646979960"}
     ],
     "gn-762850": [
       {"name":null,"center":[21.888013,52.796648],"radiusM":60.5,"source":"osm","ref":"way/752839971"},
@@ -2713,12 +2791,12 @@
     ],
     "gn-762909": [
       {"name":"Park Miejski im. Doktora Wiktora Stańskiego","center":[21.579985,53.087955],"radiusM":97.9,"source":"osm","ref":"way/92407264"},
-      {"name":null,"center":[21.542272,53.076422],"radiusM":65.9,"source":"osm","ref":"relation/20453180"},
+      {"name":null,"center":[21.542274,53.076421],"radiusM":65.9,"source":"osm","ref":"relation/20453180"},
       {"name":null,"center":[21.581808,53.0989],"radiusM":39,"source":"osm","ref":"way/153566186"},
       {"name":null,"center":[21.573621,53.094364],"radiusM":46.1,"source":"osm","ref":"way/1310467290"},
       {"name":null,"center":[21.599209,53.07919],"radiusM":30.4,"source":"osm","ref":"relation/17999480"},
       {"name":null,"center":[21.54155,53.088797],"radiusM":67.7,"source":"osm","ref":"way/1312425193"},
-      {"name":null,"center":[21.56175,53.093163],"radiusM":53.1,"source":"osm","ref":"way/1229034723"},
+      {"name":null,"center":[21.561786,53.093164],"radiusM":53.1,"source":"osm","ref":"way/1229034723"},
       {"name":null,"center":[21.588068,53.089137],"radiusM":55.3,"source":"osm","ref":"way/1310915606"},
       {"name":null,"center":[21.541361,53.085834],"radiusM":51.9,"source":"osm","ref":"way/1310876843"},
       {"name":null,"center":[21.550971,53.08402],"radiusM":45.8,"source":"osm","ref":"way/1310490764"}
@@ -2763,8 +2841,10 @@
       {"name":"Park Pięciu Sióstr","center":[20.96719,52.217093],"radiusM":67.7,"source":"osm","ref":"way/519586588"},
       {"name":"Fort Rakowiec","center":[20.974241,52.200403],"radiusM":60.3,"source":"osm","ref":"way/28383589"},
       {"name":null,"center":[20.994916,52.209055],"radiusM":62,"source":"osm","ref":"way/1243574295"},
-      {"name":null,"center":[21.011695,52.212698],"radiusM":58.9,"source":"osm","ref":"way/338954415"},
-      {"name":"Park Mirowski","center":[20.999445,52.238477],"radiusM":34.6,"source":"osm","ref":"way/34627264"}
+      {"name":null,"center":[20.989581,52.203875],"radiusM":75.8,"source":"osm","ref":"way/1002440338"},
+      {"name":"Park Wielkopolski","center":[20.994607,52.217668],"radiusM":51.9,"source":"osm","ref":"way/22920998"},
+      {"name":null,"center":[20.999558,52.214473],"radiusM":56.6,"source":"osm","ref":"relation/19617610"},
+      {"name":"Krajobrazy biocenotyczne","center":[21.000345,52.213224],"radiusM":31.9,"source":"osm","ref":"way/1287493952"}
     ],
     "gn-763523": [
       {"name":null,"center":[20.013632,49.483361],"radiusM":241.9,"source":"osm","ref":"way/336086407"},
@@ -2827,9 +2907,16 @@
       {"name":null,"center":[21.330901,53.878152],"radiusM":44.6,"source":"osm","ref":"way/193919091"}
     ],
     "gn-764484": [
-      {"name":"Rezerwat Jeziorko Czerniakowskie","center":[21.072502,52.19659],"radiusM":71.3,"source":"osm","ref":"way/158703123"},
+      {"name":"Rezerwat Jeziorko Czerniakowskie","center":[21.072502,52.196589],"radiusM":71.4,"source":"osm","ref":"way/158703123"},
       {"name":"Arkadia","center":[21.028156,52.1905],"radiusM":99.1,"source":"osm","ref":"way/113858166"},
-      {"name":null,"center":[20.997629,52.167344],"radiusM":134.4,"source":"osm","ref":"way/435831323"}
+      {"name":null,"center":[20.997629,52.167344],"radiusM":134.4,"source":"osm","ref":"way/435831323"},
+      {"name":null,"center":[21.066855,52.182136],"radiusM":61.2,"source":"osm","ref":"way/836484066"},
+      {"name":"Park Stanisława Dygata","center":[21.056582,52.18717],"radiusM":73.7,"source":"osm","ref":"way/136787889"},
+      {"name":"Park Morskie Oko","center":[21.027169,52.206261],"radiusM":45.7,"source":"osm","ref":"way/1426697668"},
+      {"name":"Park Promenada","center":[21.028208,52.203996],"radiusM":50.1,"source":"osm","ref":"way/1426697669"},
+      {"name":"Park nad Stawem Służewieckim","center":[21.012473,52.169182],"radiusM":44.9,"source":"osm","ref":"way/161716377"},
+      {"name":"Park Szustrów","center":[21.026166,52.204408],"radiusM":56.1,"source":"osm","ref":"way/5037029"},
+      {"name":"Park Rzeźby w Królikarni","center":[21.026074,52.189759],"radiusM":31.4,"source":"osm","ref":"way/23489979"}
     ],
     "gn-764634": [
       {"name":"Ostoja rzeki Seracz","center":[20.376142,53.100459],"radiusM":30.1,"source":"osm","ref":"way/423711786"},
@@ -2847,7 +2934,7 @@
       {"name":null,"center":[21.543323,52.181508],"radiusM":32.5,"source":"osm","ref":"way/430655609"}
     ],
     "gn-764749": [
-      {"name":null,"center":[20.698246,52.133797],"radiusM":87.6,"source":"osm","ref":"way/479839381"},
+      {"name":null,"center":[20.693477,52.131387],"radiusM":52.2,"source":"osm","ref":"way/479839381"},
       {"name":null,"center":[20.67016,52.098031],"radiusM":133.9,"source":"osm","ref":"way/445665753"},
       {"name":null,"center":[20.692858,52.109725],"radiusM":98.5,"source":"osm","ref":"way/672554047"},
       {"name":null,"center":[20.672913,52.108914],"radiusM":61,"source":"osm","ref":"way/481317335"},
@@ -2855,7 +2942,8 @@
       {"name":null,"center":[20.694048,52.13469],"radiusM":67.3,"source":"osm","ref":"way/479840218"},
       {"name":null,"center":[20.66242,52.131896],"radiusM":75.5,"source":"osm","ref":"way/554857831"},
       {"name":null,"center":[20.664702,52.131187],"radiusM":68.9,"source":"osm","ref":"way/547004317"},
-      {"name":null,"center":[20.694403,52.107062],"radiusM":28.1,"source":"osm","ref":"way/565960922"}
+      {"name":null,"center":[20.694403,52.107062],"radiusM":28.1,"source":"osm","ref":"way/565960922"},
+      {"name":null,"center":[20.656064,52.123704],"radiusM":28.2,"source":"osm","ref":"way/548301856"}
     ],
     "gn-764849": [
       {"name":null,"center":[21.445,50.303913],"radiusM":67.2,"source":"osm","ref":"way/1501830259"},
@@ -2889,7 +2977,9 @@
       {"name":null,"center":[21.069224,52.320175],"radiusM":59.9,"source":"osm","ref":"way/399922829"},
       {"name":null,"center":[21.073883,52.33432],"radiusM":61.3,"source":"osm","ref":"way/399551905"},
       {"name":null,"center":[21.075944,52.330938],"radiusM":46.5,"source":"osm","ref":"way/399551903"},
-      {"name":null,"center":[21.114515,52.329395],"radiusM":35,"source":"osm","ref":"way/1200948578"}
+      {"name":null,"center":[21.114515,52.329395],"radiusM":35,"source":"osm","ref":"way/1200948578"},
+      {"name":null,"center":[21.11624,52.342506],"radiusM":47.3,"source":"osm","ref":"way/438350663"},
+      {"name":null,"center":[21.083859,52.3239],"radiusM":31.2,"source":"osm","ref":"way/995548879"}
     ],
     "gn-765749": [
       {"name":null,"center":[22.36492,51.931756],"radiusM":57.6,"source":"osm","ref":"way/883857499"},
@@ -2902,7 +2992,7 @@
       {"name":"Park Jana Pawła II","center":[22.512242,51.225582],"radiusM":85.7,"source":"osm","ref":"way/180687249"},
       {"name":"Park Rury im. Romualda Dylewskiego (way/40114222)","center":[22.524865,51.231649],"radiusM":89.5,"source":"osm","ref":"way/40114222"},
       {"name":"Park Ludowy","center":[22.560976,51.233491],"radiusM":52.8,"source":"osm","ref":"way/288089348"},
-      {"name":"Ogród Botaniczny UMCS","center":[22.514216,51.261235],"radiusM":46.1,"source":"osm","ref":"way/40114241"},
+      {"name":"Ogród Botaniczny UMCS","center":[22.51422,51.261244],"radiusM":46.1,"source":"osm","ref":"way/40114241"},
       {"name":null,"center":[22.553363,51.230904],"radiusM":98.1,"source":"osm","ref":"way/294443221"},
       {"name":null,"center":[22.63038,51.27136],"radiusM":109.1,"source":"osm","ref":"relation/15877525"},
       {"name":"Park Rury im. Romualda Dylewskiego (way/40114462)","center":[22.535313,51.231144],"radiusM":61.9,"source":"osm","ref":"way/40114462"},
@@ -2918,24 +3008,24 @@
       {"name":null,"center":[22.632378,51.461413],"radiusM":54.2,"source":"osm","ref":"way/1236057838"},
       {"name":null,"center":[22.627717,51.463761],"radiusM":56.6,"source":"osm","ref":"way/1089085476"},
       {"name":null,"center":[22.619984,51.468822],"radiusM":55,"source":"osm","ref":"way/1382606465"},
-      {"name":null,"center":[22.637083,51.451527],"radiusM":67.4,"source":"osm","ref":"way/1236041336"},
+      {"name":null,"center":[22.637092,51.45153],"radiusM":67.4,"source":"osm","ref":"way/1236041336"},
       {"name":null,"center":[22.618217,51.451874],"radiusM":65.5,"source":"osm","ref":"way/1080904873"}
     ],
     "gn-766027": [
-      {"name":"Łomżyński Park Krajobrazowy Doliny Narwi","center":[22.093869,53.180829],"radiusM":193.8,"source":"osm","ref":"way/324616138"},
+      {"name":"Łomżyński Park Krajobrazowy Doliny Narwi","center":[22.093664,53.184821],"radiusM":63.2,"source":"osm","ref":"way/324616138"},
       {"name":null,"center":[22.078422,53.18725],"radiusM":169,"source":"osm","ref":"way/1041124183"},
-      {"name":null,"center":[22.093664,53.184822],"radiusM":78.1,"source":"osm","ref":"way/1040521713"},
       {"name":"Park Jana Pawła II Papieża Pielgrzyma","center":[22.073283,53.166032],"radiusM":85,"source":"osm","ref":"way/264794484"},
       {"name":null,"center":[22.042156,53.182731],"radiusM":42.7,"source":"osm","ref":"way/1414416352"},
       {"name":null,"center":[22.060078,53.173044],"radiusM":52.9,"source":"osm","ref":"way/1414216949"},
       {"name":null,"center":[22.032067,53.18427],"radiusM":41.4,"source":"osm","ref":"way/1414416354"},
       {"name":"Park Jakuba Wagi","center":[22.069971,53.180627],"radiusM":72.1,"source":"osm","ref":"way/91244176"},
       {"name":null,"center":[22.065616,53.18441],"radiusM":28.7,"source":"osm","ref":"way/1442192580"},
-      {"name":"Rezerwa pod budowę linii kolejowej Ostrołęka-Giżycko","center":[22.064099,53.181831],"radiusM":35.9,"source":"osm","ref":"way/1316224301"}
+      {"name":"Rezerwa pod budowę linii kolejowej Ostrołęka-Giżycko","center":[22.064099,53.181831],"radiusM":35.9,"source":"osm","ref":"way/1316224301"},
+      {"name":null,"center":[22.086206,53.180275],"radiusM":42.3,"source":"osm","ref":"way/298281090"}
     ],
     "gn-766042": [
       {"name":"Kampinoski Park Narodowy","center":[20.873998,52.316506],"radiusM":129.2,"source":"osm","ref":"relation/1561264"},
-      {"name":"Rezerwat Ławice Kiełpińskie","center":[20.91308,52.356008],"radiusM":61.1,"source":"osm","ref":"way/109797527"},
+      {"name":"Rezerwat Ławice Kiełpińskie","center":[20.916398,52.347599],"radiusM":59.8,"source":"osm","ref":"way/109797527"},
       {"name":null,"center":[20.920376,52.334186],"radiusM":143.6,"source":"osm","ref":"way/447912771"},
       {"name":null,"center":[20.916328,52.330637],"radiusM":80.9,"source":"osm","ref":"way/447913969"},
       {"name":"Park Miejski","center":[20.901926,52.345463],"radiusM":29,"source":"osm","ref":"way/711116839"},
@@ -2972,12 +3062,12 @@
       {"name":null,"center":[22.8818,52.983785],"radiusM":74.6,"source":"osm","ref":"way/797698981"},
       {"name":null,"center":[22.900126,52.981833],"radiusM":60.6,"source":"osm","ref":"way/300930093"},
       {"name":null,"center":[22.852605,53.001423],"radiusM":67.9,"source":"osm","ref":"way/781374136"},
-      {"name":null,"center":[22.868463,52.998922],"radiusM":77.3,"source":"osm","ref":"way/797803917"},
+      {"name":null,"center":[22.868638,52.998917],"radiusM":71.9,"source":"osm","ref":"way/797803917"},
       {"name":null,"center":[22.896555,52.985205],"radiusM":55,"source":"osm","ref":"way/794389830"},
       {"name":null,"center":[22.882523,52.981301],"radiusM":74.5,"source":"osm","ref":"way/300930088"},
       {"name":null,"center":[22.849225,52.978362],"radiusM":63.6,"source":"osm","ref":"way/798029561"},
-      {"name":null,"center":[22.89853,53.013069],"radiusM":54.4,"source":"osm","ref":"way/794663275"},
-      {"name":null,"center":[22.901264,52.990352],"radiusM":58.4,"source":"osm","ref":"way/794389821"}
+      {"name":null,"center":[22.900342,53.010244],"radiusM":28.8,"source":"osm","ref":"way/794663275"},
+      {"name":null,"center":[22.901141,52.990425],"radiusM":51.6,"source":"osm","ref":"way/794389821"}
     ],
     "gn-766810": [
       {"name":"Park Zamkowy","center":[22.239685,50.068509],"radiusM":141,"source":"osm","ref":"relation/9756227"},
@@ -3012,14 +3102,14 @@
       {"name":null,"center":[23.178268,50.978097],"radiusM":70,"source":"osm","ref":"way/476965186"},
       {"name":null,"center":[23.171308,50.998332],"radiusM":90.2,"source":"osm","ref":"way/793265529"},
       {"name":null,"center":[23.17291,51.004024],"radiusM":51.7,"source":"osm","ref":"way/795347922"},
-      {"name":null,"center":[23.165515,51.005951],"radiusM":60,"source":"osm","ref":"relation/11029371"},
+      {"name":null,"center":[23.165058,51.005166],"radiusM":59.1,"source":"osm","ref":"relation/11029371"},
       {"name":null,"center":[23.174092,51.005219],"radiusM":68,"source":"osm","ref":"relation/11029370"}
     ],
     "gn-767623": [
       {"name":null,"center":[22.201333,50.939278],"radiusM":136.9,"source":"osm","ref":"way/345686191"},
       {"name":null,"center":[22.245876,50.913471],"radiusM":81.3,"source":"osm","ref":"way/341153483"},
       {"name":null,"center":[22.216145,50.926925],"radiusM":87.9,"source":"osm","ref":"way/339342584"},
-      {"name":null,"center":[22.242086,50.91339],"radiusM":72.5,"source":"osm","ref":"way/352614452"},
+      {"name":null,"center":[22.242089,50.913388],"radiusM":72.4,"source":"osm","ref":"way/352614452"},
       {"name":null,"center":[22.211645,50.931485],"radiusM":76.4,"source":"osm","ref":"way/339602179"},
       {"name":"Park im. Jana Pawła II","center":[22.219517,50.924173],"radiusM":46.7,"source":"osm","ref":"way/220061965"},
       {"name":null,"center":[22.212062,50.928779],"radiusM":40.6,"source":"osm","ref":"way/339351037"},
@@ -3032,23 +3122,24 @@
       {"name":null,"center":[21.518661,51.571057],"radiusM":73.7,"source":"osm","ref":"way/1131555145"},
       {"name":"Kozienickie Centrum Rekreacji i Sportu","center":[21.537724,51.597892],"radiusM":44.9,"source":"osm","ref":"way/1355006481"},
       {"name":null,"center":[21.544245,51.596533],"radiusM":69.2,"source":"osm","ref":"way/463508836"},
-      {"name":null,"center":[21.545064,51.601401],"radiusM":87.5,"source":"osm","ref":"way/1349513652"},
-      {"name":null,"center":[21.558692,51.584779],"radiusM":78,"source":"osm","ref":"way/1359653974"},
+      {"name":null,"center":[21.544979,51.601444],"radiusM":80.4,"source":"osm","ref":"way/1349513652"},
       {"name":null,"center":[21.512489,51.575342],"radiusM":57.4,"source":"osm","ref":"way/1131555197"},
       {"name":null,"center":[21.546408,51.574864],"radiusM":68.9,"source":"osm","ref":"way/1355014861"},
-      {"name":null,"center":[21.514201,51.576346],"radiusM":66,"source":"osm","ref":"way/1131555176"}
+      {"name":null,"center":[21.514194,51.576348],"radiusM":65.9,"source":"osm","ref":"way/1131555176"},
+      {"name":null,"center":[21.512729,51.577615],"radiusM":33,"source":"osm","ref":"way/1131555177"},
+      {"name":null,"center":[21.533996,51.565039],"radiusM":41.1,"source":"osm","ref":"way/1131690308"}
     ],
     "gn-768216": [
       {"name":"Chojnowski Park Krajobrazowy","center":[21.138995,52.083502],"radiusM":72.7,"source":"osm","ref":"relation/4520053"},
-      {"name":"Rezerwat Łęgi Oborskie","center":[21.129959,52.088098],"radiusM":29.2,"source":"osm","ref":"way/158703740"},
-      {"name":null,"center":[21.117201,52.09079],"radiusM":75.6,"source":"osm","ref":"way/1153207795"},
+      {"name":null,"center":[21.116273,52.091224],"radiusM":30.5,"source":"osm","ref":"way/1153207795"},
       {"name":"Ogród Botaniczny PAN","center":[21.092484,52.108119],"radiusM":147.5,"source":"osm","ref":"way/26309716"},
       {"name":"Park Zdrojowy im. hrabiego Witolda Skórzewskiego","center":[21.116573,52.085307],"radiusM":94.2,"source":"osm","ref":"way/230519227"},
-      {"name":null,"center":[21.139111,52.111674],"radiusM":105.7,"source":"osm","ref":"way/979422078"},
-      {"name":null,"center":[21.152949,52.102425],"radiusM":82.3,"source":"osm","ref":"way/484309213"},
+      {"name":null,"center":[21.138945,52.111342],"radiusM":99.2,"source":"osm","ref":"way/979422078"},
+      {"name":null,"center":[21.152988,52.102453],"radiusM":79.6,"source":"osm","ref":"way/484309213"},
       {"name":null,"center":[21.143444,52.097714],"radiusM":66.7,"source":"osm","ref":"way/483758186"},
       {"name":null,"center":[21.111783,52.112283],"radiusM":41.4,"source":"osm","ref":"way/483084240"},
-      {"name":null,"center":[21.102801,52.083288],"radiusM":40,"source":"osm","ref":"way/484273174"}
+      {"name":null,"center":[21.102801,52.083288],"radiusM":40,"source":"osm","ref":"way/484273174"},
+      {"name":null,"center":[21.091016,52.082594],"radiusM":38.3,"source":"osm","ref":"way/484271522"}
     ],
     "gn-768218": [
       {"name":null,"center":[20.414714,51.183244],"radiusM":117.7,"source":"osm","ref":"way/304794353"},
@@ -3071,14 +3162,15 @@
       {"name":null,"center":[21.169825,52.355606],"radiusM":33.2,"source":"osm","ref":"way/459662261"},
       {"name":null,"center":[21.174563,52.327707],"radiusM":37.9,"source":"osm","ref":"way/459657911"},
       {"name":null,"center":[21.164826,52.343972],"radiusM":49.9,"source":"osm","ref":"way/459658323"},
-      {"name":null,"center":[21.169576,52.338324],"radiusM":31.3,"source":"osm","ref":"way/461419764"}
+      {"name":null,"center":[21.169576,52.338324],"radiusM":31.3,"source":"osm","ref":"way/461419764"},
+      {"name":null,"center":[21.170295,52.333781],"radiusM":36.2,"source":"osm","ref":"way/459656904"}
     ],
     "gn-769250": [
       {"name":"Chęcińsko-Kielecki Park Krajobrazowy","center":[20.590974,50.869742],"radiusM":94.6,"source":"osm","ref":"relation/4522175"},
       {"name":null,"center":[20.661255,50.850824],"radiusM":147.2,"source":"osm","ref":"relation/6588193"},
       {"name":"Stadion Leśny","center":[20.607591,50.844764],"radiusM":219.5,"source":"osm","ref":"way/247187040"},
       {"name":null,"center":[20.666007,50.879759],"radiusM":197.6,"source":"osm","ref":"way/278921579"},
-      {"name":null,"center":[20.664819,50.87199],"radiusM":102.4,"source":"osm","ref":"way/480698533"},
+      {"name":null,"center":[20.664826,50.871993],"radiusM":102.5,"source":"osm","ref":"way/480698533"},
       {"name":"Park Baranowski","center":[20.614126,50.855011],"radiusM":98.8,"source":"osm","ref":"way/117959352"},
       {"name":"Rezerwat Wietrznia im. Z. Rubinowskiego","center":[20.649689,50.854186],"radiusM":61.7,"source":"osm","ref":"way/158541053"},
       {"name":null,"center":[20.586774,50.857439],"radiusM":42.7,"source":"osm","ref":"way/247221502"},
@@ -3086,7 +3178,7 @@
       {"name":null,"center":[20.6448,50.857605],"radiusM":60.8,"source":"osm","ref":"relation/6585616"}
     ],
     "gn-769274": [
-      {"name":"Rozlewisko Wopławka","center":[21.389176,54.092212],"radiusM":179.5,"source":"osm","ref":"way/423722666"},
+      {"name":"Rozlewisko Wopławka","center":[21.387403,54.0911],"radiusM":130.2,"source":"osm","ref":"way/423722666"},
       {"name":null,"center":[21.396775,54.068777],"radiusM":68.8,"source":"osm","ref":"way/1156157974"},
       {"name":"Park Ekologiczny","center":[21.375801,54.083292],"radiusM":58.4,"source":"osm","ref":"way/323686895"},
       {"name":"\"Kętrzynianka\" - Kompleks Rekreacyjno-Sportowy","center":[21.381161,54.08186],"radiusM":61.1,"source":"osm","ref":"way/174856270"},
@@ -3138,7 +3230,7 @@
     ],
     "gn-770966": [
       {"name":null,"center":[23.877623,50.801168],"radiusM":150.8,"source":"osm","ref":"way/1066121966"},
-      {"name":null,"center":[23.897803,50.810972],"radiusM":195.9,"source":"osm","ref":"relation/19179872"},
+      {"name":null,"center":[23.897993,50.810951],"radiusM":192.4,"source":"osm","ref":"relation/19179872"},
       {"name":null,"center":[23.893786,50.813627],"radiusM":129.3,"source":"osm","ref":"way/1370704262"},
       {"name":"Małpi Gaj","center":[23.882352,50.808884],"radiusM":65.2,"source":"osm","ref":"way/199358054"},
       {"name":null,"center":[23.899006,50.807718],"radiusM":71.3,"source":"osm","ref":"way/1066272111"},
@@ -3161,8 +3253,10 @@
       {"name":"Park im. hrabiów Skarbków","center":[20.628946,52.110344],"radiusM":52,"source":"osm","ref":"way/1157215304"},
       {"name":null,"center":[20.657857,52.094131],"radiusM":49.8,"source":"osm","ref":"way/1556363515"},
       {"name":null,"center":[20.656213,52.092574],"radiusM":71,"source":"osm","ref":"way/1185906647"},
-      {"name":null,"center":[20.660878,52.107794],"radiusM":38.3,"source":"osm","ref":"way/1154317903"},
-      {"name":null,"center":[20.638962,52.122166],"radiusM":41.1,"source":"osm","ref":"way/931458742"}
+      {"name":null,"center":[20.638962,52.122166],"radiusM":41.1,"source":"osm","ref":"way/931458742"},
+      {"name":null,"center":[20.60984,52.113435],"radiusM":30.4,"source":"osm","ref":"way/991727977"},
+      {"name":null,"center":[20.60961,52.119757],"radiusM":29.2,"source":"osm","ref":"way/445649627"},
+      {"name":null,"center":[20.609079,52.117111],"radiusM":36.5,"source":"osm","ref":"way/479836829"}
     ],
     "gn-771506": [
       {"name":"Park Solidarności","center":[22.461102,53.644936],"radiusM":58.7,"source":"osm","ref":"way/173869968"},
@@ -3212,12 +3306,12 @@
       {"name":null,"center":[22.330256,53.838125],"radiusM":65.8,"source":"osm","ref":"way/1432301318"},
       {"name":"Plac Jana Pawła II","center":[22.358752,53.81769],"radiusM":30.4,"source":"osm","ref":"way/1094407845"},
       {"name":null,"center":[22.359784,53.818672],"radiusM":40.5,"source":"osm","ref":"way/202058688"},
-      {"name":null,"center":[22.343801,53.83975],"radiusM":78.2,"source":"osm","ref":"way/169743233"},
       {"name":"Plaża Miejska","center":[22.354068,53.814873],"radiusM":36.3,"source":"osm","ref":"way/1098734336"},
       {"name":null,"center":[22.366452,53.817644],"radiusM":32.7,"source":"osm","ref":"way/348033989"},
-      {"name":null,"center":[22.368782,53.820771],"radiusM":51.5,"source":"osm","ref":"way/158953182"},
+      {"name":null,"center":[22.368412,53.821259],"radiusM":37.2,"source":"osm","ref":"way/158953182"},
       {"name":null,"center":[22.351125,53.814205],"radiusM":42.4,"source":"osm","ref":"way/265742309"},
-      {"name":null,"center":[22.394025,53.826004],"radiusM":50.8,"source":"osm","ref":"way/1083936522"}
+      {"name":null,"center":[22.394025,53.826004],"radiusM":50.8,"source":"osm","ref":"way/1083936522"},
+      {"name":null,"center":[22.396012,53.826471],"radiusM":30.8,"source":"osm","ref":"way/1047299014"}
     ],
     "gn-772748": [
       {"name":"Torfianki Działdowskie","center":[20.195143,53.232607],"radiusM":167.3,"source":"osm","ref":"way/423722853"},
@@ -3307,7 +3401,7 @@
       {"name":null,"center":[22.725484,50.522165],"radiusM":66.9,"source":"osm","ref":"way/1427895004"},
       {"name":null,"center":[22.697449,50.527188],"radiusM":50.8,"source":"osm","ref":"way/993434637"},
       {"name":null,"center":[22.73982,50.541851],"radiusM":37.4,"source":"osm","ref":"way/1273192983"},
-      {"name":null,"center":[22.746525,50.536758],"radiusM":42.9,"source":"osm","ref":"way/1391789120"}
+      {"name":null,"center":[22.747039,50.536151],"radiusM":32.7,"source":"osm","ref":"way/1391789120"}
     ],
     "gn-775984": [
       {"name":"Łąki Nowohuckie","center":[20.039425,50.067337],"radiusM":102.2,"source":"osm","ref":"way/423699176"},
@@ -3328,12 +3422,15 @@
       {"name":"Park Królowej Heleny","center":[23.192549,52.767667],"radiusM":33.7,"source":"osm","ref":"way/199281787"}
     ],
     "gn-776029": [
-      {"name":null,"center":[20.97188,52.277231],"radiusM":55.1,"source":"osm","ref":"way/499908407"},
-      {"name":"Serek Bielański","center":[20.959953,52.276226],"radiusM":35.5,"source":"osm","ref":"way/1191610065"},
-      {"name":"Park Zbigniewa Herberta","center":[20.954863,52.273772],"radiusM":46.8,"source":"osm","ref":"way/71882860"},
-      {"name":"Dolinka Marymoncka","center":[20.962717,52.277772],"radiusM":40.6,"source":"osm","ref":"way/260051636"},
-      {"name":"Stawy Kellera","center":[20.967736,52.278183],"radiusM":33.2,"source":"osm","ref":"way/299482068"},
-      {"name":"teren rodzinnej rekreacji","center":[20.948775,52.297272],"radiusM":28.2,"source":"osm","ref":"way/379678871"}
+      {"name":null,"center":[20.932621,52.280556],"radiusM":40.3,"source":"osm","ref":"way/1597089124"},
+      {"name":"teren rodzinnej rekreacji","center":[20.948775,52.297272],"radiusM":28.2,"source":"osm","ref":"way/379678871"},
+      {"name":null,"center":[20.948348,52.299014],"radiusM":44.1,"source":"osm","ref":"way/379678870"},
+      {"name":"Park Chomicza","center":[20.92835,52.27386],"radiusM":39.7,"source":"osm","ref":"way/80851133"},
+      {"name":"Jordanek","center":[20.951133,52.285374],"radiusM":35.8,"source":"osm","ref":"way/233806658"},
+      {"name":"Skwer Jerzego Jarnuszkiewicza","center":[20.950589,52.274105],"radiusM":31.3,"source":"osm","ref":"way/70979714"},
+      {"name":null,"center":[20.920802,52.278203],"radiusM":28.2,"source":"osm","ref":"way/413936649"},
+      {"name":null,"center":[20.959088,52.28674],"radiusM":34.2,"source":"osm","ref":"relation/7496607"},
+      {"name":null,"center":[20.903004,52.289095],"radiusM":30.5,"source":"osm","ref":"way/1131702051"}
     ],
     "gn-776069": [
       {"name":"Park Konstytucji 3 Maja","center":[23.163574,53.121753],"radiusM":95.6,"source":"osm","ref":"way/273677119"},
@@ -3356,8 +3453,8 @@
       {"name":null,"center":[20.985836,52.319435],"radiusM":64.7,"source":"osm","ref":"way/1492030068"},
       {"name":null,"center":[20.942222,52.325311],"radiusM":50.8,"source":"osm","ref":"way/741114815"},
       {"name":null,"center":[20.981349,52.310869],"radiusM":60.6,"source":"osm","ref":"way/970100319"},
-      {"name":null,"center":[20.948347,52.299015],"radiusM":44.1,"source":"osm","ref":"way/379678870"},
-      {"name":null,"center":[20.952834,52.330844],"radiusM":47.5,"source":"osm","ref":"way/329051414"}
+      {"name":null,"center":[20.952834,52.330844],"radiusM":47.5,"source":"osm","ref":"way/329051414"},
+      {"name":null,"center":[21.011234,52.326317],"radiusM":39,"source":"osm","ref":"way/404003990"}
     ],
     "gn-776175": [
       {"name":"Park Radziwiłłowski","center":[23.114966,52.030619],"radiusM":77.2,"source":"osm","ref":"way/25459038"},
@@ -3380,7 +3477,8 @@
       {"name":null,"center":[20.910585,52.264743],"radiusM":103.6,"source":"osm","ref":"way/241721355"},
       {"name":"Poligon WAT","center":[20.884428,52.256431],"radiusM":84.9,"source":"osm","ref":"relation/21708166"},
       {"name":null,"center":[20.935003,52.256906],"radiusM":46.7,"source":"osm","ref":"way/22717546"},
-      {"name":null,"center":[20.925121,52.264321],"radiusM":35,"source":"osm","ref":"way/1355964828"}
+      {"name":null,"center":[20.925121,52.264321],"radiusM":35,"source":"osm","ref":"way/1355964828"},
+      {"name":null,"center":[20.922823,52.235967],"radiusM":41.2,"source":"osm","ref":"way/1080958901"}
     ],
     "gn-776337": [
       {"name":"Park Elżbiety","center":[20.815078,54.257978],"radiusM":64.5,"source":"osm","ref":"way/127347200"},
@@ -3391,10 +3489,11 @@
       {"name":null,"center":[20.842419,54.248344],"radiusM":46.5,"source":"osm","ref":"way/1497621855"},
       {"name":null,"center":[20.799582,54.265654],"radiusM":54.8,"source":"osm","ref":"way/1387044798"},
       {"name":null,"center":[20.845075,54.251029],"radiusM":38.9,"source":"osm","ref":"way/1498804841"},
-      {"name":null,"center":[20.84458,54.246428],"radiusM":40.2,"source":"osm","ref":"relation/20422769"}
+      {"name":null,"center":[20.84458,54.246428],"radiusM":40.2,"source":"osm","ref":"relation/20422769"},
+      {"name":null,"center":[20.808311,54.257138],"radiusM":40,"source":"osm","ref":"way/1393067217"}
     ],
     "gn-776597": [
-      {"name":null,"center":[22.977634,53.83309],"radiusM":141.2,"source":"osm","ref":"way/440050243"},
+      {"name":null,"center":[22.977536,53.831691],"radiusM":50.4,"source":"osm","ref":"way/440050243"},
       {"name":null,"center":[22.96241,53.831503],"radiusM":35.1,"source":"osm","ref":"way/694993491"},
       {"name":"Błonia nad Nettą","center":[22.988771,53.844232],"radiusM":30.2,"source":"osm","ref":"way/763234479"},
       {"name":null,"center":[22.957729,53.843682],"radiusM":37.4,"source":"osm","ref":"way/466540912"},
@@ -3409,12 +3508,25 @@
       {"name":"Park Grabiszyński","center":[16.978643,51.086938],"radiusM":199.1,"source":"osm","ref":"relation/6629819"},
       {"name":"Górka Skarbowców","center":[16.98889,51.085807],"radiusM":64.9,"source":"osm","ref":"way/120932357"},
       {"name":null,"center":[17.001399,51.080367],"radiusM":31.4,"source":"osm","ref":"way/1128317885"},
-      {"name":"park Lesława Węgrzynowskiego","center":[17.01447,51.104244],"radiusM":39.5,"source":"osm","ref":"way/266014787"},
-      {"name":null,"center":[16.996453,51.093508],"radiusM":45.8,"source":"osm","ref":"way/120932378"}
+      {"name":null,"center":[16.996453,51.093508],"radiusM":45.8,"source":"osm","ref":"way/120932378"},
+      {"name":null,"center":[16.98901,51.085958],"radiusM":46.4,"source":"osm","ref":"way/313113600"},
+      {"name":null,"center":[16.994717,51.083948],"radiusM":30,"source":"osm","ref":"way/313113601"},
+      {"name":"Park Generała Mariana Langiewicza","center":[17.00724,51.091065],"radiusM":37.7,"source":"osm","ref":"way/120932344"},
+      {"name":null,"center":[16.975927,51.084151],"radiusM":37.5,"source":"osm","ref":"way/313113606"},
+      {"name":null,"center":[16.989314,51.10471],"radiusM":43.7,"source":"osm","ref":"way/1435138261"},
+      {"name":null,"center":[17.004649,51.099674],"radiusM":38.9,"source":"osm","ref":"way/313188270"}
     ],
     "gn-8425959": [
       {"name":"Park Tysiąclecia","center":[16.946672,51.110978],"radiusM":108.6,"source":"osm","ref":"way/854890878"},
-      {"name":null,"center":[16.977757,51.120831],"radiusM":55.4,"source":"osm","ref":"way/309650682"}
+      {"name":null,"center":[16.977757,51.120831],"radiusM":55.4,"source":"osm","ref":"way/309650682"},
+      {"name":null,"center":[16.95818,51.122725],"radiusM":28.1,"source":"osm","ref":"way/305741222"},
+      {"name":null,"center":[16.951687,51.14333],"radiusM":29.8,"source":"osm","ref":"way/263927333"},
+      {"name":null,"center":[16.9391,51.117366],"radiusM":42.9,"source":"osm","ref":"way/1387538762"},
+      {"name":null,"center":[16.940895,51.118167],"radiusM":29.2,"source":"osm","ref":"way/1207111868"},
+      {"name":null,"center":[16.950266,51.141331],"radiusM":36.5,"source":"osm","ref":"way/263927337"},
+      {"name":null,"center":[16.954358,51.107091],"radiusM":35.7,"source":"osm","ref":"way/308601124"},
+      {"name":null,"center":[16.941287,51.138728],"radiusM":28.5,"source":"osm","ref":"way/388413891"},
+      {"name":null,"center":[16.984432,51.121424],"radiusM":31.6,"source":"osm","ref":"way/309650669"}
     ],
     "gn-8425966": [
       {"name":"Park Zachodni","center":[16.969694,51.132113],"radiusM":182,"source":"osm","ref":"relation/17744293"},
@@ -3423,18 +3535,24 @@
       {"name":"Polanka Popowicka","center":[16.995378,51.128489],"radiusM":59.8,"source":"osm","ref":"way/24472149"},
       {"name":null,"center":[16.983842,51.142687],"radiusM":38.2,"source":"osm","ref":"way/318150345"},
       {"name":null,"center":[16.978481,51.145234],"radiusM":31.4,"source":"osm","ref":"way/641665310"},
-      {"name":null,"center":[16.963012,51.145374],"radiusM":69.8,"source":"osm","ref":"way/310477103"}
+      {"name":null,"center":[16.963012,51.145374],"radiusM":69.8,"source":"osm","ref":"way/310477103"},
+      {"name":null,"center":[16.987694,51.133621],"radiusM":53.8,"source":"osm","ref":"way/1176883803"},
+      {"name":null,"center":[16.990264,51.124491],"radiusM":31.6,"source":"osm","ref":"way/310477088"},
+      {"name":null,"center":[16.965125,51.148128],"radiusM":30.8,"source":"osm","ref":"way/660740802"}
     ],
     "gn-8425969": [
       {"name":"Park Skowroni","center":[17.028623,51.082022],"radiusM":139,"source":"osm","ref":"way/27368946"},
       {"name":"Park Słoneczny","center":[17.045332,51.079405],"radiusM":44.7,"source":"osm","ref":"way/301083222"},
       {"name":null,"center":[17.050937,51.064116],"radiusM":101.8,"source":"osm","ref":"way/1191379472"},
-      {"name":null,"center":[17.015851,51.090439],"radiusM":33.6,"source":"osm","ref":"way/204896747"}
+      {"name":null,"center":[17.020916,51.072939],"radiusM":35.6,"source":"osm","ref":"way/1464900229"},
+      {"name":null,"center":[17.025922,51.075535],"radiusM":43.7,"source":"osm","ref":"way/27368947"},
+      {"name":null,"center":[17.032909,51.07749],"radiusM":33.6,"source":"osm","ref":"way/311303030"}
     ],
     "gn-8425970": [
       {"name":"Park Generała Władysława Andersa","center":[17.030787,51.088429],"radiusM":56.6,"source":"osm","ref":"way/215028808"},
-      {"name":"Park na Niskich Łąkach","center":[17.057874,51.098595],"radiusM":38.6,"source":"osm","ref":"way/279159057"},
-      {"name":null,"center":[17.030371,51.090003],"radiusM":59.1,"source":"osm","ref":"way/276458453"}
+      {"name":null,"center":[17.030371,51.090003],"radiusM":59.1,"source":"osm","ref":"way/276458453"},
+      {"name":null,"center":[17.040269,51.09442],"radiusM":37.3,"source":"osm","ref":"way/164688165"},
+      {"name":null,"center":[17.042093,51.094289],"radiusM":31,"source":"osm","ref":"way/310484949"}
     ],
     "gn-8425972": [
       {"name":"Wrocławski Tor Wyścigów Konnych Partynice","center":[16.993677,51.056813],"radiusM":37.9,"source":"osm","ref":"way/71190060"},
@@ -3442,15 +3560,31 @@
       {"name":"Park Kleciński","center":[16.988606,51.063395],"radiusM":49,"source":"osm","ref":"way/71177435"},
       {"name":"park Krzycki","center":[16.989734,51.069449],"radiusM":89.4,"source":"osm","ref":"way/1267377910"},
       {"name":null,"center":[16.998437,51.046377],"radiusM":57.3,"source":"osm","ref":"way/1022222215"},
-      {"name":null,"center":[16.974659,51.04957],"radiusM":43.9,"source":"osm","ref":"way/272680887"}
+      {"name":null,"center":[16.974659,51.04957],"radiusM":43.9,"source":"osm","ref":"way/272680887"},
+      {"name":null,"center":[16.970658,51.055152],"radiusM":64.6,"source":"osm","ref":"way/313925702"},
+      {"name":null,"center":[16.997567,51.043693],"radiusM":31.9,"source":"osm","ref":"way/1365019285"},
+      {"name":null,"center":[17.020584,51.071712],"radiusM":45,"source":"osm","ref":"way/1464904906"},
+      {"name":null,"center":[17.026508,51.06426],"radiusM":49.5,"source":"osm","ref":"way/1059239104"}
     ],
     "gn-8425974": [
-      {"name":null,"center":[17.025846,51.095768],"radiusM":46.4,"source":"osm","ref":"way/309536015"}
+      {"name":null,"center":[17.025846,51.095768],"radiusM":46.4,"source":"osm","ref":"way/309536015"},
+      {"name":null,"center":[17.01585,51.090438],"radiusM":33.6,"source":"osm","ref":"way/204896747"},
+      {"name":null,"center":[17.029923,51.094256],"radiusM":31.5,"source":"osm","ref":"way/50446080"},
+      {"name":null,"center":[17.027259,51.094047],"radiusM":28.7,"source":"osm","ref":"way/309536016"},
+      {"name":"park Tadeusza Różewicza","center":[17.013598,51.089475],"radiusM":32,"source":"osm","ref":"way/327522333"},
+      {"name":null,"center":[17.017703,51.079971],"radiusM":29.5,"source":"osm","ref":"way/813680529"}
     ],
     "gn-8425975": [
       {"name":null,"center":[17.068151,51.093806],"radiusM":40,"source":"osm","ref":"way/1566597786"},
       {"name":null,"center":[17.045155,51.111178],"radiusM":40.5,"source":"osm","ref":"way/514512523"},
-      {"name":null,"center":[17.070597,51.119699],"radiusM":31,"source":"osm","ref":"way/454517848"}
+      {"name":"Park na Niskich Łąkach","center":[17.057874,51.098595],"radiusM":38.6,"source":"osm","ref":"way/279159057"},
+      {"name":null,"center":[17.049459,51.107073],"radiusM":44.9,"source":"osm","ref":"way/174883730"},
+      {"name":null,"center":[17.063977,51.09644],"radiusM":45.4,"source":"osm","ref":"way/813691732"},
+      {"name":null,"center":[17.048752,51.109363],"radiusM":33.9,"source":"osm","ref":"way/151702142"},
+      {"name":null,"center":[17.048183,51.102444],"radiusM":28.7,"source":"osm","ref":"way/279160666"},
+      {"name":null,"center":[17.045274,51.108103],"radiusM":31.3,"source":"osm","ref":"way/174883737"},
+      {"name":"skwer Wrocławianek","center":[17.042525,51.110269],"radiusM":28.7,"source":"osm","ref":"way/834225928"},
+      {"name":null,"center":[17.058881,51.103566],"radiusM":30.5,"source":"osm","ref":"way/301891470"}
     ],
     "gn-8425978": [
       {"name":"Park Marii Dąbrowskiej","center":[17.044546,51.144981],"radiusM":91.6,"source":"osm","ref":"way/276892674"},
@@ -3458,22 +3592,31 @@
       {"name":null,"center":[17.04083,51.134483],"radiusM":36.5,"source":"osm","ref":"way/295968229"},
       {"name":null,"center":[17.029548,51.154218],"radiusM":41.5,"source":"osm","ref":"way/1056180351"},
       {"name":"Park Jana Kasprowicza","center":[17.049044,51.135644],"radiusM":67.6,"source":"osm","ref":"way/272670715"},
-      {"name":null,"center":[17.041452,51.137942],"radiusM":34.2,"source":"osm","ref":"way/386462037"}
+      {"name":null,"center":[17.041452,51.137942],"radiusM":34.2,"source":"osm","ref":"way/386462037"},
+      {"name":null,"center":[17.04717,51.151427],"radiusM":40.6,"source":"osm","ref":"way/1295766940"},
+      {"name":"skwer Władysława Bełzy","center":[17.05484,51.141694],"radiusM":38.3,"source":"osm","ref":"way/318559216"},
+      {"name":"Polana Karłowicka","center":[17.044222,51.135748],"radiusM":47.2,"source":"osm","ref":"way/272670987"},
+      {"name":null,"center":[17.02765,51.155022],"radiusM":30.4,"source":"osm","ref":"relation/16375122"}
     ],
     "gn-8425982": [
-      {"name":null,"center":[17.104335,51.13793],"radiusM":87.5,"source":"osm","ref":"relation/8341818"},
+      {"name":null,"center":[17.125186,51.13111],"radiusM":80.1,"source":"osm","ref":"relation/8341818"},
       {"name":null,"center":[17.090236,51.153586],"radiusM":123.4,"source":"osm","ref":"way/620053849"},
-      {"name":null,"center":[17.107887,51.140298],"radiusM":107.9,"source":"osm","ref":"way/590856158"},
+      {"name":null,"center":[17.107884,51.140301],"radiusM":107.9,"source":"osm","ref":"way/590856158"},
       {"name":null,"center":[17.081011,51.158289],"radiusM":80.5,"source":"osm","ref":"way/620158773"},
       {"name":null,"center":[17.099905,51.147146],"radiusM":66.3,"source":"osm","ref":"way/619975094"},
       {"name":null,"center":[17.092025,51.14958],"radiusM":63.3,"source":"osm","ref":"way/620414303"},
       {"name":null,"center":[17.099251,51.150704],"radiusM":78.3,"source":"osm","ref":"relation/8608106"},
-      {"name":null,"center":[17.098202,51.148451],"radiusM":57.1,"source":"osm","ref":"way/620951005"},
+      {"name":null,"center":[17.098202,51.148453],"radiusM":57,"source":"osm","ref":"way/620951005"},
       {"name":null,"center":[17.085678,51.154292],"radiusM":53.1,"source":"osm","ref":"relation/8604277"},
       {"name":null,"center":[17.119493,51.165383],"radiusM":66.6,"source":"osm","ref":"way/60805986"}
     ],
     "gn-8425986": [
-      {"name":"Górka Szczepińska","center":[17.004074,51.129659],"radiusM":63.3,"source":"osm","ref":"way/24472168"}
+      {"name":"Górka Szczepińska","center":[17.004074,51.129659],"radiusM":63.3,"source":"osm","ref":"way/24472168"},
+      {"name":null,"center":[17.010129,51.126091],"radiusM":41.6,"source":"osm","ref":"way/1226636704"},
+      {"name":"skwer Świętego Ojca Damiana de Veuster","center":[17.014154,51.116174],"radiusM":36.9,"source":"osm","ref":"way/24442127"},
+      {"name":null,"center":[17.015523,51.117993],"radiusM":30.8,"source":"osm","ref":"way/309650656"},
+      {"name":null,"center":[17.01102,51.113516],"radiusM":33.8,"source":"osm","ref":"way/308611749"},
+      {"name":null,"center":[17.01438,51.111392],"radiusM":35.9,"source":"osm","ref":"way/312187824"}
     ],
     "gn-8425987": [
       {"name":"Park Szczytnicki","center":[17.079695,51.113549],"radiusM":116.4,"source":"osm","ref":"relation/12137435"},
@@ -3489,13 +3632,21 @@
     ],
     "gn-8425988": [
       {"name":"Park Staszica","center":[17.030664,51.124357],"radiusM":68.6,"source":"osm","ref":"way/29279773"},
-      {"name":null,"center":[17.019009,51.133351],"radiusM":30.5,"source":"osm","ref":"way/1169292431"}
+      {"name":null,"center":[17.019009,51.133351],"radiusM":30.5,"source":"osm","ref":"way/1169292431"},
+      {"name":null,"center":[17.037774,51.11608],"radiusM":31.8,"source":"osm","ref":"way/308734246"},
+      {"name":"park Mieszczański","center":[17.02177,51.119917],"radiusM":39.1,"source":"osm","ref":"way/1350037583"},
+      {"name":null,"center":[17.016976,51.134736],"radiusM":48.8,"source":"osm","ref":"way/265023115"},
+      {"name":null,"center":[17.014037,51.1266],"radiusM":28.6,"source":"osm","ref":"way/1226636696"}
     ],
     "gn-8425989": [
-      {"name":"Ogród Botaniczny","center":[17.050277,51.116221],"radiusM":37.1,"source":"osm","ref":"way/61361695"}
+      {"name":"Ogród Botaniczny","center":[17.050277,51.116221],"radiusM":37.1,"source":"osm","ref":"way/61361695"},
+      {"name":null,"center":[17.070597,51.119699],"radiusM":31,"source":"osm","ref":"way/454517848"},
+      {"name":null,"center":[17.044925,51.125192],"radiusM":28.4,"source":"osm","ref":"way/146344319"},
+      {"name":"Arboretum","center":[17.050276,51.116221],"radiusM":37.2,"source":"osm","ref":"way/398466814"},
+      {"name":null,"center":[17.074733,51.1193],"radiusM":34.7,"source":"osm","ref":"way/386361552"}
     ],
     "gn-8426041": [
-      {"name":"Park imienia Ronalda Reagana","center":[18.604596,54.415402],"radiusM":62.3,"source":"osm","ref":"way/132340872"},
+      {"name":"Park imienia Ronalda Reagana","center":[18.611801,54.410646],"radiusM":60.6,"source":"osm","ref":"way/132340872"},
       {"name":"Park im. Jana Pawła II","center":[18.603433,54.398994],"radiusM":102.8,"source":"osm","ref":"way/174897279"},
       {"name":"Park Millenium","center":[18.614419,54.395994],"radiusM":113.5,"source":"osm","ref":"way/88389317"},
       {"name":"Park Oliwski im. Adama Mickiewicza","center":[18.562798,54.410739],"radiusM":39.4,"source":"osm","ref":"way/168928581"},
@@ -3503,7 +3654,8 @@
       {"name":null,"center":[18.582492,54.417798],"radiusM":43.1,"source":"osm","ref":"way/1463151117"},
       {"name":null,"center":[18.614229,54.399026],"radiusM":62.8,"source":"osm","ref":"way/953201104"},
       {"name":"Park Przymorze","center":[18.589861,54.419696],"radiusM":91.9,"source":"osm","ref":"way/102013697"},
-      {"name":null,"center":[18.60638,54.394076],"radiusM":84.8,"source":"osm","ref":"way/545008448"}
+      {"name":null,"center":[18.60638,54.394076],"radiusM":84.8,"source":"osm","ref":"way/545008448"},
+      {"name":null,"center":[18.592718,54.394765],"radiusM":56.4,"source":"osm","ref":"way/1081078271"}
     ],
     "gn-8426046": [
       {"name":"Park Oruński im. Emilii Hoene","center":[18.627283,54.322376],"radiusM":30.6,"source":"osm","ref":"way/105606859"},

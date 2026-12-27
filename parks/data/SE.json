@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "SE",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -17,7 +17,7 @@
     ],
     "gn-2662689": [
       {"name":"Galgberget","center":[18.309645,57.651029],"radiusM":91,"source":"osm","ref":"relation/6866915"},
-      {"name":"Södra hällarnas naturreservat","center":[18.268378,57.621864],"radiusM":141.7,"source":"osm","ref":"relation/7611531"},
+      {"name":"Södra hällarnas naturreservat","center":[18.270022,57.622267],"radiusM":141.3,"source":"osm","ref":"relation/7611531"},
       {"name":null,"center":[18.309413,57.623148],"radiusM":63.6,"source":"osm","ref":"relation/7644346"},
       {"name":"Östergravar","center":[18.303231,57.642591],"radiusM":44.4,"source":"osm","ref":"relation/6830084"},
       {"name":"Nordergravar","center":[18.298866,57.647452],"radiusM":35.9,"source":"osm","ref":"relation/6942678"},
@@ -31,17 +31,18 @@
       {"name":"Bokhultets naturreservat","center":[14.777816,56.870522],"radiusM":141.7,"source":"osm","ref":"relation/13415840"},
       {"name":"Fylleryds naturreservat","center":[14.848343,56.893007],"radiusM":52.5,"source":"osm","ref":"relation/1436188"},
       {"name":null,"center":[14.822922,56.867456],"radiusM":99.8,"source":"osm","ref":"way/149966532"},
-      {"name":null,"center":[14.815515,56.870552],"radiusM":71.8,"source":"osm","ref":"relation/13413103"},
+      {"name":null,"center":[14.815513,56.870553],"radiusM":71.8,"source":"osm","ref":"relation/13413103"},
       {"name":null,"center":[14.831618,56.865896],"radiusM":59,"source":"osm","ref":"way/53670614"},
       {"name":null,"center":[14.823156,56.87029],"radiusM":56.3,"source":"osm","ref":"way/103437955"},
       {"name":null,"center":[14.827233,56.856834],"radiusM":74.2,"source":"osm","ref":"way/276501309"},
       {"name":null,"center":[14.816649,56.879523],"radiusM":78.3,"source":"osm","ref":"way/103451056"},
-      {"name":"Strandbjörket","center":[14.806377,56.872481],"radiusM":70,"source":"osm","ref":"relation/910969"}
+      {"name":"Strandbjörket","center":[14.806377,56.872481],"radiusM":70,"source":"osm","ref":"relation/910969"},
+      {"name":null,"center":[14.802835,56.884813],"radiusM":64.7,"source":"osm","ref":"way/56039845"}
     ],
     "gn-2664050": [
       {"name":"Änggårdsbergens naturreservat","center":[11.959153,57.668853],"radiusM":34.1,"source":"osm","ref":"relation/11328937"},
-      {"name":"Välens naturreservat","center":[11.907086,57.630094],"radiusM":177.7,"source":"osm","ref":"relation/10294728"},
-      {"name":null,"center":[11.905717,57.629654],"radiusM":99.4,"source":"osm","ref":"relation/15086662"},
+      {"name":"Välens naturreservat","center":[11.905528,57.629652],"radiusM":95.3,"source":"osm","ref":"relation/10294728"},
+      {"name":null,"center":[11.905588,57.629621],"radiusM":92.5,"source":"osm","ref":"relation/15086662"},
       {"name":null,"center":[11.960547,57.646344],"radiusM":36.6,"source":"osm","ref":"relation/15062613"},
       {"name":null,"center":[11.91624,57.640199],"radiusM":46.4,"source":"osm","ref":"relation/11375958"},
       {"name":null,"center":[11.934717,57.64415],"radiusM":45.5,"source":"osm","ref":"relation/15312972"},
@@ -82,8 +83,8 @@
       {"name":null,"center":[14.035174,57.181891],"radiusM":42.5,"source":"osm","ref":"relation/14553989"}
     ],
     "gn-2664996": [
-      {"name":"Getteröns naturreservat","center":[12.245088,57.12527],"radiusM":311,"source":"osm","ref":"way/99625081"},
-      {"name":null,"center":[12.229639,57.124484],"radiusM":270.7,"source":"osm","ref":"way/434937753"},
+      {"name":"Getteröns naturreservat","center":[12.23742,57.126258],"radiusM":138.2,"source":"osm","ref":"way/99625081"},
+      {"name":null,"center":[12.229768,57.12442],"radiusM":264.1,"source":"osm","ref":"way/434937753"},
       {"name":null,"center":[12.256319,57.125656],"radiusM":89.2,"source":"osm","ref":"way/968388035"},
       {"name":null,"center":[12.248916,57.088965],"radiusM":80.5,"source":"osm","ref":"way/178434276"},
       {"name":null,"center":[12.242983,57.103704],"radiusM":56.5,"source":"osm","ref":"way/232236267"},
@@ -118,15 +119,15 @@
       {"name":null,"center":[18.078228,59.543091],"radiusM":37.4,"source":"osm","ref":"way/1562806328"}
     ],
     "gn-2666199": [
-      {"name":"Hågadalen-Nåsten","center":[17.586378,59.835552],"radiusM":201,"source":"osm","ref":"relation/1461866"},
-      {"name":"Årike Fyris (relation/20685198)","center":[17.675255,59.834839],"radiusM":286.6,"source":"osm","ref":"relation/20685198"},
+      {"name":"Hågadalen-Nåsten","center":[17.586358,59.835559],"radiusM":201.5,"source":"osm","ref":"relation/1461866"},
+      {"name":"Årike Fyris","center":[17.675256,59.834847],"radiusM":286.5,"source":"osm","ref":"relation/20685198"},
       {"name":"Stabbyskogens naturreservat","center":[17.597774,59.857097],"radiusM":79.2,"source":"osm","ref":"relation/21876366"},
-      {"name":null,"center":[17.670421,59.832735],"radiusM":122.7,"source":"osm","ref":"way/1019982902"},
-      {"name":"Kungsängen","center":[17.66186,59.837859],"radiusM":155.5,"source":"osm","ref":"relation/11642431"},
+      {"name":null,"center":[17.670413,59.832725],"radiusM":122.7,"source":"osm","ref":"way/1019982902"},
+      {"name":"Kungsängen","center":[17.661843,59.837944],"radiusM":150.2,"source":"osm","ref":"relation/11642431"},
       {"name":"Ekebydalen","center":[17.599178,59.8442],"radiusM":67,"source":"osm","ref":"relation/1413992"},
       {"name":null,"center":[17.600815,59.829208],"radiusM":70.7,"source":"osm","ref":"relation/1395170"},
       {"name":"Gränbyparken","center":[17.662549,59.877283],"radiusM":88,"source":"osm","ref":"relation/13641601"},
-      {"name":"Uppsala Kungsäng","center":[17.662654,59.83687],"radiusM":150,"source":"osm","ref":"way/103039192"},
+      {"name":"Uppsala Kungsäng","center":[17.664012,59.836571],"radiusM":115.6,"source":"osm","ref":"way/103039192"},
       {"name":"Exercisfältet","center":[17.641507,59.840428],"radiusM":76.6,"source":"osm","ref":"relation/21478843"}
     ],
     "gn-2666238": [
@@ -142,12 +143,12 @@
       {"name":null,"center":[17.883652,59.521155],"radiusM":32.3,"source":"osm","ref":"way/203024631"}
     ],
     "gn-2666670": [
-      {"name":"Gustavsbergs naturreservat","center":[11.903767,58.332706],"radiusM":243,"source":"osm","ref":"way/66105138"},
+      {"name":"Gustavsbergs naturreservat","center":[11.914216,58.331103],"radiusM":77.7,"source":"osm","ref":"way/66105138"},
       {"name":"Kuröds skalbankar","center":[11.973336,58.359658],"radiusM":36.5,"source":"osm","ref":"relation/23067839"},
       {"name":"Emaus naturreservat","center":[11.926909,58.332181],"radiusM":46.5,"source":"osm","ref":"relation/10294721"},
       {"name":null,"center":[11.973331,58.359657],"radiusM":36.4,"source":"osm","ref":"relation/6636188"},
       {"name":null,"center":[11.969438,58.331669],"radiusM":73.7,"source":"osm","ref":"way/674671834"},
-      {"name":null,"center":[11.974187,58.346978],"radiusM":61.1,"source":"osm","ref":"way/917308143"},
+      {"name":null,"center":[11.974133,58.346511],"radiusM":37.9,"source":"osm","ref":"way/917308143"},
       {"name":null,"center":[11.968246,58.329309],"radiusM":46.3,"source":"osm","ref":"way/674671825"},
       {"name":null,"center":[11.970662,58.329921],"radiusM":79.8,"source":"osm","ref":"way/674671836"},
       {"name":null,"center":[11.92371,58.348627],"radiusM":32.9,"source":"osm","ref":"way/599449716"},
@@ -163,7 +164,7 @@
       {"name":null,"center":[17.82926,59.219542],"radiusM":32.8,"source":"osm","ref":"way/286629470"}
     ],
     "gn-2667109": [
-      {"name":"Madens Dagvattenpark","center":[17.888264,59.203405],"radiusM":45.1,"source":"osm","ref":"way/560538478"},
+      {"name":"Madens Dagvattenpark","center":[17.888396,59.203373],"radiusM":36.8,"source":"osm","ref":"way/560538478"},
       {"name":null,"center":[17.869213,59.207183],"radiusM":41.7,"source":"osm","ref":"way/445965173"},
       {"name":null,"center":[17.903681,59.21151],"radiusM":30.2,"source":"osm","ref":"way/100554560"}
     ],
@@ -188,7 +189,7 @@
       {"name":"Gissbergshejdan","center":[13.138821,55.378227],"radiusM":74.2,"source":"osm","ref":"way/36807621"},
       {"name":null,"center":[13.187948,55.3836],"radiusM":62.2,"source":"osm","ref":"way/28620731"},
       {"name":"Hagaparken","center":[13.185372,55.371454],"radiusM":48.1,"source":"osm","ref":"way/532142302"},
-      {"name":"Stadsparken","center":[13.159404,55.375879],"radiusM":38.1,"source":"osm","ref":"way/58858500"},
+      {"name":"Stadsparken","center":[13.159426,55.375881],"radiusM":37.4,"source":"osm","ref":"relation/23146355"},
       {"name":"Täppan / Malörten","center":[13.173944,55.379753],"radiusM":60.8,"source":"osm","ref":"way/533164723"}
     ],
     "gn-2667569": [
@@ -212,7 +213,8 @@
       {"name":"Libbyängen","center":[18.090274,59.455285],"radiusM":49,"source":"osm","ref":"way/120319716"},
       {"name":"Skarpängsparken","center":[18.031627,59.448804],"radiusM":42.1,"source":"osm","ref":"way/23601046"},
       {"name":"Centralparken (way/400662609)","center":[18.084755,59.433623],"radiusM":57.6,"source":"osm","ref":"way/400662609"},
-      {"name":"Centralparken (way/400662617)","center":[18.083778,59.436025],"radiusM":49.8,"source":"osm","ref":"way/400662617"}
+      {"name":"Centralparken (way/400662617)","center":[18.083778,59.436025],"radiusM":49.8,"source":"osm","ref":"way/400662617"},
+      {"name":null,"center":[18.035026,59.431428],"radiusM":37.3,"source":"osm","ref":"way/34309371"}
     ],
     "gn-2670781": [
       {"name":"Sidsjöns naturreservat","center":[17.268392,62.369344],"radiusM":55.3,"source":"osm","ref":"relation/301498"},
@@ -230,36 +232,44 @@
       {"name":null,"center":[17.93935,59.353979],"radiusM":78.3,"source":"osm","ref":"relation/14088664"},
       {"name":null,"center":[17.92877,59.361828],"radiusM":77.9,"source":"osm","ref":"way/1183959526"},
       {"name":null,"center":[17.942124,59.366729],"radiusM":43.6,"source":"osm","ref":"relation/2130048"},
-      {"name":null,"center":[17.948601,59.375846],"radiusM":40.6,"source":"osm","ref":"relation/15802009"},
       {"name":null,"center":[17.958088,59.343251],"radiusM":35.3,"source":"osm","ref":"way/23749253"},
-      {"name":null,"center":[17.937552,59.356935],"radiusM":69.5,"source":"osm","ref":"way/523258084"}
+      {"name":null,"center":[17.937552,59.356935],"radiusM":69.5,"source":"osm","ref":"way/523258084"},
+      {"name":null,"center":[17.951833,59.351754],"radiusM":62.5,"source":"osm","ref":"way/1055894880"},
+      {"name":null,"center":[17.963243,59.340591],"radiusM":44.4,"source":"osm","ref":"way/385881170"},
+      {"name":null,"center":[17.933603,59.362464],"radiusM":60.9,"source":"osm","ref":"way/1183661484"},
+      {"name":null,"center":[17.969446,59.382529],"radiusM":39.9,"source":"osm","ref":"way/1178046407"},
+      {"name":null,"center":[17.946838,59.345342],"radiusM":30.8,"source":"osm","ref":"way/1114850114"}
     ],
     "gn-2673730": [
-      {"name":"Bogesundslandet","center":[18.143088,59.412689],"radiusM":586,"source":"osm","ref":"relation/8537632"},
+      {"name":"Bogesundslandet","center":[18.230021,59.405552],"radiusM":245.9,"source":"osm","ref":"relation/8537632"},
       {"name":"Gömmaren","center":[17.932376,59.267204],"radiusM":53.6,"source":"osm","ref":"relation/1463764"},
       {"name":"Lovö naturreservat","center":[17.912113,59.304916],"radiusM":133.8,"source":"osm","ref":"relation/8467810"},
-      {"name":"Långängen-Elfvik","center":[18.20185,59.364073],"radiusM":134,"source":"osm","ref":"relation/1463776"},
+      {"name":"Långängen-Elfvik","center":[18.197513,59.369653],"radiusM":133.4,"source":"osm","ref":"relation/1463776"},
       {"name":"Sätraskogens naturreservat","center":[17.913738,59.295356],"radiusM":77.1,"source":"osm","ref":"way/103249558"},
-      {"name":"Skarpnäs naturreservat","center":[18.22494,59.335579],"radiusM":33,"source":"osm","ref":"relation/15596300"}
+      {"name":"Judarskogen","center":[17.910755,59.340305],"radiusM":60.2,"source":"osm","ref":"relation/14437333"},
+      {"name":"Rågsveds naturreservat","center":[18.040332,59.254419],"radiusM":51.1,"source":"osm","ref":"relation/10424979"},
+      {"name":"Ladugårdsgärdet","center":[18.112505,59.336836],"radiusM":152.6,"source":"osm","ref":"relation/7953298"},
+      {"name":"Årstaskogen - Årsta holmar naturreservat","center":[18.065916,59.301479],"radiusM":31.8,"source":"osm","ref":"relation/8457730"},
+      {"name":"Älvsjöskogen","center":[17.99775,59.271267],"radiusM":28.6,"source":"osm","ref":"relation/10631431"}
     ],
     "gn-2674649": [
-      {"name":null,"center":[13.204165,55.65598],"radiusM":134,"source":"osm","ref":"relation/2819025"},
       {"name":null,"center":[13.21894,55.631803],"radiusM":113.2,"source":"osm","ref":"way/113319438"},
       {"name":null,"center":[13.225944,55.636995],"radiusM":50.8,"source":"osm","ref":"relation/11159767"},
       {"name":null,"center":[13.192558,55.637059],"radiusM":53.4,"source":"osm","ref":"way/258456592"},
       {"name":null,"center":[13.216327,55.651945],"radiusM":34.7,"source":"osm","ref":"way/258452445"},
-      {"name":null,"center":[13.20221,55.653759],"radiusM":29.6,"source":"osm","ref":"way/257290733"},
       {"name":null,"center":[13.194421,55.645089],"radiusM":47.5,"source":"osm","ref":"way/258452440"},
       {"name":null,"center":[13.220093,55.634595],"radiusM":82.3,"source":"osm","ref":"way/80928569"},
       {"name":null,"center":[13.21283,55.650352],"radiusM":35.3,"source":"osm","ref":"way/258452444"},
-      {"name":null,"center":[13.216281,55.626462],"radiusM":52.9,"source":"osm","ref":"way/113319195"}
+      {"name":null,"center":[13.216281,55.626462],"radiusM":52.9,"source":"osm","ref":"way/113319195"},
+      {"name":null,"center":[13.187696,55.640528],"radiusM":32.6,"source":"osm","ref":"way/258460988"},
+      {"name":null,"center":[13.201249,55.62137],"radiusM":54.6,"source":"osm","ref":"way/113319910"}
     ],
     "gn-2675397": [
       {"name":"Hagaparken","center":[18.03182,59.363422],"radiusM":77.9,"source":"osm","ref":"relation/14277501"},
-      {"name":"Råstasjöns naturreservat","center":[17.993365,59.369604],"radiusM":32.2,"source":"osm","ref":"relation/13011640"},
-      {"name":null,"center":[17.993359,59.369609],"radiusM":32.3,"source":"osm","ref":"way/155544657"},
-      {"name":"Tivoliparken","center":[18.041872,59.374491],"radiusM":35.7,"source":"osm","ref":"way/1450076643"},
-      {"name":"Karlbergs slottspark (way/38108580)","center":[18.015622,59.344564],"radiusM":30,"source":"osm","ref":"way/38108580"},
+      {"name":"Råstasjöns naturreservat","center":[17.993464,59.36958],"radiusM":30,"source":"osm","ref":"relation/13011640"},
+      {"name":null,"center":[17.993455,59.369578],"radiusM":30,"source":"osm","ref":"way/155544657"},
+      {"name":"Tivoliparken","center":[18.037361,59.373963],"radiusM":33.8,"source":"osm","ref":"way/1450076643"},
+      {"name":"Karlbergs slottspark","center":[18.015622,59.344564],"radiusM":30,"source":"osm","ref":"way/38108580"},
       {"name":"Pelouse","center":[18.031769,59.363441],"radiusM":78.1,"source":"osm","ref":"way/38898774"},
       {"name":"Huvudstafältet","center":[17.987937,59.351912],"radiusM":50.1,"source":"osm","ref":"relation/14505265"},
       {"name":null,"center":[18.041046,59.354546],"radiusM":56.9,"source":"osm","ref":"way/627419710"},
@@ -274,13 +284,15 @@
       {"name":"Edsbergsparken","center":[17.952657,59.43949],"radiusM":44.3,"source":"osm","ref":"way/5229610"},
       {"name":null,"center":[17.906256,59.420221],"radiusM":78,"source":"osm","ref":"way/1318450055"},
       {"name":null,"center":[17.973714,59.453542],"radiusM":99.2,"source":"osm","ref":"relation/11790148"},
-      {"name":null,"center":[17.910544,59.419445],"radiusM":61.7,"source":"osm","ref":"way/41388330"}
+      {"name":null,"center":[17.910544,59.419445],"radiusM":61.7,"source":"osm","ref":"way/41388330"},
+      {"name":null,"center":[17.919316,59.438191],"radiusM":71.6,"source":"osm","ref":"way/315695992"},
+      {"name":"Fågelsångsparken","center":[17.947608,59.422593],"radiusM":41.2,"source":"osm","ref":"way/6916873"}
     ],
     "gn-2676176": [
       {"name":null,"center":[17.632343,59.177077],"radiusM":42.3,"source":"osm","ref":"way/1186597092"},
       {"name":null,"center":[17.583775,59.191224],"radiusM":50.7,"source":"osm","ref":"way/1449305621"},
       {"name":"Högbergsparken","center":[17.601715,59.201024],"radiusM":61.1,"source":"osm","ref":"way/37896021"},
-      {"name":null,"center":[17.661379,59.18003],"radiusM":37.7,"source":"osm","ref":"way/870838392"},
+      {"name":null,"center":[17.661481,59.180079],"radiusM":30.1,"source":"osm","ref":"way/870838392"},
       {"name":null,"center":[17.594915,59.197866],"radiusM":29.3,"source":"osm","ref":"way/37896355"},
       {"name":null,"center":[17.633535,59.213412],"radiusM":49.8,"source":"osm","ref":"way/36277052"},
       {"name":null,"center":[17.632992,59.212393],"radiusM":37.3,"source":"osm","ref":"way/777581258"},
@@ -294,9 +306,9 @@
       {"name":null,"center":[13.84607,58.407821],"radiusM":40.2,"source":"osm","ref":"way/526540420"},
       {"name":null,"center":[13.886043,58.404431],"radiusM":50.1,"source":"osm","ref":"way/860658695"},
       {"name":"Garpaparken","center":[13.845698,58.392503],"radiusM":45.6,"source":"osm","ref":"way/329566857"},
-      {"name":null,"center":[13.86089,58.412484],"radiusM":73.7,"source":"osm","ref":"way/838000361"},
+      {"name":null,"center":[13.861062,58.412448],"radiusM":69.4,"source":"osm","ref":"way/838000361"},
       {"name":null,"center":[13.831968,58.403134],"radiusM":50.3,"source":"osm","ref":"way/530038115"},
-      {"name":null,"center":[13.85933,58.411386],"radiusM":63,"source":"osm","ref":"way/945549550"},
+      {"name":null,"center":[13.85951,58.411389],"radiusM":56.2,"source":"osm","ref":"way/945549550"},
       {"name":"Norra, Hole 6,7","center":[13.817716,58.37564],"radiusM":61.1,"source":"osm","ref":"way/90402999"},
       {"name":null,"center":[13.872972,58.389914],"radiusM":64.2,"source":"osm","ref":"relation/18504808"}
     ],
@@ -351,15 +363,14 @@
       {"name":null,"center":[16.417062,57.271256],"radiusM":58.6,"source":"osm","ref":"way/342483667"},
       {"name":null,"center":[16.473184,57.246037],"radiusM":37,"source":"osm","ref":"way/499358119"},
       {"name":null,"center":[16.421724,57.267784],"radiusM":45.3,"source":"osm","ref":"way/338435128"},
-      {"name":null,"center":[16.469615,57.244751],"radiusM":34.3,"source":"osm","ref":"way/499381342"},
-      {"name":"Badholmen","center":[16.455934,57.265438],"radiusM":29.1,"source":"osm","ref":"way/96032780"}
+      {"name":null,"center":[16.469615,57.244751],"radiusM":34.3,"source":"osm","ref":"way/499381342"}
     ],
     "gn-2686469": [
       {"name":null,"center":[18.704143,63.292895],"radiusM":31,"source":"osm","ref":"relation/2106553"},
       {"name":null,"center":[18.723172,63.301493],"radiusM":33.2,"source":"osm","ref":"way/161201234"},
       {"name":null,"center":[18.721889,63.300332],"radiusM":76.1,"source":"osm","ref":"way/56072583"},
       {"name":null,"center":[18.707163,63.276748],"radiusM":46.4,"source":"osm","ref":"way/59696107"},
-      {"name":"Strandparken","center":[18.727465,63.286055],"radiusM":58.2,"source":"osm","ref":"way/1061177417"},
+      {"name":"Strandparken","center":[18.727375,63.286148],"radiusM":54.9,"source":"osm","ref":"way/1061177417"},
       {"name":null,"center":[18.725803,63.288029],"radiusM":39.9,"source":"osm","ref":"way/1061181480"},
       {"name":null,"center":[18.690467,63.275398],"radiusM":30.8,"source":"osm","ref":"way/105337209"},
       {"name":null,"center":[18.7189,63.295096],"radiusM":38.5,"source":"osm","ref":"way/71139416"},
@@ -367,7 +378,7 @@
       {"name":"Oskarsparken","center":[18.721462,63.29507],"radiusM":31.3,"source":"osm","ref":"way/84663657"}
     ],
     "gn-2686657": [
-      {"name":"Oset och Rynningeviken","center":[15.257517,59.294676],"radiusM":264.2,"source":"osm","ref":"relation/305329"},
+      {"name":"Oset och Rynningeviken","center":[15.257517,59.294687],"radiusM":263.6,"source":"osm","ref":"relation/305329"},
       {"name":"Boglundsängens naturreservat","center":[15.21181,59.301687],"radiusM":89.9,"source":"osm","ref":"way/572528699"},
       {"name":"Ånsta parkområde","center":[15.164136,59.268012],"radiusM":87.1,"source":"osm","ref":"way/557094222"},
       {"name":"Rosta gärde","center":[15.157796,59.26901],"radiusM":119.4,"source":"osm","ref":"way/119452388"},
@@ -379,24 +390,24 @@
       {"name":"Parken Hagen","center":[15.203365,59.254386],"radiusM":35.1,"source":"osm","ref":"way/497196856"}
     ],
     "gn-2687700": [
-      {"name":"Svanviken","center":[16.987044,58.741914],"radiusM":234.6,"source":"osm","ref":"relation/9764411"},
+      {"name":"Svanviken","center":[16.987522,58.742581],"radiusM":203.5,"source":"osm","ref":"relation/9764411"},
       {"name":"Lindbacke","center":[16.988517,58.743378],"radiusM":158.3,"source":"osm","ref":"way/177678515"},
-      {"name":null,"center":[17.020824,58.744862],"radiusM":49.4,"source":"osm","ref":"way/170651070"},
+      {"name":null,"center":[17.020962,58.744926],"radiusM":44.7,"source":"osm","ref":"way/170651070"},
       {"name":null,"center":[17.00464,58.745246],"radiusM":58.3,"source":"osm","ref":"relation/4058981"},
       {"name":null,"center":[17.035567,58.771089],"radiusM":32.5,"source":"osm","ref":"way/288514941"},
       {"name":null,"center":[17.007517,58.731023],"radiusM":52.2,"source":"osm","ref":"way/172566957"},
-      {"name":null,"center":[17.034461,58.746918],"radiusM":67.7,"source":"osm","ref":"way/170931362"},
+      {"name":null,"center":[17.034072,58.747169],"radiusM":44,"source":"osm","ref":"way/170931362"},
       {"name":null,"center":[17.008547,58.732916],"radiusM":47.3,"source":"osm","ref":"way/170660345"},
       {"name":null,"center":[16.98078,58.75194],"radiusM":32.2,"source":"osm","ref":"way/1361696179"},
       {"name":"Vallarna","center":[17.012366,58.747771],"radiusM":28.3,"source":"osm","ref":"relation/3860587"}
     ],
     "gn-2688250": [
-      {"name":"Färsna naturreservat","center":[18.692993,59.775381],"radiusM":102.2,"source":"osm","ref":"way/1154068387"},
+      {"name":"Färsna naturreservat","center":[18.690764,59.775283],"radiusM":94.4,"source":"osm","ref":"way/1154068387"},
       {"name":"Vigelsjö","center":[18.667243,59.763271],"radiusM":74.9,"source":"osm","ref":"way/103226533"},
       {"name":null,"center":[18.665671,59.746975],"radiusM":130.1,"source":"osm","ref":"way/241867237"},
       {"name":null,"center":[18.74679,59.748356],"radiusM":157,"source":"osm","ref":"way/365102406"},
       {"name":null,"center":[18.681712,59.751605],"radiusM":45.6,"source":"osm","ref":"way/241867232"},
-      {"name":null,"center":[18.708261,59.739591],"radiusM":122.2,"source":"osm","ref":"way/365312885"},
+      {"name":null,"center":[18.713646,59.739747],"radiusM":94.6,"source":"osm","ref":"way/365312885"},
       {"name":null,"center":[18.685818,59.772914],"radiusM":63.9,"source":"osm","ref":"way/262922685"},
       {"name":null,"center":[18.695952,59.772008],"radiusM":42.5,"source":"osm","ref":"way/338189040"},
       {"name":null,"center":[18.673006,59.764684],"radiusM":62.9,"source":"osm","ref":"way/266435036"},
@@ -428,14 +439,14 @@
     ],
     "gn-2690580": [
       {"name":"Nackareservatet","center":[18.154953,59.293067],"radiusM":55.2,"source":"osm","ref":"relation/8466908"},
-      {"name":"Nyckelviken (relation/6378765)","center":[18.188171,59.326793],"radiusM":165,"source":"osm","ref":"relation/6378765"},
+      {"name":"Nyckelviken","center":[18.190585,59.323411],"radiusM":38,"source":"osm","ref":"relation/6378765"},
       {"name":"Nackareservatet i Stockholm","center":[18.122708,59.299867],"radiusM":37.3,"source":"osm","ref":"relation/10631205"},
-      {"name":"Nyckelviken (way/255842905)","center":[18.190585,59.323411],"radiusM":38,"source":"osm","ref":"way/255842905"},
       {"name":null,"center":[18.13388,59.328236],"radiusM":48.2,"source":"osm","ref":"way/242726496"},
       {"name":null,"center":[18.130049,59.309657],"radiusM":39,"source":"osm","ref":"way/46934907"},
-      {"name":null,"center":[18.144753,59.325594],"radiusM":33.4,"source":"osm","ref":"way/878947191"},
       {"name":null,"center":[18.159313,59.288317],"radiusM":29.5,"source":"osm","ref":"way/61593406"},
-      {"name":null,"center":[18.148892,59.323602],"radiusM":29.2,"source":"osm","ref":"way/1175172052"}
+      {"name":"Ringparken","center":[18.202902,59.302663],"radiusM":28.5,"source":"osm","ref":"way/323877776"},
+      {"name":null,"center":[18.176453,59.306357],"radiusM":31.7,"source":"osm","ref":"way/325569376"},
+      {"name":null,"center":[18.135344,59.327869],"radiusM":29.4,"source":"osm","ref":"way/417758545"}
     ],
     "gn-2690960": [
       {"name":null,"center":[15.018301,58.538846],"radiusM":30.5,"source":"osm","ref":"way/268467041"},
@@ -451,8 +462,7 @@
     ],
     "gn-2691440": [
       {"name":"Rådasjöns naturreservat","center":[12.093894,57.662544],"radiusM":96.1,"source":"osm","ref":"relation/10303905"},
-      {"name":"Hårssjön-Rambo mosse naturreservat","center":[12.078082,57.638204],"radiusM":128.6,"source":"osm","ref":"relation/18377171"},
-      {"name":null,"center":[12.100294,57.649376],"radiusM":75.7,"source":"osm","ref":"relation/15463982"},
+      {"name":null,"center":[12.100282,57.649373],"radiusM":75.8,"source":"osm","ref":"relation/15463982"},
       {"name":null,"center":[12.121373,57.67315],"radiusM":42.6,"source":"osm","ref":"relation/10479253"},
       {"name":null,"center":[12.104077,57.640423],"radiusM":38.6,"source":"osm","ref":"way/220888982"},
       {"name":null,"center":[12.086945,57.657682],"radiusM":38.5,"source":"osm","ref":"relation/15408122"},
@@ -470,7 +480,8 @@
       {"name":null,"center":[11.982632,57.644387],"radiusM":40.7,"source":"osm","ref":"way/558880952"},
       {"name":null,"center":[12.051719,57.658559],"radiusM":28.4,"source":"osm","ref":"way/706144874"},
       {"name":null,"center":[12.038666,57.663961],"radiusM":37.5,"source":"osm","ref":"relation/14616507"},
-      {"name":"Åbybergsparken","center":[12.009038,57.653792],"radiusM":38,"source":"osm","ref":"relation/7534615"}
+      {"name":"Åbybergsparken","center":[12.009038,57.653792],"radiusM":38,"source":"osm","ref":"relation/7534615"},
+      {"name":null,"center":[11.981125,57.646493],"radiusM":40.6,"source":"osm","ref":"way/99536595"}
     ],
     "gn-2692475": [
       {"name":"Steningedalen","center":[17.82005,59.605491],"radiusM":119.6,"source":"osm","ref":"relation/1464362"},
@@ -485,7 +496,7 @@
       {"name":"Sätunaparken","center":[17.855573,59.625555],"radiusM":35.5,"source":"osm","ref":"way/302272952"}
     ],
     "gn-2692613": [
-      {"name":"Gamla Ekuddens naturreservat","center":[13.801534,58.717688],"radiusM":61.6,"source":"osm","ref":"way/65991031"},
+      {"name":"Gamla Ekuddens naturreservat","center":[13.805225,58.717714],"radiusM":53.4,"source":"osm","ref":"way/65991031"},
       {"name":"Johannesberg","center":[13.843507,58.708497],"radiusM":38.7,"source":"osm","ref":"relation/7961923"},
       {"name":null,"center":[13.783536,58.701557],"radiusM":70.5,"source":"osm","ref":"relation/7277072"},
       {"name":"Karlsholme folkets park","center":[13.82054,58.715015],"radiusM":46.3,"source":"osm","ref":"way/553751465"},
@@ -497,13 +508,16 @@
       {"name":"Milstensparken","center":[13.833865,58.709183],"radiusM":49.4,"source":"osm","ref":"way/553257424"}
     ],
     "gn-2692969": [
-      {"name":"Södra Lommabuktens naturreservat","center":[13.046006,55.644972],"radiusM":464.1,"source":"osm","ref":"way/102924493"},
+      {"name":"Södra Lommabuktens naturreservat","center":[13.056435,55.647621],"radiusM":88.6,"source":"osm","ref":"way/102924493"},
       {"name":null,"center":[13.051858,55.634287],"radiusM":134.6,"source":"osm","ref":"way/41179823"},
       {"name":"Bulltofta rekreationsområde","center":[13.072429,55.595433],"radiusM":64.3,"source":"osm","ref":"relation/11076658"},
       {"name":"Pildammsparken","center":[12.988679,55.590102],"radiusM":65.9,"source":"osm","ref":"way/22953383"},
-      {"name":"Strandhusens revlars naturreservat","center":[13.022483,55.647121],"radiusM":227,"source":"osm","ref":"way/1359716157"},
       {"name":"Segeåparken","center":[13.0662,55.615581],"radiusM":86.5,"source":"osm","ref":"way/531186314"},
-      {"name":null,"center":[12.974222,55.605704],"radiusM":120.6,"source":"osm","ref":"relation/19967740"}
+      {"name":null,"center":[12.974222,55.605704],"radiusM":120.6,"source":"osm","ref":"relation/19967740"},
+      {"name":"Ribersborgs hundrastplats","center":[12.974268,55.605767],"radiusM":124.9,"source":"osm","ref":"way/100076164"},
+      {"name":"Ögårdsparken","center":[13.055989,55.577058],"radiusM":54.6,"source":"osm","ref":"relation/55430"},
+      {"name":"Rosengårdsfältet","center":[13.036956,55.582777],"radiusM":61,"source":"osm","ref":"way/41687874"},
+      {"name":null,"center":[12.985456,55.60383],"radiusM":28.8,"source":"osm","ref":"relation/13509465"}
     ],
     "gn-2693678": [
       {"name":"Höjeådalens naturreservat","center":[13.157426,55.699818],"radiusM":62.1,"source":"osm","ref":"relation/14339450"},
@@ -552,18 +566,18 @@
       {"name":"Nykvarnsparken","center":[15.629041,58.42076],"radiusM":57.7,"source":"osm","ref":"relation/7447186"}
     ],
     "gn-2695019": [
-      {"name":null,"center":[12.941815,55.596052],"radiusM":187.8,"source":"osm","ref":"relation/17902224"},
-      {"name":null,"center":[12.960995,55.563403],"radiusM":97,"source":"osm","ref":"way/93843697"},
+      {"name":null,"center":[12.941733,55.595972],"radiusM":184.2,"source":"osm","ref":"relation/17902224"},
+      {"name":null,"center":[12.960996,55.563405],"radiusM":97,"source":"osm","ref":"way/93843697"},
       {"name":"Kroksbäcksparken","center":[12.979853,55.572503],"radiusM":111.3,"source":"osm","ref":"way/28553117"},
       {"name":"Öresundsparken, västra","center":[12.942234,55.595984],"radiusM":159,"source":"osm","ref":"way/530533698"},
       {"name":null,"center":[12.96102,55.599666],"radiusM":29.8,"source":"osm","ref":"way/41173378"},
-      {"name":"Badhusparken (way/41174366)","center":[12.911828,55.575758],"radiusM":58.7,"source":"osm","ref":"way/41174366"},
+      {"name":"Badhusparken","center":[12.911828,55.575758],"radiusM":58.7,"source":"osm","ref":"way/41174366"},
       {"name":"Hammars park","center":[12.913673,55.572339],"radiusM":38.9,"source":"osm","ref":"way/335762253"},
       {"name":null,"center":[12.931862,55.563906],"radiusM":63,"source":"osm","ref":"relation/4753396"},
-      {"name":null,"center":[12.971882,55.567898],"radiusM":129.3,"source":"osm","ref":"relation/4752392"}
+      {"name":null,"center":[12.971882,55.567898],"radiusM":129.3,"source":"osm","ref":"relation/4752392"},
+      {"name":null,"center":[12.968907,55.562737],"radiusM":47.8,"source":"osm","ref":"relation/4753294"}
     ],
     "gn-2696329": [
-      {"name":"Östra Sannorna","center":[13.199618,58.499241],"radiusM":62.1,"source":"osm","ref":"relation/22059896"},
       {"name":"Stadsträdgården","center":[13.155628,58.500518],"radiusM":44,"source":"osm","ref":"way/38325159"},
       {"name":null,"center":[13.143605,58.483673],"radiusM":36.1,"source":"osm","ref":"relation/7311640"},
       {"name":null,"center":[13.163967,58.491523],"radiusM":51.8,"source":"osm","ref":"way/41961273"},
@@ -571,7 +585,7 @@
       {"name":null,"center":[13.165515,58.499814],"radiusM":28.9,"source":"osm","ref":"way/41961263"}
     ],
     "gn-2696334": [
-      {"name":"Sticklinge Naturreservat","center":[18.113255,59.373968],"radiusM":39.8,"source":"osm","ref":"relation/18290186"},
+      {"name":"Sticklinge Naturreservat","center":[18.113256,59.373968],"radiusM":39.8,"source":"osm","ref":"relation/18290186"},
       {"name":"Högsätraängen","center":[18.159407,59.351895],"radiusM":85.5,"source":"osm","ref":"way/61830773"},
       {"name":null,"center":[18.155238,59.378079],"radiusM":46,"source":"osm","ref":"way/22699342"},
       {"name":null,"center":[18.134213,59.372849],"radiusM":50.8,"source":"osm","ref":"way/27065727"},
@@ -595,19 +609,18 @@
       {"name":null,"center":[12.255137,57.764639],"radiusM":37,"source":"osm","ref":"way/586710782"}
     ],
     "gn-2697720": [
-      {"name":"Gråens naturreservat","center":[12.820793,55.863249],"radiusM":42.2,"source":"osm","ref":"way/102924612"},
+      {"name":"Gråens naturreservat","center":[12.820794,55.863251],"radiusM":42.3,"source":"osm","ref":"way/102924612"},
       {"name":null,"center":[12.839848,55.891011],"radiusM":172.8,"source":"osm","ref":"way/43991539"},
       {"name":"Exercisfältet","center":[12.815341,55.884145],"radiusM":113.7,"source":"osm","ref":"way/102924593"},
-      {"name":null,"center":[12.820795,55.86325],"radiusM":42.3,"source":"osm","ref":"relation/3547546"},
+      {"name":null,"center":[12.820792,55.86325],"radiusM":42.2,"source":"osm","ref":"relation/3547546"},
       {"name":null,"center":[12.821572,55.892105],"radiusM":87.7,"source":"osm","ref":"way/93799551"},
-      {"name":null,"center":[12.816766,55.876203],"radiusM":124.4,"source":"osm","ref":"way/246357850"},
+      {"name":null,"center":[12.816767,55.876203],"radiusM":124.4,"source":"osm","ref":"way/246357850"},
       {"name":null,"center":[12.823289,55.874474],"radiusM":48.5,"source":"osm","ref":"relation/3205349"},
       {"name":null,"center":[12.814658,55.889037],"radiusM":55.2,"source":"osm","ref":"way/93023573"},
       {"name":null,"center":[12.846743,55.891226],"radiusM":80.3,"source":"osm","ref":"way/248390325"},
       {"name":"Slottsparken","center":[12.829325,55.872293],"radiusM":41.2,"source":"osm","ref":"way/246373240"}
     ],
     "gn-2698729": [
-      {"name":null,"center":[12.07617,57.469065],"radiusM":160.6,"source":"osm","ref":"way/558138894"},
       {"name":null,"center":[12.054198,57.504379],"radiusM":65.5,"source":"osm","ref":"relation/11328340"},
       {"name":null,"center":[12.113247,57.476376],"radiusM":99.3,"source":"osm","ref":"way/642623543"},
       {"name":null,"center":[12.114779,57.479442],"radiusM":71.6,"source":"osm","ref":"way/642623542"},
@@ -615,14 +628,15 @@
       {"name":null,"center":[12.062256,57.474233],"radiusM":67.1,"source":"osm","ref":"way/558138911"},
       {"name":"Kolla Åpark","center":[12.07112,57.476372],"radiusM":32.2,"source":"osm","ref":"way/676828587"},
       {"name":null,"center":[12.075817,57.496374],"radiusM":35,"source":"osm","ref":"relation/15067777"},
-      {"name":null,"center":[12.077784,57.467124],"radiusM":67.2,"source":"osm","ref":"way/558138881"},
-      {"name":null,"center":[12.05833,57.472853],"radiusM":74.7,"source":"osm","ref":"way/639151499"}
+      {"name":null,"center":[12.077834,57.467071],"radiusM":64.5,"source":"osm","ref":"way/558138881"},
+      {"name":null,"center":[12.05833,57.472853],"radiusM":74.7,"source":"osm","ref":"way/639151499"},
+      {"name":null,"center":[12.081639,57.467492],"radiusM":65.2,"source":"osm","ref":"way/558138884"}
     ],
     "gn-2698739": [
-      {"name":"Göta och Nordre älvs dalgångars naturreservat","center":[12.006148,57.858083],"radiusM":192,"source":"osm","ref":"relation/10294719"},
+      {"name":"Göta och Nordre älvs dalgångars naturreservat","center":[12.004115,57.854983],"radiusM":142.7,"source":"osm","ref":"relation/10294719"},
       {"name":"Fontins naturreservat","center":[12.007617,57.880141],"radiusM":42.1,"source":"osm","ref":"relation/1026573"},
       {"name":"Göddered-Hakereds naturreservat","center":[11.978481,57.858925],"radiusM":93.2,"source":"osm","ref":"relation/3418953"},
-      {"name":"Mariebergs naturreservat","center":[12.0139,57.86923],"radiusM":124.7,"source":"osm","ref":"relation/1026583"},
+      {"name":"Mariebergs naturreservat","center":[12.013669,57.869176],"radiusM":122.4,"source":"osm","ref":"relation/1026583"},
       {"name":"Fästningsparken","center":[12.000849,57.861052],"radiusM":43.8,"source":"osm","ref":"way/1170048792"},
       {"name":null,"center":[11.967912,57.876214],"radiusM":37.4,"source":"osm","ref":"relation/15884512"},
       {"name":null,"center":[12.003082,57.855596],"radiusM":101,"source":"osm","ref":"way/571395868"},
@@ -632,7 +646,7 @@
     ],
     "gn-2698767": [
       {"name":"Viaskogen","center":[15.148587,59.107154],"radiusM":141.5,"source":"osm","ref":"relation/3449130"},
-      {"name":"Björka lertag","center":[15.113583,59.111718],"radiusM":168.4,"source":"osm","ref":"way/572781023"},
+      {"name":"Björka lertag","center":[15.112358,59.108017],"radiusM":125.2,"source":"osm","ref":"way/572781023"},
       {"name":"Kumla sjöpark","center":[15.157484,59.125206],"radiusM":124.3,"source":"osm","ref":"way/230860056"},
       {"name":"Kumlabyparken","center":[15.150709,59.111505],"radiusM":94.2,"source":"osm","ref":"relation/9947996"},
       {"name":"Djupadalsparken","center":[15.155236,59.127162],"radiusM":66.3,"source":"osm","ref":"way/230860064"},
@@ -643,23 +657,23 @@
       {"name":"Viaparken","center":[15.133629,59.120817],"radiusM":31.3,"source":"osm","ref":"way/329249658"}
     ],
     "gn-2699282": [
-      {"name":null,"center":[14.086125,59.3259],"radiusM":55.2,"source":"osm","ref":"way/492759619"},
+      {"name":null,"center":[14.086096,59.325904],"radiusM":55.2,"source":"osm","ref":"way/492759619"},
       {"name":null,"center":[14.07697,59.291173],"radiusM":59.9,"source":"osm","ref":"way/163316619"},
       {"name":"Kristinehamns stadspark","center":[14.101674,59.310884],"radiusM":40,"source":"osm","ref":"way/492752614"},
       {"name":null,"center":[14.111237,59.301759],"radiusM":32.6,"source":"osm","ref":"relation/3415759"},
       {"name":null,"center":[14.090246,59.311473],"radiusM":45.8,"source":"osm","ref":"way/492761563"}
     ],
     "gn-2699310": [
-      {"name":"Näsby fält","center":[14.124534,56.049063],"radiusM":318.4,"source":"osm","ref":"relation/9881377"},
-      {"name":"Isternäset","center":[14.135109,56.037879],"radiusM":425.5,"source":"osm","ref":"relation/9881376"},
-      {"name":"Årummet","center":[14.142266,56.028875],"radiusM":130.7,"source":"osm","ref":"way/913564552"},
-      {"name":"Åsums ängar och Åsumallets naturreservat","center":[14.161122,56.010224],"radiusM":152.9,"source":"osm","ref":"way/913564557"},
+      {"name":"Näsby fält","center":[14.140663,56.043131],"radiusM":214.6,"source":"osm","ref":"relation/9881377"},
+      {"name":"Isternäset","center":[14.127367,56.04143],"radiusM":113.7,"source":"osm","ref":"relation/9881376"},
+      {"name":"Årummet","center":[14.141968,56.028802],"radiusM":128.4,"source":"osm","ref":"way/913564552"},
+      {"name":"Åsums ängar och Åsumallets naturreservat","center":[14.158576,56.014562],"radiusM":123.5,"source":"osm","ref":"way/913564557"},
       {"name":null,"center":[14.189746,56.034134],"radiusM":177.3,"source":"osm","ref":"way/80778710"},
-      {"name":null,"center":[14.141986,56.028438],"radiusM":166.2,"source":"osm","ref":"way/221224721"},
+      {"name":null,"center":[14.141973,56.028401],"radiusM":164.3,"source":"osm","ref":"way/221224721"},
       {"name":null,"center":[14.114749,56.037366],"radiusM":158.2,"source":"osm","ref":"way/220675818"},
       {"name":null,"center":[14.133344,56.028322],"radiusM":176.3,"source":"osm","ref":"way/221212769"},
       {"name":null,"center":[14.184457,56.045636],"radiusM":55.5,"source":"osm","ref":"way/87976385"},
-      {"name":null,"center":[14.149321,56.02672],"radiusM":77.7,"source":"osm","ref":"relation/2924685"}
+      {"name":null,"center":[14.181093,56.019272],"radiusM":77,"source":"osm","ref":"way/205103211"}
     ],
     "gn-2699791": [
       {"name":null,"center":[15.981248,59.507872],"radiusM":108.3,"source":"osm","ref":"way/1187178732"},
@@ -697,30 +711,28 @@
       {"name":null,"center":[16.192142,58.99501],"radiusM":33.1,"source":"osm","ref":"way/737300157"}
     ],
     "gn-2701680": [
-      {"name":"Klarälvsdeltat","center":[13.500308,59.359092],"radiusM":209.3,"source":"osm","ref":"relation/21863475"},
       {"name":"I2-skogens naturreservat","center":[13.466715,59.396636],"radiusM":123.7,"source":"osm","ref":"relation/21908441"},
-      {"name":null,"center":[13.500788,59.366413],"radiusM":102.1,"source":"osm","ref":"relation/10147927"},
+      {"name":null,"center":[13.500796,59.366413],"radiusM":101.9,"source":"osm","ref":"relation/10147927"},
       {"name":null,"center":[13.511769,59.391413],"radiusM":36.9,"source":"osm","ref":"way/233098368"},
       {"name":null,"center":[13.494022,59.39283],"radiusM":56.2,"source":"osm","ref":"way/116710140"},
       {"name":null,"center":[13.471616,59.387683],"radiusM":38.7,"source":"osm","ref":"relation/10083302"},
       {"name":null,"center":[13.476617,59.360555],"radiusM":75.2,"source":"osm","ref":"way/700897986"},
       {"name":null,"center":[13.536719,59.377699],"radiusM":53.7,"source":"osm","ref":"way/232964038"},
       {"name":"Mariebergsskogen","center":[13.487031,59.369365],"radiusM":39.9,"source":"osm","ref":"way/614212035"},
-      {"name":"Sandgrundsparken","center":[13.49986,59.385904],"radiusM":53.4,"source":"osm","ref":"way/4790918"}
+      {"name":"Sandgrundsparken","center":[13.49986,59.385904],"radiusM":53.4,"source":"osm","ref":"way/4790918"},
+      {"name":null,"center":[13.460934,59.384561],"radiusM":68.1,"source":"osm","ref":"way/903192211"}
     ],
     "gn-2701713": [
-      {"name":"Wämöparken","center":[15.614881,56.182561],"radiusM":165.7,"source":"osm","ref":"way/552438939"},
-      {"name":"Rollsö naturreservat","center":[15.549007,56.166188],"radiusM":169.8,"source":"osm","ref":"way/100653669"},
+      {"name":"Wämöparken","center":[15.614881,56.182569],"radiusM":165.6,"source":"osm","ref":"way/552438939"},
       {"name":null,"center":[15.599036,56.180661],"radiusM":37.6,"source":"osm","ref":"way/143275003"},
       {"name":"Hoglands park","center":[15.585894,56.164444],"radiusM":43.7,"source":"osm","ref":"way/22664333"},
-      {"name":"Tullparken","center":[15.590868,56.174626],"radiusM":34.6,"source":"osm","ref":"way/25620887"},
-      {"name":null,"center":[15.600561,56.157768],"radiusM":28.9,"source":"osm","ref":"way/543800710"}
+      {"name":"Tullparken","center":[15.590868,56.174626],"radiusM":34.6,"source":"osm","ref":"way/25620887"}
     ],
     "gn-2701715": [
       {"name":"Rävåsen","center":[14.52497,59.333487],"radiusM":35.6,"source":"osm","ref":"relation/305350"},
       {"name":null,"center":[14.490491,59.338923],"radiusM":67.4,"source":"osm","ref":"way/251669147"},
       {"name":"Näset","center":[14.525777,59.321685],"radiusM":44.1,"source":"osm","ref":"relation/11509586"},
-      {"name":null,"center":[14.533793,59.339899],"radiusM":55.1,"source":"osm","ref":"way/585639144"},
+      {"name":null,"center":[14.533802,59.339904],"radiusM":54.9,"source":"osm","ref":"way/585639144"},
       {"name":null,"center":[14.529251,59.33846],"radiusM":75.7,"source":"osm","ref":"relation/8326186"},
       {"name":"Frödingsparken","center":[14.498566,59.328284],"radiusM":52,"source":"osm","ref":"relation/16149585"},
       {"name":null,"center":[14.534017,59.33566],"radiusM":31.8,"source":"osm","ref":"relation/8260139"},
@@ -729,27 +741,25 @@
       {"name":null,"center":[14.525948,59.321784],"radiusM":31.2,"source":"osm","ref":"way/323633267"}
     ],
     "gn-2701727": [
-      {"name":"Stärnö-Boöns naturreservat","center":[14.867591,56.14981],"radiusM":184.3,"source":"osm","ref":"relation/12590552"},
       {"name":null,"center":[14.835781,56.177222],"radiusM":47.6,"source":"osm","ref":"way/1593966617"},
       {"name":"Rosengården","center":[14.872243,56.166045],"radiusM":35.9,"source":"osm","ref":"relation/11047023"},
       {"name":null,"center":[14.863684,56.176919],"radiusM":28.6,"source":"osm","ref":"relation/11053082"},
       {"name":null,"center":[14.848291,56.18791],"radiusM":30.5,"source":"osm","ref":"way/1590720798"}
     ],
     "gn-2702261": [
-      {"name":"Svinö naturreservat","center":[16.382662,56.677283],"radiusM":204.2,"source":"osm","ref":"relation/8724958"},
       {"name":"Kalmarsundsparken (relation/11908345)","center":[16.347468,56.655176],"radiusM":53,"source":"osm","ref":"relation/11908345"},
-      {"name":"Kalmarsundsparken (relation/11923257)","center":[16.342044,56.653193],"radiusM":56,"source":"osm","ref":"relation/11923257"},
-      {"name":"Stadsparken","center":[16.354591,56.659843],"radiusM":32.3,"source":"osm","ref":"relation/11913284"},
+      {"name":"Kalmarsundsparken (relation/11923257)","center":[16.342098,56.653273],"radiusM":49.6,"source":"osm","ref":"relation/11923257"},
+      {"name":"Stadsparken","center":[16.354591,56.659845],"radiusM":32.2,"source":"osm","ref":"relation/11913284"},
       {"name":"Skälby","center":[16.334179,56.679015],"radiusM":30,"source":"osm","ref":"way/39221952"},
       {"name":"Stensbergsparken","center":[16.335121,56.65954],"radiusM":46.4,"source":"osm","ref":"way/149032153"},
-      {"name":null,"center":[16.37123,56.666544],"radiusM":28.5,"source":"osm","ref":"relation/10844314"},
       {"name":null,"center":[16.333274,56.663875],"radiusM":33.3,"source":"osm","ref":"way/39832946"},
       {"name":"Kalmarsundsparken (way/711593989)","center":[16.343572,56.654122],"radiusM":43.2,"source":"osm","ref":"way/711593989"},
-      {"name":null,"center":[16.359188,56.675702],"radiusM":29.2,"source":"osm","ref":"way/38137721"}
+      {"name":null,"center":[16.359148,56.676009],"radiusM":29.1,"source":"osm","ref":"way/38137721"},
+      {"name":"Fiskareplan","center":[16.371597,56.67072],"radiusM":36.2,"source":"osm","ref":"way/38188700"},
+      {"name":"Ståthållareparken","center":[16.332322,56.660183],"radiusM":39.9,"source":"osm","ref":"way/41503227"}
     ],
     "gn-2702979": [
       {"name":"Junebäckens källors naturreservat","center":[14.11403,57.770146],"radiusM":78.1,"source":"osm","ref":"relation/14940593"},
-      {"name":"Rocksjön","center":[14.183463,57.772838],"radiusM":64.7,"source":"osm","ref":"relation/9893022"},
       {"name":"Stadsparken","center":[14.142717,57.785152],"radiusM":50.7,"source":"osm","ref":"relation/10600390"},
       {"name":null,"center":[14.14911,57.766901],"radiusM":75.5,"source":"osm","ref":"way/885976427"},
       {"name":"Kålgårdsparken","center":[14.180228,57.774592],"radiusM":73.6,"source":"osm","ref":"relation/9893010"},
@@ -757,15 +767,16 @@
       {"name":"Friaredalen","center":[14.146521,57.774086],"radiusM":39.3,"source":"osm","ref":"relation/10599711"},
       {"name":"Rådhusparken","center":[14.167253,57.782342],"radiusM":43.3,"source":"osm","ref":"way/257376813"},
       {"name":null,"center":[14.122116,57.785621],"radiusM":52.3,"source":"osm","ref":"way/696771509"},
-      {"name":null,"center":[14.157876,57.759224],"radiusM":35,"source":"osm","ref":"relation/13277431"}
+      {"name":null,"center":[14.157876,57.759224],"radiusM":35,"source":"osm","ref":"relation/13277431"},
+      {"name":null,"center":[14.139953,57.761129],"radiusM":36,"source":"osm","ref":"way/696775455"}
     ],
     "gn-2703396": [
-      {"name":"Västra Järvafältet","center":[17.862806,59.428235],"radiusM":119.2,"source":"osm","ref":"relation/10627922"},
+      {"name":"Västra Järvafältet","center":[17.860451,59.43924],"radiusM":83.1,"source":"osm","ref":"relation/10627922"},
       {"name":"Görvälns naturvårdsområde","center":[17.810265,59.436634],"radiusM":76.9,"source":"osm","ref":"relation/10626955"},
       {"name":"Görvälns naturreservat","center":[17.791855,59.432692],"radiusM":50.9,"source":"osm","ref":"relation/1464361"},
-      {"name":null,"center":[17.874884,59.420026],"radiusM":102.4,"source":"osm","ref":"relation/2027314"},
-      {"name":null,"center":[17.864374,59.431377],"radiusM":68.3,"source":"osm","ref":"relation/2033318"},
-      {"name":null,"center":[17.876741,59.424637],"radiusM":75.6,"source":"osm","ref":"relation/2029334"},
+      {"name":null,"center":[17.874804,59.420052],"radiusM":97.4,"source":"osm","ref":"relation/2027314"},
+      {"name":null,"center":[17.864375,59.431377],"radiusM":68.4,"source":"osm","ref":"relation/2033318"},
+      {"name":null,"center":[17.878291,59.431194],"radiusM":53.9,"source":"osm","ref":"relation/2029334"},
       {"name":null,"center":[17.796412,59.421405],"radiusM":36.8,"source":"osm","ref":"way/1307960928"},
       {"name":null,"center":[17.857637,59.423604],"radiusM":71.3,"source":"osm","ref":"way/140489961"},
       {"name":"Kyrkparken","center":[17.869417,59.407576],"radiusM":42.4,"source":"osm","ref":"way/432079518"},
@@ -774,7 +785,6 @@
     "gn-2704136": [
       {"name":"Huskvarnabergen","center":[14.291,57.804513],"radiusM":84.4,"source":"osm","ref":"relation/1424453"},
       {"name":"Huskvarna Folkets park","center":[14.264278,57.783526],"radiusM":35.7,"source":"osm","ref":"way/282639119"},
-      {"name":null,"center":[14.313276,57.777141],"radiusM":47.3,"source":"osm","ref":"way/1427523396"},
       {"name":"Mjölkafållan","center":[14.276181,57.794956],"radiusM":39.6,"source":"osm","ref":"way/23873848"},
       {"name":null,"center":[14.26715,57.792021],"radiusM":30.6,"source":"osm","ref":"way/1225201693"},
       {"name":null,"center":[14.32728,57.780258],"radiusM":29,"source":"osm","ref":"way/696942257"}
@@ -792,13 +802,13 @@
       {"name":null,"center":[17.087559,61.705948],"radiusM":34.3,"source":"osm","ref":"way/910640166"}
     ],
     "gn-2704620": [
-      {"name":"Orlångens naturreservat","center":[17.986604,59.21927],"radiusM":49.9,"source":"osm","ref":"relation/1463797"},
+      {"name":"Orlångens naturreservat","center":[18.018877,59.223479],"radiusM":43.9,"source":"osm","ref":"relation/1463797"},
       {"name":"Flemingsbergsskogen","center":[17.978719,59.220735],"radiusM":40.4,"source":"osm","ref":"relation/10631432"},
       {"name":null,"center":[17.945415,59.230197],"radiusM":32.9,"source":"osm","ref":"relation/11168408"},
       {"name":null,"center":[17.939024,59.229366],"radiusM":46.4,"source":"osm","ref":"way/207286411"},
       {"name":null,"center":[17.983664,59.240593],"radiusM":40.6,"source":"osm","ref":"way/40850529"},
       {"name":null,"center":[17.946631,59.23411],"radiusM":60.2,"source":"osm","ref":"way/208159827"},
-      {"name":"Lillängen","center":[17.978856,59.220764],"radiusM":42,"source":"osm","ref":"relation/12511235"},
+      {"name":"Lillängen","center":[17.978802,59.220753],"radiusM":41.3,"source":"osm","ref":"relation/12511235"},
       {"name":"Sjödalsparken","center":[17.985274,59.236573],"radiusM":47,"source":"osm","ref":"way/40839943"},
       {"name":"Fullerstaparken","center":[17.975249,59.238686],"radiusM":40.8,"source":"osm","ref":"way/40839859"},
       {"name":null,"center":[18.000068,59.238745],"radiusM":37.7,"source":"osm","ref":"way/40848828"}
@@ -810,7 +820,7 @@
       {"name":null,"center":[12.725887,56.057076],"radiusM":86.1,"source":"osm","ref":"way/61927002"},
       {"name":"Norrvalla idrottsplats","center":[12.711224,56.067138],"radiusM":94.9,"source":"osm","ref":"way/105009563"},
       {"name":"Slottshagen","center":[12.699902,56.048517],"radiusM":52.5,"source":"osm","ref":"way/32764628"},
-      {"name":"Gröningen","center":[12.683794,56.052738],"radiusM":37.9,"source":"osm","ref":"relation/5643038"},
+      {"name":"Gröningen","center":[12.683936,56.052691],"radiusM":30.9,"source":"osm","ref":"relation/5643038"},
       {"name":null,"center":[12.678877,56.068391],"radiusM":86.9,"source":"osm","ref":"way/169857998"},
       {"name":"Folkets park","center":[12.726315,56.035097],"radiusM":40.4,"source":"osm","ref":"way/168520821"},
       {"name":null,"center":[12.717593,56.033145],"radiusM":38.7,"source":"osm","ref":"way/169026398"}
@@ -818,7 +828,7 @@
     "gn-2707399": [
       {"name":null,"center":[13.75965,56.140693],"radiusM":104.9,"source":"osm","ref":"way/1525477966"},
       {"name":null,"center":[13.768711,56.140179],"radiusM":110,"source":"osm","ref":"way/1539206608"},
-      {"name":null,"center":[13.802737,56.163753],"radiusM":107.4,"source":"osm","ref":"way/1451481943"},
+      {"name":null,"center":[13.802609,56.163458],"radiusM":105.1,"source":"osm","ref":"way/1451481943"},
       {"name":null,"center":[13.790837,56.173417],"radiusM":44.1,"source":"osm","ref":"way/1258849777"},
       {"name":null,"center":[13.731328,56.170632],"radiusM":68.3,"source":"osm","ref":"way/1543088692"},
       {"name":null,"center":[13.797717,56.152539],"radiusM":52.7,"source":"osm","ref":"relation/21086494"},
@@ -829,7 +839,7 @@
     ],
     "gn-2707684": [
       {"name":"Vanföresparken","center":[17.953676,62.626357],"radiusM":68.1,"source":"osm","ref":"way/46858803"},
-      {"name":"Gådeåparken","center":[17.936331,62.625384],"radiusM":61.8,"source":"osm","ref":"relation/12764549"},
+      {"name":"Gådeåparken","center":[17.936225,62.625438],"radiusM":54,"source":"osm","ref":"relation/12764549"},
       {"name":null,"center":[17.9833,62.632469],"radiusM":47.1,"source":"osm","ref":"relation/9506390"},
       {"name":"Vårdkasbacken","center":[17.945658,62.610343],"radiusM":54.6,"source":"osm","ref":"relation/9571240"},
       {"name":null,"center":[17.984154,62.625003],"radiusM":38,"source":"osm","ref":"relation/9506379"},
@@ -852,7 +862,7 @@
       {"name":null,"center":[18.154536,59.178803],"radiusM":32.8,"source":"osm","ref":"way/1548266437"}
     ],
     "gn-2708365": [
-      {"name":"Alets naturreservat","center":[12.843739,56.661798],"radiusM":117.7,"source":"osm","ref":"way/1231234820"},
+      {"name":"Alets naturreservat","center":[12.843344,56.664541],"radiusM":72.4,"source":"osm","ref":"way/1231234820"},
       {"name":"Linehedsparken","center":[12.890408,56.665627],"radiusM":89.3,"source":"osm","ref":"relation/10462127"},
       {"name":null,"center":[12.877069,56.694308],"radiusM":58.5,"source":"osm","ref":"relation/10459445"},
       {"name":null,"center":[12.843925,56.664659],"radiusM":98.2,"source":"osm","ref":"relation/10181669"},
@@ -864,29 +874,29 @@
       {"name":null,"center":[12.875304,56.695703],"radiusM":58.6,"source":"osm","ref":"way/1059195558"}
     ],
     "gn-2709628": [
-      {"name":"Velamsund","center":[18.367268,59.339295],"radiusM":41.3,"source":"osm","ref":"relation/1463751"},
+      {"name":"Velamsund","center":[18.353518,59.341378],"radiusM":29.4,"source":"osm","ref":"relation/1463751"},
       {"name":"Ösbyträsks naturreservat","center":[18.407755,59.329397],"radiusM":87.3,"source":"osm","ref":"relation/1464360"},
       {"name":null,"center":[18.360923,59.319643],"radiusM":36.2,"source":"osm","ref":"way/768154116"},
       {"name":"Ekvallens IP","center":[18.394887,59.325636],"radiusM":39.6,"source":"osm","ref":"relation/6259626"},
       {"name":"Engelska parken","center":[18.369501,59.320318],"radiusM":69.6,"source":"osm","ref":"way/197596546"},
-      {"name":"Stora Björnkärret","center":[18.377251,59.340454],"radiusM":38.4,"source":"osm","ref":"way/295406128"},
       {"name":null,"center":[18.377191,59.347145],"radiusM":30.8,"source":"osm","ref":"way/193149245"},
-      {"name":null,"center":[18.375722,59.319023],"radiusM":45.6,"source":"osm","ref":"way/188618584"},
       {"name":null,"center":[18.381803,59.317559],"radiusM":29.9,"source":"osm","ref":"way/200074338"},
-      {"name":null,"center":[18.353518,59.341378],"radiusM":29.4,"source":"osm","ref":"way/207110814"}
+      {"name":"Munkmora gärde","center":[18.393479,59.333472],"radiusM":38,"source":"osm","ref":"relation/5748171"},
+      {"name":null,"center":[18.376076,59.321997],"radiusM":28.5,"source":"osm","ref":"way/200074776"}
     ],
     "gn-2711537": [
-      {"name":"Delsjöområdets naturreservat","center":[12.063468,57.677023],"radiusM":144.6,"source":"osm","ref":"relation/10303902"},
+      {"name":"Delsjöområdets naturreservat","center":[12.06033,57.692201],"radiusM":115.4,"source":"osm","ref":"relation/10303902"},
       {"name":"Hisingsparken","center":[11.904908,57.749929],"radiusM":115.6,"source":"osm","ref":"way/1353394473"},
       {"name":"Slottsskogen","center":[11.946138,57.684871],"radiusM":42,"source":"osm","ref":"relation/15023830"},
       {"name":"Kvibergsplanerna","center":[12.04428,57.742401],"radiusM":90.8,"source":"osm","ref":"relation/10605291"},
       {"name":"Hökälla naturområde","center":[11.939876,57.762267],"radiusM":114.1,"source":"osm","ref":"relation/11299856"},
       {"name":null,"center":[12.052866,57.700286],"radiusM":174.3,"source":"osm","ref":"relation/14676140"},
       {"name":"Botaniska trädgården","center":[11.95438,57.681067],"radiusM":30.3,"source":"osm","ref":"relation/8670031"},
-      {"name":null,"center":[11.866382,57.705828],"radiusM":115,"source":"osm","ref":"relation/14645222"}
+      {"name":null,"center":[11.866382,57.705828],"radiusM":115,"source":"osm","ref":"relation/14645222"},
+      {"name":"Överåsparken","center":[12.001273,57.701399],"radiusM":33.7,"source":"osm","ref":"relation/10167968"},
+      {"name":null,"center":[11.875752,57.70965],"radiusM":66.2,"source":"osm","ref":"relation/10423187"}
     ],
     "gn-2712414": [
-      {"name":"Testeboåns delta","center":[17.183244,60.688386],"radiusM":234.2,"source":"osm","ref":"way/43248162"},
       {"name":"Regementsparken","center":[17.11738,60.669782],"radiusM":77.7,"source":"osm","ref":"way/26066100"},
       {"name":"Valls Hage","center":[17.111798,60.677642],"radiusM":130.5,"source":"osm","ref":"way/22813130"},
       {"name":"Stadsträdgården","center":[17.121428,60.673732],"radiusM":46.6,"source":"osm","ref":"way/584777910"},
@@ -895,7 +905,8 @@
       {"name":null,"center":[17.112835,60.665733],"radiusM":61.4,"source":"osm","ref":"way/41958936"},
       {"name":"Kungsängen","center":[17.097039,60.666234],"radiusM":65,"source":"osm","ref":"way/41740838"},
       {"name":null,"center":[17.117556,60.667912],"radiusM":51.9,"source":"osm","ref":"way/583503616"},
-      {"name":null,"center":[17.159586,60.692197],"radiusM":72,"source":"osm","ref":"way/419429782"}
+      {"name":null,"center":[17.159586,60.692197],"radiusM":72,"source":"osm","ref":"way/419429782"},
+      {"name":null,"center":[17.12412,60.665358],"radiusM":29.1,"source":"osm","ref":"way/1088359653"}
     ],
     "gn-2715459": [
       {"name":"Lugnet","center":[15.65961,60.625442],"radiusM":68.7,"source":"osm","ref":"relation/303964"},
@@ -910,7 +921,6 @@
       {"name":"Nybroparken","center":[15.619283,60.608309],"radiusM":45.4,"source":"osm","ref":"way/141752853"}
     ],
     "gn-2715568": [
-      {"name":"Gröna mads naturreservat","center":[13.51639,58.181244],"radiusM":97.5,"source":"osm","ref":"way/65388361"},
       {"name":"Bestorps naturreservat","center":[13.518105,58.171041],"radiusM":130.4,"source":"osm","ref":"relation/1426072"},
       {"name":null,"center":[13.574714,58.178918],"radiusM":85.8,"source":"osm","ref":"relation/14384998"},
       {"name":null,"center":[13.534274,58.170143],"radiusM":50.6,"source":"osm","ref":"relation/7735022"},
@@ -919,7 +929,8 @@
       {"name":null,"center":[13.552555,58.186314],"radiusM":45.1,"source":"osm","ref":"way/127419927"},
       {"name":null,"center":[13.547959,58.154514],"radiusM":75,"source":"osm","ref":"way/1308328431"},
       {"name":null,"center":[13.582202,58.168569],"radiusM":47.2,"source":"osm","ref":"relation/3840523"},
-      {"name":null,"center":[13.527469,58.170578],"radiusM":34.4,"source":"osm","ref":"relation/12474348"}
+      {"name":null,"center":[13.527469,58.170578],"radiusM":34.4,"source":"osm","ref":"relation/12474348"},
+      {"name":"Plantis","center":[13.552163,58.167941],"radiusM":55.3,"source":"osm","ref":"way/4008274"}
     ],
     "gn-2715573": [
       {"name":null,"center":[12.485348,56.913883],"radiusM":99.7,"source":"osm","ref":"relation/22232135"},
@@ -953,9 +964,9 @@
       {"name":"Vilsta (way/315184397)","center":[16.513101,59.349229],"radiusM":115.3,"source":"osm","ref":"way/315184397"},
       {"name":"Åparken","center":[16.501942,59.35166],"radiusM":53.4,"source":"osm","ref":"way/1390959694"},
       {"name":null,"center":[16.467689,59.364517],"radiusM":49.5,"source":"osm","ref":"way/609570277"},
-      {"name":"Stadsparken (way/158972731)","center":[16.519094,59.373123],"radiusM":44.5,"source":"osm","ref":"way/158972731"},
+      {"name":"Stadsparken","center":[16.519094,59.373123],"radiusM":44.5,"source":"osm","ref":"way/158972731"},
       {"name":"Slottsbacken","center":[16.526766,59.37306],"radiusM":52.1,"source":"osm","ref":"way/347634386"},
-      {"name":null,"center":[16.53257,59.376346],"radiusM":53.9,"source":"osm","ref":"way/601366142"}
+      {"name":null,"center":[16.532433,59.376335],"radiusM":46.7,"source":"osm","ref":"way/601366142"}
     ],
     "gn-2716166": [
       {"name":"Hultängen","center":[17.079025,59.623099],"radiusM":225.9,"source":"osm","ref":"way/546755669"},
@@ -978,7 +989,8 @@
       {"name":null,"center":[18.049619,59.41724],"radiusM":38.2,"source":"osm","ref":"way/122357831"},
       {"name":null,"center":[17.999673,59.415395],"radiusM":44.9,"source":"osm","ref":"relation/9830644"},
       {"name":"Djurgårdsängen","center":[18.00442,59.390058],"radiusM":45.4,"source":"osm","ref":"way/155824582"},
-      {"name":null,"center":[17.985103,59.401492],"radiusM":60.8,"source":"osm","ref":"way/5366431"}
+      {"name":null,"center":[17.984991,59.401617],"radiusM":52.7,"source":"osm","ref":"way/5366431"},
+      {"name":null,"center":[18.046091,59.413625],"radiusM":84.7,"source":"osm","ref":"way/392528932"}
     ],
     "gn-2720383": [
       {"name":"Älvravinerna naturreservat","center":[15.44213,60.495863],"radiusM":29.7,"source":"osm","ref":"relation/20234283"},
@@ -988,7 +1000,9 @@
       {"name":null,"center":[15.393846,60.484418],"radiusM":127.7,"source":"osm","ref":"way/316686454"},
       {"name":"Lusmyran","center":[15.429317,60.468689],"radiusM":36.4,"source":"osm","ref":"way/813517999"},
       {"name":"Vattenparken","center":[15.41267,60.480786],"radiusM":42.8,"source":"osm","ref":"way/813517505"},
-      {"name":null,"center":[15.409119,60.493996],"radiusM":59.9,"source":"osm","ref":"way/459998317"}
+      {"name":null,"center":[15.409119,60.493996],"radiusM":59.9,"source":"osm","ref":"way/459998317"},
+      {"name":"Folkets Park","center":[15.429074,60.489188],"radiusM":39.6,"source":"osm","ref":"way/48147810"},
+      {"name":null,"center":[15.430289,60.492327],"radiusM":45.4,"source":"osm","ref":"way/56251439"}
     ],
     "gn-2720501": [
       {"name":"Rya åsars naturreservat","center":[12.920233,57.742445],"radiusM":67.6,"source":"osm","ref":"relation/966690"},
@@ -1003,7 +1017,7 @@
       {"name":null,"center":[12.921549,57.712005],"radiusM":34.3,"source":"osm","ref":"relation/20079871"}
     ],
     "gn-2721946": [
-      {"name":"Nordre älvs estuariums naturreservat","center":[11.801254,57.782853],"radiusM":598.2,"source":"osm","ref":"relation/1024229"},
+      {"name":"Nordre älvs estuariums naturreservat","center":[11.795029,57.749179],"radiusM":186.1,"source":"osm","ref":"relation/1024229"},
       {"name":null,"center":[11.867828,57.770745],"radiusM":83.7,"source":"osm","ref":"relation/14759099"},
       {"name":null,"center":[11.85805,57.760607],"radiusM":123.3,"source":"osm","ref":"way/587283317"},
       {"name":null,"center":[11.864558,57.75914],"radiusM":86.6,"source":"osm","ref":"way/586224491"},
@@ -1015,7 +1029,7 @@
       {"name":null,"center":[11.842379,57.785795],"radiusM":68.7,"source":"osm","ref":"way/135902685"}
     ],
     "gn-2725901": [
-      {"name":"Ängelholms strandskogs naturreservat","center":[12.825138,56.252099],"radiusM":207.6,"source":"osm","ref":"way/102924490"},
+      {"name":"Ängelholms strandskogs naturreservat","center":[12.825333,56.247718],"radiusM":62.1,"source":"osm","ref":"way/102924490"},
       {"name":null,"center":[12.877371,56.236671],"radiusM":71.4,"source":"osm","ref":"way/400020055"},
       {"name":"Hembygdsparken","center":[12.863632,56.253928],"radiusM":102.9,"source":"osm","ref":"relation/11076856"},
       {"name":null,"center":[12.880468,56.245303],"radiusM":77.6,"source":"osm","ref":"way/1056889566"},
@@ -1026,7 +1040,6 @@
       {"name":null,"center":[12.869431,56.259535],"radiusM":29.9,"source":"osm","ref":"way/610242903"}
     ],
     "gn-2726756": [
-      {"name":"Nolhagavikens naturreservat","center":[12.506487,57.940607],"radiusM":81,"source":"osm","ref":"relation/10294699"},
       {"name":"Nolhagaparken","center":[12.518258,57.93277],"radiusM":44,"source":"osm","ref":"way/26465377"},
       {"name":null,"center":[12.522944,57.913996],"radiusM":67.9,"source":"osm","ref":"relation/13397297"},
       {"name":null,"center":[12.495553,57.924852],"radiusM":71.8,"source":"osm","ref":"relation/17603279"},
@@ -1035,13 +1048,14 @@
       {"name":null,"center":[12.541679,57.918181],"radiusM":39.1,"source":"osm","ref":"way/79950037"},
       {"name":null,"center":[12.574788,57.93859],"radiusM":59.5,"source":"osm","ref":"relation/20992925"},
       {"name":null,"center":[12.503608,57.927996],"radiusM":64.3,"source":"osm","ref":"way/428978395"},
-      {"name":null,"center":[12.502861,57.926983],"radiusM":46.7,"source":"osm","ref":"way/430703984"}
+      {"name":null,"center":[12.502861,57.926983],"radiusM":46.7,"source":"osm","ref":"way/430703984"},
+      {"name":"Alingsåsparken","center":[12.514495,57.921211],"radiusM":49.4,"source":"osm","ref":"relation/16148479"}
     ],
     "gn-2727234": [
-      {"name":"Näsuddsparken","center":[18.288124,59.461268],"radiusM":129.6,"source":"osm","ref":"way/554542153"},
-      {"name":"Näsudden","center":[18.289062,59.457884],"radiusM":103.9,"source":"osm","ref":"way/103249601"},
+      {"name":"Näsuddsparken","center":[18.290728,59.461428],"radiusM":119.1,"source":"osm","ref":"way/554542153"},
+      {"name":"Näsudden","center":[18.296615,59.458343],"radiusM":36.1,"source":"osm","ref":"way/103249601"},
       {"name":null,"center":[18.297918,59.497754],"radiusM":92.7,"source":"osm","ref":"way/572440977"},
-      {"name":null,"center":[18.288854,59.461234],"radiusM":118.9,"source":"osm","ref":"way/625281311"},
+      {"name":null,"center":[18.288906,59.461221],"radiusM":117.7,"source":"osm","ref":"way/625281311"},
       {"name":null,"center":[18.291902,59.499146],"radiusM":53.9,"source":"osm","ref":"way/376039713"},
       {"name":null,"center":[18.281215,59.476175],"radiusM":131.2,"source":"osm","ref":"way/1418858623"},
       {"name":null,"center":[18.293274,59.494929],"radiusM":126.3,"source":"osm","ref":"way/332448306"},
@@ -1075,7 +1089,7 @@
     ],
     "gn-603570": [
       {"name":null,"center":[21.509997,65.319191],"radiusM":68.5,"source":"osm","ref":"way/553819221"},
-      {"name":"Norrstrand","center":[21.493228,65.322732],"radiusM":85.8,"source":"osm","ref":"way/553329488"},
+      {"name":"Norrstrand","center":[21.493031,65.322754],"radiusM":83.5,"source":"osm","ref":"way/553329488"},
       {"name":null,"center":[21.481624,65.310789],"radiusM":62.4,"source":"osm","ref":"way/554030002"},
       {"name":null,"center":[21.484447,65.311604],"radiusM":58.3,"source":"osm","ref":"way/554030001"},
       {"name":null,"center":[21.430557,65.314489],"radiusM":57.9,"source":"osm","ref":"way/383989194"},

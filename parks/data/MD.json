@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "MD",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -95,7 +95,7 @@
       {"name":"Parcul Central","center":[28.656887,46.300163],"radiusM":35.5,"source":"osm","ref":"way/73352484"}
     ],
     "gn-618426": [
-      {"name":"Parcul „La Izvor”","center":[28.794116,47.04976],"radiusM":170.3,"source":"osm","ref":"relation/12347290"},
+      {"name":"Parcul „La Izvor”","center":[28.794146,47.049756],"radiusM":170.5,"source":"osm","ref":"relation/12347290"},
       {"name":"Parcul „Valea Trandafirilor”","center":[28.853889,47.003655],"radiusM":162.9,"source":"osm","ref":"relation/13721147"},
       {"name":"Parcul „Valea Morilor”","center":[28.808933,47.013725],"radiusM":162.6,"source":"osm","ref":"relation/9892239"},
       {"name":"Pădurea-parc „Buiucani”","center":[28.785178,47.053169],"radiusM":84.7,"source":"osm","ref":"relation/12347291"},
@@ -103,7 +103,7 @@
       {"name":null,"center":[28.870668,46.972745],"radiusM":88.5,"source":"osm","ref":"way/1089404686"},
       {"name":"Traseul de Motocross „Schinoasa”","center":[28.783864,46.999451],"radiusM":34.6,"source":"osm","ref":"way/912510537"},
       {"name":"Grădina Catedralei","center":[28.833089,47.026092],"radiusM":58.1,"source":"osm","ref":"relation/12313262"},
-      {"name":null,"center":[28.929659,46.961532],"radiusM":39.3,"source":"osm","ref":"way/1253782185"},
+      {"name":null,"center":[28.929686,46.961393],"radiusM":33.8,"source":"osm","ref":"way/1253782185"},
       {"name":"Grădina Publică ,,Alunelul\"","center":[28.804113,47.036334],"radiusM":68.4,"source":"osm","ref":"way/29022625"}
     ],
     "gn-618450": [

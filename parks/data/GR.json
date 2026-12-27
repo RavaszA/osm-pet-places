@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "GR",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -8,36 +8,34 @@
       {"name":null,"center":[22.943705,40.656291],"radiusM":32.2,"source":"osm","ref":"way/466184582"}
     ],
     "gn-2463679": [
-      {"name":"Μον Ρεπό","center":[19.925017,39.607185],"radiusM":124.3,"source":"osm","ref":"way/345329533"},
+      {"name":"Μον Ρεπό","center":[19.925035,39.607195],"radiusM":124.4,"source":"osm","ref":"way/345329533"},
       {"name":"Σπιανάδα","center":[19.924781,39.622737],"radiusM":37,"source":"osm","ref":"relation/15587148"},
       {"name":null,"center":[19.912715,39.603032],"radiusM":42,"source":"osm","ref":"way/1130612977"},
       {"name":null,"center":[19.910425,39.611375],"radiusM":35.9,"source":"osm","ref":"way/1130322826"}
     ],
     "gn-251780": [
       {"name":null,"center":[23.776946,37.850551],"radiusM":76.6,"source":"osm","ref":"way/169540984"},
-      {"name":null,"center":[23.756356,37.843291],"radiusM":41.1,"source":"osm","ref":"way/787970529"},
+      {"name":null,"center":[23.756415,37.843302],"radiusM":36.7,"source":"osm","ref":"way/787970529"},
       {"name":"Πλατεία Ηρώων Πολυτεχνείου","center":[23.759332,37.843751],"radiusM":49.9,"source":"osm","ref":"way/99730524"},
       {"name":null,"center":[23.758119,37.843368],"radiusM":28.1,"source":"osm","ref":"way/433200178"},
-      {"name":null,"center":[23.770174,37.85728],"radiusM":36.5,"source":"osm","ref":"way/213205505"},
-      {"name":null,"center":[23.773007,37.849169],"radiusM":29.4,"source":"osm","ref":"way/493035952"},
-      {"name":null,"center":[23.767883,37.859873],"radiusM":31.1,"source":"osm","ref":"way/285265331"}
+      {"name":null,"center":[23.773007,37.849169],"radiusM":29.4,"source":"osm","ref":"way/493035952"}
     ],
     "gn-251833": [
       {"name":"ΠΕΔΙΟΝ ΑΡΕΩΣ","center":[22.9272,39.354728],"radiusM":31.1,"source":"osm","ref":"way/210643724"},
       {"name":null,"center":[22.93991,39.362905],"radiusM":51.3,"source":"osm","ref":"way/51536903"},
-      {"name":"Πάρκο Αναύρου","center":[22.958652,39.351544],"radiusM":43.2,"source":"osm","ref":"way/36916871"},
+      {"name":"Πάρκο Αναύρου","center":[22.958671,39.35158],"radiusM":39.5,"source":"osm","ref":"way/36916871"},
       {"name":null,"center":[22.931934,39.364984],"radiusM":65.2,"source":"osm","ref":"relation/2822267"},
       {"name":null,"center":[22.925478,39.358498],"radiusM":32.6,"source":"osm","ref":"way/44175986"},
       {"name":null,"center":[22.932327,39.363802],"radiusM":35.5,"source":"osm","ref":"relation/2821248"},
       {"name":null,"center":[22.928806,39.358283],"radiusM":33.1,"source":"osm","ref":"way/44175909"}
     ],
     "gn-251948": [
-      {"name":null,"center":[23.733143,37.969369],"radiusM":105.5,"source":"osm","ref":"way/400875302"},
-      {"name":"Κήπος Ζαππείου","center":[23.73465,37.971439],"radiusM":59,"source":"osm","ref":"way/10973127"},
       {"name":"Άλσος Παγκρατίου","center":[23.745882,37.968322],"radiusM":29.7,"source":"osm","ref":"way/25111549"},
       {"name":"Πάρκο Ριζάρη","center":[23.746586,37.975383],"radiusM":33.5,"source":"osm","ref":"way/70246586"},
       {"name":null,"center":[23.741073,37.971798],"radiusM":38.6,"source":"osm","ref":"way/1383879013"},
-      {"name":"Πάρκο Αγίας Τριάδας","center":[23.755181,37.960901],"radiusM":37.4,"source":"osm","ref":"way/119049175"}
+      {"name":"Πάρκο Αγίας Τριάδας","center":[23.755181,37.960901],"radiusM":37.4,"source":"osm","ref":"way/119049175"},
+      {"name":"Κήπος Βυζαντινού Μουσείου","center":[23.745255,37.974123],"radiusM":28.3,"source":"osm","ref":"way/1383879015"},
+      {"name":null,"center":[23.757728,37.962068],"radiusM":42.8,"source":"osm","ref":"way/130874073"}
     ],
     "gn-252270": [],
     "gn-252601": [
@@ -83,22 +81,20 @@
     ],
     "gn-255524": [
       {"name":null,"center":[23.696586,38.000362],"radiusM":34.5,"source":"osm","ref":"way/1376169488"},
-      {"name":null,"center":[23.702863,38.001583],"radiusM":52,"source":"osm","ref":"way/925880059"},
-      {"name":null,"center":[23.700658,37.98983],"radiusM":37.1,"source":"osm","ref":"way/404266748"}
+      {"name":null,"center":[23.702872,38.001583],"radiusM":51.7,"source":"osm","ref":"way/925880059"}
     ],
     "gn-255588": [],
     "gn-255683": [
-      {"name":"Νότιο Πάρκο","center":[21.722997,38.233006],"radiusM":51.4,"source":"osm","ref":"way/412415048"},
+      {"name":"Νότιο Πάρκο","center":[21.723068,38.232963],"radiusM":44,"source":"osm","ref":"way/412415048"},
       {"name":null,"center":[21.741898,38.245093],"radiusM":54.5,"source":"osm","ref":"way/152286054"},
       {"name":"Σκαγιοπούλειο","center":[21.73145,38.235506],"radiusM":71.3,"source":"osm","ref":"way/32305159"},
       {"name":"Ινστιτούτο Προστασίας Φυτών Πάτρας","center":[21.750713,38.263605],"radiusM":51.4,"source":"osm","ref":"way/502979188"},
       {"name":null,"center":[21.771101,38.244913],"radiusM":39.1,"source":"osm","ref":"way/1443961477"},
       {"name":null,"center":[21.751615,38.2621],"radiusM":28.8,"source":"osm","ref":"way/502979192"},
-      {"name":null,"center":[21.725741,38.241937],"radiusM":33.1,"source":"osm","ref":"way/165331808"},
       {"name":"Χατζή","center":[21.753611,38.231459],"radiusM":29,"source":"osm","ref":"way/435025621"}
     ],
     "gn-256075": [
-      {"name":"Πάρκο Φλοίσβου","center":[23.686156,37.928606],"radiusM":56.9,"source":"osm","ref":"way/785369113"},
+      {"name":"Πάρκο Φλοίσβου","center":[23.686158,37.928607],"radiusM":57,"source":"osm","ref":"way/785369113"},
       {"name":"Αλσος Ναυτικής Παράδοσης","center":[23.68957,37.933692],"radiusM":85.3,"source":"osm","ref":"way/267131291"},
       {"name":null,"center":[23.705669,37.915133],"radiusM":32.3,"source":"osm","ref":"way/1445853250"}
     ],
@@ -124,12 +120,13 @@
       {"name":"Πλατεία Παλαιολόγου","center":[23.754159,38.030617],"radiusM":47,"source":"osm","ref":"way/210587944"},
       {"name":"Πλ. Σταύρου","center":[23.77264,38.022163],"radiusM":56.9,"source":"osm","ref":"way/31568407"},
       {"name":"Αλσος Προφήτη Ηλία","center":[23.748856,38.02854],"radiusM":31.5,"source":"osm","ref":"way/94965546"},
-      {"name":null,"center":[23.758181,38.025545],"radiusM":34.2,"source":"osm","ref":"way/355827521"}
+      {"name":null,"center":[23.758181,38.025545],"radiusM":34.2,"source":"osm","ref":"way/355827521"},
+      {"name":null,"center":[23.754843,38.040294],"radiusM":32.8,"source":"osm","ref":"way/82288130"}
     ],
     "gn-256621": [
       {"name":"Άλσος Νέας Φιλαδέλφειας","center":[23.742563,38.039738],"radiusM":168.6,"source":"osm","ref":"way/32225209"},
       {"name":"Αλσος Προμπονά","center":[23.741026,38.030934],"radiusM":45,"source":"osm","ref":"way/51229044"},
-      {"name":null,"center":[23.754844,38.040296],"radiusM":32.8,"source":"osm","ref":"way/82288130"}
+      {"name":"Ιωνικό Κέντρο","center":[23.744236,38.033553],"radiusM":35.6,"source":"osm","ref":"way/742063206"}
     ],
     "gn-256622": [
       {"name":null,"center":[23.805822,38.104178],"radiusM":41.4,"source":"osm","ref":"way/856208013"},
@@ -138,7 +135,7 @@
       {"name":null,"center":[23.823625,38.098252],"radiusM":28.5,"source":"osm","ref":"way/1026975612"}
     ],
     "gn-256750": [
-      {"name":"Πάρκο Στάδιο Ειρήνης και Φιλίας","center":[23.665681,37.942434],"radiusM":116.4,"source":"osm","ref":"way/1058083729"}
+      {"name":"Πάρκο Στάδιο Ειρήνης και Φιλίας","center":[23.665679,37.94243],"radiusM":116.5,"source":"osm","ref":"way/1058083729"}
     ],
     "gn-256866": [
       {"name":null,"center":[26.550944,39.091145],"radiusM":47.3,"source":"osm","ref":"way/1281910975"},
@@ -230,23 +227,22 @@
       {"name":"Άλσος Καράμπαμπα","center":[23.58263,38.465271],"radiusM":92.7,"source":"osm","ref":"way/232357908"},
       {"name":null,"center":[23.603919,38.453538],"radiusM":110.8,"source":"osm","ref":"way/602758301"},
       {"name":"Πάρκο του Λαού","center":[23.608829,38.455973],"radiusM":58.8,"source":"osm","ref":"way/556019637"},
-      {"name":"Πάρκο Βούρκου","center":[23.594654,38.456867],"radiusM":62.1,"source":"osm","ref":"way/251309111"},
-      {"name":null,"center":[23.611656,38.471634],"radiusM":34.5,"source":"osm","ref":"way/544763886"},
+      {"name":"Πάρκο Βούρκου","center":[23.594761,38.456844],"radiusM":59.5,"source":"osm","ref":"way/251309111"},
+      {"name":null,"center":[23.612825,38.470444],"radiusM":30.5,"source":"osm","ref":"way/544763886"},
       {"name":"Πάρκο Αγίου Σπυρίδωνα","center":[23.60067,38.45603],"radiusM":29.6,"source":"osm","ref":"way/582080039"},
       {"name":"Πάρκο Παλαιών Εργατικών Κατοικιών","center":[23.612749,38.463226],"radiusM":35.1,"source":"osm","ref":"way/263648817"},
-      {"name":"Πάρκο Φάρου Κακιάς Κεφαλής","center":[23.604038,38.475889],"radiusM":47.3,"source":"osm","ref":"way/263648816"},
+      {"name":"Πάρκο Φάρου Κακιάς Κεφαλής","center":[23.604038,38.475891],"radiusM":33,"source":"osm","ref":"way/263648816"},
       {"name":"Νέο Πάρκο Βούρκου","center":[23.597019,38.456978],"radiusM":32.5,"source":"osm","ref":"way/128409668"}
     ],
     "gn-260172": [
       {"name":null,"center":[23.777468,38.013403],"radiusM":57.3,"source":"osm","ref":"way/324320737"},
       {"name":null,"center":[23.804383,38.012358],"radiusM":35.7,"source":"osm","ref":"way/779744480"},
-      {"name":"Άλσος Εθνικής Αντιστάσεως","center":[23.775426,38.015842],"radiusM":34.1,"source":"osm","ref":"way/366822380"},
       {"name":"Paradeisos open field","center":[23.803848,38.036533],"radiusM":33.4,"source":"osm","ref":"way/456568652"},
       {"name":"Πάρκο Ελευθερίας","center":[23.785913,38.031189],"radiusM":41.3,"source":"osm","ref":"way/202526322"},
       {"name":null,"center":[23.787982,38.014039],"radiusM":35.1,"source":"osm","ref":"way/336133437"}
     ],
     "gn-260183": [
-      {"name":null,"center":[23.656746,38.006642],"radiusM":39.3,"source":"osm","ref":"way/44636197"},
+      {"name":null,"center":[23.656744,38.006657],"radiusM":38.7,"source":"osm","ref":"way/44636197"},
       {"name":"Πάρκο Ιστορικής Μνήμης και Περιβαλλοντικής Ευαισθητοποίησης","center":[23.661135,38.015558],"radiusM":36.2,"source":"osm","ref":"relation/16242351"},
       {"name":"Παλατάκι","center":[23.665021,38.011796],"radiusM":42.7,"source":"osm","ref":"way/45017222"},
       {"name":"πλατεία Δημοκρατίας","center":[23.664622,38.009164],"radiusM":32,"source":"osm","ref":"way/213853247"}
@@ -289,11 +285,7 @@
     "gn-261678": [
       {"name":"Σκοπευτήριο Καισαριανής","center":[23.763403,37.963894],"radiusM":147.5,"source":"osm","ref":"way/200035624"}
     ],
-    "gn-261743": [
-      {"name":null,"center":[23.784418,38.040439],"radiusM":32.5,"source":"osm","ref":"way/1479164857"},
-      {"name":null,"center":[23.785247,38.040028],"radiusM":32.1,"source":"osm","ref":"way/1479164859"},
-      {"name":null,"center":[23.783467,38.040637],"radiusM":32.3,"source":"osm","ref":"way/1479164855"}
-    ],
+    "gn-261743": [],
     "gn-261745": [
       {"name":null,"center":[25.174963,35.341275],"radiusM":96.3,"source":"osm","ref":"way/322041441"},
       {"name":null,"center":[25.17531,35.344116],"radiusM":36.8,"source":"osm","ref":"way/322135818"},
@@ -318,12 +310,16 @@
     ],
     "gn-262036": [
       {"name":null,"center":[23.74521,37.854441],"radiusM":97.8,"source":"osm","ref":"way/786379092"},
-      {"name":null,"center":[23.748347,37.872541],"radiusM":38.6,"source":"osm","ref":"way/168852130"}
+      {"name":null,"center":[23.748347,37.872541],"radiusM":38.6,"source":"osm","ref":"way/168852130"},
+      {"name":null,"center":[23.770174,37.85728],"radiusM":36.6,"source":"osm","ref":"way/213205505"},
+      {"name":null,"center":[23.767883,37.859873],"radiusM":31.1,"source":"osm","ref":"way/285265331"}
     ],
     "gn-262135": [
       {"name":"Αττικό Άλσος","center":[23.755904,38.00292],"radiusM":47.6,"source":"osm","ref":"relation/1741088"},
-      {"name":"Άλσος Ευελπίδων","center":[23.744857,37.994746],"radiusM":54.9,"source":"osm","ref":"way/27790074"},
-      {"name":"Λόφος Ελικώνος","center":[23.743266,38.008443],"radiusM":63.3,"source":"osm","ref":"way/224267185"}
+      {"name":"Λόφος Ελικώνος","center":[23.743266,38.008443],"radiusM":63.3,"source":"osm","ref":"way/224267185"},
+      {"name":"Άλσος Εθνικής Αντιστάσεως","center":[23.775426,38.015841],"radiusM":34.1,"source":"osm","ref":"way/366822380"},
+      {"name":"Λόφος του Παιδιού","center":[23.743539,38.012457],"radiusM":37.3,"source":"osm","ref":"way/935149271"},
+      {"name":"Κτήμα Δρακοπούλου","center":[23.736323,38.020274],"radiusM":31.9,"source":"osm","ref":"way/180431183"}
     ],
     "gn-262426": [],
     "gn-262719": [
@@ -333,14 +329,18 @@
       {"name":null,"center":[23.747287,37.875359],"radiusM":30.3,"source":"osm","ref":"way/168852132"},
       {"name":null,"center":[23.760453,37.885152],"radiusM":30.2,"source":"osm","ref":"way/45792839"},
       {"name":null,"center":[23.747755,37.877133],"radiusM":29.2,"source":"osm","ref":"way/168852131"},
-      {"name":null,"center":[23.747321,37.877771],"radiusM":31.2,"source":"osm","ref":"way/168852127"}
+      {"name":null,"center":[23.747321,37.877771],"radiusM":31.2,"source":"osm","ref":"way/168852127"},
+      {"name":"Πλατεία Άλσους Ελληνικού","center":[23.731539,37.878943],"radiusM":29.3,"source":"osm","ref":"way/18015767"},
+      {"name":"Πλατεία Βεργωτή","center":[23.735682,37.872123],"radiusM":34.3,"source":"osm","ref":"way/85068625"},
+      {"name":null,"center":[23.73473,37.872784],"radiusM":31.4,"source":"osm","ref":"way/85068623"}
     ],
     "gn-262752": [
       {"name":null,"center":[23.537141,38.041452],"radiusM":90.1,"source":"osm","ref":"way/1443190539"}
     ],
     "gn-263312": [
       {"name":"Άλσος Άρη Αλεξάνδρου","center":[23.747498,37.951377],"radiusM":45,"source":"osm","ref":"way/24984040"},
-      {"name":"Χαλικάκι","center":[23.752604,37.945313],"radiusM":43.4,"source":"osm","ref":"way/118077883"}
+      {"name":"Χαλικάκι","center":[23.752604,37.945313],"radiusM":43.4,"source":"osm","ref":"way/118077883"},
+      {"name":"Αμβροσίου Πλυτά","center":[23.740325,37.958665],"radiusM":36.9,"source":"osm","ref":"way/100988741"}
     ],
     "gn-263986": [
       {"name":"Πάρκο Ασυρμάτου","center":[23.722368,37.932069],"radiusM":62.1,"source":"osm","ref":"way/23215171"}
@@ -354,7 +354,15 @@
     ],
     "gn-264371": [
       {"name":"Λόφος Φιλοπάππου","center":[23.719461,37.967836],"radiusM":101,"source":"osm","ref":"way/31621183"},
-      {"name":"Πεδίον Άρεως","center":[23.736944,37.99293],"radiusM":191.9,"source":"osm","ref":"way/1566325327"}
+      {"name":"Πεδίον Άρεως","center":[23.736944,37.99293],"radiusM":191.9,"source":"osm","ref":"way/1566325327"},
+      {"name":"Άλσος Ευελπίδων","center":[23.743813,37.994114],"radiusM":77.8,"source":"osm","ref":"way/27790074"},
+      {"name":null,"center":[23.733143,37.96937],"radiusM":105.5,"source":"osm","ref":"way/400875302"},
+      {"name":"αρχαιολογικό πάρκο της Ακαδημίας Πλάτωνος (way/638684229)","center":[23.706921,37.992134],"radiusM":47.3,"source":"osm","ref":"way/638684229"},
+      {"name":null,"center":[23.705745,37.973916],"radiusM":69.2,"source":"osm","ref":"way/217627848"},
+      {"name":"Κήπος Ζαππείου","center":[23.734655,37.971447],"radiusM":59,"source":"osm","ref":"way/10973127"},
+      {"name":"Αρχαιολογικός Χώρος Κεραμεικού","center":[23.718205,37.978835],"radiusM":35.2,"source":"osm","ref":"relation/2903266"},
+      {"name":"αρχαιολογικό πάρκο της Ακαδημίας Πλάτωνος (way/31768277)","center":[23.706971,37.993583],"radiusM":54.8,"source":"osm","ref":"way/31768277"},
+      {"name":"Πάρκο Θησείου","center":[23.720145,37.975568],"radiusM":46.7,"source":"osm","ref":"way/31621664"}
     ],
     "gn-264445": [
       {"name":null,"center":[23.617168,38.061123],"radiusM":92.2,"source":"osm","ref":"way/408027899"},
@@ -378,7 +386,11 @@
       {"name":null,"center":[23.67707,38.078405],"radiusM":34.9,"source":"osm","ref":"way/371944084"},
       {"name":null,"center":[23.678794,38.078789],"radiusM":35,"source":"osm","ref":"way/446619502"}
     ],
-    "gn-265243": [],
+    "gn-265243": [
+      {"name":null,"center":[23.784419,38.040439],"radiusM":32.5,"source":"osm","ref":"way/1479164857"},
+      {"name":null,"center":[23.785247,38.040028],"radiusM":32.1,"source":"osm","ref":"way/1479164859"},
+      {"name":null,"center":[23.783467,38.040637],"radiusM":32.3,"source":"osm","ref":"way/1479164855"}
+    ],
     "gn-265252": [
       {"name":null,"center":[21.373722,37.798869],"radiusM":65.1,"source":"osm","ref":"way/803033140"}
     ],
@@ -390,18 +402,17 @@
     ],
     "gn-265500": [
       {"name":"Αλυκή (Αιγίου)","center":[22.105323,38.260251],"radiusM":190.6,"source":"osm","ref":"way/752309199"},
-      {"name":"Υδροβιότοπος Αλυκής","center":[22.10877,38.265712],"radiusM":33.1,"source":"osm","ref":"way/752324564"},
       {"name":null,"center":[22.09316,38.251069],"radiusM":30.8,"source":"osm","ref":"way/755602237"},
       {"name":"Πάρκο Υψηλών Αλωνίων","center":[22.083573,38.251338],"radiusM":31.7,"source":"osm","ref":"way/303037425"}
     ],
     "gn-265533": [
       {"name":"Μπαρουτάδικο","center":[23.677637,37.995608],"radiusM":103.4,"source":"osm","ref":"way/24220649"},
-      {"name":null,"center":[23.701404,37.978856],"radiusM":52.2,"source":"osm","ref":"way/449081724"},
-      {"name":"αρχαιολογικό πάρκο της Ακαδημίας Πλάτωνος (way/638684229)","center":[23.706923,37.992136],"radiusM":47.4,"source":"osm","ref":"way/638684229"},
+      {"name":null,"center":[23.701409,37.978857],"radiusM":52.1,"source":"osm","ref":"way/449081724"},
       {"name":"Πάρκο Ηρώων","center":[23.70056,37.972694],"radiusM":48.3,"source":"osm","ref":"way/217683499"},
-      {"name":null,"center":[23.705745,37.973916],"radiusM":69.2,"source":"osm","ref":"way/217627848"},
-      {"name":"αρχαιολογικό πάρκο της Ακαδημίας Πλάτωνος (way/31768277)","center":[23.706971,37.993583],"radiusM":54.9,"source":"osm","ref":"way/31768277"},
-      {"name":"Πάρκο Ρέντη","center":[23.680068,37.973846],"radiusM":41.4,"source":"osm","ref":"way/218546818"}
+      {"name":"Πάρκο Ρέντη","center":[23.680068,37.973846],"radiusM":41.4,"source":"osm","ref":"way/218546818"},
+      {"name":null,"center":[23.68986,37.969045],"radiusM":33.5,"source":"osm","ref":"way/404264714"},
+      {"name":null,"center":[23.700658,37.98983],"radiusM":37.1,"source":"osm","ref":"way/404266748"},
+      {"name":"Βοτανικός Κήπος","center":[23.705482,37.982648],"radiusM":38,"source":"osm","ref":"way/217328490"}
     ],
     "gn-265560": [
       {"name":"Δημοτικό Πάρκο Αγρινίου","center":[21.409405,38.632845],"radiusM":91.5,"source":"osm","ref":"way/89976200"},
@@ -446,11 +457,20 @@
     ],
     "gn-734077": [
       {"name":"Πάρκο ΧΑΝΘ","center":[22.950866,40.625703],"radiusM":50.3,"source":"osm","ref":"way/424777170"},
-      {"name":"Πεδίον του Άρεως","center":[22.955263,40.622771],"radiusM":28.5,"source":"osm","ref":"way/19803845"}
+      {"name":"Πεδίον του Άρεως","center":[22.955263,40.622771],"radiusM":28.5,"source":"osm","ref":"way/19803845"},
+      {"name":"Πλατεία Λευκού Πύργου","center":[22.94843,40.626012],"radiusM":40.1,"source":"osm","ref":"relation/6313622"},
+      {"name":"Ο Κήπος των Εποχών","center":[22.951912,40.614921],"radiusM":39.6,"source":"osm","ref":"way/255575648"},
+      {"name":"Ο κήπος του Αλεξάνδρου","center":[22.951054,40.623914],"radiusM":42.2,"source":"osm","ref":"way/424834086"},
+      {"name":"Ο Κήπος της Μεσογείου","center":[22.95148,40.612049],"radiusM":33.1,"source":"osm","ref":"way/255575642"},
+      {"name":"Πάρκο Κύριλλου και Μεθόδιου","center":[22.952558,40.611882],"radiusM":29.2,"source":"osm","ref":"way/644524582"},
+      {"name":null,"center":[22.967284,40.623765],"radiusM":37.5,"source":"osm","ref":"way/387656179"},
+      {"name":"Ποδηλατικό πάρκο","center":[22.952207,40.617163],"radiusM":39.6,"source":"osm","ref":"way/255575645"},
+      {"name":"Ο κήπος του απογευματινού ήλιου","center":[22.952327,40.619566],"radiusM":29,"source":"osm","ref":"way/19791318"}
     ],
     "gn-734150": [
       {"name":null,"center":[22.930877,40.679133],"radiusM":50.5,"source":"osm","ref":"way/270107108"},
-      {"name":null,"center":[22.939583,40.688165],"radiusM":30.9,"source":"osm","ref":"way/266220198"}
+      {"name":null,"center":[22.944646,40.678639],"radiusM":29.9,"source":"osm","ref":"way/309122185"},
+      {"name":null,"center":[22.938801,40.681054],"radiusM":31.7,"source":"osm","ref":"way/852544499"}
     ],
     "gn-734301": [
       {"name":"Κήποι του Πασά","center":[22.959728,40.638051],"radiusM":48.6,"source":"osm","ref":"way/19804211"},
@@ -480,7 +500,7 @@
       {"name":"Βυζαντινοί Νερόμυλοι","center":[22.964539,40.666593],"radiusM":47.9,"source":"osm","ref":"way/1232941486"},
       {"name":null,"center":[22.946681,40.670927],"radiusM":28.8,"source":"osm","ref":"way/204803642"},
       {"name":null,"center":[22.964559,40.671139],"radiusM":30.9,"source":"osm","ref":"way/1256004695"},
-      {"name":null,"center":[22.944646,40.678639],"radiusM":29.9,"source":"osm","ref":"way/309122185"}
+      {"name":null,"center":[22.963811,40.67159],"radiusM":32.2,"source":"osm","ref":"way/1256004694"}
     ],
     "gn-734643": [
       {"name":null,"center":[22.985682,40.604987],"radiusM":89.2,"source":"osm","ref":"way/520053438"},
@@ -565,7 +585,8 @@
       {"name":null,"center":[22.905023,40.649718],"radiusM":64.6,"source":"osm","ref":"way/340423845"},
       {"name":null,"center":[22.895214,40.685739],"radiusM":64,"source":"osm","ref":"way/19871284"},
       {"name":null,"center":[22.911598,40.691379],"radiusM":42.2,"source":"osm","ref":"way/303037297"},
-      {"name":null,"center":[22.919409,40.683193],"radiusM":37.9,"source":"osm","ref":"way/422614852"}
+      {"name":null,"center":[22.919409,40.683193],"radiusM":37.9,"source":"osm","ref":"way/422614852"},
+      {"name":null,"center":[22.917371,40.689687],"radiusM":42.6,"source":"osm","ref":"way/303037304"}
     ],
     "gn-736296": [
       {"name":null,"center":[22.963884,40.709571],"radiusM":98.6,"source":"osm","ref":"way/1252961671"},
@@ -575,7 +596,9 @@
       {"name":null,"center":[22.965478,40.703039],"radiusM":57.8,"source":"osm","ref":"way/1252961673"},
       {"name":null,"center":[22.956156,40.683814],"radiusM":59.2,"source":"osm","ref":"way/259658337"},
       {"name":null,"center":[22.955474,40.702188],"radiusM":42.3,"source":"osm","ref":"way/1441722447"},
-      {"name":null,"center":[22.933753,40.691496],"radiusM":35.7,"source":"osm","ref":"way/259658227"}
+      {"name":null,"center":[22.933753,40.691496],"radiusM":35.7,"source":"osm","ref":"way/259658227"},
+      {"name":null,"center":[22.965339,40.705821],"radiusM":40.6,"source":"osm","ref":"way/1252961674"},
+      {"name":null,"center":[22.939585,40.688166],"radiusM":30.9,"source":"osm","ref":"way/266220198"}
     ],
     "gn-736357": [
       {"name":"Σωτήρας","center":[22.049267,40.81821],"radiusM":690.4,"source":"osm","ref":"way/139733388"}
@@ -610,19 +633,16 @@
       {"name":"Χώρος Εθνικής Γλυπτοθήκης","center":[23.777859,37.986333],"radiusM":78.9,"source":"osm","ref":"way/489448988"},
       {"name":"Πάρκο Ελευθερίας","center":[23.752906,37.980044],"radiusM":60.5,"source":"osm","ref":"way/32297021"},
       {"name":null,"center":[23.774305,37.986175],"radiusM":48.5,"source":"osm","ref":"way/779450270"},
-      {"name":"Κήπος Βυζαντινού Μουσείου","center":[23.745256,37.974123],"radiusM":28.3,"source":"osm","ref":"way/1383879015"}
+      {"name":null,"center":[23.753193,37.981777],"radiusM":28.3,"source":"osm","ref":"way/286090620"}
     ],
     "gn-8358562": [
       {"name":null,"center":[23.789646,38.053513],"radiusM":36.7,"source":"osm","ref":"way/64882416"}
     ],
     "gn-8358563": [
-      {"name":"Πάρκο Αντώνης Τρίτσης","center":[23.72209,38.039069],"radiusM":211.7,"source":"osm","ref":"way/52042623"},
-      {"name":"Ιωνικό Κέντρο","center":[23.744236,38.033553],"radiusM":35.6,"source":"osm","ref":"way/742063206"},
-      {"name":"Κτήμα Δρακοπούλου","center":[23.736322,38.020274],"radiusM":31.9,"source":"osm","ref":"way/180431183"}
+      {"name":"Πάρκο Αντώνης Τρίτσης","center":[23.72209,38.039069],"radiusM":211.7,"source":"osm","ref":"way/52042623"}
     ],
     "gn-8478257": [
       {"name":"Village Park","center":[23.668739,37.975072],"radiusM":34.5,"source":"osm","ref":"relation/10254505"},
-      {"name":null,"center":[23.68986,37.969045],"radiusM":33.5,"source":"osm","ref":"way/404264714"},
       {"name":null,"center":[23.679458,37.969908],"radiusM":34.7,"source":"osm","ref":"way/217910011"}
     ],
     "gn-9034728": [
@@ -630,7 +650,9 @@
       {"name":"Ελικοδρόμιο","center":[22.930955,39.38408],"radiusM":58.9,"source":"osm","ref":"way/1058091493"},
       {"name":null,"center":[22.926106,39.386658],"radiusM":37,"source":"osm","ref":"way/210839408"},
       {"name":"Πάρκο Σιλό","center":[22.919056,39.374074],"radiusM":34,"source":"osm","ref":"way/612410374"},
-      {"name":null,"center":[22.905437,39.374403],"radiusM":34.3,"source":"osm","ref":"way/399507538"}
+      {"name":null,"center":[22.905437,39.374403],"radiusM":34.3,"source":"osm","ref":"way/399507538"},
+      {"name":null,"center":[22.9336,39.373421],"radiusM":28.4,"source":"osm","ref":"way/43710719"},
+      {"name":null,"center":[22.904205,39.37339],"radiusM":28.4,"source":"osm","ref":"way/399507539"}
     ]
   }
 }

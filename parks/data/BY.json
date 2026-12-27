@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "BY",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -62,7 +62,7 @@
     ],
     "gn-621713": [
       {"name":"Парк Перамогі","center":[26.420361,54.490528],"radiusM":47.2,"source":"osm","ref":"way/970696416"},
-      {"name":null,"center":[26.405213,54.479972],"radiusM":66.7,"source":"osm","ref":"way/37908081"},
+      {"name":null,"center":[26.40415,54.479843],"radiusM":42.3,"source":"osm","ref":"way/37908081"},
       {"name":null,"center":[26.367769,54.487223],"radiusM":35.1,"source":"osm","ref":"way/1485432051"},
       {"name":null,"center":[26.385095,54.484109],"radiusM":34,"source":"osm","ref":"way/294866306"},
       {"name":null,"center":[26.417832,54.478912],"radiusM":39.7,"source":"osm","ref":"way/37895587"},
@@ -162,7 +162,7 @@
       {"name":null,"center":[26.67906,53.243103],"radiusM":140,"source":"osm","ref":"way/1236865355"},
       {"name":null,"center":[26.697641,53.233687],"radiusM":123.7,"source":"osm","ref":"way/1237970514"},
       {"name":"Англійскі парк","center":[26.694416,53.220219],"radiusM":37.7,"source":"osm","ref":"relation/14560841"},
-      {"name":"Дэндралагічны сад","center":[26.680256,53.209308],"radiusM":54.7,"source":"osm","ref":"way/376871110"},
+      {"name":"Дэндралагічны сад","center":[26.680254,53.209312],"radiusM":54.4,"source":"osm","ref":"way/376871110"},
       {"name":null,"center":[26.686895,53.234324],"radiusM":55.2,"source":"osm","ref":"way/1237955672"},
       {"name":null,"center":[26.679884,53.215315],"radiusM":34.7,"source":"osm","ref":"way/291143539"},
       {"name":null,"center":[26.685435,53.219098],"radiusM":32.3,"source":"osm","ref":"relation/14560684"},
@@ -172,27 +172,26 @@
       {"name":null,"center":[28.573593,55.510279],"radiusM":38.6,"source":"osm","ref":"way/848191999"}
     ],
     "gn-624785": [
-      {"name":null,"center":[25.830408,53.600427],"radiusM":45,"source":"osm","ref":"way/1110359065"},
       {"name":null,"center":[25.827667,53.601622],"radiusM":72.6,"source":"osm","ref":"way/665896507"},
       {"name":null,"center":[25.806295,53.586412],"radiusM":39,"source":"osm","ref":"way/1491664172"},
-      {"name":null,"center":[25.829277,53.597676],"radiusM":41.5,"source":"osm","ref":"way/1197468531"},
+      {"name":null,"center":[25.82928,53.597675],"radiusM":41.5,"source":"osm","ref":"way/1197468531"},
       {"name":null,"center":[25.796935,53.5845],"radiusM":31.4,"source":"osm","ref":"way/1486762289"},
       {"name":null,"center":[25.840307,53.593383],"radiusM":29,"source":"osm","ref":"relation/14764875"},
       {"name":null,"center":[25.836807,53.6003],"radiusM":43.7,"source":"osm","ref":"way/1110042606"},
       {"name":null,"center":[25.852556,53.591907],"radiusM":35.6,"source":"osm","ref":"relation/15448399"},
-      {"name":null,"center":[25.832023,53.600899],"radiusM":33.8,"source":"osm","ref":"way/1109312225"},
       {"name":null,"center":[25.800456,53.589657],"radiusM":34.6,"source":"osm","ref":"way/1491664179"}
     ],
     "gn-625144": [
       {"name":"Біялагічны заказнік «Сціклева»","center":[27.7228,53.888013],"radiusM":77.2,"source":"osm","ref":"relation/5637029"},
       {"name":"Парк Перамогі","center":[27.538486,53.918554],"radiusM":129.9,"source":"osm","ref":"way/99881325"},
-      {"name":"Лошыцкі парк","center":[27.58188,53.858985],"radiusM":132.3,"source":"osm","ref":"relation/8433815"},
+      {"name":"Лошыцкі парк","center":[27.577087,53.854729],"radiusM":109.3,"source":"osm","ref":"relation/8433815"},
       {"name":"Батанічны сад","center":[27.615734,53.917256],"radiusM":90,"source":"osm","ref":"relation/222265"},
-      {"name":"Севастопальскі парк","center":[27.616387,53.943872],"radiusM":209.9,"source":"osm","ref":"relation/9577162"},
+      {"name":"Севастопальскі парк","center":[27.628769,53.937373],"radiusM":184.7,"source":"osm","ref":"relation/9577162"},
       {"name":"Парк Грэкавай","center":[27.603836,53.84501],"radiusM":119.9,"source":"osm","ref":"way/23973853"},
       {"name":"Парк Дружбы Народаў","center":[27.569657,53.93023],"radiusM":59.4,"source":"osm","ref":"relation/6661315"},
       {"name":"Парк Чалюскінцаў","center":[27.615732,53.918435],"radiusM":30.1,"source":"osm","ref":"relation/14531592"},
-      {"name":"Лесапарк Мядзвежына","center":[27.448159,53.890732],"radiusM":45.3,"source":"osm","ref":"relation/8975463"}
+      {"name":"Лесапарк Мядзвежына","center":[27.448159,53.890732],"radiusM":45.3,"source":"osm","ref":"relation/8975463"},
+      {"name":"Парк Уга Чавеса","center":[27.424638,53.920781],"radiusM":173.5,"source":"osm","ref":"relation/9084399"}
     ],
     "gn-625324": [
       {"name":null,"center":[29.223612,52.039172],"radiusM":51.4,"source":"osm","ref":"way/1299944158"},
@@ -230,7 +229,8 @@
       {"name":null,"center":[30.338123,53.895279],"radiusM":31.5,"source":"osm","ref":"relation/9637669"},
       {"name":null,"center":[30.366411,53.901797],"radiusM":30,"source":"osm","ref":"way/135626001"},
       {"name":"Задняпроўскі сквер","center":[30.331333,53.885011],"radiusM":59.3,"source":"osm","ref":"way/557068903"},
-      {"name":"Парк культуры і адпачынку імя М. Горкага","center":[30.327202,53.893728],"radiusM":60.7,"source":"osm","ref":"way/135506259"}
+      {"name":"Парк культуры і адпачынку імя М. Горкага","center":[30.327202,53.893728],"radiusM":60.7,"source":"osm","ref":"way/135506259"},
+      {"name":null,"center":[30.314454,53.8756],"radiusM":58.6,"source":"osm","ref":"way/285647107"}
     ],
     "gn-625743": [
       {"name":"Лепельскі парк","center":[28.690743,54.890396],"radiusM":62.6,"source":"osm","ref":"way/229063442"},
@@ -244,7 +244,7 @@
       {"name":"Лагойскі парк","center":[27.844693,54.207395],"radiusM":74.6,"source":"osm","ref":"relation/13021212"},
       {"name":null,"center":[27.870346,54.200811],"radiusM":104.6,"source":"osm","ref":"way/1019776521"},
       {"name":null,"center":[27.819484,54.20608],"radiusM":61.6,"source":"osm","ref":"way/1040346210"},
-      {"name":null,"center":[27.846035,54.220506],"radiusM":63.3,"source":"osm","ref":"way/51254998"},
+      {"name":null,"center":[27.846043,54.220507],"radiusM":63.4,"source":"osm","ref":"way/51254998"},
       {"name":null,"center":[27.878343,54.208532],"radiusM":30.4,"source":"osm","ref":"way/1019774763"},
       {"name":null,"center":[27.837458,54.19748],"radiusM":45.9,"source":"osm","ref":"way/900389837"},
       {"name":null,"center":[27.82288,54.207341],"radiusM":30,"source":"osm","ref":"way/1040346200"},
@@ -358,8 +358,8 @@
       {"name":null,"center":[23.678988,52.123179],"radiusM":32.9,"source":"osm","ref":"way/992664847"},
       {"name":null,"center":[23.709233,52.117264],"radiusM":132.2,"source":"osm","ref":"way/92219112"},
       {"name":null,"center":[23.6646,52.136946],"radiusM":52.5,"source":"osm","ref":"way/992722315"},
-      {"name":null,"center":[23.733601,52.078397],"radiusM":66.9,"source":"osm","ref":"way/868303044"},
-      {"name":null,"center":[23.69112,52.148897],"radiusM":57.1,"source":"osm","ref":"way/249203656"}
+      {"name":null,"center":[23.69112,52.148897],"radiusM":57.1,"source":"osm","ref":"way/249203656"},
+      {"name":null,"center":[23.773108,52.106755],"radiusM":39.4,"source":"osm","ref":"way/102290057"}
     ],
     "gn-630376": [
       {"name":"Гарадскі парк імя Горкага","center":[28.523263,54.218415],"radiusM":77,"source":"osm","ref":"way/156298292"},
@@ -400,7 +400,7 @@
       {"name":null,"center":[27.348087,53.768524],"radiusM":28.1,"source":"osm","ref":"way/211631184"}
     ],
     "gn-8247407": [
-      {"name":"Ландшафтны заказнік Прылепскі","center":[27.679748,54.015684],"radiusM":69.5,"source":"osm","ref":"way/619794136"},
+      {"name":"Ландшафтны заказнік Прылепскі","center":[27.715155,54.029103],"radiusM":61.9,"source":"osm","ref":"way/619794136"},
       {"name":"Парк адпачынку (Шпіталь)","center":[27.685019,54.001737],"radiusM":85.3,"source":"osm","ref":"way/579496318"},
       {"name":"Парк Здароўя","center":[27.692416,54.008472],"radiusM":40.6,"source":"osm","ref":"way/1340852867"},
       {"name":"Зялёны груд","center":[27.667103,54.003263],"radiusM":32.4,"source":"osm","ref":"way/505248449"},

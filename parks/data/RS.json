@@ -1,11 +1,11 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "RS",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
     "gn-3187297": [
       {"name":null,"center":[19.643817,45.56264],"radiusM":96.3,"source":"osm","ref":"relation/9394229"},
-      {"name":null,"center":[19.651539,45.579888],"radiusM":166,"source":"osm","ref":"relation/9394297"},
+      {"name":null,"center":[19.651717,45.579701],"radiusM":155.6,"source":"osm","ref":"relation/9394297"},
       {"name":null,"center":[19.611778,45.592669],"radiusM":87.2,"source":"osm","ref":"relation/9396647"},
       {"name":null,"center":[19.624911,45.583114],"radiusM":58.7,"source":"osm","ref":"relation/9396801"},
       {"name":null,"center":[19.637814,45.584279],"radiusM":127.5,"source":"osm","ref":"relation/9394370"},
@@ -106,13 +106,13 @@
       {"name":"Футошки парк","center":[19.827076,45.249971],"radiusM":72,"source":"osm","ref":"way/43646623"},
       {"name":null,"center":[19.819751,45.282157],"radiusM":32,"source":"osm","ref":"way/355174792"},
       {"name":null,"center":[19.833099,45.277061],"radiusM":29.2,"source":"osm","ref":"way/753981640"},
+      {"name":null,"center":[19.809293,45.257282],"radiusM":59.8,"source":"osm","ref":"way/1010194572"},
       {"name":null,"center":[19.802286,45.272021],"radiusM":79.1,"source":"osm","ref":"way/223668707"},
-      {"name":null,"center":[19.796858,45.249925],"radiusM":55.8,"source":"osm","ref":"way/356997262"},
-      {"name":null,"center":[19.846857,45.270814],"radiusM":37.5,"source":"osm","ref":"way/750737888"}
+      {"name":null,"center":[19.796858,45.249925],"radiusM":55.8,"source":"osm","ref":"way/356997262"}
     ],
     "gn-3196153": [
       {"name":"Парк код базена","center":[19.220635,44.53323],"radiusM":38.2,"source":"osm","ref":"way/977923593"},
-      {"name":"Шанац (way/112747338)","center":[19.230053,44.529652],"radiusM":36.1,"source":"osm","ref":"way/112747338"},
+      {"name":"Шанац","center":[19.230053,44.529652],"radiusM":36.1,"source":"osm","ref":"way/112747338"},
       {"name":"Трг Јована Цвијића","center":[19.22399,44.530947],"radiusM":32.9,"source":"osm","ref":"way/154238341"}
     ],
     "gn-3200802": [
@@ -125,7 +125,7 @@
       {"name":null,"center":[19.739388,45.235838],"radiusM":45.9,"source":"osm","ref":"way/335740691"},
       {"name":null,"center":[19.699615,45.221832],"radiusM":50.8,"source":"osm","ref":"relation/10339233"},
       {"name":null,"center":[19.691397,45.245682],"radiusM":59.2,"source":"osm","ref":"way/791902255"},
-      {"name":null,"center":[19.693097,45.233568],"radiusM":35.6,"source":"osm","ref":"relation/11017213"}
+      {"name":null,"center":[19.693057,45.23358],"radiusM":34.2,"source":"osm","ref":"relation/11017213"}
     ],
     "gn-3204672": [
       {"name":null,"center":[19.6386,45.827343],"radiusM":139.4,"source":"osm","ref":"way/828060652"},
@@ -151,7 +151,7 @@
       {"name":null,"center":[19.398116,45.228676],"radiusM":28.2,"source":"osm","ref":"way/1323429601"}
     ],
     "gn-3204793": [
-      {"name":"СРП Горње Подунавље","center":[18.951102,45.685113],"radiusM":66.7,"source":"osm","ref":"relation/9085639"},
+      {"name":"СРП Горње Подунавље","center":[18.969603,45.665002],"radiusM":50.6,"source":"osm","ref":"relation/9085639"},
       {"name":null,"center":[18.980212,45.673364],"radiusM":28.3,"source":"osm","ref":"way/307135278"}
     ],
     "gn-6619277": [
@@ -166,20 +166,21 @@
       {"name":null,"center":[20.39955,45.392704],"radiusM":53,"source":"osm","ref":"way/976024594"},
       {"name":null,"center":[20.367026,45.372219],"radiusM":80.3,"source":"osm","ref":"way/1086680013"},
       {"name":null,"center":[20.357547,45.388838],"radiusM":99.6,"source":"osm","ref":"way/1124828508"},
-      {"name":null,"center":[20.35773,45.365742],"radiusM":47.4,"source":"osm","ref":"way/1086680016"},
+      {"name":null,"center":[20.357735,45.365763],"radiusM":47.4,"source":"osm","ref":"way/1086680016"},
       {"name":null,"center":[20.410101,45.392559],"radiusM":83,"source":"osm","ref":"way/1159645570"},
       {"name":null,"center":[20.38846,45.368779],"radiusM":56.8,"source":"osm","ref":"way/964018009"}
     ],
     "gn-783920": [
       {"name":"ПИО Велико ратно острво","center":[20.42684,44.835605],"radiusM":125.1,"source":"osm","ref":"relation/17508544"},
-      {"name":"Блок 10","center":[20.422753,44.825603],"radiusM":107.3,"source":"osm","ref":"way/954702611"},
-      {"name":null,"center":[20.422375,44.82183],"radiusM":62.8,"source":"osm","ref":"way/197964005"},
       {"name":"Градски парк","center":[20.409594,44.841382],"radiusM":57.4,"source":"osm","ref":"way/302548473"},
       {"name":null,"center":[20.384195,44.873601],"radiusM":60.8,"source":"osm","ref":"way/292788539"},
       {"name":null,"center":[20.419653,44.832033],"radiusM":41.6,"source":"osm","ref":"way/402279844"},
       {"name":null,"center":[20.376767,44.827531],"radiusM":68.1,"source":"osm","ref":"way/907468314"},
       {"name":null,"center":[20.425237,44.839317],"radiusM":60.6,"source":"osm","ref":"relation/10315315"},
-      {"name":"Парк Јеловац","center":[20.393899,44.837665],"radiusM":42.3,"source":"osm","ref":"way/259278769"}
+      {"name":"Парк Јеловац","center":[20.393899,44.837665],"radiusM":42.3,"source":"osm","ref":"way/259278769"},
+      {"name":null,"center":[20.382169,44.821555],"radiusM":44.4,"source":"osm","ref":"way/907468315"},
+      {"name":null,"center":[20.379597,44.840717],"radiusM":56.6,"source":"osm","ref":"way/1313236210"},
+      {"name":null,"center":[20.373248,44.850597],"radiusM":41.6,"source":"osm","ref":"way/509486862"}
     ],
     "gn-784024": [
       {"name":"Спомен парк-шума „Краљевица”","center":[22.262012,43.89367],"radiusM":143.6,"source":"osm","ref":"way/1489286202"},
@@ -284,7 +285,7 @@
       {"name":"Народна башта","center":[20.656157,44.865574],"radiusM":144.3,"source":"osm","ref":"way/68321127"},
       {"name":null,"center":[20.658122,44.892425],"radiusM":90.9,"source":"osm","ref":"way/1363300647"},
       {"name":null,"center":[20.663089,44.861159],"radiusM":63.2,"source":"osm","ref":"way/1368362946"},
-      {"name":null,"center":[20.616661,44.87109],"radiusM":86.2,"source":"osm","ref":"way/1366593321"},
+      {"name":null,"center":[20.617143,44.871339],"radiusM":69.3,"source":"osm","ref":"way/1366593321"},
       {"name":null,"center":[20.658836,44.879045],"radiusM":66.7,"source":"osm","ref":"way/736539504"},
       {"name":null,"center":[20.633963,44.871304],"radiusM":42.4,"source":"osm","ref":"way/863898762"},
       {"name":"Барутана","center":[20.65918,44.866407],"radiusM":75.6,"source":"osm","ref":"way/68321074"},
@@ -316,7 +317,9 @@
       {"name":"Топчидерски парк","center":[20.441696,44.780518],"radiusM":48.4,"source":"osm","ref":"way/838831036"},
       {"name":"Савски кеј","center":[20.397127,44.796408],"radiusM":63.7,"source":"osm","ref":"way/207379449"},
       {"name":"ЗС Зимовалиште малог вранца","center":[20.408932,44.79799],"radiusM":37.2,"source":"osm","ref":"relation/15422617"},
-      {"name":"Блок 13","center":[20.434016,44.817968],"radiusM":92.8,"source":"osm","ref":"way/197964006"}
+      {"name":"Блок 13","center":[20.434016,44.817968],"radiusM":92.8,"source":"osm","ref":"way/197964006"},
+      {"name":null,"center":[20.410345,44.785989],"radiusM":75,"source":"osm","ref":"way/431464650"},
+      {"name":"Парк Републике Српске","center":[20.439729,44.804333],"radiusM":69.1,"source":"osm","ref":"way/23653994"}
     ],
     "gn-787615": [
       {"name":null,"center":[20.238304,44.945662],"radiusM":122.9,"source":"osm","ref":"way/1234569953"},
@@ -328,7 +331,7 @@
       {"name":null,"center":[20.235909,44.922271],"radiusM":40.1,"source":"osm","ref":"way/1282864292"},
       {"name":null,"center":[20.213183,44.934461],"radiusM":63.4,"source":"osm","ref":"way/1282864303"},
       {"name":null,"center":[20.199474,44.958274],"radiusM":50,"source":"osm","ref":"way/1283564802"},
-      {"name":null,"center":[20.206041,44.954077],"radiusM":37.9,"source":"osm","ref":"way/1283550077"}
+      {"name":null,"center":[20.20604,44.954077],"radiusM":37.9,"source":"osm","ref":"way/1283550077"}
     ],
     "gn-787657": [
       {"name":null,"center":[21.860753,43.337401],"radiusM":217.5,"source":"osm","ref":"way/549562882"},
@@ -360,7 +363,7 @@
       {"name":null,"center":[21.930678,43.018972],"radiusM":52.9,"source":"osm","ref":"way/881136860"}
     ],
     "gn-788771": [
-      {"name":"Градски парк (way/739553058)","center":[20.254408,44.379039],"radiusM":158.3,"source":"osm","ref":"way/739553058"},
+      {"name":"Градски парк","center":[20.254408,44.379039],"radiusM":158.3,"source":"osm","ref":"way/739553058"},
       {"name":null,"center":[20.276647,44.383452],"radiusM":92.8,"source":"osm","ref":"way/738705932"},
       {"name":null,"center":[20.254473,44.384506],"radiusM":51,"source":"osm","ref":"way/776819364"},
       {"name":"Паркић Горњи град","center":[20.271442,44.381334],"radiusM":50.8,"source":"osm","ref":"way/739542205"}
@@ -398,10 +401,11 @@
       {"name":null,"center":[20.92407,44.027531],"radiusM":102.2,"source":"osm","ref":"way/810614679"},
       {"name":"Илина вода","center":[20.94017,44.016646],"radiusM":84.8,"source":"osm","ref":"way/94701885"},
       {"name":null,"center":[20.881621,44.016239],"radiusM":37.4,"source":"osm","ref":"way/1048313448"},
-      {"name":null,"center":[20.889945,44.026431],"radiusM":64.1,"source":"osm","ref":"way/1362067452"}
+      {"name":null,"center":[20.889945,44.026431],"radiusM":64.1,"source":"osm","ref":"way/1362067452"},
+      {"name":null,"center":[20.891306,44.023276],"radiusM":65.1,"source":"osm","ref":"way/1362067441"}
     ],
     "gn-789518": [
-      {"name":null,"center":[20.463628,45.81419],"radiusM":92,"source":"osm","ref":"relation/14597773"},
+      {"name":null,"center":[20.463634,45.814191],"radiusM":91.8,"source":"osm","ref":"relation/14597773"},
       {"name":null,"center":[20.475409,45.814097],"radiusM":122.1,"source":"osm","ref":"way/1095916010"},
       {"name":null,"center":[20.469313,45.809046],"radiusM":111.8,"source":"osm","ref":"way/1095916021"},
       {"name":null,"center":[20.479878,45.850125],"radiusM":78.2,"source":"osm","ref":"way/1094430676"},
@@ -467,7 +471,11 @@
       {"name":"Спомен-парк Јајинци","center":[20.487968,44.731063],"radiusM":41.7,"source":"osm","ref":"way/482462319"},
       {"name":"Калемегдан","center":[20.448187,44.825401],"radiusM":131.7,"source":"osm","ref":"way/75119940"},
       {"name":null,"center":[20.55387,44.819146],"radiusM":107.8,"source":"osm","ref":"way/426017601"},
-      {"name":null,"center":[20.469249,44.737894],"radiusM":172.2,"source":"osm","ref":"way/420514497"}
+      {"name":null,"center":[20.469249,44.737894],"radiusM":172.2,"source":"osm","ref":"way/420514497"},
+      {"name":null,"center":[20.386683,44.769921],"radiusM":155.2,"source":"osm","ref":"way/425739235"},
+      {"name":"Краљевски комплекс","center":[20.45281,44.77081],"radiusM":67,"source":"osm","ref":"way/255495675"},
+      {"name":null,"center":[20.576565,44.824153],"radiusM":159.2,"source":"osm","ref":"way/1547161629"},
+      {"name":null,"center":[20.530326,44.764865],"radiusM":64.9,"source":"osm","ref":"relation/6746414"}
     ],
     "gn-792814": [
       {"name":null,"center":[20.05372,45.605107],"radiusM":92.5,"source":"osm","ref":"relation/10257290"},

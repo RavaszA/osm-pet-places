@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "CY",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -9,13 +9,12 @@
     "gn-146054": [
       {"name":"Presidential Park","center":[33.349166,35.157744],"radiusM":81.7,"source":"osm","ref":"relation/7244364"},
       {"name":"Πάρκο Αγίου Δημητρίου","center":[33.356015,35.153363],"radiusM":72.9,"source":"osm","ref":"way/493408631"},
-      {"name":"Eleon Leisure Park","center":[33.344759,35.164551],"radiusM":43.4,"source":"osm","ref":"way/835306519"},
       {"name":"Πάρκο Τάκη Ζεμπύλα","center":[33.342091,35.155796],"radiusM":42,"source":"osm","ref":"way/23607299"},
       {"name":"Πάρκο \"Χαράλαμπου & Ελισάβετ Παντελίδη\"","center":[33.32271,35.151385],"radiusM":35,"source":"osm","ref":"way/1111792343"}
     ],
     "gn-146189": [],
     "gn-146214": [
-      {"name":"Φάρος Κάτω Πάφου","center":[32.408498,34.76303],"radiusM":178.1,"source":"osm","ref":"relation/14980473"},
+      {"name":"Φάρος Κάτω Πάφου","center":[32.408504,34.763026],"radiusM":177.8,"source":"osm","ref":"relation/14980473"},
       {"name":null,"center":[32.440494,34.759993],"radiusM":43.4,"source":"osm","ref":"way/1071527153"},
       {"name":"Park of Colours","center":[32.4243,34.782015],"radiusM":59.1,"source":"osm","ref":"way/1185539777"},
       {"name":"Δασούδη","center":[32.433553,34.789244],"radiusM":31.9,"source":"osm","ref":"way/5671995"},
@@ -30,7 +29,11 @@
       {"name":null,"center":[33.355817,35.176008],"radiusM":38.7,"source":"osm","ref":"way/545226962"},
       {"name":"Δημοτικός Κήπος Λευκωσίας","center":[33.353826,35.173046],"radiusM":49,"source":"osm","ref":"way/22634563"},
       {"name":"Πάρκο Ακροπόλεως","center":[33.361277,35.146563],"radiusM":29.5,"source":"osm","ref":"relation/7244345"},
-      {"name":"Çağlayan Parkı","center":[33.367046,35.181755],"radiusM":35.3,"source":"osm","ref":"way/322104089"}
+      {"name":"Çağlayan Parkı","center":[33.367046,35.181755],"radiusM":35.3,"source":"osm","ref":"way/322104089"},
+      {"name":null,"center":[33.365396,35.182177],"radiusM":37.9,"source":"osm","ref":"way/435776364"},
+      {"name":null,"center":[33.370472,35.179428],"radiusM":32.7,"source":"osm","ref":"way/545214940"},
+      {"name":"Kızılbaş Parkı","center":[33.353706,35.200621],"radiusM":52,"source":"osm","ref":"way/893395994"},
+      {"name":"Yiğitler Burcu","center":[33.355804,35.174787],"radiusM":49.2,"source":"osm","ref":"way/435908945"}
     ],
     "gn-146286": [
       {"name":"Güzelyurt Festival Parkı","center":[33.000091,35.205017],"radiusM":30.4,"source":"osm","ref":"way/893395979"}
@@ -43,7 +46,7 @@
       {"name":null,"center":[33.052254,34.682292],"radiusM":35,"source":"osm","ref":"way/1445960309"}
     ],
     "gn-146400": [
-      {"name":"Αλυκές Λάρνακας","center":[33.603071,34.907125],"radiusM":233.4,"source":"osm","ref":"relation/14980477"},
+      {"name":"Αλυκές Λάρνακας","center":[33.602454,34.906286],"radiusM":177.4,"source":"osm","ref":"relation/14980477"},
       {"name":"Pattihio Forest Park","center":[33.624899,34.907341],"radiusM":106.2,"source":"osm","ref":"way/21164138"},
       {"name":"Στάδιο Αντώνης Παπαδόπουλος Ανόρθωσις Αμμοχώστου","center":[33.620739,34.937446],"radiusM":61.7,"source":"osm","ref":"way/1106949959"},
       {"name":"Muncipal Park \"Salina\"","center":[33.624847,34.915519],"radiusM":36.1,"source":"osm","ref":"way/24717095"},
@@ -75,7 +78,7 @@
       {"name":null,"center":[33.403399,35.146923],"radiusM":77.2,"source":"osm","ref":"way/1539947790"},
       {"name":null,"center":[33.40552,35.146158],"radiusM":34,"source":"osm","ref":"way/1539947791"},
       {"name":"Spyros Kyprianou Park","center":[33.383205,35.155575],"radiusM":50.1,"source":"osm","ref":"way/491383869"},
-      {"name":null,"center":[33.395025,35.16569],"radiusM":31.4,"source":"osm","ref":"way/730779839"},
+      {"name":null,"center":[33.395023,35.165691],"radiusM":31.4,"source":"osm","ref":"way/730779839"},
       {"name":null,"center":[33.372518,35.158185],"radiusM":34.7,"source":"osm","ref":"way/227689610"}
     ],
     "gn-146638": [

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "SI",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -88,14 +88,10 @@
       {"name":null,"center":[14.382329,46.249344],"radiusM":44.8,"source":"osm","ref":"relation/6681495"}
     ],
     "gn-3197753": [
-      {"name":"Naravni rezervat Škocjanski zatok / Riserva naturale di Val Stagnon","center":[13.758409,45.54879],"radiusM":217.3,"source":"osm","ref":"way/172851630"},
+      {"name":"Naravni rezervat Škocjanski zatok / Riserva naturale di Val Stagnon","center":[13.760734,45.548886],"radiusM":54.9,"source":"osm","ref":"way/172851630"},
       {"name":null,"center":[13.750929,45.529218],"radiusM":95.1,"source":"osm","ref":"relation/5280124"},
       {"name":"Park Bonifika / Parco Bonifica","center":[13.722816,45.544339],"radiusM":44.1,"source":"osm","ref":"way/648080223"},
-      {"name":null,"center":[13.760732,45.548883],"radiusM":69.9,"source":"osm","ref":"way/388765836"},
       {"name":null,"center":[13.738403,45.545376],"radiusM":60.3,"source":"osm","ref":"way/200132966"},
-      {"name":null,"center":[13.758094,45.547069],"radiusM":43,"source":"osm","ref":"way/388765673"},
-      {"name":null,"center":[13.758763,45.547542],"radiusM":28.2,"source":"osm","ref":"way/388765646"},
-      {"name":null,"center":[13.757774,45.546311],"radiusM":29,"source":"osm","ref":"way/388765611"},
       {"name":null,"center":[13.724736,45.54092],"radiusM":29.7,"source":"osm","ref":"way/194474088"},
       {"name":null,"center":[13.710056,45.535525],"radiusM":28.3,"source":"osm","ref":"way/353678185"}
     ],

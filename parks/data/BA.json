@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "BA",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -61,7 +61,10 @@
       {"name":null,"center":[18.357788,43.872722],"radiusM":121.8,"source":"osm","ref":"way/183936748"},
       {"name":null,"center":[18.327729,43.874645],"radiusM":111.2,"source":"osm","ref":"relation/11654880"},
       {"name":"Zaštićeni pejzaž Trebević","center":[18.438037,43.842023],"radiusM":29.3,"source":"osm","ref":"relation/11480177"},
-      {"name":"Gornje Telalovo polje","center":[18.306987,43.862672],"radiusM":116.4,"source":"osm","ref":"way/380959323"}
+      {"name":"Gornje Telalovo polje","center":[18.306987,43.862672],"radiusM":116.4,"source":"osm","ref":"way/380959323"},
+      {"name":null,"center":[18.337581,43.872955],"radiusM":140,"source":"osm","ref":"relation/11654883"},
+      {"name":null,"center":[18.284963,43.864527],"radiusM":193.3,"source":"osm","ref":"way/537930479"},
+      {"name":null,"center":[18.292661,43.864005],"radiusM":209.3,"source":"osm","ref":"way/537930477"}
     ],
     "gn-3192409": [
       {"name":null,"center":[16.736133,44.992013],"radiusM":148.6,"source":"osm","ref":"way/105645595"},
@@ -106,7 +109,8 @@
       {"name":null,"center":[18.306139,43.826064],"radiusM":73.1,"source":"osm","ref":"way/28784475"},
       {"name":null,"center":[18.324336,43.820354],"radiusM":51.7,"source":"osm","ref":"relation/11668418"},
       {"name":null,"center":[18.292165,43.836131],"radiusM":75.8,"source":"osm","ref":"way/835888373"},
-      {"name":null,"center":[18.30614,43.841725],"radiusM":47,"source":"osm","ref":"way/835693166"}
+      {"name":null,"center":[18.30614,43.841725],"radiusM":47,"source":"osm","ref":"way/835693166"},
+      {"name":null,"center":[18.318713,43.830309],"radiusM":56.7,"source":"osm","ref":"way/221321157"}
     ],
     "gn-3199744": [
       {"name":null,"center":[18.424196,44.877495],"radiusM":28.6,"source":"osm","ref":"way/438440350"},

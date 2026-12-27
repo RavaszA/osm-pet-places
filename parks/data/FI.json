@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "FI",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -28,7 +28,7 @@
       {"name":null,"center":[24.531234,64.07756],"radiusM":30.3,"source":"osm","ref":"way/1301136132"}
     ],
     "gn-631707": [
-      {"name":null,"center":[24.309265,60.417123],"radiusM":68.2,"source":"osm","ref":"way/77594576"},
+      {"name":null,"center":[24.309404,60.417049],"radiusM":63.5,"source":"osm","ref":"way/77594576"},
       {"name":null,"center":[24.314814,60.3967],"radiusM":39.9,"source":"osm","ref":"way/1071027219"},
       {"name":"Vihdin kirkonkylän lähiliikunta-alue","center":[24.319376,60.414152],"radiusM":71,"source":"osm","ref":"way/860823616"},
       {"name":null,"center":[24.347602,60.413334],"radiusM":52.9,"source":"osm","ref":"way/75609763"},
@@ -40,7 +40,6 @@
       {"name":null,"center":[24.317155,60.406168],"radiusM":33.3,"source":"osm","ref":"way/1071027205"}
     ],
     "gn-632370": [
-      {"name":"Ruokojärvi-Mula","center":[27.848294,62.299197],"radiusM":108.8,"source":"osm","ref":"relation/18212365"},
       {"name":"Kisapuiston Keskuskenttä","center":[27.855645,62.322724],"radiusM":71.9,"source":"osm","ref":"way/607638708"},
       {"name":"Hertunrannan rantapuisto","center":[27.878427,62.314769],"radiusM":31.4,"source":"osm","ref":"relation/14168959"},
       {"name":"Varkaus Ski Center","center":[27.849705,62.334037],"radiusM":45.3,"source":"osm","ref":"way/152178851"},
@@ -49,7 +48,8 @@
       {"name":"Itsenäisyydenpuisto (way/559701482)","center":[27.884707,62.312437],"radiusM":42.5,"source":"osm","ref":"way/559701482"},
       {"name":"Itsenäisyydenpuisto (way/559701483)","center":[27.883104,62.314637],"radiusM":29.4,"source":"osm","ref":"way/559701483"},
       {"name":"Hanhenkaulan puisto","center":[27.836078,62.304777],"radiusM":35.2,"source":"osm","ref":"way/531704621"},
-      {"name":null,"center":[27.912755,62.303981],"radiusM":31.8,"source":"osm","ref":"way/53220251"}
+      {"name":null,"center":[27.912755,62.303981],"radiusM":31.8,"source":"osm","ref":"way/53220251"},
+      {"name":null,"center":[27.891051,62.312906],"radiusM":40.3,"source":"osm","ref":"way/1321907430"}
     ],
     "gn-632453": [
       {"name":"Simonkylänpuisto","center":[25.030718,60.319422],"radiusM":96.3,"source":"osm","ref":"way/1092022801"},
@@ -71,7 +71,9 @@
       {"name":null,"center":[22.930085,61.335246],"radiusM":31.5,"source":"osm","ref":"relation/17733214"},
       {"name":null,"center":[22.885793,61.335329],"radiusM":34.8,"source":"osm","ref":"way/1285266423"},
       {"name":null,"center":[22.92058,61.330989],"radiusM":31.2,"source":"osm","ref":"way/1280563513"},
-      {"name":null,"center":[22.871405,61.320403],"radiusM":47.6,"source":"osm","ref":"way/1284859078"}
+      {"name":null,"center":[22.871405,61.320403],"radiusM":47.6,"source":"osm","ref":"way/1284859078"},
+      {"name":null,"center":[22.867047,61.319436],"radiusM":33.8,"source":"osm","ref":"way/1284859076"},
+      {"name":null,"center":[22.91866,61.323152],"radiusM":47.4,"source":"osm","ref":"way/1280563493"}
     ],
     "gn-632672": [
       {"name":"Kerhomajan urheilupuisto","center":[24.037472,61.27446],"radiusM":171.7,"source":"osm","ref":"way/553212247"},
@@ -86,25 +88,28 @@
       {"name":null,"center":[24.03591,61.270562],"radiusM":46.9,"source":"osm","ref":"way/938287259"}
     ],
     "gn-632978": [
-      {"name":"Onkilahdenpuisto","center":[21.603891,63.106592],"radiusM":55.2,"source":"osm","ref":"way/4535283"},
+      {"name":"Onkilahdenpuisto","center":[21.603715,63.106574],"radiusM":48.4,"source":"osm","ref":"way/4535283"},
       {"name":"Tiklaspuisto","center":[21.62159,63.104903],"radiusM":47,"source":"osm","ref":"relation/9995647"},
-      {"name":"Kustaanlinnanpuisto","center":[21.62046,63.081996],"radiusM":48.1,"source":"osm","ref":"way/304833222"},
+      {"name":"Kustaanlinnanpuisto","center":[21.620984,63.08197],"radiusM":47.3,"source":"osm","ref":"way/304833222"},
       {"name":"Arboretum","center":[21.64263,63.088977],"radiusM":46.8,"source":"osm","ref":"way/22901005"},
-      {"name":"Laivapuisto","center":[21.611727,63.106119],"radiusM":57.6,"source":"osm","ref":"way/21864847"},
+      {"name":"Laivapuisto","center":[21.611925,63.106073],"radiusM":53.4,"source":"osm","ref":"way/21864847"},
       {"name":null,"center":[21.653912,63.085753],"radiusM":47.1,"source":"osm","ref":"way/720535097"},
-      {"name":"Hietasaari","center":[21.595527,63.095072],"radiusM":66.6,"source":"osm","ref":"way/4580560"},
+      {"name":"Hietasaari","center":[21.595547,63.094944],"radiusM":60.3,"source":"osm","ref":"way/4580560"},
       {"name":null,"center":[21.65902,63.095814],"radiusM":62,"source":"osm","ref":"relation/1325389"},
-      {"name":"Hovioikeudenpuisto","center":[21.603125,63.093508],"radiusM":41,"source":"osm","ref":"way/19753258"}
+      {"name":"Hovioikeudenpuisto","center":[21.603649,63.093593],"radiusM":39.9,"source":"osm","ref":"way/19753258"},
+      {"name":"Tamronpuisto","center":[21.629998,63.101224],"radiusM":29.2,"source":"osm","ref":"way/1347051178"}
     ],
     "gn-633591": [
       {"name":null,"center":[25.059118,60.415004],"radiusM":81.1,"source":"osm","ref":"way/25549021"},
       {"name":null,"center":[25.008027,60.413233],"radiusM":93.1,"source":"osm","ref":"way/125082416"},
       {"name":"Rykmentinpuisto","center":[25.045583,60.395006],"radiusM":39.5,"source":"osm","ref":"way/738511509"},
       {"name":"Puustellinniitty","center":[25.044143,60.400035],"radiusM":38.6,"source":"osm","ref":"way/1182935603"},
-      {"name":"Sarvikallio","center":[25.036169,60.425773],"radiusM":43.3,"source":"osm","ref":"relation/1438169"},
+      {"name":"Sarvikallio","center":[25.036112,60.425803],"radiusM":40.2,"source":"osm","ref":"relation/1438169"},
       {"name":null,"center":[25.046525,60.420463],"radiusM":54.5,"source":"osm","ref":"way/353947796"},
       {"name":"Fjällbo","center":[25.043495,60.423024],"radiusM":38.2,"source":"osm","ref":"way/662177682"},
-      {"name":"Kaukjärvenranta","center":[25.035333,60.412582],"radiusM":50.4,"source":"osm","ref":"way/254756649"}
+      {"name":"Kaukjärvenranta","center":[25.035333,60.412582],"radiusM":50.4,"source":"osm","ref":"way/254756649"},
+      {"name":null,"center":[25.023392,60.418822],"radiusM":31,"source":"osm","ref":"way/1339297615"},
+      {"name":"Tuuliviirinpuisto","center":[25.036002,60.409374],"radiusM":28.7,"source":"osm","ref":"way/214722456"}
     ],
     "gn-633679": [
       {"name":"Luolavuorenpuisto","center":[22.285678,60.42742],"radiusM":155.3,"source":"osm","ref":"way/401254664"},
@@ -143,7 +148,6 @@
       {"name":"Liisanpuisto","center":[23.791434,61.499085],"radiusM":57.6,"source":"osm","ref":"relation/1422372"}
     ],
     "gn-636947": [
-      {"name":null,"center":[27.630541,63.088403],"radiusM":33.4,"source":"osm","ref":"way/778673046"},
       {"name":"Ahmon urheilualue","center":[27.653953,63.080033],"radiusM":73.3,"source":"osm","ref":"way/866539146"},
       {"name":"Kuilun monttu","center":[27.654322,63.071246],"radiusM":34.9,"source":"osm","ref":"relation/19418298"},
       {"name":null,"center":[27.632396,63.083138],"radiusM":32.5,"source":"osm","ref":"way/1499735846"},
@@ -182,7 +186,7 @@
     "gn-637948": [
       {"name":"Kalkkimäenpuisto","center":[23.175133,60.39524],"radiusM":154.2,"source":"osm","ref":"way/612299856"},
       {"name":"Linkkitorninpuisto","center":[23.175786,60.386234],"radiusM":162.8,"source":"osm","ref":"way/612299855"},
-      {"name":"Kyntömiehenpuisto (way/562739367)","center":[23.147846,60.395738],"radiusM":60.7,"source":"osm","ref":"way/562739367"},
+      {"name":"Kyntömiehenpuisto","center":[23.147846,60.395738],"radiusM":60.7,"source":"osm","ref":"way/562739367"},
       {"name":"Tiilitehtaanpuisto","center":[23.142235,60.395995],"radiusM":43.1,"source":"osm","ref":"way/40814642"},
       {"name":"Joenkouranpuisto","center":[23.101053,60.369712],"radiusM":45.2,"source":"osm","ref":"way/559475622"},
       {"name":"Kokkomäenpuisto (way/567177849)","center":[23.108372,60.39473],"radiusM":44.6,"source":"osm","ref":"way/567177849"},
@@ -228,40 +232,40 @@
       {"name":"Parpansali","center":[21.499626,61.12736],"radiusM":31.5,"source":"osm","ref":"way/756279999"}
     ],
     "gn-639853": [
-      {"name":"Ramsholmens naturskyddsområde","center":[23.432074,59.96269],"radiusM":113.3,"source":"osm","ref":"relation/16991350"},
-      {"name":null,"center":[23.399203,59.970065],"radiusM":183.7,"source":"osm","ref":"way/631288582"},
-      {"name":null,"center":[23.475786,59.979724],"radiusM":34.1,"source":"osm","ref":"way/823736300"},
       {"name":null,"center":[23.474291,59.98172],"radiusM":56,"source":"osm","ref":"way/823857749"},
-      {"name":null,"center":[23.44654,59.995397],"radiusM":33.1,"source":"osm","ref":"way/799408050"},
+      {"name":null,"center":[23.446375,59.995466],"radiusM":29.6,"source":"osm","ref":"way/799408050"},
       {"name":null,"center":[23.408556,59.990898],"radiusM":53.7,"source":"osm","ref":"way/799795413"},
       {"name":"Skepparträdgården","center":[23.438023,59.972772],"radiusM":39.8,"source":"osm","ref":"way/237856995"},
       {"name":"Seminarieparken","center":[23.448689,59.975205],"radiusM":33.8,"source":"osm","ref":"way/823572715"},
       {"name":"Kvarnbacken","center":[23.442854,59.975722],"radiusM":31,"source":"osm","ref":"way/237866664"},
-      {"name":"Stallörsparken","center":[23.4317,59.975333],"radiusM":34.6,"source":"osm","ref":"way/25788412"}
+      {"name":"Stallörsparken","center":[23.4317,59.975333],"radiusM":34.6,"source":"osm","ref":"way/25788412"},
+      {"name":null,"center":[23.407669,59.99213],"radiusM":29,"source":"osm","ref":"way/799795412"},
+      {"name":null,"center":[23.468363,59.97134],"radiusM":30.3,"source":"osm","ref":"way/796561545"},
+      {"name":null,"center":[23.417695,59.982697],"radiusM":31.1,"source":"osm","ref":"way/799785768"}
     ],
     "gn-640124": [
       {"name":"Kuuanpuisto","center":[22.140199,60.492092],"radiusM":29.7,"source":"osm","ref":"relation/9418728"},
-      {"name":"Rantapuisto","center":[22.127002,60.472996],"radiusM":91.6,"source":"osm","ref":"way/534322649"},
+      {"name":"Rantapuisto","center":[22.127137,60.473024],"radiusM":83.8,"source":"osm","ref":"way/534322649"},
       {"name":null,"center":[22.160074,60.49225],"radiusM":47.6,"source":"osm","ref":"way/413522150"},
       {"name":"Petäsmäenpuisto","center":[22.135414,60.504119],"radiusM":35.5,"source":"osm","ref":"way/534294420"},
       {"name":"Keskuspuisto","center":[22.160742,60.491201],"radiusM":44.1,"source":"osm","ref":"way/670990512"},
-      {"name":"Lumparlanpuisto","center":[22.16119,60.483086],"radiusM":29.6,"source":"osm","ref":"way/414456922"},
+      {"name":"Lumparlanpuisto","center":[22.161192,60.483086],"radiusM":29.6,"source":"osm","ref":"relation/23149176"},
       {"name":"Suvituulenpuisto","center":[22.205233,60.477785],"radiusM":33.5,"source":"osm","ref":"way/495046717"},
       {"name":null,"center":[22.147227,60.506834],"radiusM":61.3,"source":"osm","ref":"way/515821802"},
       {"name":null,"center":[22.207044,60.480991],"radiusM":41.7,"source":"osm","ref":"way/507985174"},
       {"name":null,"center":[22.143818,60.500943],"radiusM":36.1,"source":"osm","ref":"way/417643016"}
     ],
     "gn-640276": [
-      {"name":"Raahen saariston suojelualue","center":[24.434237,64.704279],"radiusM":164.5,"source":"osm","ref":"way/1317847902"},
-      {"name":null,"center":[24.462314,64.690351],"radiusM":90.9,"source":"osm","ref":"relation/19317229"},
+      {"name":null,"center":[24.462071,64.690433],"radiusM":89.3,"source":"osm","ref":"relation/19317229"},
       {"name":null,"center":[24.474367,64.67481],"radiusM":71.9,"source":"osm","ref":"way/97229073"},
-      {"name":"Rantapuisto","center":[24.469458,64.685532],"radiusM":50.9,"source":"osm","ref":"way/868670628"},
+      {"name":"Rantapuisto","center":[24.469605,64.685478],"radiusM":45.8,"source":"osm","ref":"way/868670628"},
       {"name":"Kyöpelinvuorenpuisto","center":[24.505541,64.691633],"radiusM":52.1,"source":"osm","ref":"way/97546767"},
-      {"name":"Pikkulahden ranta","center":[24.47132,64.688987],"radiusM":29,"source":"osm","ref":"relation/11867013"},
+      {"name":"Pikkulahden ranta","center":[24.471305,64.688987],"radiusM":29,"source":"osm","ref":"relation/11867013"},
       {"name":null,"center":[24.508173,64.697007],"radiusM":39.8,"source":"osm","ref":"way/97661779"},
-      {"name":null,"center":[24.460689,64.68726],"radiusM":45.5,"source":"osm","ref":"way/97940234"},
+      {"name":null,"center":[24.460689,64.687259],"radiusM":45.6,"source":"osm","ref":"way/97940234"},
       {"name":null,"center":[24.483921,64.661316],"radiusM":51.5,"source":"osm","ref":"relation/18197054"},
-      {"name":"Velkaperänpuisto","center":[24.465662,64.678585],"radiusM":39.2,"source":"osm","ref":"way/868838667"}
+      {"name":"Velkaperänpuisto","center":[24.465662,64.678585],"radiusM":39.2,"source":"osm","ref":"way/868838667"},
+      {"name":"Pikiruukinpuisto","center":[24.46514,64.681985],"radiusM":35,"source":"osm","ref":"relation/11865167"}
     ],
     "gn-640999": [
       {"name":null,"center":[21.789781,61.46262],"radiusM":198,"source":"osm","ref":"relation/7615635"},
@@ -308,7 +312,7 @@
       {"name":"Heinätunturi","center":[25.45011,64.99947],"radiusM":72.3,"source":"osm","ref":"relation/9631014"},
       {"name":"Einonpuisto","center":[25.448577,65.005361],"radiusM":28.4,"source":"osm","ref":"way/886139523"},
       {"name":"Pikkukangas","center":[25.498939,65.010878],"radiusM":46.8,"source":"osm","ref":"way/30617012"},
-      {"name":null,"center":[25.458625,65.02152],"radiusM":46.3,"source":"osm","ref":"way/548970029"},
+      {"name":null,"center":[25.458619,65.021524],"radiusM":46.3,"source":"osm","ref":"way/548970029"},
       {"name":"Kiskopuisto","center":[25.484003,64.995759],"radiusM":63,"source":"osm","ref":"relation/11166295"}
     ],
     "gn-643644": [
@@ -335,7 +339,7 @@
       {"name":null,"center":[24.800784,60.466484],"radiusM":38.2,"source":"osm","ref":"way/1113395920"}
     ],
     "gn-644450": [
-      {"name":"Penttilänpuisto","center":[23.523283,61.483716],"radiusM":111.8,"source":"osm","ref":"way/37426521"},
+      {"name":"Penttilänpuisto","center":[23.524693,61.484072],"radiusM":95.2,"source":"osm","ref":"way/37426521"},
       {"name":"Nokian Arboretum","center":[23.530541,61.481011],"radiusM":51.6,"source":"osm","ref":"way/90657041"},
       {"name":"Poutunpuisto","center":[23.512414,61.479725],"radiusM":38.6,"source":"osm","ref":"way/9652526"},
       {"name":"Nurmiahde (way/96631289)","center":[23.491661,61.455066],"radiusM":53.6,"source":"osm","ref":"way/96631289"},
@@ -344,12 +348,12 @@
       {"name":"Nurmiahde (way/332527548)","center":[23.488057,61.454802],"radiusM":39.9,"source":"osm","ref":"way/332527548"},
       {"name":null,"center":[23.526301,61.468396],"radiusM":46.9,"source":"osm","ref":"way/670918320"},
       {"name":null,"center":[23.528702,61.471097],"radiusM":40.2,"source":"osm","ref":"way/335416150"},
-      {"name":null,"center":[23.521378,61.483609],"radiusM":33.7,"source":"osm","ref":"relation/18692638"}
+      {"name":null,"center":[23.521378,61.483608],"radiusM":33.8,"source":"osm","ref":"relation/18692638"}
     ],
     "gn-645211": [
-      {"name":null,"center":[22.037808,60.465528],"radiusM":52.3,"source":"osm","ref":"way/540349496"},
+      {"name":null,"center":[22.036571,60.464902],"radiusM":48.2,"source":"osm","ref":"way/540349496"},
       {"name":"Isotalonpuisto","center":[22.054435,60.489428],"radiusM":48,"source":"osm","ref":"way/482808929"},
-      {"name":"Kirkkopuisto","center":[22.015317,60.471433],"radiusM":66.5,"source":"osm","ref":"way/541145195"},
+      {"name":"Kirkkopuisto","center":[22.015322,60.471433],"radiusM":66.5,"source":"osm","ref":"way/541145195"},
       {"name":"Lakkamanpuisto","center":[22.0029,60.451958],"radiusM":38.8,"source":"osm","ref":"way/784099165"},
       {"name":null,"center":[22.057103,60.461327],"radiusM":108.3,"source":"osm","ref":"way/1419230389"},
       {"name":"Käenojanpuisto","center":[22.061219,60.474424],"radiusM":28.5,"source":"osm","ref":"way/690148414"},
@@ -415,7 +419,6 @@
       {"name":null,"center":[22.44568,60.500105],"radiusM":28.2,"source":"osm","ref":"way/724503511"}
     ],
     "gn-648366": [
-      {"name":"Ahtialanjärven luonnonsuojelualue","center":[23.790503,61.315973],"radiusM":35.3,"source":"osm","ref":"way/1207194060"},
       {"name":"Halkolan liikuntapuisto","center":[23.759251,61.310383],"radiusM":30.1,"source":"osm","ref":"way/1123099685"},
       {"name":null,"center":[23.761035,61.301812],"radiusM":39.3,"source":"osm","ref":"way/1249078712"},
       {"name":null,"center":[23.770815,61.31986],"radiusM":36.4,"source":"osm","ref":"way/529512345"},
@@ -432,7 +435,18 @@
       {"name":null,"center":[25.933293,62.428395],"radiusM":59.5,"source":"osm","ref":"way/911229643"},
       {"name":null,"center":[25.938166,62.424758],"radiusM":32.5,"source":"osm","ref":"way/931026634"}
     ],
-    "gn-648900": [],
+    "gn-648900": [
+      {"name":null,"center":[28.158374,61.045978],"radiusM":117.1,"source":"osm","ref":"way/1257177786"},
+      {"name":null,"center":[28.152967,61.045352],"radiusM":65.5,"source":"osm","ref":"way/1257177785"},
+      {"name":null,"center":[28.184759,61.06693],"radiusM":35.8,"source":"osm","ref":"way/428801094"},
+      {"name":null,"center":[28.149524,61.043425],"radiusM":56.3,"source":"osm","ref":"way/1257177783"},
+      {"name":"Pusupuisto","center":[28.182697,61.062884],"radiusM":56.2,"source":"osm","ref":"way/26255050"},
+      {"name":null,"center":[28.178868,61.067903],"radiusM":41.2,"source":"osm","ref":"way/353156015"},
+      {"name":null,"center":[28.209595,61.060575],"radiusM":40.2,"source":"osm","ref":"way/145181351"},
+      {"name":null,"center":[28.171132,61.074357],"radiusM":48.3,"source":"osm","ref":"relation/77324"},
+      {"name":null,"center":[28.175315,61.051075],"radiusM":52.2,"source":"osm","ref":"way/359872083"},
+      {"name":null,"center":[28.153221,61.043431],"radiusM":35,"source":"osm","ref":"way/1257156680"}
+    ],
     "gn-649360": [
       {"name":"Launeen perhepuisto","center":[25.64644,60.97068],"radiusM":86.8,"source":"osm","ref":"relation/557859"},
       {"name":"Pikku-Vesijärvenpuisto","center":[25.642936,60.988183],"radiusM":34.3,"source":"osm","ref":"relation/361568"},
@@ -482,8 +496,7 @@
       {"name":null,"center":[27.682546,62.882327],"radiusM":32.3,"source":"osm","ref":"way/114452967"}
     ],
     "gn-650859": [
-      {"name":null,"center":[26.686162,60.888804],"radiusM":35,"source":"osm","ref":"way/207693620"},
-      {"name":"Haanojanpuisto (way/128635115)","center":[26.704741,60.852511],"radiusM":45.6,"source":"osm","ref":"way/128635115"},
+      {"name":"Haanojanpuisto","center":[26.704741,60.852511],"radiusM":45.6,"source":"osm","ref":"way/128635115"},
       {"name":"Urheilupuisto","center":[26.712145,60.873535],"radiusM":36.9,"source":"osm","ref":"way/135511600"},
       {"name":null,"center":[26.698629,60.847612],"radiusM":49.3,"source":"osm","ref":"way/106231973"},
       {"name":null,"center":[26.705332,60.883838],"radiusM":60.3,"source":"osm","ref":"way/640272723"},
@@ -491,22 +504,22 @@
       {"name":"Sarkolan urheilupuisto","center":[26.700808,60.862106],"radiusM":50,"source":"osm","ref":"way/137104730"},
       {"name":"Palokallionpuisto","center":[26.68927,60.853981],"radiusM":49.2,"source":"osm","ref":"way/148189252"},
       {"name":"Jaakonpuisto","center":[26.712383,60.868765],"radiusM":34.3,"source":"osm","ref":"way/115356361"},
-      {"name":null,"center":[26.677331,60.8846],"radiusM":43.8,"source":"osm","ref":"way/171755242"}
+      {"name":null,"center":[26.677331,60.8846],"radiusM":43.8,"source":"osm","ref":"way/171755242"},
+      {"name":"Hovinpuisto","center":[26.698515,60.858686],"radiusM":34.2,"source":"osm","ref":"way/128774171"}
     ],
     "gn-650946": [
-      {"name":"Katariinan meripuisto","center":[26.937038,60.449357],"radiusM":137.1,"source":"osm","ref":"way/93234110"},
+      {"name":"Katariinan meripuisto","center":[26.937063,60.449339],"radiusM":137.2,"source":"osm","ref":"way/93234110"},
       {"name":"Isopuisto","center":[26.947994,60.464616],"radiusM":88.8,"source":"osm","ref":"way/76560897"},
       {"name":"Haukkavuorenpuisto","center":[26.930434,60.459167],"radiusM":57.3,"source":"osm","ref":"way/1031964301"},
-      {"name":"Lahnakallion puisto","center":[26.909471,60.475269],"radiusM":67.4,"source":"osm","ref":"way/1037977207"},
+      {"name":"Lahnakallion puisto","center":[26.909814,60.474983],"radiusM":66.2,"source":"osm","ref":"way/1037977207"},
       {"name":"Palotorninvuoren puisto","center":[26.939993,60.467085],"radiusM":54.7,"source":"osm","ref":"way/88898157"},
       {"name":null,"center":[26.925975,60.471186],"radiusM":38.1,"source":"osm","ref":"way/1037940285"},
       {"name":"Toivo Pekkasen puisto","center":[26.935563,60.461607],"radiusM":45.3,"source":"osm","ref":"way/88525731"},
       {"name":"Sibeliuksenpuisto","center":[26.941534,60.465663],"radiusM":35,"source":"osm","ref":"way/35568107"},
       {"name":null,"center":[26.938946,60.453388],"radiusM":37.6,"source":"osm","ref":"way/815664261"},
-      {"name":null,"center":[26.938886,60.447416],"radiusM":30.7,"source":"osm","ref":"way/1539111851"}
+      {"name":null,"center":[26.938825,60.447447],"radiusM":29.6,"source":"osm","ref":"way/1539111851"}
     ],
     "gn-651299": [
-      {"name":null,"center":[21.710563,63.134578],"radiusM":93.6,"source":"osm","ref":"relation/12190188"},
       {"name":null,"center":[21.64174,63.130151],"radiusM":39.9,"source":"osm","ref":"way/138256153"},
       {"name":"Kotirannanpuisto","center":[21.644695,63.112257],"radiusM":40.9,"source":"osm","ref":"way/126664625"},
       {"name":null,"center":[21.68618,63.112154],"radiusM":37.2,"source":"osm","ref":"way/26507096"},
@@ -514,12 +527,14 @@
       {"name":null,"center":[21.680589,63.119657],"radiusM":32.4,"source":"osm","ref":"way/440486277"},
       {"name":null,"center":[21.699526,63.110955],"radiusM":30,"source":"osm","ref":"way/105183973"},
       {"name":null,"center":[21.713313,63.118634],"radiusM":49.9,"source":"osm","ref":"way/172530359"},
-      {"name":null,"center":[21.654112,63.098431],"radiusM":35.7,"source":"osm","ref":"way/40269241"}
+      {"name":"Jukolanpuisto","center":[21.655907,63.101763],"radiusM":38.2,"source":"osm","ref":"way/22898152"},
+      {"name":null,"center":[21.708135,63.122144],"radiusM":30,"source":"osm","ref":"way/105185298"},
+      {"name":null,"center":[21.714544,63.12837],"radiusM":28.4,"source":"osm","ref":"way/440488621"}
     ],
     "gn-651659": [
       {"name":null,"center":[29.819544,62.750088],"radiusM":44.1,"source":"osm","ref":"way/918589212"},
       {"name":null,"center":[29.815416,62.745683],"radiusM":49.6,"source":"osm","ref":"way/918589217"},
-      {"name":null,"center":[29.892528,62.771281],"radiusM":45.3,"source":"osm","ref":"way/669830488"},
+      {"name":null,"center":[29.892523,62.771281],"radiusM":45.5,"source":"osm","ref":"way/669830488"},
       {"name":null,"center":[29.814066,62.749308],"radiusM":36,"source":"osm","ref":"way/529227304"},
       {"name":null,"center":[29.817478,62.746516],"radiusM":30.5,"source":"osm","ref":"way/918589216"},
       {"name":null,"center":[29.886448,62.770539],"radiusM":54.9,"source":"osm","ref":"relation/9318201"},
@@ -529,9 +544,9 @@
       {"name":null,"center":[29.8151,62.751338],"radiusM":29.4,"source":"osm","ref":"way/918589208"}
     ],
     "gn-651943": [
-      {"name":"Meripuisto","center":[23.113374,63.857484],"radiusM":51.6,"source":"osm","ref":"way/659385361"},
+      {"name":"Meripuisto","center":[23.113246,63.856168],"radiusM":50.5,"source":"osm","ref":"way/659385361"},
       {"name":"Santahaan urheilualue","center":[23.093823,63.841277],"radiusM":81.4,"source":"osm","ref":"way/103130674"},
-      {"name":"Urheilupuisto","center":[23.131393,63.844348],"radiusM":38.8,"source":"osm","ref":"way/178718346"},
+      {"name":"Urheilupuisto","center":[23.130678,63.84494],"radiusM":33.1,"source":"osm","ref":"way/178718346"},
       {"name":null,"center":[23.16818,63.834698],"radiusM":80.9,"source":"osm","ref":"relation/7676080"},
       {"name":null,"center":[23.130545,63.846683],"radiusM":45.9,"source":"osm","ref":"way/728392406"},
       {"name":null,"center":[23.168921,63.841547],"radiusM":73.2,"source":"osm","ref":"way/534770930"},
@@ -541,7 +556,7 @@
       {"name":null,"center":[23.151905,63.817231],"radiusM":64.7,"source":"osm","ref":"way/742017236"}
     ],
     "gn-652305": [
-      {"name":null,"center":[24.718659,60.373292],"radiusM":343.6,"source":"osm","ref":"way/1237399552"},
+      {"name":null,"center":[24.711035,60.367415],"radiusM":39.1,"source":"osm","ref":"way/1237399552"},
       {"name":"Klaukkalan Tornikeskus","center":[24.754025,60.365212],"radiusM":31.9,"source":"osm","ref":"way/262723428"},
       {"name":null,"center":[24.755821,60.394679],"radiusM":62.3,"source":"osm","ref":"way/96422543"},
       {"name":null,"center":[24.769213,60.399101],"radiusM":49.7,"source":"osm","ref":"way/97443569"},
@@ -565,12 +580,12 @@
       {"name":"Puunhengenpuisto","center":[25.119694,60.409884],"radiusM":42,"source":"osm","ref":"way/38713504"}
     ],
     "gn-653281": [
-      {"name":"Ruutinrannan puisto","center":[24.55459,65.738526],"radiusM":59.7,"source":"osm","ref":"relation/13973255"},
-      {"name":"Mansikkanokan puisto","center":[24.557492,65.726756],"radiusM":56.1,"source":"osm","ref":"way/98119050"},
-      {"name":"Pajarinranta","center":[24.578249,65.729407],"radiusM":74.6,"source":"osm","ref":"way/98307081"},
+      {"name":"Ruutinrannan puisto","center":[24.554688,65.738462],"radiusM":56.6,"source":"osm","ref":"relation/13973255"},
+      {"name":"Mansikkanokan puisto","center":[24.557703,65.726905],"radiusM":53.1,"source":"osm","ref":"way/98119050"},
+      {"name":"Pajarinranta","center":[24.578307,65.729454],"radiusM":73,"source":"osm","ref":"way/98307081"},
       {"name":"Meripuisto","center":[24.554573,65.730796],"radiusM":51.7,"source":"osm","ref":"way/72592826"},
       {"name":null,"center":[24.562144,65.755532],"radiusM":65.2,"source":"osm","ref":"way/622268220"},
-      {"name":"Koivuniemen puisto","center":[24.572028,65.729808],"radiusM":50.2,"source":"osm","ref":"way/98118550"},
+      {"name":"Koivuniemen puisto","center":[24.572031,65.72986],"radiusM":46.1,"source":"osm","ref":"way/98118550"},
       {"name":null,"center":[24.610597,65.736608],"radiusM":39.2,"source":"osm","ref":"way/104380577"},
       {"name":null,"center":[24.581854,65.731837],"radiusM":42.7,"source":"osm","ref":"way/113841930"},
       {"name":null,"center":[24.598807,65.73346],"radiusM":46.2,"source":"osm","ref":"way/1513443890"},
@@ -589,7 +604,7 @@
       {"name":null,"center":[23.051978,63.086322],"radiusM":45.9,"source":"osm","ref":"way/454651847"}
     ],
     "gn-654137": [
-      {"name":null,"center":[26.914664,60.500587],"radiusM":103.5,"source":"osm","ref":"way/1035590190"},
+      {"name":null,"center":[26.914726,60.500668],"radiusM":93.9,"source":"osm","ref":"way/1035590190"},
       {"name":null,"center":[26.927771,60.51355],"radiusM":59,"source":"osm","ref":"way/1036519039"},
       {"name":"Kumparepuisto","center":[26.972009,60.525031],"radiusM":91,"source":"osm","ref":"way/665677325"},
       {"name":"Helilän puisto","center":[26.933309,60.521769],"radiusM":46.8,"source":"osm","ref":"way/1037955622"},
@@ -601,7 +616,6 @@
       {"name":null,"center":[26.894084,60.506132],"radiusM":39.3,"source":"osm","ref":"way/1036586542"}
     ],
     "gn-654440": [
-      {"name":null,"center":[24.076476,61.444037],"radiusM":32.9,"source":"osm","ref":"way/1319877419"},
       {"name":null,"center":[24.043003,61.459744],"radiusM":62.2,"source":"osm","ref":"way/222299322"},
       {"name":null,"center":[24.039284,61.456512],"radiusM":37.9,"source":"osm","ref":"relation/3146309"},
       {"name":null,"center":[24.086089,61.459824],"radiusM":34.5,"source":"osm","ref":"way/221699064"},
@@ -610,7 +624,8 @@
       {"name":null,"center":[24.066189,61.467288],"radiusM":33.3,"source":"osm","ref":"way/227639552"},
       {"name":null,"center":[24.046896,61.4654],"radiusM":39.8,"source":"osm","ref":"way/783064790"},
       {"name":null,"center":[24.041321,61.461294],"radiusM":34.8,"source":"osm","ref":"way/1257110684"},
-      {"name":null,"center":[24.083298,61.457149],"radiusM":36.5,"source":"osm","ref":"way/221712835"}
+      {"name":null,"center":[24.083298,61.457149],"radiusM":36.5,"source":"osm","ref":"way/221712835"},
+      {"name":null,"center":[24.04363,61.461035],"radiusM":36.1,"source":"osm","ref":"way/1507570418"}
     ],
     "gn-654899": [
       {"name":"Kaupunginlammenpuisto","center":[27.715009,64.226031],"radiusM":65.8,"source":"osm","ref":"way/126614171"},
@@ -629,7 +644,7 @@
       {"name":"Hovipuisto","center":[22.375958,60.396991],"radiusM":80.6,"source":"osm","ref":"way/95867444"},
       {"name":"Lausteen frisbeegolfpuisto","center":[22.349297,60.427762],"radiusM":64.2,"source":"osm","ref":"way/728738255"},
       {"name":null,"center":[22.328625,60.419942],"radiusM":54.4,"source":"osm","ref":"relation/12822621"},
-      {"name":"Finkenpuisto","center":[22.362764,60.397832],"radiusM":62.4,"source":"osm","ref":"way/588707707"},
+      {"name":"Finkenpuisto","center":[22.36277,60.39783],"radiusM":62.4,"source":"osm","ref":"way/588707707"},
       {"name":null,"center":[22.376318,60.42582],"radiusM":106.9,"source":"osm","ref":"way/94829961"},
       {"name":null,"center":[22.364892,60.412807],"radiusM":60.8,"source":"osm","ref":"way/622076994"},
       {"name":null,"center":[22.375795,60.396879],"radiusM":74.1,"source":"osm","ref":"way/1532664717"},
@@ -648,11 +663,22 @@
       {"name":"Lutakon satamapuisto","center":[25.754561,62.237562],"radiusM":32,"source":"osm","ref":"relation/7132141"},
       {"name":"Vellamonpuisto","center":[25.725191,62.242697],"radiusM":49.9,"source":"osm","ref":"way/32236941"}
     ],
-    "gn-655808": [],
+    "gn-655808": [
+      {"name":null,"center":[29.734353,62.59514],"radiusM":111.4,"source":"osm","ref":"way/23602027"},
+      {"name":"Eteläpuisto","center":[29.752011,62.593795],"radiusM":89.5,"source":"osm","ref":"relation/17570158"},
+      {"name":null,"center":[29.729146,62.598519],"radiusM":78.8,"source":"osm","ref":"way/351490119"},
+      {"name":"Penttilänmäki","center":[29.749176,62.588409],"radiusM":73.7,"source":"osm","ref":"way/428275221"},
+      {"name":null,"center":[29.79445,62.595417],"radiusM":74.4,"source":"osm","ref":"way/551983492"},
+      {"name":"Joensuun Kasvitieteellinen puisto","center":[29.723515,62.601831],"radiusM":61.9,"source":"osm","ref":"relation/10794603"},
+      {"name":"Sirkkalan puisto","center":[29.772036,62.601535],"radiusM":52.8,"source":"osm","ref":"way/642950516"},
+      {"name":null,"center":[29.775134,62.582717],"radiusM":53.1,"source":"osm","ref":"way/49606455"},
+      {"name":"Lonikinpuisto","center":[29.798526,62.588218],"radiusM":35.8,"source":"osm","ref":"way/68329117"},
+      {"name":"Ranta-Mutalanpuisto","center":[29.796239,62.61071],"radiusM":32.6,"source":"osm","ref":"way/61733236"}
+    ],
     "gn-655958": [
       {"name":"Rantapuisto","center":[25.083987,60.465848],"radiusM":80.3,"source":"osm","ref":"way/38145569"},
       {"name":null,"center":[25.116576,60.494062],"radiusM":92.2,"source":"osm","ref":"way/338084603"},
-      {"name":"Tuusulanjärven luonnonsuojelualue (way/1208500103)","center":[25.067199,60.460195],"radiusM":74.9,"source":"osm","ref":"way/1208500103"},
+      {"name":"Tuusulanjärven luonnonsuojelualue","center":[25.067199,60.460195],"radiusM":74.9,"source":"osm","ref":"way/1208500103"},
       {"name":null,"center":[25.084114,60.484579],"radiusM":33.1,"source":"osm","ref":"relation/19561209"},
       {"name":null,"center":[25.056135,60.462061],"radiusM":57.1,"source":"osm","ref":"way/354688757"},
       {"name":"Keskusurheilukenttä","center":[25.095054,60.465453],"radiusM":69.3,"source":"osm","ref":"way/1170010854"},
@@ -717,18 +743,18 @@
       {"name":null,"center":[24.831216,60.637768],"radiusM":46.6,"source":"osm","ref":"relation/19467767"},
       {"name":"Aittapuisto","center":[24.828987,60.646917],"radiusM":29.3,"source":"osm","ref":"way/501408203"}
     ],
-    "gn-657531": [
-      {"name":"Soisalmensuon luonnonsuojelualue","center":[25.519384,60.999143],"radiusM":116.2,"source":"osm","ref":"way/171299475"}
-    ],
+    "gn-657531": [],
     "gn-658225": [
-      {"name":"Viikin–Vanhankaupunginlahden luonnonsuojelualue","center":[25.007353,60.212303],"radiusM":265.3,"source":"osm","ref":"relation/1393738"},
       {"name":"Helsingin keskuspuisto","center":[24.912267,60.225535],"radiusM":70.4,"source":"osm","ref":"way/208985860"},
-      {"name":"Laajalahden luonnonsuojelualue","center":[24.823297,60.197167],"radiusM":281.1,"source":"osm","ref":"relation/15066869"},
+      {"name":"Laajalahden luonnonsuojelualue","center":[24.819639,60.199102],"radiusM":77.7,"source":"osm","ref":"relation/15066869"},
       {"name":"Talin kartanopuisto","center":[24.855883,60.210738],"radiusM":111.8,"source":"osm","ref":"way/1417152224"},
       {"name":"Vallisaaren luonnonsuojelualue","center":[25.003334,60.136023],"radiusM":48.7,"source":"osm","ref":"relation/13947602"},
-      {"name":"Vermonpuisto","center":[24.840831,60.208595],"radiusM":77.5,"source":"osm","ref":"way/1383958759"},
-      {"name":"Henrik Borgströmin puisto","center":[25.030467,60.180581],"radiusM":47.5,"source":"osm","ref":"relation/20948024"},
-      {"name":null,"center":[24.858158,60.204933],"radiusM":53.9,"source":"osm","ref":"way/1386944788"}
+      {"name":"Talin liikuntapuisto","center":[24.866883,60.212228],"radiusM":87.8,"source":"osm","ref":"way/100674083"},
+      {"name":"Vermonpuisto","center":[24.837279,60.211149],"radiusM":32.9,"source":"osm","ref":"way/1383958759"},
+      {"name":"Henrik Borgströmin puisto","center":[25.030897,60.18062],"radiusM":40,"source":"osm","ref":"relation/20948024"},
+      {"name":null,"center":[24.858158,60.204933],"radiusM":53.9,"source":"osm","ref":"way/1386944788"},
+      {"name":"Pihlajasaaren ulkoilupuisto","center":[24.917042,60.139523],"radiusM":35.1,"source":"osm","ref":"relation/3070502"},
+      {"name":"Toukolan rantapuisto","center":[24.977373,60.203043],"radiusM":77.2,"source":"osm","ref":"way/40542306"}
     ],
     "gn-658288": [
       {"name":null,"center":[26.018305,61.205055],"radiusM":40.4,"source":"osm","ref":"way/1241634100"},
@@ -755,15 +781,16 @@
       {"name":null,"center":[25.346042,65.181148],"radiusM":43.8,"source":"osm","ref":"relation/2539613"}
     ],
     "gn-659169": [
-      {"name":"Kirkkojärvi","center":[27.212552,60.572134],"radiusM":278.6,"source":"osm","ref":"way/103875674"},
-      {"name":"Pappilansaari-Lupinlahti","center":[27.213186,60.55461],"radiusM":287.7,"source":"osm","ref":"relation/13948974"},
-      {"name":null,"center":[27.22016,60.575704],"radiusM":74.8,"source":"osm","ref":"way/1128396227"},
+      {"name":null,"center":[27.202689,60.579208],"radiusM":85.1,"source":"osm","ref":"way/1546368907"},
+      {"name":null,"center":[27.220361,60.575645],"radiusM":70.1,"source":"osm","ref":"way/1128396227"},
       {"name":null,"center":[27.231923,60.57666],"radiusM":57.4,"source":"osm","ref":"way/1128414690"},
       {"name":null,"center":[27.186549,60.565054],"radiusM":40.8,"source":"osm","ref":"way/42492114"},
-      {"name":"Oolanninpuisto","center":[27.187007,60.562688],"radiusM":43.9,"source":"osm","ref":"way/1055165398"},
+      {"name":"Oolanninpuisto","center":[27.187007,60.562687],"radiusM":43.9,"source":"osm","ref":"way/1055165398"},
       {"name":null,"center":[27.191223,60.570133],"radiusM":61,"source":"osm","ref":"way/44823678"},
       {"name":null,"center":[27.22364,60.571872],"radiusM":54.1,"source":"osm","ref":"way/1128396234"},
-      {"name":null,"center":[27.193821,60.572522],"radiusM":41.9,"source":"osm","ref":"way/44823680"}
+      {"name":null,"center":[27.193821,60.572522],"radiusM":41.9,"source":"osm","ref":"way/44823680"},
+      {"name":null,"center":[27.18675,60.5868],"radiusM":50.8,"source":"osm","ref":"way/1059821867"},
+      {"name":null,"center":[27.185272,60.57245],"radiusM":48,"source":"osm","ref":"way/1051317284"}
     ],
     "gn-659180": [
       {"name":"Kaupunginpuisto","center":[24.44911,61.012384],"radiusM":77.3,"source":"osm","ref":"relation/6674661"},
@@ -778,7 +805,7 @@
       {"name":"Aulangonpuisto","center":[24.449394,61.017946],"radiusM":57.4,"source":"osm","ref":"relation/8001517"}
     ],
     "gn-659935": [
-      {"name":null,"center":[23.65998,60.801173],"radiusM":127.4,"source":"osm","ref":"way/1327592891"},
+      {"name":null,"center":[23.666313,60.80493],"radiusM":44.4,"source":"osm","ref":"way/1327592891"},
       {"name":null,"center":[23.654047,60.798552],"radiusM":121,"source":"osm","ref":"way/1327592905"},
       {"name":null,"center":[23.657466,60.817895],"radiusM":84.1,"source":"osm","ref":"way/718205741"},
       {"name":null,"center":[23.602644,60.810987],"radiusM":51.4,"source":"osm","ref":"way/708029869"},
@@ -792,16 +819,16 @@
     "gn-660158": [
       {"name":"Espoon keskuspuisto","center":[24.683812,60.189507],"radiusM":95,"source":"osm","ref":"relation/6680197"},
       {"name":"Bembölen ulkoilualue","center":[24.657199,60.240698],"radiusM":45.8,"source":"osm","ref":"way/100673855"},
-      {"name":"Oittaan ulkoilualue (way/100673679)","center":[24.643163,60.243929],"radiusM":30.9,"source":"osm","ref":"way/100673679"},
+      {"name":"Oittaan ulkoilualue","center":[24.643163,60.243929],"radiusM":30.9,"source":"osm","ref":"way/100673679"},
       {"name":"Träskändan kartanon puisto","center":[24.709064,60.236144],"radiusM":52.7,"source":"osm","ref":"way/96808986"},
       {"name":"Latokaskenniitty","center":[24.673595,60.173417],"radiusM":78.8,"source":"osm","ref":"relation/21361910"},
       {"name":"Vantinlaakso","center":[24.620529,60.184104],"radiusM":44,"source":"osm","ref":"way/212007628"},
       {"name":"Latokaskenpuisto","center":[24.664326,60.175344],"radiusM":56.3,"source":"osm","ref":"relation/20280931"},
-      {"name":"Saarenpelto (way/1430213211)","center":[24.60181,60.171228],"radiusM":53.7,"source":"osm","ref":"way/1430213211"},
-      {"name":null,"center":[24.649741,60.1882],"radiusM":72.6,"source":"osm","ref":"relation/18649336"}
+      {"name":"Saarenpelto","center":[24.60181,60.171228],"radiusM":53.7,"source":"osm","ref":"way/1430213211"},
+      {"name":null,"center":[24.649741,60.1882],"radiusM":72.6,"source":"osm","ref":"relation/18649336"},
+      {"name":"Saarnilaaksonpuisto","center":[24.673064,60.193531],"radiusM":36.6,"source":"osm","ref":"way/1453830207"}
     ],
     "gn-660561": [
-      {"name":null,"center":[25.687518,60.374823],"radiusM":401.9,"source":"osm","ref":"relation/5149016"},
       {"name":null,"center":[25.664067,60.407052],"radiusM":95.8,"source":"osm","ref":"way/1324325198"},
       {"name":null,"center":[25.648488,60.398771],"radiusM":84.5,"source":"osm","ref":"way/1163813824"},
       {"name":"Säterinniitty","center":[25.654816,60.412331],"radiusM":44.6,"source":"osm","ref":"way/1278873766"},
@@ -810,7 +837,8 @@
       {"name":null,"center":[25.650328,60.373712],"radiusM":53.5,"source":"osm","ref":"way/1350644778"},
       {"name":"Kaupunginpuisto","center":[25.667176,60.393368],"radiusM":40.2,"source":"osm","ref":"way/23374297"},
       {"name":null,"center":[25.653642,60.398345],"radiusM":37.5,"source":"osm","ref":"way/1163813823"},
-      {"name":null,"center":[25.683155,60.398208],"radiusM":29.9,"source":"osm","ref":"way/22937934"}
+      {"name":null,"center":[25.683155,60.398208],"radiusM":29.9,"source":"osm","ref":"way/22937934"},
+      {"name":"Dinkelsbühlinaukio","center":[25.684505,60.390255],"radiusM":31.8,"source":"osm","ref":"way/20867717"}
     ],
     "gn-662095": [
       {"name":"Liikuntapuisto","center":[25.714255,62.614917],"radiusM":86,"source":"osm","ref":"way/614025876"},
@@ -825,22 +853,23 @@
       {"name":null,"center":[25.716386,62.603631],"radiusM":33.1,"source":"osm","ref":"way/616230919"}
     ],
     "gn-7911309": [
-      {"name":"Centralparken","center":[22.302698,60.304256],"radiusM":43.6,"source":"osm","ref":"way/33812471"},
+      {"name":"Centralparken","center":[22.302639,60.304319],"radiusM":40.8,"source":"osm","ref":"way/33812471"},
       {"name":null,"center":[22.283932,60.314292],"radiusM":41.9,"source":"osm","ref":"way/340696661"},
-      {"name":null,"center":[22.311045,60.296192],"radiusM":39.3,"source":"osm","ref":"relation/16100651"},
+      {"name":null,"center":[22.31117,60.296285],"radiusM":32.5,"source":"osm","ref":"relation/16100651"},
       {"name":null,"center":[22.31462,60.305464],"radiusM":60.8,"source":"osm","ref":"relation/5708674"},
-      {"name":null,"center":[22.307292,60.303951],"radiusM":34.9,"source":"osm","ref":"way/1190146403"},
+      {"name":null,"center":[22.307463,60.303907],"radiusM":30.3,"source":"osm","ref":"way/1190146403"},
       {"name":null,"center":[22.309466,60.310993],"radiusM":65.5,"source":"osm","ref":"way/246120592"},
       {"name":null,"center":[22.296716,60.287368],"radiusM":38.7,"source":"osm","ref":"way/909675908"},
-      {"name":null,"center":[22.30478,60.310286],"radiusM":44.1,"source":"osm","ref":"way/246120622"},
+      {"name":null,"center":[22.304928,60.310285],"radiusM":36.6,"source":"osm","ref":"way/246120622"},
       {"name":null,"center":[22.265508,60.313239],"radiusM":38.2,"source":"osm","ref":"way/843138421"},
-      {"name":null,"center":[22.33058,60.295621],"radiusM":35.1,"source":"osm","ref":"way/1535543441"}
+      {"name":null,"center":[22.330225,60.29588],"radiusM":28.1,"source":"osm","ref":"way/1535543441"}
     ],
     "gn-8198723": [
       {"name":null,"center":[22.928781,61.353681],"radiusM":42.5,"source":"osm","ref":"relation/17586160"},
       {"name":null,"center":[22.89912,61.357648],"radiusM":55.7,"source":"osm","ref":"way/1293123686"},
       {"name":null,"center":[22.929723,61.35087],"radiusM":29.3,"source":"osm","ref":"way/1282231840"},
-      {"name":null,"center":[22.911289,61.354696],"radiusM":32.6,"source":"osm","ref":"way/1282029486"}
+      {"name":null,"center":[22.911289,61.354696],"radiusM":32.6,"source":"osm","ref":"way/1282029486"},
+      {"name":null,"center":[22.908687,61.349366],"radiusM":33.4,"source":"osm","ref":"way/470249887"}
     ],
     "gn-847422": [
       {"name":"Lounaniitty","center":[24.882109,60.284194],"radiusM":132.5,"source":"osm","ref":"way/217857285"},

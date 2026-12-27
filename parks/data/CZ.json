@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "CZ",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -33,7 +33,7 @@
       {"name":null,"center":[17.66817,49.204914],"radiusM":96.1,"source":"osm","ref":"way/58771668"},
       {"name":null,"center":[17.690392,49.238629],"radiusM":72.8,"source":"osm","ref":"way/770360177"},
       {"name":null,"center":[17.680416,49.232463],"radiusM":36.7,"source":"osm","ref":"way/1572411265"},
-      {"name":"Centrální park Jižní svahy (way/58711751)","center":[17.669754,49.238657],"radiusM":45.3,"source":"osm","ref":"way/58711751"},
+      {"name":"Centrální park Jižní svahy","center":[17.669754,49.238657],"radiusM":45.3,"source":"osm","ref":"way/58711751"},
       {"name":null,"center":[17.64722,49.243303],"radiusM":69.5,"source":"osm","ref":"way/768735389"},
       {"name":null,"center":[17.677997,49.239757],"radiusM":60.7,"source":"osm","ref":"relation/10672287"},
       {"name":null,"center":[17.691448,49.241249],"radiusM":57.8,"source":"osm","ref":"way/770360176"},
@@ -42,9 +42,9 @@
     "gn-3061412": [
       {"name":"Park Vrch Vítkov","center":[14.462866,50.090314],"radiusM":38.9,"source":"osm","ref":"relation/11123952"},
       {"name":"Parukářka","center":[14.461918,50.085207],"radiusM":49,"source":"osm","ref":"relation/4036380"},
-      {"name":"Letenské sady (relation/12271961)","center":[14.427479,50.096279],"radiusM":46,"source":"osm","ref":"relation/12271961"},
       {"name":"Židovské pece","center":[14.477417,50.088441],"radiusM":45.7,"source":"osm","ref":"relation/14102675"},
-      {"name":null,"center":[14.461371,50.101322],"radiusM":69,"source":"osm","ref":"way/1123723934"}
+      {"name":"park Přemysla Pittera","center":[14.464116,50.084326],"radiusM":36.7,"source":"osm","ref":"way/366252477"},
+      {"name":null,"center":[14.444015,50.084577],"radiusM":33.3,"source":"osm","ref":"way/27854957"}
     ],
     "gn-3061473": [
       {"name":"národní přírodní památka Stránská skála","center":[16.675164,49.190129],"radiusM":47.6,"source":"osm","ref":"relation/2216304"},
@@ -52,7 +52,11 @@
       {"name":null,"center":[16.639946,49.180098],"radiusM":57.3,"source":"osm","ref":"way/1117842594"},
       {"name":null,"center":[16.671946,49.189081],"radiusM":29.4,"source":"osm","ref":"way/420045507"},
       {"name":null,"center":[16.635177,49.187013],"radiusM":39,"source":"osm","ref":"way/388372088"},
-      {"name":null,"center":[16.614647,49.203504],"radiusM":46.6,"source":"osm","ref":"way/1478625016"}
+      {"name":"Lesopark Černovice","center":[16.637521,49.179321],"radiusM":39.2,"source":"osm","ref":"way/798421487"},
+      {"name":null,"center":[16.664965,49.203734],"radiusM":36.4,"source":"osm","ref":"way/777467352"},
+      {"name":null,"center":[16.653725,49.191751],"radiusM":49.1,"source":"osm","ref":"relation/18785340"},
+      {"name":null,"center":[16.676641,49.190756],"radiusM":31.7,"source":"osm","ref":"way/420045516"},
+      {"name":null,"center":[16.670827,49.181944],"radiusM":38.4,"source":"osm","ref":"way/400408814"}
     ],
     "gn-3061695": [
       {"name":null,"center":[15.940994,49.543821],"radiusM":110.8,"source":"osm","ref":"relation/4204895"},
@@ -64,7 +68,7 @@
       {"name":null,"center":[15.921737,49.550164],"radiusM":45.9,"source":"osm","ref":"relation/4204778"},
       {"name":null,"center":[15.972902,49.563154],"radiusM":66,"source":"osm","ref":"relation/4216828"},
       {"name":null,"center":[15.934059,49.577603],"radiusM":62.5,"source":"osm","ref":"relation/21497226"},
-      {"name":null,"center":[15.95735,49.561962],"radiusM":61.6,"source":"osm","ref":"relation/12952640"}
+      {"name":null,"center":[15.957351,49.561964],"radiusM":61.7,"source":"osm","ref":"relation/12952640"}
     ],
     "gn-3061822": [
       {"name":"PP Žatec","center":[13.535326,50.346621],"radiusM":30.5,"source":"osm","ref":"relation/2332075"},
@@ -75,26 +79,35 @@
       {"name":null,"center":[13.528901,50.327852],"radiusM":83,"source":"osm","ref":"way/926018352"},
       {"name":null,"center":[13.530715,50.326061],"radiusM":56.6,"source":"osm","ref":"way/926018351"},
       {"name":null,"center":[13.541026,50.333168],"radiusM":33.9,"source":"osm","ref":"way/613343263"},
-      {"name":null,"center":[13.54077,50.342153],"radiusM":61.3,"source":"osm","ref":"way/613343297"}
+      {"name":null,"center":[13.54077,50.342153],"radiusM":61.3,"source":"osm","ref":"way/613343297"},
+      {"name":null,"center":[13.565909,50.310849],"radiusM":60.2,"source":"osm","ref":"way/336474503"}
     ],
     "gn-3062119": [
       {"name":"Kraví hora","center":[16.583992,49.203286],"radiusM":57.1,"source":"osm","ref":"relation/154526"},
       {"name":"Anthropos","center":[16.566836,49.192753],"radiusM":54.1,"source":"osm","ref":"way/15667932"},
-      {"name":"Outdoor sportoviště VUT","center":[16.57133,49.228756],"radiusM":46.5,"source":"osm","ref":"way/188462503"}
+      {"name":null,"center":[16.576837,49.219024],"radiusM":32.7,"source":"osm","ref":"way/44962658"}
     ],
     "gn-3062152": [
       {"name":null,"center":[14.492875,50.050939],"radiusM":65.6,"source":"osm","ref":"way/1123016337"},
       {"name":null,"center":[14.510657,50.056134],"radiusM":75.6,"source":"osm","ref":"way/332087702"},
       {"name":null,"center":[14.485518,50.065814],"radiusM":55.3,"source":"osm","ref":"way/332087268"},
       {"name":null,"center":[14.484932,50.051077],"radiusM":36,"source":"osm","ref":"way/155739839"},
-      {"name":null,"center":[14.534353,50.044911],"radiusM":46.5,"source":"osm","ref":"relation/17532218"},
-      {"name":null,"center":[14.496984,50.041076],"radiusM":40.4,"source":"osm","ref":"relation/17588734"},
-      {"name":null,"center":[14.489314,50.050372],"radiusM":32.3,"source":"osm","ref":"way/158078175"}
+      {"name":null,"center":[14.489314,50.050372],"radiusM":32.3,"source":"osm","ref":"way/158078175"},
+      {"name":null,"center":[14.487832,50.066249],"radiusM":34.4,"source":"osm","ref":"way/930908076"},
+      {"name":"Kroužkovací stanice","center":[14.535091,50.051047],"radiusM":32.5,"source":"osm","ref":"relation/17532195"},
+      {"name":null,"center":[14.527372,50.057011],"radiusM":28.5,"source":"osm","ref":"way/367395958"}
     ],
     "gn-3062257": [
       {"name":null,"center":[14.5447,50.119547],"radiusM":188.5,"source":"osm","ref":"way/175872838"},
       {"name":null,"center":[14.537942,50.120838],"radiusM":112.5,"source":"osm","ref":"way/759227997"},
-      {"name":null,"center":[14.535054,50.119643],"radiusM":90,"source":"osm","ref":"relation/10495615"}
+      {"name":null,"center":[14.535054,50.119643],"radiusM":90,"source":"osm","ref":"relation/10495615"},
+      {"name":"přírodní památka Cihelna v Bažantnici","center":[14.533525,50.112288],"radiusM":62.3,"source":"osm","ref":"relation/2331157"},
+      {"name":null,"center":[14.499006,50.107122],"radiusM":29.3,"source":"osm","ref":"way/33694996"},
+      {"name":null,"center":[14.535333,50.091231],"radiusM":39.1,"source":"osm","ref":"way/363759096"},
+      {"name":null,"center":[14.54171,50.114037],"radiusM":45,"source":"osm","ref":"way/692768961"},
+      {"name":null,"center":[14.5048,50.115715],"radiusM":39.5,"source":"osm","ref":"way/1558972307"},
+      {"name":"náměstí Organizace spojených národů","center":[14.502828,50.109874],"radiusM":47.1,"source":"osm","ref":"way/26453735"},
+      {"name":null,"center":[14.543438,50.104842],"radiusM":40.4,"source":"osm","ref":"relation/17494236"}
     ],
     "gn-3062283": [
       {"name":null,"center":[17.030621,49.294158],"radiusM":203.6,"source":"osm","ref":"way/1026616346"},
@@ -120,7 +133,10 @@
     ],
     "gn-3062394": [
       {"name":null,"center":[14.456182,50.058638],"radiusM":29.6,"source":"osm","ref":"way/204990018"},
-      {"name":"sady Svatopluka Čecha","center":[14.446369,50.076656],"radiusM":28.7,"source":"osm","ref":"relation/7455196"}
+      {"name":"Heroldovy sady","center":[14.453958,50.070724],"radiusM":41.8,"source":"osm","ref":"way/32608904"},
+      {"name":"park Ruth Bondyové","center":[14.483923,50.072803],"radiusM":34.3,"source":"osm","ref":"way/459835778"},
+      {"name":null,"center":[14.468973,50.072428],"radiusM":34.3,"source":"osm","ref":"way/242022323"},
+      {"name":null,"center":[14.477688,50.073186],"radiusM":31,"source":"osm","ref":"relation/14193308"}
     ],
     "gn-3063447": [
       {"name":null,"center":[18.001035,49.478504],"radiusM":108.1,"source":"osm","ref":"relation/19938519"},
@@ -258,10 +274,13 @@
       {"name":"park Přátelství","center":[14.490637,50.126398],"radiusM":46.8,"source":"osm","ref":"relation/14569793"},
       {"name":null,"center":[14.489121,50.123278],"radiusM":29.7,"source":"osm","ref":"relation/14569795"},
       {"name":null,"center":[14.494415,50.119668],"radiusM":44.7,"source":"osm","ref":"relation/14596660"},
-      {"name":null,"center":[14.503311,50.140294],"radiusM":99.7,"source":"osm","ref":"way/246796220"},
-      {"name":null,"center":[14.505004,50.14573],"radiusM":30,"source":"osm","ref":"relation/17356720"},
-      {"name":null,"center":[14.504133,50.136578],"radiusM":48.2,"source":"osm","ref":"relation/17356659"},
-      {"name":null,"center":[14.479279,50.141113],"radiusM":57.9,"source":"osm","ref":"relation/2601335"}
+      {"name":null,"center":[14.479279,50.141113],"radiusM":57.9,"source":"osm","ref":"relation/2601335"},
+      {"name":null,"center":[14.490103,50.122256],"radiusM":29.4,"source":"osm","ref":"relation/14596659"},
+      {"name":null,"center":[14.498865,50.129635],"radiusM":65.4,"source":"osm","ref":"relation/17356635"},
+      {"name":null,"center":[14.504104,50.125465],"radiusM":28.1,"source":"osm","ref":"relation/14596624"},
+      {"name":null,"center":[14.497636,50.127413],"radiusM":32.6,"source":"osm","ref":"relation/14569788"},
+      {"name":null,"center":[14.503083,50.12841],"radiusM":35.9,"source":"osm","ref":"way/316872945"},
+      {"name":null,"center":[14.496603,50.125492],"radiusM":36.4,"source":"osm","ref":"relation/14569791"}
     ],
     "gn-3065067": [
       {"name":null,"center":[13.894354,49.253241],"radiusM":132.4,"source":"osm","ref":"relation/7189796"},
@@ -282,16 +301,21 @@
       {"name":null,"center":[14.300126,50.033005],"radiusM":61.8,"source":"osm","ref":"way/398353733"},
       {"name":"národní přírodní památka Požáry","center":[14.323634,50.028313],"radiusM":46.5,"source":"osm","ref":"relation/2216291"},
       {"name":null,"center":[14.295991,50.035913],"radiusM":86.9,"source":"osm","ref":"way/398353732"},
-      {"name":"Panská zahrada","center":[14.317594,50.050762],"radiusM":34.4,"source":"osm","ref":"relation/17078548"}
+      {"name":"Panská zahrada","center":[14.317594,50.050762],"radiusM":34.4,"source":"osm","ref":"relation/17078548"},
+      {"name":null,"center":[14.327438,50.030309],"radiusM":58.2,"source":"osm","ref":"way/388525464"},
+      {"name":"Dalejský park","center":[14.332144,50.037001],"radiusM":56.8,"source":"osm","ref":"relation/17078619"},
+      {"name":null,"center":[14.345206,50.040684],"radiusM":32.8,"source":"osm","ref":"relation/17078644"}
     ],
     "gn-3065304": [
       {"name":null,"center":[14.52194,50.090032],"radiusM":66.6,"source":"osm","ref":"relation/14615464"},
       {"name":"Malešický park","center":[14.499677,50.085024],"radiusM":63.9,"source":"osm","ref":"relation/14688631"},
       {"name":"Botanická zahrada Malešice","center":[14.5181,50.08851],"radiusM":48.4,"source":"osm","ref":"way/286675665"},
-      {"name":null,"center":[14.535333,50.091231],"radiusM":39.1,"source":"osm","ref":"way/363759096"},
       {"name":null,"center":[14.525268,50.0781],"radiusM":39.2,"source":"osm","ref":"relation/14688651"},
       {"name":"Park Hrušov","center":[14.544943,50.06885],"radiusM":32,"source":"osm","ref":"relation/17519642"},
-      {"name":"park Ruth Bondyové","center":[14.483923,50.072802],"radiusM":34.3,"source":"osm","ref":"way/459835778"}
+      {"name":null,"center":[14.515946,50.07168],"radiusM":47.2,"source":"osm","ref":"way/285319949"},
+      {"name":null,"center":[14.502842,50.074271],"radiusM":32.6,"source":"osm","ref":"way/843230530"},
+      {"name":null,"center":[14.504978,50.079392],"radiusM":31.5,"source":"osm","ref":"relation/14721086"},
+      {"name":null,"center":[14.510167,50.074437],"radiusM":35.2,"source":"osm","ref":"relation/14740081"}
     ],
     "gn-3065617": [
       {"name":"Lesopark Bohemia","center":[12.65292,50.183908],"radiusM":119.1,"source":"osm","ref":"way/229589760"},
@@ -312,7 +336,10 @@
       {"name":"Social Impact 2","center":[14.387859,50.056689],"radiusM":53.3,"source":"osm","ref":"way/1485307512"},
       {"name":null,"center":[14.419711,50.064505],"radiusM":48.6,"source":"osm","ref":"relation/422899"},
       {"name":"Lobkovická zahrada","center":[14.398082,50.085866],"radiusM":50.3,"source":"osm","ref":"relation/7078342"},
-      {"name":"Petřínské sady – zahrada Nebozízek","center":[14.400821,50.081756],"radiusM":56.5,"source":"osm","ref":"relation/14239610"}
+      {"name":"Petřínské sady – zahrada Nebozízek","center":[14.400821,50.081756],"radiusM":56.5,"source":"osm","ref":"relation/14239610"},
+      {"name":null,"center":[14.414111,50.059999],"radiusM":38.3,"source":"osm","ref":"way/318902962"},
+      {"name":"Santoška","center":[14.399951,50.06465],"radiusM":33.9,"source":"osm","ref":"relation/7745236"},
+      {"name":"Růžový sad","center":[14.396952,50.081461],"radiusM":30.4,"source":"osm","ref":"relation/14239611"}
     ],
     "gn-3065903": [
       {"name":"Netovická stráň","center":[14.100823,50.217738],"radiusM":57.1,"source":"osm","ref":"way/1494590903"},
@@ -358,7 +385,9 @@
       {"name":null,"center":[14.309003,50.07213],"radiusM":41.9,"source":"osm","ref":"way/163490594"},
       {"name":null,"center":[14.283751,50.090792],"radiusM":84.5,"source":"osm","ref":"way/406265350"},
       {"name":null,"center":[14.285386,50.088066],"radiusM":42.2,"source":"osm","ref":"way/406265357"},
-      {"name":null,"center":[14.28623,50.088889],"radiusM":36.6,"source":"osm","ref":"way/406265356"}
+      {"name":null,"center":[14.28623,50.088889],"radiusM":36.6,"source":"osm","ref":"way/406265356"},
+      {"name":null,"center":[14.268597,50.078625],"radiusM":29.9,"source":"osm","ref":"way/377113048"},
+      {"name":null,"center":[14.326827,50.079643],"radiusM":45.5,"source":"osm","ref":"way/237687168"}
     ],
     "gn-3067051": [
       {"name":null,"center":[13.708347,50.095754],"radiusM":152.2,"source":"osm","ref":"relation/4667303"},
@@ -366,7 +395,7 @@
       {"name":null,"center":[13.760992,50.09518],"radiusM":46.1,"source":"osm","ref":"way/1225229584"},
       {"name":"Lesopark Jamka","center":[13.732339,50.108726],"radiusM":32.6,"source":"osm","ref":"way/26067129"},
       {"name":null,"center":[13.739931,50.091395],"radiusM":60.7,"source":"osm","ref":"way/332429696"},
-      {"name":null,"center":[13.753528,50.102609],"radiusM":40.8,"source":"osm","ref":"way/332433053"},
+      {"name":null,"center":[13.753527,50.102608],"radiusM":40.8,"source":"osm","ref":"way/332433053"},
       {"name":null,"center":[13.720804,50.095897],"radiusM":33.2,"source":"osm","ref":"way/980922280"},
       {"name":null,"center":[13.733457,50.103189],"radiusM":31.6,"source":"osm","ref":"way/154237147"},
       {"name":null,"center":[13.762715,50.116726],"radiusM":32.7,"source":"osm","ref":"way/332432259"},
@@ -408,8 +437,16 @@
       {"name":null,"center":[17.437545,49.456454],"radiusM":29.6,"source":"osm","ref":"way/404025526"}
     ],
     "gn-3067696": [
-      {"name":"přírodní rezervace Údolí Únětického potoka","center":[14.369995,50.146394],"radiusM":86.9,"source":"osm","ref":"relation/2327246"},
-      {"name":"Letenské sady (way/903579699)","center":[14.420447,50.098572],"radiusM":62.5,"source":"osm","ref":"way/903579699"}
+      {"name":"přírodní rezervace Údolí Únětického potoka","center":[14.370199,50.146791],"radiusM":47.5,"source":"osm","ref":"relation/2327246"},
+      {"name":"Letenské sady (way/903579699)","center":[14.420447,50.098572],"radiusM":62.5,"source":"osm","ref":"way/903579699"},
+      {"name":"přírodní rezervace Divoká Šárka","center":[14.321019,50.095852],"radiusM":80.5,"source":"osm","ref":"relation/2327531"},
+      {"name":"přírodní rezervace Homolka","center":[14.373112,50.014725],"radiusM":42,"source":"osm","ref":"relation/2332255"},
+      {"name":"koupaliště Džbán","center":[14.334835,50.097513],"radiusM":60.9,"source":"osm","ref":"relation/5431533"},
+      {"name":"přírodní památka Opatřilka – Červený lom","center":[14.352117,50.036316],"radiusM":45.6,"source":"osm","ref":"relation/2327213"},
+      {"name":null,"center":[14.307558,50.098143],"radiusM":40.2,"source":"osm","ref":"relation/1582555"},
+      {"name":"Letenské sady (relation/12271961)","center":[14.427478,50.096279],"radiusM":46,"source":"osm","ref":"relation/12271961"},
+      {"name":null,"center":[14.356961,50.039773],"radiusM":103.2,"source":"osm","ref":"relation/6969109"},
+      {"name":null,"center":[14.410284,50.163854],"radiusM":42.4,"source":"osm","ref":"way/312998170"}
     ],
     "gn-3068107": [
       {"name":"sady Stanislava Kostky Neumanna","center":[15.13299,50.139397],"radiusM":43,"source":"osm","ref":"relation/8775485"},
@@ -454,7 +491,7 @@
       {"name":null,"center":[15.251236,49.425691],"radiusM":69.9,"source":"osm","ref":"way/321245566"},
       {"name":null,"center":[15.207174,49.44489],"radiusM":79.8,"source":"osm","ref":"relation/6835389"},
       {"name":null,"center":[15.192092,49.435123],"radiusM":104.4,"source":"osm","ref":"relation/7113398"},
-      {"name":null,"center":[15.244595,49.425703],"radiusM":47.9,"source":"osm","ref":"relation/4473580"},
+      {"name":null,"center":[15.241301,49.427031],"radiusM":46.2,"source":"osm","ref":"relation/4473580"},
       {"name":null,"center":[15.204293,49.445791],"radiusM":96.9,"source":"osm","ref":"way/1230270305"},
       {"name":null,"center":[15.243153,49.444047],"radiusM":73.7,"source":"osm","ref":"way/317647177"},
       {"name":null,"center":[15.249294,49.435538],"radiusM":85.4,"source":"osm","ref":"way/321246247"}
@@ -555,7 +592,9 @@
       {"name":"Havlíčkovy sady","center":[14.44253,50.067518],"radiusM":52.6,"source":"osm","ref":"relation/14172787"},
       {"name":"Folimanka","center":[14.429174,50.067459],"radiusM":63,"source":"osm","ref":"relation/6826241"},
       {"name":"Jezerka","center":[14.447714,50.058669],"radiusM":40.7,"source":"osm","ref":"relation/14207867"},
-      {"name":null,"center":[14.41411,50.059984],"radiusM":38.3,"source":"osm","ref":"way/318902962"}
+      {"name":"Lumírovy sady","center":[14.422922,50.064368],"radiusM":35.3,"source":"osm","ref":"way/332088853"},
+      {"name":null,"center":[14.4233,50.06091],"radiusM":37.8,"source":"osm","ref":"way/332086867"},
+      {"name":null,"center":[14.431337,50.057335],"radiusM":40.1,"source":"osm","ref":"way/332086569"}
     ],
     "gn-3069305": [
       {"name":null,"center":[18.040344,49.590934],"radiusM":121.1,"source":"osm","ref":"relation/4102418"},
@@ -569,9 +608,12 @@
       {"name":null,"center":[18.026706,49.574507],"radiusM":66.9,"source":"osm","ref":"relation/4102424"},
       {"name":null,"center":[18.032939,49.578418],"radiusM":55.6,"source":"osm","ref":"relation/4102438"}
     ],
-    "gn-3069467": [],
+    "gn-3069467": [
+      {"name":"Kateřinská zahrada","center":[14.425462,50.073003],"radiusM":55.2,"source":"osm","ref":"relation/1572504"},
+      {"name":null,"center":[14.417421,50.071322],"radiusM":45.5,"source":"osm","ref":"relation/13532418"}
+    ],
     "gn-3069844": [
-      {"name":"PR Úpor - Černínovsko","center":[14.505753,50.279996],"radiusM":52.6,"source":"osm","ref":"relation/2332748"},
+      {"name":"PR Úpor - Černínovsko","center":[14.505349,50.280025],"radiusM":38.4,"source":"osm","ref":"relation/2332748"},
       {"name":null,"center":[14.536379,50.259479],"radiusM":79.3,"source":"osm","ref":"way/319614369"},
       {"name":null,"center":[14.498478,50.269174],"radiusM":64,"source":"osm","ref":"way/240270245"},
       {"name":null,"center":[14.513909,50.238228],"radiusM":91.8,"source":"osm","ref":"way/260830388"},
@@ -615,7 +657,8 @@
       {"name":null,"center":[14.399164,49.995719],"radiusM":38.4,"source":"osm","ref":"way/1200638414"},
       {"name":null,"center":[14.378754,50.006679],"radiusM":28.1,"source":"osm","ref":"relation/17718364"},
       {"name":"Park Povodňová","center":[14.413583,50.008291],"radiusM":39.7,"source":"osm","ref":"relation/17694677"},
-      {"name":null,"center":[14.376451,50.008555],"radiusM":50.1,"source":"osm","ref":"relation/17718376"}
+      {"name":null,"center":[14.376451,50.008555],"radiusM":50.1,"source":"osm","ref":"relation/17718376"},
+      {"name":null,"center":[14.429059,50.012871],"radiusM":44.8,"source":"osm","ref":"way/367809878"}
     ],
     "gn-3070544": [
       {"name":null,"center":[14.893678,50.397639],"radiusM":313.2,"source":"osm","ref":"way/330433774"},
@@ -630,8 +673,7 @@
       {"name":null,"center":[14.927626,50.398897],"radiusM":52,"source":"osm","ref":"way/362237982"}
     ],
     "gn-3070744": [
-      {"name":null,"center":[14.444855,50.0271],"radiusM":46.5,"source":"osm","ref":"relation/15090929"},
-      {"name":null,"center":[14.439515,50.031211],"radiusM":62.8,"source":"osm","ref":"way/157444811"}
+      {"name":null,"center":[14.476206,50.037145],"radiusM":47.8,"source":"osm","ref":"relation/17588784"}
     ],
     "gn-3070862": [
       {"name":null,"center":[14.486843,50.330766],"radiusM":57.7,"source":"osm","ref":"relation/5950707"},
@@ -642,7 +684,8 @@
       {"name":null,"center":[14.487462,50.342623],"radiusM":56.4,"source":"osm","ref":"way/347920618"},
       {"name":null,"center":[14.482436,50.338691],"radiusM":36.4,"source":"osm","ref":"way/105640896"},
       {"name":null,"center":[14.481263,50.367399],"radiusM":44.1,"source":"osm","ref":"way/1317548695"},
-      {"name":null,"center":[14.461764,50.346878],"radiusM":34.1,"source":"osm","ref":"way/425513505"}
+      {"name":null,"center":[14.461764,50.346878],"radiusM":34.1,"source":"osm","ref":"way/425513505"},
+      {"name":null,"center":[14.483815,50.359969],"radiusM":32.1,"source":"osm","ref":"way/337989350"}
     ],
     "gn-3071507": [
       {"name":"Masarykovy sady","center":[13.792003,50.361893],"radiusM":56.6,"source":"osm","ref":"relation/12629690"},
@@ -688,7 +731,9 @@
       {"name":"přírodní památka Velká Klajdovka","center":[16.677167,49.216985],"radiusM":94.6,"source":"osm","ref":"relation/2331971"},
       {"name":null,"center":[16.683056,49.210916],"radiusM":40.1,"source":"osm","ref":"way/1090405596"},
       {"name":null,"center":[16.694158,49.225632],"radiusM":81.2,"source":"osm","ref":"way/882880103"},
-      {"name":"přírodní památka Kavky","center":[16.668546,49.21762],"radiusM":68.4,"source":"osm","ref":"relation/2331321"}
+      {"name":"přírodní památka Kavky","center":[16.668546,49.21762],"radiusM":68.4,"source":"osm","ref":"relation/2331321"},
+      {"name":null,"center":[16.696814,49.20387],"radiusM":57.8,"source":"osm","ref":"way/414255717"},
+      {"name":null,"center":[16.673643,49.220516],"radiusM":29.5,"source":"osm","ref":"way/105860343"}
     ],
     "gn-3071961": [
       {"name":null,"center":[15.023067,50.768159],"radiusM":131.9,"source":"osm","ref":"way/1568896922"},
@@ -699,20 +744,32 @@
       {"name":null,"center":[15.045934,50.746114],"radiusM":89.6,"source":"osm","ref":"way/1473492702"},
       {"name":null,"center":[15.062062,50.782125],"radiusM":58.9,"source":"osm","ref":"way/1147351600"},
       {"name":null,"center":[15.035055,50.767573],"radiusM":53.6,"source":"osm","ref":"way/112618274"},
-      {"name":null,"center":[15.044187,50.748139],"radiusM":60.9,"source":"osm","ref":"way/993728494"},
+      {"name":null,"center":[15.04415,50.748129],"radiusM":59.6,"source":"osm","ref":"way/993728494"},
       {"name":null,"center":[15.086108,50.754998],"radiusM":61.3,"source":"osm","ref":"way/953940869"}
     ],
     "gn-3071966": [
       {"name":null,"center":[14.475188,50.118933],"radiusM":55.8,"source":"osm","ref":"relation/14470419"},
-      {"name":null,"center":[14.490103,50.122256],"radiusM":29.3,"source":"osm","ref":"relation/14596659"},
-      {"name":null,"center":[14.463863,50.128486],"radiusM":36.4,"source":"osm","ref":"way/133659781"}
+      {"name":"park Pod Korábem","center":[14.470208,50.112593],"radiusM":72.8,"source":"osm","ref":"relation/14470433"},
+      {"name":"park Podviní","center":[14.491863,50.111203],"radiusM":44.1,"source":"osm","ref":"relation/7048685"},
+      {"name":"Palmovecký kopec","center":[14.478041,50.101358],"radiusM":32.7,"source":"osm","ref":"relation/7784508"},
+      {"name":null,"center":[14.474068,50.096632],"radiusM":43.7,"source":"osm","ref":"way/33638784"},
+      {"name":null,"center":[14.493225,50.108925],"radiusM":32.1,"source":"osm","ref":"relation/14470450"},
+      {"name":null,"center":[14.466298,50.095418],"radiusM":35.3,"source":"osm","ref":"relation/13998984"},
+      {"name":null,"center":[14.471399,50.096329],"radiusM":38.4,"source":"osm","ref":"relation/13998990"},
+      {"name":null,"center":[14.468584,50.097409],"radiusM":50.2,"source":"osm","ref":"way/1123927875"},
+      {"name":null,"center":[14.468085,50.110051],"radiusM":38.2,"source":"osm","ref":"relation/3608658"}
     ],
     "gn-3072137": [
       {"name":null,"center":[14.52573,50.131692],"radiusM":220.7,"source":"osm","ref":"relation/17356641"},
       {"name":"národní přírodní památka Letiště Letňany","center":[14.527451,50.131931],"radiusM":225.2,"source":"osm","ref":"relation/2216276"},
       {"name":null,"center":[14.546428,50.126409],"radiusM":138.8,"source":"osm","ref":"way/759212276"},
       {"name":null,"center":[14.545207,50.123282],"radiusM":112.5,"source":"osm","ref":"way/759227994"},
-      {"name":"Čakovický zámecký park","center":[14.521316,50.15309],"radiusM":53.6,"source":"osm","ref":"way/17681087"}
+      {"name":"Čakovický zámecký park","center":[14.521316,50.15309],"radiusM":53.6,"source":"osm","ref":"way/17681087"},
+      {"name":null,"center":[14.538839,50.122988],"radiusM":53.7,"source":"osm","ref":"way/759132977"},
+      {"name":null,"center":[14.503311,50.140294],"radiusM":99.6,"source":"osm","ref":"way/246796220"},
+      {"name":null,"center":[14.505009,50.145776],"radiusM":30,"source":"osm","ref":"relation/17356720"},
+      {"name":null,"center":[14.504133,50.136577],"radiusM":48.2,"source":"osm","ref":"relation/17356659"},
+      {"name":null,"center":[14.550092,50.127385],"radiusM":52.9,"source":"osm","ref":"relation/10493808"}
     ],
     "gn-3072463": [
       {"name":null,"center":[15.258678,49.964097],"radiusM":161.1,"source":"osm","ref":"way/307034549"},
@@ -756,23 +813,28 @@
       {"name":null,"center":[14.455441,50.021666],"radiusM":35.6,"source":"osm","ref":"relation/15090964"},
       {"name":null,"center":[14.436013,50.033849],"radiusM":47.5,"source":"osm","ref":"way/1130880030"},
       {"name":null,"center":[14.443891,50.03013],"radiusM":39.1,"source":"osm","ref":"relation/15090927"},
-      {"name":null,"center":[14.441116,50.030084],"radiusM":63,"source":"osm","ref":"way/218856057"}
+      {"name":null,"center":[14.441116,50.030084],"radiusM":63,"source":"osm","ref":"way/218856057"},
+      {"name":null,"center":[14.444855,50.0271],"radiusM":46.5,"source":"osm","ref":"relation/15090929"},
+      {"name":null,"center":[14.439515,50.031211],"radiusM":62.8,"source":"osm","ref":"way/157444811"},
+      {"name":null,"center":[14.43633,50.041845],"radiusM":29,"source":"osm","ref":"relation/15090846"},
+      {"name":null,"center":[14.430751,50.039114],"radiusM":42.9,"source":"osm","ref":"relation/15090852"}
     ],
     "gn-3072929": [
       {"name":null,"center":[14.306457,50.244107],"radiusM":51.9,"source":"osm","ref":"way/32813906"},
       {"name":null,"center":[14.316012,50.25962],"radiusM":52.3,"source":"osm","ref":"relation/5305931"},
-      {"name":null,"center":[14.277366,50.230989],"radiusM":69.7,"source":"osm","ref":"relation/18106011"},
       {"name":null,"center":[14.309901,50.257653],"radiusM":77.6,"source":"osm","ref":"way/245062716"},
       {"name":null,"center":[14.301072,50.243486],"radiusM":75.1,"source":"osm","ref":"way/42971516"},
       {"name":null,"center":[14.307515,50.258134],"radiusM":60.7,"source":"osm","ref":"way/51152173"},
       {"name":null,"center":[14.340125,50.23182],"radiusM":35.2,"source":"osm","ref":"way/277860788"},
       {"name":null,"center":[14.311759,50.221609],"radiusM":57.7,"source":"osm","ref":"way/465128400"},
       {"name":null,"center":[14.288578,50.227434],"radiusM":52.1,"source":"osm","ref":"way/1319572899"},
-      {"name":null,"center":[14.30067,50.225398],"radiusM":46.1,"source":"osm","ref":"way/303019993"}
+      {"name":null,"center":[14.30067,50.225398],"radiusM":46.1,"source":"osm","ref":"way/303019993"},
+      {"name":null,"center":[14.314047,50.242804],"radiusM":58.5,"source":"osm","ref":"way/46999587"}
     ],
     "gn-3072931": [
       {"name":"Riegrovy sady","center":[14.439384,50.080213],"radiusM":69.8,"source":"osm","ref":"relation/7455148"},
-      {"name":"Kateřinská zahrada","center":[14.425462,50.073003],"radiusM":55.2,"source":"osm","ref":"relation/1572504"}
+      {"name":"sady Svatopluka Čecha","center":[14.446371,50.076656],"radiusM":28.8,"source":"osm","ref":"relation/7455196"},
+      {"name":null,"center":[14.441247,50.079686],"radiusM":35.8,"source":"osm","ref":"way/930897221"}
     ],
     "gn-3072934": [
       {"name":"přírodní památka Medlánecké kopce","center":[16.567116,49.235352],"radiusM":63,"source":"osm","ref":"relation/2327598"},
@@ -780,7 +842,11 @@
       {"name":"Městský sportovní areál","center":[16.586514,49.22697],"radiusM":69.5,"source":"osm","ref":"way/1380438304"},
       {"name":null,"center":[16.567117,49.23535],"radiusM":63,"source":"osm","ref":"way/53657787"},
       {"name":null,"center":[16.611804,49.217175],"radiusM":36.6,"source":"osm","ref":"relation/21202407"},
-      {"name":null,"center":[16.595624,49.242349],"radiusM":58.8,"source":"osm","ref":"relation/11094117"}
+      {"name":null,"center":[16.595624,49.242349],"radiusM":58.8,"source":"osm","ref":"relation/11094117"},
+      {"name":"Domov pro seniory Kociánka","center":[16.609385,49.228248],"radiusM":31.2,"source":"osm","ref":"way/180746808"},
+      {"name":null,"center":[16.620666,49.227308],"radiusM":54,"source":"osm","ref":"way/275929907"},
+      {"name":null,"center":[16.618171,49.23339],"radiusM":33.5,"source":"osm","ref":"relation/6691581"},
+      {"name":null,"center":[16.622718,49.229675],"radiusM":37,"source":"osm","ref":"way/275929908"}
     ],
     "gn-3073193": [
       {"name":"Park Cibulka","center":[14.351708,50.063699],"radiusM":131,"source":"osm","ref":"relation/5888382"},
@@ -788,7 +854,11 @@
       {"name":"Klášterní zahrada","center":[14.355719,50.08675],"radiusM":82.4,"source":"osm","ref":"way/31062056"},
       {"name":null,"center":[14.342339,50.079701],"radiusM":99,"source":"osm","ref":"way/61606083"},
       {"name":"přírodní památka Vidoule","center":[14.361113,50.060172],"radiusM":29.3,"source":"osm","ref":"relation/2327348"},
-      {"name":null,"center":[14.359945,50.085329],"radiusM":42.3,"source":"osm","ref":"relation/1373889"}
+      {"name":null,"center":[14.359945,50.085329],"radiusM":42.3,"source":"osm","ref":"relation/1373889"},
+      {"name":"Klamovka","center":[14.37654,50.071823],"radiusM":67.6,"source":"osm","ref":"relation/14236626"},
+      {"name":null,"center":[14.363586,50.056812],"radiusM":41.9,"source":"osm","ref":"way/363304565"},
+      {"name":null,"center":[14.351905,50.047174],"radiusM":54.9,"source":"osm","ref":"way/364806834"},
+      {"name":null,"center":[14.368484,50.051993],"radiusM":31.7,"source":"osm","ref":"way/12177385"}
     ],
     "gn-3073254": [
       {"name":null,"center":[18.172286,49.591949],"radiusM":136.1,"source":"osm","ref":"way/307210731"},
@@ -818,7 +888,13 @@
       {"name":null,"center":[14.441005,50.132799],"radiusM":72.5,"source":"osm","ref":"relation/4761376"},
       {"name":null,"center":[14.434949,50.120395],"radiusM":84.4,"source":"osm","ref":"relation/14420559"},
       {"name":null,"center":[14.44818,50.1196],"radiusM":53,"source":"osm","ref":"relation/14470347"},
-      {"name":null,"center":[14.450953,50.12837],"radiusM":29.7,"source":"osm","ref":"relation/14540458"}
+      {"name":null,"center":[14.450953,50.12837],"radiusM":29.7,"source":"osm","ref":"relation/14540458"},
+      {"name":null,"center":[14.463863,50.128488],"radiusM":36.3,"source":"osm","ref":"way/133659781"},
+      {"name":null,"center":[14.46637,50.128276],"radiusM":28.7,"source":"osm","ref":"relation/6127544"},
+      {"name":"Park Václava Dolejška","center":[14.466594,50.123904],"radiusM":34.9,"source":"osm","ref":"way/754276097"},
+      {"name":null,"center":[14.469578,50.142603],"radiusM":61.9,"source":"osm","ref":"relation/17338715"},
+      {"name":null,"center":[14.454141,50.129601],"radiusM":47.9,"source":"osm","ref":"way/316613310"},
+      {"name":null,"center":[14.454392,50.132084],"radiusM":29.2,"source":"osm","ref":"way/1492553372"}
     ],
     "gn-3073660": [
       {"name":null,"center":[13.262039,49.409244],"radiusM":104.7,"source":"osm","ref":"relation/4662572"},
@@ -861,7 +937,7 @@
       {"name":null,"center":[12.892737,50.246051],"radiusM":102.7,"source":"osm","ref":"way/26022270"},
       {"name":null,"center":[12.883017,50.245007],"radiusM":104.8,"source":"osm","ref":"way/349633018"},
       {"name":null,"center":[12.87267,50.226293],"radiusM":89.4,"source":"osm","ref":"way/856418538"},
-      {"name":null,"center":[12.881467,50.248206],"radiusM":70.4,"source":"osm","ref":"relation/5208241"},
+      {"name":null,"center":[12.881466,50.248207],"radiusM":70.4,"source":"osm","ref":"relation/5208241"},
       {"name":null,"center":[12.861133,50.253087],"radiusM":45.4,"source":"osm","ref":"relation/5225043"},
       {"name":null,"center":[12.88947,50.215482],"radiusM":63.5,"source":"osm","ref":"way/989891673"},
       {"name":null,"center":[12.862488,50.249345],"radiusM":50.2,"source":"osm","ref":"relation/21373525"},
@@ -917,7 +993,7 @@
     ],
     "gn-3074204": [
       {"name":"CHKO Český ráj","center":[15.330778,50.452993],"radiusM":204.1,"source":"osm","ref":"relation/2022071"},
-      {"name":null,"center":[15.372505,50.456531],"radiusM":113.3,"source":"osm","ref":"relation/12800931"},
+      {"name":null,"center":[15.372513,50.456531],"radiusM":113.3,"source":"osm","ref":"relation/12800931"},
       {"name":null,"center":[15.325642,50.431259],"radiusM":115.2,"source":"osm","ref":"way/942510352"},
       {"name":null,"center":[15.366709,50.454477],"radiusM":92.4,"source":"osm","ref":"relation/12800937"},
       {"name":null,"center":[15.367449,50.440396],"radiusM":46.7,"source":"osm","ref":"way/309369682"},
@@ -960,10 +1036,20 @@
       {"name":null,"center":[15.842712,50.187746],"radiusM":89.1,"source":"osm","ref":"way/274973925"},
       {"name":null,"center":[15.822103,50.193417],"radiusM":84,"source":"osm","ref":"relation/7070028"},
       {"name":null,"center":[15.865151,50.212281],"radiusM":69.7,"source":"osm","ref":"relation/7544368"},
-      {"name":"Jiráskovy sady","center":[15.827513,50.206596],"radiusM":65,"source":"osm","ref":"way/28922246"}
+      {"name":"Jiráskovy sady","center":[15.827513,50.206596],"radiusM":65,"source":"osm","ref":"way/28922246"},
+      {"name":null,"center":[15.866588,50.206871],"radiusM":66.3,"source":"osm","ref":"relation/16400424"}
     ],
     "gn-3075605": [
-      {"name":null,"center":[14.441886,50.096512],"radiusM":41.5,"source":"osm","ref":"relation/3366544"}
+      {"name":null,"center":[14.441886,50.096512],"radiusM":41.5,"source":"osm","ref":"relation/3366544"},
+      {"name":null,"center":[14.461371,50.101322],"radiusM":69,"source":"osm","ref":"way/1123723934"},
+      {"name":null,"center":[14.431847,50.112921],"radiusM":32.6,"source":"osm","ref":"way/43302276"},
+      {"name":null,"center":[14.429447,50.114741],"radiusM":58.9,"source":"osm","ref":"way/316881041"},
+      {"name":null,"center":[14.427949,50.113273],"radiusM":29.7,"source":"osm","ref":"way/1590633683"},
+      {"name":null,"center":[14.439543,50.114788],"radiusM":32.6,"source":"osm","ref":"way/409965008"},
+      {"name":null,"center":[14.429388,50.109031],"radiusM":38.3,"source":"osm","ref":"way/897193055"},
+      {"name":null,"center":[14.438389,50.109637],"radiusM":29,"source":"osm","ref":"relation/13827132"},
+      {"name":null,"center":[14.427879,50.108522],"radiusM":31.9,"source":"osm","ref":"way/317981851"},
+      {"name":null,"center":[14.439636,50.098906],"radiusM":29.2,"source":"osm","ref":"way/1539835862"}
     ],
     "gn-3075654": [
       {"name":null,"center":[17.162962,48.839106],"radiusM":120.7,"source":"osm","ref":"way/1021491594"},
@@ -974,12 +1060,13 @@
       {"name":null,"center":[17.14195,48.863089],"radiusM":60.3,"source":"osm","ref":"way/971366779"},
       {"name":null,"center":[17.157787,48.859177],"radiusM":62,"source":"osm","ref":"relation/16136635"},
       {"name":null,"center":[17.130372,48.845488],"radiusM":74.3,"source":"osm","ref":"way/375320982"},
-      {"name":null,"center":[17.106264,48.863029],"radiusM":50,"source":"osm","ref":"way/978083621"}
+      {"name":null,"center":[17.106264,48.863029],"radiusM":50,"source":"osm","ref":"way/978083621"},
+      {"name":null,"center":[17.12937,48.846851],"radiusM":28.9,"source":"osm","ref":"way/390820666"}
     ],
     "gn-3075919": [
       {"name":null,"center":[15.549336,49.594673],"radiusM":147.8,"source":"osm","ref":"way/310528464"},
       {"name":null,"center":[15.58946,49.627174],"radiusM":126.8,"source":"osm","ref":"relation/4144276"},
-      {"name":"Park Budoucnost (way/125205129)","center":[15.583902,49.608817],"radiusM":64.7,"source":"osm","ref":"way/125205129"},
+      {"name":"Park Budoucnost","center":[15.583902,49.608817],"radiusM":64.7,"source":"osm","ref":"way/125205129"},
       {"name":null,"center":[15.564798,49.593141],"radiusM":106.8,"source":"osm","ref":"way/310615713"},
       {"name":null,"center":[15.547963,49.610094],"radiusM":71.4,"source":"osm","ref":"relation/4150116"},
       {"name":null,"center":[15.584907,49.624883],"radiusM":92.1,"source":"osm","ref":"way/310136448"},
@@ -996,7 +1083,9 @@
       {"name":null,"center":[18.441914,49.779963],"radiusM":49.7,"source":"osm","ref":"way/551051031"},
       {"name":null,"center":[18.432327,49.7677],"radiusM":95.1,"source":"osm","ref":"way/363611066"},
       {"name":null,"center":[18.449055,49.763059],"radiusM":80.5,"source":"osm","ref":"relation/4067860"},
-      {"name":null,"center":[18.440291,49.773768],"radiusM":41.6,"source":"osm","ref":"way/551058878"}
+      {"name":null,"center":[18.440291,49.773768],"radiusM":41.6,"source":"osm","ref":"way/551058878"},
+      {"name":null,"center":[18.43585,49.77509],"radiusM":45.8,"source":"osm","ref":"way/551058875"},
+      {"name":null,"center":[18.424926,49.781712],"radiusM":39.4,"source":"osm","ref":"way/551058865"}
     ],
     "gn-3076127": [
       {"name":null,"center":[18.343867,49.699097],"radiusM":90.9,"source":"osm","ref":"relation/6060489"},
@@ -1013,7 +1102,14 @@
     "gn-3077216": [
       {"name":"přírodní památka Královská obora","center":[14.414848,50.109504],"radiusM":100.5,"source":"osm","ref":"relation/2327644"},
       {"name":"Královská obora","center":[14.414949,50.109613],"radiusM":107.3,"source":"osm","ref":"relation/7835590"},
-      {"name":"Velká strahovská zahrada","center":[14.392016,50.087151],"radiusM":58.2,"source":"osm","ref":"way/27581161"}
+      {"name":"Velká strahovská zahrada","center":[14.392016,50.087151],"radiusM":58.2,"source":"osm","ref":"way/27581161"},
+      {"name":null,"center":[14.364327,50.112258],"radiusM":64.6,"source":"osm","ref":"relation/13359317"},
+      {"name":"přírodní památka Dolní Šárka","center":[14.380732,50.119823],"radiusM":32,"source":"osm","ref":"relation/2327486"},
+      {"name":"Centrální park Hanspaulka","center":[14.381472,50.105933],"radiusM":63.4,"source":"osm","ref":"relation/7208351"},
+      {"name":"Královská zahrada","center":[14.401116,50.09292],"radiusM":43.3,"source":"osm","ref":"relation/3372233"},
+      {"name":"Horní Jelení příkop","center":[14.396649,50.091433],"radiusM":28.7,"source":"osm","ref":"relation/2434201"},
+      {"name":"Kotlářka","center":[14.384925,50.107367],"radiusM":39.7,"source":"osm","ref":"way/317986475"},
+      {"name":null,"center":[14.381224,50.109871],"radiusM":35.9,"source":"osm","ref":"way/25698451"}
     ],
     "gn-3077244": [
       {"name":null,"center":[14.248468,50.777443],"radiusM":76.8,"source":"osm","ref":"relation/21700684"},
@@ -1036,7 +1132,8 @@
       {"name":null,"center":[15.805235,49.967039],"radiusM":40.7,"source":"osm","ref":"relation/16284167"},
       {"name":null,"center":[15.761698,49.958629],"radiusM":64.3,"source":"osm","ref":"relation/21745126"},
       {"name":null,"center":[15.775038,49.94474],"radiusM":67.6,"source":"osm","ref":"way/299625904"},
-      {"name":"Plovárna","center":[15.80441,49.9408],"radiusM":47.5,"source":"osm","ref":"way/59096050"}
+      {"name":"Plovárna","center":[15.80441,49.9408],"radiusM":47.5,"source":"osm","ref":"way/59096050"},
+      {"name":null,"center":[15.806516,49.937054],"radiusM":50.5,"source":"osm","ref":"way/1447152348"}
     ],
     "gn-3077685": [
       {"name":null,"center":[13.433447,50.477259],"radiusM":109.9,"source":"osm","ref":"relation/13748785"},
@@ -1048,7 +1145,7 @@
       {"name":null,"center":[13.430227,50.479265],"radiusM":66.1,"source":"osm","ref":"relation/13793775"},
       {"name":null,"center":[13.437548,50.450694],"radiusM":53.2,"source":"osm","ref":"relation/15656203"},
       {"name":null,"center":[13.413943,50.481319],"radiusM":70.8,"source":"osm","ref":"relation/13757211"},
-      {"name":null,"center":[13.441086,50.478247],"radiusM":61.6,"source":"osm","ref":"way/1026521722"}
+      {"name":null,"center":[13.437457,50.477797],"radiusM":45.7,"source":"osm","ref":"way/1026809246"}
     ],
     "gn-3077700": [
       {"name":null,"center":[14.514753,50.029255],"radiusM":41.5,"source":"osm","ref":"relation/8342935"},
@@ -1057,10 +1154,13 @@
       {"name":null,"center":[14.492779,50.019141],"radiusM":71.9,"source":"osm","ref":"way/312931691"},
       {"name":null,"center":[14.527267,50.039512],"radiusM":50.3,"source":"osm","ref":"way/160783656"},
       {"name":null,"center":[14.51784,50.017843],"radiusM":61.4,"source":"osm","ref":"way/1036031046"},
-      {"name":null,"center":[14.502789,50.045862],"radiusM":60.5,"source":"osm","ref":"way/1182133046"}
+      {"name":null,"center":[14.502789,50.045862],"radiusM":60.5,"source":"osm","ref":"way/1182133046"},
+      {"name":null,"center":[14.534353,50.044911],"radiusM":46.5,"source":"osm","ref":"relation/17532218"},
+      {"name":null,"center":[14.497388,50.01505],"radiusM":41.5,"source":"osm","ref":"relation/17639580"},
+      {"name":null,"center":[14.496984,50.041076],"radiusM":40.4,"source":"osm","ref":"relation/17588734"}
     ],
     "gn-3077835": [
-      {"name":null,"center":[12.390338,50.09596],"radiusM":124.4,"source":"osm","ref":"relation/20189156"},
+      {"name":null,"center":[12.39035,50.095958],"radiusM":124.2,"source":"osm","ref":"relation/20189156"},
       {"name":null,"center":[12.341134,50.069031],"radiusM":158.4,"source":"osm","ref":"way/311032171"},
       {"name":null,"center":[12.356052,50.08884],"radiusM":99.6,"source":"osm","ref":"relation/7765951"},
       {"name":null,"center":[12.356271,50.082437],"radiusM":154.4,"source":"osm","ref":"relation/5241316"},
@@ -1068,7 +1168,7 @@
       {"name":null,"center":[12.383574,50.090451],"radiusM":87.8,"source":"osm","ref":"way/77101397"},
       {"name":null,"center":[12.407473,50.073906],"radiusM":101.6,"source":"osm","ref":"way/351246816"},
       {"name":null,"center":[12.359057,50.080869],"radiusM":67.2,"source":"osm","ref":"way/275029233"},
-      {"name":null,"center":[12.378328,50.058058],"radiusM":75.7,"source":"osm","ref":"relation/5144220"},
+      {"name":null,"center":[12.378344,50.058063],"radiusM":75.5,"source":"osm","ref":"relation/5144220"},
       {"name":null,"center":[12.363392,50.058725],"radiusM":104.1,"source":"osm","ref":"way/345334037"}
     ],
     "gn-3077882": [
@@ -1084,7 +1184,7 @@
       {"name":null,"center":[18.613768,49.739434],"radiusM":43.5,"source":"osm","ref":"way/219489464"}
     ],
     "gn-3077916": [
-      {"name":"Stromovka","center":[14.45488,48.966257],"radiusM":80.3,"source":"osm","ref":"way/26534322"},
+      {"name":"Stromovka","center":[14.462401,48.969189],"radiusM":69.4,"source":"osm","ref":"way/26534322"},
       {"name":"Dlouhá louka","center":[14.466321,48.974688],"radiusM":44.3,"source":"osm","ref":"way/402124463"},
       {"name":null,"center":[14.504956,48.963293],"radiusM":115.3,"source":"osm","ref":"way/298780708"},
       {"name":null,"center":[14.498464,48.990589],"radiusM":115.5,"source":"osm","ref":"way/298781294"},
@@ -1098,7 +1198,7 @@
     "gn-3077929": [
       {"name":null,"center":[14.565525,50.701294],"radiusM":366.5,"source":"osm","ref":"relation/4445589"},
       {"name":null,"center":[14.516268,50.695332],"radiusM":228.3,"source":"osm","ref":"relation/20370503"},
-      {"name":null,"center":[14.570372,50.693729],"radiusM":188.7,"source":"osm","ref":"relation/8080451"},
+      {"name":null,"center":[14.570408,50.693568],"radiusM":186.2,"source":"osm","ref":"relation/8080451"},
       {"name":null,"center":[14.566949,50.666484],"radiusM":177.5,"source":"osm","ref":"way/319703338"},
       {"name":null,"center":[14.561454,50.691289],"radiusM":146.9,"source":"osm","ref":"way/829085645"},
       {"name":null,"center":[14.551319,50.696818],"radiusM":199.9,"source":"osm","ref":"way/319750443"},
@@ -1123,7 +1223,13 @@
       {"name":"Lužánky","center":[16.608274,49.205799],"radiusM":136.4,"source":"osm","ref":"way/7726754"},
       {"name":"přírodní rezervace Kamenný vrch","center":[16.552063,49.183465],"radiusM":58.8,"source":"osm","ref":"relation/2332306"},
       {"name":"Pod Plachtami","center":[16.548766,49.176775],"radiusM":61.8,"source":"osm","ref":"relation/5638014"},
-      {"name":null,"center":[16.631859,49.154781],"radiusM":86.3,"source":"osm","ref":"relation/4763866"}
+      {"name":null,"center":[16.631859,49.154781],"radiusM":86.3,"source":"osm","ref":"relation/4763866"},
+      {"name":null,"center":[16.638728,49.225071],"radiusM":51.2,"source":"osm","ref":"relation/5558350"},
+      {"name":"Kšírovka Golf Academy","center":[16.617887,49.168651],"radiusM":34,"source":"osm","ref":"relation/13330283"},
+      {"name":null,"center":[16.626581,49.167752],"radiusM":50.6,"source":"osm","ref":"way/1093314595"},
+      {"name":"Janáčkův park","center":[16.611895,49.198568],"radiusM":31.5,"source":"osm","ref":"way/966977170"},
+      {"name":null,"center":[16.629203,49.224542],"radiusM":32.5,"source":"osm","ref":"way/275929924"},
+      {"name":null,"center":[16.615325,49.205561],"radiusM":72.1,"source":"osm","ref":"way/325151178"}
     ],
     "gn-3078773": [
       {"name":"CHKO Soutok","center":[16.865363,48.760117],"radiusM":99,"source":"osm","ref":"relation/19343339"},
@@ -1141,7 +1247,11 @@
       {"name":"Kavčí hory","center":[14.419899,50.049384],"radiusM":65.8,"source":"osm","ref":"relation/277545"},
       {"name":null,"center":[14.402138,50.029936],"radiusM":45,"source":"osm","ref":"relation/15408126"},
       {"name":null,"center":[14.425504,50.034062],"radiusM":44,"source":"osm","ref":"way/1137104071"},
-      {"name":"Žluté lázně","center":[14.41428,50.049714],"radiusM":30.1,"source":"osm","ref":"relation/8334580"}
+      {"name":"Žluté lázně","center":[14.41428,50.049714],"radiusM":30.1,"source":"osm","ref":"relation/8334580"},
+      {"name":null,"center":[14.384754,50.034291],"radiusM":33.4,"source":"osm","ref":"relation/17020422"},
+      {"name":"Practice Range","center":[14.400845,50.024225],"radiusM":49.8,"source":"osm","ref":"way/171479172"},
+      {"name":null,"center":[14.401914,50.027467],"radiusM":42.6,"source":"osm","ref":"way/1138466069"},
+      {"name":null,"center":[14.431381,50.035489],"radiusM":34.6,"source":"osm","ref":"way/1130880035"}
     ],
     "gn-3078837": [
       {"name":null,"center":[14.663437,50.203805],"radiusM":172.4,"source":"osm","ref":"relation/20419569"},
@@ -1175,7 +1285,9 @@
       {"name":null,"center":[14.422593,50.1154],"radiusM":64.4,"source":"osm","ref":"way/288764352"},
       {"name":"přírodní rezervace Podhoří","center":[14.400668,50.132003],"radiusM":42.6,"source":"osm","ref":"relation/2332510"},
       {"name":null,"center":[14.41186,50.141053],"radiusM":86.1,"source":"osm","ref":"relation/7922473"},
-      {"name":"přírodní památka Zámky","center":[14.400134,50.143986],"radiusM":29.1,"source":"osm","ref":"relation/2327372"}
+      {"name":"přírodní památka Zámky","center":[14.400134,50.143986],"radiusM":29.1,"source":"osm","ref":"relation/2327372"},
+      {"name":null,"center":[14.419726,50.154852],"radiusM":37.2,"source":"osm","ref":"way/312998207"},
+      {"name":null,"center":[14.414861,50.140591],"radiusM":86.1,"source":"osm","ref":"way/242050062"}
     ],
     "gn-3079273": [
       {"name":null,"center":[16.623203,49.349399],"radiusM":80.6,"source":"osm","ref":"way/318980656"},
@@ -1210,13 +1322,14 @@
       {"name":null,"center":[14.687773,49.774346],"radiusM":88.1,"source":"osm","ref":"way/601299617"},
       {"name":"Rosarium","center":[14.658655,49.777323],"radiusM":57.4,"source":"osm","ref":"relation/6954861"},
       {"name":null,"center":[14.671242,49.794781],"radiusM":72.6,"source":"osm","ref":"way/317713770"},
-      {"name":null,"center":[14.705229,49.788572],"radiusM":46.9,"source":"osm","ref":"way/210993744"}
+      {"name":null,"center":[14.705229,49.788572],"radiusM":46.9,"source":"osm","ref":"way/210993744"},
+      {"name":null,"center":[14.672122,49.792771],"radiusM":57.4,"source":"osm","ref":"way/317713813"}
     ],
     "gn-6269470": [
       {"name":"přírodní památka Počernický rybník","center":[14.581111,50.087461],"radiusM":42.6,"source":"osm","ref":"relation/2327215"},
       {"name":"U Čeňku","center":[14.576147,50.099404],"radiusM":138.1,"source":"osm","ref":"relation/11645696"},
       {"name":null,"center":[14.587842,50.126008],"radiusM":139.3,"source":"osm","ref":"relation/9082087"},
-      {"name":"přírodní rezervace V Pískovně","center":[14.574109,50.094552],"radiusM":55.3,"source":"osm","ref":"relation/2332677"},
+      {"name":"přírodní rezervace V Pískovně","center":[14.573182,50.093706],"radiusM":31.5,"source":"osm","ref":"relation/2332677"},
       {"name":null,"center":[14.568309,50.096751],"radiusM":49.2,"source":"osm","ref":"relation/4781777"},
       {"name":null,"center":[14.552177,50.111273],"radiusM":83.6,"source":"osm","ref":"way/42733547"},
       {"name":null,"center":[14.577774,50.121696],"radiusM":61.8,"source":"osm","ref":"way/1281134666"},
@@ -1227,10 +1340,14 @@
     "gn-6694367": [
       {"name":"Špilberk - park","center":[16.596528,49.194942],"radiusM":49.9,"source":"osm","ref":"relation/115794"},
       {"name":null,"center":[16.605603,49.17201],"radiusM":53.8,"source":"osm","ref":"way/191895654"},
-      {"name":"Janáčkův park","center":[16.611895,49.198568],"radiusM":31.5,"source":"osm","ref":"way/966977170"},
-      {"name":null,"center":[16.615325,49.205561],"radiusM":72.1,"source":"osm","ref":"way/325151178"},
-      {"name":null,"center":[16.599237,49.196577],"radiusM":39.7,"source":"osm","ref":"way/168248389"},
-      {"name":"Schreberovy zahrádky","center":[16.621511,49.207946],"radiusM":53.1,"source":"osm","ref":"way/307222938"}
+      {"name":null,"center":[16.623704,49.179056],"radiusM":53.3,"source":"osm","ref":"way/1454111670"},
+      {"name":"Park Škrobárenská","center":[16.623073,49.182805],"radiusM":36.5,"source":"osm","ref":"way/1090418696"},
+      {"name":null,"center":[16.628562,49.176284],"radiusM":30,"source":"osm","ref":"way/344663623"},
+      {"name":null,"center":[16.615774,49.175067],"radiusM":43.4,"source":"osm","ref":"way/344663624"},
+      {"name":null,"center":[16.597111,49.187119],"radiusM":31.9,"source":"osm","ref":"way/85069752"},
+      {"name":null,"center":[16.598189,49.18128],"radiusM":36.6,"source":"osm","ref":"way/508884135"},
+      {"name":null,"center":[16.596782,49.177362],"radiusM":36.2,"source":"osm","ref":"way/32973949"},
+      {"name":null,"center":[16.608885,49.184201],"radiusM":34.5,"source":"osm","ref":"way/233955856"}
     ]
   }
 }

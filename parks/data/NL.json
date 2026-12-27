@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "NL",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -7,22 +7,24 @@
       {"name":"Engelse Werk","center":[6.071311,52.496404],"radiusM":28.2,"source":"osm","ref":"way/6316667"},
       {"name":"Park De Wezenlanden","center":[6.106029,52.508701],"radiusM":81.3,"source":"osm","ref":"way/51931431"},
       {"name":"Uiterwaarden Zwarte Water en Vecht","center":[6.135083,52.53726],"radiusM":126.5,"source":"osm","ref":"relation/10398638"},
-      {"name":null,"center":[6.13538,52.516223],"radiusM":106.3,"source":"osm","ref":"way/1476267677"},
+      {"name":null,"center":[6.135381,52.516216],"radiusM":106.2,"source":"osm","ref":"way/1476267677"},
       {"name":null,"center":[6.077704,52.491215],"radiusM":52.7,"source":"osm","ref":"relation/13629050"},
       {"name":null,"center":[6.084434,52.487614],"radiusM":111.6,"source":"osm","ref":"relation/13637306"},
       {"name":null,"center":[6.075066,52.487865],"radiusM":87.1,"source":"osm","ref":"way/87404948"},
-      {"name":null,"center":[6.062146,52.497481],"radiusM":60.1,"source":"osm","ref":"way/1017634089"},
-      {"name":null,"center":[6.116815,52.53329],"radiusM":97.4,"source":"osm","ref":"way/1019032516"}
+      {"name":null,"center":[6.062146,52.49748],"radiusM":60.1,"source":"osm","ref":"way/1017634089"},
+      {"name":null,"center":[6.116815,52.53329],"radiusM":97.4,"source":"osm","ref":"way/1019032516"},
+      {"name":null,"center":[6.054519,52.501568],"radiusM":69.6,"source":"osm","ref":"relation/1300436"}
     ],
     "gn-2743493": [
-      {"name":"Groot Koninkrijk","center":[4.604858,51.802038],"radiusM":79.3,"source":"osm","ref":"way/981276860"},
+      {"name":"Groot Koninkrijk","center":[4.604846,51.80204],"radiusM":79.3,"source":"osm","ref":"way/981276860"},
       {"name":"Develpark","center":[4.62441,51.819221],"radiusM":39,"source":"osm","ref":"way/489842750"},
-      {"name":null,"center":[4.63639,51.800994],"radiusM":71.5,"source":"osm","ref":"way/1570386564"},
+      {"name":null,"center":[4.636393,51.800997],"radiusM":71.7,"source":"osm","ref":"way/1570386564"},
       {"name":null,"center":[4.59855,51.82141],"radiusM":108.5,"source":"osm","ref":"relation/16907903"},
       {"name":"Sportcomplex Bakestein","center":[4.615981,51.826818],"radiusM":44.1,"source":"osm","ref":"relation/1791874"},
       {"name":null,"center":[4.616545,51.828037],"radiusM":53.7,"source":"osm","ref":"relation/1791873"},
       {"name":null,"center":[4.629577,51.830754],"radiusM":29.9,"source":"osm","ref":"way/133326798"},
-      {"name":null,"center":[4.63806,51.799909],"radiusM":28.4,"source":"osm","ref":"way/1570386567"}
+      {"name":null,"center":[4.63806,51.799909],"radiusM":28.4,"source":"osm","ref":"way/1570386567"},
+      {"name":null,"center":[4.619401,51.79642],"radiusM":28.1,"source":"osm","ref":"way/101837886"}
     ],
     "gn-2743595": [
       {"name":null,"center":[5.101373,52.688553],"radiusM":165.9,"source":"osm","ref":"way/1365255378"},
@@ -44,7 +46,9 @@
       {"name":null,"center":[6.178331,52.1263],"radiusM":156.7,"source":"osm","ref":"way/59415410"},
       {"name":null,"center":[6.191559,52.118048],"radiusM":79.9,"source":"osm","ref":"relation/917246"},
       {"name":null,"center":[6.234899,52.147783],"radiusM":130.1,"source":"osm","ref":"way/59857754"},
-      {"name":null,"center":[6.182668,52.119705],"radiusM":90.9,"source":"osm","ref":"way/59415066"}
+      {"name":null,"center":[6.182668,52.119705],"radiusM":90.9,"source":"osm","ref":"way/59415066"},
+      {"name":"Het Wolferinck","center":[6.224608,52.154609],"radiusM":60.8,"source":"osm","ref":"relation/14407553"},
+      {"name":null,"center":[6.184992,52.14554],"radiusM":66.2,"source":"osm","ref":"way/1028585092"}
     ],
     "gn-2743856": [
       {"name":"Zoetermeerse Meerpolder","center":[4.462575,52.074002],"radiusM":76.1,"source":"osm","ref":"relation/8898235"},
@@ -55,27 +59,32 @@
       {"name":null,"center":[4.455555,52.071499],"radiusM":55.6,"source":"osm","ref":"relation/2385407"},
       {"name":null,"center":[4.460855,52.048122],"radiusM":32.6,"source":"osm","ref":"way/45847800"},
       {"name":"Floriadepark","center":[4.466733,52.042719],"radiusM":63.7,"source":"osm","ref":"way/524217730"},
-      {"name":"Burgemeester Aptrootpark","center":[4.493372,52.058889],"radiusM":48.2,"source":"osm","ref":"way/1362067431"}
+      {"name":"Burgemeester Aptrootpark","center":[4.493372,52.058889],"radiusM":48.2,"source":"osm","ref":"way/1362067431"},
+      {"name":null,"center":[4.50887,52.076538],"radiusM":28.9,"source":"osm","ref":"way/95306455"}
     ],
     "gn-2743949": [
-      {"name":"de Rijnstrangen","center":[6.055367,51.911656],"radiusM":203.2,"source":"osm","ref":"way/675964291"},
+      {"name":"de Rijnstrangen","center":[6.055338,51.911663],"radiusM":203,"source":"osm","ref":"way/675964291"},
       {"name":null,"center":[6.045641,51.92483],"radiusM":106.6,"source":"osm","ref":"way/59170176"},
       {"name":null,"center":[6.089165,51.941031],"radiusM":120.1,"source":"osm","ref":"way/59170535"},
       {"name":null,"center":[6.062575,51.912779],"radiusM":80.2,"source":"osm","ref":"way/686694067"},
       {"name":null,"center":[6.092499,51.940138],"radiusM":58.3,"source":"osm","ref":"way/59169049"},
       {"name":null,"center":[6.042971,51.920006],"radiusM":83.2,"source":"osm","ref":"way/59205680"},
-      {"name":null,"center":[6.03659,51.924238],"radiusM":78.1,"source":"osm","ref":"way/59297076"}
+      {"name":null,"center":[6.03659,51.924238],"radiusM":78.1,"source":"osm","ref":"way/59297076"},
+      {"name":null,"center":[6.087049,51.909974],"radiusM":102.3,"source":"osm","ref":"way/59133621"},
+      {"name":null,"center":[6.053911,51.915764],"radiusM":53.8,"source":"osm","ref":"relation/912272"},
+      {"name":null,"center":[6.088362,51.948706],"radiusM":75.3,"source":"osm","ref":"way/59170061"}
     ],
     "gn-2743977": [
       {"name":"Zeisterbos","center":[5.254318,52.08543],"radiusM":38.7,"source":"osm","ref":"way/146858650"},
       {"name":"Landgoed Vollenhoven","center":[5.204647,52.09717],"radiusM":69.3,"source":"osm","ref":"way/46710810"},
-      {"name":"De Bunzing","center":[5.246642,52.072824],"radiusM":56.2,"source":"osm","ref":"way/1411973128"},
-      {"name":"Blikkenburg","center":[5.238513,52.073199],"radiusM":30.3,"source":"osm","ref":"way/65098350"},
+      {"name":"De Bunzing","center":[5.239487,52.075371],"radiusM":53.6,"source":"osm","ref":"way/1411973128"},
       {"name":null,"center":[5.235417,52.069314],"radiusM":158.5,"source":"osm","ref":"way/71400469"},
       {"name":"Landgoed Oostbroek","center":[5.19886,52.090035],"radiusM":52.7,"source":"osm","ref":"way/46242206"},
       {"name":null,"center":[5.221781,52.072156],"radiusM":123.3,"source":"osm","ref":"way/1356144681"},
       {"name":null,"center":[5.207303,52.09252],"radiusM":64.6,"source":"osm","ref":"way/71396913"},
-      {"name":null,"center":[5.212617,52.102445],"radiusM":66.2,"source":"osm","ref":"relation/1117491"}
+      {"name":null,"center":[5.212617,52.102445],"radiusM":66.2,"source":"osm","ref":"relation/1117491"},
+      {"name":null,"center":[5.241096,52.069855],"radiusM":113.9,"source":"osm","ref":"way/71399512"},
+      {"name":null,"center":[5.207231,52.080638],"radiusM":44.3,"source":"osm","ref":"way/1356191487"}
     ],
     "gn-2743997": [
       {"name":"Horsterwold","center":[5.528796,52.323221],"radiusM":65,"source":"osm","ref":"relation/7237955"},
@@ -107,23 +116,32 @@
       {"name":null,"center":[5.224084,51.790137],"radiusM":145.1,"source":"osm","ref":"way/79846978"},
       {"name":null,"center":[5.245555,51.820548],"radiusM":95.5,"source":"osm","ref":"relation/1169476"},
       {"name":null,"center":[5.217634,51.813796],"radiusM":84,"source":"osm","ref":"way/79845028"},
-      {"name":null,"center":[5.214275,51.83076],"radiusM":80,"source":"osm","ref":"way/76771664"}
+      {"name":null,"center":[5.214275,51.83076],"radiusM":80,"source":"osm","ref":"way/76771664"},
+      {"name":null,"center":[5.255518,51.822154],"radiusM":84.8,"source":"osm","ref":"way/76758666"}
     ],
     "gn-2744114": [
+      {"name":"Oostzanerveld (relation/10568104)","center":[4.850771,52.448849],"radiusM":35.8,"source":"osm","ref":"relation/10568104"},
       {"name":"Jagersveld","center":[4.83776,52.465437],"radiusM":53.6,"source":"osm","ref":"way/632574191"},
       {"name":"Wormer- en Jisperveld & Kalverpolder","center":[4.828439,52.47943],"radiusM":63,"source":"osm","ref":"way/761651183"},
       {"name":"Oostzanerveld (relation/10568105)","center":[4.857228,52.468522],"radiusM":34,"source":"osm","ref":"relation/10568105"},
       {"name":null,"center":[4.791852,52.449822],"radiusM":35.7,"source":"osm","ref":"relation/1493663"},
       {"name":null,"center":[4.794757,52.437637],"radiusM":77.7,"source":"osm","ref":"relation/9544514"},
-      {"name":null,"center":[4.779017,52.450939],"radiusM":35.4,"source":"osm","ref":"relation/1493624"}
+      {"name":null,"center":[4.779017,52.450939],"radiusM":35.4,"source":"osm","ref":"relation/1493624"},
+      {"name":null,"center":[4.776589,52.442224],"radiusM":37.5,"source":"osm","ref":"way/105294163"},
+      {"name":null,"center":[4.792214,52.440209],"radiusM":40.1,"source":"osm","ref":"way/1259066025"},
+      {"name":null,"center":[4.80016,52.439775],"radiusM":46.4,"source":"osm","ref":"relation/9544513"}
     ],
     "gn-2744118": [
-      {"name":"Oostzanerveld","center":[4.856543,52.450038],"radiusM":52.2,"source":"osm","ref":"relation/10568104"},
       {"name":"Darwinpark","center":[4.848095,52.435385],"radiusM":34,"source":"osm","ref":"way/6316578"},
       {"name":"Burgemeester in 't Veldpark","center":[4.829188,52.448544],"radiusM":53.6,"source":"osm","ref":"way/207458613"},
       {"name":null,"center":[4.800375,52.435204],"radiusM":76.2,"source":"osm","ref":"relation/9544512"},
-      {"name":null,"center":[4.792214,52.440209],"radiusM":40.1,"source":"osm","ref":"way/1259066025"},
-      {"name":null,"center":[4.80016,52.439775],"radiusM":46.4,"source":"osm","ref":"relation/9544513"}
+      {"name":null,"center":[4.802012,52.433061],"radiusM":39.4,"source":"osm","ref":"way/1216346199"},
+      {"name":null,"center":[4.848139,52.43543],"radiusM":31.6,"source":"osm","ref":"way/75745567"},
+      {"name":"De Belt","center":[4.805949,52.437541],"radiusM":52.3,"source":"osm","ref":"way/140101995"},
+      {"name":null,"center":[4.797303,52.434708],"radiusM":36.6,"source":"osm","ref":"way/105294939"},
+      {"name":null,"center":[4.796739,52.435551],"radiusM":29.1,"source":"osm","ref":"way/1199450662"},
+      {"name":null,"center":[4.791893,52.433048],"radiusM":51.8,"source":"osm","ref":"way/1199450663"},
+      {"name":null,"center":[4.845065,52.430795],"radiusM":34.1,"source":"osm","ref":"way/1381635138"}
     ],
     "gn-2744248": [
       {"name":null,"center":[4.860093,52.065003],"radiusM":42.2,"source":"osm","ref":"relation/13052639"},
@@ -182,7 +200,8 @@
       {"name":"Rijswijkse Buitenpolder","center":[5.35194,51.967156],"radiusM":122,"source":"osm","ref":"way/76024900"},
       {"name":"Waarden van Gravenbol","center":[5.373118,51.972129],"radiusM":164.1,"source":"osm","ref":"way/76023534"},
       {"name":null,"center":[5.367736,51.983443],"radiusM":143.5,"source":"osm","ref":"way/1039411049"},
-      {"name":"Bosscherwaarden","center":[5.32409,51.957237],"radiusM":97.5,"source":"osm","ref":"way/76024544"}
+      {"name":"Bosscherwaarden","center":[5.32409,51.957237],"radiusM":97.5,"source":"osm","ref":"way/76024544"},
+      {"name":null,"center":[5.309825,51.960465],"radiusM":124.9,"source":"osm","ref":"relation/1164203"}
     ],
     "gn-2744514": [
       {"name":"Leurse Bos","center":[5.703915,51.827483],"radiusM":45.3,"source":"osm","ref":"way/431859726"},
@@ -210,8 +229,8 @@
     ],
     "gn-2744904": [
       {"name":null,"center":[5.065379,52.322748],"radiusM":38.4,"source":"osm","ref":"way/858907063"},
-      {"name":"Weespersluispark","center":[5.046312,52.316448],"radiusM":52.4,"source":"osm","ref":"way/1297678315"},
-      {"name":null,"center":[5.006597,52.308091],"radiusM":44.9,"source":"osm","ref":"relation/9420453"},
+      {"name":"Weespersluispark","center":[5.046309,52.316445],"radiusM":52.3,"source":"osm","ref":"way/1297678315"},
+      {"name":null,"center":[5.006597,52.308092],"radiusM":44.9,"source":"osm","ref":"relation/9420453"},
       {"name":null,"center":[5.050993,52.288544],"radiusM":63.5,"source":"osm","ref":"way/74409974"},
       {"name":null,"center":[5.056477,52.313182],"radiusM":76.2,"source":"osm","ref":"way/74406776"},
       {"name":null,"center":[5.051839,52.295126],"radiusM":46.6,"source":"osm","ref":"way/1361003278"},
@@ -235,11 +254,14 @@
     "gn-2744991": [
       {"name":"De Horsten","center":[4.403077,52.133558],"radiusM":53,"source":"osm","ref":"way/55060285"},
       {"name":"Kijfhoek & Bierlap","center":[4.374589,52.141234],"radiusM":157.4,"source":"osm","ref":"way/1470382156"},
-      {"name":"Lentevreugd","center":[4.389752,52.164093],"radiusM":139.1,"source":"osm","ref":"way/1053365624"},
-      {"name":null,"center":[4.393319,52.164547],"radiusM":121.7,"source":"osm","ref":"relation/14059674"},
+      {"name":"Lentevreugd","center":[4.393319,52.164547],"radiusM":121.7,"source":"osm","ref":"way/1053365624"},
       {"name":"Park Rust en Vreugd","center":[4.374294,52.123975],"radiusM":58,"source":"osm","ref":"way/564374821"},
       {"name":null,"center":[4.425331,52.163289],"radiusM":116.8,"source":"osm","ref":"relation/1399586"},
-      {"name":"Landgoed Backershagen","center":[4.389774,52.132313],"radiusM":45.4,"source":"osm","ref":"way/616103222"}
+      {"name":"Landgoed Backershagen","center":[4.389774,52.132313],"radiusM":45.4,"source":"osm","ref":"way/616103222"},
+      {"name":null,"center":[4.420662,52.165728],"radiusM":143.6,"source":"osm","ref":"way/97356613"},
+      {"name":null,"center":[4.425998,52.138321],"radiusM":38,"source":"osm","ref":"way/96115465"},
+      {"name":"Hertenkamp","center":[4.382455,52.139118],"radiusM":67.7,"source":"osm","ref":"way/36988582"},
+      {"name":null,"center":[4.415705,52.167029],"radiusM":137,"source":"osm","ref":"way/97359014"}
     ],
     "gn-2745088": [
       {"name":"Wageningse Uiterwaarden","center":[5.658093,51.956762],"radiusM":183.1,"source":"osm","ref":"way/753526901"},
@@ -250,7 +272,8 @@
       {"name":"De Dorschkamp","center":[5.694438,51.973219],"radiusM":34,"source":"osm","ref":"way/753433651"},
       {"name":null,"center":[5.674284,51.95326],"radiusM":129.8,"source":"osm","ref":"relation/1688402"},
       {"name":null,"center":[5.691877,51.962984],"radiusM":132,"source":"osm","ref":"relation/6051288"},
-      {"name":null,"center":[5.701682,51.960159],"radiusM":100.8,"source":"osm","ref":"relation/14749314"}
+      {"name":null,"center":[5.701682,51.960159],"radiusM":100.8,"source":"osm","ref":"relation/14749314"},
+      {"name":null,"center":[5.680631,51.961218],"radiusM":115.7,"source":"osm","ref":"relation/14749315"}
     ],
     "gn-2745096": [
       {"name":"Vredenburghzone","center":[4.634198,52.027921],"radiusM":93.3,"source":"osm","ref":"relation/14704127"},
@@ -261,7 +284,8 @@
       {"name":null,"center":[4.625733,52.036435],"radiusM":51.9,"source":"osm","ref":"way/1422458142"},
       {"name":null,"center":[4.641481,52.031789],"radiusM":29,"source":"osm","ref":"way/544379478"},
       {"name":null,"center":[4.629131,52.039992],"radiusM":44.8,"source":"osm","ref":"way/1235414562"},
-      {"name":null,"center":[4.632016,52.030285],"radiusM":34.2,"source":"osm","ref":"way/1228590693"}
+      {"name":null,"center":[4.632016,52.030285],"radiusM":34.2,"source":"osm","ref":"way/1228590693"},
+      {"name":null,"center":[4.633711,52.027863],"radiusM":39.1,"source":"osm","ref":"way/134168741"}
     ],
     "gn-2745123": [
       {"name":"Loonse en Drunense Duinen","center":[5.096879,51.672271],"radiusM":50.9,"source":"osm","ref":"relation/2745621"},
@@ -272,7 +296,8 @@
       {"name":null,"center":[5.086356,51.662281],"radiusM":121.7,"source":"osm","ref":"way/86734240"},
       {"name":null,"center":[5.03553,51.689949],"radiusM":65.5,"source":"osm","ref":"way/86738161"},
       {"name":null,"center":[5.08187,51.662071],"radiusM":99.1,"source":"osm","ref":"way/86734127"},
-      {"name":null,"center":[5.058901,51.669741],"radiusM":90.5,"source":"osm","ref":"way/86738448"}
+      {"name":null,"center":[5.058901,51.669741],"radiusM":90.5,"source":"osm","ref":"way/86738448"},
+      {"name":null,"center":[5.092185,51.664688],"radiusM":58.6,"source":"osm","ref":"relation/1289574"}
     ],
     "gn-2745154": [
       {"name":"Vughtse Heide","center":[5.271377,51.65796],"radiusM":65.8,"source":"osm","ref":"way/929380287"},
@@ -290,22 +315,25 @@
       {"name":"Vlietland","center":[4.465296,52.122021],"radiusM":39.3,"source":"osm","ref":"way/1365408586"},
       {"name":null,"center":[4.435644,52.132952],"radiusM":41.8,"source":"osm","ref":"way/96111388"},
       {"name":null,"center":[4.423478,52.132751],"radiusM":48.6,"source":"osm","ref":"way/1160887113"},
-      {"name":null,"center":[4.426019,52.138311],"radiusM":38,"source":"osm","ref":"way/96115465"},
       {"name":"Park Rosenburgh","center":[4.427001,52.119143],"radiusM":46.8,"source":"osm","ref":"way/31246460"},
       {"name":null,"center":[4.433045,52.112312],"radiusM":70.5,"source":"osm","ref":"way/96112012"},
       {"name":null,"center":[4.43849,52.113981],"radiusM":44.1,"source":"osm","ref":"way/114394974"},
       {"name":null,"center":[4.424095,52.11591],"radiusM":62.3,"source":"osm","ref":"relation/1386144"},
-      {"name":null,"center":[4.428868,52.125782],"radiusM":60.4,"source":"osm","ref":"way/96110110"}
+      {"name":null,"center":[4.428868,52.125782],"radiusM":60.4,"source":"osm","ref":"way/96110110"},
+      {"name":null,"center":[4.441909,52.135255],"radiusM":60.2,"source":"osm","ref":"way/95712780"},
+      {"name":"Buitenplaats Beresteijn","center":[4.458786,52.133411],"radiusM":34.1,"source":"osm","ref":"way/696005059"}
     ],
     "gn-2745321": [
       {"name":"Park Arentsburg","center":[4.349217,52.058143],"radiusM":32.8,"source":"osm","ref":"way/30829683"},
       {"name":"Park Sijtwende","center":[4.382321,52.079807],"radiusM":51.3,"source":"osm","ref":"way/361214021"},
       {"name":"Park Vlaskamp","center":[4.345067,52.090213],"radiusM":38.8,"source":"osm","ref":"way/367352390"},
       {"name":null,"center":[4.34857,52.09612],"radiusM":60.1,"source":"osm","ref":"way/96195354"},
-      {"name":null,"center":[4.367533,52.052178],"radiusM":47.6,"source":"osm","ref":"relation/16873790"},
       {"name":null,"center":[4.381597,52.069054],"radiusM":28.7,"source":"osm","ref":"way/1320711127"},
       {"name":null,"center":[4.375022,52.062981],"radiusM":37.7,"source":"osm","ref":"way/95447076"},
-      {"name":"Noteboompark","center":[4.363371,52.075378],"radiusM":29,"source":"osm","ref":"way/1066224977"}
+      {"name":"Noteboompark","center":[4.363371,52.075378],"radiusM":29,"source":"osm","ref":"way/1066224977"},
+      {"name":"Buitenplaats Hadriani","center":[4.34922,52.058143],"radiusM":32.7,"source":"osm","ref":"way/374804363"},
+      {"name":null,"center":[4.368585,52.077614],"radiusM":49,"source":"osm","ref":"way/1318085001"},
+      {"name":null,"center":[4.380851,52.080752],"radiusM":48.1,"source":"osm","ref":"way/131234276"}
     ],
     "gn-2745340": [
       {"name":null,"center":[5.038711,52.480863],"radiusM":39.9,"source":"osm","ref":"way/106948358"},
@@ -320,7 +348,6 @@
       {"name":null,"center":[5.034821,52.507534],"radiusM":45.5,"source":"osm","ref":"way/71740063"}
     ],
     "gn-2745392": [
-      {"name":"Westerschelde & Saeftinghe","center":[3.548072,51.440218],"radiusM":730,"source":"osm","ref":"relation/10310085"},
       {"name":"Nollebos","center":[3.544115,51.457859],"radiusM":42.6,"source":"osm","ref":"way/544209092"},
       {"name":"Stadslandgoed Nieuwerve","center":[3.608423,51.444924],"radiusM":83.4,"source":"osm","ref":"way/1530670635"},
       {"name":null,"center":[3.577436,51.459073],"radiusM":66.7,"source":"osm","ref":"relation/1189199"},
@@ -328,26 +355,30 @@
       {"name":null,"center":[3.605431,51.444113],"radiusM":58.8,"source":"osm","ref":"way/78503876"},
       {"name":null,"center":[3.581092,51.461748],"radiusM":42.4,"source":"osm","ref":"relation/7492141"},
       {"name":null,"center":[3.60922,51.441712],"radiusM":28.2,"source":"osm","ref":"way/78504161"},
-      {"name":null,"center":[3.608387,51.446362],"radiusM":42.4,"source":"osm","ref":"way/78503865"}
+      {"name":null,"center":[3.608387,51.446362],"radiusM":42.4,"source":"osm","ref":"way/78503865"},
+      {"name":null,"center":[3.598692,51.45588],"radiusM":66.8,"source":"osm","ref":"way/872375566"},
+      {"name":null,"center":[3.578156,51.463242],"radiusM":48,"source":"osm","ref":"relation/7534626"}
     ],
     "gn-2745467": [
       {"name":"Broekpolder","center":[4.332062,51.927566],"radiusM":169.8,"source":"osm","ref":"way/41615029"},
       {"name":"Aalkeetbuitenpolder","center":[4.308515,51.921159],"radiusM":37,"source":"osm","ref":"way/99496286"},
-      {"name":null,"center":[4.320879,51.924202],"radiusM":53.1,"source":"osm","ref":"relation/2418007"},
+      {"name":null,"center":[4.319707,51.92483],"radiusM":32.7,"source":"osm","ref":"relation/2418007"},
       {"name":null,"center":[4.330671,51.931652],"radiusM":66.5,"source":"osm","ref":"relation/2418010"},
       {"name":null,"center":[4.312527,51.919921],"radiusM":32.9,"source":"osm","ref":"relation/17392708"},
       {"name":"Marnixplantsoen","center":[4.320476,51.910585],"radiusM":49.6,"source":"osm","ref":"way/546425625"},
       {"name":null,"center":[4.320484,51.910583],"radiusM":49.6,"source":"osm","ref":"relation/7804439"},
-      {"name":null,"center":[4.306115,51.910529],"radiusM":28.3,"source":"osm","ref":"relation/12142745"}
+      {"name":null,"center":[4.306115,51.910529],"radiusM":28.3,"source":"osm","ref":"relation/12142745"},
+      {"name":null,"center":[4.343965,51.916636],"radiusM":72.7,"source":"osm","ref":"way/952022460"},
+      {"name":null,"center":[4.315566,51.91994],"radiusM":53.4,"source":"osm","ref":"relation/14228797"}
     ],
     "gn-2745580": [
       {"name":"Vianense Waard (relation/1082521)","center":[5.119353,51.997452],"radiusM":159.3,"source":"osm","ref":"relation/1082521"},
       {"name":null,"center":[5.069671,51.989346],"radiusM":95.2,"source":"osm","ref":"relation/11048079"},
-      {"name":"Mijnsheerenwaard","center":[5.083699,51.995831],"radiusM":202.4,"source":"osm","ref":"relation/1082220"},
+      {"name":"Mijnsheerenwaard","center":[5.0837,51.99583],"radiusM":202.3,"source":"osm","ref":"relation/1082220"},
       {"name":null,"center":[5.062912,51.980432],"radiusM":141.2,"source":"osm","ref":"way/68643997"},
-      {"name":"Vianense Waard (way/68809198)","center":[5.109089,52.000392],"radiusM":128,"source":"osm","ref":"way/68809198"},
+      {"name":"Vianense Waard (way/68809198)","center":[5.109025,52.000398],"radiusM":128,"source":"osm","ref":"way/68809198"},
       {"name":null,"center":[5.109137,51.998162],"radiusM":84.8,"source":"osm","ref":"relation/1082530"},
-      {"name":"'t Waalse Waard","center":[5.121446,52.002348],"radiusM":75.1,"source":"osm","ref":"way/68810006"},
+      {"name":"'t Waalse Waard","center":[5.121446,52.00242],"radiusM":67.8,"source":"osm","ref":"way/68810006"},
       {"name":null,"center":[5.059328,51.981266],"radiusM":104.3,"source":"osm","ref":"way/68773738"},
       {"name":null,"center":[5.070018,51.971537],"radiusM":48.8,"source":"osm","ref":"way/69683993"},
       {"name":null,"center":[5.110858,52.006289],"radiusM":107.2,"source":"osm","ref":"way/68808273"}
@@ -361,7 +392,8 @@
       {"name":null,"center":[5.951146,51.542432],"radiusM":161.2,"source":"osm","ref":"way/83346064"},
       {"name":null,"center":[5.940811,51.526482],"radiusM":72.6,"source":"osm","ref":"relation/3740431"},
       {"name":null,"center":[5.950181,51.531786],"radiusM":109.3,"source":"osm","ref":"way/83409852"},
-      {"name":null,"center":[5.997876,51.506197],"radiusM":77.1,"source":"osm","ref":"way/83400359"}
+      {"name":null,"center":[5.997876,51.506197],"radiusM":77.1,"source":"osm","ref":"way/83400359"},
+      {"name":null,"center":[5.950549,51.509298],"radiusM":94.5,"source":"osm","ref":"way/83408881"}
     ],
     "gn-2745641": [
       {"name":"Mutsaersstichting","center":[6.200152,51.373091],"radiusM":45.8,"source":"osm","ref":"way/1268134247"},
@@ -369,28 +401,35 @@
       {"name":"Raayweiden","center":[6.163468,51.373182],"radiusM":38.7,"source":"osm","ref":"relation/18080068"},
       {"name":"Oude Beemden","center":[6.158982,51.365351],"radiusM":42.4,"source":"osm","ref":"way/6313634"},
       {"name":null,"center":[6.202219,51.366435],"radiusM":106.3,"source":"osm","ref":"way/84148718"},
-      {"name":null,"center":[6.159967,51.349883],"radiusM":68.1,"source":"osm","ref":"relation/7987447"},
       {"name":null,"center":[6.184126,51.352102],"radiusM":50.2,"source":"osm","ref":"way/111844292"},
-      {"name":null,"center":[6.163396,51.372245],"radiusM":65,"source":"osm","ref":"way/84178349"}
+      {"name":null,"center":[6.163396,51.372245],"radiusM":65,"source":"osm","ref":"way/84178349"},
+      {"name":null,"center":[6.166298,51.381208],"radiusM":38.4,"source":"osm","ref":"relation/1259388"},
+      {"name":null,"center":[6.18247,51.348575],"radiusM":50.5,"source":"osm","ref":"way/111844503"},
+      {"name":null,"center":[6.178914,51.39017],"radiusM":41.9,"source":"osm","ref":"way/961072986"}
     ],
     "gn-2745674": [
       {"name":"Velserbeek","center":[4.640393,52.460344],"radiusM":58.4,"source":"osm","ref":"way/545313443"},
       {"name":"Wijkeroogpark","center":[4.656752,52.470881],"radiusM":45.6,"source":"osm","ref":"way/449428838"},
       {"name":"Volkstuinvereniging Wijkeroog","center":[4.658045,52.467416],"radiusM":28.7,"source":"osm","ref":"way/82292239"},
-      {"name":null,"center":[4.670337,52.45178],"radiusM":35.8,"source":"osm","ref":"way/956942541"},
       {"name":null,"center":[4.680354,52.466509],"radiusM":66.5,"source":"osm","ref":"way/525053841"},
-      {"name":null,"center":[4.673275,52.453028],"radiusM":46.4,"source":"osm","ref":"way/106660373"}
+      {"name":null,"center":[4.634268,52.473121],"radiusM":59.5,"source":"osm","ref":"way/481664867"},
+      {"name":null,"center":[4.629731,52.473062],"radiusM":66.4,"source":"osm","ref":"way/481664866"},
+      {"name":null,"center":[4.634924,52.482098],"radiusM":29.4,"source":"osm","ref":"way/498883057"},
+      {"name":null,"center":[4.670422,52.462347],"radiusM":43.8,"source":"osm","ref":"way/507849854"},
+      {"name":null,"center":[4.654397,52.471046],"radiusM":36.3,"source":"osm","ref":"way/106662696"},
+      {"name":null,"center":[4.622581,52.483526],"radiusM":36.2,"source":"osm","ref":"way/498888399"}
     ],
     "gn-2745677": [
       {"name":"Veluwezoom","center":[5.999833,52.011254],"radiusM":122.4,"source":"osm","ref":"relation/18793333"},
-      {"name":"Uiterwaarden IJssel (relation/10393066)","center":[5.990779,51.976934],"radiusM":173.7,"source":"osm","ref":"relation/10393066"},
+      {"name":"Uiterwaarden IJssel","center":[5.990779,51.976934],"radiusM":173.7,"source":"osm","ref":"relation/10393066"},
       {"name":"Beekhuizense Bossen","center":[5.983991,52.017202],"radiusM":28.8,"source":"osm","ref":"way/755633583"},
       {"name":"Biljoen","center":[5.986952,51.994753],"radiusM":112.2,"source":"osm","ref":"way/1022395866"},
       {"name":null,"center":[6.001195,51.986469],"radiusM":171.8,"source":"osm","ref":"way/1028484499"},
       {"name":"Kasteeltuin Rosendael","center":[5.965065,52.009628],"radiusM":37.3,"source":"osm","ref":"way/755627677"},
       {"name":"Rosendael","center":[5.966371,52.010506],"radiusM":41.5,"source":"osm","ref":"relation/10412359"},
       {"name":null,"center":[5.986303,51.975385],"radiusM":87.3,"source":"osm","ref":"relation/915589"},
-      {"name":"Park Presikhaaf","center":[5.944732,51.985966],"radiusM":78.2,"source":"osm","ref":"way/1023566225"}
+      {"name":"Park Presikhaaf","center":[5.944732,51.985966],"radiusM":78.2,"source":"osm","ref":"way/1023566225"},
+      {"name":null,"center":[5.988628,51.979512],"radiusM":162.5,"source":"osm","ref":"way/59308236"}
     ],
     "gn-2745726": [
       {"name":"Blankens Kerkhof","center":[5.580655,51.612345],"radiusM":33.2,"source":"osm","ref":"way/6323409"},
@@ -406,14 +445,15 @@
     ],
     "gn-2745774": [
       {"name":"Landgoed Prattenburg","center":[5.528769,52.012753],"radiusM":43.8,"source":"osm","ref":"relation/13710603"},
-      {"name":"Binnenveld - De Hellen","center":[5.575142,52.015204],"radiusM":133.1,"source":"osm","ref":"relation/10363186"},
-      {"name":"De Groene Grens","center":[5.592597,52.016637],"radiusM":112.9,"source":"osm","ref":"relation/18083287"},
+      {"name":"Binnenveld - De Hellen","center":[5.571632,52.013084],"radiusM":125.7,"source":"osm","ref":"relation/10363186"},
+      {"name":"De Groene Grens","center":[5.593118,52.017606],"radiusM":45.9,"source":"osm","ref":"relation/18083287"},
       {"name":"Fort aan de Buursteeg","center":[5.545376,52.050459],"radiusM":66.6,"source":"osm","ref":"relation/14133501"},
       {"name":null,"center":[5.580746,52.009048],"radiusM":93.9,"source":"osm","ref":"way/75754787"},
-      {"name":null,"center":[5.589195,52.022163],"radiusM":92.4,"source":"osm","ref":"way/75758908"},
+      {"name":null,"center":[5.589337,52.022154],"radiusM":92.4,"source":"osm","ref":"way/75758908"},
       {"name":null,"center":[5.542683,52.047931],"radiusM":65.7,"source":"osm","ref":"relation/3737968"},
       {"name":"Stadspark","center":[5.565408,52.021506],"radiusM":56.2,"source":"osm","ref":"relation/12688889"},
-      {"name":null,"center":[5.583874,52.03772],"radiusM":62.4,"source":"osm","ref":"way/75759205"}
+      {"name":null,"center":[5.583872,52.037719],"radiusM":62.3,"source":"osm","ref":"way/75759205"},
+      {"name":null,"center":[5.543305,52.046572],"radiusM":76,"source":"osm","ref":"way/75544422"}
     ],
     "gn-2745783": [
       {"name":"Borgerswold","center":[6.847301,53.097458],"radiusM":79.1,"source":"osm","ref":"way/483553044"},
@@ -447,14 +487,16 @@
       {"name":"Buitenplaats Sandwijck","center":[5.168896,52.095211],"radiusM":41.9,"source":"osm","ref":"way/72131982"},
       {"name":"Gagelbos","center":[5.127361,52.128169],"radiusM":40,"source":"osm","ref":"relation/392785"},
       {"name":"Voorveldse Polder","center":[5.149003,52.099846],"radiusM":76.5,"source":"osm","ref":"way/36728355"},
-      {"name":"Oud Amelisweerd","center":[5.167969,52.067428],"radiusM":33.2,"source":"osm","ref":"relation/18637228"}
+      {"name":"Oud Amelisweerd","center":[5.167969,52.067428],"radiusM":33.2,"source":"osm","ref":"relation/18637228"},
+      {"name":"Rhijnauwen","center":[5.174972,52.070404],"radiusM":46.3,"source":"osm","ref":"relation/18637220"},
+      {"name":"Park de Gagel","center":[5.107568,52.122909],"radiusM":41.5,"source":"osm","ref":"way/143448708"}
     ],
     "gn-2745932": [
       {"name":"Urkerbos","center":[5.615154,52.678974],"radiusM":63.1,"source":"osm","ref":"way/1458145637"},
-      {"name":"Witte Zandvlakte","center":[5.61905,52.659008],"radiusM":66.2,"source":"osm","ref":"way/1314721417"},
+      {"name":"Witte Zandvlakte","center":[5.623499,52.658923],"radiusM":63.8,"source":"osm","ref":"way/1314721417"},
       {"name":null,"center":[5.596997,52.682097],"radiusM":132.4,"source":"osm","ref":"way/1092400934"},
       {"name":null,"center":[5.615039,52.682507],"radiusM":91.3,"source":"osm","ref":"way/89075221"},
-      {"name":"Bruine Zandvlakte","center":[5.622296,52.671135],"radiusM":48.3,"source":"osm","ref":"relation/11071638"},
+      {"name":"Bruine Zandvlakte","center":[5.622296,52.671134],"radiusM":48.2,"source":"osm","ref":"relation/11071638"},
       {"name":null,"center":[5.614271,52.670829],"radiusM":54.3,"source":"osm","ref":"way/800472125"},
       {"name":null,"center":[5.610506,52.6827],"radiusM":70.1,"source":"osm","ref":"way/89088105"},
       {"name":null,"center":[5.624073,52.681581],"radiusM":72.8,"source":"osm","ref":"way/1459315260"},
@@ -470,7 +512,8 @@
       {"name":null,"center":[4.84274,52.231824],"radiusM":63.7,"source":"osm","ref":"way/649580663"},
       {"name":null,"center":[4.833679,52.224344],"radiusM":34.5,"source":"osm","ref":"way/96351424"},
       {"name":null,"center":[4.835728,52.22563],"radiusM":34.8,"source":"osm","ref":"way/788437618"},
-      {"name":null,"center":[4.801015,52.226094],"radiusM":39.6,"source":"osm","ref":"way/96375179"}
+      {"name":null,"center":[4.801015,52.226094],"radiusM":39.6,"source":"osm","ref":"way/96375179"},
+      {"name":null,"center":[4.813403,52.255279],"radiusM":36.2,"source":"osm","ref":"way/979696955"}
     ],
     "gn-2746005": [
       {"name":"De Maashorst","center":[5.652864,51.67817],"radiusM":73.8,"source":"osm","ref":"way/6323817"},
@@ -498,15 +541,15 @@
     ],
     "gn-2746301": [
       {"name":"Kerkeindse Heide","center":[5.143681,51.542504],"radiusM":117.4,"source":"osm","ref":"way/772869436"},
-      {"name":"Wandelgebied Moerenburg","center":[5.122033,51.558088],"radiusM":62.3,"source":"osm","ref":"way/160242251"},
-      {"name":"Het Leijpark","center":[5.102915,51.545163],"radiusM":47.9,"source":"osm","ref":"way/158627700"},
+      {"name":"Wandelgebied Moerenburg","center":[5.122034,51.558085],"radiusM":62.4,"source":"osm","ref":"way/160242251"},
+      {"name":"Het Leijpark","center":[5.106687,51.548877],"radiusM":45.9,"source":"osm","ref":"way/158627700"},
       {"name":null,"center":[5.141418,51.545042],"radiusM":81.2,"source":"osm","ref":"relation/1180303"},
       {"name":null,"center":[5.126643,51.560664],"radiusM":45.6,"source":"osm","ref":"relation/9308824"},
       {"name":"Spoorpark","center":[5.071061,51.561545],"radiusM":37,"source":"osm","ref":"way/546411088"},
       {"name":null,"center":[5.130071,51.564417],"radiusM":99.5,"source":"osm","ref":"way/669227151"},
       {"name":"Kromhoutpark","center":[5.065039,51.553681],"radiusM":38.4,"source":"osm","ref":"way/551932337"},
-      {"name":null,"center":[5.0925,51.526339],"radiusM":74.8,"source":"osm","ref":"way/77432930"},
-      {"name":null,"center":[5.13139,51.555988],"radiusM":90.8,"source":"osm","ref":"way/632320122"}
+      {"name":null,"center":[5.13139,51.555988],"radiusM":90.8,"source":"osm","ref":"way/632320122"},
+      {"name":null,"center":[5.099247,51.537518],"radiusM":47.8,"source":"osm","ref":"relation/9628174"}
     ],
     "gn-2746331": [
       {"name":"Uiterwaarden Waal","center":[5.45331,51.88202],"radiusM":297.9,"source":"osm","ref":"relation/10363503"},
@@ -529,18 +572,20 @@
       {"name":null,"center":[3.80001,51.319766],"radiusM":39.2,"source":"osm","ref":"relation/16802642"},
       {"name":null,"center":[3.808554,51.331132],"radiusM":35,"source":"osm","ref":"way/72927290"},
       {"name":"Kinderboerderij Terneuzen","center":[3.852629,51.324671],"radiusM":46.8,"source":"osm","ref":"way/72926665"},
-      {"name":null,"center":[3.834339,51.319952],"radiusM":66,"source":"osm","ref":"way/72928228"}
+      {"name":null,"center":[3.834339,51.319952],"radiusM":66,"source":"osm","ref":"way/72928228"},
+      {"name":null,"center":[3.85852,51.327932],"radiusM":32.9,"source":"osm","ref":"relation/6914365"}
     ],
     "gn-2746504": [
-      {"name":"Holtmühle","center":[6.163031,51.328527],"radiusM":126.6,"source":"osm","ref":"way/6321841"},
+      {"name":"Holtmühle","center":[6.163033,51.328533],"radiusM":126.6,"source":"osm","ref":"way/6321841"},
       {"name":"De Berckt","center":[6.109369,51.351924],"radiusM":44.6,"source":"osm","ref":"way/6321935"},
-      {"name":"Wambachpark","center":[6.163035,51.328534],"radiusM":126.5,"source":"osm","ref":"way/765274768"},
       {"name":"Maasveld","center":[6.128879,51.344701],"radiusM":48.8,"source":"osm","ref":"relation/7200087"},
-      {"name":"Berckterveld","center":[6.117791,51.342712],"radiusM":80.5,"source":"osm","ref":"way/492664844"},
-      {"name":null,"center":[6.163104,51.327953],"radiusM":115.5,"source":"osm","ref":"way/111835525"},
+      {"name":"Berckterveld","center":[6.118943,51.343187],"radiusM":73.1,"source":"osm","ref":"way/492664844"},
+      {"name":null,"center":[6.163104,51.327952],"radiusM":115.5,"source":"osm","ref":"way/111835525"},
       {"name":null,"center":[6.134508,51.327354],"radiusM":86,"source":"osm","ref":"way/241014874"},
-      {"name":null,"center":[6.133478,51.350516],"radiusM":62.5,"source":"osm","ref":"relation/1573601"},
-      {"name":null,"center":[6.111644,51.325711],"radiusM":91.6,"source":"osm","ref":"way/111835637"}
+      {"name":null,"center":[6.133477,51.350515],"radiusM":62.4,"source":"osm","ref":"relation/1573601"},
+      {"name":null,"center":[6.111644,51.325711],"radiusM":91.6,"source":"osm","ref":"way/111835637"},
+      {"name":null,"center":[6.118601,51.344947],"radiusM":76.5,"source":"osm","ref":"way/280337479"},
+      {"name":null,"center":[6.159967,51.349883],"radiusM":68.1,"source":"osm","ref":"relation/7987447"}
     ],
     "gn-2746766": [
       {"name":"De Woldberg","center":[6.111043,52.808138],"radiusM":37.7,"source":"osm","ref":"way/6328303"},
@@ -558,13 +603,13 @@
       {"name":"Oudland","center":[4.33371,51.562954],"radiusM":109.3,"source":"osm","ref":"way/6323228"},
       {"name":null,"center":[4.336567,51.603417],"radiusM":106.3,"source":"osm","ref":"relation/1407780"},
       {"name":null,"center":[4.32843,51.566355],"radiusM":96.2,"source":"osm","ref":"way/94025336"},
-      {"name":"De Sterfputten","center":[4.310073,51.595818],"radiusM":38.3,"source":"osm","ref":"way/513704836"},
       {"name":null,"center":[4.310692,51.563235],"radiusM":125.3,"source":"osm","ref":"way/94024888"},
       {"name":null,"center":[4.329903,51.567546],"radiusM":68.1,"source":"osm","ref":"relation/1364481"},
       {"name":null,"center":[4.339899,51.574453],"radiusM":126.8,"source":"osm","ref":"way/1408835850"},
       {"name":null,"center":[4.349905,51.594177],"radiusM":94.5,"source":"osm","ref":"way/98223385"},
       {"name":null,"center":[4.306173,51.601124],"radiusM":79.8,"source":"osm","ref":"way/244769672"},
-      {"name":null,"center":[4.340378,51.5668],"radiusM":83.3,"source":"osm","ref":"way/94025830"}
+      {"name":null,"center":[4.340378,51.5668],"radiusM":83.3,"source":"osm","ref":"way/94025830"},
+      {"name":null,"center":[4.337796,51.575922],"radiusM":86.5,"source":"osm","ref":"way/94025809"}
     ],
     "gn-2746839": [
       {"name":null,"center":[6.220624,52.664275],"radiusM":139.1,"source":"osm","ref":"way/1197764536"},
@@ -579,7 +624,7 @@
       {"name":null,"center":[6.245924,52.651663],"radiusM":88.5,"source":"osm","ref":"way/380727091"}
     ],
     "gn-2746860": [
-      {"name":"Veenhuizerstukken","center":[6.984184,53.008449],"radiusM":115,"source":"osm","ref":"relation/12899079"},
+      {"name":"Veenhuizerstukken","center":[6.966745,53.005074],"radiusM":65.2,"source":"osm","ref":"relation/12899079"},
       {"name":null,"center":[6.9248,52.980911],"radiusM":82.8,"source":"osm","ref":"way/99994511"},
       {"name":null,"center":[6.937915,52.97948],"radiusM":79.8,"source":"osm","ref":"way/1330898850"},
       {"name":null,"center":[6.919447,52.982909],"radiusM":78.2,"source":"osm","ref":"way/99994584"},
@@ -587,7 +632,7 @@
       {"name":null,"center":[6.981302,52.998701],"radiusM":82.6,"source":"osm","ref":"way/1332435880"},
       {"name":null,"center":[6.930196,52.984137],"radiusM":42.4,"source":"osm","ref":"way/1330898851"},
       {"name":null,"center":[6.932949,52.983565],"radiusM":42.9,"source":"osm","ref":"way/1330898852"},
-      {"name":null,"center":[6.96126,52.99943],"radiusM":34.2,"source":"osm","ref":"way/103123972"},
+      {"name":null,"center":[6.961258,52.99943],"radiusM":34.2,"source":"osm","ref":"way/103123972"},
       {"name":null,"center":[6.966666,52.970417],"radiusM":45.5,"source":"osm","ref":"way/103155181"}
     ],
     "gn-2746932": [
@@ -597,7 +642,10 @@
       {"name":null,"center":[4.314643,51.864374],"radiusM":29.9,"source":"osm","ref":"way/139013998"},
       {"name":null,"center":[4.309862,51.825438],"radiusM":96.8,"source":"osm","ref":"way/1026689891"},
       {"name":null,"center":[4.350882,51.827324],"radiusM":58.7,"source":"osm","ref":"way/139012584"},
-      {"name":null,"center":[4.305439,51.834181],"radiusM":77.2,"source":"osm","ref":"way/1235481225"}
+      {"name":null,"center":[4.305439,51.834181],"radiusM":77.2,"source":"osm","ref":"way/1235481225"},
+      {"name":null,"center":[4.299353,51.847513],"radiusM":63.6,"source":"osm","ref":"way/139002947"},
+      {"name":null,"center":[4.295347,51.840643],"radiusM":105.8,"source":"osm","ref":"way/1462621823"},
+      {"name":null,"center":[4.296324,51.836848],"radiusM":115.9,"source":"osm","ref":"way/139176054"}
     ],
     "gn-2747034": [
       {"name":"Boscomplex Hees","center":[5.276939,52.158758],"radiusM":75.2,"source":"osm","ref":"way/1123129701"},
@@ -608,7 +656,8 @@
       {"name":null,"center":[5.326483,52.185343],"radiusM":114.4,"source":"osm","ref":"way/75429861"},
       {"name":null,"center":[5.315208,52.176996],"radiusM":96.6,"source":"osm","ref":"way/75426879"},
       {"name":null,"center":[5.315614,52.189388],"radiusM":111,"source":"osm","ref":"way/75425602"},
-      {"name":null,"center":[5.322985,52.173782],"radiusM":98.1,"source":"osm","ref":"way/1570613065"}
+      {"name":null,"center":[5.322985,52.173782],"radiusM":98.1,"source":"osm","ref":"way/1570613065"},
+      {"name":null,"center":[5.302059,52.191498],"radiusM":93.4,"source":"osm","ref":"way/72286265"}
     ],
     "gn-2747063": [
       {"name":"Zwettebos","center":[5.672506,53.04165],"radiusM":45.7,"source":"osm","ref":"way/10959274"},
@@ -619,7 +668,7 @@
       {"name":null,"center":[5.693097,53.037759],"radiusM":111.3,"source":"osm","ref":"way/83850049"},
       {"name":null,"center":[5.642752,53.044847],"radiusM":80.6,"source":"osm","ref":"way/83731490"},
       {"name":null,"center":[5.671813,53.052447],"radiusM":107.9,"source":"osm","ref":"way/78045256"},
-      {"name":null,"center":[5.627897,53.018896],"radiusM":103.7,"source":"osm","ref":"way/83735312"},
+      {"name":null,"center":[5.627894,53.018894],"radiusM":103.8,"source":"osm","ref":"way/83735312"},
       {"name":null,"center":[5.623863,53.045082],"radiusM":153,"source":"osm","ref":"way/83731472"}
     ],
     "gn-2747169": [
@@ -630,8 +679,9 @@
       {"name":null,"center":[4.774473,51.806129],"radiusM":39.7,"source":"osm","ref":"relation/6700477"},
       {"name":null,"center":[4.810551,51.832706],"radiusM":58.7,"source":"osm","ref":"way/103337704"},
       {"name":null,"center":[4.767887,51.806339],"radiusM":71,"source":"osm","ref":"way/100641690"},
-      {"name":null,"center":[4.80316,51.806228],"radiusM":42.5,"source":"osm","ref":"way/456567654"},
-      {"name":null,"center":[4.760188,51.837647],"radiusM":39.8,"source":"osm","ref":"way/103720607"}
+      {"name":null,"center":[4.803101,51.806326],"radiusM":38.6,"source":"osm","ref":"way/456567654"},
+      {"name":null,"center":[4.760188,51.837647],"radiusM":39.8,"source":"osm","ref":"way/103720607"},
+      {"name":null,"center":[4.788441,51.836275],"radiusM":29,"source":"osm","ref":"way/103720451"}
     ],
     "gn-2747203": [
       {"name":null,"center":[5.848406,51.01523],"radiusM":143.2,"source":"osm","ref":"way/113409282"},
@@ -640,7 +690,10 @@
       {"name":"Schootsvelden","center":[5.868966,51.000794],"radiusM":64.6,"source":"osm","ref":"way/544776054"},
       {"name":null,"center":[5.88745,51.015828],"radiusM":87.4,"source":"osm","ref":"relation/1592043"},
       {"name":null,"center":[5.880669,50.995383],"radiusM":41.6,"source":"osm","ref":"relation/3215289"},
-      {"name":null,"center":[5.881744,51.009818],"radiusM":55.9,"source":"osm","ref":"relation/3472239"}
+      {"name":null,"center":[5.881744,51.009818],"radiusM":55.9,"source":"osm","ref":"relation/3472239"},
+      {"name":"Maasland park","center":[5.863702,51.003303],"radiusM":83.3,"source":"osm","ref":"way/544559294"},
+      {"name":"Hof van Onthaasting","center":[5.85446,51.009785],"radiusM":64.6,"source":"osm","ref":"way/545430863"},
+      {"name":null,"center":[5.8614,50.984527],"radiusM":42.5,"source":"osm","ref":"relation/13896176"}
     ],
     "gn-2747227": [
       {"name":null,"center":[5.441653,51.585851],"radiusM":110.7,"source":"osm","ref":"relation/1250401"},
@@ -658,29 +711,36 @@
       {"name":"Burgemeester van Zwietenpark","center":[5.305419,51.720386],"radiusM":46.2,"source":"osm","ref":"way/236522319"},
       {"name":"Heinis","center":[5.33389,51.714192],"radiusM":81,"source":"osm","ref":"way/30926652"},
       {"name":"Prins Hendrikpark","center":[5.319547,51.695646],"radiusM":34.6,"source":"osm","ref":"way/60697107"},
-      {"name":null,"center":[5.262991,51.687779],"radiusM":181,"source":"osm","ref":"way/80757659"},
+      {"name":null,"center":[5.263118,51.687777],"radiusM":174.5,"source":"osm","ref":"way/80757659"},
       {"name":null,"center":[5.290737,51.710016],"radiusM":92.5,"source":"osm","ref":"relation/1202225"},
       {"name":null,"center":[5.278368,51.709786],"radiusM":58,"source":"osm","ref":"relation/20193851"},
       {"name":"Zuiderpark","center":[5.317914,51.683696],"radiusM":91.9,"source":"osm","ref":"way/6314568"},
-      {"name":"De Boonhof","center":[5.330682,51.711244],"radiusM":61.6,"source":"osm","ref":"relation/1202106"}
+      {"name":"De Boonhof","center":[5.330682,51.711244],"radiusM":61.6,"source":"osm","ref":"relation/1202106"},
+      {"name":null,"center":[5.325797,51.711265],"radiusM":50.7,"source":"osm","ref":"relation/1202116"},
+      {"name":null,"center":[5.272677,51.717348],"radiusM":99.4,"source":"osm","ref":"relation/16850461"}
     ],
     "gn-2747364": [
-      {"name":"Solleveld & Kapittelduinen","center":[4.133898,52.003761],"radiusM":226.2,"source":"osm","ref":"relation/10405370"},
+      {"name":"Solleveld & Kapittelduinen","center":[4.13381,52.003619],"radiusM":221.7,"source":"osm","ref":"relation/10405370"},
       {"name":null,"center":[4.183134,52.002909],"radiusM":47.9,"source":"osm","ref":"way/1087966232"},
       {"name":null,"center":[4.151028,52.015217],"radiusM":61.4,"source":"osm","ref":"way/503159705"},
       {"name":"Rijnvaartpark","center":[4.173744,52.003098],"radiusM":32.9,"source":"osm","ref":"way/179540603"},
-      {"name":null,"center":[4.189074,51.996696],"radiusM":31.2,"source":"osm","ref":"way/1168900277"},
-      {"name":null,"center":[4.190695,52.003516],"radiusM":42.4,"source":"osm","ref":"way/503159710"},
-      {"name":null,"center":[4.19094,51.988883],"radiusM":29,"source":"osm","ref":"way/140454931"},
       {"name":null,"center":[4.168634,52.013547],"radiusM":42.6,"source":"osm","ref":"way/58564297"},
-      {"name":null,"center":[4.170816,52.012487],"radiusM":42.2,"source":"osm","ref":"way/140452985"}
+      {"name":null,"center":[4.170816,52.012487],"radiusM":42.2,"source":"osm","ref":"way/140452985"},
+      {"name":null,"center":[4.160389,52.023413],"radiusM":39.7,"source":"osm","ref":"way/140451199"},
+      {"name":null,"center":[4.176067,51.990611],"radiusM":31.3,"source":"osm","ref":"way/1295606261"},
+      {"name":null,"center":[4.165513,51.988245],"radiusM":32.5,"source":"osm","ref":"way/140449920"}
     ],
     "gn-2747373": [
       {"name":"Zuiderpark","center":[4.293242,52.055018],"radiusM":99.9,"source":"osm","ref":"way/6315507"},
       {"name":"Landgoed Duindigt","center":[4.349299,52.109002],"radiusM":108.9,"source":"osm","ref":"way/25944782"},
       {"name":"Duivenvoordse en Veenzijdse Polder","center":[4.374708,52.106605],"radiusM":59,"source":"osm","ref":"way/1289621797"},
       {"name":"Landgoed Clingendael","center":[4.332068,52.098853],"radiusM":51.1,"source":"osm","ref":"way/222228434"},
-      {"name":"Landgoed Voorlinden","center":[4.350539,52.117771],"radiusM":79.8,"source":"osm","ref":"way/627021901"}
+      {"name":"Landgoed Voorlinden","center":[4.350539,52.117771],"radiusM":79.8,"source":"osm","ref":"way/627021901"},
+      {"name":"Vlakte van Waalsdorp","center":[4.33031,52.111129],"radiusM":54.8,"source":"osm","ref":"way/220598147"},
+      {"name":"Bosjes van Pex","center":[4.244161,52.072155],"radiusM":56.3,"source":"osm","ref":"way/6315557"},
+      {"name":"Landgoed Ockenburgh","center":[4.220281,52.053744],"radiusM":39.9,"source":"osm","ref":"way/303692906"},
+      {"name":"Buitenplaats Langenhorst","center":[4.367665,52.105856],"radiusM":28.6,"source":"osm","ref":"way/1145135604"},
+      {"name":null,"center":[4.33841,52.110852],"radiusM":77.1,"source":"osm","ref":"way/96201225"}
     ],
     "gn-2747584": [
       {"name":null,"center":[5.455369,51.607321],"radiusM":90.6,"source":"osm","ref":"way/80755579"},
@@ -715,7 +775,8 @@
       {"name":"Bosjes van Poot","center":[4.263463,52.089692],"radiusM":39.7,"source":"osm","ref":"way/37648073"},
       {"name":"Westbroekpark","center":[4.292199,52.10385],"radiusM":40.5,"source":"osm","ref":"way/37699110"},
       {"name":"Algemene Begraafplaats","center":[4.302486,52.095815],"radiusM":58.8,"source":"osm","ref":"way/142457931"},
-      {"name":null,"center":[4.308683,52.105989],"radiusM":47.1,"source":"osm","ref":"way/96200105"}
+      {"name":null,"center":[4.308683,52.105989],"radiusM":47.1,"source":"osm","ref":"way/96200105"},
+      {"name":null,"center":[4.285605,52.093581],"radiusM":28.1,"source":"osm","ref":"way/309274959"}
     ],
     "gn-2747720": [
       {"name":"Schagerwad","center":[4.821013,52.804692],"radiusM":85.5,"source":"osm","ref":"way/1365365315"},
@@ -730,20 +791,28 @@
       {"name":null,"center":[4.823117,52.791524],"radiusM":96.9,"source":"osm","ref":"way/108751677"}
     ],
     "gn-2747751": [
-      {"name":"Kagerplassen","center":[4.532506,52.20386],"radiusM":44.3,"source":"osm","ref":"relation/7951150"},
       {"name":null,"center":[4.523428,52.212712],"radiusM":61,"source":"osm","ref":"relation/7597255"},
       {"name":null,"center":[4.533256,52.217532],"radiusM":60.7,"source":"osm","ref":"relation/7619533"},
       {"name":null,"center":[4.534445,52.21359],"radiusM":63.8,"source":"osm","ref":"relation/7597278"},
       {"name":null,"center":[4.542126,52.225873],"radiusM":106.2,"source":"osm","ref":"way/702421369"},
       {"name":null,"center":[4.550496,52.229966],"radiusM":77.4,"source":"osm","ref":"relation/1399898"},
       {"name":null,"center":[4.550439,52.234188],"radiusM":56.3,"source":"osm","ref":"way/97382156"},
-      {"name":null,"center":[4.542107,52.238507],"radiusM":47,"source":"osm","ref":"way/97381771"}
+      {"name":null,"center":[4.542107,52.238507],"radiusM":47,"source":"osm","ref":"way/97381771"},
+      {"name":null,"center":[4.541788,52.237504],"radiusM":34,"source":"osm","ref":"relation/1399906"},
+      {"name":null,"center":[4.550852,52.220151],"radiusM":52.6,"source":"osm","ref":"relation/19730098"},
+      {"name":null,"center":[4.550481,52.232278],"radiusM":32.4,"source":"osm","ref":"way/97382325"}
     ],
     "gn-2747891": [
       {"name":"Kralingse Bos","center":[4.505138,51.938069],"radiusM":86.6,"source":"osm","ref":"way/582362856"},
-      {"name":"Ackerdijkse Plassen","center":[4.410973,51.975427],"radiusM":80.5,"source":"osm","ref":"way/41184243"},
+      {"name":"Ackerdijkse Plassen","center":[4.40733,51.973559],"radiusM":65.7,"source":"osm","ref":"way/41184243"},
       {"name":"Zuiderpark","center":[4.482892,51.880822],"radiusM":108,"source":"osm","ref":"way/6314987"},
-      {"name":"Woudhoek","center":[4.377386,51.954469],"radiusM":37.1,"source":"osm","ref":"way/1319900505"}
+      {"name":"Woudhoek","center":[4.377386,51.954469],"radiusM":37.1,"source":"osm","ref":"way/1319900505"},
+      {"name":"Terbregsepark","center":[4.52261,51.961665],"radiusM":80.5,"source":"osm","ref":"way/1361696325"},
+      {"name":"Park de Buitenplaats","center":[4.442068,51.943617],"radiusM":79.2,"source":"osm","ref":"way/323768444"},
+      {"name":null,"center":[4.431622,51.958264],"radiusM":46,"source":"osm","ref":"relation/13931913"},
+      {"name":null,"center":[4.39961,51.969353],"radiusM":44.1,"source":"osm","ref":"relation/10395047"},
+      {"name":"Het Park","center":[4.469335,51.907949],"radiusM":42.5,"source":"osm","ref":"way/147193534"},
+      {"name":"De Twee Heuvels","center":[4.539345,51.890797],"radiusM":36.6,"source":"osm","ref":"way/6315019"}
     ],
     "gn-2747930": [
       {"name":"Burgemeester Godwaldtpark","center":[4.484323,51.533036],"radiusM":39.8,"source":"osm","ref":"way/490058307"},
@@ -763,7 +832,7 @@
       {"name":null,"center":[5.987977,51.207504],"radiusM":74.6,"source":"osm","ref":"relation/6033346"},
       {"name":"Buitenplaats Kasteel Horn","center":[5.954353,51.206532],"radiusM":116.5,"source":"osm","ref":"way/675540427"},
       {"name":null,"center":[5.985655,51.214931],"radiusM":156.2,"source":"osm","ref":"relation/6033311"},
-      {"name":"Vuilbemden","center":[6.013452,51.216167],"radiusM":54.4,"source":"osm","ref":"way/6321603"},
+      {"name":"Vuilbemden","center":[6.013352,51.216197],"radiusM":51.4,"source":"osm","ref":"way/6321603"},
       {"name":null,"center":[5.993223,51.17961],"radiusM":84.9,"source":"osm","ref":"way/113225291"},
       {"name":null,"center":[5.991377,51.211749],"radiusM":76.5,"source":"osm","ref":"way/113178943"},
       {"name":null,"center":[5.990891,51.176328],"radiusM":66.6,"source":"osm","ref":"relation/6060088"},
@@ -776,8 +845,10 @@
       {"name":"Landgoed Te Werve","center":[4.322561,52.048707],"radiusM":34.1,"source":"osm","ref":"way/1420910348"},
       {"name":"Park Overvoorde","center":[4.304361,52.043807],"radiusM":42.7,"source":"osm","ref":"way/24525853"},
       {"name":null,"center":[4.346575,52.038564],"radiusM":75.4,"source":"osm","ref":"relation/1381493"},
-      {"name":null,"center":[4.354373,52.037366],"radiusM":51.9,"source":"osm","ref":"way/138007586"},
-      {"name":null,"center":[4.30966,52.046405],"radiusM":46.2,"source":"osm","ref":"way/24424208"}
+      {"name":null,"center":[4.30966,52.046405],"radiusM":46.2,"source":"osm","ref":"way/24424208"},
+      {"name":"Von Fisennepark","center":[4.325627,52.05227],"radiusM":40,"source":"osm","ref":"way/1415111442"},
+      {"name":null,"center":[4.344,52.027717],"radiusM":41,"source":"osm","ref":"relation/17324297"},
+      {"name":null,"center":[4.336093,52.03254],"radiusM":31.6,"source":"osm","ref":"way/108505642"}
     ],
     "gn-2748083": [
       {"name":null,"center":[6.542166,52.314582],"radiusM":96.8,"source":"osm","ref":"way/57390743"},
@@ -800,16 +871,20 @@
       {"name":null,"center":[4.950234,51.603917],"radiusM":88.3,"source":"osm","ref":"way/86763417"},
       {"name":null,"center":[4.910218,51.602467],"radiusM":120.1,"source":"osm","ref":"way/86757956"},
       {"name":null,"center":[4.949214,51.576774],"radiusM":117,"source":"osm","ref":"way/77734450"},
-      {"name":null,"center":[4.935185,51.604264],"radiusM":139.7,"source":"osm","ref":"way/86763763"}
+      {"name":null,"center":[4.935185,51.604264],"radiusM":139.7,"source":"osm","ref":"way/86763763"},
+      {"name":null,"center":[4.951369,51.583657],"radiusM":88.5,"source":"osm","ref":"way/77736162"}
     ],
     "gn-2748172": [
       {"name":"Reyerpark","center":[4.589228,51.881205],"radiusM":52,"source":"osm","ref":"way/6314985"},
       {"name":"De Gorzen","center":[4.623603,51.871612],"radiusM":29.6,"source":"osm","ref":"relation/3569841"},
       {"name":"Donckse Bos","center":[4.59468,51.886604],"radiusM":61.7,"source":"osm","ref":"way/6315008"},
-      {"name":"Kleine Zaag","center":[4.60823,51.893604],"radiusM":73.8,"source":"osm","ref":"way/6315027"},
       {"name":"Donckse Griend","center":[4.595644,51.891057],"radiusM":91.5,"source":"osm","ref":"way/552921375"},
       {"name":null,"center":[4.589995,51.887986],"radiusM":70.8,"source":"osm","ref":"relation/19194709"},
-      {"name":null,"center":[4.595856,51.891038],"radiusM":87.5,"source":"osm","ref":"way/133790046"}
+      {"name":null,"center":[4.595856,51.891038],"radiusM":87.5,"source":"osm","ref":"way/133790046"},
+      {"name":null,"center":[4.596052,51.85346],"radiusM":41.7,"source":"osm","ref":"way/687307418"},
+      {"name":null,"center":[4.574471,51.887385],"radiusM":62.2,"source":"osm","ref":"way/136865833"},
+      {"name":null,"center":[4.584813,51.888455],"radiusM":32.5,"source":"osm","ref":"relation/19197282"},
+      {"name":null,"center":[4.59468,51.886603],"radiusM":61.7,"source":"osm","ref":"relation/1797823"}
     ],
     "gn-2748178": [
       {"name":"Oude Maas","center":[4.43296,51.840033],"radiusM":88,"source":"osm","ref":"relation/10319577"},
@@ -820,7 +895,8 @@
       {"name":null,"center":[4.408815,51.866498],"radiusM":50,"source":"osm","ref":"way/1327812176"},
       {"name":null,"center":[4.432961,51.840033],"radiusM":88.1,"source":"osm","ref":"way/134385937"},
       {"name":null,"center":[4.404394,51.867077],"radiusM":73.1,"source":"osm","ref":"way/137889891"},
-      {"name":null,"center":[4.412708,51.870235],"radiusM":29.2,"source":"osm","ref":"way/137887541"}
+      {"name":null,"center":[4.412708,51.870235],"radiusM":29.2,"source":"osm","ref":"way/137887541"},
+      {"name":null,"center":[4.442303,51.856943],"radiusM":66,"source":"osm","ref":"way/134269191"}
     ],
     "gn-2748185": [
       {"name":"Uiterwaarden Neder-Rijn (relation/10379707)","center":[5.559467,51.957586],"radiusM":124.3,"source":"osm","ref":"relation/10379707"},
@@ -828,10 +904,11 @@
       {"name":"Laarsenberg","center":[5.589139,51.965116],"radiusM":115.5,"source":"osm","ref":"way/753152406"},
       {"name":"Landgoed Remmerstein","center":[5.56285,51.97976],"radiusM":101.8,"source":"osm","ref":"way/751675057"},
       {"name":"Palmerswaard","center":[5.556787,51.959088],"radiusM":92,"source":"osm","ref":"way/204562050"},
-      {"name":null,"center":[5.55947,51.957586],"radiusM":124.2,"source":"osm","ref":"relation/1163414"},
+      {"name":null,"center":[5.55947,51.957586],"radiusM":124.1,"source":"osm","ref":"relation/1163414"},
       {"name":null,"center":[5.598881,51.943436],"radiusM":68.3,"source":"osm","ref":"way/75888032"},
       {"name":"Uiterwaarden Neder-Rijn (relation/10379706)","center":[5.603845,51.94564],"radiusM":47.3,"source":"osm","ref":"relation/10379706"},
-      {"name":null,"center":[5.548256,51.957979],"radiusM":55.9,"source":"osm","ref":"relation/1163419"}
+      {"name":null,"center":[5.548256,51.957979],"radiusM":55.9,"source":"osm","ref":"relation/1163419"},
+      {"name":null,"center":[5.594773,51.969329],"radiusM":113.5,"source":"osm","ref":"way/863821877"}
     ],
     "gn-2748371": [
       {"name":null,"center":[6.259799,52.36705],"radiusM":130.7,"source":"osm","ref":"way/1214994496"},
@@ -866,15 +943,20 @@
       {"name":null,"center":[4.92514,52.493663],"radiusM":35.9,"source":"osm","ref":"relation/1524117"},
       {"name":null,"center":[4.95903,52.484356],"radiusM":28.5,"source":"osm","ref":"way/828561272"},
       {"name":null,"center":[4.95289,52.5244],"radiusM":94,"source":"osm","ref":"way/71328749"},
-      {"name":null,"center":[4.924076,52.501423],"radiusM":80.1,"source":"osm","ref":"way/106963814"}
+      {"name":null,"center":[4.924076,52.501423],"radiusM":80.1,"source":"osm","ref":"way/106963814"},
+      {"name":null,"center":[4.967717,52.483782],"radiusM":54.4,"source":"osm","ref":"relation/1118966"}
     ],
     "gn-2748591": [
-      {"name":"Bieslandse Bos (way/1341534354)","center":[4.416708,52.030469],"radiusM":96.4,"source":"osm","ref":"way/1341534354"},
+      {"name":"Bieslandse Bos","center":[4.416708,52.030469],"radiusM":96.4,"source":"osm","ref":"way/1341534354"},
       {"name":"Zuidpolder van Delfgauw","center":[4.415085,52.004264],"radiusM":38.5,"source":"osm","ref":"relation/20114869"},
       {"name":"De Balij","center":[4.421955,52.03463],"radiusM":61.5,"source":"osm","ref":"way/492206373"},
       {"name":"Begrazingsgebied","center":[4.439025,52.037598],"radiusM":65.4,"source":"osm","ref":"relation/21218768"},
       {"name":null,"center":[4.39851,52.020385],"radiusM":33.4,"source":"osm","ref":"way/137597026"},
-      {"name":null,"center":[4.456125,52.015262],"radiusM":50.7,"source":"osm","ref":"way/580970658"}
+      {"name":null,"center":[4.456125,52.015262],"radiusM":50.7,"source":"osm","ref":"way/580970658"},
+      {"name":null,"center":[4.404712,52.000745],"radiusM":60.8,"source":"osm","ref":"way/139670211"},
+      {"name":null,"center":[4.450714,52.032629],"radiusM":72.9,"source":"osm","ref":"way/476741725"},
+      {"name":null,"center":[4.428314,51.999682],"radiusM":42.9,"source":"osm","ref":"relation/1854050"},
+      {"name":null,"center":[4.416729,52.030569],"radiusM":87.4,"source":"osm","ref":"way/137598249"}
     ],
     "gn-2748729": [
       {"name":null,"center":[4.711563,51.844851],"radiusM":55.6,"source":"osm","ref":"relation/21372924"},
@@ -885,18 +967,20 @@
       {"name":"Vondelpark","center":[4.68653,51.830878],"radiusM":31.4,"source":"osm","ref":"way/544999544"},
       {"name":"Ecozone Polder Nieuwland","center":[4.681457,51.840964],"radiusM":29.3,"source":"osm","ref":"relation/4042482"},
       {"name":null,"center":[4.706865,51.842303],"radiusM":42.7,"source":"osm","ref":"way/987074039"},
-      {"name":null,"center":[4.709066,51.843155],"radiusM":34.7,"source":"osm","ref":"way/987074799"}
+      {"name":null,"center":[4.709066,51.843155],"radiusM":34.7,"source":"osm","ref":"way/987074799"},
+      {"name":null,"center":[4.676494,51.835164],"radiusM":40.6,"source":"osm","ref":"way/103890718"}
     ],
     "gn-2749182": [
-      {"name":"Wolvenpolder","center":[4.391741,51.83133],"radiusM":104.8,"source":"osm","ref":"way/1418751538"},
-      {"name":null,"center":[4.388712,51.829965],"radiusM":101.6,"source":"osm","ref":"relation/14552798"},
+      {"name":"Wolvenpolder","center":[4.392032,51.831286],"radiusM":89.2,"source":"osm","ref":"way/1418751538"},
+      {"name":null,"center":[4.39195,51.831176],"radiusM":81.3,"source":"osm","ref":"relation/14552798"},
       {"name":null,"center":[4.447087,51.817077],"radiusM":76.5,"source":"osm","ref":"relation/15581105"},
       {"name":null,"center":[4.389803,51.836655],"radiusM":137.3,"source":"osm","ref":"way/146227347"},
       {"name":null,"center":[4.386158,51.835372],"radiusM":96.9,"source":"osm","ref":"way/146227346"},
       {"name":null,"center":[4.38158,51.836745],"radiusM":128.4,"source":"osm","ref":"way/134385649"},
       {"name":null,"center":[4.416448,51.806125],"radiusM":58.7,"source":"osm","ref":"relation/16112581"},
       {"name":null,"center":[4.402816,51.808556],"radiusM":72.3,"source":"osm","ref":"way/103060404"},
-      {"name":null,"center":[4.382321,51.833075],"radiusM":89.3,"source":"osm","ref":"relation/6058201"}
+      {"name":null,"center":[4.382239,51.832989],"radiusM":76,"source":"osm","ref":"relation/6058201"},
+      {"name":null,"center":[4.44011,51.813699],"radiusM":54,"source":"osm","ref":"relation/15552901"}
     ],
     "gn-2749234": [
       {"name":null,"center":[5.485873,51.762344],"radiusM":112.2,"source":"osm","ref":"way/79401939"},
@@ -932,7 +1016,7 @@
       {"name":null,"center":[6.924698,52.330713],"radiusM":70.1,"source":"osm","ref":"way/46700212"},
       {"name":null,"center":[6.943142,52.322717],"radiusM":95,"source":"osm","ref":"relation/366998"},
       {"name":null,"center":[6.919403,52.334728],"radiusM":98.1,"source":"osm","ref":"way/46826126"},
-      {"name":null,"center":[6.951977,52.317088],"radiusM":53,"source":"osm","ref":"way/46700709"}
+      {"name":null,"center":[6.951977,52.317087],"radiusM":53,"source":"osm","ref":"way/46700709"}
     ],
     "gn-2749680": [
       {"name":"Oisterwijkse Bossen en Vennen","center":[5.215552,51.560646],"radiusM":45.6,"source":"osm","ref":"way/6323229"},
@@ -953,9 +1037,10 @@
       {"name":null,"center":[4.461857,52.170756],"radiusM":50,"source":"osm","ref":"way/97268912"},
       {"name":"Irispark","center":[4.472201,52.186354],"radiusM":28.5,"source":"osm","ref":"way/954087941"},
       {"name":"Landje van Bremmer","center":[4.469508,52.174718],"radiusM":39.8,"source":"osm","ref":"relation/11163158"},
-      {"name":"Park Landskroon","center":[4.452236,52.173018],"radiusM":64.4,"source":"osm","ref":"way/118651453"},
+      {"name":"Park Landskroon","center":[4.452234,52.173019],"radiusM":64.4,"source":"osm","ref":"way/118651453"},
       {"name":"Ajax Sportman Combinatie (ASC)","center":[4.488756,52.18512],"radiusM":71.1,"source":"osm","ref":"way/514016283"},
-      {"name":null,"center":[4.47202,52.201118],"radiusM":45.6,"source":"osm","ref":"way/97277217"}
+      {"name":null,"center":[4.47202,52.201118],"radiusM":45.6,"source":"osm","ref":"way/97277217"},
+      {"name":null,"center":[4.464792,52.199496],"radiusM":63.4,"source":"osm","ref":"way/760485127"}
     ],
     "gn-2749756": [
       {"name":"Hendriksbos","center":[5.774334,52.357866],"radiusM":112,"source":"osm","ref":"way/758413217"},
@@ -985,7 +1070,13 @@
       {"name":"Nieuwe Driemanspolder","center":[4.42919,52.061261],"radiusM":62,"source":"osm","ref":"way/707138648"},
       {"name":"Wandelbos Laakweg","center":[4.408579,52.036964],"radiusM":84.9,"source":"osm","ref":"way/505384474"},
       {"name":null,"center":[4.39634,52.02775],"radiusM":129,"source":"osm","ref":"way/1042234214"},
-      {"name":null,"center":[4.424904,52.060626],"radiusM":55.2,"source":"osm","ref":"relation/11265162"}
+      {"name":null,"center":[4.424904,52.060626],"radiusM":55.2,"source":"osm","ref":"relation/11265162"},
+      {"name":null,"center":[4.425052,52.052718],"radiusM":49,"source":"osm","ref":"way/95444041"},
+      {"name":null,"center":[4.408576,52.036964],"radiusM":85,"source":"osm","ref":"way/480028446"},
+      {"name":null,"center":[4.419251,52.038114],"radiusM":65.3,"source":"osm","ref":"way/1303073465"},
+      {"name":null,"center":[4.415418,52.055208],"radiusM":93.9,"source":"osm","ref":"way/95445086"},
+      {"name":null,"center":[4.40127,52.029158],"radiusM":114.8,"source":"osm","ref":"way/1042234203"},
+      {"name":null,"center":[4.421143,52.062245],"radiusM":35.2,"source":"osm","ref":"way/95446008"}
     ],
     "gn-2749812": [
       {"name":"Coepelduynen","center":[4.417252,52.223956],"radiusM":232.8,"source":"osm","ref":"relation/18744834"},
@@ -995,7 +1086,7 @@
       {"name":null,"center":[4.439675,52.213287],"radiusM":89.5,"source":"osm","ref":"way/97452210"},
       {"name":null,"center":[4.450395,52.214915],"radiusM":49,"source":"osm","ref":"way/97448731"},
       {"name":"Landgoed Calorama","center":[4.45325,52.237555],"radiusM":28.6,"source":"osm","ref":"way/801939669"},
-      {"name":null,"center":[4.435898,52.218128],"radiusM":37.3,"source":"osm","ref":"way/97454068"},
+      {"name":null,"center":[4.43526,52.218779],"radiusM":36.4,"source":"osm","ref":"way/97454068"},
       {"name":null,"center":[4.459929,52.223852],"radiusM":60,"source":"osm","ref":"way/97449348"},
       {"name":null,"center":[4.462996,52.226908],"radiusM":33.3,"source":"osm","ref":"way/97455594"}
     ],
@@ -1019,7 +1110,9 @@
       {"name":null,"center":[5.884545,51.857161],"radiusM":80.8,"source":"osm","ref":"relation/913324"},
       {"name":null,"center":[5.898869,51.857469],"radiusM":88.5,"source":"osm","ref":"relation/9803046"},
       {"name":null,"center":[5.840885,51.861915],"radiusM":77.4,"source":"osm","ref":"way/393876792"},
-      {"name":"Park Brakkenstein","center":[5.871873,51.820925],"radiusM":43.2,"source":"osm","ref":"way/555638038"}
+      {"name":"Park Brakkenstein","center":[5.871873,51.820925],"radiusM":43.2,"source":"osm","ref":"way/555638038"},
+      {"name":null,"center":[5.88079,51.863481],"radiusM":51.7,"source":"osm","ref":"way/59193405"},
+      {"name":null,"center":[5.890908,51.850396],"radiusM":87.7,"source":"osm","ref":"relation/913330"}
     ],
     "gn-2750065": [
       {"name":"Slichtenhorst","center":[5.514342,52.202699],"radiusM":156.8,"source":"osm","ref":"relation/14126499"},
@@ -1041,27 +1134,33 @@
       {"name":null,"center":[4.62546,52.28263],"radiusM":52,"source":"osm","ref":"way/974557219"},
       {"name":null,"center":[4.64573,52.250003],"radiusM":87.1,"source":"osm","ref":"way/97293831"},
       {"name":null,"center":[4.642288,52.248886],"radiusM":41,"source":"osm","ref":"way/956149717"},
-      {"name":"Herfstpark","center":[4.620546,52.274667],"radiusM":33.6,"source":"osm","ref":"way/542239403"}
+      {"name":"Herfstpark","center":[4.620546,52.274667],"radiusM":33.6,"source":"osm","ref":"way/542239403"},
+      {"name":null,"center":[4.646508,52.247674],"radiusM":41.7,"source":"osm","ref":"way/97292085"},
+      {"name":null,"center":[4.644232,52.276825],"radiusM":41.9,"source":"osm","ref":"way/101778775"}
     ],
     "gn-2750325": [
       {"name":"Nedereindse Plas","center":[5.061198,52.034787],"radiusM":109.6,"source":"osm","ref":"way/1021898055"},
-      {"name":null,"center":[5.050487,52.042791],"radiusM":68.4,"source":"osm","ref":"way/1030136307"},
-      {"name":null,"center":[5.052405,52.036801],"radiusM":66.1,"source":"osm","ref":"way/71940198"},
       {"name":null,"center":[5.061724,52.03431],"radiusM":73.8,"source":"osm","ref":"way/68773114"},
-      {"name":null,"center":[5.063601,52.007483],"radiusM":81.6,"source":"osm","ref":"way/68769952"},
       {"name":null,"center":[5.054029,52.036959],"radiusM":34.5,"source":"osm","ref":"way/1030632640"},
       {"name":null,"center":[5.07137,52.015486],"radiusM":68.4,"source":"osm","ref":"relation/13780615"},
       {"name":null,"center":[5.058231,52.039293],"radiusM":94.1,"source":"osm","ref":"way/362398479"},
-      {"name":null,"center":[5.056574,52.037838],"radiusM":54.4,"source":"osm","ref":"way/362398482"}
+      {"name":null,"center":[5.056574,52.037838],"radiusM":54.4,"source":"osm","ref":"way/362398482"},
+      {"name":null,"center":[5.058845,52.041287],"radiusM":63.7,"source":"osm","ref":"way/1030136312"},
+      {"name":null,"center":[5.08285,52.049034],"radiusM":38.2,"source":"osm","ref":"relation/13649874"},
+      {"name":null,"center":[5.086793,52.014352],"radiusM":49,"source":"osm","ref":"way/1185710166"},
+      {"name":null,"center":[5.056825,52.044914],"radiusM":29.5,"source":"osm","ref":"way/210610494"}
     ],
     "gn-2750521": [
-      {"name":"Naardermeer (relation/10602967)","center":[5.126871,52.289437],"radiusM":73.2,"source":"osm","ref":"relation/10602967"},
       {"name":"Naarderbos","center":[5.135666,52.31694],"radiusM":56,"source":"osm","ref":"way/412337614"},
       {"name":null,"center":[5.18757,52.30395],"radiusM":103.3,"source":"osm","ref":"relation/1150126"},
       {"name":"Schootsvelden Naarden","center":[5.17232,52.297743],"radiusM":67.6,"source":"osm","ref":"relation/13133663"},
       {"name":"Flevorama","center":[5.190596,52.291577],"radiusM":46.2,"source":"osm","ref":"way/755340807"},
       {"name":"Berghuis","center":[5.184468,52.292717],"radiusM":35.1,"source":"osm","ref":"way/755344400"},
-      {"name":"Zuiderhof","center":[5.187218,52.289848],"radiusM":50.3,"source":"osm","ref":"way/755343822"}
+      {"name":"Zuiderhof","center":[5.187218,52.289848],"radiusM":50.3,"source":"osm","ref":"way/755343822"},
+      {"name":null,"center":[5.16535,52.289271],"radiusM":63,"source":"osm","ref":"way/1213931300"},
+      {"name":null,"center":[5.192161,52.298068],"radiusM":50.6,"source":"osm","ref":"way/74744702"},
+      {"name":null,"center":[5.160571,52.300606],"radiusM":28.5,"source":"osm","ref":"way/74579140"},
+      {"name":"Nieuw Bussummerheide","center":[5.198642,52.291916],"radiusM":39.2,"source":"osm","ref":"way/977014915"}
     ],
     "gn-2750523": [
       {"name":null,"center":[4.230634,51.992904],"radiusM":105.5,"source":"osm","ref":"relation/18233173"},
@@ -1072,7 +1171,8 @@
       {"name":null,"center":[4.23636,51.988509],"radiusM":37.4,"source":"osm","ref":"way/138157775"},
       {"name":null,"center":[4.244575,52.000162],"radiusM":50.6,"source":"osm","ref":"way/138158454"},
       {"name":null,"center":[4.192082,51.986887],"radiusM":57,"source":"osm","ref":"way/1181351577"},
-      {"name":null,"center":[4.185155,51.976237],"radiusM":44.7,"source":"osm","ref":"way/1293036404"}
+      {"name":null,"center":[4.185155,51.976237],"radiusM":44.7,"source":"osm","ref":"way/1293036404"},
+      {"name":null,"center":[4.189074,51.996696],"radiusM":31.3,"source":"osm","ref":"way/1168900277"}
     ],
     "gn-2750815": [
       {"name":null,"center":[4.873403,52.195075],"radiusM":32.2,"source":"osm","ref":"way/797005169"},
@@ -1084,7 +1184,7 @@
       {"name":null,"center":[4.882437,52.192075],"radiusM":39.2,"source":"osm","ref":"way/797005186"},
       {"name":null,"center":[4.879333,52.185265],"radiusM":88,"source":"osm","ref":"way/797005177"},
       {"name":null,"center":[4.836194,52.195613],"radiusM":76.4,"source":"osm","ref":"way/787869989"},
-      {"name":null,"center":[4.873491,52.226446],"radiusM":103.5,"source":"osm","ref":"way/96348941"}
+      {"name":null,"center":[4.87353,52.22641],"radiusM":103.5,"source":"osm","ref":"way/96348941"}
     ],
     "gn-2750884": [
       {"name":"Haringvliet","center":[4.16848,51.777655],"radiusM":71.9,"source":"osm","ref":"relation/10312682"},
@@ -1095,10 +1195,11 @@
       {"name":null,"center":[4.16969,51.771609],"radiusM":166.3,"source":"osm","ref":"way/143294052"},
       {"name":null,"center":[4.17074,51.746537],"radiusM":114.2,"source":"osm","ref":"way/143112514"},
       {"name":null,"center":[4.131563,51.766109],"radiusM":104.5,"source":"osm","ref":"way/1134557708"},
-      {"name":null,"center":[4.174963,51.77381],"radiusM":71.8,"source":"osm","ref":"way/1567659671"}
+      {"name":null,"center":[4.174963,51.77381],"radiusM":71.8,"source":"osm","ref":"way/1567659671"},
+      {"name":null,"center":[4.162868,51.779641],"radiusM":33.9,"source":"osm","ref":"way/1567717308"}
     ],
     "gn-2750896": [
-      {"name":"Sint Laurense Weihoek","center":[3.593807,51.520603],"radiusM":119,"source":"osm","ref":"way/1314134409"},
+      {"name":"Sint Laurense Weihoek","center":[3.593805,51.520601],"radiusM":119.1,"source":"osm","ref":"way/1314134409"},
       {"name":null,"center":[3.583278,51.506496],"radiusM":165.3,"source":"osm","ref":"way/78610074"},
       {"name":"Ter Hooge","center":[3.589275,51.489278],"radiusM":39.7,"source":"osm","ref":"way/6322696"},
       {"name":null,"center":[3.582667,51.503857],"radiusM":112,"source":"osm","ref":"way/79036558"},
@@ -1111,13 +1212,13 @@
     ],
     "gn-2750947": [
       {"name":"Ringpark","center":[6.209925,52.697331],"radiusM":30.2,"source":"osm","ref":"way/785451514"},
-      {"name":null,"center":[6.209009,52.685658],"radiusM":65.2,"source":"osm","ref":"way/1559124431"},
+      {"name":null,"center":[6.212637,52.687228],"radiusM":64.6,"source":"osm","ref":"way/1559124431"},
       {"name":null,"center":[6.161245,52.711548],"radiusM":45.8,"source":"osm","ref":"way/1073405931"},
-      {"name":null,"center":[6.226808,52.687535],"radiusM":125.6,"source":"osm","ref":"way/695584195"},
+      {"name":null,"center":[6.228272,52.688052],"radiusM":76.4,"source":"osm","ref":"way/695584195"},
       {"name":null,"center":[6.222195,52.709555],"radiusM":58.3,"source":"osm","ref":"way/89870229"},
       {"name":null,"center":[6.166888,52.686057],"radiusM":62.5,"source":"osm","ref":"way/447702940"},
       {"name":"Wilhelminapark","center":[6.193752,52.68894],"radiusM":32.6,"source":"osm","ref":"way/543890536"},
-      {"name":null,"center":[6.166535,52.694662],"radiusM":76.6,"source":"osm","ref":"way/719443093"},
+      {"name":null,"center":[6.166529,52.694665],"radiusM":76.5,"source":"osm","ref":"way/719443093"},
       {"name":null,"center":[6.214586,52.704924],"radiusM":88.3,"source":"osm","ref":"way/546628641"},
       {"name":null,"center":[6.211615,52.709922],"radiusM":41.8,"source":"osm","ref":"way/89869239"}
     ],
@@ -1126,19 +1227,19 @@
       {"name":"Frontenpark","center":[5.683707,50.857508],"radiusM":55.9,"source":"osm","ref":"relation/14164456"},
       {"name":null,"center":[5.67675,50.871821],"radiusM":115.9,"source":"osm","ref":"way/80546469"},
       {"name":"Plateau Noord","center":[5.683261,50.833595],"radiusM":78.9,"source":"osm","ref":"relation/7017221"},
-      {"name":"Stadspark Maastricht","center":[5.68727,50.843536],"radiusM":28.8,"source":"osm","ref":"way/860315605"},
       {"name":null,"center":[5.679577,50.852441],"radiusM":50.6,"source":"osm","ref":"relation/10648270"},
       {"name":null,"center":[5.668818,50.830878],"radiusM":107.4,"source":"osm","ref":"way/80363996"},
       {"name":null,"center":[5.72103,50.858688],"radiusM":63.9,"source":"osm","ref":"relation/6795937"},
       {"name":null,"center":[5.720928,50.865978],"radiusM":57.9,"source":"osm","ref":"way/802518155"},
-      {"name":null,"center":[5.684559,50.825621],"radiusM":73.5,"source":"osm","ref":"way/986787649"}
+      {"name":null,"center":[5.684559,50.825621],"radiusM":73.5,"source":"osm","ref":"way/986787649"},
+      {"name":null,"center":[5.670376,50.826459],"radiusM":62.1,"source":"osm","ref":"relation/11746179"}
     ],
     "gn-2751285": [
       {"name":null,"center":[4.251115,51.938879],"radiusM":95.7,"source":"osm","ref":"way/1106241478"},
       {"name":null,"center":[4.215287,51.927529],"radiusM":103.9,"source":"osm","ref":"relation/1879513"},
-      {"name":"De Lickebaert","center":[4.279995,51.905626],"radiusM":104.5,"source":"osm","ref":"way/6315067"},
+      {"name":"De Lickebaert","center":[4.280002,51.905674],"radiusM":99.6,"source":"osm","ref":"way/6315067"},
       {"name":"Calandpark","center":[4.220759,51.922417],"radiusM":46.2,"source":"osm","ref":"way/553018348"},
-      {"name":null,"center":[4.279966,51.905635],"radiusM":103,"source":"osm","ref":"relation/23132789"},
+      {"name":null,"center":[4.279987,51.905674],"radiusM":99,"source":"osm","ref":"relation/23132789"},
       {"name":"Sterrenbos","center":[4.231067,51.926952],"radiusM":34.8,"source":"osm","ref":"way/660737853"},
       {"name":null,"center":[4.279349,51.915993],"radiusM":30.8,"source":"osm","ref":"way/1214515971"},
       {"name":null,"center":[4.220132,51.919823],"radiusM":42.5,"source":"osm","ref":"way/139712696"},
@@ -1166,7 +1267,8 @@
       {"name":null,"center":[7.02719,52.280088],"radiusM":115.6,"source":"osm","ref":"relation/370652"},
       {"name":null,"center":[6.987999,52.250363],"radiusM":127.1,"source":"osm","ref":"way/52615046"},
       {"name":null,"center":[7.027271,52.255354],"radiusM":111.1,"source":"osm","ref":"way/52605771"},
-      {"name":null,"center":[6.981115,52.267749],"radiusM":100.3,"source":"osm","ref":"way/971008259"}
+      {"name":null,"center":[6.981115,52.267749],"radiusM":100.3,"source":"osm","ref":"way/971008259"},
+      {"name":null,"center":[7.034533,52.249595],"radiusM":81.7,"source":"osm","ref":"way/52605776"}
     ],
     "gn-2751456": [
       {"name":null,"center":[5.094764,51.627113],"radiusM":109.6,"source":"osm","ref":"way/86766550"},
@@ -1177,7 +1279,8 @@
       {"name":null,"center":[5.093996,51.612601],"radiusM":102.8,"source":"osm","ref":"way/86771360"},
       {"name":null,"center":[5.107783,51.631805],"radiusM":122.4,"source":"osm","ref":"way/86782948"},
       {"name":null,"center":[5.076532,51.62317],"radiusM":57.7,"source":"osm","ref":"way/86769181"},
-      {"name":null,"center":[5.043479,51.617351],"radiusM":102.2,"source":"osm","ref":"way/86769905"}
+      {"name":null,"center":[5.043479,51.617351],"radiusM":102.2,"source":"osm","ref":"way/86769905"},
+      {"name":null,"center":[5.100558,51.626238],"radiusM":66.6,"source":"osm","ref":"way/86781923"}
     ],
     "gn-2751547": [
       {"name":"Zwaansbroek","center":[4.585283,52.267843],"radiusM":50.4,"source":"osm","ref":"relation/18789889"},
@@ -1186,7 +1289,10 @@
       {"name":"Keukenhof","center":[4.54868,52.268837],"radiusM":60.1,"source":"osm","ref":"way/24463630"},
       {"name":"Landgoed de Olmenhorst","center":[4.585572,52.255876],"radiusM":93.4,"source":"osm","ref":"way/467668525"},
       {"name":null,"center":[4.579464,52.270642],"radiusM":51.3,"source":"osm","ref":"relation/2342501"},
-      {"name":null,"center":[4.524564,52.256345],"radiusM":53.5,"source":"osm","ref":"relation/7198224"}
+      {"name":null,"center":[4.524564,52.256345],"radiusM":53.5,"source":"osm","ref":"relation/7198224"},
+      {"name":null,"center":[4.548721,52.240085],"radiusM":71.5,"source":"osm","ref":"way/97381626"},
+      {"name":null,"center":[4.585213,52.26777],"radiusM":46.5,"source":"osm","ref":"way/103010926"},
+      {"name":null,"center":[4.543895,52.280094],"radiusM":33.5,"source":"osm","ref":"way/103014753"}
     ],
     "gn-2751651": [
       {"name":null,"center":[6.545479,51.967161],"radiusM":189.6,"source":"osm","ref":"way/58829202"},
@@ -1207,7 +1313,10 @@
       {"name":null,"center":[5.442088,52.144135],"radiusM":117.7,"source":"osm","ref":"way/75453694"},
       {"name":null,"center":[5.448253,52.112875],"radiusM":143,"source":"osm","ref":"way/75459079"},
       {"name":"Liniedijk","center":[5.432749,52.123935],"radiusM":61.9,"source":"osm","ref":"relation/14133498"},
-      {"name":null,"center":[5.449811,52.142473],"radiusM":141.7,"source":"osm","ref":"way/75454081"}
+      {"name":null,"center":[5.449811,52.142473],"radiusM":141.7,"source":"osm","ref":"way/75454081"},
+      {"name":null,"center":[5.461695,52.119058],"radiusM":67,"source":"osm","ref":"way/75423194"},
+      {"name":null,"center":[5.460984,52.131738],"radiusM":82.7,"source":"osm","ref":"way/722860217"},
+      {"name":null,"center":[5.447918,52.126486],"radiusM":81.2,"source":"osm","ref":"way/75452723"}
     ],
     "gn-2751738": [
       {"name":"Zuigerplasbos","center":[5.461653,52.529176],"radiusM":68.1,"source":"osm","ref":"way/39539440"},
@@ -1226,17 +1335,24 @@
       {"name":null,"center":[4.54695,52.168614],"radiusM":76.6,"source":"osm","ref":"relation/7620705"},
       {"name":null,"center":[4.52787,52.178883],"radiusM":55.9,"source":"osm","ref":"relation/7596584"},
       {"name":"De Bloemerd","center":[4.545727,52.165294],"radiusM":53,"source":"osm","ref":"way/484968332"},
-      {"name":"Boterhuispolder","center":[4.525708,52.173601],"radiusM":36.5,"source":"osm","ref":"way/255402286"},
       {"name":"Park Matilo","center":[4.518109,52.149834],"radiusM":40.8,"source":"osm","ref":"way/695511215"},
-      {"name":"Sportpark Noord","center":[4.504072,52.169765],"radiusM":41.4,"source":"osm","ref":"way/694691054"},
       {"name":null,"center":[4.515527,52.137007],"radiusM":48.4,"source":"osm","ref":"way/95674624"},
-      {"name":"Park Agthoven","center":[4.547425,52.141863],"radiusM":33.6,"source":"osm","ref":"way/817943520"}
+      {"name":"Park Agthoven","center":[4.547425,52.141863],"radiusM":33.6,"source":"osm","ref":"way/817943520"},
+      {"name":null,"center":[4.533769,52.175],"radiusM":28.4,"source":"osm","ref":"way/1448288560"},
+      {"name":null,"center":[4.51811,52.149834],"radiusM":40.8,"source":"osm","ref":"way/242254180"},
+      {"name":null,"center":[4.538733,52.168972],"radiusM":47,"source":"osm","ref":"way/97242598"}
     ],
     "gn-2751773": [
       {"name":"Polderpark Cronesteyn","center":[4.50044,52.139792],"radiusM":51.2,"source":"osm","ref":"way/6315783"},
       {"name":null,"center":[4.49282,52.140449],"radiusM":41,"source":"osm","ref":"way/704029019"},
       {"name":null,"center":[4.486119,52.134163],"radiusM":30.5,"source":"osm","ref":"way/704028964"},
-      {"name":null,"center":[4.498603,52.140865],"radiusM":31.2,"source":"osm","ref":"way/95708957"}
+      {"name":null,"center":[4.498603,52.140865],"radiusM":31.2,"source":"osm","ref":"way/95708957"},
+      {"name":"Sportpark Noord","center":[4.50411,52.169764],"radiusM":41.4,"source":"osm","ref":"way/694691054"},
+      {"name":null,"center":[4.492671,52.138489],"radiusM":49.5,"source":"osm","ref":"way/95712651"},
+      {"name":"Hortus botanicus Leiden","center":[4.483658,52.156616],"radiusM":29.6,"source":"osm","ref":"relation/18024327"},
+      {"name":null,"center":[4.47194,52.143871],"radiusM":28.8,"source":"osm","ref":"way/95711433"},
+      {"name":null,"center":[4.494518,52.136808],"radiusM":28.6,"source":"osm","ref":"way/95708862"},
+      {"name":null,"center":[4.499602,52.137905],"radiusM":31.1,"source":"osm","ref":"way/95707962"}
     ],
     "gn-2751792": [
       {"name":"Froskepôlle","center":[5.850151,53.189339],"radiusM":38.4,"source":"osm","ref":"way/554675455"},
@@ -1259,11 +1375,12 @@
       {"name":null,"center":[5.087984,51.881275],"radiusM":52.4,"source":"osm","ref":"relation/1169282"},
       {"name":null,"center":[5.08207,51.880443],"radiusM":94.4,"source":"osm","ref":"way/76745049"},
       {"name":"De Geeren","center":[5.122291,51.898227],"radiusM":38.7,"source":"osm","ref":"way/794431349"},
-      {"name":null,"center":[5.107051,51.915315],"radiusM":49.6,"source":"osm","ref":"way/76669800"}
+      {"name":null,"center":[5.107051,51.915315],"radiusM":49.6,"source":"osm","ref":"way/76669800"},
+      {"name":null,"center":[5.111455,51.877081],"radiusM":96.7,"source":"osm","ref":"way/76667799"}
     ],
     "gn-2751834": [
       {"name":"Natuurschoon","center":[6.400596,53.150093],"radiusM":64.6,"source":"osm","ref":"way/1179979187"},
-      {"name":"Leekstermeergebied","center":[6.409568,53.176413],"radiusM":175.9,"source":"osm","ref":"relation/6019380"},
+      {"name":"Leekstermeergebied","center":[6.407783,53.175079],"radiusM":80.6,"source":"osm","ref":"relation/6019380"},
       {"name":"Familiepark Nienoord","center":[6.39606,53.17119],"radiusM":44.6,"source":"osm","ref":"way/1036774402"},
       {"name":null,"center":[6.406729,53.171509],"radiusM":157.2,"source":"osm","ref":"way/92742296"},
       {"name":null,"center":[6.340791,53.160721],"radiusM":82.4,"source":"osm","ref":"relation/1236256"},
@@ -1276,23 +1393,25 @@
     "gn-2752240": [
       {"name":"Wormer- en Jisperveld & Kalverpolder (relation/10556365)","center":[4.795497,52.508491],"radiusM":63.8,"source":"osm","ref":"relation/10556365"},
       {"name":"Wormer- en Jisperveld & Kalverpolder (relation/10556364)","center":[4.793564,52.51666],"radiusM":68.3,"source":"osm","ref":"relation/10556364"},
-      {"name":null,"center":[4.745617,52.52085],"radiusM":43.3,"source":"osm","ref":"way/1466121749"},
+      {"name":null,"center":[4.740199,52.520574],"radiusM":38.9,"source":"osm","ref":"way/1466121749"},
       {"name":null,"center":[4.73358,52.508912],"radiusM":132.6,"source":"osm","ref":"way/687638049"},
       {"name":null,"center":[4.736734,52.514679],"radiusM":65.2,"source":"osm","ref":"way/687638045"},
       {"name":null,"center":[4.740697,52.514504],"radiusM":101.7,"source":"osm","ref":"way/945885053"},
       {"name":null,"center":[4.735286,52.494318],"radiusM":47.7,"source":"osm","ref":"way/687546882"},
       {"name":null,"center":[4.76535,52.509398],"radiusM":56.6,"source":"osm","ref":"way/687592364"},
-      {"name":null,"center":[4.747423,52.511604],"radiusM":67.3,"source":"osm","ref":"way/687638036"}
+      {"name":null,"center":[4.747423,52.511604],"radiusM":67.3,"source":"osm","ref":"way/687638036"},
+      {"name":null,"center":[4.76136,52.520828],"radiusM":92.7,"source":"osm","ref":"relation/1524660"}
     ],
     "gn-2752264": [
       {"name":"Krimpenerhout","center":[4.614674,51.90652],"radiusM":65.1,"source":"osm","ref":"way/1365079712"},
-      {"name":"De Zaag","center":[4.601221,51.894995],"radiusM":74.3,"source":"osm","ref":"way/564761516"},
+      {"name":"De Zaag","center":[4.59267,51.899072],"radiusM":38.8,"source":"osm","ref":"way/564761516"},
       {"name":"Zwaneneiland","center":[4.611937,51.915981],"radiusM":30.2,"source":"osm","ref":"way/907294652"},
       {"name":null,"center":[4.627824,51.913835],"radiusM":32.4,"source":"osm","ref":"way/1137096346"},
       {"name":null,"center":[4.588961,51.909419],"radiusM":43.2,"source":"osm","ref":"relation/1797664"},
       {"name":null,"center":[4.634236,51.911225],"radiusM":43.8,"source":"osm","ref":"way/133781030"},
       {"name":null,"center":[4.636627,51.912702],"radiusM":30.4,"source":"osm","ref":"way/133781126"},
-      {"name":null,"center":[4.584674,51.929347],"radiusM":29.4,"source":"osm","ref":"way/135320383"}
+      {"name":null,"center":[4.62323,51.910066],"radiusM":31.9,"source":"osm","ref":"way/133789838"},
+      {"name":null,"center":[4.573396,51.907981],"radiusM":33.1,"source":"osm","ref":"way/136864427"}
     ],
     "gn-2752923": [
       {"name":null,"center":[6.039967,50.849663],"radiusM":61,"source":"osm","ref":"relation/1188072"},
@@ -1310,25 +1429,27 @@
       {"name":"Berkheide","center":[4.384754,52.188637],"radiusM":270,"source":"osm","ref":"way/57831586"},
       {"name":null,"center":[4.404686,52.209733],"radiusM":78.9,"source":"osm","ref":"way/97452771"},
       {"name":null,"center":[4.388081,52.18865],"radiusM":62.3,"source":"osm","ref":"way/97354825"},
-      {"name":null,"center":[4.430729,52.214349],"radiusM":65.5,"source":"osm","ref":"way/889783362"},
       {"name":null,"center":[4.406427,52.21291],"radiusM":51,"source":"osm","ref":"way/97450895"},
-      {"name":null,"center":[4.428991,52.215888],"radiusM":68.2,"source":"osm","ref":"way/889783361"},
       {"name":null,"center":[4.400587,52.209456],"radiusM":45.9,"source":"osm","ref":"way/97455520"},
       {"name":"Oranjevallei","center":[4.418519,52.192159],"radiusM":59.3,"source":"osm","ref":"way/1109010094"},
-      {"name":null,"center":[4.413833,52.182404],"radiusM":57.2,"source":"osm","ref":"way/97358735"}
+      {"name":null,"center":[4.413833,52.182404],"radiusM":57.2,"source":"osm","ref":"way/97358735"},
+      {"name":"Kwakelwei","center":[4.429663,52.195378],"radiusM":38.8,"source":"osm","ref":"way/97357486"},
+      {"name":null,"center":[4.415163,52.18663],"radiusM":50.9,"source":"osm","ref":"way/1511504903"},
+      {"name":null,"center":[4.416165,52.183902],"radiusM":41,"source":"osm","ref":"way/97355755"}
     ],
     "gn-2753106": [
-      {"name":"Venepark","center":[5.926989,52.541177],"radiusM":44.6,"source":"osm","ref":"way/1274050958"},
+      {"name":"Venepark","center":[5.926991,52.541178],"radiusM":44.5,"source":"osm","ref":"way/1274050958"},
       {"name":null,"center":[5.936115,52.538893],"radiusM":58.1,"source":"osm","ref":"relation/1303233"},
       {"name":null,"center":[5.897131,52.573441],"radiusM":86.8,"source":"osm","ref":"way/1327827566"},
       {"name":null,"center":[5.907411,52.568582],"radiusM":63.5,"source":"osm","ref":"relation/18205162"},
       {"name":null,"center":[5.937565,52.547645],"radiusM":82.8,"source":"osm","ref":"way/903849469"},
       {"name":null,"center":[5.923339,52.5581],"radiusM":33.1,"source":"osm","ref":"relation/1304272"},
       {"name":null,"center":[5.880102,52.548389],"radiusM":89.7,"source":"osm","ref":"way/87828798"},
-      {"name":null,"center":[5.925852,52.574649],"radiusM":82.7,"source":"osm","ref":"way/937829478"}
+      {"name":null,"center":[5.925852,52.574649],"radiusM":82.7,"source":"osm","ref":"way/937829478"},
+      {"name":null,"center":[5.899435,52.537839],"radiusM":97.2,"source":"osm","ref":"way/909678253"},
+      {"name":null,"center":[5.887013,52.534691],"radiusM":56.6,"source":"osm","ref":"way/900831856"}
     ],
     "gn-2753184": [
-      {"name":"Noordzeekustzone","center":[4.707233,52.909973],"radiusM":275.1,"source":"osm","ref":"relation/10316561"},
       {"name":null,"center":[4.737088,52.868236],"radiusM":76.2,"source":"osm","ref":"way/1224476719"},
       {"name":null,"center":[4.729879,52.890229],"radiusM":43.2,"source":"osm","ref":"relation/1545644"},
       {"name":null,"center":[4.729615,52.893103],"radiusM":31.1,"source":"osm","ref":"relation/1545633"},
@@ -1336,7 +1457,9 @@
       {"name":null,"center":[4.728498,52.886259],"radiusM":38.3,"source":"osm","ref":"relation/1545639"},
       {"name":null,"center":[4.724021,52.877674],"radiusM":51.3,"source":"osm","ref":"way/108811927"},
       {"name":null,"center":[4.716779,52.872614],"radiusM":79,"source":"osm","ref":"way/1465137475"},
-      {"name":null,"center":[4.71996,52.879126],"radiusM":56.1,"source":"osm","ref":"way/1224530866"}
+      {"name":null,"center":[4.71996,52.879126],"radiusM":56.1,"source":"osm","ref":"way/1224530866"},
+      {"name":null,"center":[4.717454,52.874307],"radiusM":61.4,"source":"osm","ref":"way/108819715"},
+      {"name":null,"center":[4.716124,52.87818],"radiusM":40.4,"source":"osm","ref":"way/108888324"}
     ],
     "gn-2753355": [
       {"name":null,"center":[5.023067,52.039084],"radiusM":179.2,"source":"osm","ref":"way/72091610"},
@@ -1347,7 +1470,8 @@
       {"name":null,"center":[5.033506,52.033673],"radiusM":62.1,"source":"osm","ref":"way/1024904165"},
       {"name":null,"center":[5.027043,52.039579],"radiusM":82.9,"source":"osm","ref":"way/72091314"},
       {"name":null,"center":[5.039481,51.999497],"radiusM":57.1,"source":"osm","ref":"way/798038502"},
-      {"name":null,"center":[5.064506,52.004414],"radiusM":76.5,"source":"osm","ref":"way/862466582"}
+      {"name":null,"center":[5.064506,52.004414],"radiusM":76.5,"source":"osm","ref":"way/862466582"},
+      {"name":null,"center":[5.010406,52.034925],"radiusM":48.8,"source":"osm","ref":"way/68939342"}
     ],
     "gn-2753376": [
       {"name":"Midden-Herenduin","center":[4.594055,52.441763],"radiusM":297.7,"source":"osm","ref":"way/1018667723"},
@@ -1356,9 +1480,10 @@
       {"name":"Sportpark Zeewijk - SVIJ","center":[4.602139,52.450648],"radiusM":108.9,"source":"osm","ref":"way/106682030"},
       {"name":null,"center":[4.614536,52.475907],"radiusM":72.9,"source":"osm","ref":"way/498901289"},
       {"name":null,"center":[4.604956,52.482289],"radiusM":50.3,"source":"osm","ref":"way/498901283"},
-      {"name":null,"center":[4.634278,52.473122],"radiusM":59.5,"source":"osm","ref":"way/481664867"},
-      {"name":null,"center":[4.629753,52.473065],"radiusM":66.4,"source":"osm","ref":"way/481664866"},
-      {"name":null,"center":[4.634573,52.453642],"radiusM":45.9,"source":"osm","ref":"relation/21387545"}
+      {"name":null,"center":[4.634573,52.453642],"radiusM":45.9,"source":"osm","ref":"relation/21387545"},
+      {"name":null,"center":[4.610679,52.4781],"radiusM":43.2,"source":"osm","ref":"way/498901288"},
+      {"name":null,"center":[4.612085,52.480882],"radiusM":31.4,"source":"osm","ref":"way/498901293"},
+      {"name":null,"center":[4.627005,52.452538],"radiusM":42,"source":"osm","ref":"relation/19995013"}
     ],
     "gn-2753468": [
       {"name":"Eemmeer & Gooimeer Zuidoever","center":[5.238043,52.310793],"radiusM":85.7,"source":"osm","ref":"relation/10323086"},
@@ -1370,7 +1495,7 @@
       {"name":"IJzeren Veld","center":[5.213357,52.28564],"radiusM":35.6,"source":"osm","ref":"relation/13110523"},
       {"name":"Limitische Heide","center":[5.206267,52.296884],"radiusM":80.1,"source":"osm","ref":"way/675550951"},
       {"name":null,"center":[5.238051,52.310797],"radiusM":85.7,"source":"osm","ref":"relation/1150346"},
-      {"name":null,"center":[5.259071,52.278041],"radiusM":130,"source":"osm","ref":"way/74764913"}
+      {"name":null,"center":[5.259087,52.278057],"radiusM":129.9,"source":"osm","ref":"way/1597233639"}
     ],
     "gn-2753504": [
       {"name":"Gelderse Poort (relation/10377542)","center":[5.944294,51.944932],"radiusM":320.6,"source":"osm","ref":"relation/10377542"},
@@ -1394,7 +1519,7 @@
       {"name":null,"center":[5.030883,52.6544],"radiusM":67.8,"source":"osm","ref":"way/1328870103"},
       {"name":null,"center":[5.031943,52.656032],"radiusM":82.1,"source":"osm","ref":"way/90163090"},
       {"name":null,"center":[5.030843,52.65137],"radiusM":59,"source":"osm","ref":"way/1328870099"},
-      {"name":"Landje van Naber","center":[5.024779,52.634023],"radiusM":28.7,"source":"osm","ref":"way/1195397891"}
+      {"name":null,"center":[5.035821,52.652643],"radiusM":68.5,"source":"osm","ref":"way/1328870159"}
     ],
     "gn-2753666": [
       {"name":"Ruigeplaatbosch","center":[4.337509,51.866347],"radiusM":41.4,"source":"osm","ref":"way/6324503"},
@@ -1404,10 +1529,12 @@
       {"name":null,"center":[4.376929,51.876802],"radiusM":36.2,"source":"osm","ref":"way/298141617"},
       {"name":null,"center":[4.364641,51.843164],"radiusM":63.4,"source":"osm","ref":"relation/1806124"},
       {"name":null,"center":[4.340659,51.871788],"radiusM":57.4,"source":"osm","ref":"relation/6355193"},
-      {"name":null,"center":[4.386434,51.875339],"radiusM":73.6,"source":"osm","ref":"way/431583847"}
+      {"name":null,"center":[4.386434,51.875339],"radiusM":73.6,"source":"osm","ref":"way/431583847"},
+      {"name":null,"center":[4.384584,51.855219],"radiusM":65.8,"source":"osm","ref":"way/134383635"},
+      {"name":null,"center":[4.336706,51.874069],"radiusM":42.4,"source":"osm","ref":"way/1062460209"}
     ],
     "gn-2753706": [
-      {"name":"Gorechtpark","center":[6.73379,53.152788],"radiusM":53.7,"source":"osm","ref":"way/6329532"},
+      {"name":"Gorechtpark","center":[6.728265,53.153423],"radiusM":50.3,"source":"osm","ref":"way/6329532"},
       {"name":"Drevenbos","center":[6.766136,53.14355],"radiusM":31.1,"source":"osm","ref":"way/6329520"},
       {"name":null,"center":[6.770122,53.18068],"radiusM":122.2,"source":"osm","ref":"way/94882058"},
       {"name":null,"center":[6.735946,53.179266],"radiusM":99,"source":"osm","ref":"way/94883801"},
@@ -1419,16 +1546,16 @@
       {"name":null,"center":[6.726414,53.149789],"radiusM":54.1,"source":"osm","ref":"way/99151188"}
     ],
     "gn-2753719": [
-      {"name":"Oude Kene","center":[6.462746,52.732882],"radiusM":52.6,"source":"osm","ref":"way/641576296"},
+      {"name":"Oude Kene","center":[6.455551,52.730491],"radiusM":41.9,"source":"osm","ref":"way/641576296"},
       {"name":"Steenbergerpark","center":[6.448552,52.718426],"radiusM":54.3,"source":"osm","ref":"way/626398062"},
       {"name":null,"center":[6.459416,52.743792],"radiusM":126.1,"source":"osm","ref":"way/89730945"},
       {"name":null,"center":[6.462462,52.736043],"radiusM":145.7,"source":"osm","ref":"way/683086996"},
       {"name":"Zuiderpark","center":[6.481981,52.711488],"radiusM":29.4,"source":"osm","ref":"way/1525752265"},
       {"name":null,"center":[6.482692,52.742594],"radiusM":113.8,"source":"osm","ref":"way/89734538"},
-      {"name":null,"center":[6.462669,52.732839],"radiusM":46.2,"source":"osm","ref":"way/567769127"},
       {"name":null,"center":[6.489561,52.702865],"radiusM":71.2,"source":"osm","ref":"way/88054969"},
       {"name":null,"center":[6.501491,52.70695],"radiusM":29.1,"source":"osm","ref":"way/737293142"},
-      {"name":null,"center":[6.474773,52.701506],"radiusM":51.9,"source":"osm","ref":"way/88054770"}
+      {"name":null,"center":[6.474773,52.701506],"radiusM":51.9,"source":"osm","ref":"way/88054770"},
+      {"name":null,"center":[6.497154,52.710122],"radiusM":55.6,"source":"osm","ref":"way/89736309"}
     ],
     "gn-2753801": [
       {"name":"Haarlemmermeerse Bos","center":[4.669289,52.324104],"radiusM":53.4,"source":"osm","ref":"way/6326545"},
@@ -1451,7 +1578,8 @@
       {"name":null,"center":[5.919721,50.918174],"radiusM":77,"source":"osm","ref":"relation/7819961"},
       {"name":null,"center":[5.955171,50.923303],"radiusM":62.3,"source":"osm","ref":"relation/1592676"},
       {"name":null,"center":[5.906688,50.914297],"radiusM":41.3,"source":"osm","ref":"relation/20693249"},
-      {"name":null,"center":[5.921282,50.914413],"radiusM":81.2,"source":"osm","ref":"way/80723200"}
+      {"name":null,"center":[5.921282,50.914413],"radiusM":81.2,"source":"osm","ref":"way/80723200"},
+      {"name":null,"center":[5.896973,50.928948],"radiusM":59.8,"source":"osm","ref":"way/322741994"}
     ],
     "gn-2754064": [
       {"name":"Zuiderheide","center":[5.20781,52.234495],"radiusM":80.4,"source":"osm","ref":"relation/6516892"},
@@ -1461,8 +1589,9 @@
       {"name":"Hoorneboegse Heide","center":[5.162809,52.20263],"radiusM":198.2,"source":"osm","ref":"relation/17038504"},
       {"name":"Landgoed Monnikenberg","center":[5.211672,52.216748],"radiusM":36.2,"source":"osm","ref":"relation/13115563"},
       {"name":"Laapersheide","center":[5.1882,52.205911],"radiusM":91.4,"source":"osm","ref":"relation/17038531"},
-      {"name":"Laapersveld (way/317643263)","center":[5.184604,52.208928],"radiusM":36.8,"source":"osm","ref":"way/317643263"},
-      {"name":"Anna's Hoeve","center":[5.21137,52.218044],"radiusM":32.9,"source":"osm","ref":"relation/4285577"}
+      {"name":"Laapersveld","center":[5.184604,52.208928],"radiusM":36.8,"source":"osm","ref":"way/317643263"},
+      {"name":"Anna's Hoeve","center":[5.21137,52.218044],"radiusM":32.9,"source":"osm","ref":"relation/4285577"},
+      {"name":"Raabos","center":[5.141629,52.210198],"radiusM":31,"source":"osm","ref":"relation/19854033"}
     ],
     "gn-2754073": [
       {"name":null,"center":[4.609449,52.29065],"radiusM":37.6,"source":"osm","ref":"way/655255394"},
@@ -1472,7 +1601,9 @@
       {"name":null,"center":[4.602788,52.292396],"radiusM":85.3,"source":"osm","ref":"way/101777849"},
       {"name":null,"center":[4.610053,52.300662],"radiusM":44.8,"source":"osm","ref":"way/101777992"},
       {"name":null,"center":[4.574982,52.276089],"radiusM":29.7,"source":"osm","ref":"way/103011419"},
-      {"name":null,"center":[4.594061,52.304638],"radiusM":46.5,"source":"osm","ref":"way/101779037"}
+      {"name":null,"center":[4.594061,52.304638],"radiusM":46.5,"source":"osm","ref":"way/101779037"},
+      {"name":null,"center":[4.572152,52.305372],"radiusM":28.6,"source":"osm","ref":"way/823002761"},
+      {"name":null,"center":[4.577271,52.274652],"radiusM":32.5,"source":"osm","ref":"way/103015816"}
     ],
     "gn-2754394": [
       {"name":null,"center":[6.764204,52.274981],"radiusM":91.7,"source":"osm","ref":"relation/547578"},
@@ -1483,16 +1614,20 @@
       {"name":null,"center":[6.811388,52.253056],"radiusM":54.3,"source":"osm","ref":"way/52946463"},
       {"name":null,"center":[6.786924,52.283375],"radiusM":68.9,"source":"osm","ref":"relation/20578379"},
       {"name":null,"center":[6.76218,52.278838],"radiusM":54,"source":"osm","ref":"way/54735401"},
-      {"name":null,"center":[6.768286,52.275091],"radiusM":86.1,"source":"osm","ref":"way/54733675"}
+      {"name":null,"center":[6.768286,52.275091],"radiusM":86.1,"source":"osm","ref":"way/54733675"},
+      {"name":"Laurapark","center":[6.768423,52.256087],"radiusM":59.3,"source":"osm","ref":"way/818042842"}
     ],
     "gn-2754408": [
       {"name":"Sandelingen-Ambacht","center":[4.619361,51.844607],"radiusM":97.6,"source":"osm","ref":"way/143741959"},
-      {"name":"Sophiapolder","center":[4.662511,51.842172],"radiusM":75.6,"source":"osm","ref":"way/828568862"},
+      {"name":"Sophiapolder","center":[4.660888,51.847318],"radiusM":35.5,"source":"osm","ref":"way/828568862"},
       {"name":"Oosterpark","center":[4.622778,51.858791],"radiusM":60,"source":"osm","ref":"way/6314950"},
       {"name":"Burgemeester Baxpark","center":[4.635748,51.840603],"radiusM":42.7,"source":"osm","ref":"way/28489740"},
       {"name":"Sophiapark","center":[4.646723,51.83423],"radiusM":67.3,"source":"osm","ref":"way/529767711"},
-      {"name":null,"center":[4.663357,51.855874],"radiusM":31.6,"source":"osm","ref":"relation/9940944"},
-      {"name":null,"center":[4.611967,51.839754],"radiusM":59.5,"source":"osm","ref":"way/133326419"}
+      {"name":null,"center":[4.611967,51.839754],"radiusM":59.5,"source":"osm","ref":"way/133326419"},
+      {"name":null,"center":[4.61079,51.850765],"radiusM":51.4,"source":"osm","ref":"way/133328713"},
+      {"name":null,"center":[4.606094,51.85107],"radiusM":59.1,"source":"osm","ref":"relation/19159931"},
+      {"name":null,"center":[4.631571,51.854418],"radiusM":43.6,"source":"osm","ref":"way/133329535"},
+      {"name":null,"center":[4.614881,51.851259],"radiusM":28.9,"source":"osm","ref":"relation/1791927"}
     ],
     "gn-2754447": [
       {"name":"'t Gulden Land","center":[5.657345,51.499533],"radiusM":66.2,"source":"osm","ref":"relation/19023647"},
@@ -1503,7 +1638,8 @@
       {"name":null,"center":[5.688286,51.497943],"radiusM":45.6,"source":"osm","ref":"way/871842614"},
       {"name":"Hortensiapark","center":[5.67655,51.481281],"radiusM":43.5,"source":"osm","ref":"way/701104827"},
       {"name":null,"center":[5.631613,51.490106],"radiusM":44.8,"source":"osm","ref":"way/83482483"},
-      {"name":null,"center":[5.689559,51.472151],"radiusM":36.9,"source":"osm","ref":"way/84279526"}
+      {"name":null,"center":[5.689559,51.472151],"radiusM":36.9,"source":"osm","ref":"way/84279526"},
+      {"name":null,"center":[5.640385,51.499322],"radiusM":83,"source":"osm","ref":"way/83483152"}
     ],
     "gn-2754454": [
       {"name":null,"center":[4.101522,51.838218],"radiusM":197.5,"source":"osm","ref":"way/1304266711"},
@@ -1514,17 +1650,20 @@
       {"name":null,"center":[4.137864,51.822747],"radiusM":35.9,"source":"osm","ref":"way/140696447"},
       {"name":null,"center":[4.116142,51.843895],"radiusM":109,"source":"osm","ref":"way/1308403719"},
       {"name":null,"center":[4.113343,51.85112],"radiusM":97.4,"source":"osm","ref":"way/1305588572"},
-      {"name":null,"center":[4.116976,51.846256],"radiusM":88,"source":"osm","ref":"way/1308403722"}
+      {"name":null,"center":[4.116976,51.846256],"radiusM":88,"source":"osm","ref":"way/1308403722"},
+      {"name":null,"center":[4.140969,51.850719],"radiusM":64.4,"source":"osm","ref":"relation/1917991"}
     ],
     "gn-2754516": [
       {"name":null,"center":[4.677379,52.622961],"radiusM":152.2,"source":"osm","ref":"relation/1533164"},
-      {"name":null,"center":[4.717941,52.589783],"radiusM":54.3,"source":"osm","ref":"way/1466632569"},
       {"name":"Sportpark Het Vennewater","center":[4.682119,52.594821],"radiusM":53.3,"source":"osm","ref":"way/500737255"},
       {"name":null,"center":[4.722641,52.595984],"radiusM":90,"source":"osm","ref":"relation/10700787"},
       {"name":null,"center":[4.702943,52.619888],"radiusM":129.3,"source":"osm","ref":"way/771370253"},
       {"name":null,"center":[4.707451,52.621663],"radiusM":68.7,"source":"osm","ref":"way/1149236247"},
       {"name":null,"center":[4.688838,52.62061],"radiusM":88.1,"source":"osm","ref":"way/771370256"},
-      {"name":null,"center":[4.655673,52.615355],"radiusM":88.6,"source":"osm","ref":"way/107794248"}
+      {"name":null,"center":[4.655673,52.615355],"radiusM":88.6,"source":"osm","ref":"way/107794248"},
+      {"name":null,"center":[4.666107,52.624357],"radiusM":66.9,"source":"osm","ref":"way/1182085431"},
+      {"name":null,"center":[4.697704,52.587033],"radiusM":95.6,"source":"osm","ref":"way/107089037"},
+      {"name":null,"center":[4.677515,52.600401],"radiusM":62.2,"source":"osm","ref":"way/1149687582"}
     ],
     "gn-2754652": [
       {"name":"Kunderberg","center":[5.950142,50.8678],"radiusM":215.3,"source":"osm","ref":"relation/10357706"},
@@ -1539,7 +1678,7 @@
       {"name":null,"center":[5.967706,50.895278],"radiusM":81.7,"source":"osm","ref":"way/80713688"}
     ],
     "gn-2754659": [
-      {"name":"Oosterdel","center":[4.825414,52.677156],"radiusM":49.3,"source":"osm","ref":"way/1365363363"},
+      {"name":"Oosterdel","center":[4.825596,52.681467],"radiusM":42.6,"source":"osm","ref":"way/1365363363"},
       {"name":"Sportcomplex De Vork","center":[4.840395,52.680964],"radiusM":62.7,"source":"osm","ref":"way/180716400"},
       {"name":null,"center":[4.873444,52.687128],"radiusM":120.5,"source":"osm","ref":"way/1383231450"},
       {"name":"Oosterpark","center":[4.861142,52.660943],"radiusM":44,"source":"osm","ref":"way/737384267"},
@@ -1571,15 +1710,20 @@
       {"name":null,"center":[4.600327,52.352906],"radiusM":68.9,"source":"osm","ref":"way/1467561744"},
       {"name":null,"center":[4.637282,52.349673],"radiusM":58.4,"source":"osm","ref":"way/103070057"},
       {"name":"Molenplaspark","center":[4.656024,52.346009],"radiusM":28.5,"source":"osm","ref":"way/174288278"},
-      {"name":null,"center":[4.600199,52.355836],"radiusM":29.5,"source":"osm","ref":"way/1467126148"}
+      {"name":null,"center":[4.600199,52.355836],"radiusM":29.5,"source":"osm","ref":"way/1467099400"},
+      {"name":"Park Meermond","center":[4.637301,52.342618],"radiusM":48.8,"source":"osm","ref":"way/321657676"}
     ],
     "gn-2754697": [
       {"name":"Landgoed Marquette","center":[4.665954,52.521264],"radiusM":61.4,"source":"osm","ref":"way/448119241"},
+      {"name":null,"center":[4.707892,52.498082],"radiusM":28.7,"source":"osm","ref":"way/1473626693"},
       {"name":"Park Assumburg","center":[4.688153,52.505664],"radiusM":50.4,"source":"osm","ref":"way/435994240"},
       {"name":null,"center":[4.688116,52.526794],"radiusM":72.4,"source":"osm","ref":"relation/12772723"},
       {"name":null,"center":[4.68685,52.501728],"radiusM":96.9,"source":"osm","ref":"relation/3232856"},
       {"name":null,"center":[4.694437,52.519809],"radiusM":60.9,"source":"osm","ref":"way/107044945"},
-      {"name":"De Kampen","center":[4.672803,52.525427],"radiusM":57.3,"source":"osm","ref":"way/1467095008"}
+      {"name":"De Kampen","center":[4.672803,52.525427],"radiusM":57.3,"source":"osm","ref":"way/1467095008"},
+      {"name":null,"center":[4.697457,52.511366],"radiusM":87.6,"source":"osm","ref":"way/107045581"},
+      {"name":null,"center":[4.696503,52.50848],"radiusM":96.4,"source":"osm","ref":"way/107044263"},
+      {"name":null,"center":[4.678389,52.527818],"radiusM":91.5,"source":"osm","ref":"way/948515430"}
     ],
     "gn-2754817": [
       {"name":null,"center":[5.448396,53.166923],"radiusM":66.4,"source":"osm","ref":"way/75108913"},
@@ -1590,7 +1734,8 @@
       {"name":null,"center":[5.446334,53.156463],"radiusM":70.1,"source":"osm","ref":"way/1295383672"},
       {"name":null,"center":[5.451319,53.167582],"radiusM":53.1,"source":"osm","ref":"way/75109377"},
       {"name":null,"center":[5.448141,53.169072],"radiusM":59.2,"source":"osm","ref":"way/75109736"},
-      {"name":null,"center":[5.441029,53.15454],"radiusM":75,"source":"osm","ref":"way/77691367"}
+      {"name":null,"center":[5.441029,53.15454],"radiusM":75,"source":"osm","ref":"way/77691367"},
+      {"name":null,"center":[5.448342,53.159579],"radiusM":42.1,"source":"osm","ref":"way/77690587"}
     ],
     "gn-2754848": [
       {"name":"Harderwijker Bossen","center":[5.656518,52.33966],"radiusM":54.2,"source":"osm","ref":"way/835116248"},
@@ -1601,12 +1746,13 @@
       {"name":null,"center":[5.653296,52.341592],"radiusM":53.9,"source":"osm","ref":"way/682551569"},
       {"name":null,"center":[5.645648,52.356037],"radiusM":60.4,"source":"osm","ref":"way/74730985"},
       {"name":null,"center":[5.609732,52.330189],"radiusM":42.6,"source":"osm","ref":"way/74741835"},
-      {"name":null,"center":[5.614762,52.328562],"radiusM":60.4,"source":"osm","ref":"way/74735114"}
+      {"name":null,"center":[5.614762,52.328562],"radiusM":60.4,"source":"osm","ref":"way/74735114"},
+      {"name":null,"center":[5.651591,52.351504],"radiusM":45,"source":"osm","ref":"way/74730499"}
     ],
     "gn-2754861": [
       {"name":"Rheezermaten","center":[6.598263,52.560017],"radiusM":189.9,"source":"osm","ref":"relation/1303118"},
       {"name":null,"center":[6.642599,52.590764],"radiusM":122.5,"source":"osm","ref":"relation/1303062"},
-      {"name":"Heemser hooilanden (relation/20290439)","center":[6.611105,52.559074],"radiusM":107.4,"source":"osm","ref":"relation/20290439"},
+      {"name":"Heemser hooilanden","center":[6.611105,52.559074],"radiusM":107.4,"source":"osm","ref":"relation/20290439"},
       {"name":null,"center":[6.617905,52.59132],"radiusM":134.8,"source":"osm","ref":"way/1493668765"},
       {"name":null,"center":[6.648865,52.590855],"radiusM":151,"source":"osm","ref":"way/87612558"},
       {"name":null,"center":[6.61387,52.556266],"radiusM":107.9,"source":"osm","ref":"relation/1303087"},
@@ -1624,7 +1770,8 @@
       {"name":"landgoed De Beek","center":[4.618373,52.397935],"radiusM":35.2,"source":"osm","ref":"way/784342175"},
       {"name":null,"center":[4.677987,52.365914],"radiusM":83,"source":"osm","ref":"way/1150136838"},
       {"name":"Landgoed Koningshof","center":[4.590012,52.373836],"radiusM":34.1,"source":"osm","ref":"way/6326964"},
-      {"name":null,"center":[4.671926,52.391923],"radiusM":53.1,"source":"osm","ref":"relation/1493045"}
+      {"name":null,"center":[4.671749,52.392025],"radiusM":40.1,"source":"osm","ref":"relation/1493045"},
+      {"name":null,"center":[4.680571,52.384229],"radiusM":32.7,"source":"osm","ref":"relation/1493057"}
     ],
     "gn-2755030": [
       {"name":"Buurserzand & Haaksbergerveen","center":[6.766436,52.137528],"radiusM":130.4,"source":"osm","ref":"relation/10541825"},
@@ -1641,14 +1788,14 @@
     "gn-2755251": [
       {"name":"Kardinge","center":[6.61391,53.245914],"radiusM":233.8,"source":"osm","ref":"way/557676202"},
       {"name":"Stadspark","center":[6.547853,53.202404],"radiusM":94.5,"source":"osm","ref":"relation/8823439"},
-      {"name":"Piccardthofplas","center":[6.537228,53.19053],"radiusM":62,"source":"osm","ref":"way/943900289"},
       {"name":"Westpark","center":[6.516782,53.221157],"radiusM":30.7,"source":"osm","ref":"way/36582640"},
       {"name":"Zuiderplantsoen","center":[6.579856,53.205681],"radiusM":35.3,"source":"osm","ref":"way/1384568758"},
-      {"name":"Archeologisch wandelpark De Vork","center":[6.608007,53.193909],"radiusM":88.2,"source":"osm","ref":"way/700589658"},
+      {"name":"Archeologisch wandelpark De Vork","center":[6.60739,53.194302],"radiusM":69.2,"source":"osm","ref":"way/700589658"},
       {"name":"Groene Long","center":[6.593985,53.25029],"radiusM":30.6,"source":"osm","ref":"way/44080897"},
       {"name":null,"center":[6.605991,53.242832],"radiusM":109.4,"source":"osm","ref":"relation/1365823"},
       {"name":null,"center":[6.623341,53.21773],"radiusM":121.4,"source":"osm","ref":"way/94196597"},
-      {"name":null,"center":[6.524886,53.244622],"radiusM":94.4,"source":"osm","ref":"way/94066562"}
+      {"name":null,"center":[6.524886,53.244622],"radiusM":94.4,"source":"osm","ref":"way/94066562"},
+      {"name":null,"center":[6.530139,53.24804],"radiusM":36.8,"source":"osm","ref":"way/94071568"}
     ],
     "gn-2755272": [
       {"name":"De Wolfsberg","center":[5.925635,51.776924],"radiusM":31.6,"source":"osm","ref":"way/432848877"},
@@ -1663,7 +1810,7 @@
       {"name":null,"center":[5.927583,51.798103],"radiusM":117.7,"source":"osm","ref":"way/79269391"}
     ],
     "gn-2755420": [
-      {"name":"'t Weegje","center":[4.672306,52.01907],"radiusM":33.5,"source":"osm","ref":"relation/13304519"},
+      {"name":"'t Weegje","center":[4.677743,52.020097],"radiusM":32.8,"source":"osm","ref":"relation/13304519"},
       {"name":null,"center":[4.725685,51.999107],"radiusM":40.3,"source":"osm","ref":"way/1557826757"},
       {"name":null,"center":[4.726433,51.99691],"radiusM":28.5,"source":"osm","ref":"way/1311499750"},
       {"name":null,"center":[4.738591,52.002231],"radiusM":47,"source":"osm","ref":"way/794497263"},
@@ -1683,11 +1830,11 @@
       {"name":null,"center":[4.958738,51.82168],"radiusM":101.5,"source":"osm","ref":"relation/1171742"},
       {"name":null,"center":[4.988815,51.854419],"radiusM":67.5,"source":"osm","ref":"way/76925990"},
       {"name":null,"center":[4.951599,51.852044],"radiusM":67.5,"source":"osm","ref":"way/76985141"},
-      {"name":null,"center":[4.977544,51.816009],"radiusM":30.1,"source":"osm","ref":"relation/20749314"}
+      {"name":null,"center":[4.977544,51.816009],"radiusM":30.1,"source":"osm","ref":"relation/20749314"},
+      {"name":null,"center":[5.006688,51.844841],"radiusM":87.7,"source":"osm","ref":"way/1487018499"}
     ],
     "gn-2755464": [
       {"name":"Regte Heide & Riels Laag","center":[5.033061,51.503777],"radiusM":170.1,"source":"osm","ref":"way/747302172"},
-      {"name":"Krombeemden","center":[5.042891,51.502424],"radiusM":135.2,"source":"osm","ref":"way/795862913"},
       {"name":null,"center":[5.072539,51.50052],"radiusM":175.4,"source":"osm","ref":"way/77432633"},
       {"name":null,"center":[5.072203,51.507113],"radiusM":103.3,"source":"osm","ref":"way/77432637"},
       {"name":null,"center":[5.061473,51.500436],"radiusM":93.9,"source":"osm","ref":"way/77432472"},
@@ -1695,7 +1842,8 @@
       {"name":null,"center":[5.065495,51.504068],"radiusM":93.7,"source":"osm","ref":"way/77432462"},
       {"name":null,"center":[5.057242,51.505579],"radiusM":116.1,"source":"osm","ref":"way/77432985"},
       {"name":null,"center":[5.081397,51.517841],"radiusM":97.5,"source":"osm","ref":"way/77432837"},
-      {"name":null,"center":[5.077676,51.514108],"radiusM":121.5,"source":"osm","ref":"way/77432649"}
+      {"name":null,"center":[5.077676,51.514108],"radiusM":121.5,"source":"osm","ref":"way/77432649"},
+      {"name":null,"center":[5.084877,51.516792],"radiusM":90.3,"source":"osm","ref":"way/77432667"}
     ],
     "gn-2755476": [
       {"name":null,"center":[3.881474,51.521369],"radiusM":76.7,"source":"osm","ref":"relation/1182855"},
@@ -1747,7 +1895,7 @@
     ],
     "gn-2755616": [
       {"name":null,"center":[5.801215,50.977477],"radiusM":101,"source":"osm","ref":"relation/10230446"},
-      {"name":null,"center":[5.818988,50.988905],"radiusM":82,"source":"osm","ref":"relation/11958569"},
+      {"name":null,"center":[5.818987,50.988901],"radiusM":81.9,"source":"osm","ref":"relation/11958569"},
       {"name":null,"center":[5.81496,50.993986],"radiusM":145.8,"source":"osm","ref":"way/113410550"},
       {"name":null,"center":[5.79558,50.968541],"radiusM":53.2,"source":"osm","ref":"relation/2036038"},
       {"name":null,"center":[5.849551,50.97766],"radiusM":91.2,"source":"osm","ref":"way/1393404998"},
@@ -1763,7 +1911,7 @@
       {"name":"Luchensche Heide","center":[5.578051,51.44318],"radiusM":69.9,"source":"osm","ref":"way/6322485"},
       {"name":"Groote Heide","center":[5.524467,51.400953],"radiusM":53.9,"source":"osm","ref":"relation/2922168"},
       {"name":"De IJzeren Man","center":[5.546673,51.405934],"radiusM":74.3,"source":"osm","ref":"way/552213411"},
-      {"name":null,"center":[5.543198,51.436394],"radiusM":47.5,"source":"osm","ref":"relation/1278522"},
+      {"name":null,"center":[5.543325,51.436394],"radiusM":38.6,"source":"osm","ref":"relation/1278522"},
       {"name":"Kasteelpark","center":[5.557845,51.42483],"radiusM":53.1,"source":"osm","ref":"way/921063339"},
       {"name":null,"center":[5.579614,51.408835],"radiusM":122.6,"source":"osm","ref":"way/85841452"},
       {"name":null,"center":[5.531429,51.422589],"radiusM":82.8,"source":"osm","ref":"way/85785365"},
@@ -1818,7 +1966,7 @@
       {"name":null,"center":[5.961594,52.344938],"radiusM":88,"source":"osm","ref":"way/66093907"}
     ],
     "gn-2756071": [
-      {"name":"Zweringbeekpark","center":[6.861075,52.202617],"radiusM":35.9,"source":"osm","ref":"way/366848063"},
+      {"name":"Zweringbeekpark","center":[6.871281,52.202203],"radiusM":31.7,"source":"osm","ref":"way/366848063"},
       {"name":"Volkspark","center":[6.87525,52.218453],"radiusM":42.7,"source":"osm","ref":"relation/10972481"},
       {"name":"Binnenes","center":[6.917647,52.211009],"radiusM":144,"source":"osm","ref":"way/372465155"},
       {"name":null,"center":[6.92099,52.194656],"radiusM":88.7,"source":"osm","ref":"relation/539357"},
@@ -1826,7 +1974,8 @@
       {"name":"Pleintjespark","center":[6.882103,52.201662],"radiusM":32.8,"source":"osm","ref":"way/264469695"},
       {"name":"Gerrit Jan van Heekpark","center":[6.883297,52.228061],"radiusM":44.6,"source":"osm","ref":"way/6315971"},
       {"name":null,"center":[6.904428,52.244228],"radiusM":68.2,"source":"osm","ref":"way/52865466"},
-      {"name":null,"center":[6.93116,52.228332],"radiusM":37.7,"source":"osm","ref":"relation/453522"}
+      {"name":null,"center":[6.93116,52.228332],"radiusM":37.7,"source":"osm","ref":"relation/453522"},
+      {"name":null,"center":[6.933868,52.226096],"radiusM":90.4,"source":"osm","ref":"way/52615209"}
     ],
     "gn-2756077": [
       {"name":"IJsselmeer","center":[5.328101,52.685052],"radiusM":41.8,"source":"osm","ref":"relation/10357301"},
@@ -1837,7 +1986,8 @@
       {"name":null,"center":[5.261508,52.704038],"radiusM":123.7,"source":"osm","ref":"way/90042672"},
       {"name":null,"center":[5.270534,52.724184],"radiusM":70.8,"source":"osm","ref":"way/90172763"},
       {"name":null,"center":[5.268697,52.723355],"radiusM":56.1,"source":"osm","ref":"way/90172302"},
-      {"name":null,"center":[5.272623,52.706754],"radiusM":63.1,"source":"osm","ref":"way/90041541"}
+      {"name":null,"center":[5.272623,52.706754],"radiusM":63.1,"source":"osm","ref":"way/90041541"},
+      {"name":null,"center":[5.284604,52.715449],"radiusM":64.5,"source":"osm","ref":"way/90172472"}
     ],
     "gn-2756136": [
       {"name":"Emmerdennen","center":[6.921408,52.787317],"radiusM":32,"source":"osm","ref":"way/753500913"},
@@ -1859,9 +2009,9 @@
       {"name":null,"center":[5.765639,52.72004],"radiusM":64.3,"source":"osm","ref":"relation/19027912"},
       {"name":null,"center":[5.76263,52.727242],"radiusM":74.7,"source":"osm","ref":"relation/19044433"},
       {"name":null,"center":[5.731614,52.70216],"radiusM":54.3,"source":"osm","ref":"relation/19663935"},
-      {"name":"Evenemententerrein Marknesserweg (way/1284095551)","center":[5.769676,52.708356],"radiusM":38.8,"source":"osm","ref":"way/1284095551"},
+      {"name":"Evenemententerrein Marknesserweg","center":[5.769676,52.708356],"radiusM":38.8,"source":"osm","ref":"way/1284095551"},
       {"name":null,"center":[5.725545,52.707901],"radiusM":68.6,"source":"osm","ref":"way/89064363"},
-      {"name":"De Erven (way/583476142)","center":[5.734241,52.719887],"radiusM":43.6,"source":"osm","ref":"way/583476142"}
+      {"name":"De Erven","center":[5.734241,52.719887],"radiusM":43.6,"source":"osm","ref":"way/583476142"}
     ],
     "gn-2756161": [
       {"name":null,"center":[5.8442,51.899948],"radiusM":126.5,"source":"osm","ref":"way/59214878"},
@@ -1892,16 +2042,17 @@
       {"name":"Lichtbos Eindhoven","center":[5.4268,51.45279],"radiusM":43.3,"source":"osm","ref":"way/1507767270"},
       {"name":"Philips de Jongh Wandelpark","center":[5.442766,51.458899],"radiusM":66.7,"source":"osm","ref":"way/6322535"},
       {"name":"Philips van Lenneppark","center":[5.430609,51.445179],"radiusM":75.5,"source":"osm","ref":"way/6322501"},
-      {"name":"Genderpark","center":[5.458368,51.434207],"radiusM":94.7,"source":"osm","ref":"way/921495660"},
+      {"name":"Genderpark","center":[5.457875,51.433783],"radiusM":73.1,"source":"osm","ref":"way/921495660"},
       {"name":null,"center":[5.46758,51.414411],"radiusM":70.3,"source":"osm","ref":"way/85869732"},
       {"name":"Museumpark Vonk","center":[5.4745,51.423934],"radiusM":48.4,"source":"osm","ref":"way/1575805570"},
       {"name":"Sint Bonifaciuspark","center":[5.505064,51.425277],"radiusM":58,"source":"osm","ref":"way/624068419"},
-      {"name":null,"center":[5.533062,51.439493],"radiusM":49.2,"source":"osm","ref":"way/85787255"}
+      {"name":null,"center":[5.474064,51.411846],"radiusM":67,"source":"osm","ref":"way/85867208"},
+      {"name":"Jacob Oppenheimerpark","center":[5.446208,51.440837],"radiusM":40.3,"source":"osm","ref":"way/1422614993"}
     ],
     "gn-2756295": [
       {"name":null,"center":[6.665698,52.113184],"radiusM":133.9,"source":"osm","ref":"relation/551879"},
       {"name":null,"center":[6.62772,52.080885],"radiusM":163.1,"source":"osm","ref":"way/55994738"},
-      {"name":null,"center":[6.615614,52.112712],"radiusM":152.9,"source":"osm","ref":"way/1278132695"},
+      {"name":null,"center":[6.615657,52.112496],"radiusM":137.8,"source":"osm","ref":"way/1278132695"},
       {"name":null,"center":[6.615084,52.094389],"radiusM":144.8,"source":"osm","ref":"way/55986636"},
       {"name":null,"center":[6.682103,52.112998],"radiusM":109.7,"source":"osm","ref":"way/55066258"},
       {"name":null,"center":[6.663037,52.115808],"radiusM":103.4,"source":"osm","ref":"relation/551893"},
@@ -1930,8 +2081,9 @@
       {"name":null,"center":[5.658954,52.054242],"radiusM":109.7,"source":"osm","ref":"way/75470255"},
       {"name":null,"center":[5.64425,52.012978],"radiusM":89.1,"source":"osm","ref":"way/75584138"},
       {"name":null,"center":[5.625169,52.037689],"radiusM":97.7,"source":"osm","ref":"way/75584885"},
-      {"name":null,"center":[5.664668,52.014856],"radiusM":78.1,"source":"osm","ref":"way/670240494"},
-      {"name":null,"center":[5.674777,52.015431],"radiusM":52.9,"source":"osm","ref":"relation/16309851"}
+      {"name":null,"center":[5.65512,52.051691],"radiusM":83.2,"source":"osm","ref":"way/75470591"},
+      {"name":"Slijpkruikgebied","center":[5.657524,52.050367],"radiusM":47.1,"source":"osm","ref":"way/75465600"},
+      {"name":null,"center":[5.640395,52.014028],"radiusM":61.8,"source":"osm","ref":"way/75585284"}
     ],
     "gn-2756507": [
       {"name":"Horsterpark","center":[5.991306,51.948503],"radiusM":66.6,"source":"osm","ref":"way/183217232"},
@@ -1947,14 +2099,15 @@
     ],
     "gn-2756543": [
       {"name":null,"center":[5.120572,51.672251],"radiusM":184.2,"source":"osm","ref":"way/86711990"},
-      {"name":"Landgoed Steenenburg","center":[5.167067,51.693659],"radiusM":59.1,"source":"osm","ref":"way/464719046"},
+      {"name":"Landgoed Steenenburg","center":[5.167101,51.693668],"radiusM":57.3,"source":"osm","ref":"way/464719046"},
       {"name":null,"center":[5.157211,51.703145],"radiusM":102.8,"source":"osm","ref":"relation/18697813"},
       {"name":null,"center":[5.136784,51.675073],"radiusM":125.2,"source":"osm","ref":"way/744917100"},
       {"name":null,"center":[5.16548,51.675046],"radiusM":138.6,"source":"osm","ref":"way/86714498"},
       {"name":null,"center":[5.15573,51.674659],"radiusM":138.9,"source":"osm","ref":"way/86708416"},
       {"name":null,"center":[5.103647,51.690763],"radiusM":98.6,"source":"osm","ref":"way/86707866"},
       {"name":null,"center":[5.148299,51.674497],"radiusM":125.2,"source":"osm","ref":"way/86709565"},
-      {"name":null,"center":[5.104432,51.683145],"radiusM":81.3,"source":"osm","ref":"way/86711498"}
+      {"name":null,"center":[5.104432,51.683145],"radiusM":81.3,"source":"osm","ref":"way/86711498"},
+      {"name":null,"center":[5.156199,51.672046],"radiusM":67.7,"source":"osm","ref":"way/86713629"}
     ],
     "gn-2756559": [
       {"name":"Wisentbos","center":[5.6888,52.527577],"radiusM":53.4,"source":"osm","ref":"way/6327744"},
@@ -1999,7 +2152,10 @@
       {"name":null,"center":[4.687553,51.799467],"radiusM":34.5,"source":"osm","ref":"relation/1447264"},
       {"name":null,"center":[4.690009,51.786319],"radiusM":63.3,"source":"osm","ref":"way/101623410"},
       {"name":null,"center":[4.700257,51.807612],"radiusM":38.4,"source":"osm","ref":"relation/1447243"},
-      {"name":null,"center":[4.687419,51.788927],"radiusM":43.4,"source":"osm","ref":"way/101625475"}
+      {"name":null,"center":[4.687419,51.788927],"radiusM":43.4,"source":"osm","ref":"way/101625475"},
+      {"name":null,"center":[4.695382,51.788833],"radiusM":81,"source":"osm","ref":"way/1429269218"},
+      {"name":null,"center":[4.69947,51.811045],"radiusM":47.1,"source":"osm","ref":"way/458978291"},
+      {"name":null,"center":[4.653491,51.796022],"radiusM":38.2,"source":"osm","ref":"relation/1448905"}
     ],
     "gn-2756723": [
       {"name":null,"center":[4.957332,51.631236],"radiusM":146.4,"source":"osm","ref":"way/86758192"},
@@ -2026,10 +2182,10 @@
       {"name":null,"center":[6.257044,51.976672],"radiusM":116.6,"source":"osm","ref":"way/59154183"}
     ],
     "gn-2756888": [
-      {"name":"Diemerpark","center":[4.982538,52.355117],"radiusM":161.1,"source":"osm","ref":"way/13308960"},
+      {"name":"Diemerpark","center":[4.982534,52.355123],"radiusM":161.4,"source":"osm","ref":"way/13308960"},
       {"name":"Bijlmerweide","center":[4.992038,52.321783],"radiusM":46,"source":"osm","ref":"way/817343463"},
-      {"name":"Diemerpolder","center":[4.994083,52.34185],"radiusM":49.5,"source":"osm","ref":"way/336048347"},
-      {"name":"Park Frankendael","center":[4.930423,52.350222],"radiusM":35.4,"source":"osm","ref":"way/338752113"},
+      {"name":"Diemerpolder","center":[4.99408,52.341899],"radiusM":48.8,"source":"osm","ref":"way/336048347"},
+      {"name":"Park Frankendael","center":[4.930426,52.350235],"radiusM":34.8,"source":"osm","ref":"way/338752113"},
       {"name":"Professor Joop van Stigtpark","center":[4.979473,52.325403],"radiusM":39.8,"source":"osm","ref":"way/817343465"},
       {"name":"Flevopark","center":[4.949481,52.360434],"radiusM":58.7,"source":"osm","ref":"way/219166975"},
       {"name":null,"center":[4.951232,52.319096],"radiusM":47.7,"source":"osm","ref":"way/192729488"},
@@ -2050,18 +2206,18 @@
       {"name":null,"center":[6.135278,51.961178],"radiusM":99.2,"source":"osm","ref":"way/59166532"}
     ],
     "gn-2756987": [
-      {"name":"Het Nieuwe Plantsoen","center":[6.151941,52.26986],"radiusM":29.1,"source":"osm","ref":"way/6316080"},
-      {"name":"Zandweteringpark","center":[6.173587,52.273693],"radiusM":70.4,"source":"osm","ref":"way/160799784"},
+      {"name":"Het Nieuwe Plantsoen","center":[6.15195,52.269864],"radiusM":29.1,"source":"osm","ref":"way/6316080"},
+      {"name":"Zandweteringpark","center":[6.176105,52.273461],"radiusM":57.2,"source":"osm","ref":"way/160799784"},
       {"name":null,"center":[6.184101,52.274332],"radiusM":145,"source":"osm","ref":"way/63220100"},
       {"name":null,"center":[6.150006,52.237739],"radiusM":159,"source":"osm","ref":"way/60299628"},
       {"name":null,"center":[6.160015,52.240159],"radiusM":60.1,"source":"osm","ref":"way/848560301"},
       {"name":null,"center":[6.139515,52.256176],"radiusM":82.9,"source":"osm","ref":"way/1086164014"},
       {"name":null,"center":[6.134165,52.261162],"radiusM":71.8,"source":"osm","ref":"way/1033561538"},
       {"name":null,"center":[6.147146,52.233642],"radiusM":121.4,"source":"osm","ref":"way/1091652051"},
-      {"name":null,"center":[6.187193,52.270708],"radiusM":74.9,"source":"osm","ref":"way/1201711077"}
+      {"name":null,"center":[6.187193,52.270708],"radiusM":74.9,"source":"osm","ref":"way/1201711077"},
+      {"name":"Worpplantsoen","center":[6.148896,52.249892],"radiusM":76,"source":"osm","ref":"way/1110029726"}
     ],
     "gn-2757220": [
-      {"name":"Waddenzee","center":[4.770063,52.972916],"radiusM":834.7,"source":"osm","ref":"relation/5909370"},
       {"name":"Duinen Den Helder-Callantsoog","center":[4.72824,52.949553],"radiusM":139.9,"source":"osm","ref":"relation/10334157"},
       {"name":"Quelderduyn","center":[4.766761,52.943642],"radiusM":47.7,"source":"osm","ref":"way/1494414343"},
       {"name":null,"center":[4.739566,52.957509],"radiusM":40.1,"source":"osm","ref":"way/108903372"},
@@ -2070,7 +2226,8 @@
       {"name":null,"center":[4.754238,52.942241],"radiusM":40.3,"source":"osm","ref":"way/1465204554"},
       {"name":"Sportpark Ruyghweg","center":[4.775383,52.951642],"radiusM":53.1,"source":"osm","ref":"way/810831761"},
       {"name":null,"center":[4.776015,52.941409],"radiusM":37.4,"source":"osm","ref":"relation/1545838"},
-      {"name":null,"center":[4.728729,52.957797],"radiusM":34.8,"source":"osm","ref":"way/1465153062"}
+      {"name":null,"center":[4.735171,52.956356],"radiusM":58.8,"source":"osm","ref":"way/108900355"},
+      {"name":null,"center":[4.729136,52.955862],"radiusM":61.2,"source":"osm","ref":"way/108901813"}
     ],
     "gn-2757295": [
       {"name":"Máximapark","center":[5.035017,52.094532],"radiusM":78.1,"source":"osm","ref":"relation/535881"},
@@ -2093,7 +2250,8 @@
       {"name":null,"center":[6.888559,53.343565],"radiusM":97.2,"source":"osm","ref":"way/93124156"},
       {"name":null,"center":[6.887753,53.341208],"radiusM":126.2,"source":"osm","ref":"way/93124912"},
       {"name":null,"center":[6.938655,53.316417],"radiusM":70,"source":"osm","ref":"relation/1360400"},
-      {"name":null,"center":[6.895264,53.309942],"radiusM":101.5,"source":"osm","ref":"way/93648126"}
+      {"name":null,"center":[6.895264,53.309942],"radiusM":101.5,"source":"osm","ref":"way/93648126"},
+      {"name":null,"center":[6.904286,53.310734],"radiusM":111.9,"source":"osm","ref":"way/93647509"}
     ],
     "gn-2757345": [
       {"name":"Delftse Hout","center":[4.372799,52.018478],"radiusM":63.6,"source":"osm","ref":"way/143950776"},
@@ -2101,14 +2259,16 @@
       {"name":"Hof van Delftpark","center":[4.335158,52.008315],"radiusM":29.2,"source":"osm","ref":"way/825197488"},
       {"name":null,"center":[4.330994,51.992714],"radiusM":72.8,"source":"osm","ref":"relation/2324737"},
       {"name":null,"center":[4.3231,51.99391],"radiusM":37,"source":"osm","ref":"relation/1859313"},
-      {"name":null,"center":[4.38635,52.018956],"radiusM":64,"source":"osm","ref":"way/181919539"},
-      {"name":null,"center":[4.344,52.027717],"radiusM":41.1,"source":"osm","ref":"relation/17324297"},
-      {"name":null,"center":[4.387033,52.017461],"radiusM":30.8,"source":"osm","ref":"way/137597799"}
+      {"name":null,"center":[4.386515,52.018994],"radiusM":61.1,"source":"osm","ref":"way/181919539"},
+      {"name":null,"center":[4.387033,52.017461],"radiusM":30.8,"source":"osm","ref":"way/137597799"},
+      {"name":null,"center":[4.379666,52.016761],"radiusM":41.6,"source":"osm","ref":"way/137595448"},
+      {"name":null,"center":[4.379832,51.995453],"radiusM":54.3,"source":"osm","ref":"way/137590975"},
+      {"name":null,"center":[4.382305,52.018326],"radiusM":31.6,"source":"osm","ref":"way/137588312"}
     ],
     "gn-2757850": [
       {"name":"Landgoed Rechteren","center":[6.289541,52.503213],"radiusM":253,"source":"osm","ref":"relation/21299781"},
-      {"name":null,"center":[6.231384,52.510526],"radiusM":111.4,"source":"osm","ref":"relation/10777196"},
-      {"name":null,"center":[6.231197,52.507654],"radiusM":89.7,"source":"osm","ref":"way/1380340136"},
+      {"name":null,"center":[6.231385,52.510526],"radiusM":111.4,"source":"osm","ref":"relation/10777196"},
+      {"name":null,"center":[6.231187,52.507656],"radiusM":89.6,"source":"osm","ref":"way/1380340136"},
       {"name":"Bellingeweer","center":[6.265183,52.505369],"radiusM":57.7,"source":"osm","ref":"way/1261948031"},
       {"name":null,"center":[6.276814,52.499068],"radiusM":108.8,"source":"osm","ref":"way/86843846"},
       {"name":null,"center":[6.287686,52.516733],"radiusM":150.9,"source":"osm","ref":"way/981943313"},
@@ -2130,8 +2290,8 @@
       {"name":null,"center":[5.258251,51.954509],"radiusM":158.4,"source":"osm","ref":"way/68583678"}
     ],
     "gn-2757890": [
-      {"name":"De Heide","center":[5.581415,51.320105],"radiusM":81.3,"source":"osm","ref":"way/6321817"},
-      {"name":"Cranendoncksche Bosch","center":[5.595021,51.300657],"radiusM":73.6,"source":"osm","ref":"way/6321798"},
+      {"name":"De Heide","center":[5.586157,51.316487],"radiusM":60.9,"source":"osm","ref":"way/6321817"},
+      {"name":"Cranendoncksche Bosch","center":[5.596974,51.307224],"radiusM":31.8,"source":"osm","ref":"way/6321798"},
       {"name":null,"center":[5.616133,51.288202],"radiusM":143,"source":"osm","ref":"way/111198335"},
       {"name":null,"center":[5.609786,51.295107],"radiusM":137.7,"source":"osm","ref":"way/111198073"},
       {"name":null,"center":[5.584723,51.30357],"radiusM":144,"source":"osm","ref":"way/86598815"},
@@ -2148,7 +2308,10 @@
       {"name":null,"center":[4.686327,52.531811],"radiusM":103.6,"source":"osm","ref":"way/772875228"},
       {"name":null,"center":[4.683346,52.538764],"radiusM":96,"source":"osm","ref":"relation/1525028"},
       {"name":"Draaiweid","center":[4.696746,52.554471],"radiusM":46.7,"source":"osm","ref":"way/1466897692"},
-      {"name":null,"center":[4.667836,52.566113],"radiusM":104.1,"source":"osm","ref":"relation/18111231"}
+      {"name":null,"center":[4.667836,52.566113],"radiusM":104.1,"source":"osm","ref":"relation/18111231"},
+      {"name":null,"center":[4.68105,52.564544],"radiusM":74.1,"source":"osm","ref":"way/772724965"},
+      {"name":null,"center":[4.692096,52.535133],"radiusM":55.6,"source":"osm","ref":"way/772875248"},
+      {"name":null,"center":[4.665652,52.537204],"radiusM":91.3,"source":"osm","ref":"way/772875259"}
     ],
     "gn-2758012": [
       {"name":"Het Schollebos","center":[4.588769,51.94449],"radiusM":61.9,"source":"osm","ref":"way/23270446"},
@@ -2159,21 +2322,23 @@
       {"name":null,"center":[4.542978,51.937363],"radiusM":64.2,"source":"osm","ref":"way/1239577232"},
       {"name":null,"center":[4.556004,51.912793],"radiusM":43.9,"source":"osm","ref":"way/136864687"},
       {"name":null,"center":[4.570463,51.938234],"radiusM":35.7,"source":"osm","ref":"way/135313586"},
-      {"name":null,"center":[4.551124,51.938198],"radiusM":34.2,"source":"osm","ref":"way/135311112"}
+      {"name":null,"center":[4.551124,51.938198],"radiusM":34.2,"source":"osm","ref":"way/135311112"},
+      {"name":null,"center":[4.584676,51.929345],"radiusM":29.4,"source":"osm","ref":"way/135320383"}
     ],
     "gn-2758064": [
+      {"name":"Naardermeer (relation/10602967)","center":[5.12572,52.276497],"radiusM":67.9,"source":"osm","ref":"relation/10602967"},
       {"name":"Bussummerheide","center":[5.180174,52.260683],"radiusM":306.4,"source":"osm","ref":"way/315704814"},
       {"name":"Spanderswoud","center":[5.158323,52.251433],"radiusM":40.7,"source":"osm","ref":"way/440312618"},
       {"name":"Fransche Kampheide","center":[5.15373,52.261223],"radiusM":107.4,"source":"osm","ref":"way/309398760"},
-      {"name":"Zanderij Cruysbergen","center":[5.143668,52.267248],"radiusM":82.8,"source":"osm","ref":"way/309412899"},
       {"name":"Kamphoeve","center":[5.154176,52.255774],"radiusM":52.5,"source":"osm","ref":"way/504836563"},
       {"name":"De Beek","center":[5.188246,52.279766],"radiusM":48.3,"source":"osm","ref":"relation/9382131"},
-      {"name":"Naardermeer (relation/10602966)","center":[5.13873,52.277645],"radiusM":49.4,"source":"osm","ref":"relation/10602966"},
+      {"name":"Naardermeer (relation/10602966)","center":[5.139585,52.27657],"radiusM":45.4,"source":"osm","ref":"relation/10602966"},
       {"name":"Crailo","center":[5.195396,52.281725],"radiusM":40.1,"source":"osm","ref":"way/675550983"},
-      {"name":null,"center":[5.133935,52.262335],"radiusM":77.2,"source":"osm","ref":"way/74568751"}
+      {"name":null,"center":[5.133935,52.262335],"radiusM":77.2,"source":"osm","ref":"way/74568751"},
+      {"name":null,"center":[5.12999,52.277649],"radiusM":67.8,"source":"osm","ref":"relation/12991042"}
     ],
     "gn-2758174": [
-      {"name":"Brunssummerheide","center":[6.004409,50.925534],"radiusM":142.9,"source":"osm","ref":"relation/10347568"},
+      {"name":"Brunssummerheide","center":[6.004408,50.925531],"radiusM":142.8,"source":"osm","ref":"relation/10347568"},
       {"name":"Natuurgebied Roode Beek-Heringsbosch","center":[6.003689,50.960484],"radiusM":86.1,"source":"osm","ref":"way/6321390"},
       {"name":null,"center":[5.940364,50.945679],"radiusM":122.3,"source":"osm","ref":"relation/1592462"},
       {"name":null,"center":[5.957818,50.968069],"radiusM":121.2,"source":"osm","ref":"way/114014289"},
@@ -2233,6 +2398,7 @@
       {"name":null,"center":[4.690657,52.083225],"radiusM":31.1,"source":"osm","ref":"way/1291757502"}
     ],
     "gn-2758587": [
+      {"name":"Westerschelde & Saeftinghe","center":[3.756756,51.414169],"radiusM":31.8,"source":"osm","ref":"relation/10310085"},
       {"name":null,"center":[3.728154,51.438998],"radiusM":96.9,"source":"osm","ref":"way/78196190"},
       {"name":null,"center":[3.722682,51.437046],"radiusM":89,"source":"osm","ref":"way/78392208"},
       {"name":null,"center":[3.708644,51.437545],"radiusM":105.2,"source":"osm","ref":"relation/19300498"},
@@ -2268,12 +2434,16 @@
       {"name":null,"center":[4.743691,52.098833],"radiusM":32.6,"source":"osm","ref":"way/93971847"}
     ],
     "gn-2758831": [
-      {"name":"Koelbroek","center":[6.11462,51.384481],"radiusM":78.9,"source":"osm","ref":"way/229858343"},
+      {"name":"Koelbroek","center":[6.118682,51.387545],"radiusM":39.7,"source":"osm","ref":"way/229858343"},
       {"name":"Klingerbergpark","center":[6.124889,51.372088],"radiusM":81.1,"source":"osm","ref":"way/498389297"},
       {"name":"Maashofpark","center":[6.131394,51.372168],"radiusM":41.8,"source":"osm","ref":"way/6313654"},
       {"name":null,"center":[6.124153,51.371984],"radiusM":53.7,"source":"osm","ref":"way/84182364"},
-      {"name":null,"center":[6.13686,51.352636],"radiusM":55.7,"source":"osm","ref":"way/111836543"},
-      {"name":null,"center":[6.153616,51.380733],"radiusM":88.2,"source":"osm","ref":"way/84178426"}
+      {"name":null,"center":[6.153616,51.380733],"radiusM":88.2,"source":"osm","ref":"way/84178426"},
+      {"name":null,"center":[6.123957,51.369597],"radiusM":45.7,"source":"osm","ref":"way/84183267"},
+      {"name":null,"center":[6.121686,51.370138],"radiusM":53.6,"source":"osm","ref":"way/92438500"},
+      {"name":null,"center":[6.117095,51.371458],"radiusM":48.5,"source":"osm","ref":"way/84178492"},
+      {"name":null,"center":[6.161042,51.391704],"radiusM":70.3,"source":"osm","ref":"way/84181717"},
+      {"name":null,"center":[6.117067,51.37444],"radiusM":53.9,"source":"osm","ref":"way/84177961"}
     ],
     "gn-2758927": [
       {"name":"Ridderoordse Bos","center":[5.21678,52.148707],"radiusM":42.1,"source":"osm","ref":"way/59416368"},
@@ -2289,22 +2459,27 @@
     ],
     "gn-2758998": [
       {"name":"Aagtenpark","center":[4.683372,52.481213],"radiusM":128.4,"source":"osm","ref":"way/460313379"},
-      {"name":null,"center":[4.691242,52.482883],"radiusM":43.4,"source":"osm","ref":"way/1473626693"},
       {"name":"Park Vondelkwartier","center":[4.642734,52.482119],"radiusM":52.9,"source":"osm","ref":"way/6316636"},
       {"name":null,"center":[4.687309,52.48297],"radiusM":66.3,"source":"osm","ref":"way/482840987"},
       {"name":null,"center":[4.68077,52.481248],"radiusM":87.1,"source":"osm","ref":"way/485496917"},
-      {"name":"De Vlaskamp","center":[4.689004,52.493222],"radiusM":60.6,"source":"osm","ref":"way/46038704"}
+      {"name":null,"center":[4.690529,52.478667],"radiusM":92.4,"source":"osm","ref":"way/1056474409"},
+      {"name":null,"center":[4.691791,52.480231],"radiusM":68.2,"source":"osm","ref":"way/1056474411"},
+      {"name":"Willem-Alexanderplantsoen","center":[4.669346,52.495619],"radiusM":32.5,"source":"osm","ref":"way/447051416"},
+      {"name":null,"center":[4.688118,52.477561],"radiusM":68.1,"source":"osm","ref":"way/1056474392"},
+      {"name":null,"center":[4.637819,52.499428],"radiusM":36,"source":"osm","ref":"way/107066032"},
+      {"name":null,"center":[4.690033,52.474622],"radiusM":57.8,"source":"osm","ref":"way/1056474396"}
     ],
     "gn-2759016": [
       {"name":"Ewijkse Plaat","center":[5.75059,51.88024],"radiusM":131.3,"source":"osm","ref":"way/675946370"},
-      {"name":"Uiterwaarden Waal (relation/10363502)","center":[5.751075,51.880136],"radiusM":126.7,"source":"osm","ref":"relation/10363502"},
+      {"name":"Uiterwaarden Waal","center":[5.751075,51.880136],"radiusM":126.7,"source":"osm","ref":"relation/10363502"},
       {"name":"Beuningse Uiterwaarden","center":[5.788658,51.873315],"radiusM":208.6,"source":"osm","ref":"way/754950264"},
       {"name":null,"center":[5.772912,51.882019],"radiusM":110.2,"source":"osm","ref":"relation/913857"},
       {"name":null,"center":[5.790023,51.879104],"radiusM":95.7,"source":"osm","ref":"relation/913818"},
       {"name":null,"center":[5.793454,51.855209],"radiusM":96.7,"source":"osm","ref":"relation/913467"},
       {"name":"Zonnepark A73 Beuningen","center":[5.752628,51.848559],"radiusM":72,"source":"osm","ref":"way/1355952870"},
       {"name":null,"center":[5.792122,51.865969],"radiusM":141.7,"source":"osm","ref":"way/1455782928"},
-      {"name":null,"center":[5.800524,51.87256],"radiusM":50.7,"source":"osm","ref":"way/59225515"}
+      {"name":null,"center":[5.800524,51.87256],"radiusM":50.7,"source":"osm","ref":"way/59225515"},
+      {"name":null,"center":[5.790802,51.8682],"radiusM":77.6,"source":"osm","ref":"way/1455557698"}
     ],
     "gn-2759040": [
       {"name":"Nieuwe Heide","center":[5.416136,51.511127],"radiusM":47.5,"source":"osm","ref":"way/6322914"},
@@ -2321,9 +2496,14 @@
     "gn-2759113": [
       {"name":"Lage Bergse Bos","center":[4.501265,51.973593],"radiusM":47.7,"source":"osm","ref":"way/6324969"},
       {"name":"Hoge Bergse Bos","center":[4.532962,51.977673],"radiusM":52.2,"source":"osm","ref":"way/26817826"},
-      {"name":"Schiebroekse Park","center":[4.47881,51.969918],"radiusM":72.5,"source":"osm","ref":"relation/6864275"},
       {"name":"Park de Polder","center":[4.482742,51.975929],"radiusM":39.2,"source":"osm","ref":"way/490941607"},
-      {"name":null,"center":[4.499068,52.008639],"radiusM":88,"source":"osm","ref":"way/137346890"}
+      {"name":null,"center":[4.499068,52.008639],"radiusM":88,"source":"osm","ref":"way/137346890"},
+      {"name":null,"center":[4.523359,51.97634],"radiusM":83.6,"source":"osm","ref":"way/135321297"},
+      {"name":null,"center":[4.501082,52.010325],"radiusM":68.1,"source":"osm","ref":"way/137348471"},
+      {"name":null,"center":[4.483351,51.974776],"radiusM":39.6,"source":"osm","ref":"way/1055085390"},
+      {"name":null,"center":[4.520073,51.974826],"radiusM":46,"source":"osm","ref":"way/1535994437"},
+      {"name":null,"center":[4.520583,51.976155],"radiusM":52.2,"source":"osm","ref":"way/135321290"},
+      {"name":"Park De Leeuwenkuil","center":[4.49666,51.986975],"radiusM":28.5,"source":"osm","ref":"way/793068565"}
     ],
     "gn-2759132": [
       {"name":null,"center":[5.37193,51.334942],"radiusM":197.9,"source":"osm","ref":"way/86547620"},
@@ -2340,14 +2520,14 @@
     "gn-2759145": [
       {"name":"Brabantse Wal","center":[4.322758,51.481068],"radiusM":116.2,"source":"osm","ref":"relation/10318135"},
       {"name":"Zoomland","center":[4.327089,51.490442],"radiusM":44.6,"source":"osm","ref":"way/6322768"},
-      {"name":"Augustapolder","center":[4.298153,51.473251],"radiusM":77.7,"source":"osm","ref":"way/68459065"},
       {"name":"Kijk in de Pot","center":[4.280258,51.489803],"radiusM":105.1,"source":"osm","ref":"way/46648945"},
       {"name":"Reimerswaalpark","center":[4.270698,51.475205],"radiusM":44.4,"source":"osm","ref":"way/57377005"},
       {"name":null,"center":[4.282146,51.515059],"radiusM":78.5,"source":"osm","ref":"way/67562307"},
       {"name":null,"center":[4.258214,51.499646],"radiusM":138.2,"source":"osm","ref":"way/69424618"},
       {"name":null,"center":[4.306337,51.51568],"radiusM":89,"source":"osm","ref":"way/76295392"},
       {"name":null,"center":[4.314655,51.503098],"radiusM":67,"source":"osm","ref":"way/76288260"},
-      {"name":null,"center":[4.272272,51.490633],"radiusM":71,"source":"osm","ref":"way/1589185673"}
+      {"name":null,"center":[4.272272,51.490633],"radiusM":71,"source":"osm","ref":"way/1589185673"},
+      {"name":null,"center":[4.263865,51.511244],"radiusM":41,"source":"osm","ref":"relation/1166145"}
     ],
     "gn-2759154": [
       {"name":"Noordhollands Duinreservaat","center":[4.677157,52.674162],"radiusM":92,"source":"osm","ref":"relation/10334423"},
@@ -2370,7 +2550,8 @@
       {"name":null,"center":[4.525531,52.090223],"radiusM":82,"source":"osm","ref":"way/95674262"},
       {"name":null,"center":[4.531496,52.088951],"radiusM":62.1,"source":"osm","ref":"way/95273915"},
       {"name":"De Wijdse Weide","center":[4.51084,52.075477],"radiusM":31.5,"source":"osm","ref":"way/545451404"},
-      {"name":null,"center":[4.540706,52.082849],"radiusM":38.8,"source":"osm","ref":"way/95272975"}
+      {"name":null,"center":[4.540706,52.082849],"radiusM":38.8,"source":"osm","ref":"way/95272975"},
+      {"name":null,"center":[4.523452,52.09419],"radiusM":46.9,"source":"osm","ref":"way/95672620"}
     ],
     "gn-2759197": [
       {"name":"Landgoed Hoekelum","center":[5.674777,52.015431],"radiusM":52.9,"source":"osm","ref":"way/753541045"},
@@ -2380,8 +2561,9 @@
       {"name":null,"center":[5.641205,51.999806],"radiusM":87.7,"source":"osm","ref":"way/1055022287"},
       {"name":null,"center":[5.641542,52.002118],"radiusM":110.9,"source":"osm","ref":"way/1055022282"},
       {"name":null,"center":[5.648801,51.996146],"radiusM":74.5,"source":"osm","ref":"way/75584695"},
-      {"name":null,"center":[5.69377,51.980054],"radiusM":86.9,"source":"osm","ref":"way/75797868"},
-      {"name":null,"center":[5.647495,51.987375],"radiusM":57.9,"source":"osm","ref":"way/1320332115"}
+      {"name":null,"center":[5.647495,51.987375],"radiusM":57.9,"source":"osm","ref":"way/1320332115"},
+      {"name":null,"center":[5.64616,51.999263],"radiusM":72.5,"source":"osm","ref":"way/75585236"},
+      {"name":null,"center":[5.643312,51.988954],"radiusM":72.6,"source":"osm","ref":"way/75584423"}
     ],
     "gn-2759407": [
       {"name":"Landgoed Schaffelaar","center":[5.590445,52.144543],"radiusM":64.4,"source":"osm","ref":"way/6315818"},
@@ -2463,7 +2645,9 @@
       {"name":"Sonsbeek","center":[5.90456,51.987888],"radiusM":84.9,"source":"osm","ref":"way/1083584261"},
       {"name":"Klarenbeek","center":[5.922897,51.998198],"radiusM":117.8,"source":"osm","ref":"way/6315330"},
       {"name":"Schaarsbergen Zuid","center":[5.888152,52.004944],"radiusM":93.2,"source":"osm","ref":"way/917429409"},
-      {"name":"Westerveldpark","center":[5.884782,51.965523],"radiusM":83.7,"source":"osm","ref":"way/6315231"}
+      {"name":"Westerveldpark","center":[5.884782,51.965523],"radiusM":83.7,"source":"osm","ref":"way/6315231"},
+      {"name":"Park Gulden Bodem","center":[5.889448,52.000694],"radiusM":41.3,"source":"osm","ref":"way/616549067"},
+      {"name":null,"center":[5.870088,51.971566],"radiusM":76.7,"source":"osm","ref":"relation/916288"}
     ],
     "gn-2759706": [
       {"name":"Paleispark het Loo","center":[5.931355,52.231879],"radiusM":83,"source":"osm","ref":"way/687182770"},
@@ -2474,7 +2658,8 @@
       {"name":"Zuiderpark (way/480206017)","center":[5.973577,52.195223],"radiusM":45.1,"source":"osm","ref":"way/480206017"},
       {"name":null,"center":[5.947199,52.231071],"radiusM":62.2,"source":"osm","ref":"way/60657706"},
       {"name":null,"center":[5.952664,52.188772],"radiusM":89.2,"source":"osm","ref":"way/976029869"},
-      {"name":null,"center":[5.971765,52.190956],"radiusM":50.1,"source":"osm","ref":"way/938009093"}
+      {"name":null,"center":[5.971765,52.190956],"radiusM":50.1,"source":"osm","ref":"way/938009093"},
+      {"name":"Westenenkerpark","center":[5.958694,52.197442],"radiusM":43.6,"source":"osm","ref":"way/481025175"}
     ],
     "gn-2759794": [
       {"name":"Sloterpark","center":[4.813293,52.364895],"radiusM":56.8,"source":"osm","ref":"way/487473058"},
@@ -2483,11 +2668,13 @@
       {"name":null,"center":[4.954969,52.419406],"radiusM":63.2,"source":"osm","ref":"way/1092572579"},
       {"name":"Vondelpark","center":[4.858493,52.355806],"radiusM":37.4,"source":"osm","ref":"relation/17080648"},
       {"name":"Rembrandtpark","center":[4.845684,52.367253],"radiusM":32.4,"source":"osm","ref":"relation/14035050"},
-      {"name":"Noorderpark","center":[4.91891,52.39726],"radiusM":45.8,"source":"osm","ref":"way/604753359"}
+      {"name":"Noorderpark","center":[4.91891,52.39726],"radiusM":45.8,"source":"osm","ref":"way/604753359"},
+      {"name":"Westerpark","center":[4.871726,52.38722],"radiusM":42.7,"source":"osm","ref":"way/23935953"},
+      {"name":"Schellingwouderpark","center":[4.954592,52.3852],"radiusM":36.8,"source":"osm","ref":"way/160184129"},
+      {"name":"Beatrixpark","center":[4.880662,52.342829],"radiusM":48.5,"source":"osm","ref":"way/26037982"}
     ],
     "gn-2759798": [
       {"name":"Amsterdamse Bos","center":[4.840546,52.321013],"radiusM":76.8,"source":"osm","ref":"way/26517033"},
-      {"name":null,"center":[4.898275,52.310451],"radiusM":30.2,"source":"osm","ref":"way/1466333486"},
       {"name":"Speelweide","center":[4.831378,52.30958],"radiusM":64.7,"source":"osm","ref":"way/75637918"},
       {"name":"Augustinuspark","center":[4.861892,52.29262],"radiusM":29.7,"source":"osm","ref":"way/26793752"},
       {"name":null,"center":[4.884037,52.319677],"radiusM":47.8,"source":"osm","ref":"relation/9663254"},
@@ -2495,22 +2682,25 @@
       {"name":null,"center":[4.84724,52.289586],"radiusM":46.9,"source":"osm","ref":"way/100416927"},
       {"name":null,"center":[4.871108,52.306182],"radiusM":29.7,"source":"osm","ref":"way/100414380"},
       {"name":null,"center":[4.834361,52.315162],"radiusM":35.5,"source":"osm","ref":"relation/1159458"},
-      {"name":"Zonneweide","center":[4.83801,52.307726],"radiusM":42.9,"source":"osm","ref":"relation/1159463"}
+      {"name":"Zonneweide","center":[4.83801,52.307726],"radiusM":42.9,"source":"osm","ref":"relation/1159463"},
+      {"name":null,"center":[4.891541,52.290666],"radiusM":33.9,"source":"osm","ref":"way/1304635628"}
     ],
     "gn-2759821": [
-      {"name":"Landgoed Den Treek-Henschoten","center":[5.401281,52.129432],"radiusM":83.9,"source":"osm","ref":"relation/9962303"},
+      {"name":"Landgoed Den Treek-Henschoten","center":[5.4013,52.129433],"radiusM":83.9,"source":"osm","ref":"relation/9962303"},
       {"name":"Landgoed Nimmerdor","center":[5.395592,52.136292],"radiusM":49.8,"source":"osm","ref":"relation/14135542"},
-      {"name":"De Schammer (relation/19746022)","center":[5.423435,52.155448],"radiusM":59.9,"source":"osm","ref":"relation/19746022"},
-      {"name":"Landgoed Schothorst","center":[5.38643,52.17923],"radiusM":39.3,"source":"osm","ref":"way/6315859"},
+      {"name":"De Schammer (relation/19746022)","center":[5.42382,52.155431],"radiusM":43.5,"source":"osm","ref":"relation/19746022"},
+      {"name":"Landgoed Schothorst","center":[5.386474,52.17945],"radiusM":34.7,"source":"osm","ref":"way/6315859"},
       {"name":"Het Beekdal - Park Elisabeth Groen","center":[5.401448,52.147254],"radiusM":46,"source":"osm","ref":"way/28044596"},
       {"name":"Bloeidaal","center":[5.429113,52.161384],"radiusM":31.1,"source":"osm","ref":"relation/16837416"},
       {"name":"De Schammer (relation/1768900)","center":[5.417507,52.152657],"radiusM":48.2,"source":"osm","ref":"relation/1768900"},
-      {"name":null,"center":[5.404982,52.137332],"radiusM":118.8,"source":"osm","ref":"way/75456233"}
+      {"name":null,"center":[5.374238,52.173261],"radiusM":125.7,"source":"osm","ref":"way/75429382"},
+      {"name":"Vliegerveld","center":[5.392457,52.181185],"radiusM":77.7,"source":"osm","ref":"way/1149979443"},
+      {"name":null,"center":[5.371427,52.173933],"radiusM":70.6,"source":"osm","ref":"way/1570886281"}
     ],
     "gn-2759875": [
       {"name":null,"center":[4.626251,52.112508],"radiusM":29.6,"source":"osm","ref":"way/95353975"},
       {"name":"Park Burggooise Plassen","center":[4.639242,52.114279],"radiusM":42,"source":"osm","ref":"way/485700059"},
-      {"name":"Zaanse Rietveld","center":[4.656942,52.107335],"radiusM":42.3,"source":"osm","ref":"way/777171387"},
+      {"name":"Zaanse Rietveld","center":[4.659783,52.107106],"radiusM":39.6,"source":"osm","ref":"way/777171387"},
       {"name":null,"center":[4.681095,52.128528],"radiusM":64.1,"source":"osm","ref":"way/89049537"},
       {"name":"Europapark","center":[4.648762,52.122357],"radiusM":32.1,"source":"osm","ref":"way/6315717"},
       {"name":"Bospark","center":[4.655922,52.132074],"radiusM":34.2,"source":"osm","ref":"way/485917485"},
@@ -2520,7 +2710,7 @@
       {"name":null,"center":[4.627307,52.132807],"radiusM":34.5,"source":"osm","ref":"way/907533213"}
     ],
     "gn-2759879": [
-      {"name":"Beatrixpark","center":[5.197208,52.377839],"radiusM":53,"source":"osm","ref":"way/639824524"},
+      {"name":"Beatrixpark","center":[5.195827,52.375993],"radiusM":51.2,"source":"osm","ref":"way/639824524"},
       {"name":"Vroege Vogelbos","center":[5.21328,52.351432],"radiusM":39.2,"source":"osm","ref":"way/640640208"},
       {"name":"Ebenezer Howardpark","center":[5.241239,52.372224],"radiusM":48.5,"source":"osm","ref":"way/483974911"},
       {"name":null,"center":[5.189387,52.391682],"radiusM":105.9,"source":"osm","ref":"way/597068064"},
@@ -2528,7 +2718,7 @@
       {"name":"Hanny Schaftpark","center":[5.230545,52.380711],"radiusM":39.5,"source":"osm","ref":"way/488375394"},
       {"name":"Vliegerpark","center":[5.235712,52.343224],"radiusM":40.6,"source":"osm","ref":"way/543320186"},
       {"name":"Laterna Magikapark","center":[5.24666,52.363718],"radiusM":39.1,"source":"osm","ref":"way/488784166"},
-      {"name":null,"center":[5.245502,52.347707],"radiusM":50.1,"source":"osm","ref":"relation/17137738"},
+      {"name":null,"center":[5.243889,52.349014],"radiusM":47.1,"source":"osm","ref":"relation/17137738"},
       {"name":"Bos der Onverzettelijken","center":[5.242282,52.384958],"radiusM":32.5,"source":"osm","ref":"way/317076347"}
     ],
     "gn-2759887": [
@@ -2553,18 +2743,19 @@
       {"name":null,"center":[4.718256,52.622195],"radiusM":61.7,"source":"osm","ref":"relation/10698465"},
       {"name":null,"center":[4.77314,52.612615],"radiusM":57,"source":"osm","ref":"way/991149034"},
       {"name":null,"center":[4.73067,52.649939],"radiusM":118.5,"source":"osm","ref":"way/107750932"},
-      {"name":null,"center":[4.716244,52.641685],"radiusM":56.2,"source":"osm","ref":"way/107794958"}
+      {"name":null,"center":[4.716244,52.641685],"radiusM":56.2,"source":"osm","ref":"relation/1533175"}
     ],
     "gn-2759915": [
-      {"name":"Boezems Kinderdijk","center":[4.638488,51.881074],"radiusM":169.6,"source":"osm","ref":"relation/10319611"},
-      {"name":"Crezéepolder","center":[4.632515,51.865256],"radiusM":118.1,"source":"osm","ref":"way/1364881675"},
+      {"name":"Boezems Kinderdijk","center":[4.651417,51.886044],"radiusM":33.9,"source":"osm","ref":"relation/10319611"},
+      {"name":"Crezéepolder","center":[4.641037,51.86001],"radiusM":83.7,"source":"osm","ref":"way/1364881675"},
       {"name":null,"center":[4.696957,51.877893],"radiusM":33,"source":"osm","ref":"way/1569471253"},
       {"name":null,"center":[4.683713,51.878301],"radiusM":41.3,"source":"osm","ref":"relation/21484956"},
       {"name":null,"center":[4.695751,51.868326],"radiusM":117.2,"source":"osm","ref":"way/103883143"},
       {"name":null,"center":[4.67014,51.876197],"radiusM":32.4,"source":"osm","ref":"relation/21388267"},
       {"name":null,"center":[4.653393,51.883439],"radiusM":33.9,"source":"osm","ref":"relation/14454474"},
       {"name":null,"center":[4.69311,51.862827],"radiusM":38.5,"source":"osm","ref":"way/103884743"},
-      {"name":null,"center":[4.69294,51.872504],"radiusM":32.5,"source":"osm","ref":"way/103884105"}
+      {"name":null,"center":[4.69294,51.872504],"radiusM":32.5,"source":"osm","ref":"way/103884105"},
+      {"name":null,"center":[4.689356,51.870584],"radiusM":28.8,"source":"osm","ref":"way/103884092"}
     ],
     "gn-2760123": [
       {"name":null,"center":[6.560067,51.915178],"radiusM":128.7,"source":"osm","ref":"relation/909846"},
@@ -2579,14 +2770,16 @@
       {"name":null,"center":[6.594122,51.911038],"radiusM":125.4,"source":"osm","ref":"way/58917202"}
     ],
     "gn-6929992": [
-      {"name":"De Groenzoom (way/503863361)","center":[4.464887,52.006479],"radiusM":87.2,"source":"osm","ref":"way/503863361"},
+      {"name":"De Groenzoom (way/503863361)","center":[4.477019,52.008857],"radiusM":85.9,"source":"osm","ref":"way/503863361"},
       {"name":"Vlinderstrik","center":[4.473326,51.976468],"radiusM":114.8,"source":"osm","ref":"way/971112700"},
       {"name":"De Groenzoom (way/505372971)","center":[4.44651,51.996365],"radiusM":79.6,"source":"osm","ref":"way/505372971"},
       {"name":"Annie M.G. Schmidtpark (way/219387360)","center":[4.485014,51.992817],"radiusM":76.3,"source":"osm","ref":"way/219387360"},
       {"name":"Annie M.G. Schmidtpark (way/137348910)","center":[4.478625,51.987518],"radiusM":56,"source":"osm","ref":"way/137348910"},
       {"name":null,"center":[4.458163,51.973315],"radiusM":45.1,"source":"osm","ref":"way/137462635"},
       {"name":null,"center":[4.476811,52.008748],"radiusM":88.2,"source":"osm","ref":"way/753367439"},
-      {"name":null,"center":[4.443679,51.99299],"radiusM":99.4,"source":"osm","ref":"way/137345585"}
+      {"name":null,"center":[4.443679,51.99299],"radiusM":99.4,"source":"osm","ref":"way/137345585"},
+      {"name":"Annie M.G. Schmidtpark (way/270851351)","center":[4.490657,51.997148],"radiusM":72.8,"source":"osm","ref":"way/270851351"},
+      {"name":null,"center":[4.445278,51.989088],"radiusM":57,"source":"osm","ref":"relation/12383397"}
     ],
     "gn-6941548": [
       {"name":"Bieslandse Bos","center":[4.385874,52.024664],"radiusM":29.9,"source":"osm","ref":"way/6315407"},
@@ -2594,7 +2787,11 @@
       {"name":null,"center":[4.353346,52.030002],"radiusM":73.4,"source":"osm","ref":"relation/1859411"},
       {"name":null,"center":[4.357596,52.052251],"radiusM":40.6,"source":"osm","ref":"relation/1381483"},
       {"name":null,"center":[4.376285,52.058792],"radiusM":69.1,"source":"osm","ref":"relation/7951047"},
-      {"name":null,"center":[4.367466,52.051916],"radiusM":65.9,"source":"osm","ref":"way/41197122"}
+      {"name":null,"center":[4.367466,52.051916],"radiusM":65.9,"source":"osm","ref":"way/41197122"},
+      {"name":null,"center":[4.367506,52.051937],"radiusM":66,"source":"osm","ref":"relation/16873790"},
+      {"name":null,"center":[4.354373,52.037359],"radiusM":51.8,"source":"osm","ref":"way/138007586"},
+      {"name":null,"center":[4.353462,52.044585],"radiusM":40,"source":"osm","ref":"way/95690553"},
+      {"name":null,"center":[4.357375,52.033438],"radiusM":40.6,"source":"osm","ref":"way/141180395"}
     ],
     "gn-7118109": [
       {"name":"Hekslootpolder","center":[4.663139,52.420845],"radiusM":60.5,"source":"osm","ref":"way/1253570443"},
@@ -2602,9 +2799,11 @@
       {"name":null,"center":[4.685793,52.436254],"radiusM":135.9,"source":"osm","ref":"way/106661188"},
       {"name":null,"center":[4.672408,52.442805],"radiusM":51.1,"source":"osm","ref":"way/1123345302"},
       {"name":"Evenemententerrein Spaarnwoude","center":[4.677519,52.44472],"radiusM":118,"source":"osm","ref":"relation/19442014"},
-      {"name":null,"center":[4.696052,52.434917],"radiusM":101.6,"source":"osm","ref":"relation/1520649"},
+      {"name":null,"center":[4.696043,52.434927],"radiusM":100.9,"source":"osm","ref":"relation/1520649"},
       {"name":null,"center":[4.676963,52.447776],"radiusM":62.4,"source":"osm","ref":"way/885501146"},
-      {"name":"Schoterbos","center":[4.643695,52.412607],"radiusM":35.1,"source":"osm","ref":"way/43151546"}
+      {"name":"Schoterbos","center":[4.643695,52.412607],"radiusM":35.1,"source":"osm","ref":"way/43151546"},
+      {"name":null,"center":[4.668569,52.447909],"radiusM":50.7,"source":"osm","ref":"way/956942541"},
+      {"name":null,"center":[4.657992,52.445699],"radiusM":46.6,"source":"osm","ref":"way/106660939"}
     ]
   }
 }

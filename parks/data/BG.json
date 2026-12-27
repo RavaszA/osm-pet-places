@@ -1,12 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "BG",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
     "gn-725578": [
       {"name":"Боровец","center":[26.527739,42.491394],"radiusM":167.8,"source":"osm","ref":"way/38345476"},
       {"name":"Градски парк","center":[26.499551,42.485605],"radiusM":124.1,"source":"osm","ref":"way/35066353"},
-      {"name":null,"center":[26.494033,42.480017],"radiusM":34.4,"source":"osm","ref":"way/475616285"},
+      {"name":null,"center":[26.493961,42.480064],"radiusM":29.1,"source":"osm","ref":"way/475616285"},
       {"name":null,"center":[26.519224,42.486778],"radiusM":31.1,"source":"osm","ref":"way/442120467"},
       {"name":null,"center":[26.506974,42.483621],"radiusM":45.1,"source":"osm","ref":"way/40622731"}
     ],
@@ -130,7 +130,7 @@
       {"name":"Западен парк","center":[23.235823,42.700569],"radiusM":331.1,"source":"osm","ref":"way/179145803"},
       {"name":"Парк Борисова градина","center":[23.334744,42.684859],"radiusM":46.5,"source":"osm","ref":"relation/14376983"},
       {"name":"Парк Бакърени гробища","center":[23.28427,42.739817],"radiusM":129.4,"source":"osm","ref":"relation/16927988"},
-      {"name":"Южен парк (relation/12739635)","center":[23.306038,42.673269],"radiusM":57.2,"source":"osm","ref":"relation/12739635"},
+      {"name":"Южен парк","center":[23.306038,42.673269],"radiusM":57.2,"source":"osm","ref":"relation/12739635"},
       {"name":"Северен парк","center":[23.302574,42.740944],"radiusM":37.9,"source":"osm","ref":"relation/19806303"},
       {"name":"Резиденция Бояна","center":[23.267101,42.655866],"radiusM":32.3,"source":"osm","ref":"way/157713486"},
       {"name":null,"center":[23.392812,42.700398],"radiusM":173.5,"source":"osm","ref":"way/496347257"},
@@ -157,7 +157,7 @@
       {"name":"Шуменски Университет Константин Преславски","center":[26.946673,43.279111],"radiusM":28.4,"source":"osm","ref":"way/544517956"},
       {"name":null,"center":[26.926487,43.286474],"radiusM":131.7,"source":"osm","ref":"way/364000016"},
       {"name":"Парк „Кьошковете“","center":[26.894993,43.266629],"radiusM":30.2,"source":"osm","ref":"way/303219314"},
-      {"name":"Градска градина","center":[26.939401,43.272024],"radiusM":81.2,"source":"osm","ref":"way/159675264"},
+      {"name":"Градска градина","center":[26.93912,43.271552],"radiusM":65,"source":"osm","ref":"way/159675264"},
       {"name":null,"center":[26.926164,43.268735],"radiusM":38.9,"source":"osm","ref":"way/302867996"},
       {"name":null,"center":[26.95027,43.278679],"radiusM":66.9,"source":"osm","ref":"relation/7831765"},
       {"name":null,"center":[26.921252,43.262139],"radiusM":53.1,"source":"osm","ref":"relation/9826435"},
@@ -223,13 +223,13 @@
       {"name":"Парк „Отдих и култура“","center":[24.697465,42.14099],"radiusM":86.6,"source":"osm","ref":"relation/7266592"},
       {"name":null,"center":[24.752415,42.179551],"radiusM":269,"source":"osm","ref":"way/436826234"},
       {"name":null,"center":[24.728226,42.169671],"radiusM":172.9,"source":"osm","ref":"way/440738840"},
-      {"name":null,"center":[24.779968,42.164218],"radiusM":179.1,"source":"osm","ref":"way/436542997"},
-      {"name":"Младежки хълм","center":[24.729802,42.136127],"radiusM":107.4,"source":"osm","ref":"relation/7266591"},
+      {"name":null,"center":[24.780028,42.164294],"radiusM":173.9,"source":"osm","ref":"way/436542997"},
+      {"name":"Младежки хълм","center":[24.729958,42.136088],"radiusM":103.2,"source":"osm","ref":"relation/7266591"},
       {"name":null,"center":[24.795749,42.167261],"radiusM":157.1,"source":"osm","ref":"way/437144919"},
-      {"name":null,"center":[24.715966,42.168105],"radiusM":175,"source":"osm","ref":"way/440733558"},
+      {"name":null,"center":[24.715983,42.167964],"radiusM":169.9,"source":"osm","ref":"way/440733558"},
       {"name":"Бунарджик","center":[24.74008,42.143956],"radiusM":47.3,"source":"osm","ref":"way/70908697"},
       {"name":"Ботаническа градина","center":[24.794321,42.146591],"radiusM":133,"source":"osm","ref":"way/94401864"},
-      {"name":null,"center":[24.770216,42.167057],"radiusM":73.3,"source":"osm","ref":"way/436542994"}
+      {"name":null,"center":[24.770237,42.167054],"radiusM":73.3,"source":"osm","ref":"way/436542994"}
     ],
     "gn-728203": [
       {"name":"Скобелев Парк","center":[24.609234,43.398763],"radiusM":175,"source":"osm","ref":"way/46767108"},
@@ -264,13 +264,13 @@
       {"name":"Конно игрище","center":[23.025122,42.605548],"radiusM":44.8,"source":"osm","ref":"way/461346818"}
     ],
     "gn-728378": [
-      {"name":"Парк Остров \"Свобода\"","center":[24.338678,42.179251],"radiusM":103.9,"source":"osm","ref":"relation/2175353"},
+      {"name":"Парк Остров \"Свобода\"","center":[24.338595,42.179331],"radiusM":93.6,"source":"osm","ref":"relation/2175353"},
       {"name":"Парк Стадиона","center":[24.32377,42.207567],"radiusM":89.3,"source":"osm","ref":"way/331573633"},
       {"name":null,"center":[24.322332,42.211196],"radiusM":76.1,"source":"osm","ref":"way/1547739640"},
-      {"name":null,"center":[24.321895,42.183053],"radiusM":72.3,"source":"osm","ref":"way/920151113"},
-      {"name":null,"center":[24.336399,42.180898],"radiusM":37.7,"source":"osm","ref":"way/1534662033"},
+      {"name":null,"center":[24.321892,42.182975],"radiusM":65.1,"source":"osm","ref":"way/920151113"},
+      {"name":null,"center":[24.336391,42.180826],"radiusM":30.6,"source":"osm","ref":"way/1534662033"},
       {"name":"Парк „Свобода“","center":[24.316353,42.186845],"radiusM":47.8,"source":"osm","ref":"relation/17438260"},
-      {"name":"Парк \"Атлантик\" (way/161030735)","center":[24.309719,42.186876],"radiusM":48.1,"source":"osm","ref":"way/161030735"},
+      {"name":"Парк \"Атлантик\"","center":[24.309719,42.186876],"radiusM":48.1,"source":"osm","ref":"way/161030735"},
       {"name":null,"center":[24.35013,42.188521],"radiusM":47.9,"source":"osm","ref":"way/1481394044"},
       {"name":null,"center":[24.340662,42.200255],"radiusM":37.4,"source":"osm","ref":"way/1547737383"},
       {"name":"Парк „Минерална баня“","center":[24.336394,42.193485],"radiusM":36.9,"source":"osm","ref":"way/160916038"}
@@ -289,7 +289,7 @@
       {"name":null,"center":[23.213643,43.399059],"radiusM":43.4,"source":"osm","ref":"way/689884904"},
       {"name":"Лесопарк \"Калето\"","center":[23.217068,43.403619],"radiusM":51.3,"source":"osm","ref":"way/394918225"},
       {"name":null,"center":[23.242012,43.400877],"radiusM":84.7,"source":"osm","ref":"way/686866931"},
-      {"name":null,"center":[23.234667,43.431959],"radiusM":89.6,"source":"osm","ref":"way/686298753"},
+      {"name":null,"center":[23.233715,43.432591],"radiusM":53.9,"source":"osm","ref":"way/686298753"},
       {"name":"Парк „Монтанезиум“","center":[23.220948,43.408894],"radiusM":31.3,"source":"osm","ref":"way/394475357"},
       {"name":null,"center":[23.200809,43.42785],"radiusM":50.9,"source":"osm","ref":"way/687589538"},
       {"name":"Парк „Огоста“","center":[23.223564,43.399345],"radiusM":83.6,"source":"osm","ref":"way/686085280"},
@@ -427,7 +427,7 @@
     "gn-733014": [
       {"name":null,"center":[23.817323,42.897175],"radiusM":126.5,"source":"osm","ref":"way/498798098"},
       {"name":null,"center":[23.774279,42.898207],"radiusM":154.2,"source":"osm","ref":"way/498513906"},
-      {"name":null,"center":[23.803463,42.918503],"radiusM":102.4,"source":"osm","ref":"way/498545230"},
+      {"name":null,"center":[23.800951,42.918072],"radiusM":80.9,"source":"osm","ref":"way/498545230"},
       {"name":null,"center":[23.817632,42.903029],"radiusM":141.6,"source":"osm","ref":"way/498798128"},
       {"name":null,"center":[23.802484,42.899494],"radiusM":187.6,"source":"osm","ref":"way/498341408"},
       {"name":null,"center":[23.799778,42.896909],"radiusM":126.5,"source":"osm","ref":"way/498489893"},
@@ -441,11 +441,10 @@
       {"name":null,"center":[23.095154,41.999587],"radiusM":128.2,"source":"osm","ref":"way/798868549"},
       {"name":"Парк \"Бачиново\"","center":[23.116227,42.029648],"radiusM":49.1,"source":"osm","ref":"way/589975739"},
       {"name":"Ловен дом","center":[23.103006,42.017166],"radiusM":54.8,"source":"osm","ref":"way/230093438"},
-      {"name":"Парк „Даме Груев“","center":[23.093273,42.012343],"radiusM":29.6,"source":"osm","ref":"way/798793883"},
       {"name":null,"center":[23.092503,41.997995],"radiusM":30.4,"source":"osm","ref":"way/1486588988"},
       {"name":null,"center":[23.090671,42.0244],"radiusM":35.5,"source":"osm","ref":"way/673574908"},
       {"name":"Парк „Еленово“","center":[23.103622,42.004036],"radiusM":50.4,"source":"osm","ref":"way/589975740"},
-      {"name":"Градска градина (way/439580012)","center":[23.096043,42.020409],"radiusM":37,"source":"osm","ref":"way/439580012"},
+      {"name":"Градска градина","center":[23.096043,42.020409],"radiusM":37,"source":"osm","ref":"way/439580012"},
       {"name":null,"center":[23.096916,41.992404],"radiusM":28.4,"source":"osm","ref":"relation/20409271"}
     ],
     "gn-733264": [

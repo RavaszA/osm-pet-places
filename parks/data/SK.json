@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "SK",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -62,7 +62,8 @@
       {"name":null,"center":[18.02589,48.891196],"radiusM":33.9,"source":"osm","ref":"way/120130541"},
       {"name":"Milana Rastislava Štefánika","center":[18.047139,48.896209],"radiusM":69.7,"source":"osm","ref":"way/27091582"},
       {"name":null,"center":[18.059671,48.902842],"radiusM":34.1,"source":"osm","ref":"way/165189869"},
-      {"name":null,"center":[18.045339,48.89481],"radiusM":32.8,"source":"osm","ref":"way/27372002"}
+      {"name":null,"center":[18.045339,48.89481],"radiusM":32.8,"source":"osm","ref":"way/27372002"},
+      {"name":null,"center":[18.039544,48.880846],"radiusM":29.3,"source":"osm","ref":"way/573871140"}
     ],
     "gn-3057174": [
       {"name":null,"center":[18.17994,48.553457],"radiusM":66.4,"source":"osm","ref":"way/215065887"},
@@ -122,7 +123,7 @@
       {"name":"Mestské kúpalisko","center":[17.868426,48.159259],"radiusM":61.6,"source":"osm","ref":"way/619154102"}
     ],
     "gn-3057789": [
-      {"name":null,"center":[19.292395,49.065424],"radiusM":223.9,"source":"osm","ref":"way/102336206"},
+      {"name":null,"center":[19.292526,49.065388],"radiusM":219.3,"source":"osm","ref":"way/102336206"},
       {"name":null,"center":[19.330327,49.089331],"radiusM":181.4,"source":"osm","ref":"way/102336694"},
       {"name":null,"center":[19.300483,49.094225],"radiusM":134,"source":"osm","ref":"way/813366404"},
       {"name":null,"center":[19.276427,49.080822],"radiusM":126.6,"source":"osm","ref":"way/102338358"},
@@ -131,7 +132,7 @@
       {"name":null,"center":[19.307136,49.095267],"radiusM":53.6,"source":"osm","ref":"way/613662581"},
       {"name":null,"center":[19.31286,49.092224],"radiusM":65.2,"source":"osm","ref":"way/613662578"},
       {"name":null,"center":[19.309538,49.092648],"radiusM":39.8,"source":"osm","ref":"way/613662580"},
-      {"name":null,"center":[19.314946,49.092235],"radiusM":35.9,"source":"osm","ref":"way/613662579"}
+      {"name":null,"center":[19.301503,49.079332],"radiusM":34.7,"source":"osm","ref":"way/613511577"}
     ],
     "gn-3057963": [
       {"name":null,"center":[18.295025,49.113313],"radiusM":180.2,"source":"osm","ref":"relation/13749057"},
@@ -174,7 +175,8 @@
       {"name":null,"center":[17.843847,48.573533],"radiusM":131.6,"source":"osm","ref":"way/256431402"},
       {"name":null,"center":[17.838384,48.598719],"radiusM":101.2,"source":"osm","ref":"way/480516195"},
       {"name":"Vrbina","center":[17.81522,48.576113],"radiusM":91.7,"source":"osm","ref":"way/351425489"},
-      {"name":null,"center":[17.832282,48.582648],"radiusM":35.7,"source":"osm","ref":"way/773797452"}
+      {"name":null,"center":[17.832282,48.582648],"radiusM":35.7,"source":"osm","ref":"way/773797452"},
+      {"name":"Kúpeľný park","center":[17.845481,48.588472],"radiusM":56.3,"source":"osm","ref":"way/1222960147"}
     ],
     "gn-3058210": [
       {"name":null,"center":[17.254473,48.294105],"radiusM":93.3,"source":"osm","ref":"way/143736077"},
@@ -193,11 +195,12 @@
       {"name":null,"center":[17.143737,48.10757],"radiusM":182.3,"source":"osm","ref":"way/85694209"},
       {"name":null,"center":[17.109074,48.119644],"radiusM":59,"source":"osm","ref":"relation/13993918"},
       {"name":null,"center":[17.146681,48.106752],"radiusM":28.4,"source":"osm","ref":"way/1112574532"},
-      {"name":"Tyršovo nábrežie","center":[17.1118,48.136465],"radiusM":47.5,"source":"osm","ref":"way/240804989"},
       {"name":null,"center":[17.145849,48.115311],"radiusM":56.2,"source":"osm","ref":"way/1112574533"},
       {"name":null,"center":[17.106744,48.120141],"radiusM":52.9,"source":"osm","ref":"way/400022216"},
       {"name":null,"center":[17.117908,48.127303],"radiusM":46.4,"source":"osm","ref":"way/241732190"},
-      {"name":null,"center":[17.14475,48.139066],"radiusM":31.6,"source":"osm","ref":"way/396867997"}
+      {"name":null,"center":[17.14475,48.139066],"radiusM":31.6,"source":"osm","ref":"way/396867997"},
+      {"name":null,"center":[17.151176,48.105497],"radiusM":45.3,"source":"osm","ref":"way/264035959"},
+      {"name":null,"center":[17.108802,48.124896],"radiusM":40.3,"source":"osm","ref":"way/322488576"}
     ],
     "gn-3058268": [
       {"name":null,"center":[18.360597,48.619798],"radiusM":90.6,"source":"osm","ref":"way/780137158"},
@@ -276,15 +279,15 @@
       {"name":null,"center":[19.680719,48.334378],"radiusM":40.1,"source":"osm","ref":"way/60995933"}
     ],
     "gn-3059050": [
-      {"name":null,"center":[19.637047,49.091618],"radiusM":190.8,"source":"osm","ref":"way/100710416"},
-      {"name":null,"center":[19.59751,49.071524],"radiusM":106.7,"source":"osm","ref":"way/100709888"},
+      {"name":null,"center":[19.637058,49.091616],"radiusM":191.1,"source":"osm","ref":"way/100710416"},
+      {"name":null,"center":[19.595948,49.070593],"radiusM":105.2,"source":"osm","ref":"way/100709888"},
       {"name":null,"center":[19.613952,49.093962],"radiusM":129.7,"source":"osm","ref":"way/1137557250"},
       {"name":null,"center":[19.644885,49.083739],"radiusM":87.2,"source":"osm","ref":"way/1501346205"},
       {"name":"Lesopark Háj-Nicovô","center":[19.639386,49.088212],"radiusM":48,"source":"osm","ref":"way/1393190841"},
       {"name":"Park Ivana Laučíka","center":[19.623965,49.073619],"radiusM":34.8,"source":"osm","ref":"way/808120863"},
       {"name":null,"center":[19.603573,49.09962],"radiusM":73.3,"source":"osm","ref":"way/1137557246"},
       {"name":null,"center":[19.653476,49.074247],"radiusM":45.9,"source":"osm","ref":"way/1544636987"},
-      {"name":null,"center":[19.595194,49.076723],"radiusM":43.4,"source":"osm","ref":"way/1503273122"},
+      {"name":null,"center":[19.595197,49.076723],"radiusM":43.4,"source":"osm","ref":"way/1503273122"},
       {"name":null,"center":[19.646952,49.075639],"radiusM":49.9,"source":"osm","ref":"way/1544636960"}
     ],
     "gn-3059101": [
@@ -426,7 +429,13 @@
       {"name":null,"center":[17.072593,48.125229],"radiusM":28.6,"source":"osm","ref":"way/120222485"},
       {"name":"Sad Janka Kráľa","center":[17.111724,48.13413],"radiusM":154.9,"source":"osm","ref":"way/23936848"},
       {"name":null,"center":[17.142252,48.168719],"radiusM":58.2,"source":"osm","ref":"way/165211293"},
-      {"name":null,"center":[17.161981,48.158125],"radiusM":48.5,"source":"osm","ref":"way/323131007"}
+      {"name":null,"center":[17.161981,48.158125],"radiusM":48.5,"source":"osm","ref":"way/323131007"},
+      {"name":"Tyršovo nábrežie","center":[17.111799,48.136465],"radiusM":47.5,"source":"osm","ref":"way/240804989"},
+      {"name":null,"center":[17.05883,48.119278],"radiusM":80.7,"source":"osm","ref":"way/329672801"},
+      {"name":null,"center":[17.165536,48.163739],"radiusM":35.9,"source":"osm","ref":"way/323131008"},
+      {"name":null,"center":[17.147883,48.162573],"radiusM":35.3,"source":"osm","ref":"way/392448540"},
+      {"name":"Ostredky","center":[17.167214,48.161575],"radiusM":66.5,"source":"osm","ref":"way/11071764"},
+      {"name":"Cvičná lúka","center":[17.10161,48.182659],"radiusM":49.4,"source":"osm","ref":"relation/4433000"}
     ],
     "gn-3061186": [
       {"name":null,"center":[19.178424,48.74834],"radiusM":264.5,"source":"osm","ref":"way/1389942478"},
@@ -438,14 +447,14 @@
       {"name":null,"center":[19.117359,48.737611],"radiusM":33.6,"source":"osm","ref":"relation/1480150"},
       {"name":"Park pod pamätníkom SNP","center":[19.151233,48.735471],"radiusM":35.2,"source":"osm","ref":"way/104532876"},
       {"name":null,"center":[19.119785,48.742361],"radiusM":48,"source":"osm","ref":"way/1287607551"},
-      {"name":null,"center":[19.166009,48.730624],"radiusM":34.6,"source":"osm","ref":"way/104534343"}
+      {"name":null,"center":[19.167115,48.754817],"radiusM":44.4,"source":"osm","ref":"way/105780562"}
     ],
     "gn-3061188": [
       {"name":null,"center":[18.27965,48.70801],"radiusM":99.2,"source":"osm","ref":"way/954890362"},
       {"name":"Mestský park","center":[18.260836,48.717302],"radiusM":57.9,"source":"osm","ref":"way/241219325"}
     ],
     "gn-3077170": [
-      {"name":"Aluvium Moravy","center":[16.966467,48.219866],"radiusM":256.9,"source":"osm","ref":"relation/20142854"},
+      {"name":"Aluvium Moravy","center":[16.966424,48.220036],"radiusM":252.2,"source":"osm","ref":"relation/20142854"},
       {"name":null,"center":[16.960858,48.202474],"radiusM":213.3,"source":"osm","ref":"way/446941366"},
       {"name":null,"center":[16.954839,48.214055],"radiusM":161.7,"source":"osm","ref":"way/476906541"},
       {"name":null,"center":[16.960699,48.214665],"radiusM":41.7,"source":"osm","ref":"way/743623170"},

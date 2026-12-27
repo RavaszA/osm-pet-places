@@ -1,16 +1,19 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "CH",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
     "gn-2657896": [
-      {"name":"Allmend Brunau (way/37471890)","center":[8.519717,47.352849],"radiusM":107.3,"source":"osm","ref":"way/37471890"},
+      {"name":"Allmend Brunau (way/37471890)","center":[8.519722,47.352854],"radiusM":107.2,"source":"osm","ref":"way/37471890"},
       {"name":null,"center":[8.513519,47.341814],"radiusM":66.7,"source":"osm","ref":"relation/8456841"},
       {"name":null,"center":[8.587936,47.373774],"radiusM":100.5,"source":"osm","ref":"relation/168303"},
       {"name":"Allmend Brunau (way/9930238)","center":[8.520721,47.348939],"radiusM":71.4,"source":"osm","ref":"way/9930238"},
       {"name":null,"center":[8.507756,47.403742],"radiusM":53.9,"source":"osm","ref":"relation/15321435"},
       {"name":"Irchelpark","center":[8.545306,47.399024],"radiusM":31.9,"source":"osm","ref":"way/87680819"},
-      {"name":null,"center":[8.549203,47.393359],"radiusM":49.2,"source":"osm","ref":"way/37345932"}
+      {"name":null,"center":[8.549203,47.393359],"radiusM":49.2,"source":"osm","ref":"way/37345932"},
+      {"name":null,"center":[8.497168,47.343823],"radiusM":32.2,"source":"osm","ref":"way/142286222"},
+      {"name":"Rieterpark","center":[8.530023,47.35686],"radiusM":45.1,"source":"osm","ref":"way/5068727"},
+      {"name":"Belvoirpark","center":[8.533703,47.355657],"radiusM":38,"source":"osm","ref":"way/5940133"}
     ],
     "gn-2657908": [
       {"name":null,"center":[8.533412,47.177486],"radiusM":145.2,"source":"osm","ref":"way/43299094"},
@@ -20,10 +23,11 @@
       {"name":null,"center":[8.505907,47.184255],"radiusM":97.8,"source":"osm","ref":"way/446558649"},
       {"name":null,"center":[8.539538,47.178024],"radiusM":40.9,"source":"osm","ref":"way/299282574"},
       {"name":null,"center":[8.522881,47.160514],"radiusM":61.5,"source":"osm","ref":"way/441543970"},
-      {"name":null,"center":[8.5392,47.181008],"radiusM":54.4,"source":"osm","ref":"way/446601220"}
+      {"name":null,"center":[8.494468,47.180516],"radiusM":61.1,"source":"osm","ref":"way/448897025"},
+      {"name":null,"center":[8.526636,47.161309],"radiusM":55,"source":"osm","ref":"way/1525643474"},
+      {"name":null,"center":[8.50468,47.186669],"radiusM":50.8,"source":"osm","ref":"way/446566348"}
     ],
     "gn-2657941": [
-      {"name":"Réserve naturelle des Grèves de Cheseaux","center":[6.662788,46.785156],"radiusM":101.4,"source":"osm","ref":"way/106266772"},
       {"name":null,"center":[6.648683,46.758821],"radiusM":83.4,"source":"osm","ref":"way/310931946"},
       {"name":null,"center":[6.667447,46.756975],"radiusM":73.7,"source":"osm","ref":"way/313545217"},
       {"name":null,"center":[6.641961,46.789641],"radiusM":87.6,"source":"osm","ref":"way/715390503"},
@@ -32,14 +36,20 @@
       {"name":null,"center":[6.624283,46.769916],"radiusM":38.3,"source":"osm","ref":"way/261733604"},
       {"name":"Parc des Rives du Lac","center":[6.642342,46.787005],"radiusM":77.2,"source":"osm","ref":"way/22770133"},
       {"name":null,"center":[6.651868,46.78432],"radiusM":39.7,"source":"osm","ref":"relation/12863201"},
-      {"name":null,"center":[6.667671,46.766449],"radiusM":55.3,"source":"osm","ref":"way/708192418"}
+      {"name":null,"center":[6.667671,46.766449],"radiusM":55.3,"source":"osm","ref":"way/708192418"},
+      {"name":null,"center":[6.651798,46.757424],"radiusM":45,"source":"osm","ref":"relation/14288096"}
     ],
     "gn-2657970": [
       {"name":null,"center":[8.693345,47.51879],"radiusM":76.9,"source":"osm","ref":"way/52132740"},
       {"name":null,"center":[8.699642,47.515605],"radiusM":73.5,"source":"osm","ref":"relation/9211116"},
       {"name":null,"center":[8.743843,47.524897],"radiusM":82.7,"source":"osm","ref":"way/113580594"},
       {"name":null,"center":[8.713298,47.518213],"radiusM":62,"source":"osm","ref":"way/135199406"},
-      {"name":null,"center":[8.698795,47.505752],"radiusM":47.5,"source":"osm","ref":"way/61851936"}
+      {"name":null,"center":[8.698795,47.505752],"radiusM":47.5,"source":"osm","ref":"way/61851936"},
+      {"name":null,"center":[8.724189,47.520039],"radiusM":30.2,"source":"osm","ref":"way/132874433"},
+      {"name":null,"center":[8.751469,47.520718],"radiusM":67.6,"source":"osm","ref":"way/113580632"},
+      {"name":null,"center":[8.71397,47.511918],"radiusM":59.8,"source":"osm","ref":"way/116010481"},
+      {"name":null,"center":[8.746574,47.52064],"radiusM":45.4,"source":"osm","ref":"way/113580658"},
+      {"name":null,"center":[8.726008,47.528533],"radiusM":51.1,"source":"osm","ref":"way/135291681"}
     ],
     "gn-2657996": [
       {"name":"Thurau","center":[9.064019,47.457995],"radiusM":248.9,"source":"osm","ref":"way/1053263808"},
@@ -54,16 +64,16 @@
       {"name":"Klosterwiese","center":[9.054031,47.464353],"radiusM":131.2,"source":"osm","ref":"way/1051452157"}
     ],
     "gn-2658010": [
-      {"name":"Robenhauserriet","center":[8.796724,47.339661],"radiusM":197.1,"source":"osm","ref":"relation/2366604"},
-      {"name":null,"center":[8.796713,47.339654],"radiusM":196.4,"source":"osm","ref":"relation/3120063"},
       {"name":null,"center":[8.808116,47.307185],"radiusM":159.3,"source":"osm","ref":"relation/2752497"},
-      {"name":"Drumlinlandschaft Zürcher Oberland","center":[8.798454,47.304436],"radiusM":54.1,"source":"osm","ref":"way/1443546267"},
       {"name":null,"center":[8.815505,47.340779],"radiusM":116.3,"source":"osm","ref":"way/234463313"},
       {"name":null,"center":[8.779989,47.320423],"radiusM":130.4,"source":"osm","ref":"way/240586141"},
-      {"name":null,"center":[8.828697,47.333075],"radiusM":86.7,"source":"osm","ref":"relation/3561213"},
-      {"name":null,"center":[8.825686,47.324645],"radiusM":114.7,"source":"osm","ref":"way/266659432"},
+      {"name":null,"center":[8.829014,47.333162],"radiusM":75.8,"source":"osm","ref":"relation/3561213"},
+      {"name":null,"center":[8.825687,47.324647],"radiusM":114.8,"source":"osm","ref":"way/266659432"},
       {"name":null,"center":[8.816356,47.321745],"radiusM":129.6,"source":"osm","ref":"way/237065992"},
-      {"name":null,"center":[8.769204,47.322129],"radiusM":103.6,"source":"osm","ref":"relation/1599525"}
+      {"name":null,"center":[8.769204,47.322129],"radiusM":103.6,"source":"osm","ref":"relation/1599525"},
+      {"name":null,"center":[8.800387,47.343661],"radiusM":83.3,"source":"osm","ref":"way/233127209"},
+      {"name":null,"center":[8.826941,47.319079],"radiusM":64.4,"source":"osm","ref":"way/245489440"},
+      {"name":null,"center":[8.810037,47.345805],"radiusM":96.9,"source":"osm","ref":"relation/3132877"}
     ],
     "gn-2658011": [
       {"name":null,"center":[8.332408,47.481835],"radiusM":182.1,"source":"osm","ref":"way/89212624"},
@@ -71,7 +81,11 @@
       {"name":null,"center":[8.351595,47.473462],"radiusM":76.8,"source":"osm","ref":"way/115953937"},
       {"name":null,"center":[8.342416,47.463773],"radiusM":44.5,"source":"osm","ref":"way/1084904825"},
       {"name":null,"center":[8.341883,47.465757],"radiusM":69.9,"source":"osm","ref":"way/1084904831"},
-      {"name":null,"center":[8.353929,47.461254],"radiusM":36.1,"source":"osm","ref":"way/119013275"}
+      {"name":null,"center":[8.353929,47.461254],"radiusM":36.1,"source":"osm","ref":"way/119013275"},
+      {"name":null,"center":[8.317474,47.456935],"radiusM":57.7,"source":"osm","ref":"way/53395670"},
+      {"name":null,"center":[8.355136,47.468768],"radiusM":28.9,"source":"osm","ref":"way/119130127"},
+      {"name":null,"center":[8.335018,47.454937],"radiusM":43.1,"source":"osm","ref":"relation/21604203"},
+      {"name":null,"center":[8.338559,47.463354],"radiusM":29.2,"source":"osm","ref":"way/116950973"}
     ],
     "gn-2658145": [
       {"name":null,"center":[6.849174,46.480726],"radiusM":79.7,"source":"osm","ref":"relation/6439737"},
@@ -88,19 +102,26 @@
     "gn-2658154": [
       {"name":null,"center":[6.082999,46.202579],"radiusM":50.1,"source":"osm","ref":"relation/2188083"},
       {"name":null,"center":[6.088671,46.200208],"radiusM":44.9,"source":"osm","ref":"way/164007763"},
-      {"name":null,"center":[6.096268,46.207028],"radiusM":44,"source":"osm","ref":"way/84749809"}
+      {"name":null,"center":[6.096268,46.207028],"radiusM":44,"source":"osm","ref":"way/84749809"},
+      {"name":null,"center":[6.114181,46.216656],"radiusM":29.3,"source":"osm","ref":"way/79060529"},
+      {"name":null,"center":[6.094329,46.202416],"radiusM":55.8,"source":"osm","ref":"way/84730646"},
+      {"name":null,"center":[6.090916,46.213101],"radiusM":62.5,"source":"osm","ref":"way/164269972"},
+      {"name":null,"center":[6.083128,46.21233],"radiusM":32.7,"source":"osm","ref":"way/162797530"},
+      {"name":null,"center":[6.072856,46.204045],"radiusM":41.1,"source":"osm","ref":"way/86407140"},
+      {"name":null,"center":[6.06064,46.205387],"radiusM":40,"source":"osm","ref":"way/309649167"},
+      {"name":null,"center":[6.080969,46.208163],"radiusM":43.6,"source":"osm","ref":"way/164269965"}
     ],
     "gn-2658216": [
       {"name":null,"center":[8.745284,47.336215],"radiusM":120.8,"source":"osm","ref":"way/207579134"},
-      {"name":null,"center":[8.729044,47.338526],"radiusM":86,"source":"osm","ref":"way/369724157"},
-      {"name":null,"center":[8.704771,47.361636],"radiusM":104.5,"source":"osm","ref":"way/306063532"},
-      {"name":null,"center":[8.705203,47.353823],"radiusM":145.7,"source":"osm","ref":"way/323621880"},
-      {"name":null,"center":[8.70871,47.328819],"radiusM":89.6,"source":"osm","ref":"way/230669113"},
+      {"name":null,"center":[8.729048,47.338609],"radiusM":79.8,"source":"osm","ref":"way/369724157"},
+      {"name":null,"center":[8.709018,47.361374],"radiusM":42.6,"source":"osm","ref":"way/306063532"},
+      {"name":null,"center":[8.705343,47.353771],"radiusM":138.8,"source":"osm","ref":"way/323621880"},
       {"name":null,"center":[8.728075,47.334385],"radiusM":76.4,"source":"osm","ref":"relation/2820558"},
       {"name":null,"center":[8.712173,47.329062],"radiusM":101.7,"source":"osm","ref":"relation/2757029"},
-      {"name":"Glattenriet","center":[8.705114,47.361543],"radiusM":82,"source":"osm","ref":"way/29032630"},
       {"name":null,"center":[8.715693,47.336011],"radiusM":77.1,"source":"osm","ref":"way/210221623"},
-      {"name":null,"center":[8.742927,47.332325],"radiusM":54.9,"source":"osm","ref":"way/207471271"}
+      {"name":null,"center":[8.742927,47.332325],"radiusM":54.9,"source":"osm","ref":"way/207471271"},
+      {"name":"Harnischbaum","center":[8.701109,47.337668],"radiusM":32.4,"source":"osm","ref":"way/172192683"},
+      {"name":null,"center":[8.693693,47.34613],"radiusM":110.3,"source":"osm","ref":"way/1490570481"}
     ],
     "gn-2658377": [
       {"name":"Schadau","center":[7.637791,46.746214],"radiusM":31,"source":"osm","ref":"relation/1168565"},
@@ -108,7 +129,7 @@
       {"name":null,"center":[7.649226,46.751766],"radiusM":39.8,"source":"osm","ref":"way/374935809"},
       {"name":null,"center":[7.611809,46.755871],"radiusM":43.6,"source":"osm","ref":"way/1273115796"},
       {"name":null,"center":[7.630109,46.763989],"radiusM":37.1,"source":"osm","ref":"way/1426211691"},
-      {"name":null,"center":[7.611998,46.731737],"radiusM":29.5,"source":"osm","ref":"way/1127537874"},
+      {"name":null,"center":[7.611995,46.731736],"radiusM":29.5,"source":"osm","ref":"way/1127537874"},
       {"name":"Schlossgärtnerei Schadau","center":[7.63461,46.746557],"radiusM":32.4,"source":"osm","ref":"way/892274590"}
     ],
     "gn-2658494": [
@@ -187,7 +208,7 @@
       {"name":"Kreuzbleiche","center":[9.358204,47.419121],"radiusM":75.5,"source":"osm","ref":"way/424741917"},
       {"name":"Stadtpark","center":[9.382372,47.427749],"radiusM":58.5,"source":"osm","ref":"way/25749721"},
       {"name":null,"center":[9.39576,47.407054],"radiusM":52.9,"source":"osm","ref":"way/118506047"},
-      {"name":null,"center":[9.366083,47.426632],"radiusM":45.4,"source":"osm","ref":"way/267254734"},
+      {"name":null,"center":[9.366075,47.426722],"radiusM":37.9,"source":"osm","ref":"way/267254734"},
       {"name":null,"center":[9.356718,47.440456],"radiusM":38,"source":"osm","ref":"way/48405838"},
       {"name":"Kantonsschulpark","center":[9.379508,47.425859],"radiusM":36.8,"source":"osm","ref":"way/28835124"},
       {"name":null,"center":[9.369322,47.42865],"radiusM":34.9,"source":"osm","ref":"way/888947474"}
@@ -200,19 +221,27 @@
       {"name":null,"center":[6.60204,46.535813],"radiusM":58.2,"source":"osm","ref":"way/163219621"},
       {"name":null,"center":[6.589932,46.560342],"radiusM":31.1,"source":"osm","ref":"relation/1683763"},
       {"name":null,"center":[6.598812,46.536329],"radiusM":33.2,"source":"osm","ref":"way/131188377"},
-      {"name":"Anciennes Serres","center":[6.570863,46.528567],"radiusM":45.3,"source":"osm","ref":"way/592332735"}
+      {"name":"Anciennes Serres","center":[6.570863,46.528567],"radiusM":45.3,"source":"osm","ref":"way/592332735"},
+      {"name":null,"center":[6.573606,46.520336],"radiusM":50.7,"source":"osm","ref":"way/176047573"},
+      {"name":null,"center":[6.58667,46.55578],"radiusM":30.4,"source":"osm","ref":"relation/1564943"}
     ],
     "gn-2659099": [
       {"name":null,"center":[8.804435,47.242596],"radiusM":63.4,"source":"osm","ref":"way/443238822"},
-      {"name":null,"center":[8.827887,47.242846],"radiusM":71,"source":"osm","ref":"way/284915167"},
-      {"name":null,"center":[8.804036,47.24498],"radiusM":63.6,"source":"osm","ref":"way/975725426"}
+      {"name":null,"center":[8.804036,47.24498],"radiusM":63.6,"source":"osm","ref":"way/975725426"},
+      {"name":null,"center":[8.813098,47.243904],"radiusM":46.3,"source":"osm","ref":"way/440841785"},
+      {"name":null,"center":[8.809403,47.243344],"radiusM":58.7,"source":"osm","ref":"way/975921481"},
+      {"name":null,"center":[8.816545,47.244431],"radiusM":52.2,"source":"osm","ref":"way/440841756"},
+      {"name":null,"center":[8.805925,47.243416],"radiusM":41.3,"source":"osm","ref":"way/975921483"},
+      {"name":null,"center":[8.829919,47.218731],"radiusM":29.8,"source":"osm","ref":"relation/4120886"},
+      {"name":null,"center":[8.825718,47.234138],"radiusM":53.1,"source":"osm","ref":"relation/4120962"},
+      {"name":null,"center":[8.811365,47.242697],"radiusM":39,"source":"osm","ref":"way/284869664"},
+      {"name":null,"center":[8.800281,47.240096],"radiusM":38.7,"source":"osm","ref":"way/443108302"}
     ],
     "gn-2659127": [
       {"name":null,"center":[6.682208,46.512799],"radiusM":44.9,"source":"osm","ref":"way/424981250"},
       {"name":null,"center":[6.675085,46.512849],"radiusM":32.7,"source":"osm","ref":"way/131992260"},
       {"name":"Jardin Robinson","center":[6.668033,46.520078],"radiusM":31.9,"source":"osm","ref":"way/1304496176"},
-      {"name":null,"center":[6.656994,46.527346],"radiusM":28.4,"source":"osm","ref":"way/74046560"},
-      {"name":null,"center":[6.63681,46.506783],"radiusM":30.1,"source":"osm","ref":"way/1156006122"}
+      {"name":null,"center":[6.656994,46.527346],"radiusM":28.4,"source":"osm","ref":"way/74046560"}
     ],
     "gn-2659292": [
       {"name":null,"center":[8.555437,47.445104],"radiusM":58.1,"source":"osm","ref":"way/376971731"},
@@ -222,17 +251,21 @@
       {"name":null,"center":[8.57404,47.436834],"radiusM":74.4,"source":"osm","ref":"way/425991025"},
       {"name":null,"center":[8.577644,47.433906],"radiusM":59.7,"source":"osm","ref":"way/425991031"},
       {"name":null,"center":[8.581101,47.41248],"radiusM":60.2,"source":"osm","ref":"way/425913569"},
-      {"name":null,"center":[8.554111,47.447188],"radiusM":66.9,"source":"osm","ref":"way/376971583"},
-      {"name":null,"center":[8.553726,47.43004],"radiusM":77.4,"source":"osm","ref":"relation/15463467"}
+      {"name":null,"center":[8.553726,47.43004],"radiusM":77.4,"source":"osm","ref":"relation/15463467"},
+      {"name":null,"center":[8.582634,47.42816],"radiusM":58.5,"source":"osm","ref":"way/425991047"},
+      {"name":null,"center":[8.559843,47.441462],"radiusM":36.8,"source":"osm","ref":"way/376971585"}
     ],
     "gn-2659296": [
       {"name":"Centre intercommunal de sports, loisirs et nature des Evaux","center":[6.088805,46.189622],"radiusM":111.2,"source":"osm","ref":"relation/20081076"},
       {"name":null,"center":[6.107548,46.197934],"radiusM":108.1,"source":"osm","ref":"way/165265782"},
       {"name":"Parc Navazza-Oltramare","center":[6.115192,46.183263],"radiusM":38.9,"source":"osm","ref":"way/25424977"},
       {"name":"Parc des Molliers (way/118190140)","center":[6.086097,46.179505],"radiusM":43.7,"source":"osm","ref":"way/118190140"},
-      {"name":null,"center":[6.094329,46.202416],"radiusM":55.8,"source":"osm","ref":"way/84730646"},
       {"name":null,"center":[6.084082,46.197183],"radiusM":32.6,"source":"osm","ref":"way/165021728"},
-      {"name":"Parc des Molliers (way/118190141)","center":[6.084255,46.183414],"radiusM":36.1,"source":"osm","ref":"way/118190141"}
+      {"name":"Parc des Molliers (way/118190141)","center":[6.084255,46.183414],"radiusM":36.1,"source":"osm","ref":"way/118190141"},
+      {"name":null,"center":[6.079259,46.178795],"radiusM":48.8,"source":"osm","ref":"way/177494242"},
+      {"name":null,"center":[6.076736,46.194033],"radiusM":37.5,"source":"osm","ref":"relation/2336400"},
+      {"name":null,"center":[6.101537,46.197377],"radiusM":40.2,"source":"osm","ref":"relation/2188231"},
+      {"name":"Parc de la Mairie","center":[6.102579,46.180907],"radiusM":52.2,"source":"osm","ref":"way/77195951"}
     ],
     "gn-2659297": [
       {"name":null,"center":[7.879662,47.340758],"radiusM":90.9,"source":"osm","ref":"relation/16247746"},
@@ -281,7 +314,7 @@
     "gn-2659587": [
       {"name":null,"center":[6.488882,46.523738],"radiusM":54.3,"source":"osm","ref":"relation/13312019"},
       {"name":"Parc des Sports","center":[6.492067,46.505676],"radiusM":85.3,"source":"osm","ref":"relation/1563554"},
-      {"name":"Parc de l'Indépendance","center":[6.49552,46.505051],"radiusM":48.2,"source":"osm","ref":"relation/1297953"},
+      {"name":"Parc de l'Indépendance","center":[6.495516,46.505051],"radiusM":48.1,"source":"osm","ref":"relation/1297953"},
       {"name":"Parc de Vertou","center":[6.512324,46.515333],"radiusM":31.8,"source":"osm","ref":"way/182970960"},
       {"name":null,"center":[6.518954,46.529299],"radiusM":50.9,"source":"osm","ref":"way/135465902"},
       {"name":null,"center":[6.50051,46.525469],"radiusM":55.9,"source":"osm","ref":"way/447021258"},
@@ -323,8 +356,8 @@
       {"name":null,"center":[6.103667,46.233378],"radiusM":57,"source":"osm","ref":"way/133081891"},
       {"name":null,"center":[6.075422,46.235678],"radiusM":31.5,"source":"osm","ref":"way/338139725"},
       {"name":null,"center":[6.109427,46.237142],"radiusM":68.9,"source":"osm","ref":"way/133081896"},
-      {"name":null,"center":[6.090917,46.213101],"radiusM":62.5,"source":"osm","ref":"way/164269972"},
-      {"name":null,"center":[6.099181,46.230168],"radiusM":69.2,"source":"osm","ref":"way/133081886"}
+      {"name":null,"center":[6.099181,46.230168],"radiusM":69.2,"source":"osm","ref":"way/133081886"},
+      {"name":null,"center":[6.110327,46.239855],"radiusM":39.7,"source":"osm","ref":"way/133349228"}
     ],
     "gn-2659748": [
       {"name":"Parc naturel régional de la Vallée du Trient","center":[7.053494,46.089254],"radiusM":71.6,"source":"osm","ref":"relation/17036144"},
@@ -336,14 +369,18 @@
       {"name":null,"center":[7.086655,46.122709],"radiusM":28.5,"source":"osm","ref":"way/1588978858"}
     ],
     "gn-2659811": [
-      {"name":null,"center":[8.304995,47.03299],"radiusM":62.7,"source":"osm","ref":"way/221877837"},
-      {"name":null,"center":[8.299038,47.032379],"radiusM":95.9,"source":"osm","ref":"way/480743317"},
-      {"name":null,"center":[8.283043,47.044421],"radiusM":86.3,"source":"osm","ref":"way/1121470948"},
-      {"name":null,"center":[8.286706,47.0363],"radiusM":70.8,"source":"osm","ref":"way/88320759"},
-      {"name":"Aufschütte - Ufschötti","center":[8.320571,47.046315],"radiusM":69.4,"source":"osm","ref":"relation/13919417"}
+      {"name":"Aufschütte - Ufschötti","center":[8.320571,47.046315],"radiusM":69.4,"source":"osm","ref":"relation/13919417"},
+      {"name":null,"center":[8.338547,47.062382],"radiusM":61.4,"source":"osm","ref":"way/106697303"},
+      {"name":null,"center":[8.338673,47.057943],"radiusM":51.7,"source":"osm","ref":"way/1198859262"},
+      {"name":null,"center":[8.30442,47.058066],"radiusM":38.3,"source":"osm","ref":"way/93507936"},
+      {"name":null,"center":[8.329487,47.041775],"radiusM":55.5,"source":"osm","ref":"way/107397388"},
+      {"name":"Dreilindenpark","center":[8.322154,47.061531],"radiusM":43.8,"source":"osm","ref":"way/50900109"},
+      {"name":null,"center":[8.313251,47.071668],"radiusM":53.3,"source":"osm","ref":"way/1120189376"},
+      {"name":null,"center":[8.319374,47.066158],"radiusM":36.2,"source":"osm","ref":"way/1122136230"},
+      {"name":"Luegisland","center":[8.300425,47.05396],"radiusM":40.4,"source":"osm","ref":"way/87221162"},
+      {"name":null,"center":[8.329399,47.040871],"radiusM":42.2,"source":"osm","ref":"way/1534977230"}
     ],
     "gn-2659836": [
-      {"name":"Riserva Laghetto di Muzzano","center":[8.932467,45.998887],"radiusM":30.4,"source":"osm","ref":"way/61636062"},
       {"name":"Parco Civico Villa Ciani","center":[8.957916,46.004942],"radiusM":68.4,"source":"osm","ref":"way/28285131"},
       {"name":null,"center":[8.970714,46.018986],"radiusM":48.8,"source":"osm","ref":"relation/8903130"},
       {"name":"Parco del Tassino","center":[8.946316,46.000931],"radiusM":38.9,"source":"osm","ref":"way/35357771"}
@@ -366,10 +403,11 @@
       {"name":null,"center":[8.273599,47.045464],"radiusM":88.3,"source":"osm","ref":"way/1121470949"},
       {"name":null,"center":[8.254842,47.036886],"radiusM":85.7,"source":"osm","ref":"way/1208215680"},
       {"name":null,"center":[8.232667,47.039456],"radiusM":74.8,"source":"osm","ref":"way/1033873660"},
-      {"name":null,"center":[8.267462,47.030191],"radiusM":68.8,"source":"osm","ref":"way/106697479"},
       {"name":null,"center":[8.264038,47.042929],"radiusM":54.6,"source":"osm","ref":"way/119148398"},
-      {"name":null,"center":[8.261561,47.032064],"radiusM":78.8,"source":"osm","ref":"way/1095568132"},
-      {"name":null,"center":[8.269294,47.058149],"radiusM":47,"source":"osm","ref":"way/795301153"}
+      {"name":null,"center":[8.269294,47.058149],"radiusM":47,"source":"osm","ref":"way/795301153"},
+      {"name":null,"center":[8.252316,47.058069],"radiusM":59.7,"source":"osm","ref":"way/1116073550"},
+      {"name":null,"center":[8.273136,47.041491],"radiusM":65.6,"source":"osm","ref":"way/1307750609"},
+      {"name":null,"center":[8.261427,47.037338],"radiusM":31.2,"source":"osm","ref":"way/1109764417"}
     ],
     "gn-2659994": [
       {"name":"Parc de Milan","center":[6.621701,46.5147],"radiusM":67.3,"source":"osm","ref":"way/24845821"},
@@ -379,7 +417,9 @@
       {"name":"Parc de Mon-Repos","center":[6.641475,46.519284],"radiusM":45.6,"source":"osm","ref":"way/330269687"},
       {"name":null,"center":[6.615313,46.511608],"radiusM":67.5,"source":"osm","ref":"relation/1247355"},
       {"name":"Parc du Denantou","center":[6.637854,46.506941],"radiusM":37,"source":"osm","ref":"way/26619551"},
-      {"name":"Parc Olympique","center":[6.632863,46.508589],"radiusM":43.8,"source":"osm","ref":"way/339247306"}
+      {"name":"Parc Olympique","center":[6.632863,46.508589],"radiusM":43.8,"source":"osm","ref":"way/339247306"},
+      {"name":"Ruines romaines Lousonna","center":[6.601512,46.516397],"radiusM":36.7,"source":"osm","ref":"way/44332225"},
+      {"name":null,"center":[6.60319,46.514641],"radiusM":50.7,"source":"osm","ref":"way/584875513"}
     ],
     "gn-2660076": [
       {"name":"Parc du Doubs","center":[6.813283,47.112193],"radiusM":210.1,"source":"osm","ref":"relation/2818260"},
@@ -400,7 +440,10 @@
       {"name":null,"center":[8.302123,47.030508],"radiusM":105.6,"source":"osm","ref":"way/221877836"},
       {"name":null,"center":[8.287663,47.019047],"radiusM":81.6,"source":"osm","ref":"way/1111501498"},
       {"name":null,"center":[8.30766,47.028431],"radiusM":41,"source":"osm","ref":"way/221877838"},
-      {"name":null,"center":[8.281684,47.042168],"radiusM":101.9,"source":"osm","ref":"way/1112140034"}
+      {"name":null,"center":[8.281684,47.042168],"radiusM":101.9,"source":"osm","ref":"way/1112140034"},
+      {"name":null,"center":[8.267466,47.030195],"radiusM":68.8,"source":"osm","ref":"way/106697479"},
+      {"name":null,"center":[8.27983,47.013246],"radiusM":69.9,"source":"osm","ref":"way/28057961"},
+      {"name":null,"center":[8.304995,47.03299],"radiusM":62.7,"source":"osm","ref":"way/221877837"}
     ],
     "gn-2660108": [
       {"name":null,"center":[9.18585,47.648201],"radiusM":72.2,"source":"osm","ref":"way/169943665"},
@@ -408,43 +451,45 @@
       {"name":null,"center":[9.155926,47.63885],"radiusM":48.6,"source":"osm","ref":"way/1167613918"},
       {"name":null,"center":[9.145893,47.643482],"radiusM":34.7,"source":"osm","ref":"way/89612068"},
       {"name":null,"center":[9.155138,47.635215],"radiusM":30.8,"source":"osm","ref":"way/95290575"},
-      {"name":null,"center":[9.155434,47.664881],"radiusM":31.2,"source":"osm","ref":"way/271530259"},
       {"name":null,"center":[9.155549,47.655059],"radiusM":28.4,"source":"osm","ref":"way/656944932"},
       {"name":"Klein Venedig","center":[9.180571,47.656246],"radiusM":49.2,"source":"osm","ref":"way/47379923"},
       {"name":null,"center":[9.178625,47.655444],"radiusM":32.5,"source":"osm","ref":"way/666948249"},
-      {"name":null,"center":[9.163526,47.631406],"radiusM":38.6,"source":"osm","ref":"way/1252075033"}
+      {"name":null,"center":[9.163526,47.631406],"radiusM":38.6,"source":"osm","ref":"way/1252075033"},
+      {"name":null,"center":[9.161854,47.643123],"radiusM":28.3,"source":"osm","ref":"way/220724057"}
     ],
     "gn-2660119": [
       {"name":null,"center":[7.441101,46.918126],"radiusM":66.7,"source":"osm","ref":"way/416303532"},
       {"name":null,"center":[7.384822,46.921152],"radiusM":76.9,"source":"osm","ref":"relation/19654496"},
       {"name":null,"center":[7.434108,46.932338],"radiusM":31.6,"source":"osm","ref":"relation/451177"},
-      {"name":"Liebefeld Park","center":[7.419494,46.928238],"radiusM":44.2,"source":"osm","ref":"way/338579218"},
+      {"name":"Liebefeld Park","center":[7.419494,46.928235],"radiusM":44.3,"source":"osm","ref":"way/338579218"},
       {"name":"Sportplatz Weissenstein","center":[7.420955,46.936528],"radiusM":52.8,"source":"osm","ref":"relation/540823"},
       {"name":null,"center":[7.386681,46.926641],"radiusM":54.9,"source":"osm","ref":"way/1093826598"},
       {"name":null,"center":[7.390935,46.926112],"radiusM":66.9,"source":"osm","ref":"way/1093826602"},
       {"name":"Lentulushubel","center":[7.424948,46.937905],"radiusM":48.5,"source":"osm","ref":"way/44528972"},
-      {"name":"Monbijoupark","center":[7.434943,46.941934],"radiusM":35.2,"source":"osm","ref":"way/25678569"}
+      {"name":null,"center":[7.441221,46.928155],"radiusM":45.4,"source":"osm","ref":"way/103394537"},
+      {"name":null,"center":[7.419784,46.928955],"radiusM":31.7,"source":"osm","ref":"relation/12825347"}
     ],
     "gn-2660127": [
       {"name":null,"center":[8.569758,47.463779],"radiusM":84.9,"source":"osm","ref":"way/1284224863"},
-      {"name":null,"center":[8.556815,47.468261],"radiusM":64.6,"source":"osm","ref":"way/377026481"},
+      {"name":null,"center":[8.556846,47.468232],"radiusM":64.6,"source":"osm","ref":"way/377026481"},
       {"name":null,"center":[8.568571,47.459009],"radiusM":55.9,"source":"osm","ref":"way/377026479"},
       {"name":null,"center":[8.609377,47.461175],"radiusM":102.2,"source":"osm","ref":"way/430893755"},
       {"name":null,"center":[8.554291,47.45091],"radiusM":49.4,"source":"osm","ref":"way/370831535"},
-      {"name":null,"center":[8.588741,47.461672],"radiusM":43.7,"source":"osm","ref":"way/1261934659"},
+      {"name":null,"center":[8.590357,47.461968],"radiusM":42.8,"source":"osm","ref":"way/1261934659"},
       {"name":null,"center":[8.615056,47.437175],"radiusM":72.8,"source":"osm","ref":"way/426404836"},
       {"name":null,"center":[8.614564,47.452966],"radiusM":60.9,"source":"osm","ref":"relation/10037441"},
-      {"name":null,"center":[8.602135,47.460572],"radiusM":77.2,"source":"osm","ref":"way/430893747"}
+      {"name":null,"center":[8.602135,47.460572],"radiusM":77.2,"source":"osm","ref":"way/430893747"},
+      {"name":null,"center":[8.60755,47.453418],"radiusM":44.9,"source":"osm","ref":"way/431093314"}
     ],
     "gn-2660221": [
       {"name":null,"center":[8.824623,47.248365],"radiusM":174.8,"source":"osm","ref":"way/975924856"},
       {"name":null,"center":[8.837671,47.220819],"radiusM":122.4,"source":"osm","ref":"relation/2887570"},
-      {"name":null,"center":[8.855412,47.227864],"radiusM":159.6,"source":"osm","ref":"way/593684926"},
-      {"name":null,"center":[8.860325,47.237874],"radiusM":95.7,"source":"osm","ref":"way/1002284332"},
+      {"name":null,"center":[8.85532,47.22793],"radiusM":154.1,"source":"osm","ref":"way/593684926"},
+      {"name":null,"center":[8.860325,47.237872],"radiusM":95.7,"source":"osm","ref":"way/1002284332"},
       {"name":null,"center":[8.836617,47.241926],"radiusM":71.6,"source":"osm","ref":"way/977516378"},
       {"name":"Sportcenter Grünfeld","center":[8.841913,47.220887],"radiusM":72.4,"source":"osm","ref":"relation/2914094"},
       {"name":null,"center":[8.845874,47.248571],"radiusM":135,"source":"osm","ref":"way/351864611"},
-      {"name":null,"center":[8.832768,47.23996],"radiusM":76.8,"source":"osm","ref":"way/1001202172"},
+      {"name":null,"center":[8.832861,47.240023],"radiusM":71.2,"source":"osm","ref":"way/1001202172"},
       {"name":null,"center":[8.862983,47.229089],"radiusM":100.2,"source":"osm","ref":"way/1002282364"},
       {"name":null,"center":[8.847189,47.218475],"radiusM":46,"source":"osm","ref":"way/308572590"}
     ],
@@ -478,7 +523,7 @@
     ],
     "gn-2660549": [
       {"name":null,"center":[9.246848,47.403519],"radiusM":128.1,"source":"osm","ref":"relation/6336545"},
-      {"name":null,"center":[9.259474,47.414498],"radiusM":120.6,"source":"osm","ref":"way/221921255"},
+      {"name":null,"center":[9.259471,47.414496],"radiusM":120.6,"source":"osm","ref":"way/221921255"},
       {"name":null,"center":[9.254471,47.418792],"radiusM":38.9,"source":"osm","ref":"way/968418059"}
     ],
     "gn-2660646": [
@@ -490,10 +535,11 @@
       {"name":"Parc Bertrand","center":[6.15972,46.191931],"radiusM":69.9,"source":"osm","ref":"way/4272842"},
       {"name":null,"center":[6.134699,46.227914],"radiusM":54.2,"source":"osm","ref":"way/133614195"},
       {"name":"Parc Trembley","center":[6.129248,46.218829],"radiusM":76.6,"source":"osm","ref":"way/35405518"},
-      {"name":"Domaine de Penthes","center":[6.143757,46.231679],"radiusM":53.2,"source":"osm","ref":"way/61809175"}
+      {"name":"Domaine de Penthes","center":[6.143757,46.231679],"radiusM":53.2,"source":"osm","ref":"way/61809175"},
+      {"name":null,"center":[6.180238,46.213861],"radiusM":38.7,"source":"osm","ref":"relation/3472514"}
     ],
     "gn-2660718": [
-      {"name":"Lac de Pérolles","center":[7.167771,46.794177],"radiusM":36,"source":"osm","ref":"way/216479887"},
+      {"name":"Lac de Pérolles","center":[7.164249,46.790848],"radiusM":32.6,"source":"osm","ref":"way/216479887"},
       {"name":null,"center":[7.148655,46.817852],"radiusM":191.1,"source":"osm","ref":"relation/3173206"},
       {"name":"Parc Urbain Cormanon","center":[7.135275,46.796319],"radiusM":86,"source":"osm","ref":"way/655348228"},
       {"name":null,"center":[7.142805,46.805391],"radiusM":105.3,"source":"osm","ref":"way/607070938"},
@@ -525,7 +571,8 @@
       {"name":null,"center":[8.300303,47.086607],"radiusM":83.7,"source":"osm","ref":"way/1035226428"},
       {"name":null,"center":[8.297503,47.088709],"radiusM":76.6,"source":"osm","ref":"relation/20818419"},
       {"name":null,"center":[8.297823,47.084748],"radiusM":60.3,"source":"osm","ref":"way/389592129"},
-      {"name":null,"center":[8.286024,47.088156],"radiusM":44.5,"source":"osm","ref":"way/1039374973"}
+      {"name":null,"center":[8.286024,47.088156],"radiusM":44.5,"source":"osm","ref":"way/1039374973"},
+      {"name":null,"center":[8.270891,47.064583],"radiusM":38.1,"source":"osm","ref":"way/952011926"}
     ],
     "gn-2660925": [
       {"name":null,"center":[8.72737,47.127633],"radiusM":127.6,"source":"osm","ref":"relation/15462883"},
@@ -535,9 +582,9 @@
       {"name":null,"center":[8.730881,47.112315],"radiusM":124.5,"source":"osm","ref":"relation/2836941"},
       {"name":null,"center":[8.740062,47.113912],"radiusM":140.6,"source":"osm","ref":"way/285500051"},
       {"name":null,"center":[8.750121,47.139027],"radiusM":108.8,"source":"osm","ref":"relation/6864017"},
-      {"name":null,"center":[8.73376,47.128036],"radiusM":78.4,"source":"osm","ref":"relation/15462840"},
+      {"name":null,"center":[8.733756,47.128037],"radiusM":78.4,"source":"osm","ref":"relation/15462840"},
       {"name":null,"center":[8.768328,47.11423],"radiusM":60.4,"source":"osm","ref":"relation/2667239"},
-      {"name":null,"center":[8.727298,47.125137],"radiusM":77.7,"source":"osm","ref":"relation/15462863"}
+      {"name":null,"center":[8.726346,47.124769],"radiusM":75.5,"source":"osm","ref":"relation/15462863"}
     ],
     "gn-2660971": [
       {"name":null,"center":[8.636681,47.403149],"radiusM":207.4,"source":"osm","ref":"way/1424116834"},
@@ -547,21 +594,21 @@
       {"name":null,"center":[8.644014,47.40229],"radiusM":120.3,"source":"osm","ref":"way/1424116838"},
       {"name":null,"center":[8.601355,47.389809],"radiusM":74.8,"source":"osm","ref":"way/14868529"},
       {"name":null,"center":[8.650279,47.396738],"radiusM":112.9,"source":"osm","ref":"way/1424116836"},
-      {"name":"Moos Schönenhof","center":[8.610871,47.41002],"radiusM":41.3,"source":"osm","ref":"way/14773106"},
       {"name":null,"center":[8.609593,47.387798],"radiusM":80.5,"source":"osm","ref":"relation/7526511"},
-      {"name":null,"center":[8.59631,47.399926],"radiusM":41.6,"source":"osm","ref":"relation/6183969"}
+      {"name":null,"center":[8.59631,47.399926],"radiusM":41.6,"source":"osm","ref":"relation/6183969"},
+      {"name":null,"center":[8.617694,47.380428],"radiusM":69.6,"source":"osm","ref":"way/443846448"}
     ],
     "gn-2661015": [
       {"name":null,"center":[8.384468,47.396744],"radiusM":169,"source":"osm","ref":"way/522276478"},
-      {"name":"Schachen","center":[8.401931,47.417699],"radiusM":45.9,"source":"osm","ref":"way/413563517"},
+      {"name":"Schachen","center":[8.401506,47.417427],"radiusM":34.4,"source":"osm","ref":"way/413563517"},
       {"name":null,"center":[8.390032,47.388326],"radiusM":89.2,"source":"osm","ref":"way/1426899024"},
       {"name":null,"center":[8.371093,47.39728],"radiusM":62.2,"source":"osm","ref":"way/482620573"},
       {"name":null,"center":[8.404138,47.414639],"radiusM":45.4,"source":"osm","ref":"way/323159361"},
       {"name":null,"center":[8.384915,47.404946],"radiusM":63.5,"source":"osm","ref":"way/1413191076"},
-      {"name":null,"center":[8.401494,47.417482],"radiusM":40.1,"source":"osm","ref":"relation/9521578"},
       {"name":null,"center":[8.42875,47.414592],"radiusM":74.1,"source":"osm","ref":"way/1304207450"},
       {"name":null,"center":[8.394509,47.392701],"radiusM":49.4,"source":"osm","ref":"way/686440823"},
-      {"name":null,"center":[8.413648,47.391348],"radiusM":67.2,"source":"osm","ref":"way/1107071409"}
+      {"name":null,"center":[8.413648,47.391348],"radiusM":67.2,"source":"osm","ref":"way/1107071409"},
+      {"name":null,"center":[8.379024,47.390987],"radiusM":36,"source":"osm","ref":"way/522513676"}
     ],
     "gn-2661169": [
       {"name":null,"center":[9.563847,46.838634],"radiusM":72.9,"source":"osm","ref":"relation/15736649"},
@@ -577,25 +624,27 @@
     ],
     "gn-2661228": [
       {"name":null,"center":[8.443177,47.169924],"radiusM":87.1,"source":"osm","ref":"way/1322721462"},
-      {"name":null,"center":[8.455484,47.165311],"radiusM":85.2,"source":"osm","ref":"way/1339763641"},
-      {"name":"Choller","center":[8.483587,47.177958],"radiusM":44.2,"source":"osm","ref":"way/183486699"},
-      {"name":"Sumpf","center":[8.478674,47.183661],"radiusM":89.7,"source":"osm","ref":"way/99768378"},
+      {"name":null,"center":[8.455377,47.165325],"radiusM":78.7,"source":"osm","ref":"way/1339763641"},
       {"name":null,"center":[8.480557,47.179764],"radiusM":102.8,"source":"osm","ref":"way/448191224"},
       {"name":null,"center":[8.486172,47.188751],"radiusM":75.3,"source":"osm","ref":"way/448997058"},
       {"name":"Villette Park","center":[8.460775,47.178355],"radiusM":47.1,"source":"osm","ref":"way/97715715"},
-      {"name":"Städtler Ried","center":[8.474581,47.182141],"radiusM":79.5,"source":"osm","ref":"way/183486700"},
       {"name":null,"center":[8.455842,47.160325],"radiusM":75.1,"source":"osm","ref":"way/148318182"},
-      {"name":null,"center":[8.450658,47.189675],"radiusM":64.8,"source":"osm","ref":"way/1016416416"}
+      {"name":null,"center":[8.450658,47.189675],"radiusM":64.8,"source":"osm","ref":"way/1016416416"},
+      {"name":"Lorzenpark","center":[8.455181,47.190401],"radiusM":43.2,"source":"osm","ref":"way/177378957"},
+      {"name":null,"center":[8.448961,47.188561],"radiusM":50.9,"source":"osm","ref":"way/1016380538"},
+      {"name":null,"center":[8.444152,47.1714],"radiusM":63.6,"source":"osm","ref":"way/1322721458"}
     ],
     "gn-2661265": [
-      {"name":"Parc des Bastions","center":[6.146194,46.198856],"radiusM":64.7,"source":"osm","ref":"way/5073078"},
       {"name":null,"center":[6.162537,46.179865],"radiusM":80.9,"source":"osm","ref":"way/133002636"},
       {"name":null,"center":[6.16552,46.186861],"radiusM":78,"source":"osm","ref":"relation/1669687"},
       {"name":null,"center":[6.150367,46.174889],"radiusM":38.5,"source":"osm","ref":"way/133428513"},
-      {"name":"Plaine de Plainpalais","center":[6.140796,46.197609],"radiusM":59,"source":"osm","ref":"way/792850727"},
       {"name":"Parc de la Butte","center":[6.11882,46.166133],"radiusM":43.5,"source":"osm","ref":"way/131691474"},
       {"name":null,"center":[6.134991,46.162961],"radiusM":44.5,"source":"osm","ref":"way/133841490"},
-      {"name":null,"center":[6.157958,46.199316],"radiusM":33.1,"source":"osm","ref":"way/78299439"}
+      {"name":null,"center":[6.16493,46.182655],"radiusM":37.3,"source":"osm","ref":"way/133002631"},
+      {"name":"Parc de la Mairie-de-Lancy","center":[6.122855,46.184309],"radiusM":40.2,"source":"osm","ref":"way/82565689"},
+      {"name":null,"center":[6.128247,46.165415],"radiusM":49.5,"source":"osm","ref":"way/240737165"},
+      {"name":null,"center":[6.165362,46.180885],"radiusM":43.1,"source":"osm","ref":"way/133002650"},
+      {"name":null,"center":[6.15448,46.165542],"radiusM":33.5,"source":"osm","ref":"way/243606155"}
     ],
     "gn-2661321": [
       {"name":null,"center":[7.6281,47.069877],"radiusM":219.4,"source":"osm","ref":"relation/16113548"},
@@ -644,7 +693,9 @@
       {"name":"Elfenau","center":[7.465962,46.932177],"radiusM":39.6,"source":"osm","ref":"way/261143425"},
       {"name":null,"center":[7.44408,46.934445],"radiusM":34.3,"source":"osm","ref":"relation/402031"},
       {"name":null,"center":[7.458908,46.946426],"radiusM":33.7,"source":"osm","ref":"way/44316721"},
-      {"name":"Eichholz","center":[7.456636,46.933747],"radiusM":41.4,"source":"osm","ref":"way/493906043"}
+      {"name":"Eichholz","center":[7.456636,46.933747],"radiusM":41.4,"source":"osm","ref":"way/493906043"},
+      {"name":"Rosengarten","center":[7.460242,46.951562],"radiusM":31.6,"source":"osm","ref":"way/306594673"},
+      {"name":null,"center":[7.459552,46.928328],"radiusM":33.8,"source":"osm","ref":"relation/20665184"}
     ],
     "gn-2661567": [
       {"name":null,"center":[9.046951,46.176765],"radiusM":57.6,"source":"osm","ref":"way/223522464"},
@@ -662,17 +713,24 @@
       {"name":"Kannenfeldpark","center":[7.570766,47.566202],"radiusM":88.2,"source":"osm","ref":"relation/17906991"},
       {"name":"Margarethenpark","center":[7.585614,47.540983],"radiusM":30.9,"source":"osm","ref":"way/1156201813"},
       {"name":"Tierpark Lange Erlen","center":[7.609757,47.574193],"radiusM":36.1,"source":"osm","ref":"way/26524771"},
-      {"name":"Schützenmattpark","center":[7.575327,47.552865],"radiusM":60.7,"source":"osm","ref":"way/24511697"}
+      {"name":"Schützenmattpark","center":[7.575327,47.552865],"radiusM":60.7,"source":"osm","ref":"way/24511697"},
+      {"name":"Erlenmattpark","center":[7.600529,47.57249],"radiusM":38.2,"source":"osm","ref":"way/164212624"},
+      {"name":"Landschaftspark Gellertgut","center":[7.613529,47.552649],"radiusM":54.2,"source":"osm","ref":"way/51920158"},
+      {"name":"St. Johanns-Park","center":[7.58203,47.567725],"radiusM":36.5,"source":"osm","ref":"way/147699871"},
+      {"name":null,"center":[7.564317,47.534037],"radiusM":28.7,"source":"osm","ref":"way/435996467"},
+      {"name":"Horburgpark","center":[7.593129,47.573272],"radiusM":38.9,"source":"osm","ref":"way/14336039"},
+      {"name":null,"center":[7.56514,47.54309],"radiusM":28.1,"source":"osm","ref":"way/433057940"}
     ],
     "gn-2661646": [
       {"name":null,"center":[8.323811,47.484564],"radiusM":54.3,"source":"osm","ref":"way/89212621"},
       {"name":null,"center":[8.298493,47.476996],"radiusM":48.2,"source":"osm","ref":"way/141119299"},
       {"name":"Kurpark","center":[8.311239,47.47938],"radiusM":37.3,"source":"osm","ref":"way/50397148"},
       {"name":"Schwimmbad Baden","center":[8.310477,47.466219],"radiusM":29.7,"source":"osm","ref":"way/24645505"},
-      {"name":null,"center":[8.317474,47.456935],"radiusM":57.7,"source":"osm","ref":"way/53395670"},
       {"name":null,"center":[8.315062,47.471564],"radiusM":52.6,"source":"osm","ref":"way/115828031"},
       {"name":"Villa Boveri Park","center":[8.308947,47.470199],"radiusM":52.4,"source":"osm","ref":"way/34506988"},
-      {"name":null,"center":[8.277976,47.481794],"radiusM":30,"source":"osm","ref":"way/166530635"}
+      {"name":null,"center":[8.277976,47.481794],"radiusM":30,"source":"osm","ref":"way/166530635"},
+      {"name":null,"center":[8.282634,47.457477],"radiusM":29.8,"source":"osm","ref":"way/118004198"},
+      {"name":null,"center":[8.300777,47.474477],"radiusM":33,"source":"osm","ref":"way/118003881"}
     ],
     "gn-2661653": [
       {"name":null,"center":[8.544475,47.197144],"radiusM":99.6,"source":"osm","ref":"way/446589452"},
@@ -680,7 +738,11 @@
       {"name":null,"center":[8.541115,47.181905],"radiusM":87.4,"source":"osm","ref":"way/446601216"},
       {"name":null,"center":[8.536524,47.188976],"radiusM":80.6,"source":"osm","ref":"way/446590700"},
       {"name":null,"center":[8.55139,47.183899],"radiusM":75.4,"source":"osm","ref":"way/441548003"},
-      {"name":null,"center":[8.537295,47.215628],"radiusM":91.1,"source":"osm","ref":"way/447606547"}
+      {"name":null,"center":[8.537295,47.215628],"radiusM":91.1,"source":"osm","ref":"way/447606547"},
+      {"name":null,"center":[8.531102,47.209013],"radiusM":44.7,"source":"osm","ref":"way/446584010"},
+      {"name":null,"center":[8.539206,47.181009],"radiusM":54.3,"source":"osm","ref":"way/446601220"},
+      {"name":null,"center":[8.526885,47.187945],"radiusM":73.8,"source":"osm","ref":"way/1442979438"},
+      {"name":null,"center":[8.53903,47.208531],"radiusM":68.6,"source":"osm","ref":"way/446540574"}
     ],
     "gn-2661810": [
       {"name":null,"center":[7.549027,47.530025],"radiusM":110.1,"source":"osm","ref":"way/961260110"},
@@ -739,7 +801,8 @@
       {"name":"Büelpark","center":[8.729378,47.493257],"radiusM":32.7,"source":"osm","ref":"way/22716175"},
       {"name":null,"center":[8.702071,47.499334],"radiusM":46.6,"source":"osm","ref":"way/84427428"},
       {"name":null,"center":[8.699407,47.50124],"radiusM":51.4,"source":"osm","ref":"way/63067850"},
-      {"name":null,"center":[8.747951,47.484269],"radiusM":42.7,"source":"osm","ref":"way/132579557"}
+      {"name":null,"center":[8.694566,47.480222],"radiusM":31.1,"source":"osm","ref":"way/79233211"},
+      {"name":null,"center":[8.686872,47.495575],"radiusM":45.6,"source":"osm","ref":"relation/17409320"}
     ],
     "gn-6295531": [
       {"name":null,"center":[8.773418,47.460974],"radiusM":129.1,"source":"osm","ref":"way/99906503"},
@@ -749,9 +812,9 @@
       {"name":null,"center":[8.766419,47.466497],"radiusM":74.2,"source":"osm","ref":"way/99906487"},
       {"name":null,"center":[8.764514,47.457266],"radiusM":65,"source":"osm","ref":"way/98943317"},
       {"name":null,"center":[8.787529,47.471685],"radiusM":81.2,"source":"osm","ref":"way/99355646"},
-      {"name":null,"center":[8.797913,47.471304],"radiusM":39.7,"source":"osm","ref":"way/346628444"},
       {"name":null,"center":[8.79213,47.4701],"radiusM":45.4,"source":"osm","ref":"way/101625893"},
-      {"name":null,"center":[8.783471,47.470757],"radiusM":74.3,"source":"osm","ref":"way/99570901"}
+      {"name":null,"center":[8.783471,47.470757],"radiusM":74.3,"source":"osm","ref":"way/99570901"},
+      {"name":null,"center":[8.781697,47.464871],"radiusM":41.2,"source":"osm","ref":"way/100088909"}
     ],
     "gn-6698588": [
       {"name":"Goetheanum","center":[7.622646,47.486353],"radiusM":42,"source":"osm","ref":"way/828492990"},

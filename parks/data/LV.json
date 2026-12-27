@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "LV",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -52,15 +52,15 @@
     ],
     "gn-456172": [
       {"name":null,"center":[24.062641,57.004027],"radiusM":185.5,"source":"osm","ref":"way/636106333"},
-      {"name":"Uzvaras parks (way/23903974)","center":[24.084072,56.94236],"radiusM":60.4,"source":"osm","ref":"way/23903974"},
+      {"name":"Uzvaras parks","center":[24.084072,56.94236],"radiusM":60.4,"source":"osm","ref":"way/23903974"},
       {"name":"Anniņmuižas mežaparks","center":[24.013659,56.95802],"radiusM":36.2,"source":"osm","ref":"relation/18372007"},
       {"name":"Rīgas Lielie kapi","center":[24.143956,56.97124],"radiusM":156.4,"source":"osm","ref":"way/38067795"},
       {"name":"Bišumuižas parks","center":[24.138168,56.91308],"radiusM":77.2,"source":"osm","ref":"way/636290905"},
       {"name":"LU Botāniskais Dārzs","center":[24.061003,56.95033],"radiusM":93.4,"source":"osm","ref":"way/118956831"},
       {"name":"Kronvalda parks","center":[24.106258,56.956897],"radiusM":52.5,"source":"osm","ref":"way/4394233"},
-      {"name":"Dabas liegums „Krēmeri”","center":[24.081587,57.002819],"radiusM":63.9,"source":"osm","ref":"way/667433255"},
       {"name":"Lucavsalas atpūtas zona","center":[24.11125,56.92975],"radiusM":47.6,"source":"osm","ref":"way/219735640"},
-      {"name":"Māras dārzs","center":[24.077912,56.928337],"radiusM":45.2,"source":"osm","ref":"way/41213127"}
+      {"name":"Māras dārzs","center":[24.077912,56.928337],"radiusM":45.2,"source":"osm","ref":"way/41213127"},
+      {"name":null,"center":[24.010677,56.923381],"radiusM":58.7,"source":"osm","ref":"way/218923553"}
     ],
     "gn-456202": [
       {"name":"Vipingas meža parks","center":[27.36213,56.506894],"radiusM":78,"source":"osm","ref":"way/346470895"},
@@ -75,7 +75,6 @@
       {"name":null,"center":[27.316899,56.501406],"radiusM":29.5,"source":"osm","ref":"way/793486155"}
     ],
     "gn-457065": [
-      {"name":"Dabas parks „Ogres Zilie kalni”","center":[24.574361,56.836583],"radiusM":84.7,"source":"osm","ref":"relation/11912489"},
       {"name":"Dendroloģiskais parks Lazdukalni","center":[24.635469,56.802807],"radiusM":67.5,"source":"osm","ref":"way/40286483"},
       {"name":null,"center":[24.590486,56.814666],"radiusM":30.6,"source":"osm","ref":"relation/14649154"},
       {"name":null,"center":[24.644476,56.811676],"radiusM":40,"source":"osm","ref":"way/40484357"},
@@ -94,8 +93,8 @@
       {"name":null,"center":[21.018362,56.485966],"radiusM":44.2,"source":"osm","ref":"way/252978861"}
     ],
     "gn-459201": [
-      {"name":null,"center":[23.780009,56.965306],"radiusM":112.2,"source":"osm","ref":"way/993351888"},
-      {"name":null,"center":[23.784686,56.961776],"radiusM":63.6,"source":"osm","ref":"way/993351887"},
+      {"name":null,"center":[23.77993,56.965205],"radiusM":108,"source":"osm","ref":"way/993351888"},
+      {"name":null,"center":[23.784504,56.961836],"radiusM":60.6,"source":"osm","ref":"way/993351887"},
       {"name":"Dabas liegums \"Lielupes grīvas pļavas\" (way/37285186)","center":[23.778479,56.95445],"radiusM":52.5,"source":"osm","ref":"way/37285186"},
       {"name":"Dabas liegums \"Lielupes grīvas pļavas\" (way/37285185)","center":[23.77714,56.951094],"radiusM":50.8,"source":"osm","ref":"way/37285185"},
       {"name":null,"center":[23.760538,56.966498],"radiusM":30.2,"source":"osm","ref":"way/204549288"},
@@ -103,14 +102,14 @@
       {"name":null,"center":[23.788914,56.974402],"radiusM":28.2,"source":"osm","ref":"way/1304666774"}
     ],
     "gn-459279": [
-      {"name":"dabas liegums „Lielupes palienes pļavas”","center":[23.747229,56.641182],"radiusM":211.8,"source":"osm","ref":"relation/9375167"},
+      {"name":"dabas liegums „Lielupes palienes pļavas”","center":[23.744759,56.63926],"radiusM":107.5,"source":"osm","ref":"relation/9375167"},
       {"name":"Grēbnera parks","center":[23.713874,56.63756],"radiusM":58.7,"source":"osm","ref":"way/138226262"},
       {"name":"Stacijas parks","center":[23.730083,56.642063],"radiusM":65.9,"source":"osm","ref":"way/126509089"},
       {"name":"Raiņa parks","center":[23.72374,56.647839],"radiusM":61.9,"source":"osm","ref":"way/98977311"},
       {"name":null,"center":[23.718504,56.640864],"radiusM":62.6,"source":"osm","ref":"way/791099373"},
       {"name":"Alunāna parks","center":[23.725401,56.644117],"radiusM":54.2,"source":"osm","ref":"way/193467430"},
-      {"name":"Pils parks","center":[23.732998,56.654541],"radiusM":32,"source":"osm","ref":"relation/20382576"},
       {"name":"Svētbirze","center":[23.740036,56.660974],"radiusM":36.5,"source":"osm","ref":"way/123080915"},
+      {"name":"Pils parks","center":[23.732998,56.654543],"radiusM":31.9,"source":"osm","ref":"relation/20382576"},
       {"name":null,"center":[23.721716,56.653981],"radiusM":46.9,"source":"osm","ref":"way/110378203"},
       {"name":null,"center":[23.737607,56.64789],"radiusM":33.9,"source":"osm","ref":"way/1052434926"}
     ],

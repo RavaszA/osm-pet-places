@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "UA",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -22,7 +22,8 @@
       {"name":null,"center":[30.363839,50.408193],"radiusM":31.8,"source":"osm","ref":"way/824307137"},
       {"name":null,"center":[30.354402,50.426866],"radiusM":37.5,"source":"osm","ref":"way/311319642"},
       {"name":null,"center":[30.368631,50.405041],"radiusM":33.7,"source":"osm","ref":"way/824307147"},
-      {"name":null,"center":[30.366507,50.407391],"radiusM":32.4,"source":"osm","ref":"way/824307138"}
+      {"name":null,"center":[30.366507,50.407391],"radiusM":32.4,"source":"osm","ref":"way/824307138"},
+      {"name":null,"center":[30.381225,50.411087],"radiusM":38.2,"source":"osm","ref":"way/824657193"}
     ],
     "gn-13589474": [
       {"name":"Ботанічний сад імені Миколи Гришка","center":[30.562255,50.407866],"radiusM":68.8,"source":"osm","ref":"relation/13422106"},
@@ -59,7 +60,7 @@
       {"name":"Сквер декоративного садівництва","center":[32.014876,49.667419],"radiusM":39,"source":"osm","ref":"way/955072430"}
     ],
     "gn-686896": [
-      {"name":"Національний природний парк «Північне Поділля»","center":[24.895114,49.820704],"radiusM":70.9,"source":"osm","ref":"relation/6438671"},
+      {"name":"Національний природний парк «Північне Поділля»","center":[24.882139,49.826299],"radiusM":39.6,"source":"osm","ref":"relation/6438671"},
       {"name":"Міський парк «Здоров'я»","center":[24.899674,49.794984],"radiusM":63,"source":"osm","ref":"way/423487251"},
       {"name":null,"center":[24.905126,49.802903],"radiusM":41.1,"source":"osm","ref":"relation/12224880"}
     ],
@@ -72,23 +73,23 @@
     "gn-686967": [
       {"name":null,"center":[28.712065,50.275136],"radiusM":100.1,"source":"osm","ref":"relation/15568043"},
       {"name":"Шодуарівський парк","center":[28.662926,50.245057],"radiusM":38.2,"source":"osm","ref":"relation/15540753"},
-      {"name":null,"center":[28.651239,50.277667],"radiusM":106.5,"source":"osm","ref":"way/366480580"},
-      {"name":null,"center":[28.674441,50.285724],"radiusM":49,"source":"osm","ref":"way/463779601"},
+      {"name":null,"center":[28.651296,50.277687],"radiusM":104.5,"source":"osm","ref":"way/366480580"},
+      {"name":null,"center":[28.67434,50.285937],"radiusM":33.5,"source":"osm","ref":"way/463779601"},
       {"name":null,"center":[28.624046,50.271984],"radiusM":142.3,"source":"osm","ref":"way/446425847"},
       {"name":"Ботанічний сад Житомирського національного агроекологічного університету","center":[28.696374,50.252146],"radiusM":65.5,"source":"osm","ref":"way/335356326"},
-      {"name":null,"center":[28.642429,50.289136],"radiusM":64.6,"source":"osm","ref":"way/452540491"},
+      {"name":null,"center":[28.64077,50.289971],"radiusM":58.1,"source":"osm","ref":"way/452540491"},
       {"name":null,"center":[28.714519,50.281235],"radiusM":50.3,"source":"osm","ref":"relation/11817014"},
-      {"name":null,"center":[28.6441,50.2909],"radiusM":85.4,"source":"osm","ref":"way/453416871"},
+      {"name":null,"center":[28.644095,50.291271],"radiusM":44.3,"source":"osm","ref":"way/453416871"},
       {"name":null,"center":[28.630644,50.275396],"radiusM":39.8,"source":"osm","ref":"way/446425834"}
     ],
     "gn-687116": [
       {"name":"Парк культури та відпочинку ім. Горького","center":[28.113122,49.024179],"radiusM":120.1,"source":"osm","ref":"way/106905306"},
-      {"name":null,"center":[28.113031,49.020989],"radiusM":54.2,"source":"osm","ref":"way/203267454"}
+      {"name":null,"center":[28.113031,49.021058],"radiusM":47.1,"source":"osm","ref":"way/203267454"}
     ],
     "gn-687196": [
       {"name":"Дитячий парк","center":[33.504959,48.336211],"radiusM":145.1,"source":"osm","ref":"way/423667597"},
       {"name":"Парк Слави","center":[33.501527,48.345076],"radiusM":131.5,"source":"osm","ref":"way/213590095"},
-      {"name":null,"center":[33.515832,48.331298],"radiusM":41.9,"source":"osm","ref":"relation/6314680"},
+      {"name":null,"center":[33.512311,48.333488],"radiusM":37.9,"source":"osm","ref":"relation/6314680"},
       {"name":null,"center":[33.485585,48.323592],"radiusM":93.1,"source":"osm","ref":"way/332218583"},
       {"name":null,"center":[33.477671,48.331771],"radiusM":86.3,"source":"osm","ref":"way/424573789"},
       {"name":null,"center":[33.479152,48.342045],"radiusM":66.1,"source":"osm","ref":"way/425069704"},
@@ -187,12 +188,12 @@
       {"name":null,"center":[23.063197,48.127801],"radiusM":35.1,"source":"osm","ref":"way/1131310957"},
       {"name":"Розарій в дворі зеленгоспу","center":[23.012498,48.137279],"radiusM":34.1,"source":"osm","ref":"way/1127387806"},
       {"name":null,"center":[23.006619,48.144094],"radiusM":42.8,"source":"osm","ref":"way/1426911123"},
-      {"name":null,"center":[23.055145,48.14024],"radiusM":30.1,"source":"osm","ref":"way/1105119110"}
+      {"name":null,"center":[23.055145,48.14024],"radiusM":30.1,"source":"osm","ref":"way/1105119110"},
+      {"name":null,"center":[23.018916,48.157067],"radiusM":30.7,"source":"osm","ref":"way/1426874062"}
     ],
     "gn-688860": [
       {"name":null,"center":[31.340064,47.548981],"radiusM":99.6,"source":"osm","ref":"way/1131711614"},
       {"name":"Парк Січової слави","center":[31.333244,47.567815],"radiusM":60.9,"source":"osm","ref":"way/129022750"},
-      {"name":null,"center":[31.327034,47.561881],"radiusM":30.2,"source":"osm","ref":"way/1133747385"},
       {"name":null,"center":[31.335861,47.562875],"radiusM":32.1,"source":"osm","ref":"way/129032198"},
       {"name":"Парк будиноку культури","center":[31.336145,47.561284],"radiusM":29.3,"source":"osm","ref":"way/1075862379"}
     ],
@@ -230,18 +231,21 @@
     ],
     "gn-689378": [
       {"name":null,"center":[24.322341,50.83808],"radiusM":85.5,"source":"osm","ref":"relation/3283388"},
-      {"name":"Слов'янський парк","center":[24.316303,50.841334],"radiusM":72.2,"source":"osm","ref":"relation/2003960"},
-      {"name":null,"center":[24.309936,50.840579],"radiusM":121.9,"source":"osm","ref":"relation/9849556"},
+      {"name":"Слов'янський парк","center":[24.316503,50.841423],"radiusM":67.7,"source":"osm","ref":"relation/2003960"},
+      {"name":null,"center":[24.309764,50.840429],"radiusM":116.5,"source":"osm","ref":"relation/9849556"},
       {"name":null,"center":[24.317296,50.85099],"radiusM":62.1,"source":"osm","ref":"relation/3274651"},
       {"name":null,"center":[24.319336,50.859524],"radiusM":45.5,"source":"osm","ref":"relation/2145780"},
       {"name":null,"center":[24.297092,50.854367],"radiusM":54.9,"source":"osm","ref":"relation/3652323"},
       {"name":"Військовий парк","center":[24.326914,50.864809],"radiusM":33.4,"source":"osm","ref":"way/484738426"}
     ],
     "gn-689487": [
-      {"name":null,"center":[30.358238,50.368889],"radiusM":36,"source":"osm","ref":"relation/11994594"},
+      {"name":null,"center":[30.358312,50.368908],"radiusM":32,"source":"osm","ref":"relation/11994594"},
       {"name":"Центральний парк","center":[30.374459,50.393216],"radiusM":71,"source":"osm","ref":"way/370546954"},
       {"name":"Парк ім. Андрія Шевченка","center":[30.374818,50.370402],"radiusM":53.6,"source":"osm","ref":"relation/11866964"},
-      {"name":null,"center":[30.37065,50.396599],"radiusM":31.7,"source":"osm","ref":"way/1032029849"}
+      {"name":null,"center":[30.37065,50.396599],"radiusM":31.7,"source":"osm","ref":"way/1032029849"},
+      {"name":null,"center":[30.367747,50.396051],"radiusM":37.2,"source":"osm","ref":"way/332739603"},
+      {"name":"Квітковий сад «Камелія»","center":[30.392726,50.385465],"radiusM":47.2,"source":"osm","ref":"way/881976145"},
+      {"name":"Майданчик для вигулювання песиків","center":[30.383363,50.400402],"radiusM":33.1,"source":"osm","ref":"way/1238349497"}
     ],
     "gn-689558": [
       {"name":"Центральний парк ім. М. Леонтовича","center":[28.455229,49.237041],"radiusM":49.3,"source":"osm","ref":"way/30175930"},
@@ -249,14 +253,14 @@
       {"name":null,"center":[28.490924,49.258847],"radiusM":172,"source":"osm","ref":"way/1058609833"},
       {"name":null,"center":[28.500389,49.260972],"radiusM":124.9,"source":"osm","ref":"way/1058609834"},
       {"name":null,"center":[28.527269,49.255273],"radiusM":62.8,"source":"osm","ref":"way/1058609831"},
-      {"name":null,"center":[28.526878,49.256966],"radiusM":100.2,"source":"osm","ref":"way/1058609813"},
-      {"name":null,"center":[28.538823,49.240832],"radiusM":148,"source":"osm","ref":"way/1058613007"},
+      {"name":null,"center":[28.530468,49.256374],"radiusM":88,"source":"osm","ref":"way/1058609813"},
+      {"name":null,"center":[28.538718,49.24074],"radiusM":143.5,"source":"osm","ref":"way/1058613007"},
       {"name":null,"center":[28.456691,49.219275],"radiusM":81.7,"source":"osm","ref":"way/104639337"},
       {"name":"Подільський зоопарк","center":[28.474861,49.272276],"radiusM":65.5,"source":"osm","ref":"relation/5320662"},
       {"name":"Парк Бригантина","center":[28.472468,49.240736],"radiusM":30.7,"source":"osm","ref":"way/34598598"}
     ],
     "gn-689564": [
-      {"name":null,"center":[24.131224,49.830928],"radiusM":59.6,"source":"osm","ref":"way/363098261"},
+      {"name":null,"center":[24.128715,49.829645],"radiusM":59.2,"source":"osm","ref":"way/363098261"},
       {"name":null,"center":[24.151907,49.801657],"radiusM":41.5,"source":"osm","ref":"way/366643047"},
       {"name":"Palmira Resort","center":[24.169091,49.815995],"radiusM":44.3,"source":"osm","ref":"relation/21054301"},
       {"name":null,"center":[24.144444,49.819104],"radiusM":44.4,"source":"osm","ref":"way/751663211"},
@@ -306,7 +310,8 @@
       {"name":null,"center":[30.198147,48.741717],"radiusM":78.3,"source":"osm","ref":"way/1466109377"},
       {"name":null,"center":[30.212227,48.768423],"radiusM":75.1,"source":"osm","ref":"way/289369347"},
       {"name":"Хащі","center":[30.21788,48.739715],"radiusM":32.2,"source":"osm","ref":"way/1088793236"},
-      {"name":null,"center":[30.227983,48.763133],"radiusM":29.2,"source":"osm","ref":"relation/5412412"}
+      {"name":null,"center":[30.227983,48.763133],"radiusM":29.2,"source":"osm","ref":"relation/5412412"},
+      {"name":"Парк імені Черняховського","center":[30.22856,48.75311],"radiusM":35.3,"source":"osm","ref":"way/330340682"}
     ],
     "gn-691016": [
       {"name":null,"center":[28.867615,48.675027],"radiusM":61.4,"source":"osm","ref":"way/132815544"},
@@ -340,7 +345,7 @@
     ],
     "gn-691469": [
       {"name":"Військова база \"Токмак\"","center":[35.703109,47.276699],"radiusM":139.7,"source":"osm","ref":"way/450742018"},
-      {"name":"Чапаєва парк","center":[35.695042,47.253708],"radiusM":74.1,"source":"osm","ref":"relation/6265182"},
+      {"name":"Чапаєва парк","center":[35.695042,47.253707],"radiusM":74.2,"source":"osm","ref":"relation/6265182"},
       {"name":"Кірова парк","center":[35.701568,47.249014],"radiusM":75.7,"source":"osm","ref":"way/308869368"},
       {"name":null,"center":[35.710782,47.255321],"radiusM":32.1,"source":"osm","ref":"way/317361112"}
     ],
@@ -356,7 +361,7 @@
       {"name":null,"center":[25.605299,49.530458],"radiusM":33.7,"source":"osm","ref":"way/248047771"}
     ],
     "gn-691999": [
-      {"name":null,"center":[38.465838,48.923783],"radiusM":255.4,"source":"osm","ref":"way/1066572025"},
+      {"name":null,"center":[38.464003,48.926193],"radiusM":165.7,"source":"osm","ref":"way/1066572025"},
       {"name":"55","center":[38.496785,48.942347],"radiusM":49.1,"source":"osm","ref":"way/35604530"},
       {"name":null,"center":[38.513524,48.937318],"radiusM":47.8,"source":"osm","ref":"way/112792516"},
       {"name":"49А","center":[38.494985,48.945385],"radiusM":49.3,"source":"osm","ref":"way/119299120"},
@@ -368,8 +373,8 @@
       {"name":null,"center":[38.500925,48.935027],"radiusM":35.7,"source":"osm","ref":"way/112969776"}
     ],
     "gn-692087": [
-      {"name":"Парк ім. Т.Г. Шевченка","center":[33.23688,49.05488],"radiusM":283.8,"source":"osm","ref":"way/219361738"},
-      {"name":null,"center":[33.248782,49.071053],"radiusM":126,"source":"osm","ref":"way/329820055"},
+      {"name":"Парк ім. Т.Г. Шевченка","center":[33.237191,49.054856],"radiusM":266.3,"source":"osm","ref":"way/219361738"},
+      {"name":null,"center":[33.247826,49.069525],"radiusM":123.5,"source":"osm","ref":"way/329820055"},
       {"name":null,"center":[33.244687,49.066775],"radiusM":56.6,"source":"osm","ref":"way/329813309"},
       {"name":null,"center":[33.218929,49.052841],"radiusM":35.6,"source":"osm","ref":"way/287696730"},
       {"name":null,"center":[33.244765,49.063828],"radiusM":55.9,"source":"osm","ref":"way/220540348"},
@@ -397,7 +402,7 @@
     ],
     "gn-692194": [
       {"name":"Міський парк культури та відпочинку ім. Кожедуба","center":[34.800234,50.900537],"radiusM":56,"source":"osm","ref":"relation/6640755"},
-      {"name":null,"center":[34.83551,50.90503],"radiusM":82,"source":"osm","ref":"relation/6032457"},
+      {"name":null,"center":[34.835515,50.905041],"radiusM":80.7,"source":"osm","ref":"relation/6032457"},
       {"name":"Парк-пам'ятка садово-паркового мистецтва \"Веретенівський\"","center":[34.754762,50.941799],"radiusM":70.2,"source":"osm","ref":"way/965166511"},
       {"name":"Дитячий парк \"Казка\"","center":[34.80994,50.914538],"radiusM":58.6,"source":"osm","ref":"relation/3404896"},
       {"name":null,"center":[34.80182,50.897254],"radiusM":36.1,"source":"osm","ref":"relation/9725290"},
@@ -409,7 +414,7 @@
     ],
     "gn-692254": [],
     "gn-692315": [
-      {"name":"Заповедное урочище «Алчак-Кая»","center":[34.992906,44.834988],"radiusM":314.1,"source":"osm","ref":"relation/8416605"},
+      {"name":"Заповедное урочище «Алчак-Кая»","center":[34.992831,44.835033],"radiusM":306.7,"source":"osm","ref":"relation/8416605"},
       {"name":"Пансионат \"Крымская весна\"","center":[34.952355,44.841762],"radiusM":40,"source":"osm","ref":"relation/8441546"},
       {"name":null,"center":[34.990236,44.8612],"radiusM":57.3,"source":"osm","ref":"way/322759519"},
       {"name":"База отдыха \"Долина Роз\"","center":[34.960032,44.869384],"radiusM":50.8,"source":"osm","ref":"way/556552601"},
@@ -454,14 +459,14 @@
       {"name":null,"center":[38.760974,48.045015],"radiusM":43,"source":"osm","ref":"way/1159670644"}
     ],
     "gn-693457": [
-      {"name":null,"center":[31.906483,49.25106],"radiusM":487.7,"source":"osm","ref":"way/125621141"},
+      {"name":null,"center":[31.906484,49.251073],"radiusM":487.7,"source":"osm","ref":"way/125621141"},
       {"name":null,"center":[31.890302,49.251692],"radiusM":398.1,"source":"osm","ref":"way/126023260"},
       {"name":"Смілянський міський парк культури і відпочинку","center":[31.886249,49.240359],"radiusM":35.7,"source":"osm","ref":"way/125618711"},
       {"name":null,"center":[31.880696,49.23904],"radiusM":60.7,"source":"osm","ref":"way/126027239"},
       {"name":"Дитячий табір \"Тимурівець\"","center":[31.897123,49.214911],"radiusM":41,"source":"osm","ref":"way/1012567663"}
     ],
     "gn-693468": [
-      {"name":"Орнiтологичний заказник Приозерний","center":[37.629037,48.864757],"radiusM":181.8,"source":"osm","ref":"way/938721674"},
+      {"name":"Орнiтологичний заказник Приозерний","center":[37.629729,48.866757],"radiusM":76,"source":"osm","ref":"way/938721674"},
       {"name":"Парк Шовковичний","center":[37.591877,48.853394],"radiusM":60.9,"source":"osm","ref":"relation/17162750"},
       {"name":"Парк \"Мечта\"","center":[37.596078,48.849188],"radiusM":32.5,"source":"osm","ref":"way/100640627"}
     ],
@@ -471,7 +476,7 @@
       {"name":null,"center":[26.859253,50.303178],"radiusM":86.8,"source":"osm","ref":"way/775392323"}
     ],
     "gn-693615": [
-      {"name":null,"center":[29.66743,49.724235],"radiusM":101.2,"source":"osm","ref":"way/381679280"},
+      {"name":null,"center":[29.667432,49.724236],"radiusM":101.3,"source":"osm","ref":"way/381679280"},
       {"name":"Парк культури","center":[29.658471,49.730501],"radiusM":38.6,"source":"osm","ref":"way/556341295"},
       {"name":null,"center":[29.664052,49.73131],"radiusM":32.8,"source":"osm","ref":"way/557624199"}
     ],
@@ -530,7 +535,7 @@
       {"name":null,"center":[33.547366,44.652778],"radiusM":88.8,"source":"osm","ref":"way/323831958"},
       {"name":null,"center":[33.572447,44.571502],"radiusM":63.2,"source":"osm","ref":"way/372471607"},
       {"name":null,"center":[33.558528,44.654084],"radiusM":90.4,"source":"osm","ref":"way/260060637"},
-      {"name":"парк Анны Ахматовой","center":[33.485049,44.60801],"radiusM":102,"source":"osm","ref":"way/300637729"},
+      {"name":"парк Анны Ахматовой","center":[33.485113,44.607911],"radiusM":97,"source":"osm","ref":"way/300637729"},
       {"name":null,"center":[33.568833,44.641015],"radiusM":82.6,"source":"osm","ref":"way/772237007"}
     ],
     "gn-694677": [
@@ -540,7 +545,6 @@
       {"name":null,"center":[37.300827,48.141322],"radiusM":58.4,"source":"osm","ref":"way/81148278"}
     ],
     "gn-694792": [
-      {"name":null,"center":[26.576392,51.334641],"radiusM":107.2,"source":"osm","ref":"way/1041427152"},
       {"name":"Залізничник","center":[26.606598,51.337429],"radiusM":46.3,"source":"osm","ref":"way/226295710"},
       {"name":"Комплексна пам'ятка природи «Сарненський дендропарк»","center":[26.596964,51.353589],"radiusM":45.2,"source":"osm","ref":"way/1594082352"}
     ],
@@ -556,7 +560,7 @@
       {"name":null,"center":[33.590912,45.128784],"radiusM":91.9,"source":"osm","ref":"way/435218866"},
       {"name":"Аквакомплекс Саксония","center":[33.591986,45.127537],"radiusM":29.2,"source":"osm","ref":"way/438910804"},
       {"name":null,"center":[33.583513,45.13001],"radiusM":33.3,"source":"osm","ref":"way/679123347"},
-      {"name":null,"center":[33.608905,45.122148],"radiusM":30.9,"source":"osm","ref":"way/683433040"}
+      {"name":null,"center":[33.608904,45.122154],"radiusM":30.3,"source":"osm","ref":"way/683433040"}
     ],
     "gn-695274": [
       {"name":"Парк культури та відпочинку","center":[38.371396,49.02284],"radiusM":166.3,"source":"osm","ref":"way/234018947"},
@@ -604,14 +608,15 @@
       {"name":null,"center":[24.180765,48.056143],"radiusM":65.5,"source":"osm","ref":"relation/8890180"},
       {"name":null,"center":[24.210137,48.072184],"radiusM":75.6,"source":"osm","ref":"relation/8928367"},
       {"name":null,"center":[24.196159,48.063706],"radiusM":70.9,"source":"osm","ref":"way/642283751"},
-      {"name":"Плай","center":[24.218624,48.075617],"radiusM":64.8,"source":"osm","ref":"relation/8673599"}
+      {"name":"Плай","center":[24.218624,48.075617],"radiusM":64.8,"source":"osm","ref":"relation/8673599"},
+      {"name":null,"center":[24.22524,48.070306],"radiusM":72.7,"source":"osm","ref":"relation/8928457"}
     ],
     "gn-695912": [],
     "gn-695965": [
       {"name":"Міський парк воїнів АТО","center":[33.705033,48.405534],"radiusM":62.5,"source":"osm","ref":"way/286059197"},
       {"name":null,"center":[33.680492,48.420495],"radiusM":58.4,"source":"osm","ref":"way/984949085"},
       {"name":"Міський парк","center":[33.683811,48.423009],"radiusM":71.4,"source":"osm","ref":"way/415824405"},
-      {"name":null,"center":[33.694063,48.388094],"radiusM":48.6,"source":"osm","ref":"way/1059393558"},
+      {"name":null,"center":[33.694059,48.388088],"radiusM":48,"source":"osm","ref":"way/1059393558"},
       {"name":null,"center":[33.69027,48.389108],"radiusM":41.7,"source":"osm","ref":"way/1059393557"}
     ],
     "gn-696108": [
@@ -637,7 +642,7 @@
       {"name":null,"center":[34.577091,49.555763],"radiusM":38.6,"source":"osm","ref":"way/526661138"}
     ],
     "gn-696660": [
-      {"name":"Полонський парк","center":[27.519201,50.102811],"radiusM":121.4,"source":"osm","ref":"relation/7836515"},
+      {"name":"Полонський парк","center":[27.519199,50.102812],"radiusM":121.6,"source":"osm","ref":"relation/7836515"},
       {"name":null,"center":[27.538851,50.10721],"radiusM":49.6,"source":"osm","ref":"way/315342248"}
     ],
     "gn-696677": [
@@ -654,7 +659,7 @@
     ],
     "gn-697488": [
       {"name":null,"center":[36.118752,49.963424],"radiusM":101.2,"source":"osm","ref":"way/138915102"},
-      {"name":null,"center":[36.085586,49.965381],"radiusM":71.3,"source":"osm","ref":"way/314485119"},
+      {"name":null,"center":[36.085578,49.96538],"radiusM":71.2,"source":"osm","ref":"way/314485119"},
       {"name":null,"center":[36.11557,49.932794],"radiusM":109.5,"source":"osm","ref":"way/1594078547"},
       {"name":null,"center":[36.126397,49.968615],"radiusM":35.1,"source":"osm","ref":"way/188185848"},
       {"name":null,"center":[36.128966,49.964055],"radiusM":44,"source":"osm","ref":"way/233884430"}
@@ -666,7 +671,7 @@
       {"name":null,"center":[36.208475,49.394884],"radiusM":161.8,"source":"osm","ref":"way/783036542"},
       {"name":null,"center":[36.238642,49.365944],"radiusM":143,"source":"osm","ref":"way/782125616"},
       {"name":null,"center":[36.20927,49.378337],"radiusM":63.5,"source":"osm","ref":"way/750055605"},
-      {"name":null,"center":[36.247392,49.377167],"radiusM":78.1,"source":"osm","ref":"way/782125621"},
+      {"name":null,"center":[36.247059,49.376969],"radiusM":69,"source":"osm","ref":"way/782125621"},
       {"name":null,"center":[36.186279,49.367377],"radiusM":163.9,"source":"osm","ref":"way/738486176"},
       {"name":null,"center":[36.245384,49.3688],"radiusM":80.3,"source":"osm","ref":"way/782125618"},
       {"name":null,"center":[36.189775,49.384584],"radiusM":93.6,"source":"osm","ref":"way/750047142"}
@@ -738,14 +743,15 @@
       {"name":null,"center":[30.647912,46.500835],"radiusM":143,"source":"osm","ref":"way/420909063"},
       {"name":null,"center":[30.669039,46.510614],"radiusM":114.8,"source":"osm","ref":"way/612365526"},
       {"name":"Дюківський сад","center":[30.703315,46.481659],"radiusM":168.3,"source":"osm","ref":"way/28882777"},
-      {"name":"Савіцький парк","center":[30.69377,46.462202],"radiusM":154.4,"source":"osm","ref":"way/28882760"}
+      {"name":"Савіцький парк","center":[30.69377,46.462202],"radiusM":154.4,"source":"osm","ref":"way/28882760"},
+      {"name":"Гідропарк \"Лузанівка\"","center":[30.756157,46.549793],"radiusM":96.1,"source":"osm","ref":"way/389183502"}
     ],
     "gn-698782": [
       {"name":null,"center":[30.649196,50.128275],"radiusM":32.6,"source":"osm","ref":"way/200573846"}
     ],
     "gn-698874": [
       {"name":null,"center":[24.128032,49.469428],"radiusM":161.9,"source":"osm","ref":"way/342736888"},
-      {"name":null,"center":[24.123332,49.468403],"radiusM":87.1,"source":"osm","ref":"way/342730318"},
+      {"name":null,"center":[24.123344,49.468397],"radiusM":87,"source":"osm","ref":"way/342730318"},
       {"name":null,"center":[24.131778,49.47021],"radiusM":34.9,"source":"osm","ref":"way/343963508"},
       {"name":"Десант","center":[24.134766,49.476163],"radiusM":29.1,"source":"osm","ref":"way/521943022"}
     ],
@@ -753,7 +759,7 @@
       {"name":null,"center":[24.193833,50.725235],"radiusM":101.7,"source":"osm","ref":"relation/2568727"},
       {"name":"Міський парк культури та відпочинку","center":[24.168452,50.725335],"radiusM":85.1,"source":"osm","ref":"way/980147230"},
       {"name":null,"center":[24.142738,50.740069],"radiusM":60.3,"source":"osm","ref":"way/1537469892"},
-      {"name":null,"center":[24.134471,50.745775],"radiusM":52.6,"source":"osm","ref":"way/1539577515"},
+      {"name":null,"center":[24.13436,50.74581],"radiusM":44.3,"source":"osm","ref":"way/1539577515"},
       {"name":null,"center":[24.165807,50.724862],"radiusM":34.6,"source":"osm","ref":"way/1482045302"}
     ],
     "gn-699078": [
@@ -767,7 +773,7 @@
       {"name":null,"center":[27.62412,50.580942],"radiusM":228.7,"source":"osm","ref":"way/399734335"},
       {"name":null,"center":[27.635725,50.580648],"radiusM":143.7,"source":"osm","ref":"relation/1861355"},
       {"name":null,"center":[27.642573,50.594394],"radiusM":111,"source":"osm","ref":"way/344498939"},
-      {"name":"Парк Захисників України","center":[27.635638,50.593873],"radiusM":106.5,"source":"osm","ref":"way/399455497"},
+      {"name":"Парк Захисників України","center":[27.635735,50.593924],"radiusM":103.4,"source":"osm","ref":"way/399455497"},
       {"name":"Міський парк культури та відпочинку","center":[27.612944,50.590464],"radiusM":79.6,"source":"osm","ref":"way/841162300"}
     ],
     "gn-699753": [
@@ -817,13 +823,13 @@
       {"name":null,"center":[24.556257,48.631878],"radiusM":30.6,"source":"osm","ref":"way/319942653"}
     ],
     "gn-700569": [
-      {"name":null,"center":[32.053128,46.999517],"radiusM":304.9,"source":"osm","ref":"relation/19100771"},
+      {"name":null,"center":[32.053162,46.99947],"radiusM":303.1,"source":"osm","ref":"relation/19100771"},
       {"name":"парк Перемоги","center":[31.995935,46.988406],"radiusM":50.9,"source":"osm","ref":"relation/11319387"},
       {"name":null,"center":[32.061636,46.989193],"radiusM":272,"source":"osm","ref":"relation/19308775"},
-      {"name":"парк Ліски","center":[31.949121,46.952492],"radiusM":160.3,"source":"osm","ref":"way/184279365"},
+      {"name":"парк Ліски","center":[31.948877,46.952533],"radiusM":148.7,"source":"osm","ref":"way/184279365"},
       {"name":"Зоологічний парк","center":[32.037012,46.958928],"radiusM":71,"source":"osm","ref":"way/195139929"},
       {"name":null,"center":[32.017575,46.979477],"radiusM":109.3,"source":"osm","ref":"way/187634148"},
-      {"name":"Парк «Юність» (way/134705961)","center":[32.032089,46.943603],"radiusM":49.5,"source":"osm","ref":"way/134705961"},
+      {"name":"Парк «Юність»","center":[32.032089,46.943603],"radiusM":49.5,"source":"osm","ref":"way/134705961"},
       {"name":null,"center":[31.973604,46.97168],"radiusM":89.8,"source":"osm","ref":"way/1178724981"},
       {"name":null,"center":[32.030266,46.931356],"radiusM":35.1,"source":"osm","ref":"relation/16662638"},
       {"name":null,"center":[32.033923,46.953429],"radiusM":52.3,"source":"osm","ref":"way/693531118"}
@@ -852,12 +858,12 @@
     ],
     "gn-701075": [
       {"name":null,"center":[33.595284,49.977882],"radiusM":173.5,"source":"osm","ref":"way/231548084"},
-      {"name":null,"center":[33.579735,49.965975],"radiusM":95.9,"source":"osm","ref":"way/539730244"},
+      {"name":null,"center":[33.579732,49.96597],"radiusM":95.9,"source":"osm","ref":"way/539730244"},
       {"name":null,"center":[33.623844,49.970923],"radiusM":94.6,"source":"osm","ref":"way/538932866"},
-      {"name":null,"center":[33.58538,49.956459],"radiusM":66.5,"source":"osm","ref":"way/538491339"},
+      {"name":null,"center":[33.585528,49.956465],"radiusM":57.7,"source":"osm","ref":"way/538491339"},
       {"name":null,"center":[33.589527,49.954453],"radiusM":80.2,"source":"osm","ref":"relation/8866357"},
-      {"name":null,"center":[33.586997,49.954055],"radiusM":70,"source":"osm","ref":"way/538937465"},
-      {"name":null,"center":[33.585126,49.963459],"radiusM":62.2,"source":"osm","ref":"way/541834083"},
+      {"name":null,"center":[33.586966,49.953986],"radiusM":62.2,"source":"osm","ref":"way/538937465"},
+      {"name":null,"center":[33.584986,49.963532],"radiusM":59.8,"source":"osm","ref":"way/541834083"},
       {"name":null,"center":[33.622967,49.972975],"radiusM":46.4,"source":"osm","ref":"way/592062632"},
       {"name":"Парк Дружби","center":[33.602452,49.975485],"radiusM":50,"source":"osm","ref":"way/176483037"},
       {"name":"Парк Слави","center":[33.589736,49.968338],"radiusM":71.6,"source":"osm","ref":"way/222632401"}
@@ -878,7 +884,7 @@
       {"name":"Приморський парк","center":[37.51786,47.077693],"radiusM":52.1,"source":"osm","ref":"relation/6082046"},
       {"name":"Ювілейний парк імені Гурова","center":[37.56066,47.118633],"radiusM":79.6,"source":"osm","ref":"relation/9770843"},
       {"name":null,"center":[37.529634,47.083848],"radiusM":52.9,"source":"osm","ref":"relation/11855712"},
-      {"name":null,"center":[37.544605,47.082426],"radiusM":42.3,"source":"osm","ref":"way/549021912"},
+      {"name":null,"center":[37.544705,47.082536],"radiusM":35.5,"source":"osm","ref":"way/549021912"},
       {"name":null,"center":[37.505208,47.112576],"radiusM":108.1,"source":"osm","ref":"way/299960890"},
       {"name":null,"center":[37.529661,47.087638],"radiusM":58.6,"source":"osm","ref":"relation/5578276"},
       {"name":null,"center":[37.529669,47.093611],"radiusM":47.1,"source":"osm","ref":"way/314330532"},
@@ -892,7 +898,7 @@
       {"name":null,"center":[34.625936,47.630751],"radiusM":42.9,"source":"osm","ref":"way/355168802"}
     ],
     "gn-702116": [
-      {"name":"Парк ім. Миклухо-Маклая","center":[29.253055,50.767287],"radiusM":127.7,"source":"osm","ref":"relation/6743242"},
+      {"name":"Парк ім. Миклухо-Маклая","center":[29.253053,50.767289],"radiusM":127.6,"source":"osm","ref":"relation/6743242"},
       {"name":"Парк культури та відпочинку паперовиків","center":[29.238644,50.758232],"radiusM":39.1,"source":"osm","ref":"relation/7481426"}
     ],
     "gn-702320": [
@@ -904,7 +910,8 @@
       {"name":"парк Металургів","center":[37.939548,48.058499],"radiusM":52.6,"source":"osm","ref":"way/223255486"},
       {"name":null,"center":[37.975391,48.05622],"radiusM":73.7,"source":"osm","ref":"way/210837886"},
       {"name":null,"center":[37.904427,48.055845],"radiusM":64.9,"source":"osm","ref":"way/533787394"},
-      {"name":null,"center":[37.965255,48.050441],"radiusM":49.2,"source":"osm","ref":"way/171702927"}
+      {"name":null,"center":[37.965255,48.050441],"radiusM":49.2,"source":"osm","ref":"way/171702927"},
+      {"name":"Міський сквер Слави","center":[37.965012,48.047048],"radiusM":42.7,"source":"osm","ref":"way/119441531"}
     ],
     "gn-702417": [
       {"name":null,"center":[35.95633,49.946102],"radiusM":132.5,"source":"osm","ref":"way/172625555"}
@@ -925,22 +932,22 @@
       {"name":"Нижній Парк","center":[39.201744,48.40136],"radiusM":68.7,"source":"osm","ref":"way/598336759"}
     ],
     "gn-702569": [
-      {"name":null,"center":[25.355349,50.736017],"radiusM":127.7,"source":"osm","ref":"relation/11150633"},
-      {"name":null,"center":[25.307045,50.76558],"radiusM":226.2,"source":"osm","ref":"relation/10304649"},
-      {"name":null,"center":[25.324465,50.732332],"radiusM":155.4,"source":"osm","ref":"relation/11246347"},
+      {"name":null,"center":[25.355354,50.736027],"radiusM":127.3,"source":"osm","ref":"relation/11150633"},
+      {"name":null,"center":[25.30717,50.76549],"radiusM":219.3,"source":"osm","ref":"relation/10304649"},
+      {"name":null,"center":[25.326772,50.734961],"radiusM":129.3,"source":"osm","ref":"relation/11246347"},
       {"name":null,"center":[25.316156,50.771803],"radiusM":131.9,"source":"osm","ref":"relation/6002311"},
       {"name":null,"center":[25.393713,50.780368],"radiusM":195.2,"source":"osm","ref":"relation/13765494"},
-      {"name":null,"center":[25.302334,50.736702],"radiusM":60.7,"source":"osm","ref":"relation/11197430"},
       {"name":null,"center":[25.398202,50.747232],"radiusM":75.1,"source":"osm","ref":"relation/9815367"},
-      {"name":null,"center":[25.299794,50.766991],"radiusM":168.1,"source":"osm","ref":"way/746175870"},
+      {"name":null,"center":[25.29965,50.766954],"radiusM":157.9,"source":"osm","ref":"way/746175870"},
       {"name":null,"center":[25.396035,50.753016],"radiusM":90,"source":"osm","ref":"relation/9815372"},
-      {"name":null,"center":[25.340834,50.73555],"radiusM":96.8,"source":"osm","ref":"relation/12003689"}
+      {"name":null,"center":[25.340834,50.73555],"radiusM":96.8,"source":"osm","ref":"relation/12003689"},
+      {"name":null,"center":[25.367262,50.731022],"radiusM":67,"source":"osm","ref":"relation/11486215"}
     ],
     "gn-702658": [
       {"name":null,"center":[39.256054,48.587852],"radiusM":75.8,"source":"osm","ref":"way/581692778"},
       {"name":"парк Горького","center":[39.263895,48.572855],"radiusM":107.5,"source":"osm","ref":"way/23769955"},
       {"name":null,"center":[39.362077,48.570965],"radiusM":58,"source":"osm","ref":"way/548716643"},
-      {"name":"Парк имени Первого Мая","center":[39.291801,48.579395],"radiusM":86.9,"source":"osm","ref":"way/24469764"},
+      {"name":"Парк 1 Травня","center":[39.291801,48.579395],"radiusM":86.9,"source":"osm","ref":"way/24469764"},
       {"name":"сквер Памяти","center":[39.318936,48.567533],"radiusM":87.9,"source":"osm","ref":"way/550000212"},
       {"name":"сквер Молодой гвардии","center":[39.302116,48.5711],"radiusM":54.4,"source":"osm","ref":"way/23769628"},
       {"name":null,"center":[39.267492,48.557112],"radiusM":36.6,"source":"osm","ref":"way/300877167"},
@@ -959,13 +966,13 @@
     "gn-702760": [
       {"name":"Парк перемоги","center":[36.301552,48.878178],"radiusM":304.6,"source":"osm","ref":"way/335074562"},
       {"name":"Парк дружби","center":[36.320014,48.872298],"radiusM":32.8,"source":"osm","ref":"way/333482952"},
-      {"name":null,"center":[36.305434,48.872159],"radiusM":155.8,"source":"osm","ref":"way/929696312"},
+      {"name":null,"center":[36.305433,48.872149],"radiusM":156,"source":"osm","ref":"way/929696312"},
       {"name":null,"center":[36.303429,48.869505],"radiusM":139.3,"source":"osm","ref":"way/924772532"},
       {"name":null,"center":[36.324614,48.873273],"radiusM":99.1,"source":"osm","ref":"way/929721971"},
       {"name":null,"center":[36.294405,48.910495],"radiusM":35.4,"source":"osm","ref":"way/926541121"},
       {"name":null,"center":[36.326649,48.900869],"radiusM":124.3,"source":"osm","ref":"way/927135023"},
       {"name":null,"center":[36.300788,48.902159],"radiusM":77.4,"source":"osm","ref":"way/928206469"},
-      {"name":null,"center":[36.320437,48.902786],"radiusM":71.6,"source":"osm","ref":"way/927762008"},
+      {"name":null,"center":[36.320016,48.902515],"radiusM":41.1,"source":"osm","ref":"way/927762008"},
       {"name":null,"center":[36.340168,48.883629],"radiusM":28.8,"source":"osm","ref":"way/929760937"}
     ],
     "gn-702972": [
@@ -991,7 +998,10 @@
       {"name":"Гідропарк","center":[30.583282,50.435897],"radiusM":280.6,"source":"osm","ref":"relation/1655107"},
       {"name":"Національний комплекс «Експоцентр України» (ВДНГ)","center":[30.475409,50.372652],"radiusM":69.2,"source":"osm","ref":"relation/1652207"},
       {"name":"Парк «Муромець»","center":[30.541296,50.508619],"radiusM":155.2,"source":"osm","ref":"relation/15956489"},
-      {"name":"Феофанія","center":[30.483152,50.347047],"radiusM":240.3,"source":"osm","ref":"relation/16354003"}
+      {"name":"Феофанія","center":[30.483152,50.347047],"radiusM":240.3,"source":"osm","ref":"relation/16354003"},
+      {"name":"Осокорківські луки","center":[30.651249,50.367102],"radiusM":246.1,"source":"osm","ref":"relation/18468495"},
+      {"name":"Озеро Тягле","center":[30.657812,50.375458],"radiusM":71,"source":"osm","ref":"relation/18493681"},
+      {"name":null,"center":[30.654786,50.522096],"radiusM":81.1,"source":"osm","ref":"way/52722745"}
     ],
     "gn-703656": [
       {"name":"Міський парк культури і відпочинку","center":[37.608062,49.726059],"radiusM":106.4,"source":"osm","ref":"way/350577251"},
@@ -1079,7 +1089,7 @@
       {"name":"Міський парк відпочинку","center":[26.96926,49.656091],"radiusM":87.3,"source":"osm","ref":"way/239001034"}
     ],
     "gn-704508": [
-      {"name":"Ювілейний парк","center":[37.581042,48.728795],"radiusM":261.5,"source":"osm","ref":"way/120656398"},
+      {"name":"Ювілейний парк","center":[37.580974,48.72881],"radiusM":260,"source":"osm","ref":"way/120656398"},
       {"name":"Сад Бернацького","center":[37.552977,48.716827],"radiusM":154.1,"source":"osm","ref":"relation/12752571"},
       {"name":"Парк культури і відпочинку «Family park»","center":[37.585757,48.748463],"radiusM":236.4,"source":"osm","ref":"way/120699595"},
       {"name":null,"center":[37.580271,48.745041],"radiusM":191.8,"source":"osm","ref":"way/412910188"},
@@ -1091,7 +1101,8 @@
       {"name":"Сквер героїв громадінської війни","center":[37.562483,48.725089],"radiusM":38.7,"source":"osm","ref":"way/434312488"}
     ],
     "gn-704608": [
-      {"name":null,"center":[37.663748,49.634275],"radiusM":59.5,"source":"osm","ref":"way/1590083454"},
+      {"name":null,"center":[37.662464,49.632748],"radiusM":34.6,"source":"osm","ref":"way/1596630401"},
+      {"name":null,"center":[37.662998,49.635496],"radiusM":55.7,"source":"osm","ref":"way/1590083454"},
       {"name":null,"center":[37.684607,49.630932],"radiusM":38.2,"source":"osm","ref":"way/540101086"}
     ],
     "gn-704617": [
@@ -1149,7 +1160,6 @@
       {"name":null,"center":[33.197356,51.243109],"radiusM":35.6,"source":"osm","ref":"way/1422172921"}
     ],
     "gn-705183": [
-      {"name":null,"center":[36.487807,49.574269],"radiusM":51.4,"source":"osm","ref":"way/1559065829"},
       {"name":null,"center":[36.520458,49.600167],"radiusM":52.2,"source":"osm","ref":"way/208060684"},
       {"name":null,"center":[36.516775,49.594349],"radiusM":33.2,"source":"osm","ref":"way/471181476"},
       {"name":null,"center":[36.487822,49.596258],"radiusM":55.1,"source":"osm","ref":"way/1259019810"},
@@ -1195,8 +1205,8 @@
       {"name":"сквер Шевченка","center":[26.98544,49.423388],"radiusM":42.4,"source":"osm","ref":"way/202214651"}
     ],
     "gn-706380": [
-      {"name":null,"center":[27.987355,49.539321],"radiusM":293.3,"source":"osm","ref":"way/797102406"},
-      {"name":null,"center":[27.968138,49.546444],"radiusM":218.4,"source":"osm","ref":"way/796272334"},
+      {"name":null,"center":[27.988043,49.538593],"radiusM":243,"source":"osm","ref":"way/797102406"},
+      {"name":null,"center":[27.968142,49.546527],"radiusM":212.1,"source":"osm","ref":"way/796272334"},
       {"name":null,"center":[27.971198,49.549847],"radiusM":118.5,"source":"osm","ref":"way/796272338"},
       {"name":null,"center":[27.964136,49.548658],"radiusM":100.2,"source":"osm","ref":"way/842244514"},
       {"name":null,"center":[27.94936,49.536553],"radiusM":100.5,"source":"osm","ref":"way/796940946"},
@@ -1221,9 +1231,9 @@
     ],
     "gn-706483": [
       {"name":"Олексіївський лугопарк","center":[36.187033,50.040358],"radiusM":57.4,"source":"osm","ref":"way/378659547"},
-      {"name":"балка Нетригуз","center":[36.321235,49.929567],"radiusM":69.6,"source":"osm","ref":"way/1211220390"},
+      {"name":"балка Нетригуз","center":[36.270195,49.904267],"radiusM":54.6,"source":"osm","ref":"way/1211220390"},
       {"name":null,"center":[36.271483,50.023992],"radiusM":270.8,"source":"osm","ref":"way/1486283218"},
-      {"name":"Удянський гідропарк","center":[36.151117,49.963341],"radiusM":83.9,"source":"osm","ref":"way/102146905"},
+      {"name":"Удянський гідропарк","center":[36.165535,49.958741],"radiusM":57.4,"source":"osm","ref":"way/102146905"},
       {"name":null,"center":[36.28691,49.928081],"radiusM":149.7,"source":"osm","ref":"way/1451213271"},
       {"name":"Саржин Яр","center":[36.242197,50.025588],"radiusM":48.7,"source":"osm","ref":"way/33770366"},
       {"name":"Центральний парк","center":[36.249764,50.021651],"radiusM":36.6,"source":"osm","ref":"way/33770412"},
@@ -1236,7 +1246,7 @@
       {"name":"Комсомольский парк","center":[36.501087,45.365909],"radiusM":134,"source":"osm","ref":"way/105939279"},
       {"name":null,"center":[36.464021,45.371148],"radiusM":28.5,"source":"osm","ref":"way/252552603"},
       {"name":null,"center":[36.503666,45.368973],"radiusM":82.1,"source":"osm","ref":"way/252865613"},
-      {"name":null,"center":[36.471735,45.346121],"radiusM":79.6,"source":"osm","ref":"way/106309256"},
+      {"name":null,"center":[36.471717,45.346139],"radiusM":77.8,"source":"osm","ref":"way/106309256"},
       {"name":"парк Юрия Гагарина","center":[36.489241,45.377974],"radiusM":74.3,"source":"osm","ref":"way/142216371"},
       {"name":null,"center":[36.466119,45.352789],"radiusM":84.6,"source":"osm","ref":"way/252846537"},
       {"name":"Парк Лётчиков","center":[36.478915,45.361391],"radiusM":33,"source":"osm","ref":"way/169698598"},
@@ -1263,7 +1273,7 @@
       {"name":"майдан Відродження","center":[26.584559,48.678684],"radiusM":37.1,"source":"osm","ref":"way/274374667"}
     ],
     "gn-707099": [
-      {"name":null,"center":[24.341756,49.020509],"radiusM":126,"source":"osm","ref":"way/1518634834"},
+      {"name":null,"center":[24.345266,49.022474],"radiusM":118.4,"source":"osm","ref":"way/1518634834"},
       {"name":"Парк культури та відпочинку ім. І. Франка","center":[24.37891,49.022145],"radiusM":57.8,"source":"osm","ref":"way/375159238"},
       {"name":null,"center":[24.3454,49.025723],"radiusM":67.5,"source":"osm","ref":"way/1518634830"},
       {"name":null,"center":[24.373338,49.026785],"radiusM":58.9,"source":"osm","ref":"way/514953444"},
@@ -1276,13 +1286,12 @@
     ],
     "gn-707155": [
       {"name":null,"center":[28.508884,49.451159],"radiusM":38.5,"source":"osm","ref":"relation/5746863"},
-      {"name":null,"center":[28.496227,49.449837],"radiusM":44,"source":"osm","ref":"way/1157196969"},
       {"name":null,"center":[28.50431,49.453082],"radiusM":42,"source":"osm","ref":"way/1157196973"},
       {"name":null,"center":[28.50826,49.449252],"radiusM":31.5,"source":"osm","ref":"way/1157196974"},
       {"name":null,"center":[28.510549,49.449738],"radiusM":31.3,"source":"osm","ref":"way/1157196965"}
     ],
     "gn-707244": [
-      {"name":"Парк \"Трудової Слави\"","center":[33.47642,46.818384],"radiusM":39.2,"source":"osm","ref":"way/589620825"},
+      {"name":"Парк \"Трудової Слави\"","center":[33.476499,46.818329],"radiusM":31.7,"source":"osm","ref":"way/589620825"},
       {"name":"Сквер \"Козацький\"","center":[33.473905,46.816161],"radiusM":41.5,"source":"osm","ref":"way/589620824"},
       {"name":null,"center":[33.475597,46.801652],"radiusM":30,"source":"osm","ref":"way/594618816"},
       {"name":null,"center":[33.487998,46.814666],"radiusM":40,"source":"osm","ref":"way/223926007"}
@@ -1320,7 +1329,7 @@
     ],
     "gn-707565": [
       {"name":null,"center":[30.239111,50.53868],"radiusM":57.3,"source":"osm","ref":"way/822609101"},
-      {"name":"Парк творчості письменників","center":[30.255484,50.514398],"radiusM":58.3,"source":"osm","ref":"way/543860462"},
+      {"name":"Парк творчості письменників","center":[30.251844,50.516051],"radiusM":56,"source":"osm","ref":"way/543860462"},
       {"name":"Ірпінська набережна","center":[30.257395,50.502849],"radiusM":35.1,"source":"osm","ref":"way/624232132"},
       {"name":"Центральний парк","center":[30.231325,50.508338],"radiusM":78.6,"source":"osm","ref":"way/425333884"},
       {"name":"Парк ім. Стельмаха","center":[30.260223,50.532258],"radiusM":100.9,"source":"osm","ref":"way/406905726"},
@@ -1398,7 +1407,7 @@
       {"name":null,"center":[35.379148,45.023986],"radiusM":34.7,"source":"osm","ref":"way/711348836"}
     ],
     "gn-709248": [
-      {"name":"Парк-пам'ятка садово-паркового мистецтва «Молодіжний»","center":[29.927673,50.085468],"radiusM":59.1,"source":"osm","ref":"way/512172112"},
+      {"name":"Парк-пам'ятка садово-паркового мистецтва «Молодіжний»","center":[29.927311,50.085126],"radiusM":34.8,"source":"osm","ref":"way/512172112"},
       {"name":"Фастівський міський парк «Європейський»","center":[29.913923,50.075885],"radiusM":90.6,"source":"osm","ref":"relation/14719014"},
       {"name":null,"center":[29.947323,50.083317],"radiusM":75.8,"source":"osm","ref":"way/515153412"}
     ],
@@ -1434,7 +1443,7 @@
     ],
     "gn-709540": [
       {"name":null,"center":[25.757927,50.411279],"radiusM":115.1,"source":"osm","ref":"way/524069780"},
-      {"name":null,"center":[25.745165,50.426724],"radiusM":59,"source":"osm","ref":"relation/13326956"},
+      {"name":null,"center":[25.745323,50.426247],"radiusM":42.3,"source":"osm","ref":"relation/13326956"},
       {"name":"Парк Афганців","center":[25.755294,50.393558],"radiusM":67.3,"source":"osm","ref":"way/802678363"}
     ],
     "gn-709611": [
@@ -1476,7 +1485,7 @@
     "gn-709835": [
       {"name":null,"center":[37.695167,47.771893],"radiusM":126.6,"source":"osm","ref":"relation/17541675"},
       {"name":null,"center":[37.697288,47.732885],"radiusM":189,"source":"osm","ref":"way/302786979"},
-      {"name":null,"center":[37.650162,47.756894],"radiusM":156.4,"source":"osm","ref":"way/295148884"},
+      {"name":null,"center":[37.650531,47.756414],"radiusM":127.3,"source":"osm","ref":"way/295148884"},
       {"name":null,"center":[37.671129,47.771864],"radiusM":240.1,"source":"osm","ref":"way/295094602"},
       {"name":null,"center":[37.691616,47.74661],"radiusM":128.5,"source":"osm","ref":"way/302765631"},
       {"name":null,"center":[37.672665,47.757167],"radiusM":89.6,"source":"osm","ref":"way/295105622"},
@@ -1498,7 +1507,9 @@
       {"name":"парк Сагайдак","center":[35.059058,48.485203],"radiusM":84.3,"source":"osm","ref":"way/105861781"},
       {"name":"Ботанічний сад ДНУ","center":[35.042972,48.435228],"radiusM":150.8,"source":"osm","ref":"way/86700458"},
       {"name":"Студентський парк","center":[35.039965,48.431554],"radiusM":121.2,"source":"osm","ref":"way/27455110"},
-      {"name":"Меморіальний парк","center":[35.017108,48.429816],"radiusM":125.8,"source":"osm","ref":"way/140254550"}
+      {"name":"Меморіальний парк","center":[35.017108,48.429816],"radiusM":125.8,"source":"osm","ref":"way/140254550"},
+      {"name":"Соборна площа","center":[35.066367,48.457196],"radiusM":90.2,"source":"osm","ref":"relation/15666554"},
+      {"name":null,"center":[35.05499,48.416426],"radiusM":40.6,"source":"osm","ref":"relation/6888310"}
     ],
     "gn-709932": [
       {"name":"Кам'янський парк культури та відпочинку","center":[34.606512,48.520398],"radiusM":32.3,"source":"osm","ref":"way/40945542"},
@@ -1539,11 +1550,11 @@
       {"name":null,"center":[36.654005,49.829548],"radiusM":101.1,"source":"osm","ref":"way/1561357388"},
       {"name":null,"center":[36.657749,49.840283],"radiusM":160.9,"source":"osm","ref":"way/1561370848"},
       {"name":null,"center":[36.695698,49.854842],"radiusM":115.6,"source":"osm","ref":"way/1562021280"},
-      {"name":null,"center":[36.684569,49.814155],"radiusM":48,"source":"osm","ref":"way/1565250953"},
+      {"name":null,"center":[36.684569,49.814155],"radiusM":47.9,"source":"osm","ref":"way/1565250953"},
       {"name":"Парк ім. І. Рєпіна","center":[36.703742,49.833813],"radiusM":62.7,"source":"osm","ref":"way/107432774"},
-      {"name":null,"center":[36.710767,49.825332],"radiusM":28.1,"source":"osm","ref":"way/1567622481"},
       {"name":null,"center":[36.680576,49.816702],"radiusM":37.6,"source":"osm","ref":"way/1552345827"},
-      {"name":"Сквер Рєпіна","center":[36.695706,49.836505],"radiusM":36,"source":"osm","ref":"way/380592556"}
+      {"name":"Сквер Рєпіна","center":[36.695706,49.836505],"radiusM":36,"source":"osm","ref":"way/380592556"},
+      {"name":"Сквер Чугуївський","center":[36.684189,49.84194],"radiusM":39.6,"source":"osm","ref":"way/608030319"}
     ],
     "gn-710400": [
       {"name":"Центральний парк","center":[25.79524,49.00654],"radiusM":102.5,"source":"osm","ref":"way/154551966"},
@@ -1560,7 +1571,7 @@
     "gn-710719": [
       {"name":null,"center":[25.971874,48.270395],"radiusM":190.6,"source":"osm","ref":"relation/11555924"},
       {"name":null,"center":[25.889548,48.254677],"radiusM":121.7,"source":"osm","ref":"relation/6534665"},
-      {"name":"Жовтневий парк","center":[25.942231,48.256941],"radiusM":113.3,"source":"osm","ref":"relation/11664591"},
+      {"name":"Жовтневий парк","center":[25.942367,48.256941],"radiusM":108,"source":"osm","ref":"relation/11664591"},
       {"name":"ПКіВ ім. Т.Г.Шевченка","center":[25.939286,48.279793],"radiusM":98.1,"source":"osm","ref":"way/31954382"},
       {"name":null,"center":[25.893391,48.314203],"radiusM":69.6,"source":"osm","ref":"relation/8106192"},
       {"name":"Парк ім. Ю. Федьковича","center":[25.918102,48.300935],"radiusM":99.1,"source":"osm","ref":"relation/11946935"},
@@ -1609,11 +1620,10 @@
       {"name":"Сквер Армії УНР","center":[30.778644,50.509542],"radiusM":35.3,"source":"osm","ref":"relation/14979021"}
     ],
     "gn-711416": [
-      {"name":null,"center":[25.114223,50.091555],"radiusM":82.1,"source":"osm","ref":"way/662126232"},
-      {"name":null,"center":[25.12666,50.079235],"radiusM":76.6,"source":"osm","ref":"way/446068829"},
-      {"name":null,"center":[25.165471,50.076327],"radiusM":77.1,"source":"osm","ref":"relation/6628939"},
+      {"name":null,"center":[25.127041,50.089562],"radiusM":59.3,"source":"osm","ref":"way/662126232"},
+      {"name":null,"center":[25.130867,50.078612],"radiusM":66.7,"source":"osm","ref":"way/446068829"},
+      {"name":null,"center":[25.156665,50.078217],"radiusM":38.4,"source":"osm","ref":"relation/6628939"},
       {"name":null,"center":[25.178018,50.079583],"radiusM":57.1,"source":"osm","ref":"relation/6586680"},
-      {"name":"Ботанічний заказник місцевого значення\"Кемпа\"","center":[25.114737,50.091679],"radiusM":54.4,"source":"osm","ref":"way/678415850"},
       {"name":null,"center":[25.153157,50.073119],"radiusM":57.5,"source":"osm","ref":"way/442743830"},
       {"name":null,"center":[25.14002,50.088337],"radiusM":78.1,"source":"osm","ref":"way/446068830"},
       {"name":null,"center":[25.135068,50.08576],"radiusM":50.6,"source":"osm","ref":"way/445076786"},
@@ -1629,9 +1639,9 @@
       {"name":null,"center":[30.668893,50.401559],"radiusM":87.4,"source":"osm","ref":"way/159645776"},
       {"name":null,"center":[30.693367,50.392951],"radiusM":68.6,"source":"osm","ref":"way/160472043"},
       {"name":"Мулові майданчики","center":[30.66928,50.379475],"radiusM":126.5,"source":"osm","ref":"way/150110712"},
-      {"name":null,"center":[30.662693,50.388805],"radiusM":51.5,"source":"osm","ref":"way/160077100"},
+      {"name":null,"center":[30.662773,50.388827],"radiusM":48.6,"source":"osm","ref":"way/160077100"},
       {"name":null,"center":[30.683002,50.401744],"radiusM":51.1,"source":"osm","ref":"way/692225443"},
-      {"name":null,"center":[30.678827,50.4044],"radiusM":31.9,"source":"osm","ref":"way/1581251084"}
+      {"name":null,"center":[30.678821,50.404361],"radiusM":28.4,"source":"osm","ref":"way/1581251084"}
     ],
     "gn-711660": [
       {"name":null,"center":[30.968152,50.366578],"radiusM":190.1,"source":"osm","ref":"way/688733196"},
@@ -1665,12 +1675,10 @@
       {"name":null,"center":[30.134235,49.785846],"radiusM":49.3,"source":"osm","ref":"way/162272212"},
       {"name":"Велика галявина","center":[30.069495,49.810279],"radiusM":93.3,"source":"osm","ref":"way/95858310"},
       {"name":null,"center":[30.137144,49.780022],"radiusM":47.3,"source":"osm","ref":"way/511218183"},
-      {"name":null,"center":[30.130536,49.779698],"radiusM":49.2,"source":"osm","ref":"way/511218187"},
       {"name":null,"center":[30.075021,49.807487],"radiusM":28.8,"source":"osm","ref":"way/512824652"},
       {"name":null,"center":[30.075664,49.806786],"radiusM":28.5,"source":"osm","ref":"way/512824656"}
     ],
     "gn-712374": [
-      {"name":"Орнітологічний заказник \"Кашталівка\"","center":[24.93001,49.467972],"radiusM":32.1,"source":"osm","ref":"way/294171715"},
       {"name":null,"center":[24.951207,49.463074],"radiusM":98.8,"source":"osm","ref":"way/1349154907"},
       {"name":null,"center":[24.933616,49.45409],"radiusM":49.2,"source":"osm","ref":"way/1349746593"},
       {"name":"Замковий парк","center":[24.944891,49.446193],"radiusM":65.2,"source":"osm","ref":"way/278675126"},
@@ -1728,17 +1736,18 @@
       {"name":null,"center":[30.369667,50.456898],"radiusM":31.5,"source":"osm","ref":"way/160908527"},
       {"name":"Сквер пам'яті Святошинцям, що загинули в АТО","center":[30.346739,50.458845],"radiusM":34,"source":"osm","ref":"way/316783531"},
       {"name":null,"center":[30.359822,50.454152],"radiusM":39.8,"source":"osm","ref":"way/670928860"},
-      {"name":"Мотузковий парк SkyPark","center":[30.331498,50.456817],"radiusM":39,"source":"osm","ref":"way/769486428"}
+      {"name":"Мотузковий парк SkyPark","center":[30.331498,50.456817],"radiusM":39,"source":"osm","ref":"way/769486428"},
+      {"name":null,"center":[30.371138,50.453992],"radiusM":31,"source":"osm","ref":"way/322858586"}
     ],
     "gn-712861": [
-      {"name":"Орнітологічний заказник місцевого значення \"Барський\"","center":[27.65028,49.078068],"radiusM":220.7,"source":"osm","ref":"way/705241743"},
-      {"name":null,"center":[27.693028,49.054015],"radiusM":76.9,"source":"osm","ref":"way/705940685"},
+      {"name":"Орнітологічний заказник місцевого значення \"Барський\"","center":[27.648288,49.077026],"radiusM":99,"source":"osm","ref":"way/705241743"},
+      {"name":null,"center":[27.6932,49.053973],"radiusM":73.2,"source":"osm","ref":"way/705940685"},
       {"name":null,"center":[27.698869,49.080532],"radiusM":73,"source":"osm","ref":"way/1059508883"},
       {"name":"Кагатне поле","center":[27.698842,49.073905],"radiusM":101.1,"source":"osm","ref":"way/703505718"},
       {"name":null,"center":[27.648611,49.084416],"radiusM":82.2,"source":"osm","ref":"way/724521918"},
       {"name":null,"center":[27.692983,49.08023],"radiusM":69.4,"source":"osm","ref":"way/1287342356"},
       {"name":null,"center":[27.688689,49.081718],"radiusM":30.3,"source":"osm","ref":"way/1287342377"},
-      {"name":null,"center":[27.676627,49.090582],"radiusM":33.9,"source":"osm","ref":"way/764541775"},
+      {"name":null,"center":[27.676625,49.090581],"radiusM":33.9,"source":"osm","ref":"way/764541775"},
       {"name":null,"center":[27.692614,49.086749],"radiusM":38.1,"source":"osm","ref":"way/1193192490"},
       {"name":null,"center":[27.640427,49.070078],"radiusM":51.5,"source":"osm","ref":"relation/14347252"}
     ],
@@ -1748,14 +1757,14 @@
       {"name":null,"center":[29.622166,47.943449],"radiusM":30,"source":"osm","ref":"way/995941196"}
     ],
     "gn-712926": [
-      {"name":null,"center":[36.872691,49.446345],"radiusM":267.4,"source":"osm","ref":"relation/8119003"},
+      {"name":null,"center":[36.87282,49.446391],"radiusM":258.6,"source":"osm","ref":"relation/8119003"},
       {"name":null,"center":[36.873407,49.472562],"radiusM":115.3,"source":"osm","ref":"way/201684613"},
-      {"name":null,"center":[36.817391,49.471916],"radiusM":239.9,"source":"osm","ref":"relation/8118995"},
-      {"name":null,"center":[36.849491,49.439287],"radiusM":226.6,"source":"osm","ref":"way/571441804"},
+      {"name":null,"center":[36.817391,49.471915],"radiusM":225.1,"source":"osm","ref":"relation/8118995"},
+      {"name":null,"center":[36.849611,49.439228],"radiusM":221.7,"source":"osm","ref":"way/571441804"},
       {"name":null,"center":[36.841327,49.441876],"radiusM":193.6,"source":"osm","ref":"way/571441801"},
-      {"name":null,"center":[36.816908,49.4485],"radiusM":168.6,"source":"osm","ref":"way/571441769"},
+      {"name":null,"center":[36.816904,49.448502],"radiusM":168.6,"source":"osm","ref":"way/571441769"},
       {"name":null,"center":[36.822003,49.451973],"radiusM":145.8,"source":"osm","ref":"way/571441771"},
-      {"name":null,"center":[36.839038,49.464258],"radiusM":107.7,"source":"osm","ref":"way/570258931"},
+      {"name":null,"center":[36.839031,49.46425],"radiusM":107.6,"source":"osm","ref":"way/570258931"},
       {"name":null,"center":[36.829412,49.443969],"radiusM":81.3,"source":"osm","ref":"way/571441797"},
       {"name":null,"center":[36.823086,49.455611],"radiusM":78.4,"source":"osm","ref":"way/570258869"}
     ],
@@ -1837,7 +1846,9 @@
       {"name":null,"center":[38.82758,48.463986],"radiusM":33.9,"source":"osm","ref":"way/485130404"},
       {"name":"Парк Ленінського комсомолу","center":[38.793033,48.471972],"radiusM":71.3,"source":"osm","ref":"way/129949816"},
       {"name":null,"center":[38.802149,48.465602],"radiusM":60.5,"source":"osm","ref":"way/484883231"},
-      {"name":"Дитяча міська лікарня","center":[38.811413,48.465387],"radiusM":48,"source":"osm","ref":"way/123946646"}
+      {"name":"Дитяча міська лікарня","center":[38.811413,48.465387],"radiusM":48,"source":"osm","ref":"way/123946646"},
+      {"name":"Онкологія","center":[38.812156,48.466149],"radiusM":47.4,"source":"osm","ref":"way/123946613"},
+      {"name":"Сквер \"Спортивний\"","center":[38.799206,48.474462],"radiusM":48,"source":"osm","ref":"way/484874968"}
     ],
     "gn-713749": [
       {"name":null,"center":[34.891533,50.30009],"radiusM":41,"source":"osm","ref":"way/199422464"}

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "LU",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -20,7 +20,7 @@
       {"name":"Réserve Naturelle Leiffrächen","center":[6.01265,49.473824],"radiusM":53.2,"source":"osm","ref":"way/846197390"},
       {"name":null,"center":[6.001306,49.495823],"radiusM":128.8,"source":"osm","ref":"relation/2289365"},
       {"name":null,"center":[5.951206,49.490125],"radiusM":175.8,"source":"osm","ref":"way/638703142"},
-      {"name":"Réserve naturelle Brill","center":[6.007181,49.508358],"radiusM":42.3,"source":"osm","ref":"way/370550894"},
+      {"name":"Réserve naturelle Brill","center":[6.007185,49.508359],"radiusM":42.4,"source":"osm","ref":"way/370550894"},
       {"name":null,"center":[5.998989,49.481989],"radiusM":78.7,"source":"osm","ref":"way/352562330"},
       {"name":null,"center":[5.978958,49.511586],"radiusM":74.2,"source":"osm","ref":"way/382224382"},
       {"name":null,"center":[5.953321,49.493373],"radiusM":76.9,"source":"osm","ref":"way/495861171"},
@@ -28,7 +28,7 @@
       {"name":null,"center":[6.004335,49.491055],"radiusM":34.3,"source":"osm","ref":"relation/2738114"}
     ],
     "gn-2960634": [
-      {"name":"Réserve naturelle Haard","center":[6.067349,49.476752],"radiusM":116.5,"source":"osm","ref":"way/431826128"},
+      {"name":"Réserve naturelle Haard","center":[6.067532,49.476696],"radiusM":105.2,"source":"osm","ref":"way/431826128"},
       {"name":null,"center":[6.11289,49.479023],"radiusM":146.9,"source":"osm","ref":"way/420213450"},
       {"name":null,"center":[6.067904,49.497579],"radiusM":188.5,"source":"osm","ref":"way/1453387181"},
       {"name":null,"center":[6.054608,49.492311],"radiusM":121,"source":"osm","ref":"relation/14516564"},

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "ES",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -69,12 +69,21 @@
       {"name":"Parque María Zambrano","center":[-4.10689,36.779114],"radiusM":48.8,"source":"osm","ref":"way/82171942"},
       {"name":null,"center":[-4.107435,36.768638],"radiusM":45.2,"source":"osm","ref":"way/82278110"},
       {"name":"Jardín de los Remedios","center":[-4.098308,36.78181],"radiusM":35.5,"source":"osm","ref":"way/320510082"},
-      {"name":"Parque Canino Dani Rovira","center":[-4.108666,36.776377],"radiusM":32.3,"source":"osm","ref":"way/712545948"}
+      {"name":"Parque Canino Dani Rovira","center":[-4.108666,36.776377],"radiusM":32.3,"source":"osm","ref":"way/712545948"},
+      {"name":null,"center":[-4.108408,36.795506],"radiusM":44.7,"source":"osm","ref":"way/439707016"},
+      {"name":null,"center":[-4.106027,36.793767],"radiusM":47.6,"source":"osm","ref":"way/745793463"}
     ],
     "gn-2509954": [
       {"name":"Jardins del Real","center":[-0.367808,39.479169],"radiusM":91.8,"source":"osm","ref":"way/9289283"},
       {"name":"Jardí del Túria - Tram IV","center":[-0.388472,39.478746],"radiusM":70.6,"source":"osm","ref":"way/151433474"},
-      {"name":"Jardí del Túria - Tramos XIII, XIV y XV - CaC","center":[-0.351355,39.4578],"radiusM":32.5,"source":"osm","ref":"way/143066564"}
+      {"name":"Jardí del Túria - Tramos XIII, XIV y XV - CaC","center":[-0.351355,39.4578],"radiusM":32.5,"source":"osm","ref":"way/143066564"},
+      {"name":"Jardí del Túria - Tram XII","center":[-0.359125,39.461253],"radiusM":40,"source":"osm","ref":"way/165275644"},
+      {"name":"Jardí del Túria - Tram III","center":[-0.392894,39.477287],"radiusM":66.8,"source":"osm","ref":"way/18753862"},
+      {"name":"Jardí del Túria - Tram XI","center":[-0.360202,39.464127],"radiusM":65.8,"source":"osm","ref":"relation/3549092"},
+      {"name":"Jardí del Túria - Tram VI","center":[-0.377684,39.48178],"radiusM":88.4,"source":"osm","ref":"way/18753860"},
+      {"name":"Parc Central","center":[-0.378531,39.458812],"radiusM":34.4,"source":"osm","ref":"way/23807910"},
+      {"name":"Parc de Malilla","center":[-0.374922,39.449442],"radiusM":68.6,"source":"osm","ref":"way/520546938"},
+      {"name":"Jardí del Túria - Tram VII","center":[-0.369583,39.476964],"radiusM":71,"source":"osm","ref":"way/151435080"}
     ],
     "gn-2509982": [
       {"name":"Parque Cervantes","center":[-3.397887,38.772317],"radiusM":87.6,"source":"osm","ref":"way/215461810"},
@@ -115,7 +124,7 @@
     ],
     "gn-2510245": [],
     "gn-2510253": [
-      {"name":"Parque Natural de las Lagunas de La Mata y Torrevieja","center":[-0.705232,37.974939],"radiusM":262.1,"source":"osm","ref":"relation/14348749"},
+      {"name":"Parque Natural de las Lagunas de La Mata y Torrevieja","center":[-0.70529,37.975357],"radiusM":238.3,"source":"osm","ref":"relation/14348749"},
       {"name":null,"center":[-0.682294,37.991204],"radiusM":40.2,"source":"osm","ref":"relation/15473422"},
       {"name":"Parque de las Naciones","center":[-0.688902,37.983111],"radiusM":40.5,"source":"osm","ref":"relation/14960789"},
       {"name":"Plaza de Europa","center":[-0.668941,37.985475],"radiusM":40.6,"source":"osm","ref":"relation/14977419"},
@@ -124,7 +133,7 @@
       {"name":"Parque Rincón de Asturias","center":[-0.696859,37.974796],"radiusM":48,"source":"osm","ref":"way/26451865"},
       {"name":null,"center":[-0.678316,37.999838],"radiusM":32.2,"source":"osm","ref":"relation/14489734"},
       {"name":null,"center":[-0.686612,37.987083],"radiusM":34.9,"source":"osm","ref":"way/325065310"},
-      {"name":"Jardín del Mediterráneo (relation/14635716)","center":[-0.699135,37.972197],"radiusM":28.6,"source":"osm","ref":"relation/14635716"}
+      {"name":"Jardín del Mediterráneo","center":[-0.699135,37.972197],"radiusM":28.6,"source":"osm","ref":"relation/14635716"}
     ],
     "gn-2510271": [
       {"name":"Plaza de la Literatura","center":[-0.961112,37.750005],"radiusM":57.6,"source":"osm","ref":"way/267836715"},
@@ -140,7 +149,9 @@
       {"name":null,"center":[-0.474351,39.418645],"radiusM":40.9,"source":"osm","ref":"way/741263720"},
       {"name":"Plaça d'Amèrica","center":[-0.478305,39.429878],"radiusM":38.2,"source":"osm","ref":"way/26457718"},
       {"name":null,"center":[-0.471894,39.420663],"radiusM":34.1,"source":"osm","ref":"way/741299016"},
-      {"name":null,"center":[-0.486809,39.423836],"radiusM":32.3,"source":"osm","ref":"way/746462018"}
+      {"name":null,"center":[-0.486809,39.423836],"radiusM":32.3,"source":"osm","ref":"way/746462018"},
+      {"name":null,"center":[-0.485891,39.429507],"radiusM":35,"source":"osm","ref":"way/746430587"},
+      {"name":null,"center":[-0.487486,39.424587],"radiusM":33.5,"source":"osm","ref":"way/746461988"}
     ],
     "gn-2510281": [
       {"name":"Parque La Batería","center":[-4.507281,36.613894],"radiusM":40.6,"source":"osm","ref":"way/90706209"},
@@ -156,8 +167,7 @@
       {"name":null,"center":[-4.09628,36.755835],"radiusM":48.6,"source":"osm","ref":"way/438384747"},
       {"name":null,"center":[-4.108484,36.743006],"radiusM":56,"source":"osm","ref":"way/428687990"},
       {"name":null,"center":[-4.104791,36.759066],"radiusM":47.6,"source":"osm","ref":"way/428693814"},
-      {"name":null,"center":[-4.102358,36.730218],"radiusM":28.5,"source":"osm","ref":"way/392136688"},
-      {"name":null,"center":[-4.105742,36.761698],"radiusM":31.2,"source":"osm","ref":"way/428880703"}
+      {"name":null,"center":[-4.102358,36.730218],"radiusM":28.5,"source":"osm","ref":"way/392136688"}
     ],
     "gn-2510392": [
       {"name":null,"center":[-3.005804,39.145793],"radiusM":28.2,"source":"osm","ref":"way/550859555"},
@@ -171,9 +181,13 @@
       {"name":"Parque Olivar del Zaudín","center":[-6.054713,37.365816],"radiusM":240.5,"source":"osm","ref":"way/186959674"},
       {"name":null,"center":[-6.033068,37.368671],"radiusM":34.7,"source":"osm","ref":"way/190278813"},
       {"name":"Parque Villares Altos","center":[-6.037159,37.377729],"radiusM":36.7,"source":"osm","ref":"way/687935178"},
-      {"name":null,"center":[-6.03051,37.36902],"radiusM":67.7,"source":"osm","ref":"way/591169759"},
-      {"name":"Parque de los Pitufos","center":[-6.028917,37.358501],"radiusM":29.5,"source":"osm","ref":"way/103693003"},
-      {"name":null,"center":[-6.043633,37.360852],"radiusM":29.3,"source":"osm","ref":"way/153339542"}
+      {"name":"Parque Joaquín Ruiz Jiménez","center":[-6.035125,37.38139],"radiusM":36.3,"source":"osm","ref":"way/78503289"},
+      {"name":null,"center":[-6.040877,37.377786],"radiusM":42,"source":"osm","ref":"way/696019288"},
+      {"name":null,"center":[-6.039424,37.370795],"radiusM":31.1,"source":"osm","ref":"way/696522754"},
+      {"name":null,"center":[-6.039767,37.376229],"radiusM":30.1,"source":"osm","ref":"way/696018280"},
+      {"name":"Parque Pintor Pedro Escacena","center":[-6.048483,37.37891],"radiusM":28.9,"source":"osm","ref":"way/76562645"},
+      {"name":"Jardines del Conde","center":[-6.045651,37.374235],"radiusM":31.2,"source":"osm","ref":"way/77355812"},
+      {"name":null,"center":[-6.042496,37.376901],"radiusM":33.4,"source":"osm","ref":"way/696020176"}
     ],
     "gn-2510409": [
       {"name":"Parque de Polvorines","center":[-4.040868,39.86109],"radiusM":104.4,"source":"osm","ref":"way/1359859749"},
@@ -191,7 +205,7 @@
     "gn-2510542": [],
     "gn-2510573": [],
     "gn-2510599": [
-      {"name":"Parque Natural del Estrecho","center":[-5.622557,36.008365],"radiusM":1091.2,"source":"osm","ref":"relation/5574901"}
+      {"name":"Parque Natural del Estrecho","center":[-5.583488,36.020582],"radiusM":260,"source":"osm","ref":"relation/5574901"}
     ],
     "gn-2510693": [
       {"name":"Parque Los Sifones","center":[-4.823552,39.951088],"radiusM":122.2,"source":"osm","ref":"way/166758041"},
@@ -201,7 +215,7 @@
       {"name":"Parque Roma","center":[-4.81221,39.966644],"radiusM":34.7,"source":"osm","ref":"way/550914531"},
       {"name":"Plaza de Toros La Caprichosa","center":[-4.821321,39.96082],"radiusM":32.6,"source":"osm","ref":"way/1548077937"},
       {"name":"Plaza de la Reina","center":[-4.820161,39.958415],"radiusM":38.5,"source":"osm","ref":"way/1547576083"},
-      {"name":null,"center":[-4.817304,39.959487],"radiusM":34,"source":"osm","ref":"way/608309357"}
+      {"name":null,"center":[-4.817303,39.959487],"radiusM":34,"source":"osm","ref":"way/608309357"}
     ],
     "gn-2510725": [],
     "gn-2510743": [],
@@ -213,20 +227,21 @@
       {"name":"Parc de Son Quint-Son Muntaner","center":[2.611361,39.586463],"radiusM":101.7,"source":"osm","ref":"way/875744812"},
       {"name":"Parc de Son Ximelis","center":[2.618556,39.601898],"radiusM":58.8,"source":"osm","ref":"way/396039970"},
       {"name":null,"center":[2.60291,39.590029],"radiusM":38.2,"source":"osm","ref":"way/212034172"},
-      {"name":null,"center":[2.639708,39.582288],"radiusM":33.9,"source":"osm","ref":"way/585705409"},
       {"name":"Arabella Son Xigala","center":[2.613416,39.592968],"radiusM":33.2,"source":"osm","ref":"way/79057011"},
       {"name":"Arabella Son Xigala II","center":[2.611729,39.5925],"radiusM":42.8,"source":"osm","ref":"way/177557551"},
       {"name":null,"center":[2.609765,39.59345],"radiusM":29.5,"source":"osm","ref":"way/405098330"},
       {"name":null,"center":[2.622816,39.580202],"radiusM":33,"source":"osm","ref":"way/52072206"},
-      {"name":null,"center":[2.642127,39.599028],"radiusM":28.3,"source":"osm","ref":"way/211530563"}
+      {"name":null,"center":[2.642127,39.599028],"radiusM":28.3,"source":"osm","ref":"way/211530563"},
+      {"name":"Parc Son Peretó","center":[2.623003,39.589287],"radiusM":30.6,"source":"osm","ref":"way/962265508"},
+      {"name":null,"center":[2.639745,39.597492],"radiusM":28.2,"source":"osm","ref":"way/130185272"}
     ],
     "gn-2510880": [
-      {"name":"Parc Natural de l'Albufera","center":[-0.398716,39.366546],"radiusM":453.4,"source":"osm","ref":"way/209610562"},
+      {"name":"Parc Natural de l'Albufera","center":[-0.399018,39.366063],"radiusM":431.7,"source":"osm","ref":"way/209610562"},
       {"name":"Parc del Pou de Godofredo","center":[-0.418446,39.35713],"radiusM":86.3,"source":"osm","ref":"way/668617237"},
-      {"name":null,"center":[-0.388337,39.36198],"radiusM":82.2,"source":"osm","ref":"way/545043248"},
+      {"name":null,"center":[-0.388388,39.361955],"radiusM":79.7,"source":"osm","ref":"way/545043248"},
       {"name":"Parc del Rajolar","center":[-0.415363,39.368532],"radiusM":39.1,"source":"osm","ref":"way/569839492"},
       {"name":"Parc de l'Alteró","center":[-0.407611,39.368179],"radiusM":37.1,"source":"osm","ref":"way/527162169"},
-      {"name":"Camp del Port","center":[-0.391968,39.362672],"radiusM":53.7,"source":"osm","ref":"way/545043249"},
+      {"name":"Camp del Port","center":[-0.392022,39.362743],"radiusM":46.8,"source":"osm","ref":"way/545043249"},
       {"name":null,"center":[-0.411523,39.367486],"radiusM":31.9,"source":"osm","ref":"way/885092431"},
       {"name":"Parc de l'estació","center":[-0.414089,39.362473],"radiusM":38.9,"source":"osm","ref":"way/148581614"},
       {"name":"Plaça de Torrent","center":[-0.421813,39.36948],"radiusM":33.1,"source":"osm","ref":"way/900812442"},
@@ -240,7 +255,9 @@
       {"name":"Parque Guadaíra","center":[-5.959663,37.3573],"radiusM":154.4,"source":"osm","ref":"way/280721545"},
       {"name":"Parque Municipal de Torreblanca","center":[-5.909119,37.392088],"radiusM":206.5,"source":"osm","ref":"relation/8846270"},
       {"name":"Parque Riberas del Guadaira","center":[-5.951603,37.360119],"radiusM":98.9,"source":"osm","ref":"relation/5431316"},
-      {"name":null,"center":[-5.914169,37.417441],"radiusM":128.6,"source":"osm","ref":"way/406988454"}
+      {"name":null,"center":[-5.914169,37.417441],"radiusM":128.6,"source":"osm","ref":"way/406988454"},
+      {"name":"Parque Infanta Elena","center":[-5.932297,37.391399],"radiusM":126.9,"source":"osm","ref":"way/39732583"},
+      {"name":"Parque Amate","center":[-5.946888,37.380845],"radiusM":112.8,"source":"osm","ref":"way/28118490"}
     ],
     "gn-2511032": [
       {"name":null,"center":[-0.532212,38.380492],"radiusM":202.2,"source":"osm","ref":"way/1001348482"},
@@ -260,7 +277,7 @@
       {"name":null,"center":[-1.063999,38.059457],"radiusM":30.7,"source":"osm","ref":"way/614229311"}
     ],
     "gn-2511102": [
-      {"name":"Parc Natural de les Salines de Santa Pola","center":[-0.590612,38.202438],"radiusM":226,"source":"osm","ref":"relation/10293945"},
+      {"name":"Parc Natural de les Salines de Santa Pola","center":[-0.591632,38.201034],"radiusM":163.6,"source":"osm","ref":"relation/10293945"},
       {"name":"Parc de la Creu","center":[-0.552496,38.19558],"radiusM":38.6,"source":"osm","ref":"way/669254931"}
     ],
     "gn-2511150": [],
@@ -285,11 +302,11 @@
       {"name":null,"center":[-5.3991,36.212924],"radiusM":85.9,"source":"osm","ref":"way/1296064630"},
       {"name":null,"center":[-5.402675,36.205021],"radiusM":33.1,"source":"osm","ref":"way/1293365511"},
       {"name":null,"center":[-5.377119,36.1883],"radiusM":84.4,"source":"osm","ref":"way/1371097183"},
-      {"name":null,"center":[-5.392117,36.215331],"radiusM":57.8,"source":"osm","ref":"way/1429827969"},
+      {"name":null,"center":[-5.392089,36.215541],"radiusM":57.2,"source":"osm","ref":"way/1429827969"},
       {"name":null,"center":[-5.401414,36.213727],"radiusM":65.8,"source":"osm","ref":"way/1296064629"}
     ],
     "gn-2511247": [
-      {"name":"ZEPA Salinas y Arenales de San Pedro del Pinatar","center":[-0.768366,37.822271],"radiusM":413.9,"source":"osm","ref":"relation/2902375"},
+      {"name":"ZEPA Salinas y Arenales de San Pedro del Pinatar","center":[-0.768355,37.822275],"radiusM":413.8,"source":"osm","ref":"relation/2902375"},
       {"name":null,"center":[-0.782982,37.826964],"radiusM":106.6,"source":"osm","ref":"way/1225786733"},
       {"name":null,"center":[-0.799968,37.817798],"radiusM":34,"source":"osm","ref":"way/264272228"},
       {"name":null,"center":[-0.778545,37.83555],"radiusM":54,"source":"osm","ref":"way/266200311"},
@@ -297,7 +314,8 @@
       {"name":null,"center":[-0.778078,37.832944],"radiusM":38.5,"source":"osm","ref":"way/132662583"},
       {"name":null,"center":[-0.768413,37.847981],"radiusM":45.3,"source":"osm","ref":"way/206632610"},
       {"name":null,"center":[-0.805703,37.816514],"radiusM":40.9,"source":"osm","ref":"way/1539818646"},
-      {"name":null,"center":[-0.797944,37.817717],"radiusM":33.2,"source":"osm","ref":"way/265095369"}
+      {"name":null,"center":[-0.797944,37.817717],"radiusM":33.2,"source":"osm","ref":"way/265095369"},
+      {"name":"Parque del Mar - Reyes de España","center":[-0.785501,37.815673],"radiusM":32.2,"source":"osm","ref":"way/133990506"}
     ],
     "gn-2511250": [
       {"name":null,"center":[-4.98064,36.488136],"radiusM":105.3,"source":"osm","ref":"way/1393482944"},
@@ -313,7 +331,7 @@
     ],
     "gn-2511287": [],
     "gn-2511306": [
-      {"name":"Parque Nacional de Doñana","center":[-6.376419,36.797541],"radiusM":275.9,"source":"osm","ref":"relation/10036176"},
+      {"name":"Parque Nacional de Doñana","center":[-6.376849,36.79875],"radiusM":200.4,"source":"osm","ref":"relation/10036176"},
       {"name":"El Botánico","center":[-6.349349,36.763874],"radiusM":152.4,"source":"osm","ref":"way/550853962"},
       {"name":"Parque de Jaramar","center":[-6.377277,36.773266],"radiusM":55,"source":"osm","ref":"way/838986666"},
       {"name":"Parque Carmen Maura","center":[-6.357573,36.768092],"radiusM":56.9,"source":"osm","ref":"way/41639608"},
@@ -328,7 +346,12 @@
       {"name":"Parque Periurbano Porzuna","center":[-6.042448,37.341626],"radiusM":121,"source":"osm","ref":"relation/18578788"},
       {"name":"Parque de los Manantiales","center":[-6.028467,37.337727],"radiusM":62.7,"source":"osm","ref":"way/160188130"},
       {"name":null,"center":[-6.01201,37.350821],"radiusM":69.7,"source":"osm","ref":"way/644572775"},
-      {"name":"Parque Valparaíso","center":[-6.031473,37.355374],"radiusM":42.4,"source":"osm","ref":"way/247995765"}
+      {"name":"Parque Valparaíso","center":[-6.031473,37.355374],"radiusM":42.4,"source":"osm","ref":"way/247995765"},
+      {"name":null,"center":[-6.028907,37.339553],"radiusM":48.2,"source":"osm","ref":"way/588432163"},
+      {"name":null,"center":[-6.03051,37.36902],"radiusM":67.7,"source":"osm","ref":"way/591169759"},
+      {"name":"Parque del Pandero","center":[-6.02885,37.343116],"radiusM":65.9,"source":"osm","ref":"way/588432157"},
+      {"name":"Parque de los Pitufos","center":[-6.028917,37.358501],"radiusM":29.5,"source":"osm","ref":"way/103693003"},
+      {"name":null,"center":[-6.043633,37.360852],"radiusM":29.3,"source":"osm","ref":"way/153339542"}
     ],
     "gn-2511330": [
       {"name":null,"center":[-0.456319,38.390372],"radiusM":262,"source":"osm","ref":"way/1000342618"},
@@ -338,7 +361,9 @@
       {"name":null,"center":[-0.442947,38.396235],"radiusM":72.7,"source":"osm","ref":"way/999495154"},
       {"name":null,"center":[-0.433648,38.38426],"radiusM":115.2,"source":"osm","ref":"way/999495146"},
       {"name":null,"center":[-0.439633,38.384747],"radiusM":108.4,"source":"osm","ref":"way/999495147"},
-      {"name":null,"center":[-0.424051,38.400438],"radiusM":72.4,"source":"osm","ref":"way/1000356483"}
+      {"name":null,"center":[-0.424051,38.400438],"radiusM":72.4,"source":"osm","ref":"way/1000356483"},
+      {"name":"Parc d'Ansaldo","center":[-0.434378,38.410759],"radiusM":62.2,"source":"osm","ref":"way/48165516"},
+      {"name":null,"center":[-0.441862,38.397494],"radiusM":54.7,"source":"osm","ref":"way/999495157"}
     ],
     "gn-2511366": [
       {"name":null,"center":[-0.847605,37.805235],"radiusM":112.8,"source":"osm","ref":"way/261237376"},
@@ -354,8 +379,7 @@
     ],
     "gn-2511371": [],
     "gn-2511388": [
-      {"name":"Parque Natural de la Bahía de Cádiz","center":[-6.173302,36.477903],"radiusM":271.4,"source":"osm","ref":"way/495502861"},
-      {"name":"Parque Natural Bahía de Cádiz","center":[-6.219535,36.462122],"radiusM":505.9,"source":"osm","ref":"relation/16811040"},
+      {"name":"Parque Natural de la Bahía de Cádiz","center":[-6.184488,36.473357],"radiusM":205.4,"source":"osm","ref":"way/495502861"},
       {"name":"ALCORQUE","center":[-6.200342,36.471213],"radiusM":35.3,"source":"osm","ref":"way/1413028745"},
       {"name":"Parque el Barrero","center":[-6.204917,36.463599],"radiusM":66.6,"source":"osm","ref":"way/98378578"},
       {"name":"Club \"La Salina\"","center":[-6.209291,36.468557],"radiusM":48.9,"source":"osm","ref":"way/98989178"},
@@ -384,7 +408,6 @@
       {"name":null,"center":[-0.251663,39.674661],"radiusM":29.4,"source":"osm","ref":"way/1188501271"}
     ],
     "gn-2511700": [
-      {"name":"Corrales de Rota","center":[-6.385187,36.625133],"radiusM":249.7,"source":"osm","ref":"way/277248082"},
       {"name":"Parque Laguna del Moral","center":[-6.376778,36.631882],"radiusM":48,"source":"osm","ref":"way/158383193"},
       {"name":null,"center":[-6.373894,36.634847],"radiusM":75.2,"source":"osm","ref":"way/488317064"},
       {"name":null,"center":[-6.371573,36.635197],"radiusM":41,"source":"osm","ref":"way/1554170130"},
@@ -394,7 +417,7 @@
       {"name":"Parque El Mayeto","center":[-6.363214,36.625621],"radiusM":30.2,"source":"osm","ref":"way/158233798"}
     ],
     "gn-2511716": [
-      {"name":"Monumento Natural Arrecife Barrera de Posidonia","center":[-2.596324,36.775137],"radiusM":274.9,"source":"osm","ref":"way/98344813"},
+      {"name":"Monumento Natural Arrecife Barrera de Posidonia","center":[-2.59614,36.779873],"radiusM":30.8,"source":"osm","ref":"way/98344813"},
       {"name":"Los Bajos Parque Municipal","center":[-2.610361,36.768232],"radiusM":36.3,"source":"osm","ref":"way/990678568"},
       {"name":null,"center":[-2.600508,36.777301],"radiusM":44.9,"source":"osm","ref":"way/1319949585"},
       {"name":null,"center":[-2.602509,36.785185],"radiusM":37.2,"source":"osm","ref":"way/1369047556"}
@@ -442,17 +465,19 @@
       {"name":null,"center":[-0.310761,39.597848],"radiusM":42.7,"source":"osm","ref":"way/722555392"}
     ],
     "gn-2512169": [
-      {"name":"Paraje Natural Isla del Trocadero","center":[-6.211014,36.514864],"radiusM":351.5,"source":"osm","ref":"way/89718864"},
+      {"name":"Parque Natural de la Bahía de Cádiz","center":[-6.205363,36.538424],"radiusM":238.4,"source":"osm","ref":"way/136987470"},
+      {"name":"Paraje Natural Isla del Trocadero","center":[-6.207126,36.518734],"radiusM":190.5,"source":"osm","ref":"way/89718864"},
       {"name":"Pinar de la Algaida","center":[-6.205367,36.539474],"radiusM":214.8,"source":"osm","ref":"way/89018536"},
       {"name":null,"center":[-6.173166,36.533377],"radiusM":165.6,"source":"osm","ref":"way/770887809"},
-      {"name":"Parque del Frente Litoral","center":[-6.197076,36.527593],"radiusM":30.3,"source":"osm","ref":"way/89051158"},
-      {"name":null,"center":[-6.20489,36.528193],"radiusM":52.7,"source":"osm","ref":"way/771400718"},
+      {"name":"Parque del Frente Litoral","center":[-6.197073,36.527595],"radiusM":30.4,"source":"osm","ref":"way/89051158"},
+      {"name":null,"center":[-6.205034,36.527846],"radiusM":45.2,"source":"osm","ref":"way/771400718"},
       {"name":"Parque Pinar de Casines","center":[-6.171528,36.52464],"radiusM":29,"source":"osm","ref":"way/1015240316"},
       {"name":null,"center":[-6.183382,36.533219],"radiusM":32.2,"source":"osm","ref":"way/92019256"},
-      {"name":null,"center":[-6.203074,36.52908],"radiusM":37.2,"source":"osm","ref":"way/766727167"}
+      {"name":null,"center":[-6.203083,36.529153],"radiusM":31.3,"source":"osm","ref":"way/766727167"},
+      {"name":"Parque de la Hormiga","center":[-6.182116,36.528068],"radiusM":32.6,"source":"osm","ref":"way/728203149"}
     ],
     "gn-2512177": [
-      {"name":"Parque del Terry","center":[-4.129868,38.678855],"radiusM":190,"source":"osm","ref":"way/259811064"},
+      {"name":"Parque del Terry","center":[-4.12811,38.679547],"radiusM":134.5,"source":"osm","ref":"way/259811064"},
       {"name":null,"center":[-4.120214,38.693859],"radiusM":144.4,"source":"osm","ref":"way/961141806"},
       {"name":"Parque de la Minería","center":[-4.107608,38.677773],"radiusM":141.3,"source":"osm","ref":"relation/12812321"},
       {"name":"Parque Pozo Norte","center":[-4.101073,38.67916],"radiusM":100.9,"source":"osm","ref":"way/546452066"},
@@ -513,18 +538,22 @@
     ],
     "gn-2512862": [
       {"name":"Parc Natural del Túria","center":[-0.442729,39.492197],"radiusM":332.7,"source":"osm","ref":"relation/3774370"},
-      {"name":"Parc Central","center":[-0.446401,39.509772],"radiusM":121,"source":"osm","ref":"way/29269971"}
+      {"name":"Parc Central","center":[-0.446401,39.509772],"radiusM":121,"source":"osm","ref":"way/29269971"},
+      {"name":null,"center":[-0.428546,39.499329],"radiusM":44.9,"source":"osm","ref":"way/603475764"},
+      {"name":null,"center":[-0.4374,39.517324],"radiusM":37.5,"source":"osm","ref":"way/554865887"},
+      {"name":"Jardins dels Mestres de Paterna","center":[-0.454792,39.509746],"radiusM":40.7,"source":"osm","ref":"way/29268263"}
     ],
     "gn-2512989": [
       {"name":null,"center":[2.699272,39.597696],"radiusM":64,"source":"osm","ref":"way/849194147"},
       {"name":"Son Bonet","center":[2.70228,39.595063],"radiusM":162.7,"source":"osm","ref":"way/1034870986"},
       {"name":"Parc de sa Riera","center":[2.641189,39.583006],"radiusM":66.6,"source":"osm","ref":"way/32762713"},
       {"name":"Parc del torrent de Coanegra","center":[2.694875,39.607045],"radiusM":51,"source":"osm","ref":"relation/13795408"},
-      {"name":"Parc de la Mar (way/5229049)","center":[2.651013,39.565359],"radiusM":39.5,"source":"osm","ref":"way/5229049"},
-      {"name":"Es Carnatge","center":[2.704727,39.541281],"radiusM":75.3,"source":"osm","ref":"way/338542900"},
+      {"name":"Parc de la Mar","center":[2.651013,39.565359],"radiusM":39.5,"source":"osm","ref":"way/5229049"},
+      {"name":"Es Carnatge","center":[2.704742,39.541292],"radiusM":73.6,"source":"osm","ref":"way/338542900"},
       {"name":null,"center":[2.656023,39.598869],"radiusM":77.6,"source":"osm","ref":"way/650775110"},
       {"name":"Son Perera i Son Martorell","center":[2.688914,39.556071],"radiusM":58,"source":"osm","ref":"relation/919093"},
-      {"name":"parc del torrent Gros","center":[2.682892,39.608658],"radiusM":34.5,"source":"osm","ref":"way/615817001"}
+      {"name":"parc del torrent Gros","center":[2.682892,39.608658],"radiusM":34.5,"source":"osm","ref":"way/615817001"},
+      {"name":"Torre d'en Pau","center":[2.693417,39.54951],"radiusM":92,"source":"osm","ref":"way/340736912"}
     ],
     "gn-2512990": [
       {"name":"Plaza de Valparaíso","center":[-5.276725,37.696083],"radiusM":30.5,"source":"osm","ref":"way/353248181"},
@@ -542,7 +571,7 @@
     ],
     "gn-2513076": [
       {"name":"Palmeral de San Antón","center":[-0.94061,38.094829],"radiusM":116.1,"source":"osm","ref":"way/42752880"},
-      {"name":null,"center":[-0.970752,38.07784],"radiusM":76.2,"source":"osm","ref":"way/464207177"},
+      {"name":null,"center":[-0.970689,38.077433],"radiusM":43.8,"source":"osm","ref":"way/464207177"},
       {"name":"Parque de las Espeñetas","center":[-0.954154,38.08968],"radiusM":32.1,"source":"osm","ref":"way/46695519"}
     ],
     "gn-2513106": [
@@ -589,7 +618,8 @@
       {"name":"Parque del Gallo","center":[-1.182908,37.975728],"radiusM":39.1,"source":"osm","ref":"way/808202234"},
       {"name":"Jardín de la Alameda","center":[-1.138551,37.97957],"radiusM":31.5,"source":"osm","ref":"way/621597054"},
       {"name":null,"center":[-1.112988,37.993289],"radiusM":28.8,"source":"osm","ref":"relation/7741885"},
-      {"name":"Parque Campo de Fútbol de La Raya","center":[-1.188767,37.982601],"radiusM":38,"source":"osm","ref":"way/594673062"}
+      {"name":"Parque Campo de Fútbol de La Raya","center":[-1.188767,37.982601],"radiusM":38,"source":"osm","ref":"way/594673062"},
+      {"name":null,"center":[-1.116665,38.000155],"radiusM":32.6,"source":"osm","ref":"way/1457824854"}
     ],
     "gn-2513436": [
       {"name":"Parque Cristobal Gabarron","center":[-1.489536,38.037169],"radiusM":33.6,"source":"osm","ref":"way/696435216"}
@@ -599,10 +629,12 @@
       {"name":null,"center":[-0.432375,38.418951],"radiusM":86.3,"source":"osm","ref":"way/1000356491"},
       {"name":null,"center":[-0.467106,38.402422],"radiusM":89.1,"source":"osm","ref":"way/1000535312"},
       {"name":null,"center":[-0.456056,38.416136],"radiusM":53.2,"source":"osm","ref":"way/1000535315"},
-      {"name":"Parc d'Ansaldo","center":[-0.434378,38.410759],"radiusM":62.2,"source":"osm","ref":"way/48165516"},
-      {"name":null,"center":[-0.441862,38.397494],"radiusM":54.7,"source":"osm","ref":"way/999495157"},
       {"name":null,"center":[-0.431692,38.413536],"radiusM":58.9,"source":"osm","ref":"way/1000356488"},
-      {"name":null,"center":[-0.425446,38.402297],"radiusM":70.5,"source":"osm","ref":"way/999495169"}
+      {"name":null,"center":[-0.470072,38.407441],"radiusM":68.3,"source":"osm","ref":"way/999603482"},
+      {"name":null,"center":[-0.463084,38.416763],"radiusM":55,"source":"osm","ref":"way/1000535314"},
+      {"name":null,"center":[-0.455009,38.421299],"radiusM":48.9,"source":"osm","ref":"way/1000356493"},
+      {"name":null,"center":[-0.451079,38.415845],"radiusM":58.2,"source":"osm","ref":"way/1000535307"},
+      {"name":null,"center":[-0.457556,38.405904],"radiusM":38,"source":"osm","ref":"way/999603478"}
     ],
     "gn-2513477": [
       {"name":"Parque de los Pueblos de América","center":[-3.517341,36.740283],"radiusM":37.9,"source":"osm","ref":"relation/16407957"},
@@ -644,17 +676,19 @@
     "gn-2513811": [
       {"name":"Parc de Capçalera","center":[-0.407075,39.474808],"radiusM":59.9,"source":"osm","ref":"way/623955259"},
       {"name":"Jardí del Túria - Tram II","center":[-0.399486,39.474989],"radiusM":42.2,"source":"osm","ref":"way/151432248"},
-      {"name":"Jardí del Túria - Tram III","center":[-0.392909,39.47728],"radiusM":66.7,"source":"osm","ref":"way/18753862"},
       {"name":"Parc de la Canaleta","center":[-0.414981,39.480388],"radiusM":55.5,"source":"osm","ref":"way/23738747"},
       {"name":"Jardí del Túria - Tram I","center":[-0.4049,39.473734],"radiusM":42.5,"source":"osm","ref":"way/151432237"},
-      {"name":"Parc de l'Oest","center":[-0.396718,39.467459],"radiusM":46.8,"source":"osm","ref":"way/23548211"}
+      {"name":"Parc d'Ernest Lluch","center":[-0.407376,39.473335],"radiusM":30.9,"source":"osm","ref":"way/515089466"},
+      {"name":null,"center":[-0.403823,39.483019],"radiusM":30,"source":"osm","ref":"way/1254206437"},
+      {"name":null,"center":[-0.425771,39.48186],"radiusM":42.5,"source":"osm","ref":"way/23738780"},
+      {"name":"Plaça de Miquel Adlert Noguerol","center":[-0.412047,39.468113],"radiusM":29.6,"source":"osm","ref":"way/544794168"},
+      {"name":null,"center":[-0.407278,39.480971],"radiusM":44.9,"source":"osm","ref":"way/691906544"}
     ],
     "gn-2513882": [
       {"name":null,"center":[-4.623428,36.604038],"radiusM":34.3,"source":"osm","ref":"way/1150503412"}
     ],
     "gn-2513885": [
-      {"name":"Parque Rivas Moreno","center":[-3.884534,38.960106],"radiusM":33.5,"source":"osm","ref":"way/245359000"},
-      {"name":null,"center":[-3.904174,38.984748],"radiusM":28.6,"source":"osm","ref":"way/511116151"}
+      {"name":"Parque Rivas Moreno","center":[-3.884534,38.960106],"radiusM":33.5,"source":"osm","ref":"way/245359000"}
     ],
     "gn-2513917": [
       {"name":"La Isla","center":[-6.350523,38.915172],"radiusM":71.8,"source":"osm","ref":"way/37858024"},
@@ -662,7 +696,7 @@
       {"name":"La isla Puente de Hierro","center":[-6.355838,38.922454],"radiusM":54.5,"source":"osm","ref":"relation/2141093"},
       {"name":"Parque de las 7 sillas","center":[-6.354876,38.91275],"radiusM":55.5,"source":"osm","ref":"way/171243881"},
       {"name":null,"center":[-6.343534,38.923525],"radiusM":42.6,"source":"osm","ref":"way/525559339"},
-      {"name":"Parque Acueducto de los Milagros (way/525559346)","center":[-6.347825,38.923512],"radiusM":60.3,"source":"osm","ref":"way/525559346"},
+      {"name":"Parque Acueducto de los Milagros","center":[-6.347825,38.923512],"radiusM":60.3,"source":"osm","ref":"way/525559346"},
       {"name":"Jardines del Hipodromo","center":[-6.332292,38.918709],"radiusM":80.2,"source":"osm","ref":"way/152829754"},
       {"name":null,"center":[-6.34355,38.929583],"radiusM":45.1,"source":"osm","ref":"way/1335198455"},
       {"name":"Parque de Acueducto de San Lázaro","center":[-6.335275,38.920987],"radiusM":48.6,"source":"osm","ref":"way/37916814"},
@@ -732,7 +766,6 @@
     ],
     "gn-2514197": [
       {"name":null,"center":[-0.477407,39.485758],"radiusM":72.6,"source":"osm","ref":"way/430171564"},
-      {"name":"Jardins dels Mestres de Paterna","center":[-0.454791,39.509746],"radiusM":40.7,"source":"osm","ref":"way/29268263"},
       {"name":null,"center":[-0.461421,39.497003],"radiusM":38.8,"source":"osm","ref":"way/779264695"},
       {"name":null,"center":[-0.471696,39.49525],"radiusM":34.5,"source":"osm","ref":"way/1441855207"},
       {"name":null,"center":[-0.461345,39.484494],"radiusM":30.7,"source":"osm","ref":"way/590794969"}
@@ -759,8 +792,8 @@
       {"name":"Parque Central (Norte)","center":[-6.051029,37.345086],"radiusM":35.3,"source":"osm","ref":"relation/13427642"},
       {"name":null,"center":[-6.076957,37.334283],"radiusM":38.6,"source":"osm","ref":"way/665308069"},
       {"name":"Parque Jesús Rosado Jiménez","center":[-6.06301,37.327175],"radiusM":40.5,"source":"osm","ref":"way/107376460"},
-      {"name":null,"center":[-6.050599,37.353004],"radiusM":37.5,"source":"osm","ref":"way/79577383"},
-      {"name":"Parque de la Huerta","center":[-6.066506,37.343011],"radiusM":40.4,"source":"osm","ref":"way/79593744"}
+      {"name":"Parque de la Huerta","center":[-6.066506,37.343011],"radiusM":40.4,"source":"osm","ref":"way/79593744"},
+      {"name":null,"center":[-6.049967,37.348212],"radiusM":30.5,"source":"osm","ref":"way/77556938"}
     ],
     "gn-2514288": [
       {"name":"Parque \"Alcalde Isidoro Núñez González\"","center":[-5.742254,37.383467],"radiusM":56.1,"source":"osm","ref":"way/1072387046"},
@@ -797,7 +830,7 @@
       {"name":null,"center":[-5.496086,36.188119],"radiusM":28.3,"source":"osm","ref":"way/430399929"}
     ],
     "gn-2514868": [
-      {"name":"Zona de Especial Protección para las Aves Mar Menor","center":[-0.835214,37.732343],"radiusM":1164.6,"source":"osm","ref":"relation/4461247"},
+      {"name":"Zona de Especial Protección para las Aves Mar Menor","center":[-0.857769,37.729119],"radiusM":256.9,"source":"osm","ref":"relation/4461247"},
       {"name":"Parque La Dorada","center":[-0.856166,37.747062],"radiusM":57.6,"source":"osm","ref":"way/329919477"},
       {"name":null,"center":[-0.852881,37.748018],"radiusM":37.4,"source":"osm","ref":"way/34000013"},
       {"name":"Los Narejos","center":[-0.82967,37.756184],"radiusM":49.7,"source":"osm","ref":"way/125483230"},
@@ -833,7 +866,7 @@
       {"name":null,"center":[-0.587704,39.622266],"radiusM":47.5,"source":"osm","ref":"way/544665415"}
     ],
     "gn-2515045": [
-      {"name":"Parque Cantarranas","center":[-3.648143,38.095296],"radiusM":88.7,"source":"osm","ref":"way/469413533"},
+      {"name":"Parque Cantarranas","center":[-3.648141,38.095295],"radiusM":88.6,"source":"osm","ref":"way/469413533"},
       {"name":"Paseo de la Virgen de Linarejos","center":[-3.628697,38.102382],"radiusM":30.7,"source":"osm","ref":"way/297177346"},
       {"name":"Parque Félix Rodríguez de la Fuente","center":[-3.644038,38.09011],"radiusM":33.7,"source":"osm","ref":"way/217135766"},
       {"name":null,"center":[-3.619785,38.103609],"radiusM":47.5,"source":"osm","ref":"way/1545975770"},
@@ -932,7 +965,7 @@
       {"name":"Parque Picadueña","center":[-6.152086,36.684924],"radiusM":70.9,"source":"osm","ref":"way/297353454"},
       {"name":null,"center":[-6.135803,36.676014],"radiusM":56.4,"source":"osm","ref":"relation/15583359"},
       {"name":"Parque \"Antonio Sanz Zamorano\"","center":[-6.108612,36.708961],"radiusM":52.8,"source":"osm","ref":"way/319079587"},
-      {"name":null,"center":[-6.161565,36.690602],"radiusM":70,"source":"osm","ref":"way/1316336292"}
+      {"name":null,"center":[-6.099134,36.689573],"radiusM":61.8,"source":"osm","ref":"way/1597103655"}
     ],
     "gn-2516336": [
       {"name":"Parc de Montaner","center":[0.160193,38.790343],"radiusM":36.3,"source":"osm","ref":"way/100522649"},
@@ -972,7 +1005,6 @@
     ],
     "gn-2516474": [],
     "gn-2516479": [
-      {"name":"Parc natural de ses Salines","center":[1.438845,38.888437],"radiusM":231.7,"source":"osm","ref":"way/174630254"},
       {"name":null,"center":[1.447401,38.927316],"radiusM":87.8,"source":"osm","ref":"way/1280921923"},
       {"name":null,"center":[1.439936,38.927075],"radiusM":59,"source":"osm","ref":"way/804417437"},
       {"name":null,"center":[1.410914,38.902687],"radiusM":41.6,"source":"osm","ref":"way/1044731737"},
@@ -981,7 +1013,8 @@
       {"name":null,"center":[1.416359,38.913336],"radiusM":33.1,"source":"osm","ref":"way/805116193"},
       {"name":null,"center":[1.430521,38.906904],"radiusM":34.2,"source":"osm","ref":"way/1287123751"},
       {"name":null,"center":[1.432391,38.922602],"radiusM":33,"source":"osm","ref":"way/803324423"},
-      {"name":null,"center":[1.410387,38.898398],"radiusM":29.5,"source":"osm","ref":"way/340142084"}
+      {"name":null,"center":[1.410387,38.898398],"radiusM":29.5,"source":"osm","ref":"way/340142084"},
+      {"name":null,"center":[1.440033,38.92331],"radiusM":29.3,"source":"osm","ref":"way/803900968"}
     ],
     "gn-2516480": [
       {"name":"Parc de les Hortes","center":[-0.5784,38.626152],"radiusM":37.3,"source":"osm","ref":"way/167796150"},
@@ -1006,7 +1039,7 @@
       {"name":"Parque \"Alonso Sánchez\"","center":[-6.947289,37.258145],"radiusM":54,"source":"osm","ref":"way/115494304"},
       {"name":"Parque de los Olivos","center":[-6.938772,37.279157],"radiusM":63.7,"source":"osm","ref":"way/127053538"},
       {"name":"Parque de la Esperanza","center":[-6.948805,37.257629],"radiusM":33.6,"source":"osm","ref":"way/115493107"},
-      {"name":"Parque \"Juan Duque\" (way/301293394)","center":[-6.931169,37.273504],"radiusM":56.1,"source":"osm","ref":"way/301293394"}
+      {"name":"Parque \"Juan Duque\"","center":[-6.931169,37.273504],"radiusM":56.1,"source":"osm","ref":"way/301293394"}
     ],
     "gn-2516797": [
       {"name":"Parque Municipal Vicente Garaulet Sequero","center":[-1.698867,38.506619],"radiusM":55.7,"source":"osm","ref":"way/164047541"},
@@ -1017,7 +1050,7 @@
     "gn-2516852": [],
     "gn-2516860": [],
     "gn-2516902": [
-      {"name":"Parc Alfonso XIII","center":[-0.649597,38.103987],"radiusM":433.2,"source":"osm","ref":"relation/7133669"},
+      {"name":"Parc Alfonso XIII","center":[-0.649609,38.103923],"radiusM":432,"source":"osm","ref":"relation/7133669"},
       {"name":null,"center":[-0.658602,38.090447],"radiusM":67.3,"source":"osm","ref":"way/688124126"},
       {"name":"Parc de la Reina Sofía","center":[-0.649875,38.08912],"radiusM":49.3,"source":"osm","ref":"way/36964303"},
       {"name":"Parc de les Nyores","center":[-0.651395,38.078805],"radiusM":69.2,"source":"osm","ref":"way/54166470"},
@@ -1033,7 +1066,11 @@
       {"name":"Parque de las Alquerías","center":[-3.630571,37.18639],"radiusM":47.8,"source":"osm","ref":"way/157078139"},
       {"name":"Jardines del Carmen de los Mártires","center":[-3.5865,37.172741],"radiusM":55.3,"source":"osm","ref":"way/912904335"},
       {"name":"Parque Serrallo","center":[-3.581589,37.15717],"radiusM":40.6,"source":"osm","ref":"way/421718256"},
-      {"name":"Parque Universitario de Fuentenueva","center":[-3.605891,37.184175],"radiusM":37.9,"source":"osm","ref":"way/40197995"}
+      {"name":"Parque Universitario de Fuentenueva","center":[-3.605891,37.184175],"radiusM":37.9,"source":"osm","ref":"way/40197995"},
+      {"name":"Parque 28 de Febrero","center":[-3.601485,37.202163],"radiusM":39.7,"source":"osm","ref":"way/28375807"},
+      {"name":"Parque Carlos Cano","center":[-3.595814,37.15615],"radiusM":47.6,"source":"osm","ref":"way/103720722"},
+      {"name":null,"center":[-3.602794,37.221185],"radiusM":33.4,"source":"osm","ref":"way/1442756717"},
+      {"name":null,"center":[-3.58837,37.187317],"radiusM":33.2,"source":"osm","ref":"way/29410830"}
     ],
     "gn-2517367": [
       {"name":"Parc d'Ausiàs March","center":[-0.177673,38.964408],"radiusM":83.2,"source":"osm","ref":"way/492639137"},
@@ -1074,7 +1111,6 @@
       {"name":"Parque Norte","center":[-5.720587,37.398212],"radiusM":30.6,"source":"osm","ref":"way/521111615"}
     ],
     "gn-2518207": [
-      {"name":"Parque Natural de la Bahía de Cádiz","center":[-6.210774,36.595116],"radiusM":513.4,"source":"osm","ref":"way/136987470"},
       {"name":"Parque Guadalete","center":[-6.206848,36.604767],"radiusM":162.5,"source":"osm","ref":"way/1281431465"},
       {"name":"Parque \"Alcalde Antonio Álvarez Herrera\"","center":[-6.217502,36.612181],"radiusM":48.6,"source":"osm","ref":"way/158327291"},
       {"name":null,"center":[-6.216981,36.605518],"radiusM":38.1,"source":"osm","ref":"way/257057041"},
@@ -1106,7 +1142,7 @@
     ],
     "gn-2518505": [
       {"name":"Embalse de Elda","center":[-0.795766,38.498608],"radiusM":89.9,"source":"osm","ref":"way/78809655"},
-      {"name":"Jardín Vinalopó (way/430121081)","center":[-0.794838,38.483608],"radiusM":43.3,"source":"osm","ref":"way/430121081"},
+      {"name":"Jardín Vinalopó","center":[-0.794838,38.483608],"radiusM":43.3,"source":"osm","ref":"way/430121081"},
       {"name":null,"center":[-0.79831,38.468539],"radiusM":32.3,"source":"osm","ref":"way/1154384798"},
       {"name":"Parc del Campet","center":[-0.780399,38.481816],"radiusM":31.8,"source":"osm","ref":"way/162080112"},
       {"name":null,"center":[-0.775874,38.486124],"radiusM":37.2,"source":"osm","ref":"way/168605129"}
@@ -1146,7 +1182,8 @@
       {"name":null,"center":[-5.931618,37.28161],"radiusM":33,"source":"osm","ref":"way/128609214"},
       {"name":"Parque de los Reyes Magos","center":[-5.914718,37.274101],"radiusM":29.1,"source":"osm","ref":"way/40234410"},
       {"name":"Parque Convento de San José","center":[-5.936062,37.293548],"radiusM":36.1,"source":"osm","ref":"way/71008974"},
-      {"name":"Recreo de Santa Ana","center":[-5.927245,37.287321],"radiusM":28.8,"source":"osm","ref":"way/236942877"}
+      {"name":"Recreo de Santa Ana","center":[-5.927245,37.287321],"radiusM":28.8,"source":"osm","ref":"way/236942877"},
+      {"name":"Plaza del 8 de Marzo","center":[-5.921491,37.291135],"radiusM":28.5,"source":"osm","ref":"way/110263640"}
     ],
     "gn-2518820": [
       {"name":null,"center":[-5.84096,38.95126],"radiusM":158.5,"source":"osm","ref":"way/1179844464"},
@@ -1161,7 +1198,6 @@
       {"name":null,"center":[-5.871003,38.97133],"radiusM":30.7,"source":"osm","ref":"way/951253331"}
     ],
     "gn-2518878": [
-      {"name":"Reserva Marina del Cap de Sant Antoni","center":[0.128151,38.84037],"radiusM":553.4,"source":"osm","ref":"relation/10286096"},
       {"name":"Parc Natural del Montgó","center":[0.106279,38.823456],"radiusM":71.8,"source":"osm","ref":"relation/1201541"},
       {"name":null,"center":[0.108239,38.83341],"radiusM":143.2,"source":"osm","ref":"way/191693306"},
       {"name":null,"center":[0.099151,38.82602],"radiusM":70.7,"source":"osm","ref":"way/188022883"},
@@ -1181,16 +1217,13 @@
       {"name":"Parque del Alto","center":[-3.620178,39.068581],"radiusM":29.3,"source":"osm","ref":"way/244343761"}
     ],
     "gn-2518949": [
-      {"name":"Desembocadura i Front Litoral del Xúquer","center":[-0.239856,39.152835],"radiusM":83.4,"source":"osm","ref":"way/78665075"},
+      {"name":"Desembocadura i Front Litoral del Xúquer","center":[-0.239941,39.15278],"radiusM":76,"source":"osm","ref":"way/78665075"},
       {"name":null,"center":[-0.255241,39.159153],"radiusM":33.2,"source":"osm","ref":"way/1265827042"},
-      {"name":null,"center":[-0.236244,39.179888],"radiusM":28.9,"source":"osm","ref":"way/486232383"},
-      {"name":null,"center":[-0.258455,39.186525],"radiusM":34.7,"source":"osm","ref":"way/216624918"}
+      {"name":null,"center":[-0.236244,39.179888],"radiusM":28.9,"source":"osm","ref":"way/486232383"}
     ],
     "gn-2519068": [
       {"name":"Parc Poliesportiu Municipal","center":[-0.433696,39.480248],"radiusM":37.3,"source":"osm","ref":"way/119450989"},
       {"name":null,"center":[-0.427694,39.482272],"radiusM":52,"source":"osm","ref":"way/1525109560"},
-      {"name":null,"center":[-0.422865,39.496946],"radiusM":36.4,"source":"osm","ref":"way/601882431"},
-      {"name":"Parc de Clara Campoamor","center":[-0.425312,39.461965],"radiusM":32.7,"source":"osm","ref":"way/41393224"},
       {"name":null,"center":[-0.428755,39.489617],"radiusM":33,"source":"osm","ref":"way/602234971"}
     ],
     "gn-2519110": [
@@ -1245,7 +1278,7 @@
     ],
     "gn-2519466": [
       {"name":"Parc Municipal Pablo Iglesias","center":[-0.419369,39.461682],"radiusM":44.9,"source":"osm","ref":"way/96122007"},
-      {"name":"Parc d'Ernest Lluch","center":[-0.407377,39.473334],"radiusM":30.9,"source":"osm","ref":"way/515089466"}
+      {"name":"Parc de Clara Campoamor","center":[-0.425313,39.461965],"radiusM":32.7,"source":"osm","ref":"way/41393224"}
     ],
     "gn-2519477": [
       {"name":"Cordon Dunar de Chipiona","center":[-6.434908,36.715069],"radiusM":92.9,"source":"osm","ref":"way/190505690"},
@@ -1253,7 +1286,7 @@
       {"name":null,"center":[-6.437769,36.729189],"radiusM":34.4,"source":"osm","ref":"way/501452585"}
     ],
     "gn-2519513": [
-      {"name":"Parque Natural de Bahía de Cádiz","center":[-6.157882,36.435723],"radiusM":304.6,"source":"osm","ref":"way/326987355"},
+      {"name":"Parque Natural de Bahía de Cádiz","center":[-6.164727,36.422983],"radiusM":69.2,"source":"osm","ref":"way/326987355"},
       {"name":"Parque Periurbano Las Albinas (Recinto Ferial)","center":[-6.155465,36.428909],"radiusM":106.4,"source":"osm","ref":"way/142824640"},
       {"name":"La Longuera","center":[-6.156276,36.423216],"radiusM":47.8,"source":"osm","ref":"way/484219680"},
       {"name":"Colina de Santa Ana","center":[-6.151412,36.415023],"radiusM":49,"source":"osm","ref":"way/186528299"},
@@ -1275,7 +1308,7 @@
       {"name":"El Arboreto de El Carambolo","center":[-6.037821,37.387768],"radiusM":39.6,"source":"osm","ref":"way/31431554"},
       {"name":"Parque de la Cultura","center":[-6.06138,37.403103],"radiusM":36.1,"source":"osm","ref":"way/403258620"},
       {"name":"Parque Verde","center":[-6.060139,37.382983],"radiusM":32.7,"source":"osm","ref":"way/108700745"},
-      {"name":"Parque Joaquín Ruiz Jiménez","center":[-6.035124,37.38139],"radiusM":36.3,"source":"osm","ref":"way/78503289"}
+      {"name":"Parque Parlamento de Andalucía","center":[-6.058185,37.379389],"radiusM":34.3,"source":"osm","ref":"way/622314777"}
     ],
     "gn-2519752": [
       {"name":"Parc del Guitarrista Manuel Babiloni","center":[-0.023185,39.992558],"radiusM":50.1,"source":"osm","ref":"way/31775022"},
@@ -1294,7 +1327,7 @@
     ],
     "gn-2520055": [],
     "gn-2520058": [
-      {"name":"Parque Regional Sierra de la Muela, Cabo Tiñoso y Roldán","center":[-1.021794,37.577602],"radiusM":354.6,"source":"osm","ref":"relation/4470279"},
+      {"name":"Parque Regional Sierra de la Muela, Cabo Tiñoso y Roldán","center":[-1.021765,37.577669],"radiusM":346.8,"source":"osm","ref":"relation/4470279"},
       {"name":"Cuesta del Batel","center":[-0.977492,37.601473],"radiusM":37.2,"source":"osm","ref":"way/370325186"},
       {"name":"Parque de Los Juncos","center":[-0.987153,37.61083],"radiusM":29,"source":"osm","ref":"way/34108919"},
       {"name":"Parque La Rambla","center":[-0.996836,37.611238],"radiusM":54.5,"source":"osm","ref":"way/300560856"},
@@ -1352,8 +1385,8 @@
       {"name":null,"center":[2.48224,39.550685],"radiusM":44.7,"source":"osm","ref":"way/457317308"}
     ],
     "gn-2520496": [
-      {"name":"Salines de Calp","center":[0.066624,38.644682],"radiusM":235.7,"source":"osm","ref":"way/78814725"},
-      {"name":"Parc Natural del Penyal d'Ifac","center":[0.072308,38.634578],"radiusM":82.2,"source":"osm","ref":"relation/2172136"},
+      {"name":"Salines de Calp","center":[0.068741,38.647715],"radiusM":150.7,"source":"osm","ref":"way/78814725"},
+      {"name":"Parc Natural del Penyal d'Ifac","center":[0.072357,38.63579],"radiusM":77.9,"source":"osm","ref":"relation/2172136"},
       {"name":null,"center":[0.027496,38.638076],"radiusM":28.7,"source":"osm","ref":"way/823864617"}
     ],
     "gn-2520502": [
@@ -1363,8 +1396,8 @@
       {"name":null,"center":[-0.879507,38.137309],"radiusM":28.3,"source":"osm","ref":"way/424996920"}
     ],
     "gn-2520600": [
-      {"name":"Parque Celestino Mutis","center":[-6.279676,36.523862],"radiusM":39.2,"source":"osm","ref":"way/174608026"},
-      {"name":"Parque Genovés","center":[-6.30371,36.536262],"radiusM":41.2,"source":"osm","ref":"way/23950360"},
+      {"name":"Parque Celestino Mutis","center":[-6.279664,36.523858],"radiusM":39.4,"source":"osm","ref":"way/174608026"},
+      {"name":"Parque Genovés","center":[-6.303707,36.536264],"radiusM":41.3,"source":"osm","ref":"way/23950360"},
       {"name":"Plaza de España","center":[-6.293198,36.535099],"radiusM":52.3,"source":"osm","ref":"way/23950423"},
       {"name":"Jardines de Koutinoussa","center":[-6.282322,36.517],"radiusM":37.9,"source":"osm","ref":"way/97603369"}
     ],
@@ -1385,7 +1418,7 @@
       {"name":"Ciudad de los Niños","center":[-4.44839,37.473653],"radiusM":43.7,"source":"osm","ref":"way/704491949"}
     ],
     "gn-2520709": [
-      {"name":"Paratge Natural Municipal el Clot de la Mare de Déu","center":[-0.06297,39.884903],"radiusM":41.5,"source":"osm","ref":"way/37932377"},
+      {"name":"Paratge Natural Municipal el Clot de la Mare de Déu","center":[-0.063052,39.884952],"radiusM":33,"source":"osm","ref":"way/37932377"},
       {"name":"Plaça de l'Hereu","center":[-0.09028,39.885443],"radiusM":37.5,"source":"osm","ref":"way/544217593"},
       {"name":null,"center":[-0.083095,39.898693],"radiusM":34.4,"source":"osm","ref":"way/1215258297"},
       {"name":"Parc de Quarts de Calatrava","center":[-0.077848,39.886203],"radiusM":29.3,"source":"osm","ref":"way/37961863"}
@@ -1399,7 +1432,8 @@
       {"name":null,"center":[-0.426642,39.522847],"radiusM":78.9,"source":"osm","ref":"way/1431947807"},
       {"name":"Jardí de Polifil","center":[-0.404275,39.492165],"radiusM":40.5,"source":"osm","ref":"way/23761016"},
       {"name":"Parc de les Coves Camales","center":[-0.415568,39.502161],"radiusM":36.9,"source":"osm","ref":"way/45074982"},
-      {"name":null,"center":[-0.428549,39.499329],"radiusM":44.9,"source":"osm","ref":"way/603475764"}
+      {"name":null,"center":[-0.403147,39.497398],"radiusM":39.8,"source":"osm","ref":"way/23761810"},
+      {"name":"la Devesa del Castell","center":[-0.406315,39.504351],"radiusM":49.3,"source":"osm","ref":"way/544887211"}
     ],
     "gn-2520833": [
       {"name":null,"center":[-6.084121,37.39515],"radiusM":100.5,"source":"osm","ref":"way/772212103"},
@@ -1408,8 +1442,10 @@
       {"name":"Parque Carlos Cano","center":[-6.064901,37.375972],"radiusM":48.8,"source":"osm","ref":"way/78631101"},
       {"name":"Parque La Florida","center":[-6.065295,37.369051],"radiusM":33.2,"source":"osm","ref":"way/449538934"},
       {"name":"Una Pará en Gines","center":[-6.075491,37.390183],"radiusM":51.7,"source":"osm","ref":"way/275855345"},
-      {"name":"Parque Parlamento de Andalucía","center":[-6.058185,37.379389],"radiusM":34.3,"source":"osm","ref":"way/622314777"},
-      {"name":null,"center":[-6.075621,37.376922],"radiusM":37.5,"source":"osm","ref":"way/449538633"}
+      {"name":null,"center":[-6.075621,37.376922],"radiusM":37.5,"source":"osm","ref":"way/449538633"},
+      {"name":"Parque Las Portadas","center":[-6.080315,37.364884],"radiusM":33.5,"source":"osm","ref":"way/287039171"},
+      {"name":"Parque Los Álamos I","center":[-6.075352,37.371745],"radiusM":32.8,"source":"osm","ref":"way/77183295"},
+      {"name":"Parque Teniente Guillermo Antúnez","center":[-6.072249,37.386477],"radiusM":33.7,"source":"osm","ref":"way/153361064"}
     ],
     "gn-2520968": [
       {"name":null,"center":[-0.467625,39.594526],"radiusM":51.5,"source":"osm","ref":"way/545063069"},
@@ -1419,7 +1455,7 @@
       {"name":"Parque de la Alpujarra","center":[-2.944135,36.844061],"radiusM":92.6,"source":"osm","ref":"way/264279813"}
     ],
     "gn-2521088": [
-      {"name":"Parc Natural de la Serra Gelada","center":[-0.143186,38.525136],"radiusM":1042.2,"source":"osm","ref":"relation/10285465"},
+      {"name":"Parc Natural de la Serra Gelada","center":[-0.105804,38.528753],"radiusM":46.8,"source":"osm","ref":"relation/10285465"},
       {"name":"Parc Municipal de Foietes","center":[-0.136594,38.543431],"radiusM":38.9,"source":"osm","ref":"relation/5642561"},
       {"name":"Parc de la Séquia Mare","center":[-0.120001,38.547026],"radiusM":63.8,"source":"osm","ref":"way/485316136"},
       {"name":"Parc de L'Aigüera","center":[-0.129037,38.539297],"radiusM":30,"source":"osm","ref":"way/1486480017"},
@@ -1471,7 +1507,7 @@
       {"name":"Jardines de la Universidad","center":[-7.004006,38.884992],"radiusM":56.6,"source":"osm","ref":"relation/9683673"}
     ],
     "gn-2521456": [
-      {"name":"Reserva Natural do Sapal de Castro Marim e Vila Real de Santo António","center":[-7.429807,37.224015],"radiusM":573.5,"source":"osm","ref":"relation/9775640"},
+      {"name":"Reserva Natural do Sapal de Castro Marim e Vila Real de Santo António","center":[-7.42983,37.223981],"radiusM":573.9,"source":"osm","ref":"relation/9775640"},
       {"name":"Parque Municipal Prudencio Navarro","center":[-7.403737,37.212632],"radiusM":41.9,"source":"osm","ref":"way/185319765"},
       {"name":"Parque Infantil Almería","center":[-7.398167,37.204932],"radiusM":28.4,"source":"osm","ref":"way/632276320"}
     ],
@@ -1538,7 +1574,6 @@
       {"name":"Desembocadura del Riu de l’Algar","center":[-0.046879,38.611874],"radiusM":73.6,"source":"osm","ref":"way/78814716"}
     ],
     "gn-2521847": [
-      {"name":"Monumento Natural Peñones de San Cristóbal","center":[-3.694357,36.726316],"radiusM":41,"source":"osm","ref":"way/231972344"},
       {"name":"Parque El Majuelo","center":[-3.693768,36.731741],"radiusM":45.5,"source":"osm","ref":"way/154475655"}
     ],
     "gn-2521855": [
@@ -1630,7 +1665,7 @@
       {"name":null,"center":[-5.452637,36.152197],"radiusM":32,"source":"osm","ref":"way/311562397"}
     ],
     "gn-2522057": [
-      {"name":null,"center":[-0.376286,39.408176],"radiusM":33.1,"source":"osm","ref":"way/216269645"},
+      {"name":null,"center":[-0.376433,39.408186],"radiusM":30.7,"source":"osm","ref":"way/216269645"},
       {"name":null,"center":[-0.3942,39.413648],"radiusM":31.6,"source":"osm","ref":"way/1469410895"},
       {"name":null,"center":[-0.387199,39.410942],"radiusM":30.7,"source":"osm","ref":"way/1233826983"}
     ],
@@ -1639,7 +1674,6 @@
       {"name":null,"center":[-0.462821,39.47212],"radiusM":33,"source":"osm","ref":"way/15564660"}
     ],
     "gn-2522091": [
-      {"name":"Prat de Maristany","center":[3.114284,39.842993],"radiusM":79.4,"source":"osm","ref":"way/1396169294"},
       {"name":"Parc de la Quarantena","center":[3.141276,39.837153],"radiusM":29.5,"source":"osm","ref":"way/40755712"},
       {"name":null,"center":[3.123319,39.839246],"radiusM":37.3,"source":"osm","ref":"way/514578447"},
       {"name":null,"center":[3.121147,39.838657],"radiusM":33.7,"source":"osm","ref":"way/514578448"},
@@ -1714,12 +1748,12 @@
       {"name":"Parque Periurbano La Pulgosa","center":[-1.868344,38.965655],"radiusM":148.8,"source":"osm","ref":"way/173756517"},
       {"name":"Centro de Recuperación de Aves","center":[-1.828099,38.997163],"radiusM":102.4,"source":"osm","ref":"way/172665349"},
       {"name":"Club Tiro de Pichón","center":[-1.862165,38.966372],"radiusM":107.4,"source":"osm","ref":"way/141083762"},
-      {"name":"Jardín Botánico de Castilla-La Mancha","center":[-1.859733,38.973766],"radiusM":62.8,"source":"osm","ref":"way/139980346"},
+      {"name":"Jardín Botánico de Castilla-La Mancha","center":[-1.860022,38.975113],"radiusM":58.3,"source":"osm","ref":"way/139980346"},
       {"name":"Parque Fiesta del Árbol","center":[-1.874895,38.99961],"radiusM":62.3,"source":"osm","ref":"way/172912302"},
       {"name":"Parque lineal (way/283621812)","center":[-1.85791,39.003978],"radiusM":36,"source":"osm","ref":"way/283621812"},
       {"name":null,"center":[-1.878741,39.013829],"radiusM":31.3,"source":"osm","ref":"way/142947357"},
       {"name":"Parque lineal (way/372579556)","center":[-1.851349,38.996382],"radiusM":33.6,"source":"osm","ref":"way/372579556"},
-      {"name":"Parque San Antonio Abad (way/130711524)","center":[-1.848631,38.995466],"radiusM":36.8,"source":"osm","ref":"way/130711524"},
+      {"name":"Parque San Antonio Abad","center":[-1.848631,38.995466],"radiusM":36.8,"source":"osm","ref":"way/130711524"},
       {"name":null,"center":[-1.861803,38.975058],"radiusM":56.7,"source":"osm","ref":"way/561456215"}
     ],
     "gn-2522297": [
@@ -1739,16 +1773,13 @@
     "gn-2522430": [],
     "gn-2522437": [],
     "gn-2567529": [
-      {"name":"Marjal dels Moros","center":[-0.248448,39.632851],"radiusM":465.9,"source":"osm","ref":"relation/1188416"},
-      {"name":null,"center":[-0.266305,39.630322],"radiusM":43.2,"source":"osm","ref":"way/77898461"},
       {"name":"Parc de la Gerència","center":[-0.223578,39.659038],"radiusM":81.5,"source":"osm","ref":"way/1458486121"},
-      {"name":"Microreserva de Flora Marjal dels Moros-A","center":[-0.254081,39.623747],"radiusM":73.4,"source":"osm","ref":"way/1134646172"},
       {"name":null,"center":[-0.224722,39.657521],"radiusM":71.4,"source":"osm","ref":"way/1458486255"},
       {"name":null,"center":[-0.226416,39.657935],"radiusM":38.2,"source":"osm","ref":"way/1458486204"}
     ],
     "gn-3104316": [
       {"name":"ZEC Garate-Santa Bárbara KBE","center":[-2.184612,43.285375],"radiusM":100.9,"source":"osm","ref":"relation/7668934"},
-      {"name":"Iñurritzako Biotopoa","center":[-2.158214,43.287529],"radiusM":112.4,"source":"osm","ref":"way/641188042"},
+      {"name":"Iñurritzako Biotopoa","center":[-2.158275,43.287575],"radiusM":108.3,"source":"osm","ref":"way/641188042"},
       {"name":null,"center":[-2.175226,43.268056],"radiusM":65.7,"source":"osm","ref":"way/1314901564"},
       {"name":null,"center":[-2.141278,43.281404],"radiusM":125.4,"source":"osm","ref":"way/1245260838"},
       {"name":null,"center":[-2.153008,43.268685],"radiusM":68.6,"source":"osm","ref":"way/1314894353"},
@@ -1781,7 +1812,6 @@
       {"name":"Jardines Escultor Baltasar Lobo","center":[-5.755715,41.499086],"radiusM":39.9,"source":"osm","ref":"way/122309898"}
     ],
     "gn-3104475": [
-      {"name":"ZEC Río Landro","center":[-7.612518,43.644748],"radiusM":98.1,"source":"osm","ref":"relation/11957733"},
       {"name":"ZEC Monte Maior","center":[-7.564522,43.659085],"radiusM":174,"source":"osm","ref":"relation/9716198"},
       {"name":null,"center":[-7.581881,43.677148],"radiusM":102.6,"source":"osm","ref":"way/593444845"},
       {"name":null,"center":[-7.613324,43.649539],"radiusM":107.2,"source":"osm","ref":"way/267108363"},
@@ -1790,12 +1820,14 @@
       {"name":null,"center":[-7.587694,43.656077],"radiusM":83.7,"source":"osm","ref":"way/448818050"},
       {"name":null,"center":[-7.61908,43.663402],"radiusM":92.2,"source":"osm","ref":"way/268406376"},
       {"name":null,"center":[-7.603786,43.641912],"radiusM":101.5,"source":"osm","ref":"way/382295106"},
-      {"name":null,"center":[-7.615512,43.658554],"radiusM":56.5,"source":"osm","ref":"way/596203974"}
+      {"name":null,"center":[-7.615512,43.658554],"radiusM":56.5,"source":"osm","ref":"way/596203974"},
+      {"name":null,"center":[-7.605354,43.651756],"radiusM":79.7,"source":"osm","ref":"way/233605150"}
     ],
     "gn-3104499": [
-      {"name":"Salburua","center":[-2.627927,42.859024],"radiusM":185.7,"source":"osm","ref":"relation/14650853"},
+      {"name":"Salburuko parkea","center":[-2.645669,42.853054],"radiusM":136,"source":"osm","ref":"way/27083922"},
+      {"name":"Salburua","center":[-2.645567,42.855489],"radiusM":92.8,"source":"osm","ref":"relation/14650853"},
       {"name":"Zabalganeko parkea","center":[-2.712625,42.836459],"radiusM":106.3,"source":"osm","ref":"way/587305695"},
-      {"name":"Olarizuko lorategi botanikoa","center":[-2.65924,42.829031],"radiusM":74.6,"source":"osm","ref":"way/45099839"},
+      {"name":"Olarizuko lorategi botanikoa","center":[-2.659979,42.828659],"radiusM":67.7,"source":"osm","ref":"way/45099839"},
       {"name":"Zadorrako parkea","center":[-2.69392,42.873549],"radiusM":129.7,"source":"osm","ref":"way/45017050"},
       {"name":null,"center":[-2.645569,42.878886],"radiusM":97.6,"source":"osm","ref":"way/291179463"},
       {"name":null,"center":[-2.691054,42.875235],"radiusM":85.3,"source":"osm","ref":"way/172258895"},
@@ -1835,7 +1867,8 @@
       {"name":null,"center":[1.738254,41.226429],"radiusM":78.3,"source":"osm","ref":"way/182423975"},
       {"name":"Parc de Baix-A-Mar","center":[1.726832,41.217574],"radiusM":44.6,"source":"osm","ref":"relation/7630589"},
       {"name":null,"center":[1.707687,41.212464],"radiusM":30.1,"source":"osm","ref":"relation/11256599"},
-      {"name":"Parc de Solicrup","center":[1.741381,41.224642],"radiusM":30.4,"source":"osm","ref":"way/180240231"}
+      {"name":"Parc de Solicrup","center":[1.741381,41.224642],"radiusM":30.4,"source":"osm","ref":"way/180240231"},
+      {"name":null,"center":[1.751971,41.226639],"radiusM":30.2,"source":"osm","ref":"way/1239812876"}
     ],
     "gn-3105214": [
       {"name":null,"center":[-3.941264,40.478117],"radiusM":30.8,"source":"osm","ref":"way/35434309"},
@@ -1858,7 +1891,7 @@
     "gn-3105575": [
       {"name":"Parque Botánico Enrique Valdés","center":[-8.77132,42.590754],"radiusM":56.2,"source":"osm","ref":"way/390948999"},
       {"name":"Parque Miguel Hernández","center":[-8.766179,42.599211],"radiusM":37.6,"source":"osm","ref":"way/233844362"},
-      {"name":"Parque do Centenario","center":[-8.769252,42.596772],"radiusM":36.9,"source":"osm","ref":"way/233844360"},
+      {"name":"Parque do Centenario","center":[-8.769225,42.596766],"radiusM":34.6,"source":"osm","ref":"way/233844360"},
       {"name":"Parque da Xunqueira","center":[-8.767469,42.592321],"radiusM":36.5,"source":"osm","ref":"way/390404737"},
       {"name":"Pazo da Golpelleira","center":[-8.758372,42.601187],"radiusM":30.5,"source":"osm","ref":"way/1149386341"}
     ],
@@ -1868,7 +1901,7 @@
       {"name":"Parc del Molí d'en Rovira","center":[1.705723,41.337969],"radiusM":41.1,"source":"osm","ref":"way/209536122"}
     ],
     "gn-3105803": [
-      {"name":"Parc Torre d'en Dolça","center":[1.158004,41.099935],"radiusM":186.5,"source":"osm","ref":"way/194312853"},
+      {"name":"Parc Torre d'en Dolça","center":[1.157862,41.099797],"radiusM":176.3,"source":"osm","ref":"way/194312853"},
       {"name":"Jardí del Castell","center":[1.14851,41.11375],"radiusM":29.2,"source":"osm","ref":"way/1136276784"},
       {"name":"Parc dels Aragalls","center":[1.151348,41.10664],"radiusM":33.3,"source":"osm","ref":"way/42384968"},
       {"name":"Parc de la Riera","center":[1.145726,41.108522],"radiusM":31.4,"source":"osm","ref":"way/42404223"}
@@ -1876,10 +1909,11 @@
     "gn-3105935": [
       {"name":"Parc de la Marina","center":[2.028429,41.313529],"radiusM":57.1,"source":"osm","ref":"way/116802609"},
       {"name":"Parc de Can Ginestar","center":[2.011955,41.323514],"radiusM":33,"source":"osm","ref":"way/553781953"},
-      {"name":"Parc de la Torre-Roja (way/557011631)","center":[2.020417,41.321532],"radiusM":39.9,"source":"osm","ref":"way/557011631"},
+      {"name":"Parc de la Torre-Roja","center":[2.020417,41.321532],"radiusM":39.9,"source":"osm","ref":"way/557011631"},
       {"name":"Parc de la Pau","center":[2.02456,41.314308],"radiusM":34.3,"source":"osm","ref":"way/556719790"},
       {"name":null,"center":[2.021172,41.321049],"radiusM":37.7,"source":"osm","ref":"way/553786283"},
-      {"name":"Parc de Can Xic","center":[2.01474,41.315148],"radiusM":34.3,"source":"osm","ref":"way/558796025"}
+      {"name":"Parc de Can Xic","center":[2.01474,41.315148],"radiusM":34.3,"source":"osm","ref":"way/558796025"},
+      {"name":null,"center":[2.004541,41.317562],"radiusM":41.7,"source":"osm","ref":"way/622150408"}
     ],
     "gn-3105976": [
       {"name":"Parque de Castrelos","center":[-8.728669,42.215218],"radiusM":115.9,"source":"osm","ref":"relation/13483801"},
@@ -1934,7 +1968,7 @@
       {"name":null,"center":[-3.674828,40.175431],"radiusM":67.5,"source":"osm","ref":"way/935487488"},
       {"name":null,"center":[-3.670451,40.170535],"radiusM":67.7,"source":"osm","ref":"way/935487489"},
       {"name":"Parque De Los Olivos","center":[-3.673696,40.18111],"radiusM":55.8,"source":"osm","ref":"way/28508349"},
-      {"name":"Parque Adolfo Suárez (way/294560984)","center":[-3.688667,40.196158],"radiusM":44.8,"source":"osm","ref":"way/294560984"}
+      {"name":"Parque Adolfo Suárez","center":[-3.688667,40.196158],"radiusM":44.8,"source":"osm","ref":"way/294560984"}
     ],
     "gn-3107112": [
       {"name":"Parque Regional del Sureste","center":[-3.499154,40.330598],"radiusM":614.7,"source":"osm","ref":"way/1324838804"},
@@ -1995,7 +2029,7 @@
       {"name":null,"center":[-4.038143,43.358953],"radiusM":103.9,"source":"osm","ref":"way/291095777"},
       {"name":null,"center":[-4.019944,43.335978],"radiusM":144.2,"source":"osm","ref":"way/291314439"},
       {"name":null,"center":[-4.018892,43.358102],"radiusM":138.9,"source":"osm","ref":"way/291696159"},
-      {"name":null,"center":[-4.075907,43.336688],"radiusM":140.7,"source":"osm","ref":"way/291122589"},
+      {"name":null,"center":[-4.075907,43.336689],"radiusM":140.7,"source":"osm","ref":"way/291122589"},
       {"name":null,"center":[-4.055236,43.330418],"radiusM":117.1,"source":"osm","ref":"relation/9655670"},
       {"name":"Parque de Las Tablas","center":[-4.04898,43.360061],"radiusM":118.7,"source":"osm","ref":"way/263785216"},
       {"name":null,"center":[-4.022988,43.351351],"radiusM":112.1,"source":"osm","ref":"way/291122652"},
@@ -2010,10 +2044,10 @@
       {"name":"Parque Los Fresnos","center":[-3.477901,40.444277],"radiusM":46.9,"source":"osm","ref":"way/22994517"},
       {"name":null,"center":[-3.443898,40.462473],"radiusM":45.3,"source":"osm","ref":"way/448872559"},
       {"name":"Parque de las Veredillas","center":[-3.469713,40.465909],"radiusM":44.6,"source":"osm","ref":"way/24633779"},
-      {"name":null,"center":[-3.448674,40.460845],"radiusM":48.6,"source":"osm","ref":"way/204478569"}
+      {"name":null,"center":[-3.448674,40.460845],"radiusM":48.6,"source":"osm","ref":"way/204478569"},
+      {"name":null,"center":[-3.459868,40.462537],"radiusM":62,"source":"osm","ref":"way/23006121"}
     ],
     "gn-3107807": [
-      {"name":"Xarxa Natura 2000 de les costes de Tarragona","center":[1.423049,41.141644],"radiusM":448.3,"source":"osm","ref":"way/187181983"},
       {"name":null,"center":[1.420073,41.151492],"radiusM":73.9,"source":"osm","ref":"relation/12040082"},
       {"name":null,"center":[1.38712,41.139956],"radiusM":80.4,"source":"osm","ref":"relation/12040545"},
       {"name":null,"center":[1.423963,41.153195],"radiusM":59.5,"source":"osm","ref":"relation/12040079"},
@@ -2060,7 +2094,7 @@
       {"name":null,"center":[1.985353,41.551251],"radiusM":61.6,"source":"osm","ref":"relation/20770651"},
       {"name":null,"center":[2.000049,41.587778],"radiusM":54.5,"source":"osm","ref":"relation/1491158"},
       {"name":null,"center":[1.995683,41.550683],"radiusM":52.6,"source":"osm","ref":"relation/20770669"},
-      {"name":"Parc de les Nacions Unides (way/27874620)","center":[2.012278,41.583334],"radiusM":47,"source":"osm","ref":"way/27874620"},
+      {"name":"Parc de les Nacions Unides","center":[2.012278,41.583334],"radiusM":47,"source":"osm","ref":"way/27874620"},
       {"name":"la Devesa","center":[2.017236,41.552078],"radiusM":54.1,"source":"osm","ref":"way/724807317"},
       {"name":null,"center":[2.020819,41.593818],"radiusM":68.6,"source":"osm","ref":"way/977581166"},
       {"name":"Zona Esportiva Municipal de Can Jofresa","center":[2.021113,41.547519],"radiusM":55.8,"source":"osm","ref":"relation/7374102"}
@@ -2094,7 +2128,6 @@
       {"name":null,"center":[-2.472645,41.759162],"radiusM":41.4,"source":"osm","ref":"way/28362964"}
     ],
     "gn-3108877": [
-      {"name":"Espai Protegit Costes del Garraf","center":[1.831384,41.220461],"radiusM":867.9,"source":"osm","ref":"way/1544757712"},
       {"name":"Jardí de Terramar","center":[1.785668,41.226742],"radiusM":66.3,"source":"osm","ref":"way/52463451"},
       {"name":null,"center":[1.799433,41.238396],"radiusM":28.3,"source":"osm","ref":"relation/13111547"},
       {"name":null,"center":[1.805665,41.239918],"radiusM":37.3,"source":"osm","ref":"way/144382810"},
@@ -2102,9 +2135,16 @@
       {"name":null,"center":[1.791462,41.233942],"radiusM":29.3,"source":"osm","ref":"relation/12167097"}
     ],
     "gn-3109041": [
-      {"name":"Lamiakoko hezegunea","center":[-2.998774,43.318348],"radiusM":129,"source":"osm","ref":"way/172188522"},
+      {"name":"Lamiakoko hezegunea","center":[-2.997936,43.317826],"radiusM":91.7,"source":"osm","ref":"way/172188522"},
       {"name":"Ondejeda - Las Camporras parkea","center":[-3.013764,43.307532],"radiusM":80.7,"source":"osm","ref":"way/583981769"},
-      {"name":"Antiguas Baterías de Durañona","center":[-3.02412,43.29461],"radiusM":107.8,"source":"osm","ref":"way/372840745"}
+      {"name":"Antiguas Baterías de Durañona","center":[-3.02412,43.29461],"radiusM":107.8,"source":"osm","ref":"way/372840745"},
+      {"name":null,"center":[-3.025952,43.303704],"radiusM":64,"source":"osm","ref":"way/181250336"},
+      {"name":null,"center":[-3.02828,43.302092],"radiusM":43.6,"source":"osm","ref":"relation/2418255"},
+      {"name":"Rivas parkea","center":[-3.019379,43.310008],"radiusM":53.6,"source":"osm","ref":"way/376714600"},
+      {"name":null,"center":[-3.014959,43.303097],"radiusM":33.1,"source":"osm","ref":"way/284891850"},
+      {"name":"Benedikta parkea","center":[-3.010623,43.31397],"radiusM":34.6,"source":"osm","ref":"way/27386019"},
+      {"name":"Parque de Rivas","center":[-3.016359,43.30988],"radiusM":41.8,"source":"osm","ref":"way/1003613765"},
+      {"name":null,"center":[-3.022077,43.303418],"radiusM":35.1,"source":"osm","ref":"way/614256083"}
     ],
     "gn-3109050": [
       {"name":null,"center":[-3.702126,40.109257],"radiusM":48.9,"source":"osm","ref":"way/615894000"},
@@ -2119,18 +2159,24 @@
       {"name":"Parque de San José","center":[-4.106551,40.933534],"radiusM":56.7,"source":"osm","ref":"way/544578434"},
       {"name":"Huerta del Rey","center":[-4.130872,40.953034],"radiusM":41.1,"source":"osm","ref":"way/1424287678"},
       {"name":"Parque de la Dehesa","center":[-4.111009,40.935825],"radiusM":36,"source":"osm","ref":"way/47806118"},
-      {"name":null,"center":[-4.135764,40.942958],"radiusM":38.2,"source":"osm","ref":"way/1147394827"}
+      {"name":null,"center":[-4.135764,40.942958],"radiusM":38.2,"source":"osm","ref":"way/1147394827"},
+      {"name":null,"center":[-4.113668,40.948932],"radiusM":34.8,"source":"osm","ref":"way/294884472"}
     ],
     "gn-3109402": [
       {"name":"Parc del Turonet","center":[2.145752,41.487968],"radiusM":74.1,"source":"osm","ref":"way/172638280"},
       {"name":null,"center":[2.151822,41.4826],"radiusM":56.1,"source":"osm","ref":"way/433367425"},
-      {"name":"Parc dels Gorgs","center":[2.129443,41.484471],"radiusM":63.4,"source":"osm","ref":"way/414437758"}
+      {"name":"Parc dels Gorgs","center":[2.129443,41.484471],"radiusM":63.4,"source":"osm","ref":"way/414437758"},
+      {"name":null,"center":[2.133158,41.487],"radiusM":62.5,"source":"osm","ref":"way/346264956"},
+      {"name":"Parc de la Clota","center":[2.130655,41.497237],"radiusM":32.1,"source":"osm","ref":"way/708574241"},
+      {"name":null,"center":[2.154408,41.485372],"radiusM":29.8,"source":"osm","ref":"way/741244283"},
+      {"name":null,"center":[2.129964,41.486266],"radiusM":30.6,"source":"osm","ref":"way/414437759"}
     ],
     "gn-3109442": [
       {"name":"Parc del Pi Gros","center":[2.002822,41.395484],"radiusM":74.9,"source":"osm","ref":"relation/10031022"},
-      {"name":"Aiguamolls de Molins de Rei","center":[2.020856,41.395311],"radiusM":60.4,"source":"osm","ref":"way/50275179"},
       {"name":null,"center":[1.981659,41.397748],"radiusM":45.2,"source":"osm","ref":"relation/10030586"},
-      {"name":null,"center":[2.012904,41.385506],"radiusM":29.2,"source":"osm","ref":"way/222302585"}
+      {"name":null,"center":[2.012904,41.385506],"radiusM":29.2,"source":"osm","ref":"way/222302585"},
+      {"name":"Plaça d'Ernesto Che Guevara","center":[1.999351,41.388442],"radiusM":28.5,"source":"osm","ref":"way/179977116"},
+      {"name":null,"center":[2.017668,41.3851],"radiusM":34.7,"source":"osm","ref":"way/181454521"}
     ],
     "gn-3109453": [
       {"name":"Tellaetxe","center":[-2.990812,43.280397],"radiusM":99,"source":"osm","ref":"way/41281472"},
@@ -2138,20 +2184,28 @@
       {"name":"Parque Munoa","center":[-2.979753,43.283953],"radiusM":45,"source":"osm","ref":"way/300964642"},
       {"name":null,"center":[-3.003586,43.292146],"radiusM":33.1,"source":"osm","ref":"way/143902838"},
       {"name":"Parque Megapark","center":[-2.999609,43.288851],"radiusM":40.6,"source":"osm","ref":"way/56158481"},
-      {"name":"Parque Luis Urkullu - El Fuerte","center":[-2.982342,43.296133],"radiusM":42.2,"source":"osm","ref":"way/154747628"}
+      {"name":"Parque Luis Urkullu - El Fuerte","center":[-2.982342,43.296133],"radiusM":42.2,"source":"osm","ref":"way/154747628"},
+      {"name":"Parque de las Esculturas","center":[-2.994986,43.293471],"radiusM":32.6,"source":"osm","ref":"way/172698561"},
+      {"name":"Parque Ibarreta","center":[-2.994777,43.286542],"radiusM":57.6,"source":"osm","ref":"way/119030206"},
+      {"name":"Parque Serralta","center":[-2.98454,43.287241],"radiusM":46,"source":"osm","ref":"way/1311719677"},
+      {"name":"Parque Orconera","center":[-2.977921,43.288003],"radiusM":61.3,"source":"osm","ref":"way/160459541"}
     ],
     "gn-3109481": [
       {"name":null,"center":[-3.059857,43.330098],"radiusM":284.3,"source":"osm","ref":"way/277916440"},
       {"name":null,"center":[-3.053367,43.330761],"radiusM":182.7,"source":"osm","ref":"way/281309540"},
       {"name":null,"center":[-3.052445,43.32547],"radiusM":266,"source":"osm","ref":"relation/3736399"},
       {"name":null,"center":[-3.047716,43.32304],"radiusM":129.8,"source":"osm","ref":"way/293026376"},
-      {"name":null,"center":[-3.045266,43.311179],"radiusM":121.2,"source":"osm","ref":"way/277523386"},
+      {"name":null,"center":[-3.045284,43.311228],"radiusM":124.8,"source":"osm","ref":"way/277523386"},
       {"name":null,"center":[-3.061633,43.322761],"radiusM":140.9,"source":"osm","ref":"way/277518480"},
-      {"name":null,"center":[-3.051208,43.315912],"radiusM":82.8,"source":"osm","ref":"way/277523939"},
-      {"name":null,"center":[-3.05232,43.31409],"radiusM":79.9,"source":"osm","ref":"way/277520243"},
-      {"name":null,"center":[-3.056772,43.315042],"radiusM":75.5,"source":"osm","ref":"way/277518957"}
+      {"name":null,"center":[-3.051211,43.315911],"radiusM":82.9,"source":"osm","ref":"way/277523939"},
+      {"name":null,"center":[-3.056835,43.320781],"radiusM":59.1,"source":"osm","ref":"way/277760994"},
+      {"name":null,"center":[-3.056893,43.319036],"radiusM":62.1,"source":"osm","ref":"way/277518770"},
+      {"name":null,"center":[-3.046905,43.309238],"radiusM":75.4,"source":"osm","ref":"way/277527627"}
     ],
-    "gn-3109546": [],
+    "gn-3109546": [
+      {"name":"Parc de la Plana Padrosa","center":[2.075764,41.392969],"radiusM":40,"source":"osm","ref":"way/872017928"},
+      {"name":"Parc de Can Freixes","center":[2.078102,41.385508],"radiusM":37.5,"source":"osm","ref":"way/1231386610"}
+    ],
     "gn-3109642": [
       {"name":"Parque de Eugenio Granell","center":[-8.546366,42.864787],"radiusM":95,"source":"osm","ref":"way/77509335"},
       {"name":"Parque de Carlomagno","center":[-8.525147,42.880779],"radiusM":87.6,"source":"osm","ref":"way/77434653"},
@@ -2171,15 +2225,18 @@
       {"name":"Parc de la Ribera","center":[2.19279,41.52622],"radiusM":41.4,"source":"osm","ref":"way/142035049"},
       {"name":null,"center":[2.174783,41.547616],"radiusM":85.1,"source":"osm","ref":"way/452513137"},
       {"name":"Parc dels Ametllers","center":[2.187845,41.525532],"radiusM":73.6,"source":"osm","ref":"way/208067848"},
-      {"name":"Parc d'Europa","center":[2.181944,41.521045],"radiusM":37.8,"source":"osm","ref":"way/138180388"}
+      {"name":"Parc d'Europa","center":[2.181944,41.521045],"radiusM":37.8,"source":"osm","ref":"way/138180388"},
+      {"name":null,"center":[2.183986,41.524379],"radiusM":47.2,"source":"osm","ref":"way/138180176"},
+      {"name":"Parc Popular","center":[2.196634,41.512337],"radiusM":41.9,"source":"osm","ref":"way/219084790"},
+      {"name":null,"center":[2.181757,41.527587],"radiusM":28.8,"source":"osm","ref":"way/557432256"}
     ],
     "gn-3109718": [
       {"name":null,"center":[-3.821072,43.467994],"radiusM":98.2,"source":"osm","ref":"way/198585084"},
       {"name":"Parque de La Magdalena","center":[-3.772575,43.468329],"radiusM":48.7,"source":"osm","ref":"way/4880909"},
       {"name":"Parque de la vaguada de Las Llamas","center":[-3.806486,43.473125],"radiusM":54.7,"source":"osm","ref":"way/887927615"},
-      {"name":"Parque de La Remonta (way/62292799)","center":[-3.841891,43.451136],"radiusM":122.3,"source":"osm","ref":"way/62292799"},
+      {"name":"Parque de La Remonta","center":[-3.841891,43.451136],"radiusM":122.3,"source":"osm","ref":"way/62292799"},
       {"name":null,"center":[-3.805601,43.491014],"radiusM":113.7,"source":"osm","ref":"way/1282986346"},
-      {"name":null,"center":[-3.808203,43.493111],"radiusM":69.1,"source":"osm","ref":"way/1423505339"},
+      {"name":null,"center":[-3.808399,43.493102],"radiusM":65.3,"source":"osm","ref":"way/1423505339"},
       {"name":"Parque del Doctor Morales","center":[-3.838359,43.45513],"radiusM":69.3,"source":"osm","ref":"way/448975177"},
       {"name":null,"center":[-3.793083,43.489819],"radiusM":85.7,"source":"osm","ref":"way/1081374806"},
       {"name":null,"center":[-3.810133,43.48763],"radiusM":59.6,"source":"osm","ref":"way/1282986345"},
@@ -2194,18 +2251,24 @@
       {"name":null,"center":[2.112731,41.520047],"radiusM":75,"source":"osm","ref":"way/76089143"},
       {"name":null,"center":[2.110614,41.496395],"radiusM":51.4,"source":"osm","ref":"way/151625495"},
       {"name":null,"center":[2.115331,41.502987],"radiusM":58.8,"source":"osm","ref":"way/151728899"},
-      {"name":null,"center":[2.114132,41.498634],"radiusM":43.2,"source":"osm","ref":"way/151625491"}
+      {"name":null,"center":[2.114132,41.498634],"radiusM":43.2,"source":"osm","ref":"way/151625491"},
+      {"name":null,"center":[2.113836,41.502043],"radiusM":37.8,"source":"osm","ref":"way/151728893"}
     ],
     "gn-3109897": [
-      {"name":"ZEC Complexo Húmido de Corrubedo","center":[-9.019487,42.540758],"radiusM":155.4,"source":"osm","ref":"relation/11957743"},
+      {"name":"ZEC Complexo Húmido de Corrubedo","center":[-9.01956,42.541696],"radiusM":149.2,"source":"osm","ref":"relation/11957743"},
       {"name":"Parque Periurbano de San Roque","center":[-9.001895,42.558982],"radiusM":119.4,"source":"osm","ref":"way/498680964"}
     ],
     "gn-3109981": [
       {"name":"Parc de Can Zam","center":[2.198664,41.454975],"radiusM":99.5,"source":"osm","ref":"way/37953218"},
       {"name":"Parc de Can Dragó","center":[2.182126,41.433089],"radiusM":62.3,"source":"osm","ref":"relation/6410616"},
-      {"name":"Parc del G4","center":[2.231989,41.459997],"radiusM":69.7,"source":"osm","ref":"way/201500693"},
       {"name":"Parc de la Bastida","center":[2.216672,41.460128],"radiusM":96.2,"source":"osm","ref":"way/444965211"},
-      {"name":"Parc de la Trinitat","center":[2.195838,41.449084],"radiusM":57.4,"source":"osm","ref":"way/100624772"}
+      {"name":"Parc de la Trinitat","center":[2.195838,41.449084],"radiusM":57.4,"source":"osm","ref":"way/100624772"},
+      {"name":null,"center":[2.213525,41.47194],"radiusM":41.1,"source":"osm","ref":"relation/14612684"},
+      {"name":"Parc d'Antoni Santiburcio","center":[2.189846,41.442782],"radiusM":34,"source":"osm","ref":"way/506972822"},
+      {"name":"Parc d'Aigües de Montcada","center":[2.189603,41.454921],"radiusM":39.9,"source":"osm","ref":"way/638770588"},
+      {"name":"Plaça Verda de la Prosperitat","center":[2.183588,41.441632],"radiusM":28.3,"source":"osm","ref":"way/262758547"},
+      {"name":null,"center":[2.212526,41.461005],"radiusM":38.3,"source":"osm","ref":"way/532167273"},
+      {"name":null,"center":[2.22624,41.456889],"radiusM":31.8,"source":"osm","ref":"way/42686957"}
     ],
     "gn-3110040": [
       {"name":"Parque de los Arroyos","center":[-3.635373,40.562387],"radiusM":133.5,"source":"osm","ref":"way/31716631"},
@@ -2215,14 +2278,21 @@
       {"name":null,"center":[-3.61221,40.537533],"radiusM":59.6,"source":"osm","ref":"way/480749241"},
       {"name":null,"center":[-3.644997,40.562917],"radiusM":88.6,"source":"osm","ref":"way/471020597"},
       {"name":null,"center":[-3.609021,40.543697],"radiusM":36.3,"source":"osm","ref":"way/26209068"},
-      {"name":null,"center":[-3.624571,40.565416],"radiusM":40.6,"source":"osm","ref":"way/438431027"}
+      {"name":null,"center":[-3.624571,40.565416],"radiusM":40.6,"source":"osm","ref":"way/438431027"},
+      {"name":"Parque de La Marina","center":[-3.626787,40.555151],"radiusM":34.7,"source":"osm","ref":"way/25741628"},
+      {"name":null,"center":[-3.604404,40.559301],"radiusM":42,"source":"osm","ref":"way/438433902"}
     ],
     "gn-3110044": [
       {"name":null,"center":[-1.94592,43.293956],"radiusM":110.6,"source":"osm","ref":"relation/2913986"},
       {"name":null,"center":[-2.001238,43.288407],"radiusM":78.8,"source":"osm","ref":"way/220664104"},
       {"name":null,"center":[-1.968564,43.294915],"radiusM":37.3,"source":"osm","ref":"way/199520974"},
       {"name":"Aiete parkea","center":[-1.990319,43.304461],"radiusM":68.9,"source":"osm","ref":"way/38634079"},
-      {"name":null,"center":[-2.016443,43.319844],"radiusM":87,"source":"osm","ref":"way/230394879"}
+      {"name":null,"center":[-2.016443,43.319844],"radiusM":87,"source":"osm","ref":"way/230394879"},
+      {"name":null,"center":[-1.961887,43.296647],"radiusM":52.7,"source":"osm","ref":"way/218665362"},
+      {"name":null,"center":[-1.934115,43.295225],"radiusM":64.5,"source":"osm","ref":"way/222888658"},
+      {"name":null,"center":[-1.945522,43.3037],"radiusM":53.8,"source":"osm","ref":"way/214297598"},
+      {"name":null,"center":[-1.957677,43.300859],"radiusM":56.2,"source":"osm","ref":"way/219124050"},
+      {"name":null,"center":[-1.939319,43.299152],"radiusM":81.3,"source":"osm","ref":"way/222888654"}
     ],
     "gn-3110101": [
       {"name":"Parc de Can Gambús","center":[2.083136,41.545404],"radiusM":28.8,"source":"osm","ref":"way/131409112"},
@@ -2231,7 +2301,10 @@
       {"name":"Parc de les Morisques","center":[2.085402,41.534555],"radiusM":43.6,"source":"osm","ref":"way/132647957"},
       {"name":null,"center":[2.093817,41.539468],"radiusM":76.5,"source":"osm","ref":"way/217731279"},
       {"name":null,"center":[2.086429,41.528292],"radiusM":31.9,"source":"osm","ref":"way/136437080"},
-      {"name":null,"center":[2.071412,41.531462],"radiusM":38.3,"source":"osm","ref":"relation/17763553"}
+      {"name":null,"center":[2.071412,41.531462],"radiusM":38.3,"source":"osm","ref":"relation/17763553"},
+      {"name":null,"center":[2.074405,41.536766],"radiusM":35.9,"source":"osm","ref":"way/558468360"},
+      {"name":"Parc del Torrent de la Font del Pont","center":[2.073091,41.535239],"radiusM":40.9,"source":"osm","ref":"relation/16733762"},
+      {"name":null,"center":[2.082388,41.547808],"radiusM":42.6,"source":"osm","ref":"way/619122989"}
     ],
     "gn-3110143": [
       {"name":"Parc del Garraf","center":[1.77211,41.281213],"radiusM":164.8,"source":"osm","ref":"relation/2065139"},
@@ -2239,7 +2312,6 @@
       {"name":null,"center":[1.767036,41.263383],"radiusM":36,"source":"osm","ref":"way/260278076"}
     ],
     "gn-3110360": [
-      {"name":"Reserva Ornitológica Los Albardales","center":[-3.562779,40.22435],"radiusM":102.4,"source":"osm","ref":"way/444985407"},
       {"name":"Parque de Tierno Galván","center":[-3.563488,40.217217],"radiusM":41.6,"source":"osm","ref":"way/232914087"},
       {"name":"Parque de las Laderas de Santa Elena","center":[-3.585291,40.214309],"radiusM":30.8,"source":"osm","ref":"way/440374225"},
       {"name":"Parque Mnunicipal Parque Blanco","center":[-3.582867,40.202366],"radiusM":37.3,"source":"osm","ref":"way/440468435"},
@@ -2254,7 +2326,8 @@
       {"name":"Parque de la Ladera","center":[-4.139492,40.592108],"radiusM":77.8,"source":"osm","ref":"way/29990519"},
       {"name":"Parque Huerta de Talabares","center":[-4.137314,40.594964],"radiusM":34.7,"source":"osm","ref":"way/1267652685"},
       {"name":null,"center":[-4.128633,40.605455],"radiusM":32.1,"source":"osm","ref":"way/1014916134"},
-      {"name":"Parque del Machucho Alto","center":[-4.139515,40.598977],"radiusM":51.6,"source":"osm","ref":"way/220485078"}
+      {"name":"Parque del Machucho Alto","center":[-4.139515,40.598977],"radiusM":51.6,"source":"osm","ref":"way/220485078"},
+      {"name":"Parque Botánico de Zaburdón","center":[-4.13205,40.602374],"radiusM":31.8,"source":"osm","ref":"way/29257310"}
     ],
     "gn-3110516": [
       {"name":"Parc de la Serralada Litoral","center":[2.385701,41.52332],"radiusM":64.8,"source":"osm","ref":"relation/2064834"},
@@ -2266,7 +2339,12 @@
       {"name":"Parc de la Fontsanta","center":[2.068213,41.36982],"radiusM":66.5,"source":"osm","ref":"way/183475726"},
       {"name":"Parc de les Aigües","center":[2.063022,41.35778],"radiusM":52.2,"source":"osm","ref":"relation/7551255"},
       {"name":"Parc de Can Corts","center":[2.064624,41.362406],"radiusM":34.9,"source":"osm","ref":"way/480932702"},
-      {"name":"Parc del Canal de la Infanta","center":[2.062327,41.361421],"radiusM":63.5,"source":"osm","ref":"relation/7550503"}
+      {"name":"Parc del Canal de la Infanta","center":[2.062327,41.361421],"radiusM":63.5,"source":"osm","ref":"relation/7550503"},
+      {"name":"Parc de Sant Pancraç","center":[2.061728,41.365639],"radiusM":39.5,"source":"osm","ref":"way/183491520"},
+      {"name":"Parc del Mil·lenari","center":[2.050909,41.367635],"radiusM":37.9,"source":"osm","ref":"way/149885752"},
+      {"name":"Espai Esportiu Camp de les Aigües","center":[2.063989,41.353436],"radiusM":44.6,"source":"osm","ref":"way/809164095"},
+      {"name":null,"center":[2.062967,41.362661],"radiusM":29.7,"source":"osm","ref":"way/480932874"},
+      {"name":"Plaça de l'Estatut","center":[2.069764,41.372839],"radiusM":31.8,"source":"osm","ref":"way/1229174946"}
     ],
     "gn-3110610": [
       {"name":null,"center":[-8.824413,42.397761],"radiusM":55.9,"source":"osm","ref":"way/740721225"},
@@ -2279,18 +2357,26 @@
       {"name":null,"center":[-3.539226,40.416386],"radiusM":92.5,"source":"osm","ref":"way/421512274"},
       {"name":"Golf Negralejo","center":[-3.513143,40.40798],"radiusM":80,"source":"osm","ref":"way/33548666"},
       {"name":null,"center":[-3.546673,40.414309],"radiusM":79.4,"source":"osm","ref":"way/554119020"},
-      {"name":"Parque del Paseo de los Chopos","center":[-3.517467,40.423032],"radiusM":72.7,"source":"osm","ref":"way/170511174"}
+      {"name":"Parque del Paseo de los Chopos","center":[-3.517467,40.423032],"radiusM":72.7,"source":"osm","ref":"way/170511174"},
+      {"name":"Parque Dolores Ibárruri","center":[-3.526478,40.423275],"radiusM":56.1,"source":"osm","ref":"way/28034511"},
+      {"name":null,"center":[-3.546809,40.411769],"radiusM":72.2,"source":"osm","ref":"way/328224710"},
+      {"name":"Recinto ferial","center":[-3.524241,40.423435],"radiusM":50.8,"source":"osm","ref":"relation/4740899"},
+      {"name":"Parque de Salvador Allende","center":[-3.545273,40.429085],"radiusM":48.4,"source":"osm","ref":"way/28505387"}
     ],
     "gn-3110642": [
       {"name":"Parc del Cerdanet","center":[2.048104,41.394024],"radiusM":73.7,"source":"osm","ref":"way/691534571"},
       {"name":"Parc de Torreblanca","center":[2.054827,41.378713],"radiusM":30.9,"source":"osm","ref":"way/28986018"},
       {"name":null,"center":[2.056058,41.389424],"radiusM":99,"source":"osm","ref":"way/448923056"},
       {"name":"Parc del Llobregat","center":[2.037946,41.383218],"radiusM":61,"source":"osm","ref":"way/123384309"},
-      {"name":"Parc de Sant Pancraç","center":[2.061715,41.365655],"radiusM":39.5,"source":"osm","ref":"way/183491520"},
-      {"name":"Parc de la Pineda de la Salut","center":[2.04432,41.390666],"radiusM":43.4,"source":"osm","ref":"way/734121748"}
+      {"name":"Parc de la Pineda de la Salut","center":[2.04432,41.390666],"radiusM":43.4,"source":"osm","ref":"way/734121748"},
+      {"name":"Parc Europa (way/181109747)","center":[2.058533,41.386162],"radiusM":38.4,"source":"osm","ref":"way/181109747"},
+      {"name":"Parc de les Grases","center":[2.046619,41.390975],"radiusM":29,"source":"osm","ref":"way/123277616"},
+      {"name":"Roserar Dot i Comprubí","center":[2.045408,41.390079],"radiusM":34.8,"source":"osm","ref":"way/611090765"},
+      {"name":"Parc Europa (way/181126457)","center":[2.05796,41.387517],"radiusM":37.9,"source":"osm","ref":"way/181126457"},
+      {"name":"Parc Vuit de Març","center":[2.045156,41.379273],"radiusM":36.2,"source":"osm","ref":"way/467119030"}
     ],
     "gn-3110643": [
-      {"name":"Espai Natural Protegit del Massís de Cadiretes","center":[3.012588,41.766506],"radiusM":628.6,"source":"osm","ref":"relation/8281419"},
+      {"name":"Espai Natural Protegit del Massís de Cadiretes","center":[3.013786,41.775073],"radiusM":61.5,"source":"osm","ref":"relation/8281419"},
       {"name":null,"center":[3.019886,41.796279],"radiusM":39.1,"source":"osm","ref":"way/161631917"},
       {"name":"Parc de les Dunes","center":[3.049317,41.791322],"radiusM":37,"source":"osm","ref":"way/174287397"},
       {"name":"Parc Central","center":[3.027647,41.7873],"radiusM":33.3,"source":"osm","ref":"way/913276981"},
@@ -2299,38 +2385,36 @@
     "gn-3110718": [
       {"name":"Parc Natural de Collserola","center":[2.103249,41.475139],"radiusM":143.2,"source":"osm","ref":"relation/2065063"},
       {"name":"Parc del Turó de Can Mates","center":[2.062215,41.474394],"radiusM":56,"source":"osm","ref":"way/399023353"},
-      {"name":null,"center":[2.092284,41.463908],"radiusM":76.2,"source":"osm","ref":"way/131324665"},
-      {"name":"Parc de Can Bernet","center":[2.083983,41.476338],"radiusM":36.9,"source":"osm","ref":"relation/23104217"},
+      {"name":null,"center":[2.092284,41.463908],"radiusM":76.2,"source":"osm","ref":"relation/23165477"},
+      {"name":"Parc de Can Bernet","center":[2.083984,41.476339],"radiusM":36.9,"source":"osm","ref":"relation/23104217"},
       {"name":null,"center":[2.088156,41.490609],"radiusM":71.8,"source":"osm","ref":"way/158617328"},
-      {"name":"Parc de la Pollancreda","center":[2.093891,41.473318],"radiusM":47.4,"source":"osm","ref":"way/1179592338"},
+      {"name":"Parc de la Pollancreda","center":[2.093895,41.473318],"radiusM":47.6,"source":"osm","ref":"way/1179592338"},
       {"name":null,"center":[2.09241,41.467605],"radiusM":28.7,"source":"osm","ref":"way/125668184"},
-      {"name":null,"center":[2.084548,41.462128],"radiusM":31.6,"source":"osm","ref":"way/133756332"},
-      {"name":"Parc de l'Arborètum","center":[2.089696,41.468364],"radiusM":57.6,"source":"osm","ref":"way/125238226"},
-      {"name":null,"center":[2.105553,41.480214],"radiusM":70.8,"source":"osm","ref":"way/449449041"}
+      {"name":null,"center":[2.084546,41.462127],"radiusM":31.6,"source":"osm","ref":"relation/23165480"},
+      {"name":null,"center":[2.105553,41.480214],"radiusM":70.8,"source":"osm","ref":"way/449449041"},
+      {"name":null,"center":[2.089769,41.460617],"radiusM":38,"source":"osm","ref":"way/131324663"}
     ],
     "gn-3110813": [
       {"name":"la Granja Village","center":[2.466403,41.677143],"radiusM":29.3,"source":"osm","ref":"way/699390268"},
       {"name":null,"center":[2.483241,41.689101],"radiusM":37.7,"source":"osm","ref":"way/337992888"}
     ],
     "gn-3110821": [
-      {"name":"Parc Natural del Delta de l'Ebre","center":[0.613045,40.635586],"radiusM":239.5,"source":"osm","ref":"relation/2622191"},
       {"name":"Parc de Garbí","center":[0.592692,40.615247],"radiusM":34.2,"source":"osm","ref":"relation/21197638"}
     ],
     "gn-3110834": [
       {"name":"Parc Agrari del Baix Llobregat","center":[2.041522,41.353724],"radiusM":299.8,"source":"osm","ref":"relation/9226483"},
       {"name":"Parc de la Muntanyeta","center":[2.033356,41.341112],"radiusM":67.4,"source":"osm","ref":"way/460230740"},
-      {"name":"Espai Esportiu Camp de les Aigües","center":[2.063994,41.353432],"radiusM":44.6,"source":"osm","ref":"way/809164095"},
       {"name":"Pineda de Can Julià","center":[2.026728,41.364348],"radiusM":28.6,"source":"osm","ref":"way/237068434"},
       {"name":null,"center":[2.053728,41.349615],"radiusM":39.7,"source":"osm","ref":"relation/12231200"},
       {"name":null,"center":[2.055099,41.350448],"radiusM":40.5,"source":"osm","ref":"relation/12231199"},
       {"name":"Escoles Velles de la Colònia Güell","center":[2.026001,41.360345],"radiusM":35.3,"source":"osm","ref":"way/222540699"},
       {"name":"Bosc de Joaquim Folguera","center":[2.028688,41.363786],"radiusM":39.4,"source":"osm","ref":"way/237068433"},
       {"name":"Parc Torre del Sol","center":[2.042868,41.345972],"radiusM":30.8,"source":"osm","ref":"way/465976448"},
-      {"name":null,"center":[2.02617,41.335089],"radiusM":37.8,"source":"osm","ref":"way/1115073012"}
+      {"name":null,"center":[2.02617,41.335089],"radiusM":37.8,"source":"osm","ref":"way/1115073012"},
+      {"name":"Parc Isidre Grañé i Castanera","center":[2.029887,41.362463],"radiusM":31.8,"source":"osm","ref":"way/237068432"}
     ],
     "gn-3110880": [
       {"name":null,"center":[-5.597608,42.619474],"radiusM":35.2,"source":"osm","ref":"way/356953533"},
-      {"name":"Jardín Santos Ovejero Oeste","center":[-5.587699,42.608287],"radiusM":39.2,"source":"osm","ref":"way/47511030"},
       {"name":"Piscinas Municipales de San Andrés del Rabanedo","center":[-5.619841,42.61524],"radiusM":45.5,"source":"osm","ref":"way/207307141"},
       {"name":null,"center":[-5.590333,42.61748],"radiusM":35.2,"source":"osm","ref":"way/796242931"}
     ],
@@ -2343,10 +2427,12 @@
       {"name":"Parc de la Pau","center":[2.229368,41.415401],"radiusM":76.4,"source":"osm","ref":"relation/2785799"},
       {"name":"Parc del Besòs","center":[2.217261,41.420331],"radiusM":69.9,"source":"osm","ref":"relation/2777158"},
       {"name":null,"center":[2.217106,41.420778],"radiusM":46.9,"source":"osm","ref":"relation/2777157"},
-      {"name":"Parc de Sant Martí (way/48707760)","center":[2.195659,41.420475],"radiusM":71.3,"source":"osm","ref":"way/48707760"},
+      {"name":"Parc de Sant Martí","center":[2.195659,41.420475],"radiusM":71.3,"source":"osm","ref":"way/48707760"},
       {"name":null,"center":[2.231517,41.418494],"radiusM":44.1,"source":"osm","ref":"relation/2785801"},
       {"name":null,"center":[2.229676,41.414851],"radiusM":65.6,"source":"osm","ref":"relation/2785798"},
-      {"name":"Parc de Diagonal Mar","center":[2.214183,41.409486],"radiusM":32.4,"source":"osm","ref":"relation/9811351"}
+      {"name":"Parc de Diagonal Mar","center":[2.214183,41.409486],"radiusM":32.4,"source":"osm","ref":"relation/9811351"},
+      {"name":"Parc de les Besossades","center":[2.220214,41.422912],"radiusM":29.6,"source":"osm","ref":"way/445825430"},
+      {"name":null,"center":[2.223029,41.421367],"radiusM":37.9,"source":"osm","ref":"way/479321511"}
     ],
     "gn-3110962": [
       {"name":null,"center":[-5.66997,43.275457],"radiusM":75.9,"source":"osm","ref":"way/302511931"},
@@ -2354,10 +2440,15 @@
       {"name":null,"center":[-5.672993,43.282125],"radiusM":32.2,"source":"osm","ref":"way/302293584"}
     ],
     "gn-3110983": [
-      {"name":"Deveses d'en Bru","center":[2.803887,41.986247],"radiusM":109.2,"source":"osm","ref":"relation/4456068"},
+      {"name":"Deveses d'en Bru","center":[2.803867,41.986311],"radiusM":106.4,"source":"osm","ref":"relation/4456068"},
       {"name":null,"center":[2.792519,41.984842],"radiusM":66.4,"source":"osm","ref":"relation/4516200"},
       {"name":"Parc Monar","center":[2.78825,41.976509],"radiusM":55.3,"source":"osm","ref":"relation/4452587"},
-      {"name":null,"center":[2.808031,41.983687],"radiusM":31.6,"source":"osm","ref":"relation/6007522"}
+      {"name":"Parc de Francesc Sabaté i Llopart","center":[2.812995,41.960926],"radiusM":58,"source":"osm","ref":"way/62044433"},
+      {"name":"Parc de Jordi Vilamitjana i Pujol","center":[2.802511,41.968657],"radiusM":36.4,"source":"osm","ref":"way/213470969"},
+      {"name":"L'Era del Cigarro","center":[2.783586,41.968914],"radiusM":57.5,"source":"osm","ref":"way/41990712"},
+      {"name":null,"center":[2.807409,41.979],"radiusM":39.7,"source":"osm","ref":"relation/4516155"},
+      {"name":"Parc de la Maçana","center":[2.791011,41.97146],"radiusM":34.2,"source":"osm","ref":"way/259412868"},
+      {"name":"Jardins d'Esperança Bru i Oller","center":[2.796339,41.990194],"radiusM":32.1,"source":"osm","ref":"way/350461086"}
     ],
     "gn-3110986": [
       {"name":null,"center":[1.143228,41.086026],"radiusM":87.9,"source":"osm","ref":"way/421614027"},
@@ -2384,8 +2475,13 @@
       {"name":"Parc de Catalunya","center":[2.090382,41.549805],"radiusM":45.4,"source":"osm","ref":"relation/17471216"},
       {"name":"Parc Fluvial del Riu Ripoll (way/131702567)","center":[2.121585,41.545597],"radiusM":66.6,"source":"osm","ref":"way/131702567"},
       {"name":"Parc Fluvial del Riu Ripoll (way/131860824)","center":[2.119743,41.551011],"radiusM":32.7,"source":"osm","ref":"way/131860824"},
-      {"name":"Parc del Nord (way/262665665)","center":[2.098679,41.566621],"radiusM":52,"source":"osm","ref":"way/262665665"},
-      {"name":"Parc de les Aigües","center":[2.084187,41.560301],"radiusM":69.4,"source":"osm","ref":"relation/20137121"}
+      {"name":"Parc del Nord (way/262665665)","center":[2.098672,41.566613],"radiusM":52.8,"source":"osm","ref":"way/262665665"},
+      {"name":"Parc de les Aigües","center":[2.084187,41.560301],"radiusM":69.4,"source":"osm","ref":"relation/20137121"},
+      {"name":null,"center":[2.088291,41.557125],"radiusM":59.5,"source":"osm","ref":"way/1044180953"},
+      {"name":null,"center":[2.09368,41.572651],"radiusM":50.7,"source":"osm","ref":"way/131892800"},
+      {"name":"Parc del Nord (way/131891759)","center":[2.086257,41.572742],"radiusM":43.1,"source":"osm","ref":"way/131891759"},
+      {"name":"Parc del Tauli","center":[2.111494,41.555944],"radiusM":51.4,"source":"osm","ref":"way/543995413"},
+      {"name":null,"center":[2.106913,41.56168],"radiusM":47,"source":"osm","ref":"relation/8842499"}
     ],
     "gn-3111294": [
       {"name":null,"center":[2.048762,41.489005],"radiusM":34.8,"source":"osm","ref":"way/136618296"},
@@ -2416,9 +2512,12 @@
       {"name":"Parc dels Pinetons","center":[2.153471,41.509413],"radiusM":62.6,"source":"osm","ref":"relation/5177066"},
       {"name":"Bosc dels Pinetons","center":[2.161021,41.504697],"radiusM":81,"source":"osm","ref":"way/68293888"},
       {"name":null,"center":[2.148507,41.503738],"radiusM":37.2,"source":"osm","ref":"way/1096931086"},
-      {"name":null,"center":[2.133158,41.487],"radiusM":62.5,"source":"osm","ref":"way/346264956"},
       {"name":"Parc de Gassó Vargas","center":[2.162983,41.502779],"radiusM":36.4,"source":"osm","ref":"way/346465216"},
-      {"name":null,"center":[2.149738,41.509523],"radiusM":48.4,"source":"osm","ref":"way/399095447"}
+      {"name":null,"center":[2.149738,41.509523],"radiusM":48.4,"source":"osm","ref":"way/399095447"},
+      {"name":"Parc d'Oriol Martorell","center":[2.155057,41.504145],"radiusM":46.1,"source":"osm","ref":"way/68293947"},
+      {"name":"Parc Gassó Vargas","center":[2.159786,41.503029],"radiusM":37.2,"source":"osm","ref":"way/69901725"},
+      {"name":"Parc Massot","center":[2.152597,41.491561],"radiusM":43.2,"source":"osm","ref":"way/346937339"},
+      {"name":null,"center":[2.151242,41.503357],"radiusM":39.8,"source":"osm","ref":"way/582643062"}
     ],
     "gn-3111807": [],
     "gn-3111933": [
@@ -2440,11 +2539,12 @@
       {"name":null,"center":[-1.880187,43.320916],"radiusM":155.8,"source":"osm","ref":"way/260147536"},
       {"name":"Arramendi","center":[-1.901513,43.308017],"radiusM":139.9,"source":"osm","ref":"way/30960418"},
       {"name":null,"center":[-1.922247,43.295964],"radiusM":76.4,"source":"osm","ref":"way/255161076"},
-      {"name":null,"center":[-1.875615,43.305875],"radiusM":107.4,"source":"osm","ref":"way/262578325"}
+      {"name":null,"center":[-1.875615,43.305875],"radiusM":107.4,"source":"osm","ref":"way/262578325"},
+      {"name":null,"center":[-1.885401,43.327396],"radiusM":88.9,"source":"osm","ref":"way/259810931"},
+      {"name":null,"center":[-1.921251,43.309614],"radiusM":110.7,"source":"osm","ref":"way/216567350"},
+      {"name":null,"center":[-1.878549,43.295331],"radiusM":58.5,"source":"osm","ref":"way/271672827"}
     ],
-    "gn-3112154": [
-      {"name":"ZEC Enseada de San Simón","center":[-8.63134,42.29946],"radiusM":710.2,"source":"osm","ref":"relation/11957728"}
-    ],
+    "gn-3112154": [],
     "gn-3112761": [],
     "gn-3112866": [
       {"name":"parc de Can Werboom","center":[2.346859,41.501049],"radiusM":51,"source":"osm","ref":"way/580867778"},
@@ -2459,16 +2559,21 @@
       {"name":null,"center":[-3.8145,40.416865],"radiusM":31.4,"source":"osm","ref":"way/43898180"},
       {"name":"Parque Fuente de la Salud","center":[-3.814508,40.442477],"radiusM":37.8,"source":"osm","ref":"way/258925720"},
       {"name":"Santuario de Schoenstatt","center":[-3.813202,40.428579],"radiusM":71.5,"source":"osm","ref":"way/346662245"},
-      {"name":"Zona Verde Pública (way/283179068)","center":[-3.798165,40.415705],"radiusM":83.4,"source":"osm","ref":"way/283179068"},
+      {"name":"Zona Verde Pública","center":[-3.798165,40.415705],"radiusM":83.4,"source":"osm","ref":"way/283179068"},
       {"name":null,"center":[-3.816617,40.427117],"radiusM":54.3,"source":"osm","ref":"way/28718513"}
     ],
-    "gn-3113035": [
-      {"name":"Parque Arqueolóxico da Caeira","center":[-8.660495,42.441558],"radiusM":33.4,"source":"osm","ref":"way/447045590"},
-      {"name":"Parque da Memoria","center":[-8.693367,42.437772],"radiusM":32.1,"source":"osm","ref":"way/173998882"}
-    ],
+    "gn-3113035": [],
     "gn-3113082": [
       {"name":"Parque Ruperto Medina","center":[-3.029246,43.32145],"radiusM":31.9,"source":"osm","ref":"way/52833821"},
-      {"name":null,"center":[-3.022648,43.309951],"radiusM":76.1,"source":"osm","ref":"way/376714285"}
+      {"name":null,"center":[-3.022648,43.309951],"radiusM":76.1,"source":"osm","ref":"way/376714285"},
+      {"name":"La Floridako parkea","center":[-3.026922,43.317148],"radiusM":76.9,"source":"osm","ref":"way/302305071"},
+      {"name":null,"center":[-3.03343,43.303741],"radiusM":28.6,"source":"osm","ref":"way/143558354"},
+      {"name":null,"center":[-3.019643,43.314359],"radiusM":52.4,"source":"osm","ref":"way/52709501"},
+      {"name":null,"center":[-3.026687,43.312792],"radiusM":47,"source":"osm","ref":"way/376714284"},
+      {"name":"Areilza doktorearen parkea","center":[-3.021241,43.324549],"radiusM":31.1,"source":"osm","ref":"way/109784001"},
+      {"name":null,"center":[-3.038925,43.309128],"radiusM":30,"source":"osm","ref":"way/111983468"},
+      {"name":"La Florida futbol zelaia","center":[-3.026244,43.318999],"radiusM":40.3,"source":"osm","ref":"way/27447702"},
+      {"name":null,"center":[-3.037076,43.311635],"radiusM":34,"source":"osm","ref":"way/1596735849"}
     ],
     "gn-3113157": [
       {"name":"Parque Alba","center":[-8.628476,42.149801],"radiusM":38.2,"source":"osm","ref":"relation/2613407"},
@@ -2477,16 +2582,16 @@
       {"name":null,"center":[-8.639983,42.145253],"radiusM":28.4,"source":"osm","ref":"way/92433259"}
     ],
     "gn-3113209": [
-      {"name":"A Xunqueira de Alba","center":[-8.644502,42.450869],"radiusM":184.1,"source":"osm","ref":"way/874404095"},
+      {"name":"A Xunqueira de Alba","center":[-8.645506,42.443595],"radiusM":84.5,"source":"osm","ref":"way/874404095"},
       {"name":"ENIL Río Gafos","center":[-8.634763,42.412321],"radiusM":37.6,"source":"osm","ref":"relation/13081016"},
-      {"name":"ZEC Río Lérez","center":[-8.632163,42.446294],"radiusM":40.3,"source":"osm","ref":"relation/11957744"},
-      {"name":"Parque Illa das Esculturas","center":[-8.63418,42.437681],"radiusM":74,"source":"osm","ref":"way/38833905"},
+      {"name":"Parque Illa das Esculturas","center":[-8.634544,42.442876],"radiusM":49.1,"source":"osm","ref":"way/38833905"},
       {"name":"Parque do Miradoiro","center":[-8.628401,42.444268],"radiusM":61.1,"source":"osm","ref":"way/553324831"},
-      {"name":"Parque da Xunqueira de Alba","center":[-8.647664,42.446474],"radiusM":54.7,"source":"osm","ref":"way/865038587"},
+      {"name":"Parque da Xunqueira de Alba","center":[-8.647716,42.446405],"radiusM":48,"source":"osm","ref":"way/865038587"},
       {"name":null,"center":[-8.646387,42.43945],"radiusM":46.3,"source":"osm","ref":"way/579966998"},
       {"name":"Parque de Tafisa","center":[-8.63194,42.435566],"radiusM":55.6,"source":"osm","ref":"way/579975101"},
       {"name":"Parque de Valdecorvos","center":[-8.625891,42.432256],"radiusM":38.8,"source":"osm","ref":"way/698468221"},
-      {"name":null,"center":[-8.657416,42.435706],"radiusM":43,"source":"osm","ref":"way/904808503"}
+      {"name":null,"center":[-8.657416,42.435706],"radiusM":43,"source":"osm","ref":"way/904808503"},
+      {"name":null,"center":[-8.648229,42.434781],"radiusM":40.3,"source":"osm","ref":"way/579967109"}
     ],
     "gn-3113236": [
       {"name":"Parque del Temple","center":[-6.607325,42.545238],"radiusM":117.9,"source":"osm","ref":"way/49843904"},
@@ -2498,7 +2603,7 @@
       {"name":"Parque del Oeste","center":[-6.614172,42.556441],"radiusM":74.7,"source":"osm","ref":"way/346240699"},
       {"name":null,"center":[-6.576067,42.5472],"radiusM":58.9,"source":"osm","ref":"way/693756125"},
       {"name":null,"center":[-6.596461,42.543861],"radiusM":33,"source":"osm","ref":"relation/1745023"},
-      {"name":null,"center":[-6.585792,42.542877],"radiusM":36.5,"source":"osm","ref":"way/296680056"}
+      {"name":null,"center":[-6.595217,42.543113],"radiusM":31.2,"source":"osm","ref":"relation/1745027"}
     ],
     "gn-3113331": [
       {"name":"Parque de la Isla","center":[-6.081442,40.030148],"radiusM":60.5,"source":"osm","ref":"way/184436706"},
@@ -2521,7 +2626,8 @@
       {"name":"Parque de Nicolás Fuster","center":[-3.706318,40.239382],"radiusM":46.1,"source":"osm","ref":"way/60437678"},
       {"name":"Parque Norte","center":[-3.700284,40.248047],"radiusM":42.9,"source":"osm","ref":"way/28227840"},
       {"name":null,"center":[-3.691243,40.262299],"radiusM":49.1,"source":"osm","ref":"way/344445012"},
-      {"name":null,"center":[-3.693718,40.23269],"radiusM":65.2,"source":"osm","ref":"way/569967502"}
+      {"name":null,"center":[-3.693718,40.23269],"radiusM":65.2,"source":"osm","ref":"way/569967502"},
+      {"name":null,"center":[-3.691354,40.258804],"radiusM":31.5,"source":"osm","ref":"way/311292815"}
     ],
     "gn-3113526": [
       {"name":"Parc del Montnegre i el Corredor","center":[2.677939,41.648683],"radiusM":50.8,"source":"osm","ref":"relation/2064811"},
@@ -2536,7 +2642,7 @@
       {"name":"Parque de La Cantueña","center":[-3.758102,40.25761],"radiusM":279.4,"source":"osm","ref":"way/32081769"},
       {"name":"Parque de las Comunidades de España","center":[-3.76392,40.216657],"radiusM":60.8,"source":"osm","ref":"way/30149924"},
       {"name":"Parque del Universo","center":[-3.75894,40.229311],"radiusM":115.4,"source":"osm","ref":"way/45484755"},
-      {"name":null,"center":[-3.782561,40.228719],"radiusM":37.2,"source":"osm","ref":"way/459234764"},
+      {"name":null,"center":[-3.782761,40.223445],"radiusM":37.9,"source":"osm","ref":"way/459234764"},
       {"name":null,"center":[-3.748287,40.223896],"radiusM":33.4,"source":"osm","ref":"way/60748316"},
       {"name":null,"center":[-3.778861,40.242377],"radiusM":32.2,"source":"osm","ref":"way/59716420"},
       {"name":"Parque de la Hermandad de Nuestra Señora de la Soledad","center":[-3.777531,40.234817],"radiusM":63,"source":"osm","ref":"way/59710526"},
@@ -2552,15 +2658,21 @@
       {"name":null,"center":[2.228456,41.565482],"radiusM":43.1,"source":"osm","ref":"way/555971497"},
       {"name":null,"center":[2.24419,41.581796],"radiusM":34.2,"source":"osm","ref":"way/1568971067"},
       {"name":null,"center":[2.238644,41.571608],"radiusM":28.2,"source":"osm","ref":"way/209012176"},
-      {"name":"Plaça de la Vila","center":[2.239562,41.585879],"radiusM":32,"source":"osm","ref":"way/485393386"}
+      {"name":"Plaça de la Vila","center":[2.239562,41.585879],"radiusM":32,"source":"osm","ref":"way/485393386"},
+      {"name":null,"center":[2.219713,41.568323],"radiusM":28.1,"source":"osm","ref":"way/452761023"},
+      {"name":null,"center":[2.232858,41.560091],"radiusM":29.8,"source":"osm","ref":"way/300549052"}
     ],
     "gn-3114472": [
       {"name":null,"center":[-1.643886,42.839343],"radiusM":213.7,"source":"osm","ref":"way/357521274"},
       {"name":null,"center":[-1.660106,42.842251],"radiusM":89.2,"source":"osm","ref":"way/356743117"},
-      {"name":"Parque Aranzadi","center":[-1.64128,42.827725],"radiusM":58.3,"source":"osm","ref":"relation/6141574"},
+      {"name":"Parque Aranzadi","center":[-1.641128,42.827831],"radiusM":51.9,"source":"osm","ref":"relation/6141574"},
       {"name":"Parque San Cristóbal","center":[-1.661247,42.839116],"radiusM":155.3,"source":"osm","ref":"way/1124646603"},
       {"name":"Gazteluko Ingurunearen parkea","center":[-1.652818,42.812858],"radiusM":35.3,"source":"osm","ref":"way/23732245"},
-      {"name":"Mugartea parkea","center":[-1.62098,42.798763],"radiusM":88.4,"source":"osm","ref":"way/37828774"}
+      {"name":"Mugartea parkea","center":[-1.62098,42.798763],"radiusM":88.4,"source":"osm","ref":"way/37828774"},
+      {"name":null,"center":[-1.650542,42.839008],"radiusM":127.9,"source":"osm","ref":"way/356743107"},
+      {"name":"Takonera","center":[-1.650959,42.816864],"radiusM":69.5,"source":"osm","ref":"relation/11256577"},
+      {"name":null,"center":[-1.651562,42.801207],"radiusM":87.9,"source":"osm","ref":"way/39742919"},
+      {"name":null,"center":[-1.634485,42.791298],"radiusM":56.5,"source":"osm","ref":"relation/3393816"}
     ],
     "gn-3114531": [
       {"name":"Parque Ribera Sur","center":[-4.527337,41.989764],"radiusM":51.8,"source":"osm","ref":"way/162605928"},
@@ -2589,7 +2701,8 @@
       {"name":null,"center":[3.151031,41.928743],"radiusM":33,"source":"osm","ref":"way/368975463"},
       {"name":null,"center":[3.174457,41.918529],"radiusM":30.8,"source":"osm","ref":"way/173536967"},
       {"name":null,"center":[3.163989,41.910545],"radiusM":35.5,"source":"osm","ref":"way/367695056"},
-      {"name":null,"center":[3.16577,41.908384],"radiusM":32.3,"source":"osm","ref":"way/172727456"}
+      {"name":null,"center":[3.16577,41.908384],"radiusM":32.3,"source":"osm","ref":"way/172727456"},
+      {"name":"Espai Firal","center":[3.167092,41.909762],"radiusM":33.7,"source":"osm","ref":"way/367831235"}
     ],
     "gn-3114711": [
       {"name":null,"center":[-5.843369,43.334635],"radiusM":160.1,"source":"osm","ref":"way/1436646269"},
@@ -2605,14 +2718,9 @@
     ],
     "gn-3114957": [
       {"name":null,"center":[-2.046807,43.254047],"radiusM":55.8,"source":"osm","ref":"way/1273723724"},
-      {"name":null,"center":[-2.007442,43.270818],"radiusM":50.6,"source":"osm","ref":"way/781771729"},
-      {"name":null,"center":[-2.009307,43.274493],"radiusM":71.2,"source":"osm","ref":"way/777680507"},
-      {"name":null,"center":[-2.03284,43.266163],"radiusM":44.8,"source":"osm","ref":"way/1494418222"},
-      {"name":null,"center":[-2.030966,43.267434],"radiusM":38.2,"source":"osm","ref":"way/1494418221"},
-      {"name":null,"center":[-2.036294,43.266099],"radiusM":51.2,"source":"osm","ref":"way/1494705209"},
-      {"name":"Froilan Elespe parke botanikoa","center":[-2.018047,43.27585],"radiusM":45.1,"source":"osm","ref":"way/346023891"},
-      {"name":null,"center":[-2.028696,43.268117],"radiusM":33.9,"source":"osm","ref":"way/1494705154"},
-      {"name":null,"center":[-2.016161,43.257624],"radiusM":34.3,"source":"osm","ref":"way/550832294"}
+      {"name":null,"center":[-2.016161,43.257624],"radiusM":34.3,"source":"osm","ref":"way/550832294"},
+      {"name":null,"center":[-2.023091,43.255817],"radiusM":36.5,"source":"osm","ref":"way/1291772120"},
+      {"name":null,"center":[-2.033921,43.259018],"radiusM":37.6,"source":"osm","ref":"way/1312865940"}
     ],
     "gn-3114965": [
       {"name":"Xardín Botánico de Montealegre","center":[-7.850391,42.334174],"radiusM":159.6,"source":"osm","ref":"way/507755724"},
@@ -2661,7 +2769,7 @@
       {"name":null,"center":[-8.305451,43.31534],"radiusM":34.8,"source":"osm","ref":"way/668449813"}
     ],
     "gn-3115463": [
-      {"name":"ZEC A Ramallosa","center":[-8.818894,42.120801],"radiusM":126.3,"source":"osm","ref":"way/878746824"},
+      {"name":"ZEC A Ramallosa","center":[-8.822067,42.119388],"radiusM":37.9,"source":"osm","ref":"way/878746824"},
       {"name":"ENIL Ecosistema Dunar Praia América-Panxón","center":[-8.817422,42.137805],"radiusM":29.2,"source":"osm","ref":"relation/11909242"},
       {"name":"Parque das Estelas","center":[-8.811715,42.135697],"radiusM":29.6,"source":"osm","ref":"way/611251918"}
     ],
@@ -2682,13 +2790,14 @@
       {"name":null,"center":[-8.200565,43.504909],"radiusM":47.2,"source":"osm","ref":"way/707489795"},
       {"name":null,"center":[-8.212539,43.512417],"radiusM":39.3,"source":"osm","ref":"way/728884365"},
       {"name":null,"center":[-8.208818,43.489946],"radiusM":35,"source":"osm","ref":"way/674938334"},
-      {"name":null,"center":[-8.204931,43.505198],"radiusM":37.1,"source":"osm","ref":"way/707489788"}
+      {"name":null,"center":[-8.204931,43.505198],"radiusM":37.1,"source":"osm","ref":"way/707489788"},
+      {"name":null,"center":[-8.176081,43.495421],"radiusM":32.2,"source":"osm","ref":"way/1514823797"}
     ],
     "gn-3115907": [
       {"name":null,"center":[-2.842535,43.340807],"radiusM":117.6,"source":"osm","ref":"relation/9853475"},
       {"name":null,"center":[-2.85906,43.364585],"radiusM":132.8,"source":"osm","ref":"relation/9856201"},
       {"name":null,"center":[-2.866596,43.363915],"radiusM":130.5,"source":"osm","ref":"relation/9865596"},
-      {"name":null,"center":[-2.84046,43.344824],"radiusM":139.9,"source":"osm","ref":"relation/9855246"},
+      {"name":null,"center":[-2.840463,43.344825],"radiusM":139.8,"source":"osm","ref":"relation/9855246"},
       {"name":null,"center":[-2.850134,43.367131],"radiusM":98.8,"source":"osm","ref":"relation/9855333"},
       {"name":null,"center":[-2.869509,43.339479],"radiusM":135.5,"source":"osm","ref":"relation/9856321"},
       {"name":null,"center":[-2.82843,43.339854],"radiusM":137.2,"source":"osm","ref":"way/708564114"},
@@ -2705,7 +2814,8 @@
       {"name":"Parque del Lago de Loranca","center":[-3.833208,40.299785],"radiusM":42.8,"source":"osm","ref":"way/31954888"},
       {"name":"Prado Ovejero","center":[-3.860411,40.337064],"radiusM":67.8,"source":"osm","ref":"way/28107791"},
       {"name":"Parque Fuente Cisneros","center":[-3.857789,40.340589],"radiusM":56.4,"source":"osm","ref":"way/192348527"},
-      {"name":null,"center":[-3.84841,40.310033],"radiusM":58.5,"source":"osm","ref":"relation/2986146"}
+      {"name":null,"center":[-3.84841,40.310033],"radiusM":58.5,"source":"osm","ref":"relation/2986146"},
+      {"name":"Parque Andalucía","center":[-3.865489,40.334788],"radiusM":74.2,"source":"osm","ref":"relation/2999617"}
     ],
     "gn-3116224": [
       {"name":"Parque de la Azucarera","center":[0.189698,41.915188],"radiusM":73.9,"source":"osm","ref":"way/1302329834"},
@@ -2746,7 +2856,6 @@
       {"name":null,"center":[2.185235,41.478517],"radiusM":42,"source":"osm","ref":"way/35390841"},
       {"name":"Parc de Ca n'Oller","center":[2.170144,41.480859],"radiusM":44.4,"source":"osm","ref":"way/205489873"},
       {"name":null,"center":[2.170017,41.48589],"radiusM":33.4,"source":"osm","ref":"way/396060171"},
-      {"name":null,"center":[2.154408,41.485372],"radiusM":29.8,"source":"osm","ref":"way/741244283"},
       {"name":"Plaça de Joan Fuster","center":[2.186808,41.493177],"radiusM":28.2,"source":"osm","ref":"way/33289290"},
       {"name":"Plaça Francesc Macià","center":[2.183491,41.4931],"radiusM":35.7,"source":"osm","ref":"way/34906304"}
     ],
@@ -2757,10 +2866,13 @@
       {"name":null,"center":[2.204114,41.531816],"radiusM":66.5,"source":"osm","ref":"way/214448240"},
       {"name":"Parc de Ca l'Estrada","center":[2.221959,41.544821],"radiusM":63.8,"source":"osm","ref":"way/181227928"},
       {"name":"Parc dels Colors","center":[2.205872,41.543553],"radiusM":43.1,"source":"osm","ref":"relation/13422997"},
-      {"name":"Parc de les Pruneres","center":[2.215053,41.538357],"radiusM":44.3,"source":"osm","ref":"way/185737896"}
+      {"name":"Parc de les Pruneres","center":[2.215053,41.538357],"radiusM":44.3,"source":"osm","ref":"way/185737896"},
+      {"name":"Parc de Can Mulà","center":[2.210149,41.537118],"radiusM":45.5,"source":"osm","ref":"way/180351511"},
+      {"name":"Parc de Can Borrell","center":[2.204906,41.546491],"radiusM":36.8,"source":"osm","ref":"way/183387909"},
+      {"name":null,"center":[2.215276,41.538275],"radiusM":33.4,"source":"osm","ref":"way/185737898"}
     ],
     "gn-3116562": [
-      {"name":"Parc de la Mariona (way/35344226)","center":[2.022119,41.405881],"radiusM":50.1,"source":"osm","ref":"way/35344226"},
+      {"name":"Parc de la Mariona","center":[2.022119,41.405881],"radiusM":50.1,"source":"osm","ref":"way/35344226"},
       {"name":"Plaça de les Bruixes","center":[2.020111,41.417872],"radiusM":52.4,"source":"osm","ref":"way/35806690"},
       {"name":null,"center":[2.002469,41.407545],"radiusM":40,"source":"osm","ref":"way/280058261"},
       {"name":"Parc del Llobregat","center":[2.017821,41.405721],"radiusM":48.3,"source":"osm","ref":"way/35378294"},
@@ -2768,7 +2880,6 @@
     ],
     "gn-3116653": [
       {"name":"Parque da Xunqueira","center":[-8.729395,42.287447],"radiusM":33.1,"source":"osm","ref":"way/850139305"},
-      {"name":"San Bartolomeu","center":[-8.719922,42.286533],"radiusM":34.2,"source":"osm","ref":"way/849930708"},
       {"name":null,"center":[-8.748654,42.270158],"radiusM":34.1,"source":"osm","ref":"way/1569477769"},
       {"name":"Parque Lola Diz","center":[-8.733521,42.289185],"radiusM":34.5,"source":"osm","ref":"way/727309838"}
     ],
@@ -2799,10 +2910,11 @@
       {"name":null,"center":[2.436303,41.542357],"radiusM":34.1,"source":"osm","ref":"way/364116847"},
       {"name":null,"center":[2.438127,41.544658],"radiusM":36.5,"source":"osm","ref":"way/364117558"},
       {"name":"Parc del Nord","center":[2.443664,41.552753],"radiusM":37.3,"source":"osm","ref":"way/35269388"},
-      {"name":"Parc de Can Boada (way/49381017)","center":[2.431745,41.542681],"radiusM":39.9,"source":"osm","ref":"way/49381017"},
+      {"name":"Parc de Can Boada","center":[2.431745,41.542681],"radiusM":39.9,"source":"osm","ref":"way/49381017"},
       {"name":"Parc Central","center":[2.441097,41.545683],"radiusM":46.1,"source":"osm","ref":"way/35136740"},
       {"name":"Parc del Camí de la Serra","center":[2.437118,41.552683],"radiusM":37.8,"source":"osm","ref":"way/34415977"},
-      {"name":"Parc de Cerdanyola","center":[2.426738,41.539464],"radiusM":42.8,"source":"osm","ref":"way/35072459"}
+      {"name":"Parc de Cerdanyola","center":[2.426738,41.539464],"radiusM":42.8,"source":"osm","ref":"way/35072459"},
+      {"name":null,"center":[2.450785,41.558776],"radiusM":39.4,"source":"osm","ref":"way/674593819"}
     ],
     "gn-3117232": [
       {"name":"Parc de la Serralada de Marina","center":[2.289998,41.48343],"radiusM":67.3,"source":"osm","ref":"relation/2064955"},
@@ -2830,8 +2942,8 @@
       {"name":null,"center":[1.822088,41.74831],"radiusM":56.1,"source":"osm","ref":"relation/20360459"}
     ],
     "gn-3117539": [
-      {"name":"Parc de l'Arboretum (way/577876866)","center":[2.293807,42.005076],"radiusM":53.5,"source":"osm","ref":"way/577876866"},
-      {"name":"Passeig del Ter (way/577881969)","center":[2.275057,41.997491],"radiusM":41,"source":"osm","ref":"way/577881969"},
+      {"name":"Parc de l'Arboretum","center":[2.293807,42.005076],"radiusM":53.5,"source":"osm","ref":"way/577876866"},
+      {"name":"Passeig del Ter","center":[2.275057,41.997491],"radiusM":41,"source":"osm","ref":"way/577881969"},
       {"name":null,"center":[2.280109,41.99729],"radiusM":33.6,"source":"osm","ref":"way/623206938"}
     ],
     "gn-3117636": [
@@ -2848,18 +2960,27 @@
       {"name":"Pinar de Fuente Marcela","center":[-3.852376,40.472998],"radiusM":61.7,"source":"osm","ref":"way/32087119"},
       {"name":"Parque Cerro de las Norias","center":[-3.857523,40.469818],"radiusM":54,"source":"osm","ref":"way/158581783"},
       {"name":null,"center":[-3.878693,40.460103],"radiusM":31.4,"source":"osm","ref":"way/92438475"},
-      {"name":null,"center":[-3.852363,40.469817],"radiusM":59.8,"source":"osm","ref":"way/580198903"}
+      {"name":null,"center":[-3.852363,40.469817],"radiusM":59.8,"source":"osm","ref":"way/580198903"},
+      {"name":"Parque de Ferencvaros","center":[-3.879591,40.469433],"radiusM":36.3,"source":"osm","ref":"way/29063685"},
+      {"name":null,"center":[-3.85443,40.470105],"radiusM":38.7,"source":"osm","ref":"way/837992083"},
+      {"name":"Parque de Clamart","center":[-3.852342,40.476456],"radiusM":29.2,"source":"osm","ref":"way/124901036"}
     ],
     "gn-3117735": [
       {"name":"Dehesa de los Carabancheles - Campamento","center":[-3.823681,40.391448],"radiusM":450.8,"source":"osm","ref":"way/282086001"},
       {"name":"Parque Forestal de Valdebebas-Felipe VI","center":[-3.632305,40.494636],"radiusM":246.5,"source":"osm","ref":"relation/2297480"},
       {"name":"Parque Lineal del Manzanares","center":[-3.667153,40.346027],"radiusM":143.2,"source":"osm","ref":"relation/20060070"},
-      {"name":"Parque del Retiro","center":[-3.686906,40.417381],"radiusM":149.7,"source":"osm","ref":"relation/13616929"}
+      {"name":"Parque del Retiro","center":[-3.686906,40.417381],"radiusM":149.7,"source":"osm","ref":"relation/13616929"},
+      {"name":"Cerro de los Ángeles","center":[-3.690798,40.306935],"radiusM":36.8,"source":"osm","ref":"way/765239215"},
+      {"name":"Parque Forestal de Valdemingómez (antiguo vertedero)","center":[-3.581147,40.33009],"radiusM":262.5,"source":"osm","ref":"way/111417754"},
+      {"name":null,"center":[-3.624805,40.500223],"radiusM":131.6,"source":"osm","ref":"way/465430606"},
+      {"name":"Bosque Urbano de Barajas","center":[-3.594244,40.478158],"radiusM":142.1,"source":"osm","ref":"way/27796012"},
+      {"name":null,"center":[-3.586946,40.354014],"radiusM":154.9,"source":"osm","ref":"relation/16023953"},
+      {"name":"Parque Princesa Leonor","center":[-3.618831,40.488021],"radiusM":218.9,"source":"osm","ref":"relation/16463344"}
     ],
     "gn-3117814": [
       {"name":"Reserva da Biosfera Terras do Miño","center":[-7.54327,43.015421],"radiusM":171.3,"source":"osm","ref":"relation/9714943"},
       {"name":null,"center":[-7.576537,43.001682],"radiusM":111,"source":"osm","ref":"way/1385189106"},
-      {"name":"Paseo do Miño (way/544521627)","center":[-7.568055,43.002191],"radiusM":66.2,"source":"osm","ref":"way/544521627"},
+      {"name":"Paseo do Miño","center":[-7.568055,43.002191],"radiusM":66.2,"source":"osm","ref":"way/544521627"},
       {"name":"Parque de Paradai","center":[-7.556182,43.02083],"radiusM":35.8,"source":"osm","ref":"way/528813194"},
       {"name":null,"center":[-7.547204,42.991583],"radiusM":50,"source":"osm","ref":"way/374253809"},
       {"name":null,"center":[-7.533248,43.016877],"radiusM":50.6,"source":"osm","ref":"way/660057613"},
@@ -2919,7 +3040,8 @@
       {"name":null,"center":[-5.589821,42.6091],"radiusM":36.1,"source":"osm","ref":"way/48053729"},
       {"name":"Parque de la Candamia","center":[-5.549059,42.594245],"radiusM":53.9,"source":"osm","ref":"way/44920403"},
       {"name":null,"center":[-5.554211,42.621829],"radiusM":91,"source":"osm","ref":"way/798159976"},
-      {"name":null,"center":[-5.542987,42.610703],"radiusM":73.7,"source":"osm","ref":"way/1494901046"}
+      {"name":null,"center":[-5.542987,42.610703],"radiusM":73.7,"source":"osm","ref":"way/1494901046"},
+      {"name":"Parque de Quevedo","center":[-5.586397,42.601853],"radiusM":65.9,"source":"osm","ref":"way/45744146"}
     ],
     "gn-3118554": [
       {"name":null,"center":[-2.962346,43.335252],"radiusM":82.2,"source":"osm","ref":"relation/9972438"},
@@ -2929,7 +3051,9 @@
       {"name":null,"center":[-2.980484,43.329324],"radiusM":94.7,"source":"osm","ref":"way/642181723"},
       {"name":"Pinosolo parkea","center":[-2.995381,43.328378],"radiusM":92.8,"source":"osm","ref":"way/129806432"},
       {"name":null,"center":[-2.973715,43.324376],"radiusM":45.7,"source":"osm","ref":"way/642313698"},
-      {"name":null,"center":[-2.979804,43.331205],"radiusM":44.2,"source":"osm","ref":"way/642183154"}
+      {"name":null,"center":[-2.979804,43.331205],"radiusM":44.2,"source":"osm","ref":"way/642183154"},
+      {"name":"Leioagoitia Parkea","center":[-2.989025,43.330369],"radiusM":51.4,"source":"osm","ref":"way/1167783085"},
+      {"name":null,"center":[-2.981505,43.327051],"radiusM":61.6,"source":"osm","ref":"way/642177313"}
     ],
     "gn-3118594": [
       {"name":null,"center":[-3.726723,40.344334],"radiusM":194.6,"source":"osm","ref":"way/999210248"},
@@ -2939,7 +3063,9 @@
       {"name":null,"center":[-3.735668,40.343065],"radiusM":186.5,"source":"osm","ref":"way/999210253"},
       {"name":null,"center":[-3.761903,40.356353],"radiusM":156.7,"source":"osm","ref":"way/1001172259"},
       {"name":null,"center":[-3.779089,40.314728],"radiusM":212.3,"source":"osm","ref":"way/1001172266"},
-      {"name":null,"center":[-3.751927,40.354525],"radiusM":95.1,"source":"osm","ref":"way/999210250"}
+      {"name":null,"center":[-3.751927,40.354525],"radiusM":95.1,"source":"osm","ref":"way/999210250"},
+      {"name":null,"center":[-3.800225,40.323005],"radiusM":185.8,"source":"osm","ref":"way/28069401"},
+      {"name":null,"center":[-3.731191,40.335864],"radiusM":181.4,"source":"osm","ref":"way/997470127"}
     ],
     "gn-3118848": [
       {"name":null,"center":[-3.884022,40.486536],"radiusM":103.8,"source":"osm","ref":"way/1073517217"},
@@ -2947,7 +3073,6 @@
       {"name":null,"center":[-3.884224,40.49707],"radiusM":54.8,"source":"osm","ref":"way/197751979"},
       {"name":null,"center":[-3.891846,40.498515],"radiusM":36.8,"source":"osm","ref":"way/1229938826"},
       {"name":"Parque Otero Besteiro","center":[-3.8772,40.488216],"radiusM":50.8,"source":"osm","ref":"way/28999213"},
-      {"name":"Parque de Carlos","center":[-3.852343,40.476456],"radiusM":29.2,"source":"osm","ref":"way/124901036"},
       {"name":null,"center":[-3.871254,40.487312],"radiusM":31.7,"source":"osm","ref":"way/1147389441"}
     ],
     "gn-3119027": [
@@ -2959,7 +3084,8 @@
       {"name":null,"center":[-2.004819,43.273308],"radiusM":80.9,"source":"osm","ref":"way/781771730"},
       {"name":null,"center":[-2.017337,43.286688],"radiusM":40.4,"source":"osm","ref":"way/224312035"},
       {"name":"Chillida Leku","center":[-1.999612,43.278491],"radiusM":64.8,"source":"osm","ref":"way/34767269"},
-      {"name":null,"center":[-2.005486,43.287841],"radiusM":72.7,"source":"osm","ref":"way/220882918"}
+      {"name":null,"center":[-2.005486,43.287841],"radiusM":72.7,"source":"osm","ref":"way/220882918"},
+      {"name":null,"center":[-2.003069,43.27935],"radiusM":80.3,"source":"osm","ref":"way/223603165"}
     ],
     "gn-3119231": [
       {"name":null,"center":[1.182907,41.094146],"radiusM":235.5,"source":"osm","ref":"relation/14500029"},
@@ -2999,25 +3125,28 @@
     ],
     "gn-3119746": [],
     "gn-3119841": [
-      {"name":"ZEC Costa de Dexo","center":[-8.348654,43.388009],"radiusM":172,"source":"osm","ref":"relation/9473524"},
-      {"name":"Monumento Natural Costa de Dexo-Serantes","center":[-8.348641,43.388179],"radiusM":171.7,"source":"osm","ref":"way/874912122"},
+      {"name":"ZEC Costa de Dexo","center":[-8.348425,43.388077],"radiusM":153.5,"source":"osm","ref":"relation/9473524"},
+      {"name":"Monumento Natural Costa de Dexo-Serantes","center":[-8.348426,43.388087],"radiusM":153.8,"source":"osm","ref":"way/874912122"},
       {"name":"Parque de Bens","center":[-8.443311,43.365593],"radiusM":167.8,"source":"osm","ref":"way/347382433"},
-      {"name":"ENIL Torre de Hércules","center":[-8.404272,43.386037],"radiusM":136.5,"source":"osm","ref":"way/874403995"},
-      {"name":"Parque escultórico da Torre de Hércules","center":[-8.402708,43.386112],"radiusM":111.7,"source":"osm","ref":"relation/3429481"},
+      {"name":"ENIL Torre de Hércules","center":[-8.404336,43.385969],"radiusM":131.7,"source":"osm","ref":"way/874403995"},
+      {"name":"Parque escultórico da Torre de Hércules","center":[-8.402708,43.3861],"radiusM":110.2,"source":"osm","ref":"relation/3429481"},
       {"name":"Parque de Eirís","center":[-8.395467,43.345312],"radiusM":62.7,"source":"osm","ref":"way/267139452"},
       {"name":null,"center":[-8.43869,43.369928],"radiusM":71.8,"source":"osm","ref":"relation/8779507"},
       {"name":null,"center":[-8.443925,43.36812],"radiusM":125.8,"source":"osm","ref":"way/733028097"},
-      {"name":"Parque do Monte de San Pedro","center":[-8.435889,43.378093],"radiusM":60.5,"source":"osm","ref":"relation/3218709"}
+      {"name":"Parque do Monte de San Pedro","center":[-8.435889,43.378093],"radiusM":60.5,"source":"osm","ref":"relation/3218709"},
+      {"name":"Parque Adolfo Suárez","center":[-8.425687,43.369531],"radiusM":69,"source":"osm","ref":"way/410058801"}
     ],
     "gn-3120304": [
       {"name":null,"center":[-1.809612,43.346143],"radiusM":138.2,"source":"osm","ref":"way/258860591"},
       {"name":null,"center":[-1.779868,43.329742],"radiusM":150.8,"source":"osm","ref":"way/182929927"},
       {"name":null,"center":[-1.791275,43.327748],"radiusM":92.8,"source":"osm","ref":"way/183471128"},
       {"name":null,"center":[-1.7715,43.327317],"radiusM":73.8,"source":"osm","ref":"way/182558843"},
-      {"name":null,"center":[-1.816935,43.347719],"radiusM":109.8,"source":"osm","ref":"way/258860596"},
+      {"name":null,"center":[-1.816958,43.347724],"radiusM":108.9,"source":"osm","ref":"way/258860596"},
       {"name":null,"center":[-1.81329,43.326096],"radiusM":81.4,"source":"osm","ref":"way/258145538"},
       {"name":null,"center":[-1.785262,43.326909],"radiusM":63.6,"source":"osm","ref":"way/183463749"},
-      {"name":null,"center":[-1.791459,43.321524],"radiusM":67.2,"source":"osm","ref":"way/258148220"}
+      {"name":null,"center":[-1.791459,43.321524],"radiusM":67.2,"source":"osm","ref":"way/258148220"},
+      {"name":null,"center":[-1.816261,43.350729],"radiusM":66.4,"source":"osm","ref":"way/258936495"},
+      {"name":null,"center":[-1.773189,43.336276],"radiusM":79,"source":"osm","ref":"way/182558851"}
     ],
     "gn-3120410": [
       {"name":"Recinto Ferial","center":[-3.848666,40.136967],"radiusM":56.9,"source":"osm","ref":"way/189217744"},
@@ -3053,7 +3182,18 @@
       {"name":null,"center":[-0.394583,42.13716],"radiusM":32.5,"source":"osm","ref":"way/672613253"},
       {"name":null,"center":[-0.428634,42.136694],"radiusM":51.5,"source":"osm","ref":"way/319285923"}
     ],
-    "gn-3120619": [],
+    "gn-3120619": [
+      {"name":"Parc de les Planes","center":[2.10566,41.367223],"radiusM":43.3,"source":"osm","ref":"way/543937660"},
+      {"name":"Parc de Can Buxeres","center":[2.096806,41.364106],"radiusM":57.8,"source":"osm","ref":"relation/23155329"},
+      {"name":"Parc de Bellvitge","center":[2.11078,41.349328],"radiusM":48.2,"source":"osm","ref":"way/183603584"},
+      {"name":"Jardins de la Mediterrània","center":[2.127793,41.352805],"radiusM":34.1,"source":"osm","ref":"relation/10243250"},
+      {"name":"Plaça del Moviment Obrer","center":[2.140476,41.356452],"radiusM":40.8,"source":"osm","ref":"way/374547548"},
+      {"name":"Jardins de Can Ferrero","center":[2.142208,41.358147],"radiusM":57,"source":"osm","ref":"way/217481052"},
+      {"name":null,"center":[2.091231,41.367177],"radiusM":39.1,"source":"osm","ref":"relation/23155325"},
+      {"name":"Parc de la Cabana","center":[2.114862,41.365191],"radiusM":32.7,"source":"osm","ref":"way/82586355"},
+      {"name":"Parc de Can Sabaté","center":[2.138504,41.363004],"radiusM":42,"source":"osm","ref":"way/217477245"},
+      {"name":"Parc de les Tretze Roses","center":[2.139867,41.350928],"radiusM":33.4,"source":"osm","ref":"way/1089908388"}
+    ],
     "gn-3120811": [
       {"name":null,"center":[-1.973485,43.27896],"radiusM":73.8,"source":"osm","ref":"way/239140560"},
       {"name":null,"center":[-1.96989,43.274195],"radiusM":55.4,"source":"osm","ref":"way/238678612"},
@@ -3061,7 +3201,10 @@
       {"name":null,"center":[-1.972542,43.283313],"radiusM":63.6,"source":"osm","ref":"way/219409935"},
       {"name":null,"center":[-1.969337,43.281259],"radiusM":55,"source":"osm","ref":"way/219409934"},
       {"name":null,"center":[-1.95249,43.253773],"radiusM":70.4,"source":"osm","ref":"way/523221599"},
-      {"name":null,"center":[-1.979192,43.280088],"radiusM":50.9,"source":"osm","ref":"way/220132918"}
+      {"name":null,"center":[-1.979192,43.280088],"radiusM":50.9,"source":"osm","ref":"way/220132918"},
+      {"name":null,"center":[-1.968518,43.279532],"radiusM":70.3,"source":"osm","ref":"way/220131226"},
+      {"name":null,"center":[-1.960022,43.275768],"radiusM":42.6,"source":"osm","ref":"way/239140559"},
+      {"name":"Andre Gobadarien Parkea","center":[-1.955002,43.279892],"radiusM":52.6,"source":"osm","ref":"way/1417947666"}
     ],
     "gn-3120989": [
       {"name":null,"center":[-2.667409,43.307375],"radiusM":107.7,"source":"osm","ref":"relation/8920002"},
@@ -3072,7 +3215,8 @@
       {"name":null,"center":[-2.655357,43.328234],"radiusM":81.1,"source":"osm","ref":"relation/8873353"},
       {"name":null,"center":[-2.656809,43.302932],"radiusM":91.6,"source":"osm","ref":"relation/8906132"},
       {"name":null,"center":[-2.686849,43.327821],"radiusM":70.4,"source":"osm","ref":"relation/8910303"},
-      {"name":null,"center":[-2.670432,43.324056],"radiusM":116,"source":"osm","ref":"relation/8928665"}
+      {"name":null,"center":[-2.670432,43.324056],"radiusM":116,"source":"osm","ref":"relation/8928665"},
+      {"name":null,"center":[-2.703476,43.295658],"radiusM":106.2,"source":"osm","ref":"relation/8896801"}
     ],
     "gn-3121007": [
       {"name":null,"center":[-3.01661,43.375222],"radiusM":125.7,"source":"osm","ref":"relation/9903424"},
@@ -3083,15 +3227,16 @@
       {"name":null,"center":[-2.988468,43.36975],"radiusM":53.7,"source":"osm","ref":"way/712566850"},
       {"name":null,"center":[-2.997647,43.363786],"radiusM":51.6,"source":"osm","ref":"way/45579884"},
       {"name":"Parque Moreaga","center":[-2.99733,43.367435],"radiusM":30.9,"source":"osm","ref":"way/45579883"},
-      {"name":"Campas de Lantzarte","center":[-2.995452,43.362978],"radiusM":34.4,"source":"osm","ref":"way/45579877"}
+      {"name":"Campas de Lantzarte","center":[-2.995452,43.362978],"radiusM":34.4,"source":"osm","ref":"way/45579877"},
+      {"name":null,"center":[-3.018098,43.354278],"radiusM":37.4,"source":"osm","ref":"way/426741590"}
     ],
     "gn-3121070": [
       {"name":null,"center":[-3.182451,40.637435],"radiusM":47.4,"source":"osm","ref":"way/468141611"},
-      {"name":"Parque de Aguas Vivas (way/412757808)","center":[-3.170214,40.641889],"radiusM":72.7,"source":"osm","ref":"way/412757808"},
+      {"name":"Parque de Aguas Vivas","center":[-3.170214,40.641889],"radiusM":72.7,"source":"osm","ref":"way/412757808"},
       {"name":"Parque del Río","center":[-3.182465,40.637443],"radiusM":48.9,"source":"osm","ref":"relation/7945245"},
       {"name":"Parque de la Olmeda","center":[-3.153132,40.634272],"radiusM":32.8,"source":"osm","ref":"way/149833044"},
       {"name":"Parque de la Constitución","center":[-3.174424,40.626781],"radiusM":50.4,"source":"osm","ref":"way/149487637"},
-      {"name":"Parque Viña Plana (way/412187007)","center":[-3.159196,40.644713],"radiusM":55.2,"source":"osm","ref":"way/412187007"},
+      {"name":"Parque Viña Plana","center":[-3.159196,40.644713],"radiusM":55.2,"source":"osm","ref":"way/412187007"},
       {"name":"Parque de la Muñeca","center":[-3.143053,40.64531],"radiusM":81.1,"source":"osm","ref":"way/412187020"},
       {"name":"Parque de Adoratrices","center":[-3.1584,40.627834],"radiusM":53.8,"source":"osm","ref":"way/183840519"},
       {"name":"Parque de la Amistad","center":[-3.164237,40.623413],"radiusM":30.3,"source":"osm","ref":"way/149484531"},
@@ -3106,7 +3251,8 @@
       {"name":"Parc del Puig de les Tres Forques","center":[2.297282,41.610014],"radiusM":69.9,"source":"osm","ref":"way/71223154"},
       {"name":null,"center":[2.300202,41.599738],"radiusM":36.9,"source":"osm","ref":"relation/10590404"},
       {"name":null,"center":[2.277095,41.591313],"radiusM":38,"source":"osm","ref":"way/1427914113"},
-      {"name":"Parc de Ponent","center":[2.284593,41.611905],"radiusM":46.3,"source":"osm","ref":"way/72844170"}
+      {"name":"Parc de Ponent","center":[2.284593,41.611905],"radiusM":46.3,"source":"osm","ref":"way/72844170"},
+      {"name":"Parc de Torras Villà","center":[2.291961,41.607387],"radiusM":52.9,"source":"osm","ref":"way/70991662"}
     ],
     "gn-3121424": [
       {"name":"Parque de Los Pericones","center":[-5.66225,43.523811],"radiusM":84.4,"source":"osm","ref":"relation/1280785"},
@@ -3117,7 +3263,8 @@
       {"name":"Parque de Isabel la Católica","center":[-5.641812,43.53777],"radiusM":28.4,"source":"osm","ref":"relation/1266706"},
       {"name":null,"center":[-5.682681,43.500231],"radiusM":111.9,"source":"osm","ref":"way/511924546"},
       {"name":null,"center":[-5.656554,43.508246],"radiusM":113,"source":"osm","ref":"way/962179355"},
-      {"name":null,"center":[-5.652437,43.502289],"radiusM":93.7,"source":"osm","ref":"way/1497615391"}
+      {"name":null,"center":[-5.652437,43.502289],"radiusM":93.7,"source":"osm","ref":"way/1497615391"},
+      {"name":"Parque del Cabo San Lorenzo","center":[-5.61971,43.555102],"radiusM":123,"source":"osm","ref":"way/22648325"}
     ],
     "gn-3121437": [
       {"name":"Parque Alhóndiga","center":[-3.747324,40.31055],"radiusM":220.1,"source":"osm","ref":"way/28070464"},
@@ -3125,26 +3272,30 @@
       {"name":null,"center":[-3.743527,40.282528],"radiusM":178.6,"source":"osm","ref":"way/998812351"},
       {"name":null,"center":[-3.714806,40.325832],"radiusM":98.7,"source":"osm","ref":"way/998812360"},
       {"name":null,"center":[-3.765265,40.298014],"radiusM":63.6,"source":"osm","ref":"way/997436788"},
-      {"name":null,"center":[-3.730897,40.335473],"radiusM":149.5,"source":"osm","ref":"way/997470127"},
-      {"name":"Parque de los Cipreses","center":[-3.741992,40.331895],"radiusM":62.7,"source":"osm","ref":"way/28599468"},
       {"name":"Parque Buenavista","center":[-3.755172,40.292894],"radiusM":75.7,"source":"osm","ref":"way/30336653"},
-      {"name":null,"center":[-3.731478,40.332863],"radiusM":78.1,"source":"osm","ref":"way/997470128"}
+      {"name":null,"center":[-3.728887,40.322686],"radiusM":82.1,"source":"osm","ref":"way/997470131"},
+      {"name":null,"center":[-3.720993,40.332831],"radiusM":44.2,"source":"osm","ref":"way/999038659"},
+      {"name":"Parque de Andalucía","center":[-3.709784,40.312973],"radiusM":71.6,"source":"osm","ref":"way/28539709"},
+      {"name":null,"center":[-3.708386,40.322404],"radiusM":75.9,"source":"osm","ref":"way/381436567"}
     ],
     "gn-3121456": [
       {"name":"Espai d'interès natural de les Gavarres","center":[2.843677,41.981544],"radiusM":97,"source":"osm","ref":"relation/6050286"},
       {"name":"la Devesa","center":[2.819124,41.988547],"radiusM":122.7,"source":"osm","ref":"way/4793317"},
       {"name":null,"center":[2.819119,41.988546],"radiusM":122.5,"source":"osm","ref":"relation/974232"},
-      {"name":"Parc de les Ribes del Ter","center":[2.812023,41.989546],"radiusM":79.6,"source":"osm","ref":"way/33131965"},
+      {"name":"Parc de les Ribes del Ter","center":[2.812023,41.989546],"radiusM":79.7,"source":"osm","ref":"way/33131965"},
       {"name":"Camp de Mart","center":[2.81315,41.985901],"radiusM":75.6,"source":"osm","ref":"way/546099381"},
       {"name":null,"center":[2.830113,42.000398],"radiusM":47.6,"source":"osm","ref":"way/745464517"},
       {"name":"Parc del Migdia","center":[2.817349,41.973238],"radiusM":47.5,"source":"osm","ref":"relation/1013988"},
-      {"name":null,"center":[2.808087,41.989753],"radiusM":32.9,"source":"osm","ref":"relation/3318630"}
+      {"name":null,"center":[2.808087,41.989753],"radiusM":32.9,"source":"osm","ref":"relation/3318630"},
+      {"name":null,"center":[2.808033,41.983686],"radiusM":31.6,"source":"osm","ref":"relation/6007522"},
+      {"name":"Parc de la Guingueta de Fontajau","center":[2.816213,41.995581],"radiusM":47.9,"source":"osm","ref":"way/897736693"}
     ],
     "gn-3121519": [
       {"name":"Parc del Calamot","center":[2.000097,41.297943],"radiusM":128.6,"source":"osm","ref":"way/124410503"},
       {"name":null,"center":[2.007843,41.285591],"radiusM":51.4,"source":"osm","ref":"way/776489309"},
       {"name":"Parc del Mil·leni","center":[1.990865,41.301827],"radiusM":61.2,"source":"osm","ref":"way/180219679"},
-      {"name":"Parc de Can Guardiola","center":[1.996231,41.313507],"radiusM":30.5,"source":"osm","ref":"way/22875726"}
+      {"name":"Parc de Can Guardiola","center":[1.996231,41.313507],"radiusM":30.5,"source":"osm","ref":"way/22875726"},
+      {"name":null,"center":[1.996425,41.313625],"radiusM":28.1,"source":"osm","ref":"way/621845062"}
     ],
     "gn-3121751": [
       {"name":null,"center":[-2.84605,43.242205],"radiusM":80.8,"source":"osm","ref":"relation/10358887"},
@@ -3156,7 +3307,7 @@
       {"name":null,"center":[-2.83545,43.220196],"radiusM":48.7,"source":"osm","ref":"way/725140594"},
       {"name":null,"center":[-2.828469,43.222106],"radiusM":70.7,"source":"osm","ref":"way/725140583"},
       {"name":null,"center":[-2.856922,43.24116],"radiusM":71.2,"source":"osm","ref":"way/751416341"},
-      {"name":null,"center":[-2.867329,43.24638],"radiusM":71.9,"source":"osm","ref":"way/751419946"}
+      {"name":null,"center":[-2.842148,43.246742],"radiusM":51.7,"source":"osm","ref":"way/751412782"}
     ],
     "gn-3121766": [
       {"name":"Parque El Toril","center":[-4.00704,40.583686],"radiusM":37.8,"source":"osm","ref":"way/545089953"},
@@ -3168,21 +3319,26 @@
     "gn-3121881": [
       {"name":null,"center":[-1.803083,43.364197],"radiusM":98.7,"source":"osm","ref":"way/259090676"},
       {"name":null,"center":[-1.810215,43.374886],"radiusM":84.4,"source":"osm","ref":"way/259090670"},
-      {"name":null,"center":[-1.820389,43.352928],"radiusM":98.5,"source":"osm","ref":"way/258936495"},
       {"name":null,"center":[-1.80291,43.379706],"radiusM":75,"source":"osm","ref":"relation/3477476"},
       {"name":null,"center":[-1.808302,43.368189],"radiusM":109.9,"source":"osm","ref":"way/259090653"},
       {"name":null,"center":[-1.804611,43.356699],"radiusM":74.1,"source":"osm","ref":"way/259008322"},
       {"name":null,"center":[-1.808788,43.354067],"radiusM":73.3,"source":"osm","ref":"way/258936511"},
       {"name":null,"center":[-1.810589,43.356533],"radiusM":65,"source":"osm","ref":"way/258936491"},
-      {"name":null,"center":[-1.811781,43.379953],"radiusM":88.4,"source":"osm","ref":"way/259099140"}
+      {"name":null,"center":[-1.811781,43.379953],"radiusM":88.4,"source":"osm","ref":"way/259099140"},
+      {"name":null,"center":[-1.818398,43.356303],"radiusM":103.1,"source":"osm","ref":"way/258936488"},
+      {"name":null,"center":[-1.811954,43.367147],"radiusM":51.2,"source":"osm","ref":"way/259090664"}
     ],
     "gn-3121960": [
       {"name":null,"center":[-3.757126,40.279337],"radiusM":321.3,"source":"osm","ref":"way/998786695"},
       {"name":"Parque Lineal Arroyo Culebro","center":[-3.796971,40.312539],"radiusM":80.3,"source":"osm","ref":"way/30979833"},
-      {"name":null,"center":[-3.781139,40.3101],"radiusM":73.6,"source":"osm","ref":"relation/17897796"},
-      {"name":null,"center":[-3.780219,40.307518],"radiusM":88.1,"source":"osm","ref":"way/997453515"},
       {"name":"Parque del Norte","center":[-3.805077,40.302188],"radiusM":112.4,"source":"osm","ref":"way/205207822"},
-      {"name":null,"center":[-3.786152,40.305623],"radiusM":74,"source":"osm","ref":"way/999210266"}
+      {"name":null,"center":[-3.786152,40.305623],"radiusM":74,"source":"osm","ref":"way/999210266"},
+      {"name":"Parque del Olivar","center":[-3.785765,40.277646],"radiusM":95.4,"source":"osm","ref":"way/28089226"},
+      {"name":"Parque de la Olla","center":[-3.782007,40.292182],"radiusM":59.5,"source":"osm","ref":"way/184590374"},
+      {"name":null,"center":[-3.786541,40.308104],"radiusM":33,"source":"osm","ref":"way/998890754"},
+      {"name":null,"center":[-3.790046,40.274981],"radiusM":43.2,"source":"osm","ref":"relation/2714247"},
+      {"name":"Parque de la Paz","center":[-3.806841,40.296472],"radiusM":70.1,"source":"osm","ref":"way/28488833"},
+      {"name":"Parque de la Fuente","center":[-3.79297,40.277348],"radiusM":49,"source":"osm","ref":"way/175785655"}
     ],
     "gn-3122453": [
       {"name":null,"center":[2.945052,42.275443],"radiusM":142,"source":"osm","ref":"relation/6432890"},
@@ -3197,11 +3353,13 @@
     "gn-3122826": [
       {"name":null,"center":[2.1005,41.378615],"radiusM":94.4,"source":"osm","ref":"way/543937678"},
       {"name":"Parc i Roserar de Cervantes","center":[2.105469,41.38421],"radiusM":77.2,"source":"osm","ref":"way/142987526"},
-      {"name":"Parc de les Planes","center":[2.10566,41.367223],"radiusM":43.3,"source":"osm","ref":"way/543937660"},
-      {"name":"Parc de Can Buxeres","center":[2.0968,41.364106],"radiusM":57.7,"source":"osm","ref":"way/329852028"},
       {"name":"Parc dels Torrents (way/143262522)","center":[2.090156,41.375036],"radiusM":58.5,"source":"osm","ref":"way/143262522"},
       {"name":"Parc dels Torrents (way/779746727)","center":[2.088844,41.378693],"radiusM":35,"source":"osm","ref":"way/779746727"},
-      {"name":"Jardins del Dr. Ribalta","center":[2.081116,41.379003],"radiusM":60.3,"source":"osm","ref":"way/264565041"}
+      {"name":"Jardins del Dr. Ribalta","center":[2.081116,41.379003],"radiusM":60.3,"source":"osm","ref":"way/264565041"},
+      {"name":"Parc Pou d'en Fèlix","center":[2.082582,41.376915],"radiusM":34.5,"source":"osm","ref":"way/143248398"},
+      {"name":"Parc de les tres Esplugues","center":[2.083495,41.379169],"radiusM":44.9,"source":"osm","ref":"relation/23137841"},
+      {"name":null,"center":[2.104912,41.380566],"radiusM":39.4,"source":"osm","ref":"way/242221669"},
+      {"name":null,"center":[2.096358,41.385541],"radiusM":28.9,"source":"osm","ref":"way/167359057"}
     ],
     "gn-3122912": [
       {"name":null,"center":[1.859467,41.549344],"radiusM":83.1,"source":"osm","ref":"way/940539293"},
@@ -3209,13 +3367,11 @@
       {"name":null,"center":[1.856557,41.543685],"radiusM":75.2,"source":"osm","ref":"relation/17537658"},
       {"name":"Parc urbà de la Vila","center":[1.876595,41.534281],"radiusM":48,"source":"osm","ref":"way/237381789"},
       {"name":null,"center":[1.857389,41.551116],"radiusM":41.7,"source":"osm","ref":"way/940539303"},
-      {"name":null,"center":[1.855983,41.551292],"radiusM":35.6,"source":"osm","ref":"way/940539286"}
+      {"name":null,"center":[1.855983,41.551292],"radiusM":35.6,"source":"osm","ref":"way/940539286"},
+      {"name":"Pistas Barri Font","center":[1.870551,41.531713],"radiusM":40.7,"source":"osm","ref":"way/536933541"}
     ],
     "gn-3123063": [
-      {"name":null,"center":[-2.508356,43.209474],"radiusM":31.7,"source":"osm","ref":"relation/10304585"},
-      {"name":null,"center":[-2.475382,43.193789],"radiusM":33.1,"source":"osm","ref":"way/872880579"},
-      {"name":null,"center":[-2.481474,43.189454],"radiusM":36.7,"source":"osm","ref":"way/1017864740"},
-      {"name":null,"center":[-2.475617,43.195264],"radiusM":33.3,"source":"osm","ref":"way/872880580"}
+      {"name":null,"center":[-2.508356,43.209474],"radiusM":31.7,"source":"osm","ref":"relation/10304585"}
     ],
     "gn-3123104": [
       {"name":null,"center":[-2.965888,43.308713],"radiusM":166.6,"source":"osm","ref":"way/397644648"},
@@ -3224,26 +3380,29 @@
       {"name":null,"center":[-2.95631,43.289719],"radiusM":117.7,"source":"osm","ref":"way/614260781"},
       {"name":null,"center":[-2.956892,43.316502],"radiusM":119.1,"source":"osm","ref":"way/642903267"},
       {"name":null,"center":[-2.949581,43.311618],"radiusM":109.3,"source":"osm","ref":"way/642917650"},
-      {"name":"Parque Zamalanda Parkea","center":[-2.977474,43.297756],"radiusM":51.2,"source":"osm","ref":"way/374108934"},
+      {"name":"Parque Zamalanda Parkea","center":[-2.977564,43.297703],"radiusM":45.9,"source":"osm","ref":"way/374108934"},
       {"name":null,"center":[-2.950547,43.317174],"radiusM":78.7,"source":"osm","ref":"way/642665131"},
-      {"name":null,"center":[-2.96091,43.320085],"radiusM":48.8,"source":"osm","ref":"way/642650961"}
+      {"name":null,"center":[-2.96091,43.320085],"radiusM":48.8,"source":"osm","ref":"way/642650961"},
+      {"name":null,"center":[-2.946916,43.309256],"radiusM":75.8,"source":"osm","ref":"way/643048784"}
     ],
     "gn-3123329": [
       {"name":"Espais Naturals del Delta del Llobregat","center":[2.115332,41.310665],"radiusM":93.5,"source":"osm","ref":"relation/9457337"},
-      {"name":"Parc Nou","center":[2.089306,41.313801],"radiusM":115.2,"source":"osm","ref":"way/293837195"},
+      {"name":"Parc Nou","center":[2.089751,41.314144],"radiusM":96.3,"source":"osm","ref":"way/293837195"},
       {"name":"Parc del Riu","center":[2.107702,41.329308],"radiusM":47,"source":"osm","ref":"way/167633534"},
       {"name":null,"center":[2.11706,41.323971],"radiusM":89.7,"source":"osm","ref":"relation/20965493"},
       {"name":null,"center":[2.10221,41.339071],"radiusM":35,"source":"osm","ref":"way/764501515"},
-      {"name":null,"center":[2.088582,41.313292],"radiusM":52.6,"source":"osm","ref":"way/293840089"},
-      {"name":null,"center":[2.07988,41.347192],"radiusM":43.8,"source":"osm","ref":"way/111857025"},
-      {"name":null,"center":[2.091914,41.312821],"radiusM":36.8,"source":"osm","ref":"way/293838431"}
+      {"name":null,"center":[2.086283,41.313433],"radiusM":33.6,"source":"osm","ref":"way/293840089"},
+      {"name":null,"center":[2.091914,41.312821],"radiusM":36.8,"source":"osm","ref":"way/293838431"},
+      {"name":null,"center":[2.107578,41.329162],"radiusM":36.5,"source":"osm","ref":"way/167633547"},
+      {"name":"Jardins d'Andalusia","center":[2.105286,41.326764],"radiusM":32.8,"source":"osm","ref":"way/293869436"},
+      {"name":null,"center":[2.089757,41.313927],"radiusM":38.5,"source":"osm","ref":"way/293840091"}
     ],
     "gn-3123477": [
       {"name":null,"center":[-3.697587,40.543805],"radiusM":42.2,"source":"osm","ref":"way/7972099"},
       {"name":null,"center":[-3.692243,40.544649],"radiusM":29.9,"source":"osm","ref":"way/7972012"}
     ],
     "gn-3123493": [
-      {"name":null,"center":[-8.207786,43.478206],"radiusM":75.9,"source":"osm","ref":"way/36442798"},
+      {"name":null,"center":[-8.207692,43.478207],"radiusM":68.4,"source":"osm","ref":"way/36442798"},
       {"name":"Parque Pablo Iglesias","center":[-8.221041,43.486586],"radiusM":32.5,"source":"osm","ref":"way/34053805"},
       {"name":null,"center":[-8.247982,43.483515],"radiusM":35.7,"source":"osm","ref":"way/776560699"},
       {"name":null,"center":[-8.224419,43.480024],"radiusM":31,"source":"osm","ref":"way/669747621"},
@@ -3264,7 +3423,8 @@
       {"name":"Parque Ría del Carmen","center":[-3.847556,43.413123],"radiusM":54.8,"source":"osm","ref":"relation/8552668"},
       {"name":null,"center":[-3.834743,43.413863],"radiusM":85.5,"source":"osm","ref":"way/1464128643"},
       {"name":null,"center":[-3.814077,43.421258],"radiusM":106.4,"source":"osm","ref":"way/1462037743"},
-      {"name":null,"center":[-3.830684,43.42125],"radiusM":78.1,"source":"osm","ref":"way/1462321399"}
+      {"name":null,"center":[-3.830684,43.42125],"radiusM":78.1,"source":"osm","ref":"way/1462321399"},
+      {"name":null,"center":[-3.806742,43.40365],"radiusM":56.9,"source":"osm","ref":"way/1470873059"}
     ],
     "gn-3123688": [
       {"name":"Parque Central","center":[-1.137148,42.122086],"radiusM":52.8,"source":"osm","ref":"way/486771715"},
@@ -3272,16 +3432,16 @@
       {"name":null,"center":[-1.134202,42.114163],"radiusM":29.3,"source":"osm","ref":"way/633895431"}
     ],
     "gn-3123709": [
-      {"name":null,"center":[-2.483221,43.193341],"radiusM":113.4,"source":"osm","ref":"way/872335937"},
+      {"name":null,"center":[-2.483219,43.193341],"radiusM":113.3,"source":"osm","ref":"way/872335937"},
       {"name":null,"center":[-2.45838,43.175804],"radiusM":66.5,"source":"osm","ref":"way/1427045317"},
       {"name":null,"center":[-2.482056,43.190965],"radiusM":72.9,"source":"osm","ref":"way/1017864744"},
+      {"name":null,"center":[-2.47588,43.187651],"radiusM":44.6,"source":"osm","ref":"way/879605169"},
       {"name":null,"center":[-2.451159,43.19414],"radiusM":36.6,"source":"osm","ref":"way/1525817466"},
-      {"name":null,"center":[-2.476029,43.187595],"radiusM":48,"source":"osm","ref":"way/879605169"},
       {"name":null,"center":[-2.458166,43.163715],"radiusM":55.8,"source":"osm","ref":"way/939466722"},
       {"name":null,"center":[-2.466992,43.17876],"radiusM":53,"source":"osm","ref":"way/1517558235"},
       {"name":null,"center":[-2.467058,43.180976],"radiusM":46.7,"source":"osm","ref":"way/1427066934"},
       {"name":null,"center":[-2.462361,43.176214],"radiusM":37.8,"source":"osm","ref":"way/1517487755"},
-      {"name":null,"center":[-2.459922,43.190534],"radiusM":28.7,"source":"osm","ref":"way/1518011135"}
+      {"name":null,"center":[-2.459917,43.190536],"radiusM":28.7,"source":"osm","ref":"way/1518011135"}
     ],
     "gn-3123773": [
       {"name":null,"center":[-2.647339,43.163183],"radiusM":86.2,"source":"osm","ref":"way/1573471631"},
@@ -3297,11 +3457,9 @@
     ],
     "gn-3124041": [
       {"name":null,"center":[-8.399586,43.296436],"radiusM":49.5,"source":"osm","ref":"way/202593402"},
-      {"name":null,"center":[-8.36431,43.296312],"radiusM":36.4,"source":"osm","ref":"way/1551631067"},
       {"name":null,"center":[-8.372358,43.289655],"radiusM":43.6,"source":"osm","ref":"way/202663681"},
       {"name":null,"center":[-8.395209,43.309466],"radiusM":30.4,"source":"osm","ref":"way/202603449"},
-      {"name":null,"center":[-8.404182,43.27555],"radiusM":34.6,"source":"osm","ref":"way/199548114"},
-      {"name":null,"center":[-8.370406,43.301862],"radiusM":29.9,"source":"osm","ref":"way/1558232113"}
+      {"name":null,"center":[-8.404182,43.27555],"radiusM":34.6,"source":"osm","ref":"way/199548114"}
     ],
     "gn-3124132": [
       {"name":"Cerro Molina","center":[-2.131623,40.069196],"radiusM":44.3,"source":"osm","ref":"way/101621662"},
@@ -3322,11 +3480,17 @@
       {"name":"Parque Peyas","center":[-3.551851,40.413357],"radiusM":100.6,"source":"osm","ref":"way/31511543"},
       {"name":null,"center":[-3.578003,40.441617],"radiusM":81.1,"source":"osm","ref":"way/675884266"},
       {"name":null,"center":[-3.576674,40.414155],"radiusM":94.3,"source":"osm","ref":"way/550864009"},
-      {"name":null,"center":[-3.555631,40.41325],"radiusM":70.8,"source":"osm","ref":"way/31511524"}
+      {"name":null,"center":[-3.555631,40.41325],"radiusM":70.8,"source":"osm","ref":"way/31511524"},
+      {"name":"Paseo de La Rambla","center":[-3.548622,40.425721],"radiusM":35.3,"source":"osm","ref":"relation/7877833"},
+      {"name":"Paseo del Oceano Pacífico","center":[-3.57348,40.415413],"radiusM":34,"source":"osm","ref":"way/182682630"}
     ],
     "gn-3124569": [
       {"name":"Parc de Can Mercader","center":[2.085341,41.357666],"radiusM":61.8,"source":"osm","ref":"way/24719365"},
-      {"name":"Parc de Bellvitge","center":[2.11078,41.349327],"radiusM":48.3,"source":"osm","ref":"way/183603584"}
+      {"name":null,"center":[2.07988,41.347192],"radiusM":43.8,"source":"osm","ref":"way/111857025"},
+      {"name":"Parc de la Ribera","center":[2.077705,41.348783],"radiusM":50.7,"source":"osm","ref":"way/480934055"},
+      {"name":null,"center":[2.066407,41.350585],"radiusM":43.4,"source":"osm","ref":"relation/17501498"},
+      {"name":"Plaça de Catalunya","center":[2.077888,41.3595],"radiusM":33,"source":"osm","ref":"way/262717753"},
+      {"name":null,"center":[2.067325,41.350035],"radiusM":36.9,"source":"osm","ref":"relation/17501491"}
     ],
     "gn-3124765": [
       {"name":null,"center":[-3.750526,40.658917],"radiusM":108.7,"source":"osm","ref":"way/572100061"},
@@ -3337,7 +3501,8 @@
       {"name":"Parque del Ancla","center":[-3.786147,40.662417],"radiusM":47.9,"source":"osm","ref":"way/561012573"},
       {"name":null,"center":[-3.757227,40.657576],"radiusM":33.3,"source":"osm","ref":"way/299598365"},
       {"name":null,"center":[-3.769048,40.653322],"radiusM":42.7,"source":"osm","ref":"way/32491783"},
-      {"name":"Parque de Fuente Santa","center":[-3.781323,40.671913],"radiusM":36.8,"source":"osm","ref":"way/1352419358"}
+      {"name":"Parque de Fuente Santa","center":[-3.781323,40.671913],"radiusM":36.8,"source":"osm","ref":"way/1352419358"},
+      {"name":"Parque de la Alameda","center":[-3.769356,40.667516],"radiusM":40.9,"source":"osm","ref":"way/40753906"}
     ],
     "gn-3124794": [
       {"name":"Coto de las Suertes","center":[-3.999247,40.619706],"radiusM":200.7,"source":"osm","ref":"relation/20406304"},
@@ -3348,7 +3513,8 @@
       {"name":"Parque Laguna del Carrizal","center":[-4.016811,40.621483],"radiusM":53.1,"source":"osm","ref":"way/27252284"},
       {"name":"Recinto ferial municipal","center":[-4.00626,40.642328],"radiusM":63.3,"source":"osm","ref":"way/204915310"},
       {"name":null,"center":[-4.013797,40.636171],"radiusM":31.3,"source":"osm","ref":"way/249622578"},
-      {"name":"Parque de Peñalba","center":[-3.988838,40.643685],"radiusM":55.9,"source":"osm","ref":"way/27814369"}
+      {"name":"Parque de Peñalba","center":[-3.988838,40.643685],"radiusM":55.9,"source":"osm","ref":"way/27814369"},
+      {"name":null,"center":[-4.029138,40.63561],"radiusM":58.7,"source":"osm","ref":"way/677488503"}
     ],
     "gn-3124964": [
       {"name":"Parque Juan Carlos I","center":[-3.609409,40.460501],"radiusM":100.6,"source":"osm","ref":"way/4086375"},
@@ -3357,9 +3523,10 @@
       {"name":"Parque del Paraíso","center":[-3.621373,40.429533],"radiusM":72.5,"source":"osm","ref":"way/4244734"},
       {"name":"Quinta de Torre Arias","center":[-3.620725,40.44603],"radiusM":137.1,"source":"osm","ref":"way/22755919"},
       {"name":"Parque de Don David Pérez y Don Miguel Ángel Hernández","center":[-3.621252,40.459265],"radiusM":66,"source":"osm","ref":"relation/1411803"},
-      {"name":"Parque de Roma","center":[-3.661883,40.414441],"radiusM":41.9,"source":"osm","ref":"way/351794399"},
       {"name":"Bosque Metropolitano Campo de las Naciones-Ribera del Sena","center":[-3.625975,40.471025],"radiusM":93.8,"source":"osm","ref":"way/964337664"},
-      {"name":"Parque de la Quinta de la Fuente del Berro","center":[-3.661945,40.422],"radiusM":44.5,"source":"osm","ref":"way/1573965552"}
+      {"name":"Parque de la Quinta de la Fuente del Berro","center":[-3.661945,40.422],"radiusM":44.5,"source":"osm","ref":"way/1573965552"},
+      {"name":"Parque de Villa Rosa Paco Caño","center":[-3.628712,40.467878],"radiusM":31.1,"source":"osm","ref":"way/23372474"},
+      {"name":"Parque Juan Pablo II","center":[-3.627519,40.454138],"radiusM":29.1,"source":"osm","ref":"relation/9436124"}
     ],
     "gn-3124967": [
       {"name":"Líthica-Pedreres de s’Hostal","center":[3.86937,40.004716],"radiusM":65.7,"source":"osm","ref":"way/601353420"},
@@ -3380,17 +3547,17 @@
       {"name":"Parque de la Alcazaba (way/4320756)","center":[-3.709814,40.473408],"radiusM":37.5,"source":"osm","ref":"way/4320756"},
       {"name":"Parque del Cuarto Depósito","center":[-3.688156,40.464268],"radiusM":45,"source":"osm","ref":"way/7704033"},
       {"name":"Parque de los Pinos","center":[-3.703585,40.470895],"radiusM":40.3,"source":"osm","ref":"relation/21389782"},
-      {"name":"Parque de las Avenidas","center":[-3.660305,40.440075],"radiusM":46.4,"source":"osm","ref":"way/28517134"},
-      {"name":"Parque de Berlín","center":[-3.675273,40.450025],"radiusM":68.2,"source":"osm","ref":"way/11476987"}
+      {"name":"Parque de Berlín","center":[-3.675273,40.450025],"radiusM":68.2,"source":"osm","ref":"way/11476987"},
+      {"name":"Parque de la Alcazaba (way/4320766)","center":[-3.705376,40.475735],"radiusM":69,"source":"osm","ref":"way/4320766"}
     ],
     "gn-3125621": [
-      {"name":"Parque Pocillo de los Frailes","center":[-3.206617,43.373598],"radiusM":69.8,"source":"osm","ref":"way/368767033"},
+      {"name":"Parque Pocillo de los Frailes","center":[-3.206627,43.373605],"radiusM":69.5,"source":"osm","ref":"way/368767033"},
       {"name":null,"center":[-3.198222,43.365228],"radiusM":65.6,"source":"osm","ref":"way/460955987"},
       {"name":null,"center":[-3.198686,43.370297],"radiusM":53.9,"source":"osm","ref":"way/457095634"},
       {"name":null,"center":[-3.197131,43.368044],"radiusM":40.2,"source":"osm","ref":"relation/6754961"},
       {"name":null,"center":[-3.211147,43.365323],"radiusM":28.8,"source":"osm","ref":"way/457960139"},
       {"name":null,"center":[-3.198786,43.368422],"radiusM":36.5,"source":"osm","ref":"way/457714777"},
-      {"name":"Parque Cotolino","center":[-3.20733,43.374916],"radiusM":35.4,"source":"osm","ref":"relation/6754827"},
+      {"name":"Parque Cotolino","center":[-3.207317,43.374918],"radiusM":34.5,"source":"osm","ref":"relation/6754827"},
       {"name":"Palacio de Ocharan","center":[-3.21633,43.376072],"radiusM":36.4,"source":"osm","ref":"way/133462425"},
       {"name":null,"center":[-3.218697,43.362972],"radiusM":35.3,"source":"osm","ref":"way/460158854"},
       {"name":null,"center":[-3.218899,43.361245],"radiusM":30.1,"source":"osm","ref":"way/460158853"}
@@ -3402,7 +3569,10 @@
       {"name":"Parc de la Muntanyeta","center":[1.972341,41.281096],"radiusM":45,"source":"osm","ref":"way/20021535"},
       {"name":null,"center":[1.991003,41.277106],"radiusM":44.6,"source":"osm","ref":"way/777525372"},
       {"name":null,"center":[1.987534,41.28015],"radiusM":28.3,"source":"osm","ref":"way/733064120"},
-      {"name":"Parc del Pont UPC","center":[1.981189,41.276964],"radiusM":36.4,"source":"osm","ref":"way/223815831"}
+      {"name":"Parc del Pont UPC","center":[1.981189,41.276964],"radiusM":36.4,"source":"osm","ref":"way/223815831"},
+      {"name":"Parc del Castell (way/223812341)","center":[1.975373,41.285493],"radiusM":32.6,"source":"osm","ref":"way/223812341"},
+      {"name":null,"center":[1.996266,41.276856],"radiusM":44.4,"source":"osm","ref":"way/777525360"},
+      {"name":"Camp Esportiu Municipal Pitort","center":[1.990275,41.273051],"radiusM":48.1,"source":"osm","ref":"way/221946544"}
     ],
     "gn-3125915": [
       {"name":null,"center":[2.0775,41.62414],"radiusM":76.4,"source":"osm","ref":"relation/7135311"},
@@ -3423,7 +3593,11 @@
     "gn-3126369": [],
     "gn-3126534": [
       {"name":"Parc del Falgar i la Verneda","center":[2.290854,41.635333],"radiusM":82.5,"source":"osm","ref":"relation/13731675"},
-      {"name":"Parc del Lledoner","center":[2.287614,41.62036],"radiusM":42,"source":"osm","ref":"way/128944356"}
+      {"name":"Parc del Lledoner","center":[2.287614,41.62036],"radiusM":42,"source":"osm","ref":"way/128944356"},
+      {"name":null,"center":[2.292077,41.636207],"radiusM":34.9,"source":"osm","ref":"relation/13731867"},
+      {"name":null,"center":[2.289333,41.638739],"radiusM":46.7,"source":"osm","ref":"way/379908843"},
+      {"name":"Parc de la Pau","center":[2.281862,41.619723],"radiusM":32.7,"source":"osm","ref":"relation/10590933"},
+      {"name":"Parc dels Pirineus","center":[2.25949,41.614922],"radiusM":28.6,"source":"osm","ref":"way/73374193"}
     ],
     "gn-3126577": [],
     "gn-3126888": [
@@ -3439,13 +3613,13 @@
       {"name":null,"center":[1.085703,41.06927],"radiusM":49.4,"source":"osm","ref":"way/1420036805"}
     ],
     "gn-3126890": [
-      {"name":"Reserva da Biosfera As Mariñas Coruñesas e Terras do Mandeo","center":[-8.33143,43.280843],"radiusM":161.5,"source":"osm","ref":"relation/9714946"},
+      {"name":"Reserva da Biosfera As Mariñas Coruñesas e Terras do Mandeo","center":[-8.331426,43.280847],"radiusM":161.5,"source":"osm","ref":"relation/9714946"},
       {"name":null,"center":[-8.350769,43.304936],"radiusM":78.8,"source":"osm","ref":"way/1541450990"},
       {"name":null,"center":[-8.36516,43.295357],"radiusM":28.3,"source":"osm","ref":"way/1039115853"},
       {"name":null,"center":[-8.366288,43.287224],"radiusM":52.3,"source":"osm","ref":"way/1548985323"},
       {"name":null,"center":[-8.342175,43.291437],"radiusM":52.8,"source":"osm","ref":"way/1547220880"},
-      {"name":null,"center":[-8.337503,43.294442],"radiusM":49.1,"source":"osm","ref":"way/1323806583"},
-      {"name":null,"center":[-8.339466,43.298429],"radiusM":54.3,"source":"osm","ref":"way/1553292294"},
+      {"name":null,"center":[-8.337502,43.294442],"radiusM":49.2,"source":"osm","ref":"way/1323806583"},
+      {"name":null,"center":[-8.339466,43.298428],"radiusM":54.3,"source":"osm","ref":"way/1553292294"},
       {"name":null,"center":[-8.353306,43.310528],"radiusM":33,"source":"osm","ref":"way/1541312379"},
       {"name":null,"center":[-8.353676,43.302302],"radiusM":38.1,"source":"osm","ref":"way/1543016247"},
       {"name":null,"center":[-8.354254,43.300367],"radiusM":32.9,"source":"osm","ref":"way/1554369744"}
@@ -3454,12 +3628,12 @@
       {"name":null,"center":[-3.860689,43.394677],"radiusM":180.8,"source":"osm","ref":"way/1467886246"},
       {"name":null,"center":[-3.857988,43.414694],"radiusM":79.5,"source":"osm","ref":"way/1464097795"},
       {"name":null,"center":[-3.860821,43.405739],"radiusM":39.4,"source":"osm","ref":"way/1453902136"},
-      {"name":null,"center":[-3.854788,43.414257],"radiusM":30.7,"source":"osm","ref":"way/1464097782"},
+      {"name":null,"center":[-3.854788,43.414256],"radiusM":30.6,"source":"osm","ref":"way/1464097782"},
       {"name":null,"center":[-3.865746,43.409968],"radiusM":28.7,"source":"osm","ref":"way/1463166610"}
     ],
     "gn-3127007": [
       {"name":"Parc Dalmau","center":[2.659118,41.61832],"radiusM":86,"source":"osm","ref":"relation/17709868"},
-      {"name":"platja per a gossos","center":[2.657875,41.611305],"radiusM":30.7,"source":"osm","ref":"way/1160047543"}
+      {"name":"platja per a gossos","center":[2.657861,41.611307],"radiusM":30.1,"source":"osm","ref":"way/1160047543"}
     ],
     "gn-3127035": [],
     "gn-3127047": [
@@ -3489,19 +3663,21 @@
       {"name":null,"center":[-1.594309,42.810869],"radiusM":73.4,"source":"osm","ref":"way/24468426"},
       {"name":null,"center":[-1.608601,42.808087],"radiusM":88.2,"source":"osm","ref":"way/356679224"},
       {"name":"Parque Mugartea","center":[-1.619496,42.804495],"radiusM":129.4,"source":"osm","ref":"way/315627252"},
-      {"name":null,"center":[-1.621556,42.806361],"radiusM":71.8,"source":"osm","ref":"relation/4246935"},
-      {"name":"Emakume aitzindarien parkea","center":[-1.627019,42.811352],"radiusM":79.3,"source":"osm","ref":"relation/20251383"}
+      {"name":null,"center":[-1.616954,42.810942],"radiusM":37,"source":"osm","ref":"way/24465924"},
+      {"name":"Munduko Parkea","center":[-1.62751,42.83219],"radiusM":65.4,"source":"osm","ref":"way/166293395"},
+      {"name":null,"center":[-1.601349,42.823487],"radiusM":35.4,"source":"osm","ref":"way/357522172"},
+      {"name":null,"center":[-1.598202,42.816199],"radiusM":61.8,"source":"osm","ref":"way/38074583"}
     ],
     "gn-3127461": [
       {"name":null,"center":[-3.704307,42.350318],"radiusM":131,"source":"osm","ref":"relation/8207564"},
       {"name":"Parque del Parral","center":[-3.722766,42.339959],"radiusM":115.3,"source":"osm","ref":"way/41871787"},
       {"name":"Parque de Fuentes Blancas","center":[-3.665281,42.341952],"radiusM":127,"source":"osm","ref":"way/184749298"},
-      {"name":"Parque Lineal del Vena (way/52088480)","center":[-3.672316,42.358745],"radiusM":43.1,"source":"osm","ref":"way/52088480"},
+      {"name":"Parque Lineal del Vena","center":[-3.672316,42.358745],"radiusM":43.1,"source":"osm","ref":"way/52088480"},
       {"name":"Parque de los Poetas","center":[-3.67906,42.354148],"radiusM":90.8,"source":"osm","ref":"way/150060975"},
       {"name":"Parque de la Isla","center":[-3.714857,42.340015],"radiusM":31.5,"source":"osm","ref":"way/41872190"},
       {"name":null,"center":[-3.703581,42.350478],"radiusM":75.1,"source":"osm","ref":"way/1054528489"},
       {"name":null,"center":[-3.663546,42.344466],"radiusM":59.3,"source":"osm","ref":"way/184774781"},
-      {"name":"Parque de la Quinta (way/47312623)","center":[-3.687645,42.341811],"radiusM":38.7,"source":"osm","ref":"way/47312623"},
+      {"name":"Parque de la Quinta","center":[-3.687645,42.341811],"radiusM":38.7,"source":"osm","ref":"way/47312623"},
       {"name":"Parque de San Isidro","center":[-3.704224,42.33032],"radiusM":31.3,"source":"osm","ref":"relation/6426472"}
     ],
     "gn-3127889": [
@@ -3524,7 +3700,7 @@
     ],
     "gn-3127978": [
       {"name":"Jardí botànic Pinya de Rosa","center":[2.810752,41.685117],"radiusM":45.3,"source":"osm","ref":"relation/8287254"},
-      {"name":"Jardí Botànic Marimurtra (relation/8287019)","center":[2.8021,41.677044],"radiusM":31,"source":"osm","ref":"relation/8287019"},
+      {"name":"Jardí Botànic Marimurtra","center":[2.8021,41.677044],"radiusM":31,"source":"osm","ref":"relation/8287019"},
       {"name":"Parc de Xon Ferrer","center":[2.78179,41.67014],"radiusM":31.3,"source":"osm","ref":"way/84672090"},
       {"name":null,"center":[2.78125,41.67097],"radiusM":40.3,"source":"osm","ref":"way/146317000"},
       {"name":null,"center":[2.772965,41.679898],"radiusM":35.8,"source":"osm","ref":"way/41378194"},
@@ -3537,7 +3713,11 @@
       {"name":null,"center":[-2.922742,43.303735],"radiusM":147.7,"source":"osm","ref":"way/347572094"},
       {"name":null,"center":[-2.939178,43.28152],"radiusM":91.8,"source":"osm","ref":"way/614268350"},
       {"name":"Parque Periurbano Arraizmendi","center":[-2.960096,43.248572],"radiusM":128.2,"source":"osm","ref":"way/607046510"},
-      {"name":"Etxebarria parkea","center":[-2.917819,43.262419],"radiusM":57.4,"source":"osm","ref":"way/28503540"}
+      {"name":"Etxebarria parkea","center":[-2.917819,43.262419],"radiusM":57.4,"source":"osm","ref":"way/28503540"},
+      {"name":null,"center":[-2.903915,43.297652],"radiusM":66.6,"source":"osm","ref":"way/617160146"},
+      {"name":null,"center":[-2.921416,43.301091],"radiusM":72.5,"source":"osm","ref":"way/347572095"},
+      {"name":null,"center":[-2.934914,43.275532],"radiusM":72.1,"source":"osm","ref":"way/614294749"},
+      {"name":null,"center":[-2.910564,43.302054],"radiusM":66,"source":"osm","ref":"way/347572099"}
     ],
     "gn-3128174": [
       {"name":"Urdaibaiko Biosfera Erreserba","center":[-2.708261,43.413195],"radiusM":136,"source":"osm","ref":"relation/6841341"},
@@ -3564,7 +3744,7 @@
       {"name":null,"center":[1.857103,42.094166],"radiusM":83.3,"source":"osm","ref":"relation/8338870"}
     ],
     "gn-3128272": [
-      {"name":"Parc Natural del Desert de les Palmes","center":[0.044567,40.068063],"radiusM":327.3,"source":"osm","ref":"relation/1657971"},
+      {"name":"Parc Natural del Desert de les Palmes","center":[0.044567,40.068063],"radiusM":327.4,"source":"osm","ref":"relation/1657971"},
       {"name":"Recinto Villacamp","center":[0.069476,40.058763],"radiusM":89,"source":"osm","ref":"way/343272067"}
     ],
     "gn-3128273": [],
@@ -3583,7 +3763,13 @@
       {"name":"Parc de Montjuïc","center":[2.146806,41.357873],"radiusM":123.5,"source":"osm","ref":"relation/1165307"},
       {"name":"Parc del Mirador del Migdia","center":[2.147227,41.356973],"radiusM":99.4,"source":"osm","ref":"way/47492428"},
       {"name":"Parc del Guinardó","center":[2.167467,41.420805],"radiusM":121.8,"source":"osm","ref":"way/35710614"},
-      {"name":"Parc de la Ciutadella","center":[2.185521,41.389056],"radiusM":56.3,"source":"osm","ref":"relation/271463"}
+      {"name":"Parc de la Ciutadella","center":[2.185521,41.389056],"radiusM":56.3,"source":"osm","ref":"relation/271463"},
+      {"name":"Parc del Castell de l'Oreneta","center":[2.109578,41.399988],"radiusM":74.4,"source":"osm","ref":"relation/3188699"},
+      {"name":"Jardí Botànic de Barcelona","center":[2.156957,41.360814],"radiusM":98.8,"source":"osm","ref":"way/61892111"},
+      {"name":"Parc del Carmel","center":[2.154559,41.417785],"radiusM":118.2,"source":"osm","ref":"way/52513962"},
+      {"name":null,"center":[2.141238,41.320984],"radiusM":68.3,"source":"osm","ref":"way/167622425"},
+      {"name":"Parc de les Glòries","center":[2.185737,41.403941],"radiusM":41.2,"source":"osm","ref":"way/577208920"},
+      {"name":"Parc del Laberint d'Horta","center":[2.143929,41.440849],"radiusM":35.1,"source":"osm","ref":"relation/22787970"}
     ],
     "gn-3128795": [
       {"name":null,"center":[0.127734,42.041358],"radiusM":33.2,"source":"osm","ref":"way/1057961333"},
@@ -3594,23 +3780,21 @@
     ],
     "gn-3128824": [
       {"name":null,"center":[-1.659851,42.803299],"radiusM":94,"source":"osm","ref":"way/39742920"},
-      {"name":"Takonera","center":[-1.650955,42.816864],"radiusM":69.6,"source":"osm","ref":"relation/11256577"},
-      {"name":null,"center":[-1.651564,42.801206],"radiusM":87.9,"source":"osm","ref":"way/39742919"},
       {"name":"Yamaguchi parkea","center":[-1.663437,42.809344],"radiusM":65.1,"source":"osm","ref":"way/23051912"},
       {"name":"Konstituzio parkea","center":[-1.6894,42.803235],"radiusM":90.7,"source":"osm","ref":"way/23912243"},
       {"name":null,"center":[-1.66627,42.801941],"radiusM":48.5,"source":"osm","ref":"way/316457912"},
       {"name":null,"center":[-1.684419,42.794832],"radiusM":80.1,"source":"osm","ref":"way/690215926"},
       {"name":null,"center":[-1.665332,42.797544],"radiusM":44,"source":"osm","ref":"relation/20207855"},
-      {"name":null,"center":[-1.673784,42.814386],"radiusM":87.5,"source":"osm","ref":"way/690216590"}
+      {"name":null,"center":[-1.673784,42.814386],"radiusM":87.5,"source":"osm","ref":"way/690216590"},
+      {"name":null,"center":[-1.693998,42.794464],"radiusM":63.7,"source":"osm","ref":"way/266635205"},
+      {"name":"Biurdana","center":[-1.666046,42.817073],"radiusM":67.9,"source":"osm","ref":"relation/14287355"},
+      {"name":null,"center":[-1.671208,42.794095],"radiusM":44.4,"source":"osm","ref":"way/1125198155"}
     ],
     "gn-3128885": [
       {"name":"Parc de la Draga","center":[2.758835,42.125382],"radiusM":88.8,"source":"osm","ref":"relation/4112384"},
       {"name":null,"center":[2.79227,42.114813],"radiusM":60.3,"source":"osm","ref":"relation/4153497"},
       {"name":null,"center":[2.760587,42.12684],"radiusM":35.8,"source":"osm","ref":"relation/5873616"},
-      {"name":null,"center":[2.750119,42.114605],"radiusM":42.1,"source":"osm","ref":"relation/4113216"},
-      {"name":null,"center":[2.748302,42.133724],"radiusM":34.8,"source":"osm","ref":"relation/4110749"},
-      {"name":null,"center":[2.747835,42.12273],"radiusM":75.6,"source":"osm","ref":"relation/4140663"},
-      {"name":null,"center":[2.745811,42.13134],"radiusM":30.8,"source":"osm","ref":"relation/4110571"}
+      {"name":null,"center":[2.747835,42.12273],"radiusM":75.6,"source":"osm","ref":"relation/4140663"}
     ],
     "gn-3128978": [
       {"name":null,"center":[0.806494,41.798344],"radiusM":45.2,"source":"osm","ref":"way/734176631"},
@@ -3625,7 +3809,10 @@
       {"name":null,"center":[2.261575,41.4819],"radiusM":101.7,"source":"osm","ref":"way/1303265170"},
       {"name":"Parc de Can Solei i Ca l'Arnús","center":[2.253128,41.457058],"radiusM":69.5,"source":"osm","ref":"way/30112472"},
       {"name":"Parc de Montigalà","center":[2.231153,41.454246],"radiusM":68.5,"source":"osm","ref":"relation/19210069"},
-      {"name":null,"center":[2.265441,41.467382],"radiusM":75.4,"source":"osm","ref":"way/447424207"}
+      {"name":null,"center":[2.265441,41.467382],"radiusM":75.4,"source":"osm","ref":"way/447424207"},
+      {"name":"Parc d'en Serentill","center":[2.245503,41.458403],"radiusM":41,"source":"osm","ref":"way/669158199"},
+      {"name":"Parc de les Bateries","center":[2.271266,41.469557],"radiusM":60.2,"source":"osm","ref":"way/286308757"},
+      {"name":"Parc del G4","center":[2.231993,41.459996],"radiusM":69.7,"source":"osm","ref":"way/201500693"}
     ],
     "gn-3129046": [
       {"name":"Parque de la Quebradilla","center":[-3.270951,40.558453],"radiusM":34.4,"source":"osm","ref":"way/323703914"},
@@ -3656,7 +3843,7 @@
       {"name":"Pinar de San Antonio","center":[-4.68442,40.65899],"radiusM":39.9,"source":"osm","ref":"way/234972660"}
     ],
     "gn-3129329": [
-      {"name":"ZEC Costa da Morte","center":[-8.52495,43.318413],"radiusM":166.3,"source":"osm","ref":"relation/11957742"},
+      {"name":"ZEC Costa da Morte","center":[-8.524938,43.318407],"radiusM":166.3,"source":"osm","ref":"relation/11957742"},
       {"name":"Parque da Lagoa dos Patos","center":[-8.50767,43.301196],"radiusM":60.4,"source":"osm","ref":"way/550884459"},
       {"name":null,"center":[-8.486556,43.290918],"radiusM":53,"source":"osm","ref":"way/200646002"},
       {"name":null,"center":[-8.522026,43.297963],"radiusM":45.9,"source":"osm","ref":"way/201613818"},
@@ -3737,15 +3924,26 @@
     "gn-3130564": [
       {"name":null,"center":[-3.810653,40.321542],"radiusM":617.3,"source":"osm","ref":"way/1074146600"},
       {"name":"Parque de Las Presillas","center":[-3.801607,40.359856],"radiusM":143.9,"source":"osm","ref":"way/32030445"},
-      {"name":null,"center":[-3.800226,40.323009],"radiusM":185.9,"source":"osm","ref":"way/28069401"},
       {"name":"Parque Ciudad de Mayarí","center":[-3.838971,40.351432],"radiusM":93.2,"source":"osm","ref":"way/32058708"},
-      {"name":"Parque lineal del Arroyo Butarque","center":[-3.789471,40.357489],"radiusM":81.5,"source":"osm","ref":"way/28813709"}
+      {"name":"Parque lineal del Arroyo Butarque","center":[-3.789471,40.357489],"radiusM":81.5,"source":"osm","ref":"way/28813709"},
+      {"name":"Parque la República","center":[-3.823326,40.335969],"radiusM":104.4,"source":"osm","ref":"way/28905880"},
+      {"name":"Parque Las Comunidades","center":[-3.837601,40.342375],"radiusM":33.1,"source":"osm","ref":"way/28051596"},
+      {"name":"Parque de La Paz","center":[-3.814826,40.349578],"radiusM":43.8,"source":"osm","ref":"way/28230580"},
+      {"name":"Parque Alfredo Nobel","center":[-3.833647,40.335057],"radiusM":69.3,"source":"osm","ref":"way/150338061"},
+      {"name":null,"center":[-3.803592,40.34696],"radiusM":100.1,"source":"osm","ref":"way/581013061"},
+      {"name":"Parque de Urtinsa","center":[-3.817961,40.338101],"radiusM":64.5,"source":"osm","ref":"way/28905928"}
     ],
     "gn-3130583": [
-      {"name":"Parque Forestal Princesa Leonor (way/1529726945)","center":[-3.667324,40.555188],"radiusM":216.5,"source":"osm","ref":"way/1529726945"},
+      {"name":"Parque Forestal Princesa Leonor","center":[-3.667324,40.555188],"radiusM":216.5,"source":"osm","ref":"way/1529726945"},
       {"name":null,"center":[-3.663885,40.52949],"radiusM":75.7,"source":"osm","ref":"way/276167729"},
       {"name":"Parque de Andalucía","center":[-3.644696,40.539333],"radiusM":68.7,"source":"osm","ref":"way/9636157"},
-      {"name":null,"center":[-3.660042,40.548614],"radiusM":42.6,"source":"osm","ref":"way/31716030"}
+      {"name":null,"center":[-3.660042,40.548614],"radiusM":42.6,"source":"osm","ref":"way/31716030"},
+      {"name":null,"center":[-3.624706,40.532456],"radiusM":60.9,"source":"osm","ref":"way/480750273"},
+      {"name":"Jardín de la Vega (sector oeste)","center":[-3.633898,40.535611],"radiusM":46.2,"source":"osm","ref":"way/9627276"},
+      {"name":"Parque de Galicia (sector sur)","center":[-3.657616,40.54177],"radiusM":41,"source":"osm","ref":"way/31715940"},
+      {"name":"Jardín de la Vega (sector centro)","center":[-3.629374,40.536895],"radiusM":45.5,"source":"osm","ref":"way/9628065"},
+      {"name":"Jardín de la Vega (sector este)","center":[-3.627018,40.537567],"radiusM":45.4,"source":"osm","ref":"way/9628142"},
+      {"name":"Parque de Galicia (sector centro)","center":[-3.658915,40.543231],"radiusM":35.8,"source":"osm","ref":"way/23768000"}
     ],
     "gn-3130606": [
       {"name":"Parque de Pueyos","center":[-0.14821,41.066789],"radiusM":41,"source":"osm","ref":"way/571099039"},
@@ -3761,7 +3959,8 @@
       {"name":"Recinto Ferial","center":[-3.356102,40.478808],"radiusM":92.8,"source":"osm","ref":"way/1178607289"},
       {"name":"Parque del Camarmilla","center":[-3.380586,40.488148],"radiusM":104.5,"source":"osm","ref":"way/32900751"},
       {"name":"La Chopera","center":[-3.367639,40.462475],"radiusM":83.3,"source":"osm","ref":"way/221072603"},
-      {"name":"Parque Municipal O'Donnell","center":[-3.370978,40.484939],"radiusM":64.6,"source":"osm","ref":"relation/3434831"}
+      {"name":"Parque Municipal O'Donnell","center":[-3.370978,40.484939],"radiusM":64.6,"source":"osm","ref":"relation/3434831"},
+      {"name":null,"center":[-3.361476,40.504764],"radiusM":51.9,"source":"osm","ref":"way/161485050"}
     ],
     "gn-6354969": [],
     "gn-6355013": [],
@@ -3791,21 +3990,22 @@
       {"name":"Europa parkea","center":[-2.904,43.254631],"radiusM":62.8,"source":"osm","ref":"way/39021466"},
       {"name":"Larreagaburu parkea (way/41385026)","center":[-2.916085,43.247023],"radiusM":61.6,"source":"osm","ref":"way/41385026"},
       {"name":null,"center":[-2.9314,43.239478],"radiusM":89.4,"source":"osm","ref":"way/618606885"},
-      {"name":"Iturrizar Doña Casilda parkea","center":[-2.939798,43.264906],"radiusM":38.7,"source":"osm","ref":"way/28192022"},
-      {"name":"Ibaieder parkea","center":[-2.924268,43.243603],"radiusM":63,"source":"osm","ref":"way/98170639"}
+      {"name":"Ibaieder parkea","center":[-2.924268,43.243603],"radiusM":63,"source":"osm","ref":"way/98170639"},
+      {"name":"Eskurtze parkea","center":[-2.937323,43.248882],"radiusM":43.9,"source":"osm","ref":"relation/17902368"},
+      {"name":"Miribilla parkea","center":[-2.928202,43.253195],"radiusM":71.1,"source":"osm","ref":"way/41415864"}
     ],
     "gn-6692471": [],
     "gn-6693088": [
-      {"name":"LIC Jaizkibel BGL","center":[-1.908565,43.338143],"radiusM":198.4,"source":"osm","ref":"way/1346284502"},
+      {"name":"LIC Jaizkibel BGL","center":[-1.90858,43.33801],"radiusM":188.1,"source":"osm","ref":"way/1346284502"},
       {"name":null,"center":[-1.903424,43.335531],"radiusM":166.3,"source":"osm","ref":"way/259645680"},
       {"name":null,"center":[-1.927413,43.313824],"radiusM":62.1,"source":"osm","ref":"way/216265254"},
       {"name":null,"center":[-1.933649,43.305184],"radiusM":83.9,"source":"osm","ref":"way/213578749"},
-      {"name":null,"center":[-1.92125,43.309614],"radiusM":110.6,"source":"osm","ref":"way/216567350"},
       {"name":null,"center":[-1.915219,43.327873],"radiusM":50.6,"source":"osm","ref":"way/259645682"},
       {"name":null,"center":[-1.930245,43.303924],"radiusM":48,"source":"osm","ref":"way/244626318"},
       {"name":null,"center":[-1.936379,43.308924],"radiusM":87,"source":"osm","ref":"way/213578752"},
       {"name":null,"center":[-1.957184,43.335024],"radiusM":63.5,"source":"osm","ref":"way/211047178"},
-      {"name":null,"center":[-1.937504,43.303939],"radiusM":71,"source":"osm","ref":"way/214297619"}
+      {"name":null,"center":[-1.937504,43.303939],"radiusM":71,"source":"osm","ref":"way/214297619"},
+      {"name":"Larratxo parkea","center":[-1.939577,43.308906],"radiusM":75.8,"source":"osm","ref":"way/42722713"}
     ],
     "gn-6697039": [
       {"name":null,"center":[-2.858888,43.256319],"radiusM":140.5,"source":"osm","ref":"way/749922480"},
@@ -3813,13 +4013,20 @@
       {"name":null,"center":[-2.867261,43.256141],"radiusM":66.7,"source":"osm","ref":"way/749922481"},
       {"name":"Bizkotxalde parkea","center":[-2.884726,43.240144],"radiusM":78.5,"source":"osm","ref":"way/56069419"},
       {"name":null,"center":[-2.88069,43.24887],"radiusM":55.6,"source":"osm","ref":"way/751418040"},
-      {"name":"Kukullaga parkea","center":[-2.883323,43.249231],"radiusM":33.3,"source":"osm","ref":"way/215057299"}
+      {"name":"Kukullaga parkea","center":[-2.883323,43.249231],"radiusM":33.3,"source":"osm","ref":"way/215057299"},
+      {"name":null,"center":[-2.880927,43.253001],"radiusM":53.3,"source":"osm","ref":"relation/13281452"},
+      {"name":null,"center":[-2.86733,43.246379],"radiusM":71.9,"source":"osm","ref":"way/751419946"},
+      {"name":null,"center":[-2.872368,43.232149],"radiusM":38.7,"source":"osm","ref":"way/320738970"},
+      {"name":"Bekosolo parkea","center":[-2.889808,43.248187],"radiusM":34.3,"source":"osm","ref":"way/185172038"}
     ],
     "gn-6941125": [
       {"name":"Bosc de la Memòria","center":[2.58719,39.538552],"radiusM":53.5,"source":"osm","ref":"way/311619799"}
     ],
     "gn-6943537": [
-      {"name":"Parc del Turó d'en Caritg","center":[2.228359,41.445056],"radiusM":74.2,"source":"osm","ref":"way/203755085"}
+      {"name":"Parc del Turó d'en Caritg","center":[2.228359,41.445056],"radiusM":74.2,"source":"osm","ref":"way/203755085"},
+      {"name":null,"center":[2.212216,41.439549],"radiusM":28.3,"source":"osm","ref":"way/1593512427"},
+      {"name":"Parc del Molinet","center":[2.21228,41.437349],"radiusM":33.8,"source":"osm","ref":"way/34303716"},
+      {"name":"Parc dels Pins","center":[2.21511,41.443929],"radiusM":52.1,"source":"osm","ref":"way/42422399"}
     ],
     "gn-7115111": [
       {"name":"Parque Europa","center":[-5.897127,43.535722],"radiusM":37.6,"source":"osm","ref":"relation/4617779"},
@@ -3835,18 +4042,20 @@
       {"name":"Parque Viñuelas","center":[-3.69368,40.598781],"radiusM":83,"source":"osm","ref":"way/556603867"},
       {"name":"Parque de las Siete Leguas.","center":[-3.722126,40.613628],"radiusM":53.1,"source":"osm","ref":"way/405510721"},
       {"name":"Parque Antonio López","center":[-3.710042,40.610469],"radiusM":33.1,"source":"osm","ref":"way/200054207"},
-      {"name":"Parque Zafiro Azul","center":[-3.714515,40.612304],"radiusM":30,"source":"osm","ref":"way/691270858"}
+      {"name":"Parque Zafiro Azul","center":[-3.714515,40.612304],"radiusM":30,"source":"osm","ref":"way/691270858"},
+      {"name":"Recinto Ferial","center":[-3.70168,40.610844],"radiusM":30.4,"source":"osm","ref":"way/199897993"}
     ],
     "gn-8629192": [
       {"name":"Parque de Moreda","center":[-5.684276,43.535369],"radiusM":51.3,"source":"osm","ref":"way/4647843"},
       {"name":null,"center":[-5.712079,43.533035],"radiusM":96.8,"source":"osm","ref":"way/377809079"},
-      {"name":"Parque del Cerro","center":[-5.663292,43.54835],"radiusM":81.4,"source":"osm","ref":"relation/3922053"},
       {"name":"Parque del Lauredal","center":[-5.704684,43.542459],"radiusM":64.1,"source":"osm","ref":"way/583367630"},
       {"name":"Terrenos Ecojove","center":[-5.71183,43.543266],"radiusM":67.9,"source":"osm","ref":"way/528118072"},
       {"name":null,"center":[-5.710532,43.54489],"radiusM":84.8,"source":"osm","ref":"way/528117418"},
-      {"name":"Jardines del Tren de la Libertad (El Solarón)","center":[-5.668532,43.540668],"radiusM":35.8,"source":"osm","ref":"way/1227203364"},
-      {"name":"Naval Azul","center":[-5.681071,43.541541],"radiusM":54.6,"source":"osm","ref":"way/1465128814"},
-      {"name":null,"center":[-5.698267,43.525042],"radiusM":55.8,"source":"osm","ref":"way/1083199769"}
+      {"name":"Naval Azul","center":[-5.681254,43.54154],"radiusM":48.7,"source":"osm","ref":"way/1465128814"},
+      {"name":null,"center":[-5.698267,43.525042],"radiusM":55.8,"source":"osm","ref":"way/1083199769"},
+      {"name":"Parque Puerto de Vegarada","center":[-5.678289,43.532843],"radiusM":29.4,"source":"osm","ref":"relation/5412699"},
+      {"name":null,"center":[-5.696136,43.528593],"radiusM":34.1,"source":"osm","ref":"way/1233182491"},
+      {"name":null,"center":[-5.70974,43.548485],"radiusM":57.8,"source":"osm","ref":"way/536852050"}
     ]
   }
 }

@@ -31,8 +31,8 @@
   <h3>Circles in the city</h3>
   <table id="parks"><thead><tr><th>Name / reference</th><th>Radius (m)</th></tr></thead><tbody></tbody></table>
   <h3>Spot-check suggestions</h3>
-  <p class="muted">The smallest circles and those closest to an excluded feature (water, road, railway, school, playground, forest, private land). Click to jump to the map.</p>
-  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th><th>Free (m)</th></tr></thead><tbody></tbody></table>
+  <p class="muted">The smallest circles. Click to jump to the map.</p>
+  <table id="spot"><thead><tr><th>City / area</th><th>Radius</th></tr></thead><tbody></tbody></table>
  </aside>
  <div id="map"></div>
 </main>
@@ -72,7 +72,7 @@
   var sb = document.querySelector('#spot tbody');
   D.spot.forEach(function (s) {
     var tr = document.createElement('tr'); tr.className = 'go';
-    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM))); tr.appendChild(el('td', s.clearanceM === null ? '-' : String(s.clearanceM)));
+    tr.appendChild(el('td', s.cityId + ' / ' + s.label + ' - ' + s.why)); tr.appendChild(el('td', String(s.radiusM)));
     tr.onclick = function () { sel.value = s.cityId; show(s.cityId, s); }; sb.appendChild(tr);
   });
   fillCities();

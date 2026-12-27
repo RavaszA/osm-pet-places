@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "MK",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -25,14 +25,15 @@
     ],
     "gn-785345": [
       {"name":null,"center":[21.506936,41.922582],"radiusM":48.1,"source":"osm","ref":"way/1456105303"},
-      {"name":null,"center":[21.511517,41.931821],"radiusM":39.9,"source":"osm","ref":"way/1454259681"},
-      {"name":null,"center":[21.50903,41.931981],"radiusM":38.3,"source":"osm","ref":"way/1455823688"},
       {"name":null,"center":[21.512539,41.929976],"radiusM":33,"source":"osm","ref":"way/1455823720"},
       {"name":null,"center":[21.537904,41.94009],"radiusM":51.4,"source":"osm","ref":"way/1452974396"},
-      {"name":"Голем Парк","center":[21.518483,41.937936],"radiusM":28.1,"source":"osm","ref":"way/1282252322"},
-      {"name":null,"center":[21.510747,41.931384],"radiusM":30,"source":"osm","ref":"way/1455823713"},
       {"name":null,"center":[21.513385,41.927056],"radiusM":37.9,"source":"osm","ref":"way/1456100060"},
-      {"name":null,"center":[21.5146,41.930768],"radiusM":32.9,"source":"osm","ref":"way/1455829123"}
+      {"name":null,"center":[21.5146,41.930768],"radiusM":32.9,"source":"osm","ref":"way/1455829123"},
+      {"name":null,"center":[21.513874,41.928275],"radiusM":28.5,"source":"osm","ref":"way/1456100053"},
+      {"name":null,"center":[21.515879,41.92403],"radiusM":29,"source":"osm","ref":"way/1472817300"},
+      {"name":null,"center":[21.51786,41.93277],"radiusM":28.9,"source":"osm","ref":"way/1454259669"},
+      {"name":null,"center":[21.516375,41.923247],"radiusM":36.6,"source":"osm","ref":"way/1472817302"},
+      {"name":null,"center":[21.514615,41.922841],"radiusM":29.6,"source":"osm","ref":"way/1472817305"}
     ],
     "gn-785380": [
       {"name":"Градски парк Струмица","center":[22.639166,41.444221],"radiusM":96,"source":"osm","ref":"way/33463711"},
@@ -40,7 +41,7 @@
       {"name":null,"center":[22.647347,41.450647],"radiusM":33.6,"source":"osm","ref":"way/1286221865"}
     ],
     "gn-785387": [
-      {"name":null,"center":[20.672913,41.173075],"radiusM":61.2,"source":"osm","ref":"way/579500231"},
+      {"name":null,"center":[20.672489,41.173266],"radiusM":32.7,"source":"osm","ref":"way/579500231"},
       {"name":null,"center":[20.666665,41.173041],"radiusM":41.7,"source":"osm","ref":"way/579514470"},
       {"name":"Парк на поезијата","center":[20.677214,41.175253],"radiusM":33.7,"source":"osm","ref":"way/579710993"},
       {"name":null,"center":[20.669999,41.172688],"radiusM":38.8,"source":"osm","ref":"way/579498981"}
@@ -58,7 +59,8 @@
       {"name":null,"center":[21.400012,42.010462],"radiusM":108.3,"source":"osm","ref":"way/32728380"},
       {"name":null,"center":[21.426177,41.96334],"radiusM":51.4,"source":"osm","ref":"way/231447111"},
       {"name":null,"center":[21.419889,41.955907],"radiusM":58.1,"source":"osm","ref":"way/231457067"},
-      {"name":"Зоолошка градина Скопје","center":[21.418816,42.006271],"radiusM":98.4,"source":"osm","ref":"way/28214395"}
+      {"name":"Зоолошка градина Скопје","center":[21.418816,42.006271],"radiusM":98.4,"source":"osm","ref":"way/28214395"},
+      {"name":"Градски парк (way/1370841843)","center":[21.421024,42.005293],"radiusM":101.7,"source":"osm","ref":"way/1370841843"}
     ],
     "gn-786341": [
       {"name":null,"center":[21.022564,41.088426],"radiusM":44.3,"source":"osm","ref":"way/1130992808"}
@@ -141,20 +143,15 @@
       {"name":null,"center":[21.436286,42.061094],"radiusM":49.8,"source":"osm","ref":"way/231109642"},
       {"name":null,"center":[21.433205,42.060898],"radiusM":39.1,"source":"osm","ref":"way/231085436"}
     ],
-    "gn-833260": [
+    "gn-833260": [],
+    "gn-833262": [
+      {"name":null,"center":[21.423781,42.011601],"radiusM":67.6,"source":"osm","ref":"way/233008460"},
+      {"name":null,"center":[21.455952,42.005966],"radiusM":69.2,"source":"osm","ref":"way/442923316"},
+      {"name":null,"center":[21.429831,42.008333],"radiusM":38.1,"source":"osm","ref":"way/177692881"},
+      {"name":null,"center":[21.46208,42.001647],"radiusM":31.6,"source":"osm","ref":"way/175424555"},
       {"name":"Парк Чаир","center":[21.445721,42.015523],"radiusM":48.6,"source":"osm","ref":"way/476397816"},
       {"name":null,"center":[21.433212,42.021147],"radiusM":30.2,"source":"osm","ref":"way/477891673"},
       {"name":null,"center":[21.433387,42.016607],"radiusM":34,"source":"osm","ref":"way/477891478"}
-    ],
-    "gn-833262": [
-      {"name":null,"center":[21.423781,42.011601],"radiusM":67.6,"source":"osm","ref":"way/233008460"},
-      {"name":"Градски парк (way/1370841843)","center":[21.421024,42.005293],"radiusM":101.7,"source":"osm","ref":"way/1370841843"},
-      {"name":null,"center":[21.455952,42.005966],"radiusM":69.2,"source":"osm","ref":"way/442923316"},
-      {"name":null,"center":[21.433671,42.001649],"radiusM":47.6,"source":"osm","ref":"way/445837939"},
-      {"name":"Парк на Франкофонијата","center":[21.427636,42.003567],"radiusM":49.4,"source":"osm","ref":"way/487162446"},
-      {"name":null,"center":[21.429831,42.008333],"radiusM":38.1,"source":"osm","ref":"way/177692881"},
-      {"name":null,"center":[21.46208,42.001647],"radiusM":31.6,"source":"osm","ref":"way/175424555"},
-      {"name":"Парк Жена-борец","center":[21.433868,41.993518],"radiusM":43.9,"source":"osm","ref":"way/32490228"}
     ],
     "gn-833357": [
       {"name":null,"center":[21.606318,42.012111],"radiusM":107.3,"source":"osm","ref":"relation/3102098"},

@@ -1,10 +1,10 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "AL",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
     "gn-3183719": [
-      {"name":"Parku i Shtëpisë së Pavarësisë","center":[19.485542,40.451911],"radiusM":49,"source":"osm","ref":"way/965240672"},
+      {"name":"Parku i Shtëpisë së Pavarësisë","center":[19.485541,40.451913],"radiusM":48.9,"source":"osm","ref":"way/965240672"},
       {"name":null,"center":[19.49033,40.471314],"radiusM":30.1,"source":"osm","ref":"way/290219987"},
       {"name":null,"center":[19.48981,40.455424],"radiusM":36,"source":"osm","ref":"way/638976989"},
       {"name":null,"center":[19.477289,40.487969],"radiusM":31.4,"source":"osm","ref":"way/1214492298"}
@@ -22,8 +22,8 @@
       {"name":null,"center":[19.848464,41.330495],"radiusM":38.8,"source":"osm","ref":"way/1375064015"}
     ],
     "gn-3184081": [
-      {"name":"Livadhet - Fusha e Marokes","center":[19.487555,42.060889],"radiusM":429.9,"source":"osm","ref":"way/395027769"},
-      {"name":null,"center":[19.493188,42.058935],"radiusM":234.8,"source":"osm","ref":"way/759152474"},
+      {"name":"Livadhet - Fusha e Marokes","center":[19.490674,42.059943],"radiusM":329.5,"source":"osm","ref":"way/395027769"},
+      {"name":null,"center":[19.493177,42.05898],"radiusM":230.2,"source":"osm","ref":"way/759152474"},
       {"name":null,"center":[19.501607,42.046636],"radiusM":87.6,"source":"osm","ref":"way/424973918"},
       {"name":null,"center":[19.493539,42.074501],"radiusM":83.7,"source":"osm","ref":"way/626196565"},
       {"name":null,"center":[19.486069,42.06748],"radiusM":84.4,"source":"osm","ref":"way/1356407677"},
@@ -42,18 +42,17 @@
     "gn-3184518": [],
     "gn-3184862": [],
     "gn-3184935": [
-      {"name":"Rezervati Natyror i Menaxhuar \"Kunë-Vain-Tale\"","center":[19.617345,41.790678],"radiusM":320.9,"source":"osm","ref":"way/538922409"},
+      {"name":"Rezervati Natyror i Menaxhuar \"Kunë-Vain-Tale\"","center":[19.618139,41.765818],"radiusM":209.1,"source":"osm","ref":"way/538922409"},
       {"name":null,"center":[19.658385,41.797776],"radiusM":43.1,"source":"osm","ref":"way/1503729773"},
       {"name":"Ancient Lissus","center":[19.643132,41.782454],"radiusM":35.3,"source":"osm","ref":"way/1172168746"},
       {"name":"Kalaja e Lezhës","center":[19.650324,41.783668],"radiusM":44,"source":"osm","ref":"way/387238482"},
-      {"name":null,"center":[19.643946,41.780977],"radiusM":31.6,"source":"osm","ref":"way/248316773"},
-      {"name":null,"center":[19.644648,41.79017],"radiusM":30.1,"source":"osm","ref":"way/1503878863"}
+      {"name":null,"center":[19.643946,41.780977],"radiusM":31.6,"source":"osm","ref":"way/248316773"}
     ],
     "gn-3185060": [
       {"name":"Parku i Kuçovës","center":[19.912766,40.801549],"radiusM":44.2,"source":"osm","ref":"way/1116018333"}
     ],
     "gn-3185082": [
-      {"name":"Peisazhi i Mbrojtur Kraste-Verjon","center":[19.76733,41.495608],"radiusM":223,"source":"osm","ref":"way/681889025"},
+      {"name":"Peisazhi i Mbrojtur Kraste-Verjon","center":[19.778595,41.489285],"radiusM":281.8,"source":"osm","ref":"way/681889025"},
       {"name":"Kalaja e Krujës","center":[19.793355,41.506237],"radiusM":32.2,"source":"osm","ref":"way/226764511"}
     ],
     "gn-3185211": [
@@ -76,7 +75,8 @@
       {"name":null,"center":[19.424672,41.346289],"radiusM":44.7,"source":"osm","ref":"way/1018502856"},
       {"name":null,"center":[19.448696,41.325156],"radiusM":35,"source":"osm","ref":"way/1132049245"},
       {"name":null,"center":[19.469402,41.315799],"radiusM":31.2,"source":"osm","ref":"way/345756243"},
-      {"name":"Parku Vala","center":[19.449419,41.328759],"radiusM":32.2,"source":"osm","ref":"way/173254313"}
+      {"name":"Parku Vala","center":[19.449419,41.328759],"radiusM":32.2,"source":"osm","ref":"way/173254313"},
+      {"name":null,"center":[19.440194,41.31146],"radiusM":29.6,"source":"osm","ref":"way/1218071746"}
     ],
     "gn-3186084": [
       {"name":null,"center":[19.935346,40.716493],"radiusM":53.9,"source":"osm","ref":"way/1271395983"},

@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "country": "HU",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -21,14 +21,16 @@
       {"name":"Óbudai-sziget","center":[19.049293,47.544619],"radiusM":81.3,"source":"osm","ref":"relation/18232492"},
       {"name":"Népliget","center":[19.108082,47.483847],"radiusM":112.6,"source":"osm","ref":"relation/4627550"},
       {"name":"Városliget","center":[19.085919,47.513803],"radiusM":116.7,"source":"osm","ref":"relation/13594890"},
-      {"name":"Tétényi-fennsík (way/1050567083)","center":[18.988616,47.425023],"radiusM":304.5,"source":"osm","ref":"way/1050567083"},
+      {"name":"Tétényi-fennsík","center":[18.988616,47.425023],"radiusM":304.5,"source":"osm","ref":"way/1050567083"},
       {"name":"Margit-sziget","center":[19.04991,47.528492],"radiusM":142.4,"source":"osm","ref":"relation/11173422"},
-      {"name":"Széchenyi-lejtő TT","center":[18.981017,47.489578],"radiusM":47.5,"source":"osm","ref":"way/1048625596"}
+      {"name":"Széchenyi-lejtő TT","center":[18.981017,47.489578],"radiusM":47.5,"source":"osm","ref":"way/1048625596"},
+      {"name":null,"center":[18.985693,47.563341],"radiusM":141.7,"source":"osm","ref":"relation/16216733"},
+      {"name":"Kincsem Park","center":[19.132357,47.497175],"radiusM":126.1,"source":"osm","ref":"relation/2967334"}
     ],
     "debrecen": [
       {"name":"Nagyerdei park","center":[21.624286,47.551908],"radiusM":101.3,"source":"osm","ref":"relation/11864687"},
       {"name":null,"center":[21.595007,47.518892],"radiusM":126.5,"source":"osm","ref":"relation/17252281"},
-      {"name":null,"center":[21.619619,47.513439],"radiusM":112.4,"source":"osm","ref":"relation/19237850"},
+      {"name":null,"center":[21.619442,47.513401],"radiusM":109,"source":"osm","ref":"relation/19237850"},
       {"name":null,"center":[21.619267,47.504313],"radiusM":71.2,"source":"osm","ref":"relation/17251435"},
       {"name":"Egyetemi Botanikus Kert","center":[21.621769,47.559203],"radiusM":54.5,"source":"osm","ref":"relation/21917647"},
       {"name":null,"center":[21.625849,47.501637],"radiusM":114.9,"source":"osm","ref":"relation/17251440"},
@@ -64,10 +66,10 @@
     "erd": [
       {"name":null,"center":[18.902848,47.372905],"radiusM":50.7,"source":"osm","ref":"way/288941705"},
       {"name":null,"center":[18.925407,47.377828],"radiusM":28.1,"source":"osm","ref":"way/248463582"},
-      {"name":null,"center":[18.935086,47.40914],"radiusM":76.6,"source":"osm","ref":"way/15066490"},
       {"name":null,"center":[18.88915,47.389436],"radiusM":75.8,"source":"osm","ref":"relation/4446358"},
       {"name":null,"center":[18.900956,47.374267],"radiusM":28.2,"source":"osm","ref":"relation/19668478"},
-      {"name":null,"center":[18.931528,47.40518],"radiusM":64.8,"source":"osm","ref":"way/247324678"}
+      {"name":null,"center":[18.93477,47.37768],"radiusM":30.2,"source":"osm","ref":"way/289227504"},
+      {"name":null,"center":[18.903378,47.390139],"radiusM":28.4,"source":"osm","ref":"way/286820930"}
     ],
     "gn-3042507": [
       {"name":"Nyakas-kő helyi TT","center":[18.709283,47.556763],"radiusM":224.2,"source":"osm","ref":"relation/7666357"},
@@ -85,8 +87,8 @@
       {"name":null,"center":[17.864423,47.248238],"radiusM":225.7,"source":"osm","ref":"relation/2274360"},
       {"name":null,"center":[17.895693,47.269091],"radiusM":167.6,"source":"osm","ref":"relation/2306526"},
       {"name":null,"center":[17.844064,47.267548],"radiusM":238.7,"source":"osm","ref":"relation/2274361"},
-      {"name":"Zirci Arborétum","center":[17.881485,47.260491],"radiusM":101.3,"source":"osm","ref":"relation/2262232"},
-      {"name":"Zirci arborétum természetvédelmi terület","center":[17.88138,47.260471],"radiusM":93.4,"source":"osm","ref":"relation/23134943"},
+      {"name":"Zirci Arborétum","center":[17.881553,47.260517],"radiusM":96.1,"source":"osm","ref":"relation/2262232"},
+      {"name":"Zirci arborétum természetvédelmi terület","center":[17.88146,47.26048],"radiusM":88.2,"source":"osm","ref":"relation/23134943"},
       {"name":null,"center":[17.872253,47.270681],"radiusM":85.9,"source":"osm","ref":"relation/2274372"},
       {"name":null,"center":[17.882208,47.241939],"radiusM":87.8,"source":"osm","ref":"relation/2274375"},
       {"name":null,"center":[17.852776,47.255547],"radiusM":54.4,"source":"osm","ref":"relation/2274378"},
@@ -106,14 +108,11 @@
       {"name":null,"center":[17.069352,46.932837],"radiusM":125.3,"source":"osm","ref":"relation/13909039"}
     ],
     "gn-3042968": [
-      {"name":null,"center":[19.288905,47.624978],"radiusM":168.4,"source":"osm","ref":"relation/3873408"},
-      {"name":"Bitang","center":[19.282666,47.630529],"radiusM":59.2,"source":"osm","ref":"way/988900291"},
-      {"name":"Ivacsok","center":[19.285549,47.624053],"radiusM":67,"source":"osm","ref":"way/988900297"},
-      {"name":"Ivacsi láprét","center":[19.270965,47.639657],"radiusM":36.1,"source":"osm","ref":"way/988900604"},
-      {"name":null,"center":[19.282668,47.628295],"radiusM":59.7,"source":"osm","ref":"way/988900293"},
+      {"name":null,"center":[19.288336,47.62534],"radiusM":159.9,"source":"osm","ref":"relation/3873408"},
       {"name":null,"center":[19.303764,47.625821],"radiusM":42.2,"source":"osm","ref":"way/967062179"},
       {"name":null,"center":[19.319401,47.647822],"radiusM":56.6,"source":"osm","ref":"relation/13308099"},
-      {"name":null,"center":[19.305694,47.628595],"radiusM":60.8,"source":"osm","ref":"relation/11187262"}
+      {"name":null,"center":[19.305694,47.628595],"radiusM":60.8,"source":"osm","ref":"relation/11187262"},
+      {"name":null,"center":[19.296098,47.646705],"radiusM":34.3,"source":"osm","ref":"way/411828225"}
     ],
     "gn-3043019": [
       {"name":null,"center":[19.297418,47.418401],"radiusM":169.1,"source":"osm","ref":"relation/2798245"},
@@ -123,13 +122,13 @@
       {"name":null,"center":[19.294205,47.393722],"radiusM":134.1,"source":"osm","ref":"way/844678314"},
       {"name":"Vecsési Kosboros-rét természetvédelmi terület","center":[19.268631,47.386479],"radiusM":124.1,"source":"osm","ref":"relation/18257592"},
       {"name":null,"center":[19.25882,47.418829],"radiusM":99.4,"source":"osm","ref":"way/552266691"},
-      {"name":"Káposztaföldek láp","center":[19.282112,47.398102],"radiusM":112.1,"source":"osm","ref":"way/1364069357"},
       {"name":null,"center":[19.286082,47.401182],"radiusM":81.8,"source":"osm","ref":"relation/17604691"},
-      {"name":null,"center":[19.281418,47.428674],"radiusM":98.4,"source":"osm","ref":"way/208068460"}
+      {"name":null,"center":[19.281418,47.428674],"radiusM":98.4,"source":"osm","ref":"way/208068460"},
+      {"name":null,"center":[19.287546,47.385369],"radiusM":80,"source":"osm","ref":"way/844678324"}
     ],
     "gn-3043095": [
-      {"name":null,"center":[18.150242,47.183406],"radiusM":276.4,"source":"osm","ref":"relation/2312478"},
-      {"name":null,"center":[18.16631,47.192064],"radiusM":173.6,"source":"osm","ref":"relation/2312481"},
+      {"name":null,"center":[18.150305,47.183454],"radiusM":269.3,"source":"osm","ref":"relation/2312478"},
+      {"name":null,"center":[18.166198,47.192038],"radiusM":164.7,"source":"osm","ref":"relation/2312481"},
       {"name":null,"center":[18.151812,47.201868],"radiusM":58.1,"source":"osm","ref":"relation/2312467"},
       {"name":null,"center":[18.168148,47.207213],"radiusM":143.8,"source":"osm","ref":"relation/2312466"},
       {"name":null,"center":[18.146689,47.204377],"radiusM":97.8,"source":"osm","ref":"way/1229432274"},
@@ -176,7 +175,10 @@
       {"name":null,"center":[18.898798,47.420206],"radiusM":87.5,"source":"osm","ref":"relation/3837004"},
       {"name":null,"center":[18.937795,47.433306],"radiusM":88,"source":"osm","ref":"relation/3456330"},
       {"name":"Kinizsi köz","center":[18.894993,47.443889],"radiusM":97.5,"source":"osm","ref":"way/104366951"},
-      {"name":null,"center":[18.893057,47.440721],"radiusM":74.7,"source":"osm","ref":"way/104366934"}
+      {"name":null,"center":[18.893057,47.440721],"radiusM":74.7,"source":"osm","ref":"way/104366934"},
+      {"name":null,"center":[18.893075,47.42311],"radiusM":32.1,"source":"osm","ref":"relation/3837005"},
+      {"name":null,"center":[18.883275,47.439614],"radiusM":53.6,"source":"osm","ref":"way/395352103"},
+      {"name":null,"center":[18.901229,47.427052],"radiusM":45.9,"source":"osm","ref":"relation/7715472"}
     ],
     "gn-3043849": [
       {"name":null,"center":[18.768327,46.408353],"radiusM":157.8,"source":"osm","ref":"relation/7671966"},
@@ -187,9 +189,9 @@
       {"name":null,"center":[18.980658,47.316818],"radiusM":86.2,"source":"osm","ref":"relation/2316187"},
       {"name":null,"center":[18.97018,47.304923],"radiusM":31.7,"source":"osm","ref":"way/839869035"},
       {"name":null,"center":[18.976684,47.316531],"radiusM":49.5,"source":"osm","ref":"relation/2316186"},
-      {"name":null,"center":[18.945484,47.339886],"radiusM":34.5,"source":"osm","ref":"way/285811874"},
-      {"name":null,"center":[18.933744,47.326353],"radiusM":53.6,"source":"osm","ref":"way/156315750"},
-      {"name":null,"center":[18.971789,47.302562],"radiusM":40.2,"source":"osm","ref":"relation/22226707"}
+      {"name":null,"center":[18.971789,47.302562],"radiusM":40.2,"source":"osm","ref":"relation/22226707"},
+      {"name":null,"center":[18.975816,47.301091],"radiusM":40.6,"source":"osm","ref":"relation/22226711"},
+      {"name":null,"center":[18.973329,47.304134],"radiusM":30.1,"source":"osm","ref":"way/844766714"}
     ],
     "gn-3044083": [
       {"name":null,"center":[18.297074,47.634736],"radiusM":69.4,"source":"osm","ref":"relation/12851722"},
@@ -221,7 +223,7 @@
       {"name":null,"center":[18.848479,47.391867],"radiusM":58.8,"source":"osm","ref":"relation/4446359"},
       {"name":"Helyi jelentőségű TT (relation/7683538)","center":[18.849317,47.383573],"radiusM":98.2,"source":"osm","ref":"relation/7683538"},
       {"name":"Hegytető-Öreghegy helyi TT","center":[18.864553,47.394236],"radiusM":169,"source":"osm","ref":"relation/7680330"},
-      {"name":null,"center":[18.849822,47.381135],"radiusM":96.1,"source":"osm","ref":"way/1262335894"},
+      {"name":null,"center":[18.849818,47.381139],"radiusM":96.1,"source":"osm","ref":"way/1262335894"},
       {"name":null,"center":[18.856255,47.370182],"radiusM":142.3,"source":"osm","ref":"way/1455092945"},
       {"name":"Helyi jelentőségű TT (relation/7683537)","center":[18.844273,47.386014],"radiusM":96.5,"source":"osm","ref":"relation/7683537"},
       {"name":null,"center":[18.85596,47.390946],"radiusM":115.2,"source":"osm","ref":"relation/7247548"},
@@ -234,14 +236,14 @@
       {"name":"Déli Városkapu park","center":[17.44062,46.878454],"radiusM":34.2,"source":"osm","ref":"way/265339067"}
     ],
     "gn-3044149": [
-      {"name":null,"center":[19.773874,47.327787],"radiusM":174.5,"source":"osm","ref":"way/490753986"},
-      {"name":null,"center":[19.738899,47.335902],"radiusM":100,"source":"osm","ref":"way/729509465"},
+      {"name":null,"center":[19.77409,47.327338],"radiusM":171.7,"source":"osm","ref":"way/490753986"},
+      {"name":null,"center":[19.739005,47.336022],"radiusM":97.7,"source":"osm","ref":"way/729509465"},
       {"name":null,"center":[19.765955,47.323736],"radiusM":124.7,"source":"osm","ref":"way/490755016"},
-      {"name":null,"center":[19.741502,47.335381],"radiusM":51.6,"source":"osm","ref":"way/729509446"},
+      {"name":null,"center":[19.741499,47.33547],"radiusM":45.5,"source":"osm","ref":"way/729509446"},
       {"name":null,"center":[19.756667,47.325639],"radiusM":41.5,"source":"osm","ref":"way/729513097"},
       {"name":null,"center":[19.77031,47.321414],"radiusM":96.6,"source":"osm","ref":"way/490753582"},
       {"name":null,"center":[19.768332,47.325504],"radiusM":98.2,"source":"osm","ref":"way/490753575"},
-      {"name":null,"center":[19.74444,47.325488],"radiusM":53.3,"source":"osm","ref":"way/729509442"},
+      {"name":null,"center":[19.744322,47.325476],"radiusM":46.9,"source":"osm","ref":"way/729509442"},
       {"name":null,"center":[19.749318,47.320734],"radiusM":67,"source":"osm","ref":"way/729504654"},
       {"name":null,"center":[19.747105,47.319002],"radiusM":39.2,"source":"osm","ref":"way/729504653"}
     ],
@@ -252,7 +254,7 @@
     ],
     "gn-3044153": [
       {"name":null,"center":[19.580378,47.434495],"radiusM":209,"source":"osm","ref":"way/498042090"},
-      {"name":null,"center":[19.596218,47.447971],"radiusM":152.3,"source":"osm","ref":"way/482605156"},
+      {"name":null,"center":[19.592238,47.44892],"radiusM":74.5,"source":"osm","ref":"way/482605156"},
       {"name":null,"center":[19.587798,47.446922],"radiusM":175.3,"source":"osm","ref":"way/482605151"},
       {"name":null,"center":[19.641281,47.450819],"radiusM":84.7,"source":"osm","ref":"way/481340286"},
       {"name":null,"center":[19.591948,47.442966],"radiusM":30,"source":"osm","ref":"way/498274906"},
@@ -260,7 +262,7 @@
       {"name":null,"center":[19.576479,47.447236],"radiusM":36.7,"source":"osm","ref":"way/1321464637"}
     ],
     "gn-3044154": [
-      {"name":null,"center":[19.52043,47.472741],"radiusM":112,"source":"osm","ref":"way/487044724"},
+      {"name":null,"center":[19.520521,47.472707],"radiusM":110.5,"source":"osm","ref":"way/487044724"},
       {"name":null,"center":[19.560107,47.449224],"radiusM":122.1,"source":"osm","ref":"way/497681662"},
       {"name":null,"center":[19.515937,47.471266],"radiusM":33.3,"source":"osm","ref":"way/487044725"}
     ],
@@ -277,7 +279,7 @@
       {"name":null,"center":[18.278397,46.617232],"radiusM":31,"source":"osm","ref":"relation/5483804"}
     ],
     "gn-3044181": [
-      {"name":"Soroksári-Duna hókonyai Helyi TT","center":[19.061469,47.345409],"radiusM":67.6,"source":"osm","ref":"relation/7663857"}
+      {"name":"Soroksári-Duna hókonyai Helyi TT","center":[19.060437,47.336489],"radiusM":34.5,"source":"osm","ref":"relation/7663857"}
     ],
     "gn-3044469": [
       {"name":null,"center":[17.801969,46.055998],"radiusM":120.9,"source":"osm","ref":"relation/2962858"},
@@ -297,7 +299,9 @@
       {"name":null,"center":[18.991768,47.340572],"radiusM":60.5,"source":"osm","ref":"way/866761846"},
       {"name":null,"center":[19.030828,47.321731],"radiusM":60.9,"source":"osm","ref":"relation/20197535"},
       {"name":null,"center":[18.997121,47.317295],"radiusM":48,"source":"osm","ref":"way/852506816"},
-      {"name":null,"center":[19.010964,47.308752],"radiusM":33.5,"source":"osm","ref":"way/857860030"}
+      {"name":null,"center":[19.010964,47.308752],"radiusM":33.5,"source":"osm","ref":"way/857860030"},
+      {"name":null,"center":[19.000158,47.336994],"radiusM":37.8,"source":"osm","ref":"relation/20252324"},
+      {"name":"Dísz tér","center":[18.996943,47.324806],"radiusM":28.3,"source":"osm","ref":"way/465961862"}
     ],
     "gn-3044575": [
       {"name":null,"center":[17.988897,46.060713],"radiusM":133.1,"source":"osm","ref":"relation/3882280"},
@@ -346,16 +350,18 @@
       {"name":null,"center":[18.943627,47.349016],"radiusM":60.2,"source":"osm","ref":"way/285958148"},
       {"name":null,"center":[18.941015,47.345613],"radiusM":59.7,"source":"osm","ref":"way/285960814"},
       {"name":null,"center":[18.91281,47.314909],"radiusM":30.9,"source":"osm","ref":"way/285765618"},
-      {"name":null,"center":[18.92588,47.338754],"radiusM":38.5,"source":"osm","ref":"relation/7249165"}
+      {"name":null,"center":[18.92588,47.338754],"radiusM":38.5,"source":"osm","ref":"relation/7249165"},
+      {"name":null,"center":[18.945481,47.339888],"radiusM":34.5,"source":"osm","ref":"way/285811874"}
     ],
     "gn-3045017": [
-      {"name":"Kiskunsági Nemzeti Park, Felső-kiskunsági tavak","center":[19.202126,46.861328],"radiusM":897.9,"source":"osm","ref":"relation/22059656"},
-      {"name":null,"center":[19.197478,46.869374],"radiusM":543.4,"source":"osm","ref":"relation/22059668"},
+      {"name":"Kiskunsági Nemzeti Park, Felső-kiskunsági tavak","center":[19.194769,46.884202],"radiusM":336.8,"source":"osm","ref":"relation/22059656"},
+      {"name":null,"center":[19.19433,46.885469],"radiusM":303.2,"source":"osm","ref":"relation/22059668"},
       {"name":"Régi focipálya","center":[19.219256,46.885395],"radiusM":38,"source":"osm","ref":"relation/6071851"}
     ],
     "gn-3045070": [
       {"name":null,"center":[17.268762,46.95648],"radiusM":180.1,"source":"osm","ref":"relation/13044953"},
       {"name":"Sümegi Fehér-kövek Természetvédelmi Terület","center":[17.290646,46.987092],"radiusM":62.9,"source":"osm","ref":"relation/21858099"},
+      {"name":"Sümegi Mogyorós-domb természetvédelmi terület","center":[17.291623,46.962283],"radiusM":251.1,"source":"osm","ref":"relation/23146195"},
       {"name":null,"center":[17.279574,46.971917],"radiusM":144.8,"source":"osm","ref":"relation/14724072"},
       {"name":null,"center":[17.289872,46.962085],"radiusM":186.4,"source":"osm","ref":"way/866054343"},
       {"name":null,"center":[17.263819,46.994918],"radiusM":42.3,"source":"osm","ref":"relation/13886612"},
@@ -369,7 +375,10 @@
       {"name":null,"center":[18.963944,47.598467],"radiusM":48.3,"source":"osm","ref":"way/1491467636"},
       {"name":null,"center":[18.961741,47.597224],"radiusM":37.8,"source":"osm","ref":"way/663174441"},
       {"name":"Petneházy lovaspark","center":[18.948959,47.591544],"radiusM":32.7,"source":"osm","ref":"way/628941224"},
-      {"name":null,"center":[18.956131,47.599205],"radiusM":51.5,"source":"osm","ref":"way/663167937"}
+      {"name":null,"center":[18.956131,47.599205],"radiusM":51.5,"source":"osm","ref":"way/663167937"},
+      {"name":null,"center":[18.931874,47.581534],"radiusM":41,"source":"osm","ref":"relation/18157733"},
+      {"name":null,"center":[18.956803,47.59989],"radiusM":38.4,"source":"osm","ref":"way/1491467637"},
+      {"name":null,"center":[18.9412,47.588372],"radiusM":32.7,"source":"osm","ref":"way/871912424"}
     ],
     "gn-3045298": [
       {"name":null,"center":[19.383182,46.571692],"radiusM":200,"source":"osm","ref":"relation/19290623"},
@@ -405,12 +414,13 @@
       {"name":"Bagoly-rét","center":[16.925632,47.242632],"radiusM":211.2,"source":"osm","ref":"relation/7424662"},
       {"name":null,"center":[16.941114,47.240874],"radiusM":92.1,"source":"osm","ref":"relation/7339784"},
       {"name":"Sárvári arborétum természetvédelmi terület","center":[16.942278,47.25351],"radiusM":55.5,"source":"osm","ref":"relation/22828696"},
-      {"name":"Tót-dűlő","center":[16.925325,47.23948],"radiusM":106.5,"source":"osm","ref":"relation/7898587"},
+      {"name":"Tót-dűlő","center":[16.924922,47.239815],"radiusM":69.3,"source":"osm","ref":"relation/7898587"},
       {"name":null,"center":[16.930195,47.247984],"radiusM":105.8,"source":"osm","ref":"way/305876913"},
       {"name":null,"center":[16.938323,47.250942],"radiusM":31.2,"source":"osm","ref":"relation/3564312"},
       {"name":null,"center":[16.906995,47.243977],"radiusM":39.8,"source":"osm","ref":"way/228353510"},
       {"name":null,"center":[16.920069,47.259522],"radiusM":64.8,"source":"osm","ref":"way/505508068"},
-      {"name":null,"center":[16.939165,47.247684],"radiusM":65.4,"source":"osm","ref":"relation/18284243"}
+      {"name":null,"center":[16.939165,47.247684],"radiusM":65.4,"source":"osm","ref":"relation/18284243"},
+      {"name":null,"center":[16.909062,47.244408],"radiusM":79.6,"source":"osm","ref":"way/516254169"}
     ],
     "gn-3045564": [],
     "gn-3045991": [
@@ -423,14 +433,14 @@
     "gn-3046026": [
       {"name":null,"center":[18.953568,47.16465],"radiusM":39.4,"source":"osm","ref":"relation/20145255"},
       {"name":"Savoyai-kastély park","center":[18.943446,47.169993],"radiusM":69.8,"source":"osm","ref":"relation/20145203"},
-      {"name":null,"center":[18.92917,47.160944],"radiusM":32.2,"source":"osm","ref":"way/856850689"},
       {"name":"Katolikus temető","center":[18.941376,47.155783],"radiusM":54.8,"source":"osm","ref":"relation/20145222"},
       {"name":null,"center":[18.932403,47.154479],"radiusM":55.6,"source":"osm","ref":"way/1097406279"},
       {"name":null,"center":[18.960297,47.155041],"radiusM":41.4,"source":"osm","ref":"relation/20145265"},
       {"name":null,"center":[18.95182,47.15952],"radiusM":35.2,"source":"osm","ref":"relation/20145257"},
       {"name":null,"center":[18.937122,47.145658],"radiusM":34.7,"source":"osm","ref":"way/1100883186"},
       {"name":null,"center":[18.940329,47.154935],"radiusM":31.9,"source":"osm","ref":"way/1097406286"},
-      {"name":null,"center":[18.942348,47.179616],"radiusM":32.7,"source":"osm","ref":"way/868296416"}
+      {"name":null,"center":[18.942348,47.179616],"radiusM":32.7,"source":"osm","ref":"way/868296416"},
+      {"name":null,"center":[18.927858,47.156587],"radiusM":32,"source":"osm","ref":"way/1097400214"}
     ],
     "gn-3046087": [
       {"name":null,"center":[18.784084,47.117029],"radiusM":77.1,"source":"osm","ref":"way/904422165"},
@@ -440,6 +450,7 @@
     ],
     "gn-3046230": [
       {"name":null,"center":[19.046513,47.653042],"radiusM":410,"source":"osm","ref":"relation/4735491"},
+      {"name":"Duna-Ipoly Nemzeti Park","center":[18.998206,47.648016],"radiusM":93.5,"source":"osm","ref":"relation/6106836"},
       {"name":null,"center":[19.024097,47.621443],"radiusM":111.9,"source":"osm","ref":"way/1327607940"},
       {"name":null,"center":[19.000626,47.646403],"radiusM":209.6,"source":"osm","ref":"relation/3189521"},
       {"name":"Majdán-fennsík","center":[19.004918,47.63879],"radiusM":131.4,"source":"osm","ref":"relation/3189280"},
@@ -461,19 +472,21 @@
       {"name":null,"center":[18.909851,47.624018],"radiusM":62.9,"source":"osm","ref":"way/762311147"},
       {"name":null,"center":[18.900401,47.632434],"radiusM":51.1,"source":"osm","ref":"way/786811202"},
       {"name":null,"center":[18.925228,47.611919],"radiusM":44.1,"source":"osm","ref":"way/664423573"},
-      {"name":null,"center":[18.907299,47.599755],"radiusM":28.6,"source":"osm","ref":"way/871903979"}
+      {"name":null,"center":[18.907299,47.599755],"radiusM":28.6,"source":"osm","ref":"way/871903979"},
+      {"name":null,"center":[18.903198,47.600104],"radiusM":29.4,"source":"osm","ref":"way/875187766"},
+      {"name":null,"center":[18.920247,47.607241],"radiusM":29.3,"source":"osm","ref":"way/663179676"}
     ],
     "gn-3046353": [
       {"name":null,"center":[18.829215,47.619421],"radiusM":146.8,"source":"osm","ref":"relation/5145604"},
-      {"name":null,"center":[18.81343,47.636509],"radiusM":93.8,"source":"osm","ref":"relation/5145606"},
+      {"name":null,"center":[18.816246,47.634536],"radiusM":68.8,"source":"osm","ref":"relation/5145606"},
       {"name":null,"center":[18.806883,47.634899],"radiusM":114.2,"source":"osm","ref":"relation/5145605"},
       {"name":null,"center":[18.848097,47.615096],"radiusM":78.9,"source":"osm","ref":"relation/3139977"},
       {"name":null,"center":[18.843532,47.618194],"radiusM":78.3,"source":"osm","ref":"way/671242638"},
       {"name":null,"center":[18.833033,47.633147],"radiusM":38.2,"source":"osm","ref":"way/424116681"},
       {"name":null,"center":[18.813264,47.650346],"radiusM":69.4,"source":"osm","ref":"relation/4755782"},
       {"name":null,"center":[18.81515,47.626296],"radiusM":46.2,"source":"osm","ref":"way/189990828"},
-      {"name":null,"center":[18.813822,47.643805],"radiusM":29.3,"source":"osm","ref":"way/495237549"},
-      {"name":null,"center":[18.809025,47.621662],"radiusM":31.8,"source":"osm","ref":"way/636395847"}
+      {"name":null,"center":[18.809025,47.621662],"radiusM":31.8,"source":"osm","ref":"way/636395847"},
+      {"name":null,"center":[18.816192,47.638583],"radiusM":35.8,"source":"osm","ref":"way/637180059"}
     ],
     "gn-3046355": [
       {"name":null,"center":[19.554379,47.281271],"radiusM":80.1,"source":"osm","ref":"way/149445762"},
@@ -566,20 +579,14 @@
     ],
     "gn-3047127": [
       {"name":null,"center":[19.29719,47.706777],"radiusM":179.7,"source":"osm","ref":"way/1055087857"},
-      {"name":"Úr rétje (way/989848223)","center":[19.263538,47.675861],"radiusM":65.1,"source":"osm","ref":"way/989848223"},
-      {"name":"Malomközi rét (way/989843958)","center":[19.27499,47.665138],"radiusM":53.3,"source":"osm","ref":"way/989843958"},
       {"name":null,"center":[19.305026,47.702306],"radiusM":68.1,"source":"osm","ref":"way/1055087853"},
-      {"name":"Nyárjas","center":[19.25038,47.680181],"radiusM":58.6,"source":"osm","ref":"way/989852097"},
-      {"name":"Úr rétje (way/989848224)","center":[19.26878,47.673239],"radiusM":33.2,"source":"osm","ref":"way/989848224"},
-      {"name":null,"center":[19.281527,47.675311],"radiusM":56.9,"source":"osm","ref":"relation/12970046"},
-      {"name":null,"center":[19.26378,47.676848],"radiusM":31.4,"source":"osm","ref":"way/989848222"}
+      {"name":null,"center":[19.281527,47.675311],"radiusM":56.9,"source":"osm","ref":"relation/12970046"}
     ],
     "gn-3047206": [
-      {"name":"Ócsai Tájvédelmi Körzet","center":[19.219398,47.281917],"radiusM":439.8,"source":"osm","ref":"relation/21864100"},
+      {"name":"Ócsai Tájvédelmi Körzet","center":[19.241243,47.28033],"radiusM":317.3,"source":"osm","ref":"relation/21864100"},
       {"name":null,"center":[19.24031,47.279778],"radiusM":248.1,"source":"osm","ref":"relation/12234754"},
-      {"name":null,"center":[19.21585,47.290518],"radiusM":176.8,"source":"osm","ref":"relation/12130286"},
-      {"name":null,"center":[19.223905,47.283317],"radiusM":82.8,"source":"osm","ref":"relation/12134845"},
-      {"name":null,"center":[19.22782,47.279603],"radiusM":40.3,"source":"osm","ref":"relation/12134844"}
+      {"name":null,"center":[19.215848,47.290522],"radiusM":161.8,"source":"osm","ref":"relation/12130286"},
+      {"name":null,"center":[19.223912,47.283318],"radiusM":68.3,"source":"osm","ref":"relation/12134845"}
     ],
     "gn-3047282": [
       {"name":null,"center":[18.536136,47.757926],"radiusM":126.2,"source":"osm","ref":"relation/2764137"},
@@ -598,7 +605,9 @@
       {"name":"Kastélypark","center":[18.894185,47.573887],"radiusM":38,"source":"osm","ref":"way/956124965"},
       {"name":null,"center":[18.895216,47.577474],"radiusM":89.7,"source":"osm","ref":"way/579489964"},
       {"name":null,"center":[18.905113,47.567249],"radiusM":44.5,"source":"osm","ref":"relation/17149161"},
-      {"name":null,"center":[18.869009,47.575381],"radiusM":45.6,"source":"osm","ref":"relation/16032350"}
+      {"name":null,"center":[18.869009,47.575381],"radiusM":45.6,"source":"osm","ref":"relation/16032350"},
+      {"name":null,"center":[18.897625,47.580739],"radiusM":46.5,"source":"osm","ref":"way/1079088477"},
+      {"name":null,"center":[18.880594,47.577981],"radiusM":35.5,"source":"osm","ref":"way/968382808"}
     ],
     "gn-3047651": [
       {"name":null,"center":[19.801031,47.038417],"radiusM":267.8,"source":"osm","ref":"relation/2533138"},
@@ -667,14 +676,14 @@
     ],
     "gn-3048326": [
       {"name":"Kastélypark","center":[18.777111,47.315168],"radiusM":66.9,"source":"osm","ref":"relation/18395822"},
-      {"name":null,"center":[18.758574,47.331878],"radiusM":90.4,"source":"osm","ref":"relation/6355666"},
+      {"name":null,"center":[18.758577,47.331876],"radiusM":90.4,"source":"osm","ref":"relation/6355666"},
       {"name":"Brunszvik-kert","center":[18.786059,47.315486],"radiusM":41.1,"source":"osm","ref":"way/810549662"},
       {"name":null,"center":[18.782828,47.327287],"radiusM":39.3,"source":"osm","ref":"relation/17503357"}
     ],
     "gn-3048456": [
       {"name":"Boronka-melléki Tájvédelmi Körzet","center":[17.435498,46.563732],"radiusM":131.8,"source":"osm","ref":"relation/21863166"},
       {"name":null,"center":[17.425228,46.588075],"radiusM":117.2,"source":"osm","ref":"relation/8168105"},
-      {"name":null,"center":[17.441573,46.589396],"radiusM":110.5,"source":"osm","ref":"relation/8168182"},
+      {"name":null,"center":[17.443907,46.587888],"radiusM":58.7,"source":"osm","ref":"relation/8168182"},
       {"name":null,"center":[17.421115,46.57055],"radiusM":75.8,"source":"osm","ref":"way/1544029835"},
       {"name":null,"center":[17.42333,46.571864],"radiusM":58.9,"source":"osm","ref":"way/1544029840"},
       {"name":"Széchenyi park","center":[17.408231,46.579533],"radiusM":74.2,"source":"osm","ref":"way/145337853"},
@@ -710,7 +719,7 @@
       {"name":null,"center":[16.527057,46.645537],"radiusM":40.5,"source":"osm","ref":"way/595574736"}
     ],
     "gn-3049002": [
-      {"name":null,"center":[19.588623,47.035185],"radiusM":302.7,"source":"osm","ref":"relation/2533145"},
+      {"name":null,"center":[19.580948,47.041516],"radiusM":163.4,"source":"osm","ref":"relation/2533145"},
       {"name":null,"center":[19.556249,47.000831],"radiusM":219.6,"source":"osm","ref":"relation/2533096"},
       {"name":null,"center":[19.571451,47.03885],"radiusM":131.6,"source":"osm","ref":"way/188043655"},
       {"name":null,"center":[19.558796,47.026392],"radiusM":49.7,"source":"osm","ref":"way/619522535"},
@@ -750,9 +759,9 @@
       {"name":"SOS Gyermekfalu","center":[16.53968,47.381251],"radiusM":48.8,"source":"osm","ref":"relation/14682473"}
     ],
     "gn-3049430": [
-      {"name":null,"center":[16.61171,46.994513],"radiusM":117.6,"source":"osm","ref":"relation/3037026"},
+      {"name":null,"center":[16.611731,46.994513],"radiusM":117.5,"source":"osm","ref":"relation/3037026"},
       {"name":"Lázárke - Túlsó Rábamellék","center":[16.58255,46.996994],"radiusM":169,"source":"osm","ref":"relation/3085288"},
-      {"name":"Vásárállás","center":[16.600316,46.996515],"radiusM":103.3,"source":"osm","ref":"relation/9084953"},
+      {"name":"Vásárállás","center":[16.593599,46.997287],"radiusM":80,"source":"osm","ref":"relation/9084953"},
       {"name":"Rét dűlő","center":[16.583948,47.003882],"radiusM":78,"source":"osm","ref":"relation/9084939"},
       {"name":null,"center":[16.632489,47.01386],"radiusM":125,"source":"osm","ref":"relation/4644104"},
       {"name":null,"center":[16.5889,47.001495],"radiusM":86.7,"source":"osm","ref":"relation/3085287"},
@@ -786,7 +795,7 @@
       {"name":null,"center":[18.126959,47.746676],"radiusM":32.8,"source":"osm","ref":"way/123911848"}
     ],
     "gn-3049719": [
-      {"name":null,"center":[19.960459,46.487583],"radiusM":189.4,"source":"osm","ref":"way/228355502"},
+      {"name":null,"center":[19.960457,46.48759],"radiusM":189,"source":"osm","ref":"way/228355502"},
       {"name":null,"center":[19.995783,46.455748],"radiusM":176.5,"source":"osm","ref":"way/228354122"},
       {"name":null,"center":[19.974473,46.492035],"radiusM":155.4,"source":"osm","ref":"way/228354825"},
       {"name":null,"center":[19.995171,46.483182],"radiusM":146,"source":"osm","ref":"way/99702791"},
@@ -809,8 +818,8 @@
       {"name":null,"center":[19.007427,47.210467],"radiusM":43.4,"source":"osm","ref":"way/1001983795"}
     ],
     "gn-3049880": [
-      {"name":null,"center":[19.48652,46.413187],"radiusM":174.3,"source":"osm","ref":"relation/13555497"},
-      {"name":null,"center":[19.489468,46.449593],"radiusM":303,"source":"osm","ref":"way/228350035"},
+      {"name":null,"center":[19.486293,46.412798],"radiusM":138.7,"source":"osm","ref":"relation/13555497"},
+      {"name":null,"center":[19.477675,46.452248],"radiusM":195.2,"source":"osm","ref":"way/228350035"},
       {"name":null,"center":[19.493638,46.455445],"radiusM":99.5,"source":"osm","ref":"way/272114415"},
       {"name":"Vásártér","center":[19.479808,46.4197],"radiusM":67.7,"source":"osm","ref":"way/553535991"},
       {"name":null,"center":[19.503615,46.419135],"radiusM":80.9,"source":"osm","ref":"way/781795045"},
@@ -821,7 +830,7 @@
       {"name":null,"center":[19.874084,46.704399],"radiusM":239.8,"source":"osm","ref":"relation/3112099"},
       {"name":null,"center":[19.853046,46.722965],"radiusM":93,"source":"osm","ref":"way/1282174947"},
       {"name":null,"center":[19.829191,46.697556],"radiusM":169,"source":"osm","ref":"way/1590726363"},
-      {"name":null,"center":[19.847692,46.691695],"radiusM":83,"source":"osm","ref":"way/1295749671"},
+      {"name":null,"center":[19.847696,46.691702],"radiusM":82.9,"source":"osm","ref":"way/1295749671"},
       {"name":null,"center":[19.842826,46.7325],"radiusM":28.6,"source":"osm","ref":"way/1561677964"},
       {"name":null,"center":[19.852245,46.712242],"radiusM":30.3,"source":"osm","ref":"way/235431571"},
       {"name":null,"center":[19.848576,46.724832],"radiusM":32.5,"source":"osm","ref":"way/1278121105"},
@@ -832,18 +841,18 @@
     "gn-3049896": [
       {"name":null,"center":[19.269208,46.633276],"radiusM":198.5,"source":"osm","ref":"way/1304714009"},
       {"name":null,"center":[19.310045,46.616374],"radiusM":192.3,"source":"osm","ref":"relation/17584641"},
-      {"name":null,"center":[19.25868,46.603019],"radiusM":258.5,"source":"osm","ref":"way/228355226"},
+      {"name":null,"center":[19.258762,46.6029],"radiusM":244.7,"source":"osm","ref":"way/228355226"},
       {"name":null,"center":[19.277354,46.640063],"radiusM":288,"source":"osm","ref":"way/228346472"},
-      {"name":null,"center":[19.260578,46.634482],"radiusM":183.8,"source":"osm","ref":"way/228355585"},
-      {"name":null,"center":[19.313543,46.625782],"radiusM":170,"source":"osm","ref":"way/228357502"},
+      {"name":null,"center":[19.260698,46.634483],"radiusM":176.5,"source":"osm","ref":"way/228355585"},
+      {"name":null,"center":[19.313469,46.625874],"radiusM":168,"source":"osm","ref":"way/228357502"},
       {"name":null,"center":[19.280167,46.606],"radiusM":29.4,"source":"osm","ref":"way/1214064740"}
     ],
     "gn-3050088": [
-      {"name":null,"center":[18.01976,47.520739],"radiusM":213.8,"source":"osm","ref":"relation/2526626"},
+      {"name":null,"center":[18.01976,47.520734],"radiusM":214,"source":"osm","ref":"relation/2526626"},
       {"name":null,"center":[18.05009,47.487498],"radiusM":177.6,"source":"osm","ref":"relation/2526621"},
       {"name":"Angol park","center":[18.030074,47.499357],"radiusM":68.7,"source":"osm","ref":"way/583347631"},
       {"name":null,"center":[18.008485,47.505557],"radiusM":91.6,"source":"osm","ref":"relation/3752802"},
-      {"name":null,"center":[18.010823,47.480978],"radiusM":59.1,"source":"osm","ref":"relation/6703744"}
+      {"name":null,"center":[18.010738,47.480917],"radiusM":52.3,"source":"osm","ref":"relation/6703744"}
     ],
     "gn-3050212": [
       {"name":null,"center":[17.211789,46.785121],"radiusM":77.7,"source":"osm","ref":"relation/13941508"},
@@ -864,7 +873,7 @@
     ],
     "gn-3050311": [
       {"name":null,"center":[19.486183,46.958023],"radiusM":182,"source":"osm","ref":"way/638522207"},
-      {"name":null,"center":[19.500067,46.934453],"radiusM":64.7,"source":"osm","ref":"way/638483183"},
+      {"name":null,"center":[19.500067,46.934454],"radiusM":64.6,"source":"osm","ref":"way/638483183"},
       {"name":null,"center":[19.473542,46.94924],"radiusM":34.8,"source":"osm","ref":"way/638338577"},
       {"name":null,"center":[19.46083,46.943573],"radiusM":52,"source":"osm","ref":"way/638698147"}
     ],
@@ -890,7 +899,7 @@
     ],
     "gn-3050719": [
       {"name":null,"center":[18.948942,46.532952],"radiusM":166.2,"source":"osm","ref":"relation/17870107"},
-      {"name":null,"center":[18.999088,46.546499],"radiusM":202.7,"source":"osm","ref":"relation/18550515"},
+      {"name":null,"center":[18.999094,46.546503],"radiusM":202.7,"source":"osm","ref":"relation/18550515"},
       {"name":null,"center":[18.995014,46.526027],"radiusM":80.4,"source":"osm","ref":"relation/11116555"},
       {"name":null,"center":[19.003895,46.515444],"radiusM":102.1,"source":"osm","ref":"way/228354039"},
       {"name":"Érsek kert","center":[18.970614,46.534945],"radiusM":91.2,"source":"osm","ref":"relation/17001676"},
@@ -898,7 +907,6 @@
       {"name":null,"center":[18.971939,46.531012],"radiusM":58.7,"source":"osm","ref":"relation/16990982"}
     ],
     "gn-3050907": [
-      {"name":null,"center":[19.885979,47.504668],"radiusM":71.2,"source":"osm","ref":"way/448983015"},
       {"name":null,"center":[19.88945,47.500047],"radiusM":35.4,"source":"osm","ref":"relation/19911298"},
       {"name":null,"center":[19.901976,47.502711],"radiusM":55.5,"source":"osm","ref":"relation/14767567"},
       {"name":null,"center":[19.907708,47.52209],"radiusM":41.2,"source":"osm","ref":"way/374776599"},
@@ -922,16 +930,14 @@
       {"name":null,"center":[19.349287,46.294754],"radiusM":67.1,"source":"osm","ref":"relation/15480956"},
       {"name":null,"center":[19.316329,46.305156],"radiusM":44.2,"source":"osm","ref":"way/651918911"},
       {"name":null,"center":[19.325174,46.298384],"radiusM":36,"source":"osm","ref":"way/295209424"},
-      {"name":null,"center":[19.332947,46.289919],"radiusM":31.5,"source":"osm","ref":"relation/15440604"},
       {"name":null,"center":[19.326432,46.298715],"radiusM":35.4,"source":"osm","ref":"way/295209426"}
     ],
     "gn-3051016": [
-      {"name":"Kiskunsági Nemzeti Park, Izsáki Kolon-tó","center":[19.340474,46.788981],"radiusM":769,"source":"osm","ref":"relation/22059655"},
-      {"name":null,"center":[19.355031,46.791261],"radiusM":339.9,"source":"osm","ref":"relation/11071855"},
+      {"name":"Kiskunsági Nemzeti Park, Izsáki Kolon-tó","center":[19.355265,46.783366],"radiusM":146.4,"source":"osm","ref":"relation/22059655"},
+      {"name":null,"center":[19.355206,46.791347],"radiusM":339.3,"source":"osm","ref":"relation/11071855"},
       {"name":null,"center":[19.324258,46.803948],"radiusM":172.1,"source":"osm","ref":"relation/11072188"},
       {"name":null,"center":[19.32349,46.789067],"radiusM":82.4,"source":"osm","ref":"way/800480564"},
-      {"name":null,"center":[19.329979,46.79549],"radiusM":61.6,"source":"osm","ref":"relation/11072194"},
-      {"name":null,"center":[19.329929,46.797511],"radiusM":40.8,"source":"osm","ref":"relation/11072192"},
+      {"name":null,"center":[19.329978,46.79549],"radiusM":46.5,"source":"osm","ref":"relation/11072194"},
       {"name":null,"center":[19.362072,46.800677],"radiusM":33,"source":"osm","ref":"relation/20341713"}
     ],
     "gn-3051077": [
@@ -941,8 +947,10 @@
       {"name":null,"center":[19.374565,47.531872],"radiusM":108.6,"source":"osm","ref":"relation/6296977"},
       {"name":"Gödöllői Dombvidék Tájvédelmi Körzet (way/1574440206)","center":[19.369463,47.537471],"radiusM":46.5,"source":"osm","ref":"way/1574440206"},
       {"name":null,"center":[19.409784,47.526548],"radiusM":87.7,"source":"osm","ref":"relation/17873607"},
-      {"name":null,"center":[19.38848,47.536944],"radiusM":33.5,"source":"osm","ref":"relation/18132494"},
-      {"name":null,"center":[19.369458,47.520749],"radiusM":46.3,"source":"osm","ref":"way/579887208"}
+      {"name":null,"center":[19.38849,47.537044],"radiusM":29.1,"source":"osm","ref":"relation/18132494"},
+      {"name":null,"center":[19.394618,47.52048],"radiusM":34.9,"source":"osm","ref":"way/579940407"},
+      {"name":null,"center":[19.393115,47.518686],"radiusM":43.5,"source":"osm","ref":"way/579940406"},
+      {"name":null,"center":[19.398955,47.521706],"radiusM":46.9,"source":"osm","ref":"way/579940403"}
     ],
     "gn-3051621": [
       {"name":null,"center":[19.653975,47.649783],"radiusM":120.9,"source":"osm","ref":"relation/21995279"},
@@ -964,7 +972,9 @@
       {"name":null,"center":[19.012137,47.373058],"radiusM":161.2,"source":"osm","ref":"way/350397780"},
       {"name":null,"center":[18.993696,47.349906],"radiusM":96.3,"source":"osm","ref":"relation/14969289"},
       {"name":null,"center":[18.982071,47.349279],"radiusM":72.9,"source":"osm","ref":"way/866761843"},
-      {"name":null,"center":[19.008569,47.347767],"radiusM":75,"source":"osm","ref":"relation/20252330"}
+      {"name":null,"center":[19.008569,47.347767],"radiusM":75,"source":"osm","ref":"relation/20252330"},
+      {"name":null,"center":[18.969368,47.371326],"radiusM":55.2,"source":"osm","ref":"relation/20127708"},
+      {"name":null,"center":[19.002625,47.368135],"radiusM":46.9,"source":"osm","ref":"relation/20302454"}
     ],
     "gn-3052040": [
       {"name":"Gyöngyösi Sár-hegy természetvédelmi terület","center":[19.958241,47.785948],"radiusM":237.7,"source":"osm","ref":"relation/22070335"},
@@ -986,7 +996,8 @@
       {"name":null,"center":[19.402335,47.439933],"radiusM":40.4,"source":"osm","ref":"way/414788792"},
       {"name":null,"center":[19.39723,47.420812],"radiusM":34.3,"source":"osm","ref":"way/1446768237"},
       {"name":null,"center":[19.397061,47.414313],"radiusM":31.5,"source":"osm","ref":"way/215105508"},
-      {"name":"Központi Park","center":[19.394246,47.422097],"radiusM":42.4,"source":"osm","ref":"relation/7353253"}
+      {"name":"Központi Park","center":[19.394246,47.422097],"radiusM":42.4,"source":"osm","ref":"relation/7353253"},
+      {"name":null,"center":[19.408386,47.413632],"radiusM":40.7,"source":"osm","ref":"way/1446768225"}
     ],
     "gn-3052101": [
       {"name":null,"center":[19.230313,47.399943],"radiusM":149.2,"source":"osm","ref":"way/1268717515"},
@@ -999,6 +1010,7 @@
     "gn-3052236": [
       {"name":"Gödöllői Dombvidék Tájvédelmi Körzet","center":[19.381994,47.618315],"radiusM":82.4,"source":"osm","ref":"relation/21861483"},
       {"name":"Felső park","center":[19.341715,47.593881],"radiusM":112.6,"source":"osm","ref":"relation/18595054"},
+      {"name":"Gödöllői Királyi Kastélypark Természetvédelmi Terület","center":[19.341723,47.593874],"radiusM":112.5,"source":"osm","ref":"way/1597641616"},
       {"name":"Alsó park","center":[19.353186,47.596491],"radiusM":107.4,"source":"osm","ref":"way/199695114"},
       {"name":"Erzsébet park","center":[19.332339,47.59716],"radiusM":146.1,"source":"osm","ref":"relation/18595052"},
       {"name":null,"center":[19.336337,47.57657],"radiusM":54.1,"source":"osm","ref":"way/448874031"},
@@ -1025,7 +1037,7 @@
       {"name":"Agárdi Gyógy- és Termálfürdő","center":[18.623042,47.188481],"radiusM":70.8,"source":"osm","ref":"relation/17941923"},
       {"name":null,"center":[18.63624,47.213496],"radiusM":74.9,"source":"osm","ref":"relation/14402478"},
       {"name":"Európa park","center":[18.6612,47.224438],"radiusM":56.6,"source":"osm","ref":"way/293976663"},
-      {"name":null,"center":[18.655799,47.223964],"radiusM":63.5,"source":"osm","ref":"relation/17630094"},
+      {"name":null,"center":[18.655676,47.223906],"radiusM":60.3,"source":"osm","ref":"relation/17630094"},
       {"name":null,"center":[18.653876,47.220952],"radiusM":30.4,"source":"osm","ref":"way/1285992565"},
       {"name":null,"center":[18.631072,47.214674],"radiusM":41.9,"source":"osm","ref":"way/627211482"},
       {"name":null,"center":[18.629727,47.21281],"radiusM":44.9,"source":"osm","ref":"way/627211483"}
@@ -1033,19 +1045,18 @@
     "gn-3052542": [
       {"name":"Fóti-Somlyó Természetvédelmi Terület","center":[19.202525,47.630964],"radiusM":145.7,"source":"osm","ref":"relation/11758738"},
       {"name":"Fóti-Somlyó természetvédelmi terület","center":[19.210239,47.628544],"radiusM":46.4,"source":"osm","ref":"relation/11760410"},
-      {"name":"Fóti Tőzeges Helyi Természetvédelmi terület","center":[19.181015,47.609424],"radiusM":176.3,"source":"osm","ref":"relation/5375855"},
-      {"name":null,"center":[19.18132,47.609217],"radiusM":163.8,"source":"osm","ref":"relation/15576302"},
+      {"name":"Fóti Tőzeges Helyi Természetvédelmi terület","center":[19.181032,47.609457],"radiusM":173,"source":"osm","ref":"relation/5375855"},
+      {"name":null,"center":[19.181292,47.609292],"radiusM":157.4,"source":"osm","ref":"relation/15576302"},
       {"name":"Kastély Park","center":[19.193466,47.606686],"radiusM":109.4,"source":"osm","ref":"relation/15557135"},
       {"name":null,"center":[19.196338,47.628363],"radiusM":158.8,"source":"osm","ref":"relation/7690772"},
       {"name":null,"center":[19.208253,47.620308],"radiusM":103.9,"source":"osm","ref":"relation/7690771"},
-      {"name":"Tőzeg-tó (relation/15576298)","center":[19.183813,47.606973],"radiusM":78.1,"source":"osm","ref":"relation/15576298"},
-      {"name":null,"center":[19.170517,47.605201],"radiusM":45,"source":"osm","ref":"relation/15611628"},
-      {"name":"Tőzeg-tó (relation/15626485)","center":[19.175035,47.608733],"radiusM":49.4,"source":"osm","ref":"relation/15626485"}
+      {"name":null,"center":[19.172791,47.605606],"radiusM":39.2,"source":"osm","ref":"relation/15611628"},
+      {"name":null,"center":[19.160553,47.602386],"radiusM":35.4,"source":"osm","ref":"way/804606911"},
+      {"name":null,"center":[19.202717,47.62169],"radiusM":43.4,"source":"osm","ref":"relation/7690791"}
     ],
     "gn-3052574": [
-      {"name":"Balaton-felvidéki Nemzeti Park","center":[17.550615,46.722209],"radiusM":184.6,"source":"osm","ref":"relation/19279603"},
-      {"name":null,"center":[17.552847,46.725803],"radiusM":148.6,"source":"osm","ref":"relation/17746686"},
-      {"name":null,"center":[17.55924,46.729465],"radiusM":138.2,"source":"osm","ref":"relation/17746696"},
+      {"name":null,"center":[17.552916,46.725877],"radiusM":142.4,"source":"osm","ref":"relation/17746686"},
+      {"name":null,"center":[17.559273,46.729612],"radiusM":132.1,"source":"osm","ref":"relation/17746696"},
       {"name":null,"center":[17.565431,46.75388],"radiusM":45.9,"source":"osm","ref":"way/550417311"},
       {"name":null,"center":[17.55589,46.750581],"radiusM":38.3,"source":"osm","ref":"relation/3116853"}
     ],
@@ -1060,10 +1071,7 @@
       {"name":null,"center":[18.733554,47.796006],"radiusM":29.8,"source":"osm","ref":"way/583358638"},
       {"name":null,"center":[18.730644,47.779722],"radiusM":28.3,"source":"osm","ref":"way/693950844"}
     ],
-    "gn-3053253": [
-      {"name":"Réveteg (way/988902544)","center":[19.295818,47.670489],"radiusM":41.6,"source":"osm","ref":"way/988902544"},
-      {"name":"Réveteg (way/988902041)","center":[19.295358,47.665696],"radiusM":37.8,"source":"osm","ref":"way/988902041"}
-    ],
+    "gn-3053253": [],
     "gn-3053283": [
       {"name":null,"center":[18.89209,47.242634],"radiusM":142.3,"source":"osm","ref":"relation/20252174"},
       {"name":null,"center":[18.923076,47.247338],"radiusM":62.3,"source":"osm","ref":"relation/14677927"},
@@ -1072,9 +1080,9 @@
     "gn-3053297": [
       {"name":null,"center":[18.239526,46.918472],"radiusM":89.8,"source":"osm","ref":"relation/6836846"},
       {"name":null,"center":[18.254753,46.924367],"radiusM":94.1,"source":"osm","ref":"relation/12501343"},
-      {"name":null,"center":[18.231898,46.945794],"radiusM":109.1,"source":"osm","ref":"relation/6833337"},
-      {"name":null,"center":[18.236647,46.938104],"radiusM":50.9,"source":"osm","ref":"relation/6833335"},
-      {"name":null,"center":[18.234901,46.945354],"radiusM":41.4,"source":"osm","ref":"relation/6833340"},
+      {"name":null,"center":[18.231797,46.945815],"radiusM":102,"source":"osm","ref":"relation/6833337"},
+      {"name":null,"center":[18.236798,46.937996],"radiusM":49.8,"source":"osm","ref":"relation/6833335"},
+      {"name":null,"center":[18.234992,46.945219],"radiusM":34.6,"source":"osm","ref":"relation/6833340"},
       {"name":null,"center":[18.244868,46.928358],"radiusM":55.8,"source":"osm","ref":"way/158908343"},
       {"name":null,"center":[18.262806,46.918914],"radiusM":53.7,"source":"osm","ref":"relation/6836915"},
       {"name":"Cifra kert","center":[18.243668,46.925166],"radiusM":65.4,"source":"osm","ref":"way/807726927"}
@@ -1094,7 +1102,7 @@
       {"name":null,"center":[19.145041,47.64843],"radiusM":90.9,"source":"osm","ref":"relation/11226790"},
       {"name":null,"center":[19.153609,47.653669],"radiusM":86.1,"source":"osm","ref":"relation/11184636"},
       {"name":null,"center":[19.146161,47.623285],"radiusM":35.5,"source":"osm","ref":"relation/12577161"},
-      {"name":null,"center":[19.120691,47.645123],"radiusM":69,"source":"osm","ref":"relation/13321314"},
+      {"name":null,"center":[19.120684,47.645239],"radiusM":66.8,"source":"osm","ref":"relation/13321314"},
       {"name":null,"center":[19.139506,47.654793],"radiusM":57.3,"source":"osm","ref":"relation/11374871"},
       {"name":null,"center":[19.125112,47.64629],"radiusM":34.4,"source":"osm","ref":"relation/11786491"},
       {"name":null,"center":[19.148574,47.615127],"radiusM":42.3,"source":"osm","ref":"relation/13150647"}
@@ -1114,7 +1122,7 @@
       {"name":null,"center":[18.898074,46.812797],"radiusM":31.9,"source":"osm","ref":"relation/15922524"}
     ],
     "gn-3053562": [
-      {"name":"Duna-Ipoly Nemzeti Park","center":[18.755314,47.73922],"radiusM":351,"source":"osm","ref":"relation/6106836"},
+      {"name":"Fokozottan védett természeti terület","center":[18.755314,47.73922],"radiusM":351,"source":"osm","ref":"relation/15685628"},
       {"name":null,"center":[18.743998,47.736011],"radiusM":104.9,"source":"osm","ref":"relation/13782243"},
       {"name":null,"center":[18.75053,47.729507],"radiusM":121.6,"source":"osm","ref":"way/619793205"},
       {"name":null,"center":[18.730114,47.71426],"radiusM":67.5,"source":"osm","ref":"way/617175269"},
@@ -1122,7 +1130,8 @@
       {"name":null,"center":[18.739065,47.7328],"radiusM":46.2,"source":"osm","ref":"way/522809688"},
       {"name":null,"center":[18.735716,47.70812],"radiusM":49.9,"source":"osm","ref":"way/615828747"},
       {"name":null,"center":[18.744969,47.724066],"radiusM":64.4,"source":"osm","ref":"way/1033534300"},
-      {"name":"Schmidt Villa (way/32986558)","center":[18.726559,47.736218],"radiusM":31.8,"source":"osm","ref":"way/32986558"}
+      {"name":"Schmidt Villa","center":[18.726559,47.736218],"radiusM":31.8,"source":"osm","ref":"way/32986558"},
+      {"name":null,"center":[18.709242,47.72618],"radiusM":36,"source":"osm","ref":"way/619772651"}
     ],
     "gn-3053577": [
       {"name":"Királyréti-mocsarak helyi TT","center":[18.987801,47.106077],"radiusM":99.7,"source":"osm","ref":"relation/7786833"},
@@ -1146,7 +1155,8 @@
       {"name":null,"center":[18.970433,47.396582],"radiusM":82.6,"source":"osm","ref":"way/281464850"},
       {"name":null,"center":[18.967248,47.399179],"radiusM":66.8,"source":"osm","ref":"relation/4047071"},
       {"name":"Felhagyott kőbánya helyi TT","center":[18.934341,47.412347],"radiusM":30.8,"source":"osm","ref":"relation/7705752"},
-      {"name":"Sziklagyep és sztyepprét helyi TT","center":[18.937185,47.414181],"radiusM":58.8,"source":"osm","ref":"relation/7705751"}
+      {"name":"Sziklagyep és sztyepprét helyi TT","center":[18.937185,47.414181],"radiusM":58.8,"source":"osm","ref":"relation/7705751"},
+      {"name":null,"center":[18.935084,47.409141],"radiusM":76.6,"source":"osm","ref":"way/15066490"}
     ],
     "gn-3053712": [
       {"name":null,"center":[17.410402,47.10183],"radiusM":199.3,"source":"osm","ref":"relation/3070692"},
@@ -1159,21 +1169,19 @@
       {"name":null,"center":[17.4146,47.099405],"radiusM":64,"source":"osm","ref":"relation/3070689"}
     ],
     "gn-3053836": [
-      {"name":"Dabasi turjános","center":[19.298742,47.166511],"radiusM":330.5,"source":"osm","ref":"way/1387998119"},
-      {"name":"Dabasi-turjános Természetvédelmi Terület","center":[19.28755,47.183778],"radiusM":145.1,"source":"osm","ref":"relation/21857695"},
-      {"name":null,"center":[19.280029,47.181455],"radiusM":164.4,"source":"osm","ref":"way/1387992125"},
-      {"name":null,"center":[19.300339,47.18513],"radiusM":123.9,"source":"osm","ref":"way/1387672377"},
-      {"name":null,"center":[19.284451,47.17836],"radiusM":200.3,"source":"osm","ref":"way/502499104"},
-      {"name":null,"center":[19.282264,47.192284],"radiusM":66.2,"source":"osm","ref":"way/1387995918"},
-      {"name":"Alsóbesnyői-erdő","center":[19.293388,47.205078],"radiusM":57,"source":"osm","ref":"way/1388010496"},
-      {"name":"Zungor-rét","center":[19.286197,47.19669],"radiusM":46,"source":"osm","ref":"way/1387671146"},
-      {"name":null,"center":[19.290222,47.175801],"radiusM":100.7,"source":"osm","ref":"way/502499103"},
-      {"name":null,"center":[19.293388,47.205077],"radiusM":57,"source":"osm","ref":"relation/9603374"}
+      {"name":null,"center":[19.284585,47.178453],"radiusM":198.9,"source":"osm","ref":"way/502499104"},
+      {"name":"Kiserdő","center":[19.316423,47.18908],"radiusM":59.1,"source":"osm","ref":"way/469497492"},
+      {"name":null,"center":[19.325275,47.196992],"radiusM":48.5,"source":"osm","ref":"way/758341490"},
+      {"name":null,"center":[19.299097,47.20469],"radiusM":55.9,"source":"osm","ref":"way/711138026"},
+      {"name":"Dabasi Koronglőtér","center":[19.310697,47.165925],"radiusM":42.3,"source":"osm","ref":"way/1388001420"},
+      {"name":"Kegyeleti park","center":[19.324254,47.186229],"radiusM":40,"source":"osm","ref":"way/469497493"},
+      {"name":"Halász Móricz-kúria","center":[19.320324,47.172065],"radiusM":32.8,"source":"osm","ref":"way/457085017"},
+      {"name":null,"center":[19.319637,47.171678],"radiusM":34.1,"source":"osm","ref":"way/1388014378"}
     ],
     "gn-3053863": [
-      {"name":"Duna–Dráva Nemzeti Park (fokozottan védett terület)","center":[17.080516,46.236794],"radiusM":202,"source":"osm","ref":"relation/22208265"},
-      {"name":null,"center":[17.07874,46.254138],"radiusM":53.7,"source":"osm","ref":"relation/3022027"},
-      {"name":null,"center":[17.081429,46.233467],"radiusM":196.1,"source":"osm","ref":"relation/3025928"},
+      {"name":"Duna–Dráva Nemzeti Park (fokozottan védett terület)","center":[17.081808,46.233275],"radiusM":178,"source":"osm","ref":"relation/22208265"},
+      {"name":null,"center":[17.078739,46.254137],"radiusM":53.6,"source":"osm","ref":"relation/3022027"},
+      {"name":null,"center":[17.081509,46.233394],"radiusM":188.8,"source":"osm","ref":"relation/3025928"},
       {"name":null,"center":[17.117033,46.266812],"radiusM":136.7,"source":"osm","ref":"relation/16305844"},
       {"name":null,"center":[17.103867,46.255665],"radiusM":48.3,"source":"osm","ref":"relation/7172022"},
       {"name":"Millennium Park","center":[17.102098,46.257079],"radiusM":36.5,"source":"osm","ref":"way/679174264"},
@@ -1181,19 +1189,18 @@
     ],
     "gn-3053918": [
       {"name":null,"center":[17.2345,47.632013],"radiusM":170.1,"source":"osm","ref":"relation/3900091"},
-      {"name":null,"center":[17.245478,47.597218],"radiusM":49.3,"source":"osm","ref":"relation/6361135"},
-      {"name":null,"center":[17.23802,47.611713],"radiusM":115.3,"source":"osm","ref":"relation/3900093"},
+      {"name":null,"center":[17.24548,47.597218],"radiusM":49.4,"source":"osm","ref":"relation/6361135"},
+      {"name":null,"center":[17.238022,47.611713],"radiusM":115.2,"source":"osm","ref":"relation/3900093"},
       {"name":null,"center":[17.236422,47.608957],"radiusM":65.8,"source":"osm","ref":"way/452747029"},
-      {"name":null,"center":[17.244525,47.590088],"radiusM":70.5,"source":"osm","ref":"way/886048738"},
-      {"name":null,"center":[17.234021,47.614538],"radiusM":46.9,"source":"osm","ref":"way/513665990"},
-      {"name":"CSSE","center":[17.242856,47.613104],"radiusM":56.3,"source":"osm","ref":"way/480013059"}
+      {"name":null,"center":[17.244526,47.590085],"radiusM":70.5,"source":"osm","ref":"way/886048738"},
+      {"name":null,"center":[17.23401,47.614535],"radiusM":46.8,"source":"osm","ref":"way/513665990"}
     ],
     "gn-3053971": [
       {"name":null,"center":[19.214822,47.549263],"radiusM":68.7,"source":"osm","ref":"relation/3938417"},
       {"name":null,"center":[19.234019,47.528496],"radiusM":29.6,"source":"osm","ref":"relation/21250741"}
     ],
     "gn-3054434": [
-      {"name":"Vértesi Tájvédelmi Körzet","center":[18.483001,47.379725],"radiusM":512.9,"source":"osm","ref":"relation/22318857"},
+      {"name":"Vértesi Tájvédelmi Körzet","center":[18.482331,47.380293],"radiusM":444.2,"source":"osm","ref":"relation/22318857"},
       {"name":null,"center":[18.453069,47.374751],"radiusM":308.2,"source":"osm","ref":"relation/5645758"},
       {"name":null,"center":[18.434233,47.389846],"radiusM":85.1,"source":"osm","ref":"relation/22318482"},
       {"name":null,"center":[18.461162,47.400296],"radiusM":257.3,"source":"osm","ref":"relation/4432511"},
@@ -1201,7 +1208,8 @@
       {"name":null,"center":[18.448631,47.408244],"radiusM":100.4,"source":"osm","ref":"relation/4432507"},
       {"name":null,"center":[18.461945,47.399355],"radiusM":50.1,"source":"osm","ref":"way/814883845"},
       {"name":null,"center":[18.466295,47.401643],"radiusM":44,"source":"osm","ref":"way/814904200"},
-      {"name":null,"center":[18.468424,47.401234],"radiusM":51.7,"source":"osm","ref":"way/814900160"}
+      {"name":null,"center":[18.468424,47.401234],"radiusM":51.7,"source":"osm","ref":"way/814900160"},
+      {"name":null,"center":[18.462006,47.390723],"radiusM":34.4,"source":"osm","ref":"way/1315942130"}
     ],
     "gn-3054533": [
       {"name":null,"center":[17.147813,47.242706],"radiusM":76.5,"source":"osm","ref":"relation/7066734"},
@@ -1255,7 +1263,7 @@
       {"name":null,"center":[19.50965,47.64021],"radiusM":70.7,"source":"osm","ref":"relation/18181647"},
       {"name":null,"center":[19.466461,47.647654],"radiusM":35.8,"source":"osm","ref":"relation/14760800"},
       {"name":null,"center":[19.446182,47.651587],"radiusM":75.7,"source":"osm","ref":"relation/18238715"},
-      {"name":null,"center":[19.44869,47.653929],"radiusM":57.1,"source":"osm","ref":"relation/14760799"},
+      {"name":null,"center":[19.448635,47.653862],"radiusM":48.9,"source":"osm","ref":"relation/14760799"},
       {"name":null,"center":[19.479251,47.638721],"radiusM":34.8,"source":"osm","ref":"relation/14760758"},
       {"name":null,"center":[19.473224,47.644489],"radiusM":51.5,"source":"osm","ref":"relation/14760802"},
       {"name":null,"center":[19.466747,47.638403],"radiusM":56.9,"source":"osm","ref":"relation/20198115"}
@@ -1268,23 +1276,24 @@
       {"name":null,"center":[18.661319,47.47111],"radiusM":87.9,"source":"osm","ref":"relation/7669069"},
       {"name":null,"center":[18.653224,47.49091],"radiusM":96.7,"source":"osm","ref":"relation/7669090"},
       {"name":null,"center":[18.631632,47.496289],"radiusM":102.5,"source":"osm","ref":"way/296627993"},
-      {"name":null,"center":[18.663249,47.485466],"radiusM":83,"source":"osm","ref":"relation/7669093"},
+      {"name":null,"center":[18.663371,47.485505],"radiusM":75.6,"source":"osm","ref":"relation/7669093"},
       {"name":"Bicske Szíve Park","center":[18.627113,47.492766],"radiusM":52,"source":"osm","ref":"way/525131399"},
       {"name":null,"center":[18.63621,47.48215],"radiusM":66.3,"source":"osm","ref":"relation/3945531"},
-      {"name":null,"center":[18.650886,47.467394],"radiusM":37.6,"source":"osm","ref":"relation/18909651"},
+      {"name":null,"center":[18.650851,47.467418],"radiusM":33.8,"source":"osm","ref":"relation/18909651"},
       {"name":null,"center":[18.636783,47.496381],"radiusM":44.3,"source":"osm","ref":"way/1256490779"},
       {"name":"Kossuth tér","center":[18.635016,47.492264],"radiusM":35.4,"source":"osm","ref":"way/100175729"}
     ],
     "gn-3055038": [
       {"name":"Biai-halastó Helyi TT","center":[18.795879,47.460611],"radiusM":221.5,"source":"osm","ref":"relation/7640419"},
-      {"name":null,"center":[18.798972,47.472995],"radiusM":143.3,"source":"osm","ref":"relation/6832096"},
+      {"name":null,"center":[18.801517,47.470434],"radiusM":91.6,"source":"osm","ref":"relation/6832096"},
       {"name":"Nyakaskő-Ürgehegy Helyi TT","center":[18.829441,47.454764],"radiusM":128.2,"source":"osm","ref":"relation/7648468"},
       {"name":null,"center":[18.829794,47.454599],"radiusM":143.8,"source":"osm","ref":"way/228385744"},
       {"name":"Bolha-hegy Helyi TT","center":[18.811568,47.449506],"radiusM":150.9,"source":"osm","ref":"relation/10986228"},
       {"name":null,"center":[18.808954,47.474688],"radiusM":44,"source":"osm","ref":"way/777839257"},
       {"name":null,"center":[18.836575,47.48378],"radiusM":45.2,"source":"osm","ref":"relation/4741268"},
       {"name":null,"center":[18.842451,47.474366],"radiusM":53.3,"source":"osm","ref":"way/228383911"},
-      {"name":"Biatorbágy zöld szíve","center":[18.834068,47.470461],"radiusM":31.3,"source":"osm","ref":"relation/6100304"}
+      {"name":"Biatorbágy zöld szíve","center":[18.834068,47.470461],"radiusM":31.3,"source":"osm","ref":"relation/6100304"},
+      {"name":null,"center":[18.814959,47.491723],"radiusM":46.6,"source":"osm","ref":"relation/7640947"}
     ],
     "gn-3055091": [
       {"name":null,"center":[18.119564,47.131604],"radiusM":239.7,"source":"osm","ref":"relation/2240841"},
@@ -1295,10 +1304,10 @@
     "gn-3055287": [
       {"name":null,"center":[19.865226,47.986929],"radiusM":296.3,"source":"osm","ref":"relation/15473417"},
       {"name":null,"center":[19.812565,47.967628],"radiusM":225.5,"source":"osm","ref":"relation/3852350"},
-      {"name":null,"center":[19.811116,47.987173],"radiusM":220.1,"source":"osm","ref":"relation/2535990"},
+      {"name":null,"center":[19.811112,47.987173],"radiusM":220.3,"source":"osm","ref":"relation/2535990"},
       {"name":null,"center":[19.828369,47.977676],"radiusM":145.2,"source":"osm","ref":"relation/15473412"},
       {"name":null,"center":[19.82671,47.964849],"radiusM":159.1,"source":"osm","ref":"relation/15473414"},
-      {"name":null,"center":[19.809603,47.975462],"radiusM":174.8,"source":"osm","ref":"relation/18547981"},
+      {"name":null,"center":[19.810513,47.975868],"radiusM":129.2,"source":"osm","ref":"relation/18547981"},
       {"name":null,"center":[19.853147,47.968638],"radiusM":58.5,"source":"osm","ref":"relation/5752853"},
       {"name":null,"center":[19.83272,47.966949],"radiusM":93.5,"source":"osm","ref":"relation/15473415"},
       {"name":null,"center":[19.846235,47.961255],"radiusM":40.3,"source":"osm","ref":"way/1031454465"},
@@ -1320,9 +1329,11 @@
       {"name":null,"center":[17.468659,45.969533],"radiusM":63.3,"source":"osm","ref":"relation/3041186"},
       {"name":"Drávai Szabadstrand","center":[17.463847,45.946646],"radiusM":53.1,"source":"osm","ref":"way/257755247"},
       {"name":null,"center":[17.428969,45.958476],"radiusM":34.3,"source":"osm","ref":"relation/3041449"},
-      {"name":null,"center":[17.462272,45.962819],"radiusM":54.9,"source":"osm","ref":"way/88216439"}
+      {"name":null,"center":[17.462272,45.962819],"radiusM":54.9,"source":"osm","ref":"way/88216439"},
+      {"name":null,"center":[17.447313,45.958839],"radiusM":53.6,"source":"osm","ref":"way/88291028"}
     ],
     "gn-3055566": [
+      {"name":"Balatonfüredi-erdő természetvédelmi terület","center":[17.883686,46.971194],"radiusM":110.1,"source":"osm","ref":"way/1596820345"},
       {"name":null,"center":[17.859003,46.943234],"radiusM":127.1,"source":"osm","ref":"relation/2272148"},
       {"name":"Forrás Szabadidőpark Futballpályák","center":[17.864112,46.942223],"radiusM":81.3,"source":"osm","ref":"way/1274253858"},
       {"name":null,"center":[17.868314,46.946351],"radiusM":129.7,"source":"osm","ref":"way/1274253834"},
@@ -1331,10 +1342,10 @@
       {"name":"Forrás sport park","center":[17.863467,46.948422],"radiusM":50.3,"source":"osm","ref":"relation/2272151"},
       {"name":null,"center":[17.856285,46.950083],"radiusM":88.5,"source":"osm","ref":"relation/2272147"},
       {"name":null,"center":[17.895935,46.954865],"radiusM":47.4,"source":"osm","ref":"relation/2835689"},
-      {"name":"Forrás szabadidőpark","center":[17.863474,46.948421],"radiusM":49.9,"source":"osm","ref":"way/1274236211"},
-      {"name":null,"center":[17.839674,46.9633],"radiusM":51.5,"source":"osm","ref":"relation/2337051"}
+      {"name":"Forrás szabadidőpark","center":[17.863474,46.948421],"radiusM":49.9,"source":"osm","ref":"way/1274236211"}
     ],
     "gn-3055584": [
+      {"name":"Balaton-felvidéki Nemzeti Park","center":[17.623978,46.756939],"radiusM":166.3,"source":"osm","ref":"relation/19279603"},
       {"name":null,"center":[17.660941,46.76538],"radiusM":64.3,"source":"osm","ref":"relation/12946612"},
       {"name":"Platán Strand","center":[17.652793,46.781824],"radiusM":83,"source":"osm","ref":"relation/12919242"},
       {"name":"Kentaur üdülőfalu","center":[17.662661,46.758752],"radiusM":53.8,"source":"osm","ref":"way/380453570"},
@@ -1349,7 +1360,7 @@
       {"name":"Szent István park","center":[18.015537,47.029859],"radiusM":29.8,"source":"osm","ref":"way/299653166"}
     ],
     "gn-3055601": [
-      {"name":null,"center":[19.325759,48.085413],"radiusM":262.6,"source":"osm","ref":"relation/13580105"},
+      {"name":null,"center":[19.325856,48.085326],"radiusM":256.6,"source":"osm","ref":"relation/13580105"},
       {"name":null,"center":[19.296556,48.086026],"radiusM":40.6,"source":"osm","ref":"relation/13605806"},
       {"name":null,"center":[19.275563,48.074339],"radiusM":55.5,"source":"osm","ref":"way/970176775"},
       {"name":null,"center":[19.303501,48.057025],"radiusM":139.2,"source":"osm","ref":"relation/11333041"},
@@ -1367,7 +1378,7 @@
       {"name":null,"center":[18.926951,46.201907],"radiusM":47.8,"source":"osm","ref":"relation/20708517"},
       {"name":null,"center":[18.933642,46.180899],"radiusM":33.4,"source":"osm","ref":"relation/19951067"},
       {"name":null,"center":[18.974383,46.168226],"radiusM":76.2,"source":"osm","ref":"way/1194504772"},
-      {"name":null,"center":[18.930214,46.179327],"radiusM":49.7,"source":"osm","ref":"relation/16659921"},
+      {"name":null,"center":[18.930315,46.179392],"radiusM":44.6,"source":"osm","ref":"relation/16659921"},
       {"name":null,"center":[18.927556,46.181215],"radiusM":36.4,"source":"osm","ref":"way/1410963635"},
       {"name":null,"center":[18.935148,46.189636],"radiusM":28.5,"source":"osm","ref":"way/1492009518"},
       {"name":"Vonatkert","center":[18.956466,46.186721],"radiusM":33.6,"source":"osm","ref":"way/243668264"}
@@ -1375,12 +1386,11 @@
     "gn-3055760": [
       {"name":null,"center":[19.36373,46.127915],"radiusM":97.9,"source":"osm","ref":"relation/15453493"},
       {"name":"Kossuth park","center":[19.335976,46.123855],"radiusM":54.3,"source":"osm","ref":"way/296091890"},
-      {"name":null,"center":[19.35066,46.129929],"radiusM":29.2,"source":"osm","ref":"relation/15458833"},
       {"name":null,"center":[19.350898,46.12323],"radiusM":78.7,"source":"osm","ref":"relation/15453496"},
-      {"name":null,"center":[19.335331,46.121482],"radiusM":73.1,"source":"osm","ref":"relation/15444508"},
+      {"name":null,"center":[19.335332,46.121481],"radiusM":73.1,"source":"osm","ref":"relation/15444508"},
       {"name":null,"center":[19.334248,46.117774],"radiusM":39.2,"source":"osm","ref":"relation/15444505"},
       {"name":null,"center":[19.350538,46.119215],"radiusM":41.2,"source":"osm","ref":"relation/15453500"},
-      {"name":null,"center":[19.346025,46.130616],"radiusM":49.3,"source":"osm","ref":"relation/15458837"},
+      {"name":null,"center":[19.346061,46.130549],"radiusM":37.7,"source":"osm","ref":"relation/15458837"},
       {"name":null,"center":[19.331789,46.125838],"radiusM":48,"source":"osm","ref":"way/298124024"}
     ],
     "gn-3056326": [
@@ -1411,17 +1421,16 @@
     ],
     "gn-3338787": [
       {"name":null,"center":[20.019509,46.813455],"radiusM":585.4,"source":"osm","ref":"relation/17834471"},
-      {"name":"Kiskunsági Nemzeti Park","center":[20.009456,46.825646],"radiusM":213.3,"source":"osm","ref":"relation/9452058"},
+      {"name":"Kiskunsági Nemzeti Park","center":[20.010177,46.82543],"radiusM":179.8,"source":"osm","ref":"relation/9452058"},
       {"name":null,"center":[20.000803,46.833855],"radiusM":155.8,"source":"osm","ref":"relation/17834470"},
       {"name":null,"center":[19.999602,46.822511],"radiusM":110.9,"source":"osm","ref":"relation/17834467"},
-      {"name":null,"center":[20.017839,46.827702],"radiusM":31.7,"source":"osm","ref":"relation/17834473"},
       {"name":null,"center":[19.986404,46.831172],"radiusM":62,"source":"osm","ref":"relation/17834459"},
       {"name":null,"center":[19.998789,46.828352],"radiusM":31.7,"source":"osm","ref":"relation/17834478"},
       {"name":null,"center":[19.991757,46.828764],"radiusM":48.4,"source":"osm","ref":"relation/17834466"}
     ],
     "gn-714073": [
       {"name":null,"center":[21.244387,46.896997],"radiusM":305.7,"source":"osm","ref":"way/228349595"},
-      {"name":"Körös-Maros nemzeti Park, Mágor-puszta","center":[21.236671,46.926337],"radiusM":216.8,"source":"osm","ref":"way/595593980"},
+      {"name":"Körös-Maros nemzeti Park, Mágor-puszta","center":[21.236658,46.926383],"radiusM":213.8,"source":"osm","ref":"way/595593980"},
       {"name":null,"center":[21.26361,46.897505],"radiusM":212.9,"source":"osm","ref":"way/99702696"},
       {"name":null,"center":[21.274192,46.908096],"radiusM":118.4,"source":"osm","ref":"relation/15507302"},
       {"name":null,"center":[21.276437,46.895601],"radiusM":149.9,"source":"osm","ref":"way/99710353"}
@@ -1435,7 +1444,8 @@
       {"name":null,"center":[22.31229,48.109494],"radiusM":30.6,"source":"osm","ref":"way/247026686"},
       {"name":null,"center":[22.322893,48.13118],"radiusM":39,"source":"osm","ref":"way/247017277"},
       {"name":null,"center":[22.300653,48.112997],"radiusM":37.9,"source":"osm","ref":"way/247026692"},
-      {"name":null,"center":[22.316929,48.131977],"radiusM":36.6,"source":"osm","ref":"way/332406396"}
+      {"name":null,"center":[22.316929,48.131977],"radiusM":36.6,"source":"osm","ref":"way/332406396"},
+      {"name":null,"center":[22.343741,48.117154],"radiusM":43.6,"source":"osm","ref":"relation/18014140"}
     ],
     "gn-714265": [
       {"name":null,"center":[21.885899,47.517218],"radiusM":106.1,"source":"osm","ref":"relation/15521702"},
@@ -1461,7 +1471,7 @@
     ],
     "gn-714464": [
       {"name":null,"center":[21.659512,47.788873],"radiusM":196.2,"source":"osm","ref":"way/307898120"},
-      {"name":null,"center":[21.707037,47.781728],"radiusM":326.5,"source":"osm","ref":"way/690667314"},
+      {"name":null,"center":[21.706931,47.78179],"radiusM":321.2,"source":"osm","ref":"way/690667314"},
       {"name":null,"center":[21.695747,47.788874],"radiusM":89.3,"source":"osm","ref":"way/307900445"},
       {"name":null,"center":[21.69697,47.790587],"radiusM":70.8,"source":"osm","ref":"way/307900447"},
       {"name":null,"center":[21.694201,47.805596],"radiusM":71.4,"source":"osm","ref":"way/690668382"},
@@ -1476,7 +1486,7 @@
       {"name":null,"center":[20.734584,46.394958],"radiusM":57.2,"source":"osm","ref":"relation/9090534"},
       {"name":null,"center":[20.718081,46.395705],"radiusM":162,"source":"osm","ref":"relation/13996768"},
       {"name":null,"center":[20.724169,46.418899],"radiusM":47.6,"source":"osm","ref":"relation/9108395"},
-      {"name":null,"center":[20.741813,46.429356],"radiusM":32.5,"source":"osm","ref":"relation/9097790"},
+      {"name":null,"center":[20.741821,46.429355],"radiusM":31.8,"source":"osm","ref":"relation/9097790"},
       {"name":null,"center":[20.712954,46.412278],"radiusM":29.7,"source":"osm","ref":"relation/10515015"}
     ],
     "gn-714581": [
@@ -1498,7 +1508,7 @@
       {"name":"Kesznyéteni Tájvédelmi Körzet","center":[21.088826,47.950002],"radiusM":494.7,"source":"osm","ref":"relation/22544268"},
       {"name":null,"center":[21.088838,47.950026],"radiusM":494.6,"source":"osm","ref":"relation/2600719"},
       {"name":null,"center":[21.069036,47.948758],"radiusM":227.2,"source":"osm","ref":"relation/2600707"},
-      {"name":null,"center":[21.097942,47.949287],"radiusM":134,"source":"osm","ref":"relation/4559863"},
+      {"name":null,"center":[21.097941,47.949304],"radiusM":134,"source":"osm","ref":"relation/4559863"},
       {"name":null,"center":[21.11512,47.929944],"radiusM":126.6,"source":"osm","ref":"relation/17731933"},
       {"name":null,"center":[21.05462,47.923609],"radiusM":55.3,"source":"osm","ref":"way/1391245538"},
       {"name":null,"center":[21.067513,47.921048],"radiusM":29.5,"source":"osm","ref":"way/1383850843"},
@@ -1507,21 +1517,22 @@
       {"name":null,"center":[21.068732,47.920149],"radiusM":29.7,"source":"osm","ref":"way/1383850844"}
     ],
     "gn-714739": [
-      {"name":null,"center":[21.101126,48.018581],"radiusM":222.8,"source":"osm","ref":"relation/2600690"},
+      {"name":null,"center":[21.101128,48.018577],"radiusM":222.9,"source":"osm","ref":"relation/2600690"},
       {"name":null,"center":[21.085306,48.039886],"radiusM":222.4,"source":"osm","ref":"relation/2600738"},
-      {"name":null,"center":[21.063787,48.02517],"radiusM":186.5,"source":"osm","ref":"relation/2600737"},
-      {"name":null,"center":[21.103919,48.041568],"radiusM":168.6,"source":"osm","ref":"relation/4731321"},
+      {"name":null,"center":[21.063846,48.025261],"radiusM":175.4,"source":"osm","ref":"relation/2600737"},
+      {"name":null,"center":[21.103949,48.041887],"radiusM":166.4,"source":"osm","ref":"relation/4731321"},
       {"name":null,"center":[21.088632,48.020812],"radiusM":142.3,"source":"osm","ref":"relation/9330714"},
-      {"name":null,"center":[21.099768,48.048275],"radiusM":217.2,"source":"osm","ref":"relation/4749994"},
+      {"name":null,"center":[21.099763,48.048284],"radiusM":217.2,"source":"osm","ref":"relation/4749994"},
       {"name":null,"center":[21.074277,48.041263],"radiusM":35.8,"source":"osm","ref":"relation/8328993"},
       {"name":null,"center":[21.075883,48.037583],"radiusM":51.1,"source":"osm","ref":"relation/4667152"},
-      {"name":null,"center":[21.099089,48.024012],"radiusM":63.6,"source":"osm","ref":"relation/4729281"}
+      {"name":null,"center":[21.099242,48.023936],"radiusM":60,"source":"osm","ref":"relation/4729281"},
+      {"name":null,"center":[21.053346,48.054763],"radiusM":39,"source":"osm","ref":"relation/4836124"}
     ],
     "gn-714742": [
-      {"name":"Felső-Tisza","center":[21.401228,48.022219],"radiusM":757.7,"source":"osm","ref":"relation/271573"},
-      {"name":null,"center":[21.40614,48.020354],"radiusM":344.9,"source":"osm","ref":"relation/13773408"},
+      {"name":"Felső-Tisza","center":[21.401224,48.022227],"radiusM":757.2,"source":"osm","ref":"relation/271573"},
+      {"name":null,"center":[21.406145,48.020344],"radiusM":345,"source":"osm","ref":"relation/13773408"},
       {"name":null,"center":[21.387241,48.037289],"radiusM":208,"source":"osm","ref":"relation/13827594"},
-      {"name":null,"center":[21.381311,48.030889],"radiusM":140.5,"source":"osm","ref":"relation/13773398"},
+      {"name":null,"center":[21.381448,48.030861],"radiusM":140.5,"source":"osm","ref":"relation/13773398"},
       {"name":null,"center":[21.361776,48.025487],"radiusM":156.6,"source":"osm","ref":"relation/13772131"},
       {"name":null,"center":[21.390645,48.010436],"radiusM":58.9,"source":"osm","ref":"relation/13773402"},
       {"name":null,"center":[21.398072,48.028178],"radiusM":92.2,"source":"osm","ref":"relation/13773405"},
@@ -1550,7 +1561,8 @@
       {"name":null,"center":[20.738173,47.623969],"radiusM":70,"source":"osm","ref":"way/228383192"},
       {"name":null,"center":[20.739427,47.621],"radiusM":47.7,"source":"osm","ref":"way/228386998"},
       {"name":null,"center":[20.735737,47.622077],"radiusM":53.2,"source":"osm","ref":"way/228383204"},
-      {"name":"Múzeum Park","center":[20.751894,47.623524],"radiusM":35.8,"source":"osm","ref":"relation/2972283"}
+      {"name":"Múzeum Park","center":[20.751894,47.623524],"radiusM":35.8,"source":"osm","ref":"relation/2972283"},
+      {"name":null,"center":[20.735954,47.623689],"radiusM":55,"source":"osm","ref":"way/221542424"}
     ],
     "gn-714774": [
       {"name":null,"center":[20.262183,46.995939],"radiusM":283.1,"source":"osm","ref":"relation/19654029"},
@@ -1594,7 +1606,7 @@
       {"name":null,"center":[21.185961,47.028978],"radiusM":71,"source":"osm","ref":"relation/17279940"},
       {"name":null,"center":[21.181057,47.012086],"radiusM":30.9,"source":"osm","ref":"relation/18800805"},
       {"name":null,"center":[21.198506,47.029243],"radiusM":86.6,"source":"osm","ref":"way/102295452"},
-      {"name":null,"center":[21.189916,47.02099],"radiusM":55.2,"source":"osm","ref":"way/1255367449"},
+      {"name":null,"center":[21.190018,47.021026],"radiusM":48.8,"source":"osm","ref":"way/1255367449"},
       {"name":null,"center":[21.175819,47.021805],"radiusM":32.7,"source":"osm","ref":"way/1149954886"}
     ],
     "gn-715466": [
@@ -1602,7 +1614,7 @@
       {"name":null,"center":[20.566795,46.852024],"radiusM":101.3,"source":"osm","ref":"relation/19798833"},
       {"name":null,"center":[20.553661,46.887174],"radiusM":38.8,"source":"osm","ref":"relation/10924997"},
       {"name":"Erzsébet liget","center":[20.536455,46.863048],"radiusM":124.3,"source":"osm","ref":"way/241035887"},
-      {"name":null,"center":[20.567506,46.865184],"radiusM":55.8,"source":"osm","ref":"way/1231971828"},
+      {"name":null,"center":[20.567611,46.865195],"radiusM":48.7,"source":"osm","ref":"way/1231971828"},
       {"name":null,"center":[20.524714,46.855202],"radiusM":36,"source":"osm","ref":"relation/13298988"},
       {"name":null,"center":[20.53187,46.852813],"radiusM":46.9,"source":"osm","ref":"way/990644655"},
       {"name":null,"center":[20.538881,46.867226],"radiusM":33.9,"source":"osm","ref":"way/551508618"},
@@ -1619,12 +1631,12 @@
       {"name":null,"center":[21.67214,48.398322],"radiusM":68.1,"source":"osm","ref":"relation/6123856"},
       {"name":null,"center":[21.668754,48.411436],"radiusM":39.1,"source":"osm","ref":"relation/6133864"},
       {"name":null,"center":[21.662839,48.383653],"radiusM":60,"source":"osm","ref":"relation/6106376"},
-      {"name":null,"center":[21.652571,48.380339],"radiusM":63.8,"source":"osm","ref":"relation/15864271"}
+      {"name":null,"center":[21.652571,48.380341],"radiusM":63.8,"source":"osm","ref":"relation/15864271"}
     ],
     "gn-715867": [
-      {"name":null,"center":[21.603063,48.328569],"radiusM":263.9,"source":"osm","ref":"relation/13936464"},
+      {"name":null,"center":[21.603055,48.328567],"radiusM":264.1,"source":"osm","ref":"relation/13936464"},
       {"name":null,"center":[21.548289,48.309208],"radiusM":54,"source":"osm","ref":"relation/16645079"},
-      {"name":null,"center":[21.569902,48.304758],"radiusM":87,"source":"osm","ref":"relation/13937301"},
+      {"name":null,"center":[21.569928,48.304876],"radiusM":83.8,"source":"osm","ref":"relation/13937301"},
       {"name":"Iskolakert","center":[21.56935,48.324481],"radiusM":74.9,"source":"osm","ref":"way/331544894"},
       {"name":"Várkert","center":[21.566738,48.315762],"radiusM":60.3,"source":"osm","ref":"way/331545464"},
       {"name":null,"center":[21.569513,48.316798],"radiusM":35.5,"source":"osm","ref":"way/332437195"},
@@ -1640,7 +1652,7 @@
     ],
     "gn-715924": [
       {"name":null,"center":[20.088028,46.372411],"radiusM":174.2,"source":"osm","ref":"relation/8096910"},
-      {"name":null,"center":[20.096368,46.381452],"radiusM":212,"source":"osm","ref":"way/228345763"},
+      {"name":null,"center":[20.095943,46.381459],"radiusM":211.3,"source":"osm","ref":"way/228345763"},
       {"name":null,"center":[20.070271,46.365734],"radiusM":78.8,"source":"osm","ref":"way/228349526"},
       {"name":null,"center":[20.097722,46.36849],"radiusM":88.9,"source":"osm","ref":"relation/8096903"},
       {"name":"Juharfás liget","center":[20.104742,46.36574],"radiusM":54.5,"source":"osm","ref":"way/246773865"},
@@ -1649,7 +1661,7 @@
       {"name":null,"center":[20.103096,46.363654],"radiusM":34.4,"source":"osm","ref":"way/416210346"}
     ],
     "gn-715945": [
-      {"name":null,"center":[20.722547,48.227502],"radiusM":137.5,"source":"osm","ref":"relation/2595866"},
+      {"name":null,"center":[20.722554,48.227493],"radiusM":137.6,"source":"osm","ref":"relation/2595866"},
       {"name":null,"center":[20.684578,48.227057],"radiusM":117.1,"source":"osm","ref":"relation/2595878"},
       {"name":null,"center":[20.720075,48.212882],"radiusM":83.8,"source":"osm","ref":"relation/2595856"},
       {"name":null,"center":[20.725449,48.210705],"radiusM":75.4,"source":"osm","ref":"relation/12254579"},
@@ -1657,16 +1669,17 @@
       {"name":null,"center":[20.696373,48.194593],"radiusM":38.2,"source":"osm","ref":"relation/7858590"},
       {"name":null,"center":[20.704872,48.2294],"radiusM":72.1,"source":"osm","ref":"way/1015050664"},
       {"name":null,"center":[20.705646,48.206657],"radiusM":72.5,"source":"osm","ref":"relation/7858696"},
-      {"name":null,"center":[20.714972,48.217694],"radiusM":40.9,"source":"osm","ref":"way/1562094916"}
+      {"name":null,"center":[20.714972,48.217694],"radiusM":40.9,"source":"osm","ref":"way/1562094916"},
+      {"name":null,"center":[20.701348,48.203624],"radiusM":31.3,"source":"osm","ref":"relation/7858587"}
     ],
     "gn-716197": [],
     "gn-716204": [
-      {"name":null,"center":[21.461508,48.106776],"radiusM":320.7,"source":"osm","ref":"relation/13816922"},
+      {"name":null,"center":[21.461627,48.10685],"radiusM":313.9,"source":"osm","ref":"relation/13816922"},
       {"name":"Felső-Berek","center":[21.444219,48.134538],"radiusM":339.5,"source":"osm","ref":"relation/6433625"},
-      {"name":null,"center":[21.43964,48.120431],"radiusM":191.4,"source":"osm","ref":"relation/13816899"},
-      {"name":null,"center":[21.48292,48.103005],"radiusM":62.7,"source":"osm","ref":"relation/15484568"},
-      {"name":"Alsó-Berek","center":[21.431733,48.115747],"radiusM":79.9,"source":"osm","ref":"relation/13816901"},
-      {"name":"Godolya","center":[21.442913,48.145473],"radiusM":76.1,"source":"osm","ref":"way/847449056"},
+      {"name":null,"center":[21.439753,48.120507],"radiusM":187.4,"source":"osm","ref":"relation/13816899"},
+      {"name":null,"center":[21.482834,48.103074],"radiusM":54.5,"source":"osm","ref":"relation/15484568"},
+      {"name":"Alsó-Berek","center":[21.431656,48.11566],"radiusM":74.2,"source":"osm","ref":"relation/13816901"},
+      {"name":"Godolya","center":[21.442912,48.145474],"radiusM":76.1,"source":"osm","ref":"way/847449056"},
       {"name":"Kálvária Templom parkja","center":[21.47608,48.120389],"radiusM":55.6,"source":"osm","ref":"relation/6447114"},
       {"name":null,"center":[21.494591,48.128797],"radiusM":61.1,"source":"osm","ref":"way/1105047971"},
       {"name":null,"center":[21.457687,48.126738],"radiusM":43.6,"source":"osm","ref":"relation/6433521"}
@@ -1686,8 +1699,8 @@
     "gn-716301": [
       {"name":null,"center":[21.138578,47.313154],"radiusM":189.2,"source":"osm","ref":"way/228354205"},
       {"name":null,"center":[21.09661,47.329079],"radiusM":83,"source":"osm","ref":"relation/15957710"},
-      {"name":null,"center":[21.137918,47.332246],"radiusM":34.8,"source":"osm","ref":"relation/15957680"},
-      {"name":null,"center":[21.124102,47.328808],"radiusM":65.2,"source":"osm","ref":"relation/15957682"},
+      {"name":null,"center":[21.137917,47.332246],"radiusM":34.8,"source":"osm","ref":"relation/15957680"},
+      {"name":null,"center":[21.123984,47.328794],"radiusM":56.3,"source":"osm","ref":"relation/15957682"},
       {"name":null,"center":[21.084182,47.322641],"radiusM":45.7,"source":"osm","ref":"way/228352315"},
       {"name":null,"center":[21.135897,47.33367],"radiusM":32.8,"source":"osm","ref":"relation/15957679"},
       {"name":"Főtéri Park","center":[21.118357,47.318301],"radiusM":31.1,"source":"osm","ref":"way/1082339552"}
@@ -1711,7 +1724,8 @@
       {"name":null,"center":[20.284006,48.211255],"radiusM":67.8,"source":"osm","ref":"relation/17944718"},
       {"name":null,"center":[20.277236,48.21517],"radiusM":47.9,"source":"osm","ref":"relation/17944769"},
       {"name":"Ifjúsági Park","center":[20.267013,48.223985],"radiusM":52.9,"source":"osm","ref":"way/548700834"},
-      {"name":null,"center":[20.274079,48.223073],"radiusM":70.5,"source":"osm","ref":"way/1250866868"}
+      {"name":null,"center":[20.274079,48.223073],"radiusM":70.5,"source":"osm","ref":"way/1250866868"},
+      {"name":"Ózd Városüzemeltető Intézmény levendulaültetvény","center":[20.276994,48.211894],"radiusM":91.8,"source":"osm","ref":"relation/17944771"}
     ],
     "gn-716736": [
       {"name":null,"center":[20.648234,46.576058],"radiusM":42.7,"source":"osm","ref":"relation/14266978"},
@@ -1772,10 +1786,10 @@
       {"name":null,"center":[21.136414,47.411063],"radiusM":218.8,"source":"osm","ref":"relation/15957771"},
       {"name":null,"center":[21.179851,47.400743],"radiusM":52.9,"source":"osm","ref":"relation/15957782"},
       {"name":null,"center":[21.170998,47.418956],"radiusM":70.5,"source":"osm","ref":"relation/15957791"},
-      {"name":null,"center":[21.193333,47.432321],"radiusM":54,"source":"osm","ref":"relation/15931447"},
-      {"name":null,"center":[21.144714,47.417395],"radiusM":63.5,"source":"osm","ref":"relation/15957772"},
+      {"name":null,"center":[21.193339,47.432322],"radiusM":54,"source":"osm","ref":"relation/15931447"},
+      {"name":null,"center":[21.144145,47.417472],"radiusM":60.1,"source":"osm","ref":"relation/15957772"},
       {"name":null,"center":[21.145835,47.423203],"radiusM":48.5,"source":"osm","ref":"relation/17055231"},
-      {"name":null,"center":[21.146385,47.419216],"radiusM":40.6,"source":"osm","ref":"relation/15957774"}
+      {"name":null,"center":[21.146323,47.419306],"radiusM":36,"source":"osm","ref":"relation/15957774"}
     ],
     "gn-717591": [
       {"name":"Pusztaszeri Tájvédelmi Körzet","center":[20.162957,46.512121],"radiusM":340.8,"source":"osm","ref":"relation/21919277"},
@@ -1816,7 +1830,7 @@
       {"name":"Borsodi-Mezőség Tájvédelmi Körzet","center":[20.888232,47.808763],"radiusM":372.5,"source":"osm","ref":"relation/22174373"}
     ],
     "gn-717669": [
-      {"name":null,"center":[21.039359,46.819221],"radiusM":197.9,"source":"osm","ref":"relation/8155850"},
+      {"name":null,"center":[21.039359,46.819222],"radiusM":197.9,"source":"osm","ref":"relation/8155850"},
       {"name":null,"center":[21.021526,46.807668],"radiusM":224.2,"source":"osm","ref":"relation/15429621"},
       {"name":"Városi liget","center":[21.035898,46.82468],"radiusM":86.5,"source":"osm","ref":"way/204264662"},
       {"name":null,"center":[21.034927,46.827982],"radiusM":64,"source":"osm","ref":"way/659998532"}
@@ -1856,7 +1870,7 @@
     ],
     "gn-718315": [
       {"name":null,"center":[20.786679,47.449472],"radiusM":440.2,"source":"osm","ref":"way/228345896"},
-      {"name":null,"center":[20.80249,47.415426],"radiusM":435.2,"source":"osm","ref":"way/833047863"},
+      {"name":null,"center":[20.801133,47.413533],"radiusM":297.7,"source":"osm","ref":"way/833047863"},
       {"name":null,"center":[20.811858,47.431916],"radiusM":169.6,"source":"osm","ref":"way/228357025"}
     ],
     "gn-718321": [
@@ -1879,7 +1893,7 @@
     ],
     "gn-718637": [
       {"name":null,"center":[21.488068,46.993431],"radiusM":339.3,"source":"osm","ref":"relation/15539221"},
-      {"name":null,"center":[21.496698,46.981245],"radiusM":53,"source":"osm","ref":"relation/15539209"},
+      {"name":null,"center":[21.49643,46.980118],"radiusM":51,"source":"osm","ref":"relation/15539209"},
       {"name":null,"center":[21.485101,47.009741],"radiusM":95.2,"source":"osm","ref":"way/1317177367"}
     ],
     "gn-718739": [
@@ -1888,7 +1902,7 @@
       {"name":null,"center":[22.107446,48.200286],"radiusM":184,"source":"osm","ref":"relation/2558616"},
       {"name":null,"center":[22.05825,48.235629],"radiusM":110.9,"source":"osm","ref":"relation/3365853"},
       {"name":null,"center":[22.068532,48.23192],"radiusM":81.7,"source":"osm","ref":"relation/3365855"},
-      {"name":null,"center":[22.071012,48.195574],"radiusM":128.7,"source":"osm","ref":"relation/2558615"},
+      {"name":null,"center":[22.071135,48.195572],"radiusM":120.3,"source":"osm","ref":"relation/2558615"},
       {"name":null,"center":[22.072136,48.23146],"radiusM":69.5,"source":"osm","ref":"relation/21061683"},
       {"name":null,"center":[22.082714,48.222973],"radiusM":31.6,"source":"osm","ref":"relation/18475612"},
       {"name":null,"center":[22.076611,48.208259],"radiusM":43.6,"source":"osm","ref":"relation/18479966"},
@@ -1899,7 +1913,7 @@
       {"name":null,"center":[20.743528,47.207337],"radiusM":98.8,"source":"osm","ref":"relation/16035897"},
       {"name":null,"center":[20.734347,47.228231],"radiusM":53.5,"source":"osm","ref":"relation/19991863"},
       {"name":null,"center":[20.797143,47.223432],"radiusM":81.3,"source":"osm","ref":"way/1038907177"},
-      {"name":"Erzsébetliget","center":[20.752567,47.222681],"radiusM":86.1,"source":"osm","ref":"way/107096586"},
+      {"name":"Erzsébetliget","center":[20.752718,47.222685],"radiusM":86.1,"source":"osm","ref":"way/107096586"},
       {"name":null,"center":[20.75501,47.218461],"radiusM":34.8,"source":"osm","ref":"way/132192021"}
     ],
     "gn-719252": [
@@ -1924,7 +1938,7 @@
     ],
     "gn-719404": [
       {"name":null,"center":[20.946986,47.298815],"radiusM":507,"source":"osm","ref":"relation/13831585"},
-      {"name":null,"center":[20.931215,47.336277],"radiusM":320.5,"source":"osm","ref":"relation/8177154"},
+      {"name":null,"center":[20.931192,47.336362],"radiusM":311.1,"source":"osm","ref":"relation/8177154"},
       {"name":null,"center":[20.906633,47.303775],"radiusM":38.5,"source":"osm","ref":"way/1023990905"},
       {"name":null,"center":[20.900658,47.321603],"radiusM":36.4,"source":"osm","ref":"relation/17407729"},
       {"name":null,"center":[20.924302,47.317012],"radiusM":37.2,"source":"osm","ref":"way/629096061"},
@@ -1942,7 +1956,7 @@
     ],
     "gn-719643": [
       {"name":null,"center":[20.201016,47.430496],"radiusM":208.1,"source":"osm","ref":"way/102272966"},
-      {"name":"Jubileum tér","center":[20.216741,47.458264],"radiusM":34.8,"source":"osm","ref":"way/820140768"}
+      {"name":"Jubileum tér","center":[20.21677,47.458263],"radiusM":34.8,"source":"osm","ref":"way/820140768"}
     ],
     "gn-719655": [],
     "gn-719806": [
@@ -1950,7 +1964,7 @@
     ],
     "gn-719843": [
       {"name":null,"center":[21.741432,47.380867],"radiusM":282.5,"source":"osm","ref":"relation/15822076"},
-      {"name":null,"center":[21.725039,47.388311],"radiusM":168.5,"source":"osm","ref":"relation/15821447"},
+      {"name":null,"center":[21.724938,47.388301],"radiusM":161.2,"source":"osm","ref":"relation/15821447"},
       {"name":null,"center":[21.763498,47.389802],"radiusM":131.1,"source":"osm","ref":"way/228357097"},
       {"name":null,"center":[21.702147,47.375295],"radiusM":144.3,"source":"osm","ref":"relation/12013845"},
       {"name":null,"center":[21.708607,47.402869],"radiusM":168.9,"source":"osm","ref":"way/228354787"},
@@ -1966,8 +1980,8 @@
       {"name":null,"center":[21.378542,47.462128],"radiusM":296.3,"source":"osm","ref":"relation/3289763"},
       {"name":"Hungarospa Hajdúszoboszló","center":[21.399883,47.450429],"radiusM":85.3,"source":"osm","ref":"relation/3289717"},
       {"name":null,"center":[21.402882,47.460471],"radiusM":53.7,"source":"osm","ref":"relation/3289768"},
-      {"name":null,"center":[21.372059,47.449138],"radiusM":50,"source":"osm","ref":"relation/3289767"},
-      {"name":null,"center":[21.374765,47.453441],"radiusM":72.9,"source":"osm","ref":"relation/3289765"},
+      {"name":null,"center":[21.372061,47.449136],"radiusM":50,"source":"osm","ref":"relation/3289767"},
+      {"name":null,"center":[21.374833,47.45345],"radiusM":69.7,"source":"osm","ref":"relation/3289765"},
       {"name":null,"center":[21.401089,47.455971],"radiusM":44.4,"source":"osm","ref":"relation/3289766"},
       {"name":"Városi Szabadidőpark","center":[21.40796,47.451445],"radiusM":50.7,"source":"osm","ref":"relation/3289715"},
       {"name":"Szent István park","center":[21.401887,47.449643],"radiusM":62,"source":"osm","ref":"way/326805719"},
@@ -1981,24 +1995,25 @@
     ],
     "gn-720284": [
       {"name":null,"center":[21.402077,47.841312],"radiusM":167.1,"source":"osm","ref":"relation/15608432"},
-      {"name":null,"center":[21.401022,47.83338],"radiusM":88.7,"source":"osm","ref":"relation/15629152"},
+      {"name":null,"center":[21.400946,47.833307],"radiusM":83,"source":"osm","ref":"relation/15629152"},
       {"name":null,"center":[21.423089,47.862425],"radiusM":138.3,"source":"osm","ref":"relation/15599457"},
       {"name":null,"center":[21.426744,47.829302],"radiusM":118.4,"source":"osm","ref":"relation/15651536"},
       {"name":null,"center":[21.437567,47.834939],"radiusM":56.4,"source":"osm","ref":"relation/15632177"},
       {"name":null,"center":[21.431834,47.831632],"radiusM":38.2,"source":"osm","ref":"relation/15632174"},
       {"name":"Liget","center":[21.442975,47.848469],"radiusM":48.1,"source":"osm","ref":"relation/18506372"},
       {"name":null,"center":[21.427674,47.872192],"radiusM":28.2,"source":"osm","ref":"relation/15599488"},
-      {"name":null,"center":[21.443751,47.870483],"radiusM":46.9,"source":"osm","ref":"relation/15599474"}
+      {"name":null,"center":[21.443751,47.870483],"radiusM":46.9,"source":"osm","ref":"relation/15599474"},
+      {"name":null,"center":[21.421248,47.856017],"radiusM":57.8,"source":"osm","ref":"relation/15599461"}
     ],
     "gn-720287": [
       {"name":null,"center":[21.656571,47.699833],"radiusM":33,"source":"osm","ref":"relation/21437775"},
       {"name":null,"center":[21.678046,47.686254],"radiusM":37.9,"source":"osm","ref":"way/1416262779"}
     ],
     "gn-720290": [
-      {"name":null,"center":[21.517644,47.807611],"radiusM":195.7,"source":"osm","ref":"relation/15658686"},
+      {"name":null,"center":[21.517517,47.807625],"radiusM":190.1,"source":"osm","ref":"relation/15658686"},
       {"name":null,"center":[21.486322,47.804936],"radiusM":203.1,"source":"osm","ref":"relation/15651494"},
       {"name":null,"center":[21.512926,47.825505],"radiusM":206.8,"source":"osm","ref":"relation/15633156"},
-      {"name":null,"center":[21.484177,47.822392],"radiusM":127.6,"source":"osm","ref":"relation/15632189"},
+      {"name":null,"center":[21.484099,47.822482],"radiusM":122.5,"source":"osm","ref":"relation/15632189"},
       {"name":null,"center":[21.50264,47.79844],"radiusM":135.9,"source":"osm","ref":"relation/15658593"},
       {"name":null,"center":[21.48954,47.807617],"radiusM":44.2,"source":"osm","ref":"relation/15632170"},
       {"name":null,"center":[21.497052,47.827926],"radiusM":62.7,"source":"osm","ref":"relation/15632186"},
@@ -2007,28 +2022,29 @@
       {"name":null,"center":[21.491053,47.796102],"radiusM":46.7,"source":"osm","ref":"way/1157663530"}
     ],
     "gn-720292": [
-      {"name":null,"center":[21.491698,47.679296],"radiusM":105.1,"source":"osm","ref":"relation/15655255"},
-      {"name":null,"center":[21.522082,47.667035],"radiusM":81.7,"source":"osm","ref":"way/1194730326"},
+      {"name":null,"center":[21.495845,47.682822],"radiusM":69.8,"source":"osm","ref":"relation/15655255"},
+      {"name":null,"center":[21.522082,47.667034],"radiusM":81.7,"source":"osm","ref":"way/1194730326"},
       {"name":null,"center":[21.52446,47.654403],"radiusM":35.5,"source":"osm","ref":"relation/15762368"},
-      {"name":null,"center":[21.483952,47.668165],"radiusM":44.7,"source":"osm","ref":"relation/15765744"},
-      {"name":null,"center":[21.52231,47.66532],"radiusM":34.9,"source":"osm","ref":"way/1194725770"},
+      {"name":null,"center":[21.521848,47.665342],"radiusM":40.3,"source":"osm","ref":"way/1194725770"},
       {"name":null,"center":[21.530236,47.646948],"radiusM":35.5,"source":"osm","ref":"way/1165321932"},
       {"name":null,"center":[21.489041,47.667362],"radiusM":34.7,"source":"osm","ref":"relation/15655274"},
       {"name":null,"center":[21.523089,47.66876],"radiusM":28.9,"source":"osm","ref":"way/208403664"},
       {"name":null,"center":[21.501011,47.683431],"radiusM":33.9,"source":"osm","ref":"way/1594712692"}
     ],
     "gn-720334": [
-      {"name":null,"center":[21.312712,46.629015],"radiusM":163.2,"source":"osm","ref":"relation/3287833"},
+      {"name":null,"center":[21.306298,46.629243],"radiusM":107.2,"source":"osm","ref":"relation/3287833"},
       {"name":null,"center":[21.28536,46.663323],"radiusM":148.9,"source":"osm","ref":"relation/18550809"},
       {"name":null,"center":[21.294964,46.668714],"radiusM":30.4,"source":"osm","ref":"relation/19450584"},
       {"name":"Szent Miklós park","center":[21.283608,46.644193],"radiusM":115.2,"source":"osm","ref":"way/155810390"},
       {"name":null,"center":[21.264851,46.655342],"radiusM":51.6,"source":"osm","ref":"relation/18550800"},
       {"name":null,"center":[21.282706,46.64187],"radiusM":105,"source":"osm","ref":"relation/3090396"},
       {"name":"Hotel Hőforrás és Üdülőpark","center":[21.295507,46.641854],"radiusM":74.8,"source":"osm","ref":"relation/8468071"},
-      {"name":"Göndöcs kert","center":[21.270872,46.649066],"radiusM":53.3,"source":"osm","ref":"way/761057706"}
+      {"name":"Göndöcs kert","center":[21.270872,46.649066],"radiusM":53.3,"source":"osm","ref":"way/761057706"},
+      {"name":null,"center":[21.295432,46.669809],"radiusM":53.1,"source":"osm","ref":"relation/19450595"},
+      {"name":null,"center":[21.292511,46.66446],"radiusM":38.5,"source":"osm","ref":"relation/18550808"}
     ],
     "gn-720364": [
-      {"name":null,"center":[20.820684,46.923103],"radiusM":134.3,"source":"osm","ref":"relation/19455491"},
+      {"name":null,"center":[20.820679,46.9231],"radiusM":134.6,"source":"osm","ref":"relation/19455491"},
       {"name":null,"center":[20.806721,46.943803],"radiusM":135.1,"source":"osm","ref":"way/228355511"},
       {"name":null,"center":[20.842719,46.941909],"radiusM":31.2,"source":"osm","ref":"relation/10749044"},
       {"name":null,"center":[20.845007,46.928031],"radiusM":91.7,"source":"osm","ref":"relation/8923208"},
@@ -2036,19 +2052,20 @@
       {"name":null,"center":[20.84722,46.940384],"radiusM":64.4,"source":"osm","ref":"relation/10793616"},
       {"name":null,"center":[20.842212,46.940921],"radiusM":77.9,"source":"osm","ref":"relation/18659124"},
       {"name":null,"center":[20.836515,46.922198],"radiusM":47.8,"source":"osm","ref":"relation/18659128"},
-      {"name":null,"center":[20.813831,46.939738],"radiusM":49.2,"source":"osm","ref":"relation/18659121"}
+      {"name":null,"center":[20.813831,46.939738],"radiusM":49.2,"source":"osm","ref":"relation/18659121"},
+      {"name":null,"center":[20.827011,46.950567],"radiusM":45.3,"source":"osm","ref":"way/1541020984"}
     ],
     "gn-720679": [
       {"name":null,"center":[21.190006,47.111019],"radiusM":230.1,"source":"osm","ref":"relation/18379185"},
       {"name":null,"center":[21.246327,47.08781],"radiusM":245.6,"source":"osm","ref":"relation/19702081"},
-      {"name":null,"center":[21.235082,47.094266],"radiusM":250.9,"source":"osm","ref":"way/102271980"},
-      {"name":null,"center":[21.247926,47.107039],"radiusM":133.8,"source":"osm","ref":"way/102274480"},
+      {"name":null,"center":[21.23506,47.094358],"radiusM":245.3,"source":"osm","ref":"way/102271980"},
+      {"name":null,"center":[21.247696,47.107027],"radiusM":129.2,"source":"osm","ref":"way/102274480"},
       {"name":null,"center":[21.19869,47.095199],"radiusM":165.2,"source":"osm","ref":"way/1347133473"},
       {"name":null,"center":[21.228439,47.110758],"radiusM":80.7,"source":"osm","ref":"way/1359341287"},
       {"name":null,"center":[21.215271,47.082182],"radiusM":125.7,"source":"osm","ref":"way/1387353273"},
-      {"name":null,"center":[21.201199,47.107172],"radiusM":96.6,"source":"osm","ref":"relation/20061560"},
       {"name":null,"center":[21.227876,47.091331],"radiusM":79.2,"source":"osm","ref":"way/1387373843"},
-      {"name":null,"center":[21.229436,47.093193],"radiusM":58.9,"source":"osm","ref":"way/1387373846"}
+      {"name":null,"center":[21.229436,47.093193],"radiusM":58.9,"source":"osm","ref":"way/1387373846"},
+      {"name":"Kastélypark Fürdő","center":[21.204669,47.095894],"radiusM":34.8,"source":"osm","ref":"way/278644201"}
     ],
     "gn-720687": [
       {"name":null,"center":[20.414079,47.763465],"radiusM":79.2,"source":"osm","ref":"relation/13642634"},
@@ -2098,11 +2115,11 @@
     "gn-721189": [
       {"name":null,"center":[21.223258,46.544819],"radiusM":146.6,"source":"osm","ref":"way/99703033"},
       {"name":null,"center":[21.24838,46.511242],"radiusM":43.6,"source":"osm","ref":"relation/12484557"},
-      {"name":null,"center":[21.24335,46.524961],"radiusM":76.3,"source":"osm","ref":"relation/8973062"}
+      {"name":null,"center":[21.243256,46.524912],"radiusM":70.2,"source":"osm","ref":"relation/8973062"}
     ],
     "gn-721208": [
       {"name":null,"center":[20.900825,47.641186],"radiusM":419.7,"source":"osm","ref":"relation/11536017"},
-      {"name":"Hortobágyi Nemzeti Park","center":[20.898402,47.613898],"radiusM":338.7,"source":"osm","ref":"relation/6503266"}
+      {"name":"Hortobágyi Nemzeti Park","center":[20.896954,47.616484],"radiusM":106.1,"source":"osm","ref":"relation/6503266"}
     ],
     "gn-721246": [
       {"name":null,"center":[20.757126,48.311551],"radiusM":266.8,"source":"osm","ref":"relation/2595858"},
@@ -2120,7 +2137,7 @@
     ],
     "gn-721428": [
       {"name":"Bihari-sík Tájvédelmi Körzet","center":[21.591508,47.335965],"radiusM":629.9,"source":"osm","ref":"relation/22268059"},
-      {"name":null,"center":[21.543775,47.335792],"radiusM":312.6,"source":"osm","ref":"way/228357086"},
+      {"name":null,"center":[21.543777,47.335791],"radiusM":312.5,"source":"osm","ref":"way/228357086"},
       {"name":null,"center":[21.54077,47.361631],"radiusM":177.6,"source":"osm","ref":"way/228351815"},
       {"name":null,"center":[21.58231,47.367464],"radiusM":205.4,"source":"osm","ref":"way/228349559"},
       {"name":null,"center":[21.575136,47.361309],"radiusM":50.2,"source":"osm","ref":"way/284008259"},
@@ -2174,7 +2191,7 @@
       {"name":null,"center":[21.001877,46.283384],"radiusM":36.5,"source":"osm","ref":"relation/9046039"},
       {"name":null,"center":[21.045276,46.29776],"radiusM":31.7,"source":"osm","ref":"relation/9046025"},
       {"name":null,"center":[21.016903,46.277142],"radiusM":62.7,"source":"osm","ref":"relation/9046020"},
-      {"name":null,"center":[21.018179,46.30344],"radiusM":56.2,"source":"osm","ref":"relation/9046015"},
+      {"name":null,"center":[21.018096,46.303506],"radiusM":48.9,"source":"osm","ref":"relation/9046015"},
       {"name":null,"center":[21.021251,46.285388],"radiusM":38.8,"source":"osm","ref":"way/587648626"}
     ],
     "gn-722636": [
@@ -2186,11 +2203,12 @@
       {"name":"Veres Péter Emlékpark","center":[21.329487,47.614609],"radiusM":86,"source":"osm","ref":"way/367491842"},
       {"name":null,"center":[21.323063,47.605554],"radiusM":72.5,"source":"osm","ref":"relation/15920838"},
       {"name":null,"center":[21.352517,47.635139],"radiusM":49,"source":"osm","ref":"relation/15861457"},
-      {"name":null,"center":[21.371104,47.599988],"radiusM":57.7,"source":"osm","ref":"relation/15876052"}
+      {"name":null,"center":[21.371104,47.599988],"radiusM":57.7,"source":"osm","ref":"relation/15876052"},
+      {"name":null,"center":[21.343484,47.626032],"radiusM":49.3,"source":"osm","ref":"way/838937796"}
     ],
     "gn-722650": [],
     "gn-722766": [
-      {"name":"Hevesi Füves Puszták Tájvédelmi Körzet","center":[20.377581,47.628],"radiusM":410.9,"source":"osm","ref":"relation/3587466"},
+      {"name":"Hevesi Füves Puszták Tájvédelmi Körzet","center":[20.377587,47.628012],"radiusM":410.9,"source":"osm","ref":"relation/3587466"},
       {"name":null,"center":[20.383256,47.619608],"radiusM":301.4,"source":"osm","ref":"relation/2555872"}
     ],
     "gn-722882": [],
@@ -2202,13 +2220,14 @@
     "gn-7284899": [
       {"name":null,"center":[20.209133,46.314913],"radiusM":295.3,"source":"osm","ref":"relation/15704000"},
       {"name":null,"center":[20.234393,46.318622],"radiusM":69.8,"source":"osm","ref":"relation/18063191"},
-      {"name":null,"center":[20.228424,46.355396],"radiusM":178.9,"source":"osm","ref":"relation/11515436"},
+      {"name":null,"center":[20.228453,46.355409],"radiusM":179.1,"source":"osm","ref":"relation/11515436"},
       {"name":null,"center":[20.220352,46.318522],"radiusM":31.3,"source":"osm","ref":"relation/18655624"},
       {"name":null,"center":[20.191318,46.349604],"radiusM":34.1,"source":"osm","ref":"relation/11634325"},
       {"name":null,"center":[20.183028,46.326952],"radiusM":97.8,"source":"osm","ref":"relation/17814380"},
       {"name":null,"center":[20.19527,46.322318],"radiusM":108.9,"source":"osm","ref":"relation/12377897"},
       {"name":null,"center":[20.194806,46.356847],"radiusM":34.6,"source":"osm","ref":"relation/1465183"},
-      {"name":null,"center":[20.209121,46.356395],"radiusM":45.6,"source":"osm","ref":"relation/11578827"}
+      {"name":null,"center":[20.209121,46.356395],"radiusM":45.6,"source":"osm","ref":"relation/11578827"},
+      {"name":null,"center":[20.176358,46.339374],"radiusM":29.3,"source":"osm","ref":"relation/1461155"}
     ],
     "gn-7284912": [
       {"name":"Gödöllői Tájvédelmi Körzet","center":[19.288615,47.580251],"radiusM":108,"source":"osm","ref":"relation/3425724"},
@@ -2224,14 +2243,13 @@
       {"name":null,"center":[20.813489,48.081505],"radiusM":185.1,"source":"osm","ref":"relation/3914305"},
       {"name":null,"center":[20.819901,48.086987],"radiusM":67.9,"source":"osm","ref":"relation/3914306"},
       {"name":null,"center":[20.830802,48.079197],"radiusM":86.1,"source":"osm","ref":"way/791517491"},
-      {"name":null,"center":[20.820575,48.098576],"radiusM":43.2,"source":"osm","ref":"relation/16119717"},
-      {"name":"Kálvária","center":[20.78398,48.095708],"radiusM":53.7,"source":"osm","ref":"way/277544544"}
+      {"name":null,"center":[20.820575,48.098576],"radiusM":43.2,"source":"osm","ref":"relation/16119717"}
     ],
     "gyor": [
       {"name":null,"center":[17.667584,47.69301],"radiusM":120,"source":"osm","ref":"relation/1686022"},
       {"name":null,"center":[17.608595,47.69919],"radiusM":150.3,"source":"osm","ref":"way/122826730"},
       {"name":null,"center":[17.658495,47.707381],"radiusM":194.7,"source":"osm","ref":"relation/1681420"},
-      {"name":"Kishosszúvölgy","center":[17.605755,47.674837],"radiusM":114,"source":"osm","ref":"relation/1678471"},
+      {"name":"Kishosszúvölgy","center":[17.606096,47.674853],"radiusM":110.8,"source":"osm","ref":"relation/1678471"},
       {"name":null,"center":[17.63824,47.662034],"radiusM":49.2,"source":"osm","ref":"relation/1719116"},
       {"name":null,"center":[17.623001,47.670676],"radiusM":45.6,"source":"osm","ref":"relation/11997458"},
       {"name":null,"center":[17.62676,47.689289],"radiusM":50.2,"source":"osm","ref":"relation/7523922"},
@@ -2253,7 +2271,7 @@
     ],
     "kaposvar": [
       {"name":null,"center":[17.782783,46.382184],"radiusM":149.2,"source":"osm","ref":"way/534309212"},
-      {"name":"Városliget","center":[17.777161,46.360762],"radiusM":59.8,"source":"osm","ref":"relation/6055035"},
+      {"name":"Városliget","center":[17.777162,46.360761],"radiusM":59.8,"source":"osm","ref":"relation/6055035"},
       {"name":null,"center":[17.782163,46.384991],"radiusM":102.9,"source":"osm","ref":"way/806249330"},
       {"name":null,"center":[17.768881,46.361884],"radiusM":74,"source":"osm","ref":"relation/7445909"},
       {"name":null,"center":[17.781837,46.344667],"radiusM":46.6,"source":"osm","ref":"relation/2926323"},
@@ -2284,7 +2302,8 @@
       {"name":null,"center":[20.750012,48.108845],"radiusM":79.9,"source":"osm","ref":"way/842102323"},
       {"name":null,"center":[20.786847,48.095332],"radiusM":68.5,"source":"osm","ref":"way/118309915"},
       {"name":"Európa liget","center":[20.78102,48.085467],"radiusM":84.3,"source":"osm","ref":"way/748820522"},
-      {"name":null,"center":[20.769888,48.075671],"radiusM":68,"source":"osm","ref":"way/120795551"}
+      {"name":null,"center":[20.769888,48.075671],"radiusM":68,"source":"osm","ref":"way/120795551"},
+      {"name":null,"center":[20.766844,48.1062],"radiusM":33.8,"source":"osm","ref":"way/147519816"}
     ],
     "nagykanizsa": [
       {"name":null,"center":[16.974962,46.469458],"radiusM":143.3,"source":"osm","ref":"relation/3025828"},
@@ -2308,7 +2327,7 @@
       {"name":"Petőfi tér","center":[21.704953,47.949319],"radiusM":36.6,"source":"osm","ref":"way/300492140"},
       {"name":null,"center":[21.711585,47.968191],"radiusM":38.2,"source":"osm","ref":"way/334863518"},
       {"name":"Egyetemi park","center":[21.71442,47.973297],"radiusM":34.2,"source":"osm","ref":"way/334328593"},
-      {"name":null,"center":[21.69116,47.964824],"radiusM":43.5,"source":"osm","ref":"way/398688431"}
+      {"name":null,"center":[21.691254,47.964875],"radiusM":37,"source":"osm","ref":"way/398688431"}
     ],
     "pecs": [
       {"name":null,"center":[18.246911,46.058239],"radiusM":199.4,"source":"osm","ref":"relation/3975915"},
@@ -2356,7 +2375,7 @@
       {"name":null,"center":[18.386301,47.175645],"radiusM":231.3,"source":"osm","ref":"relation/3796754"},
       {"name":"Királyok parkja","center":[18.398343,47.187398],"radiusM":72.6,"source":"osm","ref":"relation/2717524"},
       {"name":"Alsóvárosi pihenőpark","center":[18.395676,47.179594],"radiusM":195.1,"source":"osm","ref":"way/1292845221"},
-      {"name":null,"center":[18.404838,47.175538],"radiusM":85.6,"source":"osm","ref":"relation/3826188"},
+      {"name":null,"center":[18.404938,47.175613],"radiusM":81.8,"source":"osm","ref":"relation/3826188"},
       {"name":null,"center":[18.415272,47.173847],"radiusM":72.6,"source":"osm","ref":"relation/3814480"},
       {"name":null,"center":[18.397987,47.20414],"radiusM":73.3,"source":"osm","ref":"relation/3842896"},
       {"name":null,"center":[18.399232,47.170467],"radiusM":74.9,"source":"osm","ref":"relation/11224137"},
@@ -2384,9 +2403,9 @@
       {"name":null,"center":[20.212816,47.185137],"radiusM":137.5,"source":"osm","ref":"way/228383883"},
       {"name":null,"center":[20.20468,47.179319],"radiusM":46.4,"source":"osm","ref":"relation/21445645"},
       {"name":null,"center":[20.202194,47.160248],"radiusM":44.9,"source":"osm","ref":"relation/8848983"},
-      {"name":null,"center":[20.217248,47.168421],"radiusM":58.7,"source":"osm","ref":"relation/8496340"},
       {"name":"RepTár Szolnoki Repülőmúzeum","center":[20.180427,47.16684],"radiusM":41.7,"source":"osm","ref":"way/440627108"},
-      {"name":"Holt-Tiszai Vízisport Telep","center":[20.215719,47.161435],"radiusM":59.9,"source":"osm","ref":"relation/4636100"}
+      {"name":"Holt-Tiszai Vízisport Telep","center":[20.215719,47.161435],"radiusM":59.9,"source":"osm","ref":"relation/4636100"},
+      {"name":null,"center":[20.199744,47.179114],"radiusM":38.3,"source":"osm","ref":"way/1209194332"}
     ],
     "szombathely": [
       {"name":null,"center":[16.612132,47.211674],"radiusM":116.6,"source":"osm","ref":"relation/4618054"},
@@ -2425,7 +2444,7 @@
       {"name":null,"center":[17.906111,47.091401],"radiusM":33,"source":"osm","ref":"way/166009962"}
     ],
     "zalaegerszeg": [
-      {"name":null,"center":[16.870107,46.834533],"radiusM":171.8,"source":"osm","ref":"relation/3036721"},
+      {"name":null,"center":[16.870066,46.834395],"radiusM":171.3,"source":"osm","ref":"relation/3036721"},
       {"name":null,"center":[16.822318,46.854077],"radiusM":112.8,"source":"osm","ref":"relation/18689607"},
       {"name":"Parkerdő","center":[16.858565,46.846523],"radiusM":125.5,"source":"osm","ref":"relation/16412870"},
       {"name":null,"center":[16.867163,46.846641],"radiusM":123.2,"source":"osm","ref":"relation/2283611"},

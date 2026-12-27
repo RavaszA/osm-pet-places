@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "NO",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -16,15 +16,14 @@
       {"name":null,"center":[10.359895,63.417663],"radiusM":42.6,"source":"osm","ref":"relation/1441676"}
     ],
     "gn-3133895": [
-      {"name":"Prestvatn landskapsvernområde","center":[18.933353,69.657142],"radiusM":56.2,"source":"osm","ref":"way/230773374"},
       {"name":"Charlottenlund friluftsområde","center":[18.948431,69.664788],"radiusM":53.9,"source":"osm","ref":"way/36894269"},
       {"name":"Holt Økopark","center":[18.908789,69.651521],"radiusM":38.5,"source":"osm","ref":"relation/19353164"},
       {"name":null,"center":[18.914545,69.649315],"radiusM":33.2,"source":"osm","ref":"relation/16251342"}
     ],
     "gn-3133904": [],
     "gn-3134331": [
-      {"name":"Presterødkilen naturreservat","center":[10.434391,59.262125],"radiusM":343.1,"source":"osm","ref":"way/38899981"},
-      {"name":"Ilene naturreservat","center":[10.380324,59.274012],"radiusM":384.7,"source":"osm","ref":"way/463274195"},
+      {"name":"Presterødkilen naturreservat","center":[10.431235,59.272088],"radiusM":79.4,"source":"osm","ref":"way/38899981"},
+      {"name":"Ilene naturreservat","center":[10.372898,59.276972],"radiusM":116,"source":"osm","ref":"way/463274195"},
       {"name":"Tønsberg Messe og Idrettspark","center":[10.410778,59.282489],"radiusM":52.8,"source":"osm","ref":"way/546241159"},
       {"name":"Slottsfjellet","center":[10.403349,59.271495],"radiusM":77.7,"source":"osm","ref":"way/482575513"},
       {"name":null,"center":[10.404195,59.273726],"radiusM":63.7,"source":"osm","ref":"way/482586528"},
@@ -43,7 +42,7 @@
     ],
     "gn-3136765": [
       {"name":null,"center":[10.928633,63.459567],"radiusM":179.2,"source":"osm","ref":"way/346719449"},
-      {"name":"Vikanbukta fuglefredningsområde","center":[10.878299,63.473965],"radiusM":117.5,"source":"osm","ref":"way/994952740"},
+      {"name":"Vikanbukta fuglefredningsområde","center":[10.88049,63.479311],"radiusM":28.4,"source":"osm","ref":"way/994952740"},
       {"name":null,"center":[10.928108,63.464149],"radiusM":89.3,"source":"osm","ref":"way/391284386"},
       {"name":null,"center":[10.94698,63.456449],"radiusM":50.1,"source":"osm","ref":"way/391284414"},
       {"name":null,"center":[10.939827,63.459726],"radiusM":137.2,"source":"osm","ref":"way/391284382"},
@@ -54,14 +53,14 @@
       {"name":null,"center":[10.922071,63.456662],"radiusM":62.7,"source":"osm","ref":"way/346720730"}
     ],
     "gn-3137115": [
-      {"name":null,"center":[5.700222,58.9849],"radiusM":65.8,"source":"osm","ref":"way/32151069"},
+      {"name":null,"center":[5.700227,58.984899],"radiusM":65.8,"source":"osm","ref":"way/32151069"},
       {"name":"Lassabanene","center":[5.691781,58.958789],"radiusM":74.6,"source":"osm","ref":"way/33840230"},
-      {"name":"Litle Marøy naturreservat","center":[5.785591,58.967122],"radiusM":109.5,"source":"osm","ref":"way/187784854"},
+      {"name":"Litle Marøy naturreservat","center":[5.785705,58.96698],"radiusM":39.7,"source":"osm","ref":"way/187784854"},
       {"name":null,"center":[5.719541,58.95042],"radiusM":71,"source":"osm","ref":"way/32913979"},
       {"name":null,"center":[5.681266,58.961103],"radiusM":60.6,"source":"osm","ref":"way/983735142"},
       {"name":null,"center":[5.727454,58.947699],"radiusM":61.6,"source":"osm","ref":"way/41836780"},
       {"name":null,"center":[5.690756,58.9852],"radiusM":39.7,"source":"osm","ref":"way/983222521"},
-      {"name":null,"center":[5.710549,58.997671],"radiusM":46.9,"source":"osm","ref":"way/32481889"},
+      {"name":null,"center":[5.71055,58.997678],"radiusM":46.9,"source":"osm","ref":"way/32481889"},
       {"name":null,"center":[5.684334,58.966682],"radiusM":50.8,"source":"osm","ref":"way/97291162"},
       {"name":null,"center":[5.682455,58.966502],"radiusM":58.3,"source":"osm","ref":"way/97291194"}
     ],
@@ -78,7 +77,7 @@
       {"name":null,"center":[5.638996,58.888693],"radiusM":49.3,"source":"osm","ref":"way/1523058647"}
     ],
     "gn-3139075": [
-      {"name":"Børsesjø naturreservat","center":[9.623367,59.221622],"radiusM":109.1,"source":"osm","ref":"way/425512253"},
+      {"name":"Børsesjø naturreservat","center":[9.623363,59.221621],"radiusM":109.4,"source":"osm","ref":"way/425512253"},
       {"name":"Lundedalen","center":[9.597782,59.209237],"radiusM":47.8,"source":"osm","ref":"relation/7924345"},
       {"name":"Stevneplassen","center":[9.588144,59.213669],"radiusM":52.8,"source":"osm","ref":"way/26735884"},
       {"name":null,"center":[9.607902,59.192322],"radiusM":55.6,"source":"osm","ref":"way/108833331"},
@@ -119,21 +118,20 @@
       {"name":null,"center":[9.668056,59.140897],"radiusM":70.3,"source":"osm","ref":"way/128191110"},
       {"name":null,"center":[9.627379,59.136029],"radiusM":33.5,"source":"osm","ref":"way/546028451"},
       {"name":null,"center":[9.664323,59.141289],"radiusM":33.8,"source":"osm","ref":"way/128191876"},
-      {"name":"Frednesøya","center":[9.632322,59.133394],"radiusM":32.2,"source":"osm","ref":"way/546023677"},
       {"name":null,"center":[9.64159,59.134858],"radiusM":35.1,"source":"osm","ref":"way/88824061"},
       {"name":"Linnajordet","center":[9.657396,59.150979],"radiusM":32.5,"source":"osm","ref":"way/546031106"}
     ],
     "gn-3143244": [
-      {"name":"Østensjøvannet naturreservat","center":[10.829506,59.889301],"radiusM":54.2,"source":"osm","ref":"relation/13363590"},
-      {"name":"Malmøya og Malmøykalven naturreservat","center":[10.749615,59.866532],"radiusM":106.1,"source":"osm","ref":"way/995999041"},
+      {"name":"Malmøya og Malmøykalven naturreservat","center":[10.743455,59.863507],"radiusM":68.7,"source":"osm","ref":"way/995999041"},
       {"name":"Ekebergsletta","center":[10.781699,59.893439],"radiusM":129.4,"source":"osm","ref":"relation/15951742"},
-      {"name":"Gressholmen-Rambergøya naturreservat","center":[10.719912,59.882331],"radiusM":102.2,"source":"osm","ref":"relation/13363588"},
+      {"name":"Gressholmen-Rambergøya naturreservat","center":[10.716074,59.879308],"radiusM":35.7,"source":"osm","ref":"relation/13363588"},
       {"name":"Frognerparken","center":[10.702194,59.928757],"radiusM":155.9,"source":"osm","ref":"way/4334023"},
       {"name":"Slottsparken","center":[10.728318,59.916885],"radiusM":47.6,"source":"osm","ref":"way/89545556"},
       {"name":"Tøyenparken","center":[10.77713,59.917945],"radiusM":81.6,"source":"osm","ref":"way/4870612"},
-      {"name":"Koksabukta naturreservat","center":[10.603063,59.887339],"radiusM":122.7,"source":"osm","ref":"relation/13364593"},
       {"name":null,"center":[10.621208,59.939842],"radiusM":94.6,"source":"osm","ref":"way/521769893"},
-      {"name":"Nansenparken","center":[10.616198,59.896268],"radiusM":74.8,"source":"osm","ref":"way/129487913"}
+      {"name":"Nansenparken","center":[10.616212,59.896268],"radiusM":74.9,"source":"osm","ref":"way/129487913"},
+      {"name":"Botanisk hage","center":[10.769003,59.918291],"radiusM":75.5,"source":"osm","ref":"way/4045303"},
+      {"name":null,"center":[10.802535,59.92199],"radiusM":119.7,"source":"osm","ref":"way/104046895"}
     ],
     "gn-3144631": [
       {"name":"Høyt & Lavt Bergen","center":[5.376435,60.29965],"radiusM":51.3,"source":"osm","ref":"way/395158375"},
@@ -148,7 +146,7 @@
       {"name":null,"center":[10.616172,59.432933],"radiusM":50,"source":"osm","ref":"way/485211310"},
       {"name":null,"center":[10.66848,59.424196],"radiusM":50.9,"source":"osm","ref":"way/1217635987"},
       {"name":null,"center":[10.673303,59.422396],"radiusM":55.2,"source":"osm","ref":"way/1225185866"},
-      {"name":null,"center":[10.652645,59.444831],"radiusM":49.3,"source":"osm","ref":"way/498985104"},
+      {"name":null,"center":[10.652535,59.444906],"radiusM":44.1,"source":"osm","ref":"way/498985104"},
       {"name":null,"center":[10.648505,59.449739],"radiusM":35,"source":"osm","ref":"way/517083728"},
       {"name":null,"center":[10.622823,59.425505],"radiusM":28.8,"source":"osm","ref":"way/607137803"}
     ],
@@ -186,9 +184,7 @@
       {"name":"Strandpromenaden","center":[10.455457,61.111824],"radiusM":47.1,"source":"osm","ref":"way/226777646"}
     ],
     "gn-3147698": [
-      {"name":"Eidsbotn fuglefredningsområde","center":[11.268846,63.733868],"radiusM":516,"source":"osm","ref":"way/994952746"},
-      {"name":"Tynesfjæra fuglefredningsområde","center":[11.333194,63.765185],"radiusM":366.1,"source":"osm","ref":"way/994952803"},
-      {"name":null,"center":[11.278377,63.742261],"radiusM":64.8,"source":"osm","ref":"way/211350468"},
+      {"name":null,"center":[11.278416,63.742248],"radiusM":63.4,"source":"osm","ref":"way/211350468"},
       {"name":null,"center":[11.293707,63.743381],"radiusM":29.2,"source":"osm","ref":"way/608446284"}
     ],
     "gn-3148129": [
@@ -204,19 +200,18 @@
       {"name":null,"center":[10.022248,59.063995],"radiusM":38.1,"source":"osm","ref":"way/1082756210"}
     ],
     "gn-3149312": [
-      {"name":"Fugløya naturreservat","center":[7.768243,63.094951],"radiusM":225.2,"source":"osm","ref":"way/691021894"},
+      {"name":"Fugløya naturreservat","center":[7.769366,63.094498],"radiusM":34.8,"source":"osm","ref":"way/691021894"},
       {"name":"Lunden","center":[7.749187,63.108883],"radiusM":32.3,"source":"osm","ref":"way/762471473"},
       {"name":null,"center":[7.732901,63.10521],"radiusM":35.3,"source":"osm","ref":"way/1077945893"},
       {"name":null,"center":[7.735668,63.105448],"radiusM":38.5,"source":"osm","ref":"way/1077945894"},
       {"name":null,"center":[7.753519,63.117095],"radiusM":29.8,"source":"osm","ref":"way/776573389"}
     ],
     "gn-3149318": [
-      {"name":"Kristiansand kommuneskog dyrelivsfredning","center":[7.966402,58.161317],"radiusM":93.4,"source":"osm","ref":"way/996720055"},
-      {"name":null,"center":[7.997242,58.142366],"radiusM":32.5,"source":"osm","ref":"relation/16383192"},
+      {"name":"Kristiansand kommuneskog dyrelivsfredning","center":[7.966984,58.161338],"radiusM":78.3,"source":"osm","ref":"way/996720055"},
       {"name":null,"center":[8.007509,58.160218],"radiusM":48.5,"source":"osm","ref":"way/295737840"},
       {"name":null,"center":[8.002079,58.158719],"radiusM":33,"source":"osm","ref":"way/146809084"},
       {"name":null,"center":[8.010521,58.152915],"radiusM":43.8,"source":"osm","ref":"way/175455451"},
-      {"name":"Tangenparken","center":[8.011368,58.143776],"radiusM":42.6,"source":"osm","ref":"way/146805193"},
+      {"name":"Tangenparken","center":[8.011323,58.143827],"radiusM":39.9,"source":"osm","ref":"way/146805193"},
       {"name":null,"center":[7.995761,58.146773],"radiusM":30.6,"source":"osm","ref":"relation/16383193"},
       {"name":"Wergelandsparken","center":[7.995488,58.146636],"radiusM":29.7,"source":"osm","ref":"way/172426984"}
     ],
@@ -226,17 +221,16 @@
     "gn-3151770": [
       {"name":"Borre Golfbane","center":[10.456228,59.397957],"radiusM":89,"source":"osm","ref":"way/228392326"},
       {"name":"Lystlunden","center":[10.487676,59.417137],"radiusM":46.5,"source":"osm","ref":"way/61950492"},
-      {"name":"Vealøs naturreservat","center":[10.494802,59.439169],"radiusM":55,"source":"osm","ref":"way/463274226"},
       {"name":null,"center":[10.448111,59.401208],"radiusM":33.8,"source":"osm","ref":"way/228394523"},
-      {"name":null,"center":[10.480212,59.396725],"radiusM":66,"source":"osm","ref":"way/563383681"},
-      {"name":null,"center":[10.493682,59.426657],"radiusM":45.6,"source":"osm","ref":"way/571938867"},
-      {"name":null,"center":[10.488824,59.423486],"radiusM":31.9,"source":"osm","ref":"relation/12861188"},
-      {"name":"Bueskjær biotopvernområde","center":[10.460937,59.435161],"radiusM":60.3,"source":"osm","ref":"way/463274210"},
-      {"name":null,"center":[10.496372,59.433728],"radiusM":31.3,"source":"osm","ref":"way/581927465"},
-      {"name":null,"center":[10.480377,59.398609],"radiusM":29.7,"source":"osm","ref":"way/586103969"}
+      {"name":null,"center":[10.480136,59.396769],"radiusM":61.4,"source":"osm","ref":"way/563383681"},
+      {"name":null,"center":[10.49364,59.426635],"radiusM":43.2,"source":"osm","ref":"way/571938867"},
+      {"name":null,"center":[10.488847,59.423493],"radiusM":31.3,"source":"osm","ref":"relation/12861188"},
+      {"name":null,"center":[10.480375,59.398609],"radiusM":29.6,"source":"osm","ref":"way/586103969"},
+      {"name":null,"center":[10.454467,59.432709],"radiusM":28.2,"source":"osm","ref":"way/567757838"},
+      {"name":null,"center":[10.491651,59.426844],"radiusM":29.4,"source":"osm","ref":"way/571938868"}
     ],
     "gn-3153623": [
-      {"name":null,"center":[5.256254,59.429584],"radiusM":94.5,"source":"osm","ref":"way/1210243689"},
+      {"name":null,"center":[5.256365,59.429576],"radiusM":92.3,"source":"osm","ref":"way/1210243689"},
       {"name":null,"center":[5.240215,59.396149],"radiusM":31,"source":"osm","ref":"way/760219017"},
       {"name":null,"center":[5.243636,59.395586],"radiusM":29.2,"source":"osm","ref":"way/760235303"},
       {"name":null,"center":[5.243428,59.397961],"radiusM":28.9,"source":"osm","ref":"way/760240147"}
@@ -245,7 +239,7 @@
       {"name":null,"center":[16.534474,68.802756],"radiusM":28.6,"source":"osm","ref":"way/113084466"}
     ],
     "gn-3154084": [
-      {"name":"Åkersvika naturreservat","center":[11.113024,60.80474],"radiusM":54.2,"source":"osm","ref":"relation/13361107"},
+      {"name":"Åkersvika naturreservat","center":[11.113206,60.804935],"radiusM":44.3,"source":"osm","ref":"relation/13361107"},
       {"name":"Ankerskogen","center":[11.069627,60.804318],"radiusM":55.8,"source":"osm","ref":"way/44330923"},
       {"name":"Tiger'n","center":[11.080814,60.801119],"radiusM":48.3,"source":"osm","ref":"way/90205698"},
       {"name":"Hamar park","center":[11.083565,60.794433],"radiusM":35.6,"source":"osm","ref":"way/38099599"},
@@ -254,11 +248,10 @@
       {"name":null,"center":[11.025515,60.799518],"radiusM":50.4,"source":"osm","ref":"relation/7034498"},
       {"name":null,"center":[11.091695,60.788077],"radiusM":31.3,"source":"osm","ref":"way/983403448"},
       {"name":"Kubakken","center":[11.049796,60.811303],"radiusM":40.4,"source":"osm","ref":"way/64045484"},
-      {"name":"Museumsparken (way/98811690)","center":[11.036285,60.792136],"radiusM":30.5,"source":"osm","ref":"way/98811690"}
+      {"name":"Museumsparken","center":[11.036285,60.792136],"radiusM":30.5,"source":"osm","ref":"way/98811690"}
     ],
     "gn-3154209": [
       {"name":"Rødsparken","center":[11.366265,59.121593],"radiusM":88.1,"source":"osm","ref":"way/4481448"},
-      {"name":"Kuskjæra biotopvernområde","center":[11.365445,59.107518],"radiusM":62.3,"source":"osm","ref":"way/843486588"},
       {"name":"Rødsberget","center":[11.379671,59.124036],"radiusM":46.8,"source":"osm","ref":"way/4491590"},
       {"name":null,"center":[11.41121,59.115668],"radiusM":48.6,"source":"osm","ref":"way/544597333"},
       {"name":null,"center":[11.401639,59.12068],"radiusM":32.3,"source":"osm","ref":"way/551499465"},
@@ -266,9 +259,7 @@
       {"name":null,"center":[11.353589,59.127249],"radiusM":39,"source":"osm","ref":"way/4890087"},
       {"name":null,"center":[11.401933,59.119477],"radiusM":29.9,"source":"osm","ref":"way/643660178"}
     ],
-    "gn-3155041": [
-      {"name":"Breivigskjæret naturreservat","center":[8.606956,58.333332],"radiusM":58.1,"source":"osm","ref":"way/425126934"}
-    ],
+    "gn-3155041": [],
     "gn-3155573": [
       {"name":null,"center":[10.703639,60.785885],"radiusM":39,"source":"osm","ref":"way/472643103"},
       {"name":"Gjøvik gård","center":[10.69298,60.793528],"radiusM":48.5,"source":"osm","ref":"relation/16406319"}
@@ -290,12 +281,12 @@
       {"name":"Haukåsløypa","center":[10.184756,59.732526],"radiusM":30.6,"source":"osm","ref":"way/46590749"},
       {"name":"Drammen park","center":[10.197146,59.746162],"radiusM":39.3,"source":"osm","ref":"way/40617122"},
       {"name":"Løkkebergparken","center":[10.222352,59.746688],"radiusM":39.5,"source":"osm","ref":"way/494009340"},
-      {"name":"Fjordparken (relation/19564548)","center":[10.237153,59.741049],"radiusM":34.9,"source":"osm","ref":"relation/19564548"},
       {"name":"Gulskogen gård","center":[10.166096,59.746535],"radiusM":46.5,"source":"osm","ref":"way/48307006"},
       {"name":"Museumsparken","center":[10.199085,59.7383],"radiusM":46.8,"source":"osm","ref":"way/442042712"},
-      {"name":"Fjordplassen","center":[10.23749,59.74197],"radiusM":50.3,"source":"osm","ref":"way/1424797579"},
+      {"name":"Fjordplassen","center":[10.237427,59.742053],"radiusM":45.1,"source":"osm","ref":"way/1424797579"},
       {"name":null,"center":[10.182775,59.739461],"radiusM":33.9,"source":"osm","ref":"way/447296231"},
-      {"name":null,"center":[10.201711,59.727382],"radiusM":37.5,"source":"osm","ref":"way/48310009"}
+      {"name":null,"center":[10.201711,59.727382],"radiusM":37.5,"source":"osm","ref":"way/48310009"},
+      {"name":"Drammensbadet","center":[10.198764,59.735539],"radiusM":49.4,"source":"osm","ref":"way/60039156"}
     ],
     "gn-3160881": [
       {"name":null,"center":[14.362893,67.266869],"radiusM":67.7,"source":"osm","ref":"relation/2930233"},
@@ -321,7 +312,6 @@
       {"name":null,"center":[5.367018,60.363453],"radiusM":28.9,"source":"osm","ref":"way/599390244"}
     ],
     "gn-3162657": [
-      {"name":"Oppsjømyrene naturreservat","center":[10.40747,59.81668],"radiusM":36.8,"source":"osm","ref":"relation/1378220"},
       {"name":"Føyka","center":[10.425436,59.834654],"radiusM":59.7,"source":"osm","ref":"way/92334249"},
       {"name":null,"center":[10.41147,59.846107],"radiusM":40.4,"source":"osm","ref":"relation/10000474"},
       {"name":null,"center":[10.444718,59.830928],"radiusM":87.3,"source":"osm","ref":"way/63966485"},
@@ -330,18 +320,18 @@
       {"name":null,"center":[10.399615,59.845611],"radiusM":32,"source":"osm","ref":"way/722005078"},
       {"name":null,"center":[10.415499,59.828457],"radiusM":30.7,"source":"osm","ref":"relation/571584"},
       {"name":null,"center":[10.464397,59.829308],"radiusM":35.9,"source":"osm","ref":"way/61429530"},
-      {"name":null,"center":[10.399115,59.844417],"radiusM":45.5,"source":"osm","ref":"way/721994489"}
+      {"name":null,"center":[10.399115,59.844417],"radiusM":45.5,"source":"osm","ref":"way/721994489"},
+      {"name":null,"center":[10.411733,59.842135],"radiusM":39.3,"source":"osm","ref":"way/47259018"}
     ],
     "gn-3162778": [
       {"name":"Flaktveitparken","center":[5.364941,60.462388],"radiusM":59.3,"source":"osm","ref":"way/631862983"},
-      {"name":"Rollandsparken","center":[5.334149,60.462074],"radiusM":44.4,"source":"osm","ref":"relation/10488701"}
+      {"name":"Rollandsparken","center":[5.333992,60.462035],"radiusM":44.3,"source":"osm","ref":"relation/10488701"}
     ],
     "gn-3162955": [],
     "gn-3163392": [
-      {"name":null,"center":[6.121074,62.45663],"radiusM":45.6,"source":"osm","ref":"way/942862223"},
+      {"name":null,"center":[6.121111,62.456633],"radiusM":45.6,"source":"osm","ref":"way/942862223"},
       {"name":null,"center":[6.187313,62.46975],"radiusM":60.9,"source":"osm","ref":"way/1415009166"},
-      {"name":null,"center":[6.165623,62.460617],"radiusM":43,"source":"osm","ref":"way/942992721"},
-      {"name":null,"center":[6.162968,62.459311],"radiusM":29,"source":"osm","ref":"way/943171885"},
+      {"name":null,"center":[6.165438,62.460627],"radiusM":38.6,"source":"osm","ref":"way/942992721"},
       {"name":"Aksla stadion","center":[6.184073,62.475875],"radiusM":31.5,"source":"osm","ref":"way/944610579"}
     ],
     "gn-847633": [

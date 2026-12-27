@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "GE",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -27,7 +27,7 @@
       {"name":"ნადიკვარი","center":[45.478923,41.913315],"radiusM":34.4,"source":"osm","ref":"way/693500391"},
       {"name":null,"center":[45.447052,41.922734],"radiusM":32.3,"source":"osm","ref":"way/1382397493"},
       {"name":null,"center":[45.493341,41.927513],"radiusM":38.9,"source":"osm","ref":"way/1368797861"},
-      {"name":null,"center":[45.499671,41.919953],"radiusM":30.7,"source":"osm","ref":"way/696091995"},
+      {"name":null,"center":[45.499679,41.919937],"radiusM":29.4,"source":"osm","ref":"way/696091995"},
       {"name":null,"center":[45.450453,41.930659],"radiusM":32.8,"source":"osm","ref":"way/866077345"},
       {"name":null,"center":[45.493387,41.919634],"radiusM":32.7,"source":"osm","ref":"way/799112346"}
     ],
@@ -55,7 +55,7 @@
     ],
     "gn-612126": [
       {"name":null,"center":[42.317955,42.162333],"radiusM":65.6,"source":"osm","ref":"way/495525519"},
-      {"name":null,"center":[42.322331,42.144461],"radiusM":63.9,"source":"osm","ref":"way/1149901735"},
+      {"name":null,"center":[42.322453,42.144551],"radiusM":57.9,"source":"osm","ref":"way/1149901735"},
       {"name":null,"center":[42.310859,42.163413],"radiusM":68.8,"source":"osm","ref":"way/503778276"},
       {"name":null,"center":[42.328082,42.145582],"radiusM":41.6,"source":"osm","ref":"way/1149901870"},
       {"name":null,"center":[42.31128,42.153027],"radiusM":46.7,"source":"osm","ref":"way/1150986578"},
@@ -91,12 +91,11 @@
       {"name":"კულტურა და დასვენების პარკი","center":[42.696249,42.270371],"radiusM":82.8,"source":"osm","ref":"way/204510466"},
       {"name":null,"center":[42.700949,42.265817],"radiusM":38.6,"source":"osm","ref":"way/1037301705"},
       {"name":null,"center":[42.683274,42.28049],"radiusM":48.7,"source":"osm","ref":"relation/15093412"},
-      {"name":"ხარაზოვის პარკი","center":[42.715816,42.265911],"radiusM":45.4,"source":"osm","ref":"way/604747134"},
+      {"name":"ხარაზოვის პარკი","center":[42.715816,42.265911],"radiusM":45.5,"source":"osm","ref":"way/604747134"},
       {"name":"დიდების ბაღი","center":[42.692413,42.262337],"radiusM":47.5,"source":"osm","ref":"way/100750947"},
       {"name":null,"center":[42.661767,42.264238],"radiusM":29,"source":"osm","ref":"way/914367413"}
     ],
     "gn-613762": [
-      {"name":"ქობულეთის სახელმწიფო ნაკრძალი","center":[41.795335,41.850482],"radiusM":530.5,"source":"osm","ref":"relation/17800958"},
       {"name":"ცენტრალური პარკი","center":[41.778133,41.846841],"radiusM":59.7,"source":"osm","ref":"way/1182690181"},
       {"name":null,"center":[41.778642,41.852664],"radiusM":61,"source":"osm","ref":"way/1015277413"},
       {"name":null,"center":[41.77716,41.83762],"radiusM":52.9,"source":"osm","ref":"way/1088830673"},

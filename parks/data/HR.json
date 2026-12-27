@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "HR",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -24,14 +24,15 @@
       {"name":null,"center":[16.059453,45.762863],"radiusM":114.2,"source":"osm","ref":"way/672845579"},
       {"name":null,"center":[15.968835,45.789459],"radiusM":38.7,"source":"osm","ref":"relation/16131580"},
       {"name":null,"center":[15.89613,45.786418],"radiusM":63.4,"source":"osm","ref":"way/262601073"},
-      {"name":null,"center":[15.924489,45.769377],"radiusM":154.4,"source":"osm","ref":"way/223417581"}
+      {"name":null,"center":[15.924489,45.769377],"radiusM":154.4,"source":"osm","ref":"way/223417581"},
+      {"name":null,"center":[16.041128,45.804535],"radiusM":84.3,"source":"osm","ref":"way/1002319675"}
     ],
     "gn-3186952": [
       {"name":null,"center":[15.210117,44.135164],"radiusM":55.4,"source":"osm","ref":"way/380569750"},
       {"name":null,"center":[15.235082,44.134472],"radiusM":99.7,"source":"osm","ref":"way/372722938"},
       {"name":"Perivoj Vladimira Nazora","center":[15.23121,44.111758],"radiusM":46.8,"source":"osm","ref":"way/363348067"},
       {"name":null,"center":[15.251558,44.123855],"radiusM":68.4,"source":"osm","ref":"way/378102588"},
-      {"name":null,"center":[15.243097,44.099653],"radiusM":33.2,"source":"osm","ref":"way/374956474"},
+      {"name":null,"center":[15.243098,44.099652],"radiusM":33.2,"source":"osm","ref":"way/374956474"},
       {"name":null,"center":[15.213425,44.129255],"radiusM":45.2,"source":"osm","ref":"way/378099049"},
       {"name":null,"center":[15.209487,44.131814],"radiusM":37.6,"source":"osm","ref":"way/380569749"},
       {"name":null,"center":[15.22426,44.126016],"radiusM":39.9,"source":"osm","ref":"way/380259596"},
@@ -86,19 +87,20 @@
       {"name":null,"center":[16.323477,46.308873],"radiusM":31.1,"source":"osm","ref":"way/1419308317"}
     ],
     "gn-3190261": [
-      {"name":null,"center":[16.40775,43.504403],"radiusM":64.3,"source":"osm","ref":"way/88360799"},
+      {"name":null,"center":[16.407801,43.504448],"radiusM":60.1,"source":"osm","ref":"way/88360799"},
       {"name":"Zvončac","center":[16.424882,43.502851],"radiusM":40.2,"source":"osm","ref":"way/82268255"},
-      {"name":"Sustipan","center":[16.425999,43.501085],"radiusM":33.3,"source":"osm","ref":"way/82164642"},
+      {"name":"Sustipan","center":[16.425906,43.501125],"radiusM":30.1,"source":"osm","ref":"way/82164642"},
       {"name":null,"center":[16.431795,43.514862],"radiusM":32.8,"source":"osm","ref":"way/121476588"},
       {"name":"Park Emanuela Vidovića","center":[16.436368,43.514372],"radiusM":35.9,"source":"osm","ref":"way/142393033"},
       {"name":null,"center":[16.431916,43.517328],"radiusM":33.2,"source":"osm","ref":"way/121572329"},
-      {"name":"Park pomoraca","center":[16.444534,43.500863],"radiusM":37.2,"source":"osm","ref":"way/142955138"},
-      {"name":null,"center":[16.423357,43.503376],"radiusM":29.8,"source":"osm","ref":"way/88346914"}
+      {"name":"Park pomoraca","center":[16.444539,43.500898],"radiusM":35.5,"source":"osm","ref":"way/142955138"},
+      {"name":null,"center":[16.423353,43.503377],"radiusM":29.8,"source":"osm","ref":"way/88346914"}
     ],
     "gn-3190359": [
-      {"name":"Starine - Salona - arheološko nalazište / park","center":[16.482635,43.537218],"radiusM":199.4,"source":"osm","ref":"way/555296067"},
+      {"name":"Starine - Salona - arheološko nalazište / park","center":[16.482635,43.537218],"radiusM":199.1,"source":"osm","ref":"way/555296067"},
       {"name":null,"center":[16.497099,43.53489],"radiusM":80.4,"source":"osm","ref":"way/269437818"},
       {"name":"Starine","center":[16.483524,43.539665],"radiusM":59.8,"source":"osm","ref":"way/45421178"},
+      {"name":null,"center":[16.481661,43.53279],"radiusM":34,"source":"osm","ref":"way/1596173690"},
       {"name":null,"center":[16.491398,43.527746],"radiusM":48.7,"source":"osm","ref":"way/131322210"},
       {"name":null,"center":[16.513255,43.538144],"radiusM":34.9,"source":"osm","ref":"way/671547175"},
       {"name":"Manastirine","center":[16.482472,43.541991],"radiusM":41.6,"source":"osm","ref":"way/490097118"}
@@ -224,7 +226,7 @@
       {"name":null,"center":[16.425325,46.376995],"radiusM":46.1,"source":"osm","ref":"way/378574375"}
     ],
     "gn-3203982": [
-      {"name":null,"center":[16.842981,45.918986],"radiusM":118.6,"source":"osm","ref":"way/1036010479"},
+      {"name":null,"center":[16.839277,45.914776],"radiusM":103.4,"source":"osm","ref":"way/1036010479"},
       {"name":"Branjevine","center":[16.880411,45.904272],"radiusM":138.8,"source":"osm","ref":"way/1049193108"},
       {"name":"Bjelovacke","center":[16.86817,45.903328],"radiusM":161.2,"source":"osm","ref":"way/1047496198"},
       {"name":null,"center":[16.865456,45.895859],"radiusM":126.6,"source":"osm","ref":"way/1049193104"},
@@ -232,7 +234,8 @@
       {"name":null,"center":[16.843232,45.880248],"radiusM":84.7,"source":"osm","ref":"way/1049203764"},
       {"name":null,"center":[16.871219,45.901941],"radiusM":68.4,"source":"osm","ref":"way/1049193110"},
       {"name":"Brezovačko polje","center":[16.839608,45.877854],"radiusM":45.7,"source":"osm","ref":"way/1181416066"},
-      {"name":"Zorike","center":[16.825254,45.892177],"radiusM":70.1,"source":"osm","ref":"way/1049191263"}
+      {"name":"Zorike","center":[16.825254,45.892177],"radiusM":70.1,"source":"osm","ref":"way/1049191263"},
+      {"name":null,"center":[16.847589,45.892818],"radiusM":83,"source":"osm","ref":"way/1051759827"}
     ],
     "gn-3345300": [
       {"name":null,"center":[15.574523,45.495545],"radiusM":128.6,"source":"osm","ref":"way/647703998"},

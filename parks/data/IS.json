@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "IS",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -17,36 +17,40 @@
     ],
     "gn-3413829": [
       {"name":"Elliðaárdalur","center":[-21.840523,64.115703],"radiusM":34.6,"source":"osm","ref":"relation/3991023"},
-      {"name":null,"center":[-21.94056,64.134724],"radiusM":63.7,"source":"osm","ref":"way/280345328"},
-      {"name":null,"center":[-21.923588,64.121798],"radiusM":61.9,"source":"osm","ref":"way/110956023"},
+      {"name":null,"center":[-21.940557,64.134688],"radiusM":63.7,"source":"osm","ref":"way/280345328"},
       {"name":"Klambratún","center":[-21.912552,64.136917],"radiusM":45.3,"source":"osm","ref":"way/13253293"},
-      {"name":"Hljómskálagarðurinn","center":[-21.940908,64.141066],"radiusM":30.2,"source":"osm","ref":"way/52275277"},
-      {"name":null,"center":[-21.944372,64.139966],"radiusM":34.7,"source":"osm","ref":"way/52276222"}
+      {"name":"Hljómskálagarðurinn","center":[-21.940803,64.141066],"radiusM":28.5,"source":"osm","ref":"way/52275277"},
+      {"name":null,"center":[-21.944352,64.140079],"radiusM":29.4,"source":"osm","ref":"way/52276222"},
+      {"name":"Fjölskyldu- og húsdýragarðurinn","center":[-21.87052,64.13875],"radiusM":44.8,"source":"osm","ref":"relation/10326148"},
+      {"name":"Geirsnef","center":[-21.840197,64.129125],"radiusM":78,"source":"osm","ref":"relation/11648936"},
+      {"name":null,"center":[-21.870269,64.135684],"radiusM":64.5,"source":"osm","ref":"way/130892566"},
+      {"name":null,"center":[-21.913756,64.126738],"radiusM":43.9,"source":"osm","ref":"way/110956026"},
+      {"name":null,"center":[-21.87591,64.143376],"radiusM":46.3,"source":"osm","ref":"relation/11730103"}
     ],
     "gn-3415212": [
-      {"name":"Skerjafjörður innan Garðabæjar","center":[-21.940264,64.102053],"radiusM":449.8,"source":"osm","ref":"relation/8328665"},
-      {"name":"Bessastaðanes","center":[-21.956325,64.106476],"radiusM":394.2,"source":"osm","ref":"way/1186104391"},
-      {"name":"Gálgahraun","center":[-21.960162,64.093371],"radiusM":207.3,"source":"osm","ref":"way/411196918"},
-      {"name":null,"center":[-21.937627,64.107554],"radiusM":162.4,"source":"osm","ref":"relation/8328664"},
+      {"name":"Bessastaðanes","center":[-21.961641,64.10589],"radiusM":135.7,"source":"osm","ref":"way/1186104391"},
+      {"name":"Gálgahraun","center":[-21.960451,64.093176],"radiusM":194.1,"source":"osm","ref":"way/411196918"},
       {"name":"Kópavogsdalur","center":[-21.888717,64.106014],"radiusM":79.4,"source":"osm","ref":"relation/8367786"},
       {"name":null,"center":[-21.939626,64.128029],"radiusM":79.9,"source":"osm","ref":"way/225046045"},
       {"name":"Fossvogsdalur","center":[-21.876957,64.117464],"radiusM":84.2,"source":"osm","ref":"way/68882274"},
-      {"name":null,"center":[-21.917483,64.116936],"radiusM":157.5,"source":"osm","ref":"way/411196838"},
       {"name":null,"center":[-21.909137,64.092421],"radiusM":47,"source":"osm","ref":"relation/2947368"},
-      {"name":"Fossvogsbakkar","center":[-21.903632,64.119152],"radiusM":97.3,"source":"osm","ref":"way/589344234"}
+      {"name":"Fossvogsbakkar","center":[-21.92518,64.121672],"radiusM":41.9,"source":"osm","ref":"way/589344234"},
+      {"name":null,"center":[-21.923591,64.121799],"radiusM":61.9,"source":"osm","ref":"way/110956023"},
+      {"name":null,"center":[-21.926015,64.094413],"radiusM":85.6,"source":"osm","ref":"relation/13234339"},
+      {"name":null,"center":[-21.9068,64.105957],"radiusM":54,"source":"osm","ref":"relation/2740120"}
     ],
     "gn-3415496": [
       {"name":null,"center":[-22.595127,64.020079],"radiusM":123.1,"source":"osm","ref":"way/1132535993"},
       {"name":null,"center":[-22.57983,64.008393],"radiusM":31.7,"source":"osm","ref":"way/642820297"}
     ],
     "gn-3416706": [
-      {"name":"Vífilsstaðahraun","center":[-21.898053,64.077327],"radiusM":350.2,"source":"osm","ref":"way/411197270"},
+      {"name":"Vífilsstaðahraun","center":[-21.898068,64.077321],"radiusM":350.3,"source":"osm","ref":"way/411197270"},
       {"name":"Garðahraun - efra","center":[-21.921332,64.081788],"radiusM":185.4,"source":"osm","ref":"relation/8318195"},
       {"name":"Ástjörn og Ásfjall","center":[-21.942749,64.050843],"radiusM":194.6,"source":"osm","ref":"way/411196811"},
-      {"name":"Hleinar","center":[-21.980783,64.077104],"radiusM":124.5,"source":"osm","ref":"relation/8331734"},
-      {"name":"Ástjörn","center":[-21.962983,64.05113],"radiusM":121,"source":"osm","ref":"relation/8328667"},
+      {"name":"Hleinar","center":[-21.969161,64.07511],"radiusM":93.2,"source":"osm","ref":"relation/8331734"},
+      {"name":"Ástjörn","center":[-21.963224,64.050863],"radiusM":88.2,"source":"osm","ref":"relation/8328667"},
       {"name":"Stekkjarhraun","center":[-21.931808,64.061866],"radiusM":89.3,"source":"osm","ref":"way/411196972"},
-      {"name":"Hvaleyrarlón","center":[-21.981038,64.062577],"radiusM":167.1,"source":"osm","ref":"relation/8328666"},
+      {"name":"Hvaleyrarlón","center":[-21.978828,64.062701],"radiusM":28.2,"source":"osm","ref":"relation/8328666"},
       {"name":"Garðahraun - neðra","center":[-21.956431,64.088121],"radiusM":160.6,"source":"osm","ref":"way/411196914"},
       {"name":null,"center":[-21.935438,64.059297],"radiusM":49,"source":"osm","ref":"way/294836455"},
       {"name":null,"center":[-21.930642,64.085957],"radiusM":45.2,"source":"osm","ref":"way/194100944"}

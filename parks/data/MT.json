@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "MT",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -39,16 +39,16 @@
       {"name":null,"center":[14.443693,35.926023],"radiusM":37.3,"source":"osm","ref":"way/391534090"},
       {"name":null,"center":[14.43815,35.898498],"radiusM":38.1,"source":"osm","ref":"way/345259658"},
       {"name":null,"center":[14.419986,35.89051],"radiusM":28.3,"source":"osm","ref":"way/1347955126"},
-      {"name":"Palazzo Parisio and Gardens","center":[14.443473,35.91543],"radiusM":29.1,"source":"osm","ref":"way/33684740"}
+      {"name":"Palazzo Parisio and Gardens","center":[14.443473,35.91543],"radiusM":29.1,"source":"osm","ref":"way/33684740"},
+      {"name":null,"center":[14.435783,35.919873],"radiusM":34,"source":"osm","ref":"way/340396338"},
+      {"name":null,"center":[14.430414,35.916936],"radiusM":35.8,"source":"osm","ref":"way/368719913"},
+      {"name":null,"center":[14.432957,35.916486],"radiusM":30,"source":"osm","ref":"way/344475678"}
     ],
     "gn-2563191": [
       {"name":"Il-Ġonna ta' Sant' Anton","center":[14.447939,35.896583],"radiusM":60.9,"source":"osm","ref":"way/47348301"},
       {"name":"Villa Bologna","center":[14.443307,35.894566],"radiusM":39.8,"source":"osm","ref":"way/85336573"},
       {"name":null,"center":[14.470537,35.903225],"radiusM":32.8,"source":"osm","ref":"way/222341548"},
-      {"name":"Il-Palazz ta' Sant' Anton","center":[14.446409,35.896595],"radiusM":38.6,"source":"osm","ref":"way/85426535"},
-      {"name":"Ġnien Romeo Romano","center":[14.477543,35.890191],"radiusM":41.9,"source":"osm","ref":"way/328944684"},
-      {"name":null,"center":[14.481154,35.883706],"radiusM":30,"source":"osm","ref":"way/329733866"},
-      {"name":null,"center":[14.456452,35.878507],"radiusM":38.5,"source":"osm","ref":"way/345734262"}
+      {"name":"Il-Palazz ta' Sant' Anton","center":[14.446409,35.896595],"radiusM":38.6,"source":"osm","ref":"way/85426535"}
     ]
   }
 }

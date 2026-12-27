@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "LT",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -32,7 +32,7 @@
       {"name":null,"center":[25.612739,55.4946],"radiusM":76.2,"source":"osm","ref":"way/753954062"},
       {"name":null,"center":[25.629826,55.495894],"radiusM":95.7,"source":"osm","ref":"relation/16141985"},
       {"name":null,"center":[25.588113,55.518568],"radiusM":70.4,"source":"osm","ref":"relation/14781688"},
-      {"name":null,"center":[25.569761,55.50028],"radiusM":101.8,"source":"osm","ref":"way/190582496"},
+      {"name":null,"center":[25.56976,55.50028],"radiusM":101.7,"source":"osm","ref":"way/190582496"},
       {"name":null,"center":[25.591882,55.48935],"radiusM":29.6,"source":"osm","ref":"way/191872786"}
     ],
     "gn-593733": [
@@ -76,12 +76,12 @@
       {"name":"Salduvės parkas","center":[23.342745,55.931109],"radiusM":139.2,"source":"osm","ref":"relation/2900394"},
       {"name":"Dainų parkas","center":[23.280029,55.919681],"radiusM":60,"source":"osm","ref":"relation/8595377"},
       {"name":null,"center":[23.28042,55.937232],"radiusM":60,"source":"osm","ref":"relation/15595984"},
-      {"name":"Prūdelio parkas","center":[23.333056,55.920241],"radiusM":29.4,"source":"osm","ref":"relation/2517735"},
       {"name":null,"center":[23.348077,55.927766],"radiusM":47.4,"source":"osm","ref":"relation/9632000"},
       {"name":null,"center":[23.292233,55.914212],"radiusM":93.4,"source":"osm","ref":"way/81940207"},
       {"name":null,"center":[23.328628,55.948107],"radiusM":64.3,"source":"osm","ref":"way/183618873"},
       {"name":null,"center":[23.351776,55.942391],"radiusM":111.1,"source":"osm","ref":"way/643065310"},
-      {"name":null,"center":[23.289144,55.929418],"radiusM":59,"source":"osm","ref":"way/1525180116"}
+      {"name":null,"center":[23.289144,55.929418],"radiusM":59,"source":"osm","ref":"way/1525180116"},
+      {"name":null,"center":[23.293294,55.944451],"radiusM":35.3,"source":"osm","ref":"way/104028367"}
     ],
     "gn-595449": [
       {"name":null,"center":[23.499136,55.818662],"radiusM":341.5,"source":"osm","ref":"relation/5322971"},
@@ -104,7 +104,8 @@
       {"name":null,"center":[21.829468,55.900921],"radiusM":70.3,"source":"osm","ref":"way/1304532952"},
       {"name":null,"center":[21.838901,55.905998],"radiusM":71,"source":"osm","ref":"relation/17888311"},
       {"name":null,"center":[21.807984,55.903832],"radiusM":45.9,"source":"osm","ref":"relation/19871727"},
-      {"name":null,"center":[21.849374,55.896303],"radiusM":41.7,"source":"osm","ref":"way/1426038365"}
+      {"name":null,"center":[21.849374,55.896303],"radiusM":41.7,"source":"osm","ref":"way/1426038365"},
+      {"name":null,"center":[21.835456,55.922902],"radiusM":37.9,"source":"osm","ref":"relation/19298816"}
     ],
     "gn-596128": [
       {"name":null,"center":[24.324274,55.752461],"radiusM":204.5,"source":"osm","ref":"relation/7799446"},
@@ -115,7 +116,8 @@
       {"name":null,"center":[24.362446,55.735571],"radiusM":44.8,"source":"osm","ref":"relation/1960415"},
       {"name":null,"center":[24.339537,55.719544],"radiusM":95.1,"source":"osm","ref":"relation/20664369"},
       {"name":null,"center":[24.362102,55.710099],"radiusM":72.2,"source":"osm","ref":"relation/15321419"},
-      {"name":"Kniaudiškių parkas","center":[24.339544,55.719552],"radiusM":95.1,"source":"osm","ref":"relation/20664370"}
+      {"name":"Kniaudiškių parkas","center":[24.339544,55.719552],"radiusM":95.1,"source":"osm","ref":"relation/20664370"},
+      {"name":null,"center":[24.384674,55.733103],"radiusM":52.4,"source":"osm","ref":"way/247203821"}
     ],
     "gn-596238": [
       {"name":null,"center":[21.078572,55.90303],"radiusM":119.4,"source":"osm","ref":"relation/16476860"},
@@ -126,7 +128,8 @@
       {"name":null,"center":[21.077125,55.930778],"radiusM":51,"source":"osm","ref":"relation/6250556"},
       {"name":null,"center":[21.090623,55.937184],"radiusM":72,"source":"osm","ref":"relation/6253322"},
       {"name":null,"center":[21.093335,55.934039],"radiusM":34.2,"source":"osm","ref":"relation/8492870"},
-      {"name":null,"center":[21.073177,55.938598],"radiusM":56.2,"source":"osm","ref":"relation/6252936"}
+      {"name":null,"center":[21.073177,55.938598],"radiusM":56.2,"source":"osm","ref":"relation/6252936"},
+      {"name":null,"center":[21.093869,55.930089],"radiusM":39.3,"source":"osm","ref":"way/612988610"}
     ],
     "gn-597188": [
       {"name":null,"center":[22.299493,56.302896],"radiusM":123.9,"source":"osm","ref":"relation/9584919"},
@@ -215,11 +218,11 @@
     "gn-599506": [
       {"name":null,"center":[21.370631,55.726535],"radiusM":75.4,"source":"osm","ref":"relation/17810669"},
       {"name":null,"center":[21.359564,55.718226],"radiusM":124,"source":"osm","ref":"relation/19482420"},
-      {"name":null,"center":[21.412376,55.713441],"radiusM":133.6,"source":"osm","ref":"relation/6699886"},
+      {"name":null,"center":[21.412515,55.713524],"radiusM":127.8,"source":"osm","ref":"relation/6699886"},
       {"name":null,"center":[21.410312,55.727946],"radiusM":82.5,"source":"osm","ref":"relation/11365809"},
       {"name":null,"center":[21.406815,55.706046],"radiusM":122.5,"source":"osm","ref":"relation/6833992"},
       {"name":null,"center":[21.381245,55.70931],"radiusM":76.8,"source":"osm","ref":"relation/19100807"},
-      {"name":null,"center":[21.41492,55.730157],"radiusM":81.4,"source":"osm","ref":"relation/14166960"},
+      {"name":null,"center":[21.414791,55.730171],"radiusM":74.7,"source":"osm","ref":"relation/14166960"},
       {"name":null,"center":[21.37341,55.718529],"radiusM":68.3,"source":"osm","ref":"way/1060315845"},
       {"name":null,"center":[21.409742,55.708342],"radiusM":87.6,"source":"osm","ref":"relation/6834000"},
       {"name":null,"center":[21.369196,55.714086],"radiusM":34.8,"source":"osm","ref":"way/1060315840"}
@@ -233,7 +236,8 @@
       {"name":null,"center":[24.0153,54.406312],"radiusM":65.2,"source":"osm","ref":"way/1547294128"},
       {"name":null,"center":[24.028032,54.409665],"radiusM":38.7,"source":"osm","ref":"relation/17954341"},
       {"name":null,"center":[24.073619,54.403601],"radiusM":75.3,"source":"osm","ref":"relation/20784493"},
-      {"name":null,"center":[24.035128,54.39496],"radiusM":35.1,"source":"osm","ref":"way/887496791"}
+      {"name":null,"center":[24.035128,54.39496],"radiusM":35.1,"source":"osm","ref":"way/887496791"},
+      {"name":null,"center":[24.076728,54.396982],"radiusM":35.7,"source":"osm","ref":"relation/4573360"}
     ]
   }
 }

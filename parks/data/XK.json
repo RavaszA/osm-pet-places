@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "country": "XK",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -41,7 +41,9 @@
       {"name":"Sunny Hill Festival Park","center":[21.125141,42.708028],"radiusM":134,"source":"osm","ref":"way/1060878988"},
       {"name":null,"center":[21.178991,42.686159],"radiusM":72.4,"source":"osm","ref":"way/806714222"},
       {"name":null,"center":[21.127102,42.619697],"radiusM":30.5,"source":"osm","ref":"way/376266029"},
-      {"name":"Varrezat e Dëshmorëve","center":[21.174917,42.658144],"radiusM":69.3,"source":"osm","ref":"way/5884709"}
+      {"name":"Varrezat e Dëshmorëve","center":[21.174917,42.658144],"radiusM":69.3,"source":"osm","ref":"way/5884709"},
+      {"name":"Park memorial \"të pagjeturit\"","center":[21.162578,42.658274],"radiusM":49.4,"source":"osm","ref":"way/1097589928"},
+      {"name":null,"center":[21.120016,42.687627],"radiusM":74.4,"source":"osm","ref":"way/633492948"}
     ],
     "gn-786950": [
       {"name":"Parku i Pishave","center":[21.201675,42.908884],"radiusM":153.8,"source":"osm","ref":"way/456247447"},

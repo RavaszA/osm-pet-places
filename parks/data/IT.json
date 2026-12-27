@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "country": "IT",
   "source": "Park data: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)",
   "cities": {
@@ -11,7 +11,9 @@
       {"name":"Parco Campagna","center":[12.443018,41.781541],"radiusM":69.5,"source":"osm","ref":"relation/16892382"},
       {"name":"Parco del Risaro","center":[12.431955,41.775384],"radiusM":107.7,"source":"osm","ref":"way/611993817"},
       {"name":null,"center":[12.428621,41.777432],"radiusM":59.4,"source":"osm","ref":"way/158856310"},
-      {"name":null,"center":[12.424279,41.795464],"radiusM":53.7,"source":"osm","ref":"relation/17001607"}
+      {"name":null,"center":[12.424279,41.795464],"radiusM":53.7,"source":"osm","ref":"relation/17001607"},
+      {"name":"Parco Consorzio Torrino Mezzocammino","center":[12.437801,41.798385],"radiusM":48.4,"source":"osm","ref":"relation/17020952"},
+      {"name":null,"center":[12.439614,41.763579],"radiusM":54.1,"source":"osm","ref":"way/1585553729"}
     ],
     "gn-2522713": [
       {"name":"Riserva Pino d'Aleppo","center":[14.545606,36.94228],"radiusM":318.2,"source":"osm","ref":"way/132957138"},
@@ -19,7 +21,7 @@
       {"name":"Villa Comunale Vittoria Colonna","center":[14.535012,36.945172],"radiusM":59.7,"source":"osm","ref":"way/383795368"}
     ],
     "gn-2522767": [
-      {"name":"Parco Acqua dei Corsari","center":[13.428179,38.098059],"radiusM":102.5,"source":"osm","ref":"way/584731600"}
+      {"name":"Parco Acqua dei Corsari","center":[13.428122,38.09807],"radiusM":102.4,"source":"osm","ref":"way/584731600"}
     ],
     "gn-2522776": [
       {"name":"Parco urbano Vibo Valentia","center":[16.079696,38.663546],"radiusM":92.3,"source":"osm","ref":"way/310931333"},
@@ -45,7 +47,7 @@
       {"name":null,"center":[13.687322,37.983039],"radiusM":33.7,"source":"osm","ref":"way/1426070344"}
     ],
     "gn-2523083": [
-      {"name":"Riserva naturale orientata Fiume Ciane e Saline di Siracusa","center":[15.268383,37.052087],"radiusM":193.6,"source":"osm","ref":"relation/9432634"},
+      {"name":"Riserva naturale orientata Fiume Ciane e Saline di Siracusa","center":[15.258528,37.052999],"radiusM":177.6,"source":"osm","ref":"relation/9432634"},
       {"name":"Parco Vittime della Mafia","center":[15.282947,37.092816],"radiusM":85.7,"source":"osm","ref":"way/36902911"},
       {"name":"Parco Papa Giovanni Paolo Secondo","center":[15.290687,37.07957],"radiusM":65.8,"source":"osm","ref":"way/172171004"},
       {"name":"Parco Baden-Powell","center":[15.288826,37.080309],"radiusM":49.4,"source":"osm","ref":"way/173634236"},
@@ -69,8 +71,8 @@
       {"name":null,"center":[9.096998,39.301397],"radiusM":42.8,"source":"osm","ref":"way/800410372"}
     ],
     "gn-2523166": [
-      {"name":"Saline di Molentargius","center":[9.170885,39.236734],"radiusM":145.5,"source":"osm","ref":"way/957203492"},
-      {"name":"Parco Naturale Regionale \"Molentargius-Saline\"","center":[9.170218,39.2383],"radiusM":140.2,"source":"osm","ref":"way/838221519"},
+      {"name":"Saline di Molentargius","center":[9.171205,39.23656],"radiusM":134,"source":"osm","ref":"way/957203492"},
+      {"name":"Parco Naturale Regionale \"Molentargius-Saline\"","center":[9.171069,39.236482],"radiusM":122.9,"source":"osm","ref":"way/838221519"},
       {"name":"Parco urbano Sergio Atzeni","center":[9.172791,39.251317],"radiusM":45.1,"source":"osm","ref":"relation/17464851"},
       {"name":null,"center":[9.170448,39.251802],"radiusM":29.9,"source":"osm","ref":"way/859793603"},
       {"name":"Parco dell'Ortolano","center":[9.1766,39.249507],"radiusM":43.7,"source":"osm","ref":"way/867120980"},
@@ -132,12 +134,12 @@
       {"name":null,"center":[14.708473,36.92153],"radiusM":54.5,"source":"osm","ref":"way/1391909587"}
     ],
     "gn-2523664": [
-      {"name":null,"center":[16.248983,39.342686],"radiusM":157.1,"source":"osm","ref":"way/1566602460"},
+      {"name":null,"center":[16.248987,39.342676],"radiusM":157.3,"source":"osm","ref":"way/1566602460"},
       {"name":null,"center":[16.248806,39.358775],"radiusM":95.3,"source":"osm","ref":"way/1568477855"},
       {"name":null,"center":[16.253433,39.35968],"radiusM":131,"source":"osm","ref":"way/1568477858"},
       {"name":"Orto Botanico Unical","center":[16.229091,39.357161],"radiusM":34.8,"source":"osm","ref":"way/394181094"},
       {"name":null,"center":[16.236929,39.362181],"radiusM":70.4,"source":"osm","ref":"way/1570378495"},
-      {"name":"Parco Robinson","center":[16.245224,39.324262],"radiusM":44.4,"source":"osm","ref":"relation/18032706"},
+      {"name":"Parco Robinson","center":[16.245178,39.324375],"radiusM":42.5,"source":"osm","ref":"relation/18032706"},
       {"name":null,"center":[16.258094,39.359112],"radiusM":90.7,"source":"osm","ref":"way/1467305172"},
       {"name":null,"center":[16.23673,39.358756],"radiusM":63.9,"source":"osm","ref":"way/1570378484"},
       {"name":null,"center":[16.251486,39.3326],"radiusM":76.3,"source":"osm","ref":"way/1384100724"},
@@ -194,7 +196,8 @@
       {"name":"Villa Tasca","center":[13.328772,38.100023],"radiusM":80.3,"source":"osm","ref":"way/355366891"},
       {"name":"Orto Botanico","center":[13.374092,38.111139],"radiusM":72.3,"source":"osm","ref":"way/24701808"},
       {"name":"Fiera del Mediterraneo","center":[13.355989,38.147116],"radiusM":66.2,"source":"osm","ref":"way/24748899"},
-      {"name":"Villa Trabia","center":[13.346706,38.129779],"radiusM":63.6,"source":"osm","ref":"relation/17989540"}
+      {"name":"Villa Trabia","center":[13.346706,38.129779],"radiusM":63.6,"source":"osm","ref":"relation/17989540"},
+      {"name":"Villa Malfitano","center":[13.340316,38.123833],"radiusM":33.2,"source":"osm","ref":"relation/3365388"}
     ],
     "gn-2523927": [
       {"name":"Parco San Giovanni Bosco","center":[14.749913,37.328868],"radiusM":32.2,"source":"osm","ref":"way/1092489872"}
@@ -218,17 +221,17 @@
     "gn-2524006": [],
     "gn-2524084": [
       {"name":"Parco di Terramàini","center":[9.141255,39.245959],"radiusM":59.6,"source":"osm","ref":"way/153260871"},
-      {"name":"Parco di San Lussorio","center":[9.153214,39.26084],"radiusM":66.7,"source":"osm","ref":"way/390561683"},
-      {"name":null,"center":[9.132978,39.242622],"radiusM":50.9,"source":"osm","ref":"way/161566566"},
+      {"name":"Parco di San Lussorio","center":[9.153209,39.260841],"radiusM":66.6,"source":"osm","ref":"way/390561683"},
       {"name":"Parco della Vetreria","center":[9.13219,39.247433],"radiusM":30.2,"source":"osm","ref":"way/134996418"},
       {"name":null,"center":[9.131409,39.264057],"radiusM":32.4,"source":"osm","ref":"way/1383254032"},
-      {"name":null,"center":[9.120135,39.254724],"radiusM":34.7,"source":"osm","ref":"way/734884542"}
+      {"name":null,"center":[9.120135,39.254724],"radiusM":34.7,"source":"osm","ref":"way/734884542"},
+      {"name":null,"center":[9.123346,39.269725],"radiusM":28.8,"source":"osm","ref":"way/378448459"}
     ],
     "gn-2524085": [],
     "gn-2524119": [
       {"name":"Parco Urbano Padre Basile","center":[14.766521,36.866785],"radiusM":60.4,"source":"osm","ref":"way/1041938705"},
       {"name":null,"center":[14.744972,36.859166],"radiusM":40.4,"source":"osm","ref":"way/1094522387"},
-      {"name":null,"center":[14.763675,36.841982],"radiusM":32.4,"source":"osm","ref":"way/79607138"}
+      {"name":"Villa Silla","center":[14.763675,36.841982],"radiusM":32.4,"source":"osm","ref":"way/79607138"}
     ],
     "gn-2524123": [
       {"name":null,"center":[14.99054,37.521823],"radiusM":62,"source":"osm","ref":"way/209818071"},
@@ -242,7 +245,7 @@
     ],
     "gn-2524170": [
       {"name":"Villa Dante","center":[15.546191,38.174246],"radiusM":31.1,"source":"osm","ref":"way/562745926"},
-      {"name":"Villa Albert Bruce Sabin","center":[15.566544,38.216633],"radiusM":70.6,"source":"osm","ref":"way/152970883"},
+      {"name":"Villa Albert Bruce Sabin","center":[15.566534,38.216634],"radiusM":69.8,"source":"osm","ref":"way/152970883"},
       {"name":null,"center":[15.570191,38.19713],"radiusM":32,"source":"osm","ref":"way/708478701"}
     ],
     "gn-2524205": [
@@ -252,8 +255,8 @@
       {"name":"Parco Trinità Manenti","center":[15.054884,37.575528],"radiusM":38.4,"source":"osm","ref":"way/907184964"}
     ],
     "gn-2524245": [
-      {"name":"Parco Salinella","center":[12.437717,37.80991],"radiusM":91.5,"source":"osm","ref":"way/964580859"},
-      {"name":null,"center":[12.442729,37.810382],"radiusM":46.9,"source":"osm","ref":"way/964595900"},
+      {"name":"Parco Salinella","center":[12.437726,37.809903],"radiusM":91.4,"source":"osm","ref":"way/964580859"},
+      {"name":null,"center":[12.442782,37.810407],"radiusM":45.1,"source":"osm","ref":"way/964595900"},
       {"name":null,"center":[12.431967,37.794705],"radiusM":30.1,"source":"osm","ref":"way/708680393"}
     ],
     "gn-2524393": [
@@ -333,7 +336,7 @@
       {"name":"Villa Nuova","center":[16.253946,39.293626],"radiusM":39.1,"source":"osm","ref":"way/127271108"},
       {"name":null,"center":[16.262742,39.300422],"radiusM":28.8,"source":"osm","ref":"way/1074872948"},
       {"name":"Parco Corrado Alvaro","center":[16.250405,39.309062],"radiusM":29.4,"source":"osm","ref":"way/128146705"},
-      {"name":null,"center":[16.250984,39.289778],"radiusM":35,"source":"osm","ref":"way/170568640"}
+      {"name":null,"center":[16.250926,39.289821],"radiusM":31.8,"source":"osm","ref":"way/170568640"}
     ],
     "gn-2524955": [
       {"name":null,"center":[14.617989,36.96681],"radiusM":39.8,"source":"osm","ref":"way/364753564"}
@@ -367,7 +370,7 @@
       {"name":null,"center":[18.16587,40.011205],"radiusM":34.7,"source":"osm","ref":"way/183031227"},
       {"name":null,"center":[18.17892,40.009367],"radiusM":63,"source":"osm","ref":"way/228195587"},
       {"name":null,"center":[18.154142,40.02465],"radiusM":40.1,"source":"osm","ref":"way/292517438"},
-      {"name":null,"center":[18.166041,40.005437],"radiusM":39.7,"source":"osm","ref":"way/120642284"},
+      {"name":null,"center":[18.166147,40.005328],"radiusM":39.2,"source":"osm","ref":"way/120642284"},
       {"name":null,"center":[18.16312,40.019767],"radiusM":42.2,"source":"osm","ref":"way/289216616"},
       {"name":null,"center":[18.173953,40.006111],"radiusM":38.2,"source":"osm","ref":"way/227851745"},
       {"name":null,"center":[18.142093,40.021306],"radiusM":29,"source":"osm","ref":"way/1163638683"},
@@ -398,7 +401,10 @@
       {"name":"Ex cava di Monte Urpinu (Cava \"Dondina\")","center":[9.134388,39.211399],"radiusM":42.7,"source":"osm","ref":"way/442804252"},
       {"name":"Orto Botanico dell'Università degli Studi di Cagliari","center":[9.110469,39.222132],"radiusM":39.4,"source":"osm","ref":"way/327765443"},
       {"name":null,"center":[9.148119,39.213196],"radiusM":28.1,"source":"osm","ref":"way/983756294"},
-      {"name":null,"center":[9.11861,39.237049],"radiusM":33.3,"source":"osm","ref":"way/556047128"}
+      {"name":null,"center":[9.11861,39.237049],"radiusM":33.3,"source":"osm","ref":"way/556047128"},
+      {"name":null,"center":[9.132978,39.242622],"radiusM":50.9,"source":"osm","ref":"way/161566566"},
+      {"name":null,"center":[9.101111,39.256711],"radiusM":29.7,"source":"osm","ref":"way/581249255"},
+      {"name":"Parco di Su Planu","center":[9.105376,39.255375],"radiusM":28.5,"source":"osm","ref":"way/546934242"}
     ],
     "gn-2525498": [
       {"name":"Parco dell'Etna","center":[14.856146,37.774625],"radiusM":534.7,"source":"osm","ref":"relation/14398078"},
@@ -432,7 +438,6 @@
       {"name":"Parco Naturale Salvatore Maiolino","center":[15.147098,36.910408],"radiusM":46.1,"source":"osm","ref":"way/504897011"}
     ],
     "gn-2525646": [
-      {"name":"Saline di Augusta","center":[15.231644,37.244337],"radiusM":139.9,"source":"osm","ref":"way/329848840"},
       {"name":"Paco del Castello","center":[15.220892,37.23456],"radiusM":74.9,"source":"osm","ref":"way/509281809"}
     ],
     "gn-2525655": [
@@ -456,19 +461,15 @@
       {"name":"Giardino della Vittoria","center":[14.834808,37.662066],"radiusM":57,"source":"osm","ref":"way/32155053"}
     ],
     "gn-2525790": [
-      {"name":"La Timpa di Acireale","center":[15.175406,37.624233],"radiusM":117.9,"source":"osm","ref":"way/367710725"},
+      {"name":"La Timpa di Acireale","center":[15.175318,37.624239],"radiusM":110.4,"source":"osm","ref":"way/367710725"},
       {"name":"Giardino Vittorio Emanuele III","center":[15.168719,37.619467],"radiusM":54.4,"source":"osm","ref":"way/36886170"}
     ],
     "gn-2525791": [
       {"name":"Villa Casalotto","center":[15.126305,37.598775],"radiusM":66,"source":"osm","ref":"way/229726465"}
     ],
     "gn-2525792": [
-      {"name":"Area Marina Protetta Isole Ciclopi","center":[15.158536,37.552005],"radiusM":762.1,"source":"osm","ref":"relation/6478436"},
-      {"name":"Zona C","center":[15.154996,37.549717],"radiusM":629.6,"source":"osm","ref":"relation/6822619"},
-      {"name":"Zona B","center":[15.167249,37.553939],"radiusM":401.9,"source":"osm","ref":"relation/6822620"},
-      {"name":"Zona A","center":[15.165031,37.558327],"radiusM":112,"source":"osm","ref":"relation/6822621"},
       {"name":"Riserva naturale integrale Complesso Immacolatelle e Micio Conti","center":[15.117831,37.557361],"radiusM":66.5,"source":"osm","ref":"way/43929460"},
-      {"name":"Riserva Naturale Integrale Isola Lachea e Faraglioni dei Ciclopi","center":[15.166174,37.561352],"radiusM":43.4,"source":"osm","ref":"relation/6478415"},
+      {"name":"Riserva Naturale Integrale Isola Lachea e Faraglioni dei Ciclopi","center":[15.166173,37.561353],"radiusM":28.4,"source":"osm","ref":"relation/6478415"},
       {"name":"Parco Lanza Filangeri","center":[15.140973,37.574561],"radiusM":38.4,"source":"osm","ref":"way/198134429"}
     ],
     "gn-3163853": [
@@ -481,7 +482,7 @@
       {"name":null,"center":[11.231828,44.481609],"radiusM":59.3,"source":"osm","ref":"way/260065282"},
       {"name":null,"center":[11.220766,44.472672],"radiusM":61.8,"source":"osm","ref":"way/260066313"},
       {"name":null,"center":[11.237406,44.477207],"radiusM":52.9,"source":"osm","ref":"way/260066307"},
-      {"name":null,"center":[11.244856,44.477711],"radiusM":86.3,"source":"osm","ref":"way/260066306"}
+      {"name":null,"center":[11.232842,44.496721],"radiusM":67.5,"source":"osm","ref":"way/260062188"}
     ],
     "gn-3163995": [
       {"name":"Ecoparco Gallini","center":[8.998982,44.987331],"radiusM":86.4,"source":"osm","ref":"way/1523416513"},
@@ -499,7 +500,7 @@
       {"name":null,"center":[12.319084,45.984901],"radiusM":41.5,"source":"osm","ref":"way/1346222410"},
       {"name":null,"center":[12.301837,45.995557],"radiusM":34,"source":"osm","ref":"way/694739627"},
       {"name":null,"center":[12.318673,45.983896],"radiusM":38.4,"source":"osm","ref":"way/1346222411"},
-      {"name":null,"center":[12.325539,45.983843],"radiusM":30.9,"source":"osm","ref":"way/1485474254"}
+      {"name":null,"center":[12.325522,45.983853],"radiusM":30.9,"source":"osm","ref":"way/1485474254"}
     ],
     "gn-3164039": [
       {"name":"Riserva Naturale Regionale Valle dell'Arcionello","center":[12.133778,42.414672],"radiusM":102.4,"source":"osm","ref":"way/668676603"},
@@ -517,7 +518,13 @@
       {"name":"Parco della Martesana","center":[9.274487,45.517571],"radiusM":45.7,"source":"osm","ref":"way/140413576"},
       {"name":null,"center":[9.304293,45.519271],"radiusM":71.3,"source":"osm","ref":"way/59536278"},
       {"name":null,"center":[9.2656,45.511338],"radiusM":95.9,"source":"osm","ref":"relation/8544719"},
-      {"name":null,"center":[9.289782,45.524822],"radiusM":37.9,"source":"osm","ref":"way/387942164"}
+      {"name":null,"center":[9.271434,45.518398],"radiusM":71.4,"source":"osm","ref":"way/482815010"},
+      {"name":"Parco Quasimodo","center":[9.289744,45.518812],"radiusM":89.6,"source":"osm","ref":"way/52511972"},
+      {"name":null,"center":[9.267116,45.513606],"radiusM":43,"source":"osm","ref":"relation/11303311"},
+      {"name":null,"center":[9.272574,45.516135],"radiusM":35.6,"source":"osm","ref":"way/391877153"},
+      {"name":null,"center":[9.295944,45.51218],"radiusM":40.8,"source":"osm","ref":"way/704530255"},
+      {"name":null,"center":[9.29358,45.518821],"radiusM":38.5,"source":"osm","ref":"relation/13716816"},
+      {"name":null,"center":[9.259634,45.508159],"radiusM":47.7,"source":"osm","ref":"way/617972499"}
     ],
     "gn-3164083": [
       {"name":"Parco Agricolo Nord Est","center":[9.365292,45.625523],"radiusM":191.4,"source":"osm","ref":"relation/7641531"},
@@ -526,9 +533,10 @@
       {"name":"Parco Gussi","center":[9.370054,45.617222],"radiusM":71.2,"source":"osm","ref":"way/380978695"},
       {"name":null,"center":[9.348081,45.606522],"radiusM":49.9,"source":"osm","ref":"relation/3755868"},
       {"name":"Giardino pubblico Borromeo","center":[9.347919,45.617942],"radiusM":43.8,"source":"osm","ref":"way/410101952"},
-      {"name":null,"center":[9.342079,45.617226],"radiusM":43,"source":"osm","ref":"way/501171821"},
-      {"name":null,"center":[9.340085,45.61803],"radiusM":28.2,"source":"osm","ref":"way/501171820"},
-      {"name":null,"center":[9.362385,45.618443],"radiusM":28.7,"source":"osm","ref":"way/579636108"}
+      {"name":null,"center":[9.362385,45.618443],"radiusM":28.7,"source":"osm","ref":"way/579636108"},
+      {"name":null,"center":[9.346336,45.600779],"radiusM":42.5,"source":"osm","ref":"way/409057151"},
+      {"name":null,"center":[9.353145,45.614417],"radiusM":37.2,"source":"osm","ref":"way/616273449"},
+      {"name":null,"center":[9.347556,45.598733],"radiusM":35.1,"source":"osm","ref":"way/409056281"}
     ],
     "gn-3164090": [
       {"name":"Parco dello Storga","center":[12.272598,45.693215],"radiusM":145.3,"source":"osm","ref":"way/62103787"},
@@ -596,7 +604,8 @@
       {"name":null,"center":[10.236973,43.888245],"radiusM":64,"source":"osm","ref":"way/24932872"},
       {"name":null,"center":[10.277118,43.881635],"radiusM":32.2,"source":"osm","ref":"way/190973190"},
       {"name":null,"center":[10.269899,43.884759],"radiusM":51.7,"source":"osm","ref":"way/192999647"},
-      {"name":null,"center":[10.280763,43.868867],"radiusM":46.9,"source":"osm","ref":"way/191193150"}
+      {"name":null,"center":[10.280763,43.868867],"radiusM":46.9,"source":"osm","ref":"way/191193150"},
+      {"name":"Parco Baden Powell","center":[10.255565,43.880444],"radiusM":52.1,"source":"osm","ref":"way/470033632"}
     ],
     "gn-3164440": [
       {"name":null,"center":[10.511917,44.923101],"radiusM":65.3,"source":"osm","ref":"way/345663152"},
@@ -631,7 +640,7 @@
       {"name":null,"center":[8.409758,45.300651],"radiusM":45.9,"source":"osm","ref":"way/80589053"},
       {"name":"Area Divertimenti Cascina Borghetto","center":[8.434958,45.317786],"radiusM":60.4,"source":"osm","ref":"way/69992330"},
       {"name":null,"center":[8.400335,45.308198],"radiusM":31.5,"source":"osm","ref":"way/245441309"},
-      {"name":null,"center":[8.436234,45.328103],"radiusM":32.4,"source":"osm","ref":"way/1414597581"},
+      {"name":null,"center":[8.436198,45.328077],"radiusM":30.1,"source":"osm","ref":"way/1414597581"},
       {"name":null,"center":[8.401193,45.307626],"radiusM":30.1,"source":"osm","ref":"way/245441306"}
     ],
     "gn-3164582": [
@@ -716,7 +725,8 @@
       {"name":null,"center":[11.290012,45.660266],"radiusM":60.6,"source":"osm","ref":"relation/5171022"},
       {"name":null,"center":[11.273455,45.648772],"radiusM":97.4,"source":"osm","ref":"relation/5171031"},
       {"name":null,"center":[11.311952,45.637588],"radiusM":60.4,"source":"osm","ref":"way/346692393"},
-      {"name":null,"center":[11.292624,45.629444],"radiusM":69.3,"source":"osm","ref":"relation/5171030"}
+      {"name":null,"center":[11.292624,45.629444],"radiusM":69.3,"source":"osm","ref":"relation/5171030"},
+      {"name":null,"center":[11.313413,45.642707],"radiusM":45.9,"source":"osm","ref":"relation/5171025"}
     ],
     "gn-3165072": [
       {"name":"Parco del Cormor Sud (way/1300890384)","center":[13.205786,46.05542],"radiusM":66.6,"source":"osm","ref":"way/1300890384"},
@@ -747,12 +757,14 @@
     "gn-3165198": [
       {"name":"Parco del Centenario","center":[9.056801,45.434093],"radiusM":78.7,"source":"osm","ref":"relation/6411695"},
       {"name":"Parco Cava Muggiano","center":[9.070445,45.43566],"radiusM":84.9,"source":"osm","ref":"way/195342522"},
-      {"name":null,"center":[9.086039,45.435189],"radiusM":43.3,"source":"osm","ref":"way/197947476"},
       {"name":null,"center":[9.075617,45.407661],"radiusM":54.8,"source":"osm","ref":"way/490076148"},
       {"name":null,"center":[9.053485,45.431488],"radiusM":38.8,"source":"osm","ref":"way/469459796"},
       {"name":"Parco Pablo Neruda","center":[9.067773,45.426531],"radiusM":43.3,"source":"osm","ref":"way/430527229"},
       {"name":"Parco Via Pirandello","center":[9.065887,45.431497],"radiusM":41.2,"source":"osm","ref":"way/329682703"},
-      {"name":"Parco Piero Gobetti","center":[9.083356,45.434273],"radiusM":34.8,"source":"osm","ref":"relation/7286183"}
+      {"name":null,"center":[9.06283,45.429854],"radiusM":43.5,"source":"osm","ref":"way/434772273"},
+      {"name":null,"center":[9.072722,45.432311],"radiusM":39.3,"source":"osm","ref":"way/399313069"},
+      {"name":null,"center":[9.074103,45.407138],"radiusM":34.9,"source":"osm","ref":"way/490076147"},
+      {"name":"Parco Virgilio","center":[9.075632,45.416228],"radiusM":29,"source":"osm","ref":"way/162025832"}
     ],
     "gn-3165201": [
       {"name":null,"center":[12.214928,45.665464],"radiusM":47.4,"source":"osm","ref":"way/1533951811"},
@@ -761,9 +773,10 @@
       {"name":"Parco Pubblico Uccio","center":[12.229469,45.677551],"radiusM":71.5,"source":"osm","ref":"way/438180547"},
       {"name":"Parco Ali Dorate","center":[12.212225,45.676211],"radiusM":61.4,"source":"osm","ref":"way/338630203"},
       {"name":null,"center":[12.216248,45.682045],"radiusM":55,"source":"osm","ref":"way/721668461"},
-      {"name":null,"center":[12.224257,45.659469],"radiusM":46.2,"source":"osm","ref":"way/686962462"},
+      {"name":null,"center":[12.224258,45.659469],"radiusM":46.2,"source":"osm","ref":"way/686962462"},
       {"name":"Parco Villa Manfrin","center":[12.258269,45.686054],"radiusM":29.5,"source":"osm","ref":"way/389107137"},
-      {"name":"Eliporto SUEM Treviso","center":[12.264178,45.655119],"radiusM":36.8,"source":"osm","ref":"way/782808477"}
+      {"name":"Eliporto SUEM Treviso","center":[12.264178,45.655119],"radiusM":36.8,"source":"osm","ref":"way/782808477"},
+      {"name":null,"center":[12.22184,45.680973],"radiusM":55.3,"source":"osm","ref":"way/647769870"}
     ],
     "gn-3165207": [
       {"name":"Parco del Roccolo","center":[9.56414,45.518669],"radiusM":72.7,"source":"osm","ref":"way/456075732"},
@@ -798,7 +811,7 @@
       {"name":"Parco delle Rimembranze","center":[8.737567,45.42738],"radiusM":29.5,"source":"osm","ref":"way/138187840"}
     ],
     "gn-3165322": [
-      {"name":"Villa Comunale","center":[16.42382,41.279654],"radiusM":43.5,"source":"osm","ref":"way/27694355"},
+      {"name":"Villa Comunale","center":[16.423771,41.279662],"radiusM":40.3,"source":"osm","ref":"way/27694355"},
       {"name":"Parco Madonna degli Scouts","center":[16.40989,41.275809],"radiusM":29.2,"source":"osm","ref":"way/1184183664"},
       {"name":"Giardino Botanico Sociale","center":[16.41615,41.274994],"radiusM":37.6,"source":"osm","ref":"way/475691475"},
       {"name":"Giardino Telesio","center":[16.435645,41.265187],"radiusM":28.6,"source":"osm","ref":"way/583777035"},
@@ -832,11 +845,14 @@
     "gn-3165456": [
       {"name":null,"center":[14.373964,40.781082],"radiusM":67.7,"source":"osm","ref":"way/644504788"},
       {"name":null,"center":[14.360049,40.79287],"radiusM":77.9,"source":"osm","ref":"way/629502304"},
-      {"name":"Miglio d'oro Park Hotel","center":[14.35265,40.804456],"radiusM":72.1,"source":"osm","ref":"way/346800354"},
       {"name":null,"center":[14.365592,40.788911],"radiusM":54.8,"source":"osm","ref":"way/644504800"},
       {"name":null,"center":[14.357333,40.792675],"radiusM":43.9,"source":"osm","ref":"way/629502307"},
       {"name":null,"center":[14.38411,40.773411],"radiusM":43.2,"source":"osm","ref":"way/539803299"},
-      {"name":null,"center":[14.357783,40.7937],"radiusM":32.6,"source":"osm","ref":"way/644504798"}
+      {"name":null,"center":[14.357783,40.7937],"radiusM":32.6,"source":"osm","ref":"way/644504798"},
+      {"name":"Parco Salvo D'Acquisto","center":[14.378922,40.779674],"radiusM":40,"source":"osm","ref":"way/279937757"},
+      {"name":null,"center":[14.360898,40.791697],"radiusM":32.9,"source":"osm","ref":"way/629502302"},
+      {"name":null,"center":[14.383677,40.779086],"radiusM":36.1,"source":"osm","ref":"way/539803347"},
+      {"name":null,"center":[14.372745,40.782177],"radiusM":41.4,"source":"osm","ref":"way/644504787"}
     ],
     "gn-3165475": [
       {"name":null,"center":[14.459777,40.745169],"radiusM":66.3,"source":"osm","ref":"way/398373176"},
@@ -846,7 +862,9 @@
       {"name":"Parco di Villa Parnaso","center":[14.442163,40.755456],"radiusM":45.6,"source":"osm","ref":"way/403696244"},
       {"name":null,"center":[14.450272,40.767917],"radiusM":29.1,"source":"osm","ref":"way/544852406"},
       {"name":"Parco del Sole","center":[14.429128,40.756638],"radiusM":29.8,"source":"osm","ref":"way/455564686"},
-      {"name":null,"center":[14.43107,40.762946],"radiusM":43.2,"source":"osm","ref":"way/411749855"}
+      {"name":null,"center":[14.43107,40.762946],"radiusM":43.2,"source":"osm","ref":"way/411749855"},
+      {"name":null,"center":[14.429909,40.75494],"radiusM":29.5,"source":"osm","ref":"way/410339556"},
+      {"name":"Parco Chiesa San Michele","center":[14.469498,40.737534],"radiusM":32.5,"source":"osm","ref":"way/1278066425"}
     ],
     "gn-3165524": [
       {"name":"Parco della Pellerina","center":[7.632781,45.089414],"radiusM":185.4,"source":"osm","ref":"relation/9139784"},
@@ -854,7 +872,11 @@
       {"name":"Riserva Naturale del Meisino","center":[7.725284,45.086883],"radiusM":178.7,"source":"osm","ref":"way/110331656"},
       {"name":"Parco Pietro Colletta","center":[7.721506,45.079234],"radiusM":187,"source":"osm","ref":"way/257920545"},
       {"name":"Parco Mario Carrara","center":[7.64589,45.087273],"radiusM":157.9,"source":"osm","ref":"way/37522626"},
-      {"name":"Parco agricolo laghetti Falchera","center":[7.722282,45.135381],"radiusM":144.4,"source":"osm","ref":"relation/11924930"}
+      {"name":"Parco agricolo laghetti Falchera","center":[7.722282,45.135381],"radiusM":144.4,"source":"osm","ref":"relation/11924930"},
+      {"name":"Parco del Valentino","center":[7.688123,45.057514],"radiusM":82.5,"source":"osm","ref":"way/549096612"},
+      {"name":"Parco Francesco Ruffini","center":[7.632913,45.057983],"radiusM":125.5,"source":"osm","ref":"way/37524337"},
+      {"name":"Parco Cavalieri di Vittorio Veneto","center":[7.653966,45.043357],"radiusM":80.8,"source":"osm","ref":"relation/15525019"},
+      {"name":null,"center":[7.722603,45.089308],"radiusM":122.4,"source":"osm","ref":"way/879300349"}
     ],
     "gn-3165595": [
       {"name":null,"center":[13.300182,43.226192],"radiusM":68.9,"source":"osm","ref":"way/199512001"},
@@ -895,7 +917,7 @@
       {"name":null,"center":[13.231881,41.289556],"radiusM":41.2,"source":"osm","ref":"way/594569545"},
       {"name":"Parco della Fossata","center":[13.254664,41.291754],"radiusM":37.3,"source":"osm","ref":"relation/8356169"},
       {"name":"Parco del Molo","center":[13.254033,41.282875],"radiusM":36,"source":"osm","ref":"way/448407188"},
-      {"name":"Parco Ghezzi","center":[13.248344,41.287784],"radiusM":33.1,"source":"osm","ref":"way/75300752"},
+      {"name":"Parco Ghezzi","center":[13.248346,41.287781],"radiusM":32.9,"source":"osm","ref":"way/75300752"},
       {"name":null,"center":[13.228691,41.285672],"radiusM":32.7,"source":"osm","ref":"way/1041401798"},
       {"name":null,"center":[13.230221,41.28571],"radiusM":31.6,"source":"osm","ref":"way/594971612"},
       {"name":null,"center":[13.230351,41.286701],"radiusM":31.8,"source":"osm","ref":"way/718322805"}
@@ -934,10 +956,9 @@
     ],
     "gn-3165926": [
       {"name":"Parco Archeologico delle Mura Greche \"Massimo Battista\"","center":[17.274953,40.461493],"radiusM":79.4,"source":"osm","ref":"way/481603579"},
-      {"name":"Giardini Antonio De Curtis","center":[17.272253,40.459815],"radiusM":35.7,"source":"osm","ref":"way/618988388"},
       {"name":"Giardini Virgilio","center":[17.25646,40.451412],"radiusM":31.4,"source":"osm","ref":"way/1584475116"},
       {"name":"Giardini Cordelia Jannelli","center":[17.260636,40.435138],"radiusM":41.9,"source":"osm","ref":"way/484207341"},
-      {"name":"Giardini Garibaldi","center":[17.23787,40.472783],"radiusM":42.3,"source":"osm","ref":"way/123457048"},
+      {"name":"Giardini Garibaldi","center":[17.237851,40.472717],"radiusM":42.3,"source":"osm","ref":"way/123457048"},
       {"name":"BAC – Parco della Musica","center":[17.250698,40.469458],"radiusM":35.5,"source":"osm","ref":"relation/17448906"},
       {"name":"Ex Baraccamenti Cattolica","center":[17.249739,40.469401],"radiusM":36.2,"source":"osm","ref":"relation/17448892"}
     ],
@@ -989,7 +1010,8 @@
     ],
     "gn-3166465": [
       {"name":null,"center":[14.19274,40.854928],"radiusM":196.4,"source":"osm","ref":"way/492382449"},
-      {"name":"Ex Campo Paradiso SSCN","center":[14.202053,40.849966],"radiusM":49.8,"source":"osm","ref":"way/414004685"}
+      {"name":"Ex Campo Paradiso SSCN","center":[14.202053,40.849966],"radiusM":49.8,"source":"osm","ref":"way/414004685"},
+      {"name":null,"center":[14.214154,40.845665],"radiusM":28.2,"source":"osm","ref":"way/738089178"}
     ],
     "gn-3166548": [
       {"name":null,"center":[11.335045,43.302006],"radiusM":49.3,"source":"osm","ref":"way/1083619642"},
@@ -1011,9 +1033,12 @@
       {"name":null,"center":[9.146183,45.651162],"radiusM":67.4,"source":"osm","ref":"way/751010851"},
       {"name":null,"center":[9.132984,45.641844],"radiusM":55.3,"source":"osm","ref":"relation/7371312"},
       {"name":null,"center":[9.135382,45.640279],"radiusM":41.1,"source":"osm","ref":"way/41536144"},
-      {"name":null,"center":[9.13129,45.627983],"radiusM":45.2,"source":"osm","ref":"way/979873532"},
-      {"name":null,"center":[9.15144,45.630069],"radiusM":50.1,"source":"osm","ref":"way/582812194"},
-      {"name":null,"center":[9.136485,45.638376],"radiusM":66.5,"source":"osm","ref":"way/762442608"}
+      {"name":null,"center":[9.136485,45.638376],"radiusM":66.5,"source":"osm","ref":"way/762442608"},
+      {"name":null,"center":[9.133436,45.635953],"radiusM":33.9,"source":"osm","ref":"relation/8813108"},
+      {"name":"Giardini Pubblici","center":[9.131343,45.655784],"radiusM":35,"source":"osm","ref":"way/186949572"},
+      {"name":"Parco di Baruccana","center":[9.168974,45.643419],"radiusM":39.2,"source":"osm","ref":"way/374599607"},
+      {"name":null,"center":[9.146232,45.654076],"radiusM":41.2,"source":"osm","ref":"way/1125788465"},
+      {"name":null,"center":[9.150249,45.642697],"radiusM":41.2,"source":"osm","ref":"way/1095847583"}
     ],
     "gn-3166576": [
       {"name":"Parco Castelverde","center":[7.74746,45.135047],"radiusM":103.2,"source":"osm","ref":"way/462288355"},
@@ -1024,7 +1049,8 @@
       {"name":"Parco Sandro Pertini","center":[7.762042,45.128265],"radiusM":28.6,"source":"osm","ref":"way/315503997"},
       {"name":null,"center":[7.786212,45.134081],"radiusM":49.9,"source":"osm","ref":"way/304469598"},
       {"name":"Parco Luciano Lama","center":[7.759308,45.143338],"radiusM":52.4,"source":"osm","ref":"way/544961458"},
-      {"name":"Parco dell'Acciaio","center":[7.773111,45.148142],"radiusM":34.4,"source":"osm","ref":"way/261291853"}
+      {"name":"Parco dell'Acciaio","center":[7.773111,45.148142],"radiusM":34.4,"source":"osm","ref":"way/261291853"},
+      {"name":null,"center":[7.78423,45.146213],"radiusM":28.3,"source":"osm","ref":"way/304252350"}
     ],
     "gn-3166595": [
       {"name":"Parco Mandela","center":[9.406833,44.271425],"radiusM":44.9,"source":"osm","ref":"way/458685757"},
@@ -1032,11 +1058,18 @@
     ],
     "gn-3166598": [
       {"name":null,"center":[9.212766,45.532112],"radiusM":90.7,"source":"osm","ref":"relation/2045445"},
-      {"name":null,"center":[9.200906,45.539454],"radiusM":97.3,"source":"osm","ref":"way/172544482"},
-      {"name":"Parco Sandra Mondaini e Raimondo Vianello","center":[9.237311,45.516912],"radiusM":82.5,"source":"osm","ref":"way/772001785"}
+      {"name":"Parco Sandra Mondaini e Raimondo Vianello","center":[9.237311,45.516912],"radiusM":82.5,"source":"osm","ref":"way/772001785"},
+      {"name":"Giardino Franca Rame","center":[9.239313,45.514998],"radiusM":69.7,"source":"osm","ref":"way/394691555"},
+      {"name":null,"center":[9.246441,45.519829],"radiusM":58.1,"source":"osm","ref":"way/533075582"},
+      {"name":null,"center":[9.250006,45.522654],"radiusM":46.1,"source":"osm","ref":"way/289723904"},
+      {"name":"Parco Carlo Marx","center":[9.248677,45.531428],"radiusM":62.4,"source":"osm","ref":"way/289734425"},
+      {"name":null,"center":[9.248238,45.519218],"radiusM":38.6,"source":"osm","ref":"relation/13983066"},
+      {"name":"Parco Francesco di Cataldo","center":[9.233097,45.513354],"radiusM":61.9,"source":"osm","ref":"way/24727847"},
+      {"name":"Parco archeologico industriale ex-Breda","center":[9.220528,45.529998],"radiusM":41.2,"source":"osm","ref":"way/25894579"},
+      {"name":"Parco Rurale Cascina Gatti","center":[9.249443,45.527557],"radiusM":58.6,"source":"osm","ref":"way/25962020"}
     ],
     "gn-3166601": [
-      {"name":"Area naturale protetta di interesse locale Podere La Querciola","center":[11.172225,43.8269],"radiusM":233.2,"source":"osm","ref":"relation/9351140"},
+      {"name":"Area naturale protetta di interesse locale Podere La Querciola","center":[11.172215,43.826904],"radiusM":233.1,"source":"osm","ref":"relation/9351140"},
       {"name":null,"center":[11.203347,43.810942],"radiusM":135.9,"source":"osm","ref":"relation/17363230"},
       {"name":null,"center":[11.216537,43.816846],"radiusM":174,"source":"osm","ref":"relation/18259490"},
       {"name":"Parco del Neto","center":[11.182612,43.844421],"radiusM":73.7,"source":"osm","ref":"way/60880808"},
@@ -1056,7 +1089,8 @@
       {"name":"Oasi Verde","center":[9.729977,45.669242],"radiusM":76.2,"source":"osm","ref":"relation/2587238"},
       {"name":null,"center":[9.726779,45.664246],"radiusM":44.9,"source":"osm","ref":"way/649670103"},
       {"name":null,"center":[9.722324,45.696444],"radiusM":46.6,"source":"osm","ref":"way/1534894929"},
-      {"name":null,"center":[9.7231,45.693655],"radiusM":75.7,"source":"osm","ref":"way/1534894931"}
+      {"name":null,"center":[9.7231,45.693655],"radiusM":75.7,"source":"osm","ref":"way/1534894931"},
+      {"name":null,"center":[9.707065,45.686184],"radiusM":74.5,"source":"osm","ref":"way/1550313852"}
     ],
     "gn-3166711": [
       {"name":"Oasi agricola del Meredo","center":[9.180345,45.647899],"radiusM":138.6,"source":"osm","ref":"way/749020437"},
@@ -1066,7 +1100,9 @@
       {"name":null,"center":[9.212441,45.664438],"radiusM":43.6,"source":"osm","ref":"way/747437756"},
       {"name":null,"center":[9.214899,45.63564],"radiusM":66.8,"source":"osm","ref":"way/729988744"},
       {"name":null,"center":[9.187918,45.660606],"radiusM":48.8,"source":"osm","ref":"way/645935665"},
-      {"name":"Parco della Pace","center":[9.195064,45.647939],"radiusM":68.2,"source":"osm","ref":"way/746172731"}
+      {"name":"Parco della Pace","center":[9.195064,45.647939],"radiusM":68.2,"source":"osm","ref":"way/746172731"},
+      {"name":null,"center":[9.179362,45.652942],"radiusM":57,"source":"osm","ref":"way/746172736"},
+      {"name":null,"center":[9.21277,45.661667],"radiusM":44.8,"source":"osm","ref":"way/518288673"}
     ],
     "gn-3166740": [
       {"name":"Labirinto di HORT","center":[13.199478,43.702931],"radiusM":74.1,"source":"osm","ref":"way/723812708"},
@@ -1081,10 +1117,12 @@
       {"name":null,"center":[9.116206,45.577681],"radiusM":30.6,"source":"osm","ref":"way/473176362"},
       {"name":null,"center":[9.1438,45.576316],"radiusM":60.6,"source":"osm","ref":"way/1478577357"},
       {"name":"Parco di Villa Sioli","center":[9.125039,45.578059],"radiusM":73.9,"source":"osm","ref":"way/27947298"},
-      {"name":null,"center":[9.131566,45.597084],"radiusM":47,"source":"osm","ref":"way/425770185"},
       {"name":null,"center":[9.116947,45.584094],"radiusM":30.9,"source":"osm","ref":"relation/7796577"},
       {"name":null,"center":[9.125757,45.57213],"radiusM":41.3,"source":"osm","ref":"way/465500272"},
-      {"name":"Parco Belloni","center":[9.14561,45.574801],"radiusM":46.9,"source":"osm","ref":"way/52174654"}
+      {"name":"Parco Belloni","center":[9.14561,45.574801],"radiusM":46.9,"source":"osm","ref":"way/52174654"},
+      {"name":"Parco Spinelli","center":[9.142012,45.574616],"radiusM":28.8,"source":"osm","ref":"way/49576631"},
+      {"name":null,"center":[9.117155,45.582412],"radiusM":45.4,"source":"osm","ref":"way/545825520"},
+      {"name":"Parco di Villa Monzini","center":[9.118921,45.575437],"radiusM":51.9,"source":"osm","ref":"way/139143906"}
     ],
     "gn-3166808": [
       {"name":"Parco della Besozza","center":[9.326299,45.47619],"radiusM":299.5,"source":"osm","ref":"way/197687953"},
@@ -1093,9 +1131,15 @@
       {"name":"Golfo Agricolo","center":[9.274574,45.493793],"radiusM":98.9,"source":"osm","ref":"relation/14034672"},
       {"name":"Fondazione ATM","center":[9.270777,45.476728],"radiusM":47.9,"source":"osm","ref":"way/274801269"},
       {"name":"Parco Europa","center":[9.301067,45.493507],"radiusM":83.3,"source":"osm","ref":"way/1418642537"},
-      {"name":"Parco Alhambra","center":[9.282792,45.496121],"radiusM":63.2,"source":"osm","ref":"relation/2706633"}
+      {"name":"Parco Alhambra","center":[9.282792,45.496121],"radiusM":63.2,"source":"osm","ref":"relation/2706633"},
+      {"name":null,"center":[9.310182,45.474496],"radiusM":49,"source":"osm","ref":"way/370871009"},
+      {"name":null,"center":[9.284063,45.492141],"radiusM":54.1,"source":"osm","ref":"way/617972438"},
+      {"name":null,"center":[9.276631,45.479882],"radiusM":32.1,"source":"osm","ref":"way/442969484"}
     ],
-    "gn-3166830": [],
+    "gn-3166830": [
+      {"name":"Parco San Gaetano Errico","center":[14.267846,40.891827],"radiusM":43.3,"source":"osm","ref":"way/507643533"},
+      {"name":"Parco Emilia Laudati","center":[14.264974,40.898663],"radiusM":46.8,"source":"osm","ref":"way/262872821"}
+    ],
     "gn-3166917": [
       {"name":null,"center":[11.344662,45.701577],"radiusM":82.8,"source":"osm","ref":"way/1482610469"},
       {"name":"Parco Robinson","center":[11.336763,45.721962],"radiusM":77.6,"source":"osm","ref":"way/105069858"},
@@ -1152,7 +1196,11 @@
       {"name":null,"center":[10.797739,44.561469],"radiusM":106,"source":"osm","ref":"way/186707731"},
       {"name":"Parco Vistarino","center":[10.781029,44.535618],"radiusM":74.9,"source":"osm","ref":"way/125666042"},
       {"name":"Cà Marta","center":[10.792192,44.56002],"radiusM":83.9,"source":"osm","ref":"way/124036121"},
-      {"name":"Parco dell'Albero D'Oro","center":[10.783136,44.526287],"radiusM":64.2,"source":"osm","ref":"way/186962975"}
+      {"name":"Parco dell'Albero D'Oro","center":[10.783136,44.526287],"radiusM":64.2,"source":"osm","ref":"way/186962975"},
+      {"name":null,"center":[10.777107,44.531389],"radiusM":43.5,"source":"osm","ref":"way/1134228726"},
+      {"name":null,"center":[10.801063,44.552785],"radiusM":43.3,"source":"osm","ref":"way/209219909"},
+      {"name":"ARCI Caccia","center":[10.767773,44.531494],"radiusM":91.4,"source":"osm","ref":"way/484367260"},
+      {"name":"Parco Amico","center":[10.794458,44.540931],"radiusM":37.5,"source":"osm","ref":"way/209219908"}
     ],
     "gn-3167096": [
       {"name":"Orti di San Pietro in Silki","center":[8.549464,40.717149],"radiusM":109.1,"source":"osm","ref":"relation/19956868"},
@@ -1184,7 +1232,11 @@
       {"name":null,"center":[9.044309,45.612428],"radiusM":28.4,"source":"osm","ref":"relation/7508120"},
       {"name":null,"center":[9.048277,45.636415],"radiusM":55.1,"source":"osm","ref":"way/1471989816"},
       {"name":null,"center":[9.01495,45.636909],"radiusM":35.7,"source":"osm","ref":"way/1477891877"},
-      {"name":null,"center":[9.050391,45.620908],"radiusM":40.9,"source":"osm","ref":"way/1471939768"}
+      {"name":null,"center":[9.050391,45.620908],"radiusM":40.9,"source":"osm","ref":"way/1471939768"},
+      {"name":null,"center":[9.048393,45.616559],"radiusM":31.6,"source":"osm","ref":"way/1471939783"},
+      {"name":null,"center":[9.049786,45.618672],"radiusM":31.2,"source":"osm","ref":"way/695805794"},
+      {"name":"Parco De Rocchi","center":[9.036931,45.628734],"radiusM":33.6,"source":"osm","ref":"way/315482430"},
+      {"name":null,"center":[9.025515,45.617078],"radiusM":36.6,"source":"osm","ref":"way/1478895935"}
     ],
     "gn-3167116": [
       {"name":null,"center":[14.603529,40.792691],"radiusM":34.9,"source":"osm","ref":"way/145504593"},
@@ -1206,17 +1258,12 @@
       {"name":null,"center":[14.246617,40.939796],"radiusM":48.7,"source":"osm","ref":"way/773894415"},
       {"name":null,"center":[14.243087,40.947777],"radiusM":50.3,"source":"osm","ref":"way/549307283"},
       {"name":null,"center":[14.232385,40.933819],"radiusM":36.8,"source":"osm","ref":"way/556798256"},
-      {"name":null,"center":[14.232711,40.923261],"radiusM":30.4,"source":"osm","ref":"way/594765362"}
+      {"name":null,"center":[14.242081,40.939986],"radiusM":30.2,"source":"osm","ref":"way/549306384"}
     ],
     "gn-3167509": [
       {"name":"Parco Nazionale del Vesuvio","center":[14.415438,40.856856],"radiusM":571.2,"source":"osm","ref":"way/757317072"},
       {"name":"Parco pubblico Tortora Brayda","center":[14.386294,40.871943],"radiusM":43.8,"source":"osm","ref":"way/377509679"},
       {"name":null,"center":[14.408777,40.878961],"radiusM":49.9,"source":"osm","ref":"way/1488896049"},
-      {"name":null,"center":[14.377844,40.867177],"radiusM":50,"source":"osm","ref":"way/1488670754"},
-      {"name":null,"center":[14.373726,40.862935],"radiusM":34.4,"source":"osm","ref":"way/1488670711"},
-      {"name":null,"center":[14.372846,40.869474],"radiusM":45.5,"source":"osm","ref":"way/1488670755"},
-      {"name":null,"center":[14.375004,40.869382],"radiusM":34.5,"source":"osm","ref":"way/1488670759"},
-      {"name":null,"center":[14.376119,40.869061],"radiusM":33.6,"source":"osm","ref":"way/1488670758"},
       {"name":null,"center":[14.395974,40.868744],"radiusM":28.6,"source":"osm","ref":"way/729536081"}
     ],
     "gn-3167561": [
@@ -1276,7 +1323,8 @@
       {"name":"Parco Pragranda","center":[7.754529,45.107915],"radiusM":55.9,"source":"osm","ref":"way/508444518"},
       {"name":null,"center":[7.74961,45.093978],"radiusM":30.5,"source":"osm","ref":"way/757311495"},
       {"name":null,"center":[7.738969,45.097631],"radiusM":34.5,"source":"osm","ref":"way/595902044"},
-      {"name":null,"center":[7.765593,45.112823],"radiusM":45.5,"source":"osm","ref":"way/670500736"}
+      {"name":null,"center":[7.765593,45.112823],"radiusM":45.5,"source":"osm","ref":"way/670500736"},
+      {"name":null,"center":[7.791009,45.09387],"radiusM":43.4,"source":"osm","ref":"way/878257864"}
     ],
     "gn-3168175": [
       {"name":"Gessi Bolognesi, Calanchi dell'Abbadessa","center":[11.404536,44.449923],"radiusM":208.2,"source":"osm","ref":"relation/3548872"},
@@ -1286,7 +1334,7 @@
       {"name":null,"center":[11.427392,44.473482],"radiusM":74.6,"source":"osm","ref":"way/261353318"},
       {"name":null,"center":[11.408969,44.475889],"radiusM":72,"source":"osm","ref":"way/261353323"},
       {"name":null,"center":[11.419279,44.465178],"radiusM":114.7,"source":"osm","ref":"way/1419711443"},
-      {"name":"Parco Carlo Urbani (way/261351791)","center":[11.384581,44.463963],"radiusM":79.2,"source":"osm","ref":"way/261351791"},
+      {"name":"Parco Carlo Urbani","center":[11.384581,44.463963],"radiusM":79.2,"source":"osm","ref":"way/261351791"},
       {"name":"Giardino Domenico Acerbi","center":[11.383961,44.466685],"radiusM":52.9,"source":"osm","ref":"way/243594401"},
       {"name":null,"center":[11.422597,44.459768],"radiusM":47.1,"source":"osm","ref":"way/261353338"}
     ],
@@ -1296,8 +1344,12 @@
       {"name":"Parco dei Giganti","center":[9.303898,45.388107],"radiusM":68.5,"source":"osm","ref":"way/392631084"},
       {"name":"Oasi WWF Via Bambini di Beslan","center":[9.306376,45.385543],"radiusM":65.9,"source":"osm","ref":"way/934207117"},
       {"name":"Oasi del Municipio di San Giuliano Milanese","center":[9.285428,45.401302],"radiusM":31.2,"source":"osm","ref":"way/304840615"},
-      {"name":"Snamwood","center":[9.284433,45.409839],"radiusM":35.1,"source":"osm","ref":"way/1033349620"},
-      {"name":null,"center":[9.289253,45.398601],"radiusM":33.7,"source":"osm","ref":"way/304844294"}
+      {"name":null,"center":[9.289253,45.398601],"radiusM":33.7,"source":"osm","ref":"way/304844294"},
+      {"name":"Oasi del Monastero della Vittoria","center":[9.289794,45.390996],"radiusM":48.1,"source":"osm","ref":"way/934206655"},
+      {"name":null,"center":[9.291359,45.403267],"radiusM":57.8,"source":"osm","ref":"way/304847445"},
+      {"name":"Parco Serenella","center":[9.281569,45.395024],"radiusM":30.6,"source":"osm","ref":"way/378107830"},
+      {"name":null,"center":[9.268576,45.385418],"radiusM":39.9,"source":"osm","ref":"way/803084592"},
+      {"name":null,"center":[9.274704,45.378541],"radiusM":28.9,"source":"osm","ref":"way/1273375809"}
     ],
     "gn-3168231": [
       {"name":null,"center":[11.554541,43.57236],"radiusM":61.8,"source":"osm","ref":"way/791438419"},
@@ -1337,20 +1389,19 @@
     "gn-3168257": [
       {"name":"Parco Massimo Troisi","center":[14.314299,40.833162],"radiusM":65.6,"source":"osm","ref":"way/349487635"},
       {"name":"Parco Teodosia","center":[14.29853,40.839938],"radiusM":38.9,"source":"osm","ref":"way/262876197"},
-      {"name":null,"center":[14.329201,40.840535],"radiusM":28.7,"source":"osm","ref":"way/612103569"},
-      {"name":null,"center":[14.325798,40.847004],"radiusM":35.8,"source":"osm","ref":"way/672580588"},
-      {"name":null,"center":[14.324268,40.820822],"radiusM":42.2,"source":"osm","ref":"way/836306495"},
       {"name":null,"center":[14.313722,40.835573],"radiusM":36.8,"source":"osm","ref":"way/672503955"},
-      {"name":null,"center":[14.298015,40.84046],"radiusM":31.1,"source":"osm","ref":"way/672173787"},
-      {"name":null,"center":[14.324545,40.85241],"radiusM":31.2,"source":"osm","ref":"way/672574815"}
+      {"name":null,"center":[14.298015,40.84046],"radiusM":31.1,"source":"osm","ref":"way/672173787"}
     ],
     "gn-3168309": [
       {"name":"Villa Vannucchi","center":[14.337533,40.830098],"radiusM":63.5,"source":"osm","ref":"way/259910463"},
       {"name":"Villa Bruno","center":[14.339535,40.82751],"radiusM":66.3,"source":"osm","ref":"way/259912012"},
-      {"name":null,"center":[14.342249,40.835723],"radiusM":67.4,"source":"osm","ref":"way/617726135"}
+      {"name":null,"center":[14.342249,40.835723],"radiusM":67.4,"source":"osm","ref":"way/617726135"},
+      {"name":"San Cristoforo","center":[14.355024,40.829911],"radiusM":62.8,"source":"osm","ref":"way/734195014"},
+      {"name":null,"center":[14.350971,40.826049],"radiusM":56.5,"source":"osm","ref":"way/557692944"},
+      {"name":null,"center":[14.33301,40.826009],"radiusM":44.5,"source":"osm","ref":"way/751390646"}
     ],
     "gn-3168414": [
-      {"name":"Area San Francesco","center":[9.252662,45.416488],"radiusM":117.9,"source":"osm","ref":"way/383110105"},
+      {"name":"Area San Francesco","center":[9.252762,45.416488],"radiusM":112.5,"source":"osm","ref":"way/383110105"},
       {"name":"Parco delle Anse del Lambro","center":[9.286581,45.422246],"radiusM":49.2,"source":"osm","ref":"way/640034626"},
       {"name":"Parco Tre Palle","center":[9.271834,45.42567],"radiusM":41.2,"source":"osm","ref":"way/30830988"},
       {"name":"Parco dei Conigli","center":[9.281025,45.410783],"radiusM":123.1,"source":"osm","ref":"way/185402781"},
@@ -1358,7 +1409,8 @@
       {"name":"Parco Nord di San Giuliano Milanese","center":[9.276017,45.406104],"radiusM":112.2,"source":"osm","ref":"way/154407172"},
       {"name":"Parco \"Gustavo Hauser\"","center":[9.269143,45.400516],"radiusM":46.8,"source":"osm","ref":"way/488868417"},
       {"name":null,"center":[9.254018,45.391357],"radiusM":52.3,"source":"osm","ref":"way/228672521"},
-      {"name":null,"center":[9.280859,45.432406],"radiusM":61.4,"source":"osm","ref":"way/306106679"}
+      {"name":null,"center":[9.280859,45.432406],"radiusM":61.4,"source":"osm","ref":"way/306106679"},
+      {"name":null,"center":[9.237529,45.408833],"radiusM":77,"source":"osm","ref":"way/446923097"}
     ],
     "gn-3168429": [
       {"name":"Parco Pubblico Federico Fellini","center":[12.59708,45.63553],"radiusM":43.6,"source":"osm","ref":"way/1312242534"},
@@ -1444,7 +1496,7 @@
       {"name":null,"center":[16.501453,41.114919],"radiusM":29.4,"source":"osm","ref":"way/1371909228"}
     ],
     "gn-3168775": [
-      {"name":null,"center":[17.013254,41.011278],"radiusM":43.4,"source":"osm","ref":"way/331456099"}
+      {"name":null,"center":[17.01366,41.010931],"radiusM":33.4,"source":"osm","ref":"way/1597590881"}
     ],
     "gn-3168837": [
       {"name":null,"center":[9.16105,45.360698],"radiusM":80.8,"source":"osm","ref":"way/36858285"},
@@ -1455,7 +1507,8 @@
       {"name":null,"center":[9.152338,45.377175],"radiusM":55.7,"source":"osm","ref":"way/202460177"},
       {"name":null,"center":[9.131205,45.383486],"radiusM":100.6,"source":"osm","ref":"way/310077553"},
       {"name":null,"center":[9.125735,45.385002],"radiusM":103.1,"source":"osm","ref":"way/310077548"},
-      {"name":null,"center":[9.128772,45.383043],"radiusM":95.4,"source":"osm","ref":"way/310075792"}
+      {"name":null,"center":[9.128772,45.383043],"radiusM":95.4,"source":"osm","ref":"way/310075792"},
+      {"name":null,"center":[9.149593,45.362347],"radiusM":86.4,"source":"osm","ref":"way/167050846"}
     ],
     "gn-3168843": [
       {"name":null,"center":[11.7706,45.086473],"radiusM":105,"source":"osm","ref":"way/225162476"},
@@ -1520,10 +1573,13 @@
       {"name":"Parco regionale di Veio","center":[12.481237,41.983288],"radiusM":290.2,"source":"osm","ref":"relation/2946220"},
       {"name":"Riserva Naturale della Tenuta dei Massimi","center":[12.409082,41.840202],"radiusM":171.5,"source":"osm","ref":"relation/2984940"},
       {"name":"Riserva Naturale dell'Insugherata","center":[12.404512,41.971583],"radiusM":200.6,"source":"osm","ref":"relation/2984910"},
-      {"name":"Parco Valle dell'Aniene (relation/14150081)","center":[12.593944,41.924011],"radiusM":250.3,"source":"osm","ref":"relation/14150081"},
+      {"name":"Parco Valle dell'Aniene","center":[12.593944,41.924011],"radiusM":250.3,"source":"osm","ref":"relation/14150081"},
       {"name":"Riserva Naturale Valle dei Casali","center":[12.428996,41.865588],"radiusM":211.5,"source":"osm","ref":"relation/2985749"},
       {"name":"Parco Agricolo di Casal del Marmo","center":[12.401106,41.950695],"radiusM":263.2,"source":"osm","ref":"way/60417331"},
-      {"name":"Parco della Caffarella","center":[12.528077,41.861359],"radiusM":169.2,"source":"osm","ref":"relation/2990870"}
+      {"name":"Parco della Caffarella","center":[12.528077,41.861359],"radiusM":169.2,"source":"osm","ref":"relation/2990870"},
+      {"name":"Riserva Naturale dell'Acquafredda","center":[12.398044,41.893492],"radiusM":164.1,"source":"osm","ref":"relation/9741183"},
+      {"name":"Parco Regionale Urbano del Pineto","center":[12.428887,41.909587],"radiusM":128.8,"source":"osm","ref":"way/224670008"},
+      {"name":"Riserva Naturale di Monte Mario","center":[12.448195,41.933833],"radiusM":94.3,"source":"osm","ref":"relation/2984896"}
     ],
     "gn-3169181": [
       {"name":null,"center":[12.715014,41.759044],"radiusM":43,"source":"osm","ref":"relation/11915593"},
@@ -1597,34 +1653,37 @@
       {"name":"Parco del Santuario dell'Addolorata","center":[9.037172,45.534507],"radiusM":68.4,"source":"osm","ref":"way/583672939"},
       {"name":null,"center":[9.01746,45.540431],"radiusM":50.5,"source":"osm","ref":"relation/13585551"},
       {"name":null,"center":[9.009832,45.52792],"radiusM":70.5,"source":"osm","ref":"way/1154079524"},
-      {"name":"Parco Caduti sul Lavoro","center":[9.039695,45.53618],"radiusM":53.8,"source":"osm","ref":"way/967051273"}
+      {"name":"Parco Caduti sul Lavoro","center":[9.039695,45.53618],"radiusM":53.8,"source":"osm","ref":"way/967051273"},
+      {"name":null,"center":[9.012875,45.52697],"radiusM":46.6,"source":"osm","ref":"way/1072771317"},
+      {"name":"Parco Mattei","center":[9.024546,45.525524],"radiusM":30.7,"source":"osm","ref":"way/186796085"}
     ],
     "gn-3169522": [
       {"name":"Rio Rodano, Fontanili di Fogliano e Ariolo e Oasi di Marmirolo","center":[10.657295,44.671921],"radiusM":116.5,"source":"osm","ref":"relation/3568452"},
       {"name":"Parco Nilde Iotti (ex Parco Ottavi)","center":[10.598977,44.699318],"radiusM":67.9,"source":"osm","ref":"relation/7615766"},
       {"name":"Parco delle Acque Chiare","center":[10.648545,44.672423],"radiusM":69.2,"source":"osm","ref":"relation/5900316"},
       {"name":null,"center":[10.658186,44.695872],"radiusM":51.5,"source":"osm","ref":"relation/8810426"},
-      {"name":"Parco del Crostolo (way/374104618)","center":[10.61467,44.724025],"radiusM":32.2,"source":"osm","ref":"way/374104618"},
+      {"name":"Parco del Crostolo","center":[10.61467,44.724025],"radiusM":32.2,"source":"osm","ref":"way/374104618"},
       {"name":"Bosco Urbano Agitu Ideo Gudeta","center":[10.604367,44.67747],"radiusM":60.3,"source":"osm","ref":"way/374267138"},
       {"name":"Parco il Noce Nero","center":[10.6414,44.681556],"radiusM":65.5,"source":"osm","ref":"way/372184426"},
       {"name":"Parco del Popolo","center":[10.631125,44.702605],"radiusM":57.1,"source":"osm","ref":"relation/6747979"},
-      {"name":"Parco Nelson Mandela","center":[10.639281,44.67655],"radiusM":40.1,"source":"osm","ref":"way/393246798"},
+      {"name":"Parco Nelson Mandela","center":[10.639241,44.676448],"radiusM":38.6,"source":"osm","ref":"way/393246798"},
       {"name":"Parco della Mirandola","center":[10.597192,44.706647],"radiusM":66.8,"source":"osm","ref":"way/315077619"}
     ],
     "gn-3169561": [
       {"name":null,"center":[12.18084,44.429123],"radiusM":145.8,"source":"osm","ref":"relation/21703582"},
       {"name":null,"center":[12.170983,44.406722],"radiusM":97.2,"source":"osm","ref":"relation/21775606"},
+      {"name":null,"center":[12.193984,44.393637],"radiusM":152.6,"source":"osm","ref":"relation/23146873"},
       {"name":null,"center":[12.230948,44.403597],"radiusM":134.1,"source":"osm","ref":"relation/22382080"},
       {"name":"Parco Teodorico","center":[12.207942,44.427912],"radiusM":62.8,"source":"osm","ref":"relation/21703663"},
       {"name":"Parco Baronio","center":[12.182307,44.406792],"radiusM":49.5,"source":"osm","ref":"way/254584522"},
+      {"name":null,"center":[12.18971,44.392206],"radiusM":139.8,"source":"osm","ref":"relation/23146872"},
       {"name":null,"center":[12.222788,44.399859],"radiusM":85.1,"source":"osm","ref":"relation/22382092"},
       {"name":"Parco Urbano Cesarea","center":[12.220077,44.406933],"radiusM":46.4,"source":"osm","ref":"relation/22356139"},
-      {"name":null,"center":[12.213447,44.41418],"radiusM":97.7,"source":"osm","ref":"way/124847284"},
-      {"name":"Giardino Carlo Urbani","center":[12.180625,44.404351],"radiusM":64,"source":"osm","ref":"way/86343237"}
+      {"name":null,"center":[12.213447,44.41418],"radiusM":97.7,"source":"osm","ref":"way/124847284"}
     ],
     "gn-3169602": [
-      {"name":"Parco Naturale Regionale di Portofino - Aree contigue (relation/2689874)","center":[9.246491,44.36215],"radiusM":65.8,"source":"osm","ref":"relation/2689874"},
-      {"name":"Parco Luigi Casale","center":[9.238676,44.345734],"radiusM":58.7,"source":"osm","ref":"way/27775385"},
+      {"name":"Parco Naturale Regionale di Portofino - Aree contigue","center":[9.246491,44.36215],"radiusM":65.8,"source":"osm","ref":"relation/2689874"},
+      {"name":"Parco Luigi Casale","center":[9.238725,44.345698],"radiusM":57.1,"source":"osm","ref":"way/27775385"},
       {"name":"Parco Comunale Villa Durazzo","center":[9.210782,44.332327],"radiusM":39.7,"source":"osm","ref":"way/35825819"},
       {"name":"Parco delle Fontanine","center":[9.219524,44.355989],"radiusM":28.1,"source":"osm","ref":"way/459765203"},
       {"name":"Parco del flauto magico","center":[9.21084,44.336706],"radiusM":29.2,"source":"osm","ref":"way/23372341"}
@@ -1652,7 +1711,6 @@
       {"name":null,"center":[11.093042,43.893501],"radiusM":75.6,"source":"osm","ref":"way/322012788"}
     ],
     "gn-3169984": [
-      {"name":"Parco Archeologico Sommerso di Baia","center":[14.088339,40.825795],"radiusM":475.1,"source":"osm","ref":"way/414486526"},
       {"name":"Carney Park","center":[14.105031,40.851626],"radiusM":186.7,"source":"osm","ref":"way/29567889"},
       {"name":"La Villetta","center":[14.089894,40.845474],"radiusM":39.1,"source":"osm","ref":"relation/12565485"},
       {"name":null,"center":[14.095672,40.844474],"radiusM":32.8,"source":"osm","ref":"way/928191862"}
@@ -1666,15 +1724,12 @@
       {"name":null,"center":[15.81375,40.634854],"radiusM":32.4,"source":"osm","ref":"way/775600876"}
     ],
     "gn-3170055": [
-      {"name":"Area Marina Protetta Parco Sommerso di Gaiola","center":[14.189451,40.791666],"radiusM":145.7,"source":"osm","ref":"relation/5877260"},
-      {"name":"Zona A","center":[14.18858,40.792104],"radiusM":65.7,"source":"osm","ref":"relation/5877261"},
-      {"name":"Piazza Salvatore di Giacomo","center":[14.201236,40.804059],"radiusM":29.8,"source":"osm","ref":"way/122851279"},
-      {"name":null,"center":[14.178771,40.798386],"radiusM":30.6,"source":"osm","ref":"way/1556554016"}
+      {"name":"Piazza Salvatore di Giacomo","center":[14.201236,40.804059],"radiusM":29.8,"source":"osm","ref":"way/122851279"}
     ],
     "gn-3170069": [
       {"name":"Parco Robert Baden-Powell","center":[8.420127,40.83496],"radiusM":62.6,"source":"osm","ref":"way/1303492166"},
       {"name":null,"center":[8.41702,40.836735],"radiusM":80.6,"source":"osm","ref":"way/796933557"},
-      {"name":null,"center":[8.416728,40.83901],"radiusM":32.8,"source":"osm","ref":"way/794720674"},
+      {"name":null,"center":[8.416601,40.838946],"radiusM":31.4,"source":"osm","ref":"way/794720674"},
       {"name":"Parco San Gavino","center":[8.402264,40.83231],"radiusM":37.7,"source":"osm","ref":"way/279209541"},
       {"name":"Parco Chico Mendes","center":[8.415548,40.838256],"radiusM":37.1,"source":"osm","ref":"way/794720673"},
       {"name":null,"center":[8.416533,40.838939],"radiusM":28.2,"source":"osm","ref":"way/1539566249"}
@@ -1729,7 +1784,12 @@
     ],
     "gn-3170116": [
       {"name":null,"center":[14.349747,40.821722],"radiusM":76.8,"source":"osm","ref":"way/836291617"},
-      {"name":"San Cristoforo","center":[14.355024,40.829911],"radiusM":62.8,"source":"osm","ref":"way/734195014"}
+      {"name":"Villa Mascolo","center":[14.330489,40.822517],"radiusM":63.9,"source":"osm","ref":"way/673039078"},
+      {"name":null,"center":[14.326616,40.819138],"radiusM":55.2,"source":"osm","ref":"way/835754807"},
+      {"name":null,"center":[14.344989,40.816381],"radiusM":39.2,"source":"osm","ref":"way/837159927"},
+      {"name":"Villa di Portici","center":[14.33679,40.811295],"radiusM":31.2,"source":"osm","ref":"way/136197575"},
+      {"name":null,"center":[14.324268,40.820822],"radiusM":42.2,"source":"osm","ref":"way/836306495"},
+      {"name":null,"center":[14.328448,40.818119],"radiusM":35.3,"source":"osm","ref":"way/837159928"}
     ],
     "gn-3170147": [
       {"name":"Parco del Seminario","center":[12.682039,45.960899],"radiusM":83.5,"source":"osm","ref":"way/139801486"},
@@ -1748,7 +1808,12 @@
       {"name":"Parco Fratelli De Filippo","center":[14.341845,40.860326],"radiusM":105,"source":"osm","ref":"way/20046193"},
       {"name":"Parco De Simone","center":[14.328492,40.855229],"radiusM":61.6,"source":"osm","ref":"way/576668810"},
       {"name":null,"center":[14.340033,40.858843],"radiusM":43.2,"source":"osm","ref":"way/1018338539"},
-      {"name":null,"center":[14.313106,40.865023],"radiusM":61.5,"source":"osm","ref":"way/672556735"}
+      {"name":null,"center":[14.313106,40.865023],"radiusM":61.5,"source":"osm","ref":"way/672556735"},
+      {"name":null,"center":[14.334262,40.846258],"radiusM":33.4,"source":"osm","ref":"way/29507540"},
+      {"name":null,"center":[14.311211,40.862161],"radiusM":40.5,"source":"osm","ref":"way/672555328"},
+      {"name":null,"center":[14.344484,40.853461],"radiusM":30,"source":"osm","ref":"way/901205124"},
+      {"name":null,"center":[14.324545,40.85241],"radiusM":31.2,"source":"osm","ref":"way/672574815"},
+      {"name":null,"center":[14.337619,40.845743],"radiusM":30.3,"source":"osm","ref":"way/333356727"}
     ],
     "gn-3170272": [
       {"name":"Riserva delle Cerbaie e del Padule di Fucecchio","center":[10.63099,43.68151],"radiusM":101.8,"source":"osm","ref":"relation/3649887"},
@@ -1769,7 +1834,10 @@
       {"name":"Palestra Grande (II.7.1)","center":[14.493981,40.750629],"radiusM":48.7,"source":"osm","ref":"way/28929970"},
       {"name":null,"center":[14.489571,40.751776],"radiusM":28.3,"source":"osm","ref":"way/678690446"},
       {"name":null,"center":[14.481899,40.749875],"radiusM":35.1,"source":"osm","ref":"way/473872980"},
-      {"name":null,"center":[14.478519,40.753086],"radiusM":34.9,"source":"osm","ref":"way/473632060"}
+      {"name":null,"center":[14.478519,40.753086],"radiusM":34.9,"source":"osm","ref":"way/473632060"},
+      {"name":"Piazzale Giovanni XXIII","center":[14.498618,40.750319],"radiusM":42,"source":"osm","ref":"way/406492415"},
+      {"name":null,"center":[14.491149,40.75323],"radiusM":41,"source":"osm","ref":"way/678690453"},
+      {"name":null,"center":[14.492076,40.752468],"radiusM":29.7,"source":"osm","ref":"way/678690448"}
     ],
     "gn-3170341": [
       {"name":"Parco Giovanni Paolo II","center":[14.397727,40.905451],"radiusM":58.9,"source":"osm","ref":"way/297350895"},
@@ -1787,13 +1855,16 @@
       {"name":null,"center":[12.480275,41.660503],"radiusM":115.4,"source":"osm","ref":"way/1552759033"},
       {"name":null,"center":[12.502902,41.660038],"radiusM":94,"source":"osm","ref":"way/1149924276"},
       {"name":null,"center":[12.514313,41.652353],"radiusM":103.5,"source":"osm","ref":"way/1149920147"},
-      {"name":null,"center":[12.515005,41.647404],"radiusM":61.6,"source":"osm","ref":"way/1149895651"}
+      {"name":null,"center":[12.515005,41.647404],"radiusM":61.6,"source":"osm","ref":"way/1149895651"},
+      {"name":null,"center":[12.476688,41.661675],"radiusM":106.7,"source":"osm","ref":"way/1552759034"}
     ],
     "gn-3170446": [
-      {"name":"Orto Botanico di Napoli","center":[14.262758,40.864414],"radiusM":40.5,"source":"osm","ref":"way/29428054"},
       {"name":null,"center":[14.277903,40.880857],"radiusM":54.2,"source":"osm","ref":"way/291404414"},
       {"name":null,"center":[14.286357,40.882817],"radiusM":75.3,"source":"osm","ref":"way/291404751"},
-      {"name":null,"center":[14.297462,40.875027],"radiusM":44.6,"source":"osm","ref":"way/672428279"}
+      {"name":null,"center":[14.297462,40.875027],"radiusM":44.6,"source":"osm","ref":"way/672428279"},
+      {"name":null,"center":[14.279129,40.879377],"radiusM":49.3,"source":"osm","ref":"way/291404413"},
+      {"name":null,"center":[14.282615,40.881324],"radiusM":49.5,"source":"osm","ref":"way/291404416"},
+      {"name":null,"center":[14.310954,40.864774],"radiusM":55.1,"source":"osm","ref":"way/672556736"}
     ],
     "gn-3170457": [
       {"name":"Fondo Agricolo \"Nicola Nappo\"","center":[14.559663,40.788727],"radiusM":98.3,"source":"osm","ref":"way/904114296"},
@@ -1823,8 +1894,6 @@
       {"name":"Parco Ciro Esposito","center":[14.239996,40.900654],"radiusM":78.1,"source":"osm","ref":"relation/14118381"},
       {"name":null,"center":[14.232087,40.897726],"radiusM":29.6,"source":"osm","ref":"way/1044660509"},
       {"name":null,"center":[14.230368,40.90233],"radiusM":51.5,"source":"osm","ref":"way/1044660502"},
-      {"name":"Parco di Villa Capriccio","center":[14.245878,40.874103],"radiusM":55.8,"source":"osm","ref":"way/415229262"},
-      {"name":null,"center":[14.248656,40.896678],"radiusM":38.3,"source":"osm","ref":"way/1044660486"},
       {"name":"Parco Cupa Spinelli","center":[14.219176,40.894554],"radiusM":30.4,"source":"osm","ref":"way/555782437"},
       {"name":"Parco dell'Abbondanza","center":[14.230777,40.891691],"radiusM":34.6,"source":"osm","ref":"way/329268419"}
     ],
@@ -1861,10 +1930,14 @@
     "gn-3170676": [
       {"name":"Parco agricolo Sud Milano","center":[9.337145,45.496559],"radiusM":125.5,"source":"osm","ref":"relation/7641906"},
       {"name":"Parco delle Cascine di Pioltello","center":[9.316815,45.504105],"radiusM":162.8,"source":"osm","ref":"way/531496574"},
-      {"name":"Parco e Giardini Storici di Villa Alari (way/59511465)","center":[9.333024,45.522471],"radiusM":35.6,"source":"osm","ref":"way/59511465"},
       {"name":null,"center":[9.327771,45.493088],"radiusM":36.1,"source":"osm","ref":"way/646267345"},
       {"name":"Giardino Edoardo Ferravilla","center":[9.334927,45.502551],"radiusM":58.9,"source":"osm","ref":"way/140413572"},
-      {"name":null,"center":[9.317678,45.514734],"radiusM":58.1,"source":"osm","ref":"way/512836661"}
+      {"name":null,"center":[9.33061,45.494406],"radiusM":52.7,"source":"osm","ref":"way/592394259"},
+      {"name":null,"center":[9.330744,45.48052],"radiusM":40.6,"source":"osm","ref":"way/727693409"},
+      {"name":"Parco Bambine e Bambini di Černobyl’","center":[9.328483,45.498527],"radiusM":30.9,"source":"osm","ref":"way/382699844"},
+      {"name":null,"center":[9.32415,45.50481],"radiusM":31.1,"source":"osm","ref":"way/175718330"},
+      {"name":null,"center":[9.322325,45.496505],"radiusM":46.6,"source":"osm","ref":"way/646267344"},
+      {"name":null,"center":[9.321059,45.505824],"radiusM":39.8,"source":"osm","ref":"way/370478299"}
     ],
     "gn-3170694": [
       {"name":"Parco della Pace","center":[7.352306,44.891371],"radiusM":100.9,"source":"osm","ref":"way/535236014"},
@@ -1892,7 +1965,8 @@
       {"name":null,"center":[14.162876,40.846012],"radiusM":45.9,"source":"osm","ref":"way/1422989932"},
       {"name":null,"center":[14.158123,40.851688],"radiusM":54.8,"source":"osm","ref":"way/802293353"},
       {"name":"Parco Falcone e Borsellino","center":[14.172826,40.862194],"radiusM":45.4,"source":"osm","ref":"way/144904067"},
-      {"name":null,"center":[14.172343,40.850232],"radiusM":49.1,"source":"osm","ref":"way/1423264433"}
+      {"name":null,"center":[14.172343,40.850232],"radiusM":49.1,"source":"osm","ref":"way/1423264433"},
+      {"name":null,"center":[14.171239,40.850686],"radiusM":37.8,"source":"osm","ref":"way/1423264431"}
     ],
     "gn-3171058": [
       {"name":"Parco Fluviale Regionale del Trebbia","center":[9.668224,45.069645],"radiusM":293.5,"source":"osm","ref":"relation/10104116"},
@@ -1916,7 +1990,7 @@
       {"name":"Parco dell'ex Caserma \"Di Cocco\"","center":[14.221628,42.453518],"radiusM":47.6,"source":"osm","ref":"relation/13262131"},
       {"name":null,"center":[14.233696,42.468753],"radiusM":83.8,"source":"osm","ref":"way/845318456"},
       {"name":null,"center":[14.179021,42.443218],"radiusM":55.7,"source":"osm","ref":"relation/12705225"},
-      {"name":null,"center":[14.212089,42.448955],"radiusM":71.2,"source":"osm","ref":"way/1216448915"}
+      {"name":null,"center":[14.186269,42.473048],"radiusM":69.9,"source":"osm","ref":"way/865411399"}
     ],
     "gn-3171173": [
       {"name":"Parco Miralfiore","center":[12.902316,43.904348],"radiusM":69.9,"source":"osm","ref":"way/196176606"},
@@ -1927,7 +2001,8 @@
       {"name":null,"center":[12.916801,43.910014],"radiusM":66.9,"source":"osm","ref":"way/254676469"},
       {"name":null,"center":[12.887235,43.912655],"radiusM":47,"source":"osm","ref":"way/1517080598"},
       {"name":"Parco Comunale di Via del Cinema","center":[12.906095,43.888559],"radiusM":37.1,"source":"osm","ref":"way/962212599"},
-      {"name":null,"center":[12.926635,43.902653],"radiusM":43.6,"source":"osm","ref":"way/1416065933"}
+      {"name":null,"center":[12.926635,43.902653],"radiusM":43.6,"source":"osm","ref":"way/1416065933"},
+      {"name":"Parco Scarpellini","center":[12.919278,43.892613],"radiusM":36.6,"source":"osm","ref":"way/400553338"}
     ],
     "gn-3171180": [
       {"name":"Parco Chico Mendez","center":[12.362205,43.103409],"radiusM":122.9,"source":"osm","ref":"relation/9601288"},
@@ -1971,7 +2046,11 @@
       {"name":null,"center":[8.941741,45.576572],"radiusM":38.5,"source":"osm","ref":"way/455679875"},
       {"name":null,"center":[8.957016,45.549463],"radiusM":40.7,"source":"osm","ref":"way/234253701"},
       {"name":null,"center":[8.921827,45.546583],"radiusM":50.2,"source":"osm","ref":"way/482440116"},
-      {"name":"Parco di Villa Corvini","center":[8.950485,45.557814],"radiusM":40.4,"source":"osm","ref":"way/1015681377"}
+      {"name":"Parco di Villa Corvini","center":[8.950485,45.557814],"radiusM":40.4,"source":"osm","ref":"way/1015681377"},
+      {"name":null,"center":[8.947257,45.549385],"radiusM":36.2,"source":"osm","ref":"way/499444087"},
+      {"name":null,"center":[8.936111,45.569187],"radiusM":33.5,"source":"osm","ref":"way/444140235"},
+      {"name":null,"center":[8.922409,45.575701],"radiusM":36.6,"source":"osm","ref":"way/255378912"},
+      {"name":null,"center":[8.934755,45.564189],"radiusM":41.4,"source":"osm","ref":"way/482440105"}
     ],
     "gn-3171562": [
       {"name":null,"center":[16.700738,41.054812],"radiusM":60.1,"source":"osm","ref":"way/469382580"},
@@ -1999,9 +2078,9 @@
       {"name":null,"center":[14.599583,40.74114],"radiusM":55.7,"source":"osm","ref":"way/330203054"},
       {"name":null,"center":[14.620503,40.752146],"radiusM":34.5,"source":"osm","ref":"way/1387559647"},
       {"name":null,"center":[14.62749,40.746474],"radiusM":44.8,"source":"osm","ref":"way/308705393"},
-      {"name":null,"center":[14.640048,40.751928],"radiusM":30.4,"source":"osm","ref":"way/397725745"},
       {"name":null,"center":[14.626954,40.733959],"radiusM":29.3,"source":"osm","ref":"way/312477026"},
-      {"name":null,"center":[14.604541,40.734405],"radiusM":38.4,"source":"osm","ref":"way/331349692"}
+      {"name":null,"center":[14.604541,40.734405],"radiusM":38.4,"source":"osm","ref":"way/331349692"},
+      {"name":null,"center":[14.603521,40.732155],"radiusM":30.4,"source":"osm","ref":"way/330063705"}
     ],
     "gn-3171728": [
       {"name":null,"center":[11.850717,45.396782],"radiusM":88.1,"source":"osm","ref":"relation/4473281"},
@@ -2017,12 +2096,15 @@
     ],
     "gn-3171737": [
       {"name":"Parco comunale centro sportivo di Via Serra","center":[9.173509,45.573461],"radiusM":95.5,"source":"osm","ref":"way/47591206"},
-      {"name":null,"center":[9.183004,45.564438],"radiusM":78,"source":"osm","ref":"way/471625486"},
-      {"name":"Parco Chico Mendez","center":[9.183151,45.556677],"radiusM":71.3,"source":"osm","ref":"way/29324641"},
-      {"name":"Parco 2CR8","center":[9.170951,45.549284],"radiusM":40.5,"source":"osm","ref":"way/320705383"},
       {"name":null,"center":[9.163953,45.56599],"radiusM":83.1,"source":"osm","ref":"way/1317949903"},
       {"name":"Parco di Via Grandi","center":[9.170745,45.568218],"radiusM":48.2,"source":"osm","ref":"way/161366933"},
-      {"name":null,"center":[9.166448,45.56728],"radiusM":47.8,"source":"osm","ref":"way/1317949902"}
+      {"name":null,"center":[9.166448,45.56728],"radiusM":47.8,"source":"osm","ref":"way/1317949902"},
+      {"name":null,"center":[9.172762,45.563507],"radiusM":56,"source":"osm","ref":"way/50914281"},
+      {"name":null,"center":[9.162778,45.570619],"radiusM":36.7,"source":"osm","ref":"way/52332228"},
+      {"name":"Parco di Via Don Anghileri","center":[9.165954,45.583328],"radiusM":33.6,"source":"osm","ref":"way/466966521"},
+      {"name":null,"center":[9.161652,45.574948],"radiusM":55.5,"source":"osm","ref":"way/467476711"},
+      {"name":"Parco di Via Cappellini","center":[9.160201,45.57651],"radiusM":36.5,"source":"osm","ref":"way/50914300"},
+      {"name":null,"center":[9.168407,45.565608],"radiusM":53.1,"source":"osm","ref":"way/472156719"}
     ],
     "gn-3171778": [],
     "gn-3171786": [
@@ -2057,7 +2139,7 @@
     ],
     "gn-3172087": [
       {"name":"Parco Fausto Noce","center":[9.493523,40.927867],"radiusM":118.7,"source":"osm","ref":"way/23927519"},
-      {"name":null,"center":[9.520127,40.907354],"radiusM":119.7,"source":"osm","ref":"way/1238707443"},
+      {"name":null,"center":[9.520221,40.90743],"radiusM":110.2,"source":"osm","ref":"way/1238707443"},
       {"name":"Olbia Arena","center":[9.51087,40.935238],"radiusM":114.6,"source":"osm","ref":"way/1305451488"},
       {"name":"Parco dei Giusti fra le Nazioni","center":[9.488241,40.929704],"radiusM":45.8,"source":"osm","ref":"way/1372625968"},
       {"name":"Parco Robert Baden Powell","center":[9.487527,40.91259],"radiusM":42.4,"source":"osm","ref":"way/176967782"},
@@ -2100,7 +2182,11 @@
       {"name":"Parco Franco Verga","center":[9.144665,45.509568],"radiusM":70.6,"source":"osm","ref":"relation/3263763"},
       {"name":null,"center":[9.140554,45.521104],"radiusM":62.9,"source":"osm","ref":"way/35024201"},
       {"name":null,"center":[9.141671,45.54194],"radiusM":29.1,"source":"osm","ref":"way/400501745"},
-      {"name":null,"center":[9.14722,45.515263],"radiusM":77,"source":"osm","ref":"way/258102595"}
+      {"name":null,"center":[9.14722,45.515263],"radiusM":77,"source":"osm","ref":"way/258102595"},
+      {"name":"Parco Walter Chiari","center":[9.153216,45.514978],"radiusM":83.6,"source":"osm","ref":"way/169468239"},
+      {"name":"Parco Carlo Ghezzi","center":[9.138207,45.534972],"radiusM":57.6,"source":"osm","ref":"way/528937474"},
+      {"name":null,"center":[9.151914,45.513065],"radiusM":59.2,"source":"osm","ref":"way/258105066"},
+      {"name":null,"center":[9.14497,45.542261],"radiusM":33.8,"source":"osm","ref":"way/1496194761"}
     ],
     "gn-3172189": [
       {"name":"Parco Caduti di Tutte le Guerre","center":[8.635242,45.440208],"radiusM":68.6,"source":"osm","ref":"way/211637332"},
@@ -2118,7 +2204,13 @@
       {"name":"Parco Lago Nord","center":[9.18644,45.575859],"radiusM":101.2,"source":"osm","ref":"way/47591204"},
       {"name":"Piana del Novale","center":[9.201308,45.578034],"radiusM":97.3,"source":"osm","ref":"way/536039312"},
       {"name":"Centro Sportivo Comunale","center":[9.197692,45.581844],"radiusM":90.7,"source":"osm","ref":"way/170166995"},
-      {"name":null,"center":[9.180746,45.58677],"radiusM":41,"source":"osm","ref":"way/484824858"}
+      {"name":null,"center":[9.180746,45.58677],"radiusM":41,"source":"osm","ref":"way/484824858"},
+      {"name":null,"center":[9.183581,45.587379],"radiusM":40.5,"source":"osm","ref":"way/484824855"},
+      {"name":null,"center":[9.201631,45.573004],"radiusM":43.9,"source":"osm","ref":"way/471630701"},
+      {"name":null,"center":[9.182175,45.601224],"radiusM":64.9,"source":"osm","ref":"way/179408692"},
+      {"name":null,"center":[9.186793,45.591232],"radiusM":29.3,"source":"osm","ref":"way/377336817"},
+      {"name":null,"center":[9.205849,45.588318],"radiusM":41.4,"source":"osm","ref":"way/497865555"},
+      {"name":"Giardini del Villoresi","center":[9.176015,45.587399],"radiusM":44.4,"source":"osm","ref":"way/490958852"}
     ],
     "gn-3172227": [
       {"name":"Parco e giardino della Caserma Principe Amedeo","center":[14.532435,40.929864],"radiusM":56.1,"source":"osm","ref":"way/498268390"},
@@ -2145,7 +2237,11 @@
       {"name":null,"center":[14.662064,40.754183],"radiusM":49.7,"source":"osm","ref":"way/1574198826"},
       {"name":"Parco archeologico necropoli Pizzone","center":[14.676607,40.738154],"radiusM":43.5,"source":"osm","ref":"way/962215019"},
       {"name":null,"center":[14.664556,40.741104],"radiusM":44,"source":"osm","ref":"way/160670331"},
-      {"name":null,"center":[14.653053,40.748795],"radiusM":37.8,"source":"osm","ref":"way/311172986"}
+      {"name":null,"center":[14.680359,40.747727],"radiusM":41.1,"source":"osm","ref":"way/1536360808"},
+      {"name":null,"center":[14.679985,40.739465],"radiusM":29,"source":"osm","ref":"way/1553442691"},
+      {"name":null,"center":[14.661792,40.752969],"radiusM":44.5,"source":"osm","ref":"way/1574198834"},
+      {"name":"Parco Urbano\"Alfonso e Matteo Fresa\"","center":[14.666083,40.74231],"radiusM":46.8,"source":"osm","ref":"way/76726547"},
+      {"name":null,"center":[14.693333,40.726193],"radiusM":43.8,"source":"osm","ref":"way/1588181492"}
     ],
     "gn-3172244": [
       {"name":null,"center":[14.651137,40.735173],"radiusM":53.3,"source":"osm","ref":"way/1565599389"},
@@ -2153,7 +2249,11 @@
       {"name":null,"center":[14.642054,40.757269],"radiusM":32.1,"source":"osm","ref":"way/397725742"},
       {"name":null,"center":[14.64603,40.731747],"radiusM":38.4,"source":"osm","ref":"way/397894479"},
       {"name":null,"center":[14.656427,40.739937],"radiusM":52,"source":"osm","ref":"way/397893939"},
-      {"name":null,"center":[14.65687,40.761036],"radiusM":39.3,"source":"osm","ref":"way/1595766586"}
+      {"name":null,"center":[14.65687,40.761036],"radiusM":39.3,"source":"osm","ref":"way/1595766586"},
+      {"name":null,"center":[14.653053,40.748795],"radiusM":37.9,"source":"osm","ref":"way/311172986"},
+      {"name":null,"center":[14.659209,40.759132],"radiusM":37.7,"source":"osm","ref":"way/1583317286"},
+      {"name":null,"center":[14.646475,40.766594],"radiusM":41.1,"source":"osm","ref":"way/314298351"},
+      {"name":null,"center":[14.648693,40.736207],"radiusM":28.8,"source":"osm","ref":"way/397894036"}
     ],
     "gn-3172269": [
       {"name":"Parco Miraflores (Boschetto)","center":[7.631962,45.006037],"radiusM":61.4,"source":"osm","ref":"way/100669437"},
@@ -2163,7 +2263,9 @@
       {"name":"Parco Sangone","center":[7.639268,45.009206],"radiusM":108.8,"source":"osm","ref":"way/171609778"},
       {"name":"Italia 61","center":[7.667498,45.018882],"radiusM":114.2,"source":"osm","ref":"way/584934170"},
       {"name":null,"center":[7.631528,44.995657],"radiusM":59.1,"source":"osm","ref":"way/732599416"},
-      {"name":null,"center":[7.641829,44.995028],"radiusM":52.5,"source":"osm","ref":"way/327500763"}
+      {"name":null,"center":[7.641829,44.995028],"radiusM":52.5,"source":"osm","ref":"way/327500763"},
+      {"name":null,"center":[7.629536,44.993547],"radiusM":64.2,"source":"osm","ref":"way/1221988577"},
+      {"name":null,"center":[7.647586,45.015396],"radiusM":46,"source":"osm","ref":"way/85980061"}
     ],
     "gn-3172287": [
       {"name":"Villa Borghese","center":[12.647316,41.455801],"radiusM":87.6,"source":"osm","ref":"relation/8726983"},
@@ -2182,23 +2284,42 @@
       {"name":"Parco Laghetto Angelo Vassallo","center":[8.98161,45.549699],"radiusM":29.7,"source":"osm","ref":"way/44849008"},
       {"name":null,"center":[8.982969,45.557736],"radiusM":30,"source":"osm","ref":"way/483543272"},
       {"name":null,"center":[8.967007,45.552966],"radiusM":38.3,"source":"osm","ref":"way/483543250"},
-      {"name":"Boschetto di Cantone","center":[8.976977,45.542168],"radiusM":35.7,"source":"osm","ref":"way/366456666"}
+      {"name":"Boschetto di Cantone","center":[8.976977,45.542168],"radiusM":35.7,"source":"osm","ref":"way/366456666"},
+      {"name":"Parco Bersagliere Riccardo Belloni","center":[8.973317,45.552796],"radiusM":31.7,"source":"osm","ref":"way/483543262"},
+      {"name":null,"center":[8.966571,45.563465],"radiusM":41.8,"source":"osm","ref":"way/483479921"},
+      {"name":null,"center":[8.969653,45.55526],"radiusM":29.1,"source":"osm","ref":"way/483543261"}
     ],
     "gn-3172379": [
       {"name":null,"center":[18.04271,40.161504],"radiusM":36.2,"source":"osm","ref":"way/1257159919"},
       {"name":"Parco San Gerardo","center":[18.026946,40.187127],"radiusM":30.7,"source":"osm","ref":"way/1226979756"},
-      {"name":"Parco Franco Plantera","center":[18.020061,40.170586],"radiusM":32.9,"source":"osm","ref":"relation/16640836"},
+      {"name":"Urban Park Franco Plantera","center":[18.020061,40.170586],"radiusM":32.9,"source":"osm","ref":"way/1597626063"},
       {"name":"Parco Raho","center":[18.037687,40.174979],"radiusM":28.3,"source":"osm","ref":"way/550405453"},
       {"name":"Villa Comunale","center":[18.030523,40.176383],"radiusM":28.5,"source":"osm","ref":"way/584836862"}
     ],
-    "gn-3172394": [],
+    "gn-3172394": [
+      {"name":"Villa Comunale","center":[14.236559,40.832689],"radiusM":49.9,"source":"osm","ref":"way/349249586"},
+      {"name":"Orto Botanico di Napoli","center":[14.262759,40.864413],"radiusM":40.5,"source":"osm","ref":"way/29428054"},
+      {"name":null,"center":[14.251493,40.867345],"radiusM":81,"source":"osm","ref":"way/676333169"},
+      {"name":"Parco dell'Osservatorio Astronomico di Capodimonte","center":[14.255414,40.864346],"radiusM":42.8,"source":"osm","ref":"way/155968530"},
+      {"name":null,"center":[14.251315,40.863008],"radiusM":44.2,"source":"osm","ref":"way/671934822"},
+      {"name":null,"center":[14.207127,40.870091],"radiusM":49.5,"source":"osm","ref":"way/452679239"},
+      {"name":"Parco del Poggio","center":[14.2399,40.866747],"radiusM":30.2,"source":"osm","ref":"way/37346941"},
+      {"name":null,"center":[14.210688,40.868946],"radiusM":48.3,"source":"osm","ref":"way/452659313"},
+      {"name":"Parco di Villa Cellamare","center":[14.242577,40.83732],"radiusM":34.7,"source":"osm","ref":"way/556333740"},
+      {"name":null,"center":[14.215736,40.868877],"radiusM":67,"source":"osm","ref":"way/79263795"}
+    ],
     "gn-3172472": [],
     "gn-3172479": [
       {"name":"Parco Superga","center":[9.226501,45.58303],"radiusM":64.6,"source":"osm","ref":"relation/7162613"},
       {"name":"Oasi Sant'Eusebio","center":[9.215523,45.575186],"radiusM":31.1,"source":"osm","ref":"way/393292867"},
       {"name":"Giardini Montegrappa","center":[9.218323,45.593839],"radiusM":124.9,"source":"osm","ref":"way/41911553"},
       {"name":null,"center":[9.2497,45.589277],"radiusM":73.1,"source":"osm","ref":"way/157373044"},
-      {"name":null,"center":[9.247361,45.578282],"radiusM":64.4,"source":"osm","ref":"way/255272554"}
+      {"name":null,"center":[9.247361,45.578282],"radiusM":64.4,"source":"osm","ref":"way/255272554"},
+      {"name":null,"center":[9.220338,45.585273],"radiusM":33.2,"source":"osm","ref":"way/335246287"},
+      {"name":null,"center":[9.224517,45.576538],"radiusM":54.2,"source":"osm","ref":"way/330681795"},
+      {"name":"Parco Villoresi - Monza","center":[9.245382,45.587745],"radiusM":46,"source":"osm","ref":"way/157958219"},
+      {"name":null,"center":[9.222479,45.581874],"radiusM":58.1,"source":"osm","ref":"way/332702291"},
+      {"name":null,"center":[9.232205,45.590504],"radiusM":29.8,"source":"osm","ref":"way/266150791"}
     ],
     "gn-3172629": [
       {"name":"Parco di Monza","center":[9.289953,45.594855],"radiusM":173,"source":"osm","ref":"relation/2605686"},
@@ -2206,7 +2327,11 @@
       {"name":null,"center":[9.273465,45.602407],"radiusM":95.9,"source":"osm","ref":"way/242694848"},
       {"name":null,"center":[9.276215,45.601548],"radiusM":57.2,"source":"osm","ref":"way/242695202"},
       {"name":null,"center":[9.271025,45.601476],"radiusM":49.1,"source":"osm","ref":"way/242694845"},
-      {"name":null,"center":[9.294167,45.573397],"radiusM":56.5,"source":"osm","ref":"relation/3280212"}
+      {"name":null,"center":[9.294167,45.573397],"radiusM":56.5,"source":"osm","ref":"relation/3280212"},
+      {"name":null,"center":[9.261317,45.568227],"radiusM":66.2,"source":"osm","ref":"way/234282394"},
+      {"name":null,"center":[9.271778,45.599285],"radiusM":57.7,"source":"osm","ref":"way/242694846"},
+      {"name":null,"center":[9.273579,45.599907],"radiusM":63.2,"source":"osm","ref":"way/242694850"},
+      {"name":null,"center":[9.29727,45.593718],"radiusM":54.5,"source":"osm","ref":"way/233016064"}
     ],
     "gn-3172681": [
       {"name":"PARCO GIOCHI ALLENDE","center":[10.402224,45.414072],"radiusM":42.8,"source":"osm","ref":"way/1310492933"},
@@ -2242,7 +2367,9 @@
       {"name":null,"center":[12.616284,42.049051],"radiusM":62.1,"source":"osm","ref":"way/567396641"},
       {"name":null,"center":[12.593798,42.058722],"radiusM":69.4,"source":"osm","ref":"way/567460018"},
       {"name":null,"center":[12.59898,42.054027],"radiusM":81.4,"source":"osm","ref":"way/569284558"},
-      {"name":null,"center":[12.600695,42.066373],"radiusM":87.8,"source":"osm","ref":"way/564678830"}
+      {"name":null,"center":[12.600695,42.066373],"radiusM":87.8,"source":"osm","ref":"way/564678830"},
+      {"name":null,"center":[12.625248,42.045375],"radiusM":45.8,"source":"osm","ref":"way/564671338"},
+      {"name":null,"center":[12.602792,42.056675],"radiusM":79.3,"source":"osm","ref":"way/567458443"}
     ],
     "gn-3172828": [
       {"name":null,"center":[11.024731,43.934446],"radiusM":45.6,"source":"osm","ref":"way/389870577"},
@@ -2283,7 +2410,7 @@
       {"name":"Parco Manin","center":[12.048754,45.776291],"radiusM":49.4,"source":"osm","ref":"way/225741124"},
       {"name":null,"center":[12.068409,45.793896],"radiusM":41.4,"source":"osm","ref":"way/225741532"},
       {"name":null,"center":[12.027868,45.778151],"radiusM":48.9,"source":"osm","ref":"way/225744481"},
-      {"name":null,"center":[12.042034,45.772684],"radiusM":69.2,"source":"osm","ref":"way/129325205"}
+      {"name":"Parco villa Bertolini","center":[12.042034,45.772684],"radiusM":69.2,"source":"osm","ref":"way/225742370"}
     ],
     "gn-3173124": [
       {"name":"Parco Buzzacarini","center":[11.744608,45.23218],"radiusM":47,"source":"osm","ref":"way/289703959"},
@@ -2297,7 +2424,7 @@
     ],
     "gn-3173153": [
       {"name":"Riserva naturale regionale dei Laghi di Doberdò e Pietrarossa / Naravni rezervat Doberdobskega in Prelosnega jezera","center":[13.552012,45.823164],"radiusM":432.8,"source":"osm","ref":"way/1322682233"},
-      {"name":"Parco Intercomunale delle Risorgive di Schiavetti","center":[13.521872,45.785219],"radiusM":104.2,"source":"osm","ref":"way/398418425"},
+      {"name":"Parco Intercomunale delle Risorgive di Schiavetti","center":[13.522039,45.785127],"radiusM":90,"source":"osm","ref":"way/398418425"},
       {"name":null,"center":[13.521157,45.798494],"radiusM":80,"source":"osm","ref":"way/1494687621"},
       {"name":null,"center":[13.526768,45.819389],"radiusM":68.4,"source":"osm","ref":"way/297181413"},
       {"name":null,"center":[13.518993,45.822673],"radiusM":82.1,"source":"osm","ref":"way/233428383"},
@@ -2325,13 +2452,12 @@
     "gn-3173180": [
       {"name":"Parco delle Vallere","center":[7.67506,45.01212],"radiusM":134.9,"source":"osm","ref":"way/104387587"},
       {"name":null,"center":[7.66921,44.99664],"radiusM":52.7,"source":"osm","ref":"way/1204554966"},
-      {"name":null,"center":[7.663417,44.989154],"radiusM":57,"source":"osm","ref":"way/486341258"},
-      {"name":null,"center":[7.665935,45.017159],"radiusM":41.1,"source":"osm","ref":"way/174466518"},
-      {"name":null,"center":[7.663506,44.996313],"radiusM":28.9,"source":"osm","ref":"way/515606018"},
-      {"name":null,"center":[7.667442,44.995515],"radiusM":31.1,"source":"osm","ref":"way/1204554965"},
       {"name":null,"center":[7.710326,44.997997],"radiusM":63.3,"source":"osm","ref":"way/555314965"},
       {"name":null,"center":[7.706756,44.984406],"radiusM":39.9,"source":"osm","ref":"way/1480228152"},
-      {"name":null,"center":[7.710072,45.000179],"radiusM":28.6,"source":"osm","ref":"way/913681247"}
+      {"name":null,"center":[7.710072,45.000179],"radiusM":28.6,"source":"osm","ref":"way/913681247"},
+      {"name":null,"center":[7.711776,44.992758],"radiusM":29.2,"source":"osm","ref":"way/555318480"},
+      {"name":"Parco del Beato Bernardo","center":[7.696798,44.998025],"radiusM":34.1,"source":"osm","ref":"way/555743500"},
+      {"name":null,"center":[7.712381,45.003723],"radiusM":33.1,"source":"osm","ref":"way/896920156"}
     ],
     "gn-3173287": [
       {"name":"Parco Lama Martina","center":[16.592832,41.18623],"radiusM":89.9,"source":"osm","ref":"way/1005167174"},
@@ -2386,12 +2512,13 @@
       {"name":"Parco Ivana Cagnin","center":[12.111604,45.474014],"radiusM":44.8,"source":"osm","ref":"way/486654406"},
       {"name":"Parco 25 Aprile","center":[12.110503,45.495405],"radiusM":63,"source":"osm","ref":"way/83505390"},
       {"name":null,"center":[12.104955,45.498178],"radiusM":69.5,"source":"osm","ref":"way/1380234771"},
-      {"name":"Parco Pubblico di Villa Primo Maggio","center":[12.083876,45.503017],"radiusM":74.8,"source":"osm","ref":"way/254033882"},
+      {"name":"Parco Pubblico di Villa Primo Maggio","center":[12.083869,45.503018],"radiusM":74.8,"source":"osm","ref":"way/254033882"},
       {"name":null,"center":[12.112715,45.49343],"radiusM":59.6,"source":"osm","ref":"way/1340988426"},
       {"name":"Parco Francesca Morvillo","center":[12.106241,45.482718],"radiusM":31.9,"source":"osm","ref":"way/490582787"},
       {"name":"Parco \"Rabin\"","center":[12.114289,45.485578],"radiusM":40.7,"source":"osm","ref":"way/240603509"},
       {"name":"Giardino di Villa Bianchini","center":[12.082503,45.502044],"radiusM":40.5,"source":"osm","ref":"way/254033777"},
-      {"name":null,"center":[12.106205,45.482735],"radiusM":30.7,"source":"osm","ref":"relation/14630706"}
+      {"name":null,"center":[12.106205,45.482735],"radiusM":30.7,"source":"osm","ref":"relation/14630706"},
+      {"name":"Parco Villa Tessier","center":[12.107476,45.492259],"radiusM":45.2,"source":"osm","ref":"way/83897551"}
     ],
     "gn-3173370": [
       {"name":null,"center":[11.074465,44.899298],"radiusM":72.4,"source":"osm","ref":"way/208719827"},
@@ -2423,12 +2550,22 @@
     "gn-3173435": [
       {"name":"Parco della Vettabbia","center":[9.230813,45.418836],"radiusM":117.5,"source":"osm","ref":"way/222783160"},
       {"name":"Parco agricolo del Ticinello","center":[9.191021,45.421547],"radiusM":166.8,"source":"osm","ref":"relation/20660214"},
-      {"name":"Parco Lambro","center":[9.250872,45.495889],"radiusM":74.4,"source":"osm","ref":"relation/13956213"}
+      {"name":"Parco Lambro","center":[9.250872,45.495889],"radiusM":74.4,"source":"osm","ref":"relation/13956213"},
+      {"name":"Parco Aldo Aniasi","center":[9.105967,45.486604],"radiusM":234.8,"source":"osm","ref":"way/22818006"},
+      {"name":"Boscoincittà","center":[9.095925,45.486008],"radiusM":70.7,"source":"osm","ref":"way/24606253"},
+      {"name":"Parco Forlanini","center":[9.25971,45.46378],"radiusM":149.4,"source":"osm","ref":"relation/13954278"},
+      {"name":"Parco Sempione","center":[9.179522,45.475855],"radiusM":122.2,"source":"osm","ref":"relation/10172760"},
+      {"name":"Parco Porto di Mare","center":[9.237706,45.42594],"radiusM":177.4,"source":"osm","ref":"way/527052336"},
+      {"name":null,"center":[9.271374,45.453185],"radiusM":183.5,"source":"osm","ref":"way/306108821"},
+      {"name":null,"center":[9.265285,45.457687],"radiusM":216.9,"source":"osm","ref":"way/306110200"}
     ],
     "gn-3173473": [
       {"name":null,"center":[14.25012,40.875462],"radiusM":51.1,"source":"osm","ref":"way/676333174"},
-      {"name":null,"center":[14.251495,40.867347],"radiusM":81,"source":"osm","ref":"way/676333169"},
-      {"name":null,"center":[14.258037,40.87618],"radiusM":52.9,"source":"osm","ref":"way/494100698"}
+      {"name":null,"center":[14.258037,40.87618],"radiusM":52.9,"source":"osm","ref":"way/494100698"},
+      {"name":"Parco di Villa Capriccio","center":[14.245878,40.874102],"radiusM":55.8,"source":"osm","ref":"way/415229262"},
+      {"name":null,"center":[14.248669,40.896672],"radiusM":38.3,"source":"osm","ref":"way/1044660486"},
+      {"name":"Parco di Via Nicolardi","center":[14.238525,40.875328],"radiusM":33.6,"source":"osm","ref":"way/161979905"},
+      {"name":"Parco Mianella","center":[14.257282,40.88382],"radiusM":35.2,"source":"osm","ref":"way/262867362"}
     ],
     "gn-3173529": [
       {"name":"Parco San Giuliano","center":[12.277631,45.474067],"radiusM":188.5,"source":"osm","ref":"way/38126023"},
@@ -2459,13 +2596,8 @@
     ],
     "gn-3173582": [
       {"name":"Macchia di Gattaceca e Macchia del Barco","center":[12.646066,42.056709],"radiusM":127.4,"source":"osm","ref":"relation/7166507"},
-      {"name":null,"center":[12.625248,42.045375],"radiusM":45.8,"source":"osm","ref":"way/564671338"},
       {"name":null,"center":[12.665436,42.041448],"radiusM":38.9,"source":"osm","ref":"way/487712674"},
-      {"name":null,"center":[12.628543,42.052678],"radiusM":61,"source":"osm","ref":"way/577139270"},
-      {"name":null,"center":[12.62602,42.048357],"radiusM":42,"source":"osm","ref":"way/564671747"},
       {"name":"Parco 5 pini","center":[12.641636,42.038528],"radiusM":40.5,"source":"osm","ref":"way/564666496"},
-      {"name":null,"center":[12.624975,42.050483],"radiusM":34.5,"source":"osm","ref":"way/564640182"},
-      {"name":null,"center":[12.627262,42.051126],"radiusM":32,"source":"osm","ref":"relation/12431725"},
       {"name":null,"center":[12.645412,42.036403],"radiusM":42.3,"source":"osm","ref":"way/564655931"}
     ],
     "gn-3173599": [
@@ -2476,13 +2608,16 @@
       {"name":null,"center":[9.425115,45.483827],"radiusM":35.1,"source":"osm","ref":"way/1000804824"},
       {"name":null,"center":[9.442496,45.502421],"radiusM":50.1,"source":"osm","ref":"relation/17656095"},
       {"name":null,"center":[9.416323,45.498441],"radiusM":40.5,"source":"osm","ref":"way/176328869"},
-      {"name":null,"center":[9.429274,45.497675],"radiusM":32.8,"source":"osm","ref":"way/23784733"}
+      {"name":null,"center":[9.429274,45.497675],"radiusM":32.8,"source":"osm","ref":"way/23784733"},
+      {"name":null,"center":[9.444945,45.503605],"radiusM":48,"source":"osm","ref":"relation/17657330"},
+      {"name":null,"center":[9.429482,45.508515],"radiusM":30.4,"source":"osm","ref":"relation/13268233"}
     ],
     "gn-3173614": [
       {"name":null,"center":[14.228506,40.907731],"radiusM":148.1,"source":"osm","ref":"way/1044660506"},
       {"name":"Parco Corto Maltese","center":[14.241297,40.90897],"radiusM":64.9,"source":"osm","ref":"way/739614024"},
       {"name":null,"center":[14.227682,40.921806],"radiusM":32.6,"source":"osm","ref":"way/348751609"},
-      {"name":"Parco di Melito","center":[14.23066,40.929137],"radiusM":41.6,"source":"osm","ref":"way/549305381"}
+      {"name":"Parco di Melito","center":[14.23066,40.929137],"radiusM":41.6,"source":"osm","ref":"way/549305381"},
+      {"name":null,"center":[14.232714,40.923261],"radiusM":30.4,"source":"osm","ref":"way/594765362"}
     ],
     "gn-3173631": [
       {"name":"Oasi Bosco di Montorfano","center":[9.321756,45.36585],"radiusM":34.2,"source":"osm","ref":"way/41559365"},
@@ -2493,11 +2628,20 @@
       {"name":"Oasi Parco delle Noci","center":[9.316552,45.352995],"radiusM":58.4,"source":"osm","ref":"way/462166035"},
       {"name":null,"center":[9.323909,45.369027],"radiusM":42,"source":"osm","ref":"way/866828467"},
       {"name":null,"center":[9.337358,45.365566],"radiusM":31.2,"source":"osm","ref":"way/524532860"},
-      {"name":"Parco di Riozzo","center":[9.323701,45.345621],"radiusM":42.5,"source":"osm","ref":"way/106772307"}
+      {"name":"Parco di Riozzo","center":[9.323701,45.345621],"radiusM":42.5,"source":"osm","ref":"way/106772307"},
+      {"name":null,"center":[9.333215,45.342916],"radiusM":29.2,"source":"osm","ref":"way/792056639"}
     ],
     "gn-3173671": [
       {"name":"Parco dell'Unità d'Italia","center":[9.181296,45.670738],"radiusM":59.8,"source":"osm","ref":"relation/9598982"},
-      {"name":null,"center":[9.179358,45.652943],"radiusM":57,"source":"osm","ref":"way/746172736"}
+      {"name":null,"center":[9.174803,45.651407],"radiusM":29.1,"source":"osm","ref":"way/385130557"},
+      {"name":"Parco Santa Gianna Beretta Molla","center":[9.1658,45.65238],"radiusM":32.4,"source":"osm","ref":"way/1092154035"},
+      {"name":null,"center":[9.158177,45.655693],"radiusM":41.2,"source":"osm","ref":"way/264740314"},
+      {"name":null,"center":[9.156283,45.663995],"radiusM":43.4,"source":"osm","ref":"way/244775885"},
+      {"name":"Parco della Pace","center":[9.179078,45.67138],"radiusM":33.2,"source":"osm","ref":"relation/9598980"},
+      {"name":null,"center":[9.139288,45.672498],"radiusM":44.3,"source":"osm","ref":"way/974683578"},
+      {"name":null,"center":[9.14503,45.663263],"radiusM":46.9,"source":"osm","ref":"way/657255678"},
+      {"name":null,"center":[9.174581,45.667049],"radiusM":36,"source":"osm","ref":"way/787952669"},
+      {"name":null,"center":[9.152549,45.666094],"radiusM":38.5,"source":"osm","ref":"way/974384165"}
     ],
     "gn-3173721": [
       {"name":"Parco Quattro Novembre","center":[16.599202,40.670895],"radiusM":49.8,"source":"osm","ref":"relation/3289812"},
@@ -2515,9 +2659,10 @@
       {"name":null,"center":[10.320649,43.879661],"radiusM":56.3,"source":"osm","ref":"way/188239719"},
       {"name":null,"center":[10.33612,43.867096],"radiusM":58.3,"source":"osm","ref":"way/188810768"},
       {"name":null,"center":[10.321656,43.865568],"radiusM":57,"source":"osm","ref":"way/183786088"},
-      {"name":"Riserva del Chiarone","center":[10.351225,43.844259],"radiusM":34.5,"source":"osm","ref":"relation/5657656"},
       {"name":null,"center":[10.330915,43.866655],"radiusM":67.4,"source":"osm","ref":"way/188810779"},
-      {"name":null,"center":[10.336337,43.855391],"radiusM":30.9,"source":"osm","ref":"way/186736603"}
+      {"name":null,"center":[10.336337,43.855391],"radiusM":30.9,"source":"osm","ref":"way/186736603"},
+      {"name":null,"center":[10.351855,43.858428],"radiusM":40.3,"source":"osm","ref":"way/183540141"},
+      {"name":null,"center":[10.354859,43.847358],"radiusM":38.2,"source":"osm","ref":"way/187179137"}
     ],
     "gn-3173762": [
       {"name":"Parco Naturale Regionale Terra delle Gravine","center":[17.115754,40.606849],"radiusM":167.3,"source":"osm","ref":"relation/8221789"},
@@ -2535,7 +2680,6 @@
       {"name":"Villa Garibaldi","center":[17.34038,40.703073],"radiusM":35,"source":"osm","ref":"way/304391199"}
     ],
     "gn-3173914": [
-      {"name":null,"center":[12.670346,41.787963],"radiusM":36.3,"source":"osm","ref":"way/489832385"},
       {"name":null,"center":[12.662562,41.770047],"radiusM":32.1,"source":"osm","ref":"way/878947431"},
       {"name":"Parco dei Castelli Romani","center":[12.658124,41.761095],"radiusM":31.8,"source":"osm","ref":"way/954864689"}
     ],
@@ -2543,7 +2687,6 @@
       {"name":"Parco del Magliano","center":[10.112226,44.00029],"radiusM":33.3,"source":"osm","ref":"way/111493100"},
       {"name":null,"center":[10.098543,44.017218],"radiusM":39.3,"source":"osm","ref":"way/800897720"},
       {"name":"Parco dei Conigli","center":[10.104966,44.006075],"radiusM":48.5,"source":"osm","ref":"way/312590922"},
-      {"name":null,"center":[10.093199,44.017463],"radiusM":46.2,"source":"osm","ref":"way/558891290"},
       {"name":"Oasi WWF - Parco Didattico di Ronchi","center":[10.115911,43.998019],"radiusM":35,"source":"osm","ref":"way/312590995"},
       {"name":null,"center":[10.099324,44.022587],"radiusM":38.9,"source":"osm","ref":"way/551463108"},
       {"name":"Parco della Comasca","center":[10.121941,44.001154],"radiusM":33,"source":"osm","ref":"way/766163605"},
@@ -2571,13 +2714,15 @@
     ],
     "gn-3173949": [
       {"name":null,"center":[9.180995,45.680513],"radiusM":79.6,"source":"osm","ref":"way/857581226"},
-      {"name":null,"center":[9.158485,45.6929],"radiusM":47.1,"source":"osm","ref":"relation/4431620"},
+      {"name":null,"center":[9.160054,45.693216],"radiusM":47.1,"source":"osm","ref":"relation/4431620"},
       {"name":null,"center":[9.176773,45.693377],"radiusM":39.5,"source":"osm","ref":"relation/4213239"},
       {"name":null,"center":[9.161236,45.683768],"radiusM":59.8,"source":"osm","ref":"relation/4433506"},
       {"name":"Parco dei Vivai","center":[9.177382,45.690439],"radiusM":49.7,"source":"osm","ref":"way/176134877"},
       {"name":"Parco di Portaspinola","center":[9.175068,45.696493],"radiusM":50.3,"source":"osm","ref":"way/178482745"},
       {"name":"Piazza del mercato","center":[9.183477,45.703861],"radiusM":48.1,"source":"osm","ref":"way/408540489"},
-      {"name":null,"center":[9.187107,45.711019],"radiusM":58.7,"source":"osm","ref":"way/385979743"}
+      {"name":null,"center":[9.187107,45.711019],"radiusM":58.7,"source":"osm","ref":"way/385979743"},
+      {"name":null,"center":[9.168596,45.687071],"radiusM":34.1,"source":"osm","ref":"relation/4246620"},
+      {"name":null,"center":[9.193317,45.70287],"radiusM":54.8,"source":"osm","ref":"way/387512269"}
     ],
     "gn-3173962": [
       {"name":null,"center":[12.216086,45.432978],"radiusM":121.9,"source":"osm","ref":"way/1422114323"},
@@ -2624,7 +2769,8 @@
       {"name":null,"center":[8.904979,45.783911],"radiusM":73.6,"source":"osm","ref":"way/208410046"},
       {"name":null,"center":[8.865383,45.793286],"radiusM":68.3,"source":"osm","ref":"way/1126502765"},
       {"name":null,"center":[8.870805,45.798481],"radiusM":53.8,"source":"osm","ref":"way/640864278"},
-      {"name":"Parco Primo Maggio (way/492843745)","center":[8.875638,45.792406],"radiusM":54.7,"source":"osm","ref":"way/492843745"}
+      {"name":"Parco Primo Maggio (way/492843745)","center":[8.875638,45.792406],"radiusM":54.7,"source":"osm","ref":"way/492843745"},
+      {"name":null,"center":[8.899085,45.804031],"radiusM":40.4,"source":"osm","ref":"way/314902222"}
     ],
     "gn-3174295": [
       {"name":"Parco del Gelso","center":[8.885942,45.484644],"radiusM":268.6,"source":"osm","ref":"relation/5947154"},
@@ -2635,7 +2781,8 @@
       {"name":null,"center":[8.894727,45.474229],"radiusM":104.3,"source":"osm","ref":"way/48455041"},
       {"name":null,"center":[8.864415,45.456863],"radiusM":89.2,"source":"osm","ref":"way/60904005"},
       {"name":null,"center":[8.873313,45.477314],"radiusM":79.9,"source":"osm","ref":"way/1342103755"},
-      {"name":null,"center":[8.869242,45.470681],"radiusM":72.7,"source":"osm","ref":"way/54244128"}
+      {"name":null,"center":[8.869242,45.470681],"radiusM":72.7,"source":"osm","ref":"way/54244128"},
+      {"name":null,"center":[8.863953,45.4613],"radiusM":82,"source":"osm","ref":"way/58854834"}
     ],
     "gn-3174358": [
       {"name":null,"center":[14.380435,41.046759],"radiusM":33.3,"source":"osm","ref":"way/865749709"},
@@ -2662,7 +2809,7 @@
       {"name":null,"center":[11.904002,44.43598],"radiusM":86,"source":"osm","ref":"relation/17803308"},
       {"name":null,"center":[11.927951,44.408289],"radiusM":72.9,"source":"osm","ref":"relation/18330886"},
       {"name":null,"center":[11.888091,44.409324],"radiusM":95.5,"source":"osm","ref":"relation/17900352"},
-      {"name":"Parco del Loto","center":[11.906689,44.427374],"radiusM":33.5,"source":"osm","ref":"way/372196822"},
+      {"name":"Parco del Loto","center":[11.906697,44.427371],"radiusM":33.5,"source":"osm","ref":"way/372196822"},
       {"name":null,"center":[11.893681,44.409742],"radiusM":83.3,"source":"osm","ref":"relation/17896426"},
       {"name":null,"center":[11.921702,44.410394],"radiusM":71.5,"source":"osm","ref":"relation/18320002"}
     ],
@@ -2710,25 +2857,37 @@
       {"name":"Bosco Urbano","center":[9.252165,45.623315],"radiusM":80.5,"source":"osm","ref":"way/369352266"},
       {"name":null,"center":[9.259045,45.625193],"radiusM":37,"source":"osm","ref":"way/498583971"},
       {"name":null,"center":[9.222762,45.617873],"radiusM":61.8,"source":"osm","ref":"way/536431997"},
-      {"name":null,"center":[9.227844,45.629467],"radiusM":60.7,"source":"osm","ref":"way/373750539"}
+      {"name":null,"center":[9.227844,45.629467],"radiusM":60.7,"source":"osm","ref":"way/373750539"},
+      {"name":null,"center":[9.261959,45.619458],"radiusM":56.6,"source":"osm","ref":"way/368115599"},
+      {"name":null,"center":[9.237171,45.623861],"radiusM":65.1,"source":"osm","ref":"way/370402079"},
+      {"name":null,"center":[9.267266,45.607043],"radiusM":30,"source":"osm","ref":"way/27950366"},
+      {"name":null,"center":[9.227714,45.610315],"radiusM":32.5,"source":"osm","ref":"way/355114513"},
+      {"name":null,"center":[9.264719,45.614153],"radiusM":52.7,"source":"osm","ref":"way/297723633"},
+      {"name":null,"center":[9.263667,45.614768],"radiusM":42.6,"source":"osm","ref":"way/297521953"}
     ],
     "gn-3174719": [
       {"name":"Giardini di Mombello","center":[9.126826,45.609244],"radiusM":148.3,"source":"osm","ref":"way/233425751"},
       {"name":null,"center":[9.126434,45.587611],"radiusM":69.8,"source":"osm","ref":"way/1021706685"},
       {"name":null,"center":[9.117686,45.607865],"radiusM":76.5,"source":"osm","ref":"relation/7036567"},
       {"name":null,"center":[9.112172,45.614357],"radiusM":39.9,"source":"osm","ref":"relation/8537035"},
-      {"name":"Parco Villa Attanasio","center":[9.117466,45.603142],"radiusM":29.4,"source":"osm","ref":"way/949301210"}
+      {"name":"Parco Villa Attanasio","center":[9.117466,45.603142],"radiusM":29.4,"source":"osm","ref":"way/949301210"},
+      {"name":null,"center":[9.131566,45.597084],"radiusM":47,"source":"osm","ref":"way/425770185"},
+      {"name":null,"center":[9.124231,45.617897],"radiusM":37.8,"source":"osm","ref":"way/505037603"},
+      {"name":null,"center":[9.137395,45.60448],"radiusM":48.7,"source":"osm","ref":"way/478687804"},
+      {"name":null,"center":[9.109571,45.610098],"radiusM":48.4,"source":"osm","ref":"way/987777259"},
+      {"name":null,"center":[9.119063,45.592313],"radiusM":28.1,"source":"osm","ref":"way/172895076"}
     ],
     "gn-3174741": [
       {"name":null,"center":[12.279176,41.749246],"radiusM":239,"source":"osm","ref":"way/406417680"},
       {"name":null,"center":[12.268324,41.752766],"radiusM":199.1,"source":"osm","ref":"way/406740046"},
       {"name":"Parco 10 Giugno","center":[12.29715,41.732921],"radiusM":109,"source":"osm","ref":"way/34352518"},
-      {"name":"Centro Habitat Mediterraneo","center":[12.248398,41.740414],"radiusM":164.2,"source":"osm","ref":"way/228977445"},
+      {"name":"Centro Habitat Mediterraneo","center":[12.250726,41.739284],"radiusM":62.2,"source":"osm","ref":"way/228977445"},
       {"name":null,"center":[12.2908,41.750435],"radiusM":114.9,"source":"osm","ref":"way/241013407"},
       {"name":"Parco Clemente Riva","center":[12.277282,41.741057],"radiusM":76,"source":"osm","ref":"way/190222876"},
-      {"name":null,"center":[12.298847,41.723907],"radiusM":98.8,"source":"osm","ref":"way/815661103"},
+      {"name":null,"center":[12.298845,41.72393],"radiusM":97.7,"source":"osm","ref":"way/815661103"},
       {"name":"Parco Giuseppe Pallotta","center":[12.262336,41.740953],"radiusM":84.4,"source":"osm","ref":"way/33551670"},
-      {"name":null,"center":[12.287882,41.750478],"radiusM":75,"source":"osm","ref":"way/240467430"}
+      {"name":null,"center":[12.287882,41.750478],"radiusM":75,"source":"osm","ref":"way/240467430"},
+      {"name":null,"center":[12.258494,41.740621],"radiusM":56.1,"source":"osm","ref":"way/973482269"}
     ],
     "gn-3174748": [
       {"name":null,"center":[12.389813,45.429927],"radiusM":242.5,"source":"osm","ref":"way/174660847"},
@@ -2746,7 +2905,8 @@
       {"name":null,"center":[8.899211,45.609877],"radiusM":51.6,"source":"osm","ref":"way/24731238"},
       {"name":null,"center":[8.904869,45.577374],"radiusM":62.8,"source":"osm","ref":"way/443042172"},
       {"name":"Parco dei Platani","center":[8.909759,45.608057],"radiusM":31.1,"source":"osm","ref":"way/489053788"},
-      {"name":null,"center":[8.911393,45.620011],"radiusM":38.6,"source":"osm","ref":"way/534069001"}
+      {"name":null,"center":[8.911393,45.620011],"radiusM":38.6,"source":"osm","ref":"way/534069001"},
+      {"name":"Giardino Donatori del sangue","center":[8.9226,45.594239],"radiusM":47.2,"source":"osm","ref":"way/286077057"}
     ],
     "gn-3174922": [
       {"name":null,"center":[11.286609,45.198664],"radiusM":95.2,"source":"osm","ref":"way/662343228"},
@@ -2769,19 +2929,20 @@
       {"name":null,"center":[9.383408,45.842056],"radiusM":45,"source":"osm","ref":"way/180716033"},
       {"name":null,"center":[9.424094,45.850173],"radiusM":29.9,"source":"osm","ref":"way/340516613"},
       {"name":null,"center":[9.397895,45.837345],"radiusM":28.8,"source":"osm","ref":"way/396552175"},
-      {"name":"Parco dell'Eremo","center":[9.413422,45.853752],"radiusM":37.9,"source":"osm","ref":"way/319899615"}
+      {"name":"Parco dell'Eremo","center":[9.413422,45.853752],"radiusM":37.9,"source":"osm","ref":"way/319899615"},
+      {"name":"Parco di Belledo","center":[9.409434,45.848639],"radiusM":32.2,"source":"osm","ref":"way/51261506"}
     ],
     "gn-3174953": [
       {"name":"Parco delle Cave di Marco Vito","center":[18.165772,40.343054],"radiusM":82.9,"source":"osm","ref":"way/442470096"},
-      {"name":"Parco di Belloluogo","center":[18.159613,40.362315],"radiusM":43.3,"source":"osm","ref":"relation/4869593"},
+      {"name":"Parco di Belloluogo","center":[18.159527,40.362355],"radiusM":46.4,"source":"osm","ref":"relation/4869593"},
       {"name":null,"center":[18.160113,40.333286],"radiusM":104.2,"source":"osm","ref":"way/965615412"},
       {"name":"Villa Comunale Giuseppe Garibaldi","center":[18.175035,40.355167],"radiusM":81.3,"source":"osm","ref":"way/88904257"},
       {"name":"Parco Melissa Bassi","center":[18.198883,40.36149],"radiusM":51.3,"source":"osm","ref":"way/294228550"},
       {"name":"Parco del Galateo","center":[18.179152,40.341888],"radiusM":44.2,"source":"osm","ref":"way/976306759"},
       {"name":"Parco Robert Baden Powell","center":[18.166661,40.366343],"radiusM":44.8,"source":"osm","ref":"way/279799881"},
+      {"name":null,"center":[18.1596,40.364283],"radiusM":31,"source":"osm","ref":"way/1596118823"},
       {"name":"Parco delle Mura Urbiche","center":[18.169267,40.358772],"radiusM":39.1,"source":"osm","ref":"way/166370096"},
-      {"name":"Parco Bruno Petrachi","center":[18.19955,40.35796],"radiusM":29.5,"source":"osm","ref":"way/680678386"},
-      {"name":null,"center":[18.199348,40.364573],"radiusM":32.1,"source":"osm","ref":"way/780982301"}
+      {"name":"Parco Bruno Petrachi","center":[18.19955,40.35796],"radiusM":29.5,"source":"osm","ref":"way/680678386"}
     ],
     "gn-3175058": [
       {"name":null,"center":[12.926702,41.45447],"radiusM":116.5,"source":"osm","ref":"relation/7325391"},
@@ -2829,11 +2990,16 @@
       {"name":"Parco di Villa Litta","center":[9.026209,45.572704],"radiusM":86,"source":"osm","ref":"way/403443225"},
       {"name":"Parco del Lazzaretto","center":[9.013466,45.557182],"radiusM":45.7,"source":"osm","ref":"way/289398334"},
       {"name":null,"center":[9.045529,45.559962],"radiusM":29.6,"source":"osm","ref":"way/572129642"},
-      {"name":null,"center":[9.027812,45.560248],"radiusM":37.3,"source":"osm","ref":"way/638620278"}
+      {"name":null,"center":[9.027812,45.560248],"radiusM":37.3,"source":"osm","ref":"way/638620278"},
+      {"name":null,"center":[9.035159,45.566226],"radiusM":40.4,"source":"osm","ref":"way/572129609"},
+      {"name":null,"center":[9.036268,45.566993],"radiusM":39.9,"source":"osm","ref":"way/572129613"},
+      {"name":null,"center":[9.04406,45.569997],"radiusM":29.4,"source":"osm","ref":"relation/19147307"},
+      {"name":null,"center":[9.030637,45.579115],"radiusM":36.3,"source":"osm","ref":"way/474212305"},
+      {"name":null,"center":[9.023358,45.559053],"radiusM":32.5,"source":"osm","ref":"relation/3825168"}
     ],
     "gn-3175298": [
       {"name":"Oasi Bosco di Palo Laziale","center":[12.091324,41.937944],"radiusM":89.8,"source":"osm","ref":"way/55758963"},
-      {"name":"Monumento naturale Palude di Torre Flavia","center":[12.046867,41.962747],"radiusM":170.5,"source":"osm","ref":"relation/9352351"},
+      {"name":"Monumento naturale Palude di Torre Flavia","center":[12.047052,41.963427],"radiusM":98.5,"source":"osm","ref":"relation/9352351"},
       {"name":"Giardini Cesare Maio","center":[12.071446,41.953046],"radiusM":41.2,"source":"osm","ref":"way/188087996"},
       {"name":null,"center":[12.08963,41.94404],"radiusM":58.2,"source":"osm","ref":"way/1112248144"},
       {"name":null,"center":[12.085162,41.956494],"radiusM":53,"source":"osm","ref":"way/514504725"}
@@ -2854,9 +3020,7 @@
       {"name":"Parco Nazionale del Matese","center":[14.258682,41.583909],"radiusM":60.7,"source":"osm","ref":"relation/14635178"},
       {"name":null,"center":[14.241315,41.591408],"radiusM":33.5,"source":"osm","ref":"way/345069351"}
     ],
-    "gn-3175453": [
-      {"name":"Area Marina Protetta Regno di Nettuno","center":[13.96805,40.747108],"radiusM":1061.4,"source":"osm","ref":"relation/4016536"}
-    ],
+    "gn-3175453": [],
     "gn-3175458": [],
     "gn-3175500": [
       {"name":null,"center":[8.571952,45.930423],"radiusM":56.8,"source":"osm","ref":"way/1030781654"},
@@ -2866,7 +3030,7 @@
     ],
     "gn-3175532": [
       {"name":"Parco dell'Energia","center":[8.032393,43.885242],"radiusM":84.9,"source":"osm","ref":"way/1584489536"},
-      {"name":"Parco del Galeone","center":[8.034818,43.885127],"radiusM":59.9,"source":"osm","ref":"way/38344171"},
+      {"name":"Parco del Galeone","center":[8.034816,43.885126],"radiusM":59.7,"source":"osm","ref":"way/38344171"},
       {"name":null,"center":[8.025016,43.883801],"radiusM":29.8,"source":"osm","ref":"way/1365529693"},
       {"name":null,"center":[8.034987,43.885121],"radiusM":30.1,"source":"osm","ref":"relation/21085831"}
     ],
@@ -2901,7 +3065,10 @@
       {"name":"Parco della Mezzaluna","center":[12.706617,41.975447],"radiusM":32.6,"source":"osm","ref":"way/178148570"}
     ],
     "gn-3175743": [
-      {"name":null,"center":[14.259807,40.928983],"radiusM":34.9,"source":"osm","ref":"way/1577640052"}
+      {"name":null,"center":[14.259807,40.928983],"radiusM":34.9,"source":"osm","ref":"way/1577640052"},
+      {"name":null,"center":[14.260011,40.930345],"radiusM":36.1,"source":"osm","ref":"way/1577640055"},
+      {"name":null,"center":[14.265098,40.940233],"radiusM":35.5,"source":"osm","ref":"way/793285516"},
+      {"name":null,"center":[14.253672,40.931226],"radiusM":33.1,"source":"osm","ref":"way/1311027004"}
     ],
     "gn-3175755": [
       {"name":"Parco Porporati","center":[7.575792,45.065972],"radiusM":97.9,"source":"osm","ref":"way/39689604"},
@@ -2909,22 +3076,24 @@
       {"name":null,"center":[7.582018,45.06005],"radiusM":84.7,"source":"osm","ref":"way/865455512"},
       {"name":"Parco culturale le serre","center":[7.574615,45.062593],"radiusM":69.3,"source":"osm","ref":"way/386589065"},
       {"name":"Parco Pierorlando Catarzi","center":[7.596563,45.079273],"radiusM":46.4,"source":"osm","ref":"way/220228492"},
-      {"name":"Giardino La Mandorla","center":[7.549432,45.075598],"radiusM":44.1,"source":"osm","ref":"way/314031506"},
       {"name":null,"center":[7.566236,45.067231],"radiusM":56.7,"source":"osm","ref":"way/953058642"},
-      {"name":null,"center":[7.584038,45.056676],"radiusM":41.7,"source":"osm","ref":"way/630607159"}
+      {"name":null,"center":[7.584038,45.056676],"radiusM":41.7,"source":"osm","ref":"way/630607159"},
+      {"name":null,"center":[7.569234,45.061292],"radiusM":33.8,"source":"osm","ref":"way/555525587"},
+      {"name":"Parco San Sebastiano","center":[7.584431,45.060207],"radiusM":33.2,"source":"osm","ref":"way/450506164"},
+      {"name":null,"center":[7.575092,45.058151],"radiusM":46.2,"source":"osm","ref":"way/454326114"}
     ],
     "gn-3175773": [
-      {"name":null,"center":[17.43008,40.544416],"radiusM":57.7,"source":"osm","ref":"way/253670419"},
       {"name":null,"center":[17.458961,40.533238],"radiusM":33.4,"source":"osm","ref":"way/1566670378"}
     ],
     "gn-3175775": [
       {"name":"Parco Regionale dei Castelli Romani","center":[12.684824,41.797823],"radiusM":164.1,"source":"osm","ref":"relation/13428552"},
       {"name":null,"center":[12.697387,41.7859],"radiusM":41.5,"source":"osm","ref":"way/246163760"},
       {"name":null,"center":[12.664365,41.795933],"radiusM":53.1,"source":"osm","ref":"way/452476401"},
-      {"name":"Villa Lancellotti","center":[12.6846,41.805428],"radiusM":36.2,"source":"osm","ref":"relation/3289585"},
       {"name":null,"center":[12.654471,41.800379],"radiusM":61.3,"source":"osm","ref":"way/792050318"},
-      {"name":"Villa Sciarra","center":[12.672662,41.805978],"radiusM":43.9,"source":"osm","ref":"way/177880180"},
-      {"name":null,"center":[12.651166,41.799684],"radiusM":38.5,"source":"osm","ref":"way/792050322"}
+      {"name":null,"center":[12.651166,41.799684],"radiusM":38.5,"source":"osm","ref":"way/792050322"},
+      {"name":"Tenuta SAGNA","center":[12.6763,41.790834],"radiusM":32.4,"source":"osm","ref":"way/1029577941"},
+      {"name":null,"center":[12.658464,41.796101],"radiusM":32.8,"source":"osm","ref":"way/423006951"},
+      {"name":null,"center":[12.670346,41.787963],"radiusM":36.3,"source":"osm","ref":"way/489832385"}
     ],
     "gn-3175786": [
       {"name":"Parco Sandro Pertini","center":[11.101807,42.757194],"radiusM":97.4,"source":"osm","ref":"way/715446752"},
@@ -2952,7 +3121,7 @@
       {"name":"Parco urbano del Castello","center":[13.630959,45.946282],"radiusM":81.8,"source":"osm","ref":"way/36993426"},
       {"name":"Parco Franco Basaglia","center":[13.631776,45.933192],"radiusM":54.2,"source":"osm","ref":"way/182325288"},
       {"name":"Parco del Seminario minore","center":[13.632873,45.940194],"radiusM":57.9,"source":"osm","ref":"way/36993423"},
-      {"name":"Parco della Valletta del Corno (way/171140551)","center":[13.612813,45.944764],"radiusM":34.4,"source":"osm","ref":"way/171140551"},
+      {"name":"Parco della Valletta del Corno","center":[13.612813,45.944764],"radiusM":34.4,"source":"osm","ref":"way/171140551"},
       {"name":null,"center":[13.599768,45.92601],"radiusM":64.4,"source":"osm","ref":"way/127882637"},
       {"name":"Parco Piuma-Isonzo","center":[13.608752,45.954585],"radiusM":40.6,"source":"osm","ref":"way/82497569"},
       {"name":"Parco di Villa Coronini","center":[13.620549,45.948635],"radiusM":54.4,"source":"osm","ref":"way/26572774"},
@@ -2964,20 +3133,30 @@
       {"name":null,"center":[9.421763,45.534987],"radiusM":69.3,"source":"osm","ref":"way/590938191"},
       {"name":null,"center":[9.381172,45.528438],"radiusM":44.9,"source":"osm","ref":"way/544760187"},
       {"name":null,"center":[9.398118,45.54772],"radiusM":81.6,"source":"osm","ref":"way/203678483"},
-      {"name":null,"center":[9.387738,45.520693],"radiusM":69,"source":"osm","ref":"way/360935874"}
+      {"name":null,"center":[9.387738,45.520693],"radiusM":69,"source":"osm","ref":"way/360935874"},
+      {"name":null,"center":[9.406952,45.536091],"radiusM":59.8,"source":"osm","ref":"relation/13160422"},
+      {"name":null,"center":[9.419472,45.531686],"radiusM":49.4,"source":"osm","ref":"way/590938185"},
+      {"name":null,"center":[9.431527,45.543161],"radiusM":34.1,"source":"osm","ref":"way/673838688"},
+      {"name":null,"center":[9.394648,45.548879],"radiusM":65.5,"source":"osm","ref":"way/401955046"}
     ],
     "gn-3176041": [
       {"name":null,"center":[9.199631,45.713741],"radiusM":68.6,"source":"osm","ref":"way/384642634"},
       {"name":null,"center":[9.220748,45.705587],"radiusM":63.9,"source":"osm","ref":"relation/11761004"},
       {"name":null,"center":[9.22945,45.706607],"radiusM":42.4,"source":"osm","ref":"relation/3102570"},
-      {"name":null,"center":[9.225724,45.704295],"radiusM":49.7,"source":"osm","ref":"relation/11758449"}
+      {"name":null,"center":[9.225724,45.704295],"radiusM":49.7,"source":"osm","ref":"relation/11758449"},
+      {"name":null,"center":[9.195685,45.701782],"radiusM":66,"source":"osm","ref":"way/387512268"},
+      {"name":null,"center":[9.227411,45.692418],"radiusM":33.6,"source":"osm","ref":"relation/6153528"},
+      {"name":null,"center":[9.225032,45.71484],"radiusM":56.5,"source":"osm","ref":"relation/11760734"},
+      {"name":null,"center":[9.230614,45.716155],"radiusM":43.8,"source":"osm","ref":"relation/3098685"},
+      {"name":"Parco Urbano \"Oriana Fallaci\"","center":[9.208196,45.698947],"radiusM":28.4,"source":"osm","ref":"way/170853574"},
+      {"name":null,"center":[9.223696,45.709912],"radiusM":31.2,"source":"osm","ref":"relation/11760726"}
     ],
     "gn-3176053": [
       {"name":null,"center":[13.95022,42.76497],"radiusM":99.6,"source":"osm","ref":"way/1410394746"},
       {"name":null,"center":[13.945627,42.765632],"radiusM":66,"source":"osm","ref":"way/1410394730"},
       {"name":null,"center":[13.946174,42.767603],"radiusM":63.7,"source":"osm","ref":"way/1410489711"},
       {"name":null,"center":[13.948262,42.763712],"radiusM":61.5,"source":"osm","ref":"way/1246815805"},
-      {"name":null,"center":[13.957714,42.754964],"radiusM":42.2,"source":"osm","ref":"way/1282001728"},
+      {"name":null,"center":[13.95771,42.754966],"radiusM":42.3,"source":"osm","ref":"way/1282001728"},
       {"name":null,"center":[13.975506,42.739764],"radiusM":39.4,"source":"osm","ref":"way/1288248365"},
       {"name":null,"center":[13.950936,42.752703],"radiusM":50.6,"source":"osm","ref":"way/1282001716"},
       {"name":null,"center":[13.950417,42.7517],"radiusM":37.4,"source":"osm","ref":"way/1288840381"},
@@ -2985,7 +3164,7 @@
       {"name":null,"center":[13.960228,42.766709],"radiusM":37.9,"source":"osm","ref":"way/1149820204"}
     ],
     "gn-3176059": [
-      {"name":"Villa Comunale di Giugliano (way/491215395)","center":[14.190585,40.929496],"radiusM":38.2,"source":"osm","ref":"way/491215395"},
+      {"name":"Villa Comunale di Giugliano","center":[14.190585,40.929496],"radiusM":38.2,"source":"osm","ref":"way/491215395"},
       {"name":null,"center":[14.20074,40.922947],"radiusM":34.9,"source":"osm","ref":"way/491247219"},
       {"name":null,"center":[14.206232,40.93064],"radiusM":36.9,"source":"osm","ref":"way/490410604"},
       {"name":null,"center":[14.209992,40.921966],"radiusM":37.2,"source":"osm","ref":"way/491468574"}
@@ -3018,7 +3197,7 @@
       {"name":"Giardini di Villa Saluzzo Bombrini","center":[8.956824,44.402102],"radiusM":31.7,"source":"osm","ref":"way/397934539"},
       {"name":"Villa Rosazza","center":[8.910839,44.414764],"radiusM":42.6,"source":"osm","ref":"way/25501638"},
       {"name":"Villa Imperiale","center":[8.9617,44.408071],"radiusM":43.2,"source":"osm","ref":"way/5828347"},
-      {"name":"Giardini del Volontariato","center":[8.883256,44.413184],"radiusM":43.3,"source":"osm","ref":"way/19615565"},
+      {"name":"Giardini del Volontariato","center":[8.883382,44.413092],"radiusM":38.9,"source":"osm","ref":"way/19615565"},
       {"name":"Spianata dell'Acquasola","center":[8.940284,44.407839],"radiusM":37.7,"source":"osm","ref":"way/5832295"},
       {"name":"Villa Gambaro","center":[8.972094,44.400857],"radiusM":44.6,"source":"osm","ref":"way/153834242"}
     ],
@@ -3028,7 +3207,11 @@
       {"name":"Parco il Bosco","center":[9.065006,45.571357],"radiusM":88.8,"source":"osm","ref":"way/134629475"},
       {"name":"Parco Città di Cassano allo Ionio","center":[9.062075,45.571238],"radiusM":78.1,"source":"osm","ref":"way/134629483"},
       {"name":"Parco dei Bambini","center":[9.068003,45.577683],"radiusM":51.2,"source":"osm","ref":"way/135632354"},
-      {"name":"Parco il Sole","center":[9.062572,45.574016],"radiusM":30.5,"source":"osm","ref":"way/134630643"}
+      {"name":"Parco il Sole","center":[9.062572,45.574016],"radiusM":30.5,"source":"osm","ref":"way/134630643"},
+      {"name":"Parco Le Querce","center":[9.074205,45.563473],"radiusM":36.5,"source":"osm","ref":"way/288322522"},
+      {"name":null,"center":[9.084708,45.565102],"radiusM":42.3,"source":"osm","ref":"way/43147577"},
+      {"name":null,"center":[9.079746,45.583395],"radiusM":49,"source":"osm","ref":"way/104332955"},
+      {"name":null,"center":[9.058652,45.576641],"radiusM":34.1,"source":"osm","ref":"way/135425026"}
     ],
     "gn-3176366": [
       {"name":null,"center":[18.006957,40.054147],"radiusM":29.3,"source":"osm","ref":"way/180568669"},
@@ -3047,22 +3230,20 @@
       {"name":null,"center":[8.783999,45.679909],"radiusM":63.1,"source":"osm","ref":"way/282671183"},
       {"name":null,"center":[8.81174,45.645932],"radiusM":29.6,"source":"osm","ref":"relation/3615284"},
       {"name":null,"center":[8.780001,45.656323],"radiusM":31.6,"source":"osm","ref":"way/245299563"},
-      {"name":null,"center":[8.813161,45.660989],"radiusM":49.8,"source":"osm","ref":"way/275469202"},
       {"name":null,"center":[8.776715,45.657583],"radiusM":38.2,"source":"osm","ref":"way/245300673"},
       {"name":null,"center":[8.804772,45.671036],"radiusM":41.6,"source":"osm","ref":"way/256157349"},
-      {"name":null,"center":[8.81959,45.653688],"radiusM":33.4,"source":"osm","ref":"way/272268778"},
-      {"name":null,"center":[8.814224,45.673083],"radiusM":44.1,"source":"osm","ref":"way/227494421"},
-      {"name":null,"center":[8.816906,45.656343],"radiusM":31,"source":"osm","ref":"way/273682714"}
+      {"name":null,"center":[8.801121,45.645728],"radiusM":35.8,"source":"osm","ref":"way/267976384"},
+      {"name":null,"center":[8.781124,45.64546],"radiusM":37.7,"source":"osm","ref":"way/261834724"},
+      {"name":null,"center":[8.785714,45.645534],"radiusM":31.9,"source":"osm","ref":"way/264092445"},
+      {"name":null,"center":[8.771569,45.662329],"radiusM":36.1,"source":"osm","ref":"way/245439876"},
+      {"name":null,"center":[8.804678,45.646779],"radiusM":31.2,"source":"osm","ref":"way/268290612"}
     ],
     "gn-3176407": [
       {"name":"Parco Falcone e Borsellino","center":[18.161112,40.167063],"radiusM":33.3,"source":"osm","ref":"way/204842171"}
     ],
-    "gn-3176438": [
-      {"name":"Oasi blu di Monte Orlando","center":[13.582374,41.206221],"radiusM":134.8,"source":"osm","ref":"relation/9351272"}
-    ],
+    "gn-3176438": [],
     "gn-3176477": [
       {"name":null,"center":[14.186192,40.826729],"radiusM":28.3,"source":"osm","ref":"way/225546279"},
-      {"name":null,"center":[14.214154,40.845665],"radiusM":28.2,"source":"osm","ref":"way/738089178"},
       {"name":null,"center":[14.223541,40.836662],"radiusM":28.1,"source":"osm","ref":"way/357517690"},
       {"name":null,"center":[14.184788,40.823613],"radiusM":29.7,"source":"osm","ref":"way/225664776"}
     ],
@@ -3078,12 +3259,18 @@
       {"name":null,"center":[13.343097,41.63793],"radiusM":34.5,"source":"osm","ref":"way/827855176"},
       {"name":null,"center":[13.34215,41.634785],"radiusM":32.5,"source":"osm","ref":"way/1292592795"}
     ],
-    "gn-3176560": [],
+    "gn-3176560": [
+      {"name":"Villa comunale Domenico Cirillo","center":[14.250547,40.953565],"radiusM":35.2,"source":"osm","ref":"way/297361293"}
+    ],
     "gn-3176561": [
       {"name":null,"center":[14.268488,40.947307],"radiusM":61.6,"source":"osm","ref":"way/233784138"},
       {"name":null,"center":[14.279485,40.930577],"radiusM":57.4,"source":"osm","ref":"way/1310802196"},
       {"name":null,"center":[14.279802,40.929183],"radiusM":57,"source":"osm","ref":"way/1310802200"},
-      {"name":"Villa Comunale","center":[14.269905,40.939169],"radiusM":41.6,"source":"osm","ref":"way/303665425"}
+      {"name":"Villa Comunale","center":[14.269905,40.939169],"radiusM":41.6,"source":"osm","ref":"way/303665425"},
+      {"name":null,"center":[14.278728,40.928321],"radiusM":29.9,"source":"osm","ref":"way/1310802201"},
+      {"name":null,"center":[14.276916,40.929864],"radiusM":35.2,"source":"osm","ref":"way/1310802198"},
+      {"name":null,"center":[14.278303,40.927166],"radiusM":31.5,"source":"osm","ref":"way/1310802347"},
+      {"name":null,"center":[14.276834,40.929895],"radiusM":30.2,"source":"osm","ref":"way/781371354"}
     ],
     "gn-3176589": [
       {"name":"Villa Mondragone","center":[12.693296,41.811038],"radiusM":118.5,"source":"osm","ref":"relation/15833187"},
@@ -3094,9 +3281,11 @@
       {"name":null,"center":[12.702018,41.811458],"radiusM":39.6,"source":"osm","ref":"relation/11101756"},
       {"name":null,"center":[12.691412,41.823786],"radiusM":73.5,"source":"osm","ref":"way/445757534"},
       {"name":null,"center":[12.684199,41.815416],"radiusM":52.2,"source":"osm","ref":"way/243344363"},
-      {"name":null,"center":[12.693003,41.829907],"radiusM":68.3,"source":"osm","ref":"way/247870115"}
+      {"name":null,"center":[12.693003,41.829907],"radiusM":68.3,"source":"osm","ref":"way/247870115"},
+      {"name":"Villa Lancellotti","center":[12.6846,41.805428],"radiusM":36.2,"source":"osm","ref":"relation/3289585"}
     ],
     "gn-3176603": [
+      {"name":null,"center":[17.588768,40.52387],"radiusM":58.1,"source":"osm","ref":"way/1596719876"},
       {"name":"Villa Comunale \"Pietro Palumbo\"","center":[17.582349,40.525472],"radiusM":29.3,"source":"osm","ref":"way/227761518"}
     ],
     "gn-3176605": [
@@ -3123,8 +3312,8 @@
       {"name":"Giardini Erasmo Meoni","center":[11.055197,43.918679],"radiusM":36.3,"source":"osm","ref":"way/153826314"}
     ],
     "gn-3176733": [
-      {"name":null,"center":[10.827869,44.573978],"radiusM":69.8,"source":"osm","ref":"relation/2662380"},
       {"name":null,"center":[10.856171,44.56252],"radiusM":42.1,"source":"osm","ref":"way/83634658"},
+      {"name":null,"center":[10.827183,44.57366],"radiusM":49.6,"source":"osm","ref":"relation/2662380"},
       {"name":null,"center":[10.847847,44.584831],"radiusM":43.1,"source":"osm","ref":"way/83634234"},
       {"name":null,"center":[10.843095,44.587717],"radiusM":46.1,"source":"osm","ref":"way/1351014312"},
       {"name":null,"center":[10.822471,44.579223],"radiusM":36.2,"source":"osm","ref":"way/491328480"},
@@ -3155,7 +3344,8 @@
       {"name":null,"center":[13.411288,41.359691],"radiusM":45.7,"source":"osm","ref":"way/193461313"},
       {"name":null,"center":[13.43391,41.346178],"radiusM":33.7,"source":"osm","ref":"way/186764806"},
       {"name":null,"center":[13.415414,41.353132],"radiusM":36,"source":"osm","ref":"way/334652707"},
-      {"name":null,"center":[13.419494,41.355859],"radiusM":36.5,"source":"osm","ref":"way/188763175"}
+      {"name":null,"center":[13.419494,41.355859],"radiusM":36.5,"source":"osm","ref":"way/188763175"},
+      {"name":null,"center":[13.410683,41.361715],"radiusM":41.3,"source":"osm","ref":"way/193461853"}
     ],
     "gn-3176849": [
       {"name":"Parco Interprovinciale di Montioni","center":[10.743403,42.943282],"radiusM":35.8,"source":"osm","ref":"relation/3681342"},
@@ -3206,13 +3396,16 @@
       {"name":null,"center":[12.245587,41.763031],"radiusM":107.8,"source":"osm","ref":"way/406656972"}
     ],
     "gn-3176959": [
-      {"name":"Parco delle Cascine","center":[11.217847,43.782422],"radiusM":43.5,"source":"osm","ref":"way/24908843"},
       {"name":"Giardino di Boboli","center":[11.244485,43.761242],"radiusM":48,"source":"osm","ref":"way/24267141"},
       {"name":null,"center":[11.223319,43.782296],"radiusM":78.3,"source":"osm","ref":"way/1083563264"},
       {"name":"Parco Argingrosso","center":[11.196003,43.786958],"radiusM":74.3,"source":"osm","ref":"way/220284530"},
       {"name":null,"center":[11.240389,43.819518],"radiusM":38.8,"source":"osm","ref":"relation/3262186"},
       {"name":"Parco della Villa di Rusciano","center":[11.279644,43.758855],"radiusM":88.2,"source":"osm","ref":"way/27039883"},
-      {"name":null,"center":[11.228562,43.770785],"radiusM":89.7,"source":"osm","ref":"way/127912936"}
+      {"name":null,"center":[11.228562,43.770785],"radiusM":89.7,"source":"osm","ref":"way/127912936"},
+      {"name":"Parco Piero Luigi Vigna","center":[11.227841,43.794089],"radiusM":78.6,"source":"osm","ref":"relation/1611169"},
+      {"name":null,"center":[11.237335,43.737496],"radiusM":69.8,"source":"osm","ref":"way/42919094"},
+      {"name":"Giardino Storico della Villa Medicea di Castello","center":[11.22932,43.820084],"radiusM":43.2,"source":"osm","ref":"way/119128433"},
+      {"name":"Prato del Quercione","center":[11.217847,43.782422],"radiusM":43.5,"source":"osm","ref":"relation/20375200"}
     ],
     "gn-3176970": [
       {"name":"IT4040007 - SIC - Salse di Nirano","center":[10.804343,44.517965],"radiusM":167.2,"source":"osm","ref":"relation/3533000"},
@@ -3241,7 +3434,7 @@
       {"name":null,"center":[11.636056,44.834163],"radiusM":85.2,"source":"osm","ref":"way/217421594"},
       {"name":null,"center":[11.604661,44.860248],"radiusM":39.3,"source":"osm","ref":"way/124730884"},
       {"name":null,"center":[11.621095,44.827081],"radiusM":75.8,"source":"osm","ref":"way/217296372"},
-      {"name":"Terrapieno delle Mura di Ferrara (way/214447109)","center":[11.633727,44.842655],"radiusM":31.3,"source":"osm","ref":"way/214447109"},
+      {"name":"Terrapieno delle Mura di Ferrara","center":[11.633727,44.842655],"radiusM":31.3,"source":"osm","ref":"way/214447109"},
       {"name":null,"center":[11.61027,44.854593],"radiusM":53.4,"source":"osm","ref":"way/186629215"},
       {"name":null,"center":[11.633484,44.830471],"radiusM":64.4,"source":"osm","ref":"way/217375583"},
       {"name":null,"center":[11.64614,44.839255],"radiusM":65.5,"source":"osm","ref":"way/459458043"}
@@ -3321,7 +3514,12 @@
       {"name":"Parco Inferiore della Reggia di Portici","center":[14.342522,40.809859],"radiusM":38.3,"source":"osm","ref":"way/20933510"},
       {"name":"Parco di Villa Favorita","center":[14.354938,40.79925],"radiusM":44,"source":"osm","ref":"way/557693825"},
       {"name":null,"center":[14.361725,40.808257],"radiusM":62.2,"source":"osm","ref":"way/751343339"},
-      {"name":null,"center":[14.362595,40.813048],"radiusM":46.8,"source":"osm","ref":"way/557693576"}
+      {"name":null,"center":[14.362595,40.813048],"radiusM":46.8,"source":"osm","ref":"way/557693576"},
+      {"name":"Miglio d'oro Park Hotel","center":[14.35265,40.804456],"radiusM":72.2,"source":"osm","ref":"way/346800354"},
+      {"name":null,"center":[14.361699,40.816304],"radiusM":40.4,"source":"osm","ref":"way/557693357"},
+      {"name":null,"center":[14.352043,40.81675],"radiusM":41,"source":"osm","ref":"way/557693185"},
+      {"name":null,"center":[14.358261,40.809021],"radiusM":30.6,"source":"osm","ref":"way/751323710"},
+      {"name":"Giardino degli Scavi di Ercolano","center":[14.348206,40.804912],"radiusM":36.3,"source":"osm","ref":"way/330817400"}
     ],
     "gn-3177372": [
       {"name":"Parco della Valle del Lambro","center":[9.243174,45.803844],"radiusM":187.6,"source":"osm","ref":"relation/17001352"},
@@ -3343,8 +3541,9 @@
       {"name":"Piazza Giacomo Matteotti","center":[10.944092,43.721533],"radiusM":28.7,"source":"osm","ref":"relation/2689052"},
       {"name":null,"center":[10.952614,43.72658],"radiusM":55.5,"source":"osm","ref":"way/27923237"},
       {"name":"Parco Mariambini","center":[10.949472,43.723053],"radiusM":38.1,"source":"osm","ref":"way/605700158"},
-      {"name":"Area Fluviale - Fiume Arno (way/1501459327)","center":[10.928594,43.72575],"radiusM":30.2,"source":"osm","ref":"way/1501459327"},
-      {"name":"Parco Cascine","center":[10.942125,43.713126],"radiusM":34.7,"source":"osm","ref":"way/679334718"}
+      {"name":"Area Fluviale - Fiume Arno","center":[10.928594,43.72575],"radiusM":30.2,"source":"osm","ref":"way/1501459327"},
+      {"name":"Parco Cascine","center":[10.942125,43.713126],"radiusM":34.7,"source":"osm","ref":"way/679334718"},
+      {"name":"Parco dei Mille","center":[10.943184,43.728148],"radiusM":34.9,"source":"osm","ref":"way/28915262"}
     ],
     "gn-3177438": [
       {"name":null,"center":[15.066231,40.639139],"radiusM":91,"source":"osm","ref":"way/148300047"},
@@ -3369,7 +3568,12 @@
       {"name":"Zona cinofila di tipo C","center":[9.188652,45.63081],"radiusM":52.3,"source":"osm","ref":"way/492664568"},
       {"name":null,"center":[9.195922,45.621057],"radiusM":36.3,"source":"osm","ref":"way/377744666"},
       {"name":null,"center":[9.222274,45.631499],"radiusM":61.1,"source":"osm","ref":"way/375674081"},
-      {"name":null,"center":[9.182175,45.601224],"radiusM":64.9,"source":"osm","ref":"way/179408692"}
+      {"name":null,"center":[9.189151,45.609788],"radiusM":47.4,"source":"osm","ref":"way/379774589"},
+      {"name":null,"center":[9.186877,45.606496],"radiusM":52.2,"source":"osm","ref":"way/487053678"},
+      {"name":"Parco dei Bersaglieri","center":[9.209149,45.619138],"radiusM":47.8,"source":"osm","ref":"way/540167432"},
+      {"name":null,"center":[9.213403,45.614372],"radiusM":36,"source":"osm","ref":"way/527468883"},
+      {"name":null,"center":[9.184173,45.613747],"radiusM":53.3,"source":"osm","ref":"way/514969323"},
+      {"name":null,"center":[9.20587,45.621387],"radiusM":30.1,"source":"osm","ref":"way/26136394"}
     ],
     "gn-3177610": [
       {"name":null,"center":[10.527502,45.48444],"radiusM":73.9,"source":"osm","ref":"relation/21037981"},
@@ -3396,7 +3600,16 @@
       {"name":"Parco Santa Cristina","center":[9.606776,45.670977],"radiusM":34.1,"source":"osm","ref":"way/729923761"}
     ],
     "gn-3177664": [
-      {"name":"Parco GruBrìa","center":[9.193988,45.559355],"radiusM":158.4,"source":"osm","ref":"relation/10686640"}
+      {"name":"Parco GruBrìa","center":[9.193988,45.559355],"radiusM":158.4,"source":"osm","ref":"relation/10686640"},
+      {"name":null,"center":[9.183002,45.564438],"radiusM":78,"source":"osm","ref":"way/471625486"},
+      {"name":"Parco Chico Mendez","center":[9.183136,45.556672],"radiusM":71.3,"source":"osm","ref":"way/29324641"},
+      {"name":"Giardino di via Ippocastani","center":[9.195945,45.557336],"radiusM":63.9,"source":"osm","ref":"way/628515325"},
+      {"name":"Parco Nord","center":[9.197474,45.555963],"radiusM":63.9,"source":"osm","ref":"way/1472021388"},
+      {"name":"Parco Bressanella","center":[9.176137,45.554469],"radiusM":56.8,"source":"osm","ref":"way/28918115"},
+      {"name":null,"center":[9.197363,45.555732],"radiusM":49.6,"source":"osm","ref":"way/149294170"},
+      {"name":"Parco Giacomo Matteotti","center":[9.179821,45.54909],"radiusM":34.4,"source":"osm","ref":"way/72144692"},
+      {"name":null,"center":[9.192771,45.560341],"radiusM":45.3,"source":"osm","ref":"relation/14254144"},
+      {"name":"Parco dei Platani","center":[9.177727,45.552068],"radiusM":30.2,"source":"osm","ref":"way/315333369"}
     ],
     "gn-3177700": [
       {"name":"Parco Ferruccio Parri","center":[7.535212,44.37609],"radiusM":50.3,"source":"osm","ref":"way/478346550"},
@@ -3426,15 +3639,25 @@
       {"name":"Parco Agricolo del Moso","center":[9.660562,45.368186],"radiusM":563.9,"source":"osm","ref":"relation/17176980"},
       {"name":"La Pierina","center":[9.686794,45.375664],"radiusM":100.1,"source":"osm","ref":"way/237089836"},
       {"name":null,"center":[9.680933,45.375615],"radiusM":55.5,"source":"osm","ref":"way/237089837"},
-      {"name":"Parco della Vita (way/235867775)","center":[9.69168,45.35427],"radiusM":47.5,"source":"osm","ref":"way/235867775"},
+      {"name":"Parco della Vita","center":[9.69168,45.35427],"radiusM":47.5,"source":"osm","ref":"way/235867775"},
       {"name":null,"center":[9.661211,45.360539],"radiusM":47.9,"source":"osm","ref":"way/1553190761"},
       {"name":null,"center":[9.692879,45.373979],"radiusM":56.7,"source":"osm","ref":"way/237089839"},
       {"name":null,"center":[9.681779,45.373507],"radiusM":58.5,"source":"osm","ref":"way/237089838"},
       {"name":null,"center":[9.68532,45.343653],"radiusM":28.2,"source":"osm","ref":"way/1290990338"},
-      {"name":"Parco Bonaldi","center":[9.661883,45.356134],"radiusM":48.3,"source":"osm","ref":"way/23882889"}
+      {"name":"Parco Bonaldi","center":[9.661883,45.356134],"radiusM":48.3,"source":"osm","ref":"way/23882889"},
+      {"name":null,"center":[9.706967,45.353273],"radiusM":69.4,"source":"osm","ref":"way/216291579"}
     ],
     "gn-3178004": [
-      {"name":"Parco Spina Azzurra","center":[9.12321,45.424555],"radiusM":40,"source":"osm","ref":"way/398877280"}
+      {"name":"Parco Spina Azzurra","center":[9.12321,45.424555],"radiusM":40,"source":"osm","ref":"way/398877280"},
+      {"name":"Parco Giorgella","center":[9.112377,45.440393],"radiusM":70.2,"source":"osm","ref":"way/398833392"},
+      {"name":null,"center":[9.09766,45.430302],"radiusM":44.8,"source":"osm","ref":"way/177449230"},
+      {"name":null,"center":[9.099994,45.430783],"radiusM":43,"source":"osm","ref":"way/953691461"},
+      {"name":"Parco Verdi","center":[9.115822,45.428056],"radiusM":70.8,"source":"osm","ref":"way/217365454"},
+      {"name":"Giardino Gonin Giordani (way/1528994787)","center":[9.126769,45.442058],"radiusM":47.5,"source":"osm","ref":"way/1528994787"},
+      {"name":"Parco Aylan Kurdi","center":[9.137342,45.445232],"radiusM":53.1,"source":"osm","ref":"way/436970514"},
+      {"name":"Giardino Gonin Giordani (way/102578307)","center":[9.123953,45.44326],"radiusM":29,"source":"osm","ref":"way/102578307"},
+      {"name":null,"center":[9.122205,45.437319],"radiusM":33.7,"source":"osm","ref":"way/32825857"},
+      {"name":"Parco Bensi","center":[9.121902,45.446908],"radiusM":54.4,"source":"osm","ref":"way/135029119"}
     ],
     "gn-3178019": [
       {"name":"Parco della Memoria","center":[10.773682,44.764874],"radiusM":97.8,"source":"osm","ref":"way/195219557"},
@@ -3456,12 +3679,21 @@
       {"name":null,"center":[9.041612,45.493504],"radiusM":53.9,"source":"osm","ref":"way/62317186"},
       {"name":null,"center":[9.015338,45.489712],"radiusM":59.1,"source":"osm","ref":"way/523472828"},
       {"name":null,"center":[9.0196,45.507032],"radiusM":57.9,"source":"osm","ref":"way/862757724"},
-      {"name":null,"center":[9.044386,45.493568],"radiusM":49.3,"source":"osm","ref":"way/62210812"}
+      {"name":null,"center":[9.044386,45.493568],"radiusM":49.3,"source":"osm","ref":"way/62210812"},
+      {"name":"Parco Lucernate","center":[9.033347,45.51448],"radiusM":53.8,"source":"osm","ref":"way/388837317"},
+      {"name":null,"center":[9.028672,45.490162],"radiusM":43.3,"source":"osm","ref":"way/462213143"}
     ],
     "gn-3178087": [
       {"name":"Parco Nord Milano","center":[9.153354,45.542947],"radiusM":224.2,"source":"osm","ref":"relation/2046926"},
       {"name":"Parco della Balossa","center":[9.152385,45.542807],"radiusM":222.4,"source":"osm","ref":"way/35158238"},
-      {"name":null,"center":[9.168151,45.534305],"radiusM":82.9,"source":"osm","ref":"way/185095418"}
+      {"name":"Parco 2CR8","center":[9.170951,45.549284],"radiusM":40.5,"source":"osm","ref":"way/320705383"},
+      {"name":"Parco dell'Acqua","center":[9.167352,45.546518],"radiusM":56.1,"source":"osm","ref":"way/50308383"},
+      {"name":null,"center":[9.167136,45.540566],"radiusM":61.8,"source":"osm","ref":"way/93664614"},
+      {"name":null,"center":[9.164192,45.533749],"radiusM":54.7,"source":"osm","ref":"way/185100056"},
+      {"name":"Parco di Via Gadames","center":[9.154425,45.555895],"radiusM":46.6,"source":"osm","ref":"way/71287882"},
+      {"name":null,"center":[9.167202,45.550369],"radiusM":28.3,"source":"osm","ref":"way/1306030702"},
+      {"name":null,"center":[9.162221,45.554362],"radiusM":30.4,"source":"osm","ref":"way/145039742"},
+      {"name":null,"center":[9.140196,45.553753],"radiusM":30.1,"source":"osm","ref":"way/464196256"}
     ],
     "gn-3178112": [
       {"name":null,"center":[12.708004,45.97902],"radiusM":32.5,"source":"osm","ref":"way/1410344464"},
@@ -3469,8 +3701,8 @@
       {"name":null,"center":[12.675065,45.975907],"radiusM":32,"source":"osm","ref":"way/1467547088"},
       {"name":null,"center":[12.685182,45.976234],"radiusM":38.5,"source":"osm","ref":"way/1390997150"},
       {"name":null,"center":[12.69443,45.986591],"radiusM":39.5,"source":"osm","ref":"way/1390997164"},
-      {"name":"Cordenons","center":[12.703474,45.996278],"radiusM":31.9,"source":"osm","ref":"relation/19298207"},
-      {"name":"Parco di Torre","center":[12.682163,45.966818],"radiusM":44.1,"source":"osm","ref":"way/286085922"},
+      {"name":"Parco Pubblico Tramit","center":[12.703474,45.996278],"radiusM":31.9,"source":"osm","ref":"relation/19298207"},
+      {"name":null,"center":[12.711382,45.992982],"radiusM":37,"source":"osm","ref":"way/1596238312"},
       {"name":null,"center":[12.70087,45.988434],"radiusM":48.8,"source":"osm","ref":"way/1390997167"},
       {"name":null,"center":[12.706314,45.995277],"radiusM":35,"source":"osm","ref":"way/1410344471"},
       {"name":null,"center":[12.70789,45.993683],"radiusM":37.2,"source":"osm","ref":"way/1410344470"}
@@ -3513,13 +3745,23 @@
       {"name":"Parco della Bergamella","center":[9.25498,45.522421],"radiusM":105.2,"source":"osm","ref":"way/558338880"},
       {"name":null,"center":[9.297933,45.528634],"radiusM":49.9,"source":"osm","ref":"relation/14037350"},
       {"name":null,"center":[9.254867,45.516161],"radiusM":58.7,"source":"osm","ref":"relation/13985916"},
-      {"name":null,"center":[9.264043,45.52983],"radiusM":61.5,"source":"osm","ref":"way/545929130"}
+      {"name":null,"center":[9.264043,45.52983],"radiusM":61.5,"source":"osm","ref":"way/545929130"},
+      {"name":null,"center":[9.252184,45.518753],"radiusM":87.6,"source":"osm","ref":"relation/13985835"},
+      {"name":null,"center":[9.263013,45.54877],"radiusM":71.6,"source":"osm","ref":"way/176679584"},
+      {"name":null,"center":[9.289782,45.524822],"radiusM":37.9,"source":"osm","ref":"way/387942164"},
+      {"name":null,"center":[9.277863,45.546084],"radiusM":65.4,"source":"osm","ref":"way/550478540"}
     ],
     "gn-3178388": [
       {"name":"Parco Generale Carlo Alberto Dalla Chiesa","center":[7.579575,45.079867],"radiusM":117.5,"source":"osm","ref":"way/26703059"},
       {"name":null,"center":[7.595088,45.08628],"radiusM":115.3,"source":"osm","ref":"way/1369181320"},
       {"name":null,"center":[7.585736,45.080608],"radiusM":42.3,"source":"osm","ref":"way/304477241"},
-      {"name":null,"center":[7.562156,45.085639],"radiusM":34.1,"source":"osm","ref":"way/166053162"}
+      {"name":null,"center":[7.562156,45.085639],"radiusM":34.1,"source":"osm","ref":"way/166053162"},
+      {"name":"Giardino La Mandorla","center":[7.549432,45.075598],"radiusM":44.1,"source":"osm","ref":"way/314031506"},
+      {"name":null,"center":[7.548167,45.080224],"radiusM":45.9,"source":"osm","ref":"way/732730859"},
+      {"name":null,"center":[7.555176,45.066489],"radiusM":55,"source":"osm","ref":"way/607772382"},
+      {"name":"Parco Gino Marangoni","center":[7.563155,45.068673],"radiusM":31.5,"source":"osm","ref":"way/1562202693"},
+      {"name":null,"center":[7.56069,45.083661],"radiusM":52.3,"source":"osm","ref":"way/1263559396"},
+      {"name":null,"center":[7.546735,45.07565],"radiusM":31.8,"source":"osm","ref":"way/578953808"}
     ],
     "gn-3178398": [
       {"name":"Parco del Castello","center":[12.994225,41.725112],"radiusM":85.4,"source":"osm","ref":"way/365428679"},
@@ -3579,7 +3821,14 @@
     "gn-3178671": [
       {"name":"Parco di Villa Ghirlanda","center":[9.216607,45.559922],"radiusM":35.2,"source":"osm","ref":"way/157241487"},
       {"name":"Parco della Costituzione","center":[9.222292,45.565278],"radiusM":73.7,"source":"osm","ref":"way/157822055"},
-      {"name":null,"center":[9.200224,45.561943],"radiusM":85.1,"source":"osm","ref":"way/400448460"}
+      {"name":null,"center":[9.200224,45.561943],"radiusM":85.1,"source":"osm","ref":"way/400448460"},
+      {"name":"Parco Canada","center":[9.220762,45.562237],"radiusM":44.1,"source":"osm","ref":"way/134534579"},
+      {"name":null,"center":[9.237335,45.553844],"radiusM":75.1,"source":"osm","ref":"way/808539979"},
+      {"name":"Oasi Il Riccio","center":[9.216537,45.572405],"radiusM":57.9,"source":"osm","ref":"way/484386376"},
+      {"name":null,"center":[9.21627,45.567796],"radiusM":58.2,"source":"osm","ref":"way/199918135"},
+      {"name":null,"center":[9.23976,45.566765],"radiusM":47.5,"source":"osm","ref":"way/310629001"},
+      {"name":"Parco della Pace","center":[9.208115,45.561092],"radiusM":61,"source":"osm","ref":"way/28057214"},
+      {"name":null,"center":[9.22632,45.571741],"radiusM":35.6,"source":"osm","ref":"way/253348794"}
     ],
     "gn-3178738": [
       {"name":"Parco Naturale Regionale Appia Antica","center":[12.585684,41.782339],"radiusM":391.1,"source":"osm","ref":"relation/1797980"},
@@ -3609,7 +3858,8 @@
       {"name":null,"center":[12.285648,45.20301],"radiusM":35,"source":"osm","ref":"way/1530786269"},
       {"name":null,"center":[12.292397,45.211289],"radiusM":38.4,"source":"osm","ref":"way/351002358"},
       {"name":null,"center":[12.28929,45.210899],"radiusM":28.8,"source":"osm","ref":"way/1530786264"},
-      {"name":null,"center":[12.29117,45.199088],"radiusM":30.4,"source":"osm","ref":"way/172795689"}
+      {"name":null,"center":[12.29117,45.199088],"radiusM":30.4,"source":"osm","ref":"way/172795689"},
+      {"name":null,"center":[12.275987,45.197156],"radiusM":31.9,"source":"osm","ref":"way/1596177900"}
     ],
     "gn-3178796": [
       {"name":null,"center":[14.149916,42.350173],"radiusM":81.2,"source":"osm","ref":"way/1382522898"},
@@ -3636,7 +3886,7 @@
       {"name":null,"center":[7.839247,45.018572],"radiusM":36,"source":"osm","ref":"way/515697968"}
     ],
     "gn-3178832": [
-      {"name":"Parco Naturale Regionale di Portofino - Area Contigua Promontorio delle Grazie -","center":[9.296226,44.324232],"radiusM":81.4,"source":"osm","ref":"relation/2689867"},
+      {"name":"Parco Naturale Regionale di Portofino - Area Contigua Promontorio delle Grazie -","center":[9.310046,44.325241],"radiusM":76.2,"source":"osm","ref":"relation/2689867"},
       {"name":"Parco Comunale","center":[9.327532,44.317486],"radiusM":47.8,"source":"osm","ref":"way/42122727"},
       {"name":null,"center":[9.325732,44.318399],"radiusM":30.7,"source":"osm","ref":"way/120726337"}
     ],
@@ -3667,12 +3917,20 @@
       {"name":null,"center":[12.255083,44.119466],"radiusM":95.9,"source":"osm","ref":"way/321214989"},
       {"name":"Parco per Fabio","center":[12.227256,44.132907],"radiusM":89,"source":"osm","ref":"way/71625284"},
       {"name":null,"center":[12.262258,44.126454],"radiusM":66.2,"source":"osm","ref":"way/326309425"},
-      {"name":"Parco Cesuola (way/69149359)","center":[12.246249,44.128012],"radiusM":36.7,"source":"osm","ref":"way/69149359"},
+      {"name":"Parco Cesuola","center":[12.246249,44.128012],"radiusM":36.7,"source":"osm","ref":"way/69149359"},
       {"name":"Parco Fornace Marzocchi","center":[12.253946,44.150252],"radiusM":83.5,"source":"osm","ref":"way/23610240"}
     ],
     "gn-3178972": [
       {"name":"Parco Borromeo","center":[9.149242,45.629387],"radiusM":82.5,"source":"osm","ref":"way/582622210"},
-      {"name":null,"center":[9.125604,45.625954],"radiusM":116.2,"source":"osm","ref":"way/1422659696"}
+      {"name":null,"center":[9.125604,45.625954],"radiusM":116.2,"source":"osm","ref":"way/1422659696"},
+      {"name":null,"center":[9.13129,45.627983],"radiusM":45.2,"source":"osm","ref":"way/979873532"},
+      {"name":null,"center":[9.15144,45.630069],"radiusM":50.1,"source":"osm","ref":"way/582812194"},
+      {"name":null,"center":[9.128879,45.623957],"radiusM":45.9,"source":"osm","ref":"way/979873541"},
+      {"name":"Parco Arese","center":[9.14828,45.626448],"radiusM":43.8,"source":"osm","ref":"way/269612693"},
+      {"name":null,"center":[9.171175,45.641942],"radiusM":55,"source":"osm","ref":"way/948948049"},
+      {"name":null,"center":[9.176542,45.635006],"radiusM":29,"source":"osm","ref":"way/378688250"},
+      {"name":null,"center":[9.14951,45.63064],"radiusM":44.4,"source":"osm","ref":"way/1128183135"},
+      {"name":null,"center":[9.147302,45.635929],"radiusM":29.8,"source":"osm","ref":"way/807532794"}
     ],
     "gn-3178998": [
       {"name":"Parco regionale Delta del Po Emilia-Romagna","center":[12.344474,44.243177],"radiusM":393.8,"source":"osm","ref":"relation/3565893"},
@@ -3698,7 +3956,12 @@
       {"name":null,"center":[9.355749,45.530956],"radiusM":102.6,"source":"osm","ref":"way/289731997"},
       {"name":"Parco Azzurro dei Germani","center":[9.339898,45.52252],"radiusM":73.4,"source":"osm","ref":"way/39973602"},
       {"name":"Parco e Giardini Storici di Villa Alari (way/1076852660)","center":[9.334666,45.51646],"radiusM":121,"source":"osm","ref":"way/1076852660"},
-      {"name":null,"center":[9.354318,45.522928],"radiusM":93.1,"source":"osm","ref":"way/191391352"}
+      {"name":null,"center":[9.354318,45.522928],"radiusM":93.1,"source":"osm","ref":"way/191391352"},
+      {"name":null,"center":[9.36387,45.525828],"radiusM":73.4,"source":"osm","ref":"way/180141514"},
+      {"name":"Parco e Giardini Storici di Villa Alari (way/59511465)","center":[9.333024,45.522471],"radiusM":35.6,"source":"osm","ref":"way/59511465"},
+      {"name":null,"center":[9.317678,45.514734],"radiusM":58.1,"source":"osm","ref":"way/512836661"},
+      {"name":"Parco Samia Yusuf Omar","center":[9.319162,45.520931],"radiusM":29.2,"source":"osm","ref":"way/59511452"},
+      {"name":null,"center":[9.336999,45.518094],"radiusM":43.8,"source":"osm","ref":"way/403397418"}
     ],
     "gn-3179075": [
       {"name":null,"center":[15.886152,41.259526],"radiusM":89.2,"source":"osm","ref":"way/618104028"},
@@ -3718,7 +3981,11 @@
       {"name":null,"center":[14.375773,40.867435],"radiusM":48.7,"source":"osm","ref":"way/1488670757"},
       {"name":null,"center":[14.378996,40.850505],"radiusM":53.2,"source":"osm","ref":"way/729494049"},
       {"name":null,"center":[14.368036,40.861531],"radiusM":39.4,"source":"osm","ref":"way/1494413715"},
-      {"name":null,"center":[14.334262,40.846258],"radiusM":33.4,"source":"osm","ref":"way/29507540"}
+      {"name":null,"center":[14.377844,40.867176],"radiusM":50,"source":"osm","ref":"way/1488670754"},
+      {"name":null,"center":[14.373727,40.862935],"radiusM":34.4,"source":"osm","ref":"way/1488670711"},
+      {"name":null,"center":[14.372811,40.869476],"radiusM":47.2,"source":"osm","ref":"way/1488670755"},
+      {"name":null,"center":[14.375005,40.869381],"radiusM":34.5,"source":"osm","ref":"way/1488670759"},
+      {"name":null,"center":[14.376119,40.869061],"radiusM":33.6,"source":"osm","ref":"way/1488670758"}
     ],
     "gn-3179162": [
       {"name":"Spallone","center":[11.292859,44.719393],"radiusM":95.9,"source":"osm","ref":"way/73854584"},
@@ -3737,7 +4004,7 @@
     ],
     "gn-3179235": [
       {"name":"Area naturale protetta di interesse locale Giardino Belora, Fiume Cecina","center":[10.526779,43.325053],"radiusM":76.7,"source":"osm","ref":"relation/7650116"},
-      {"name":null,"center":[10.527726,43.308134],"radiusM":44.6,"source":"osm","ref":"way/458899401"},
+      {"name":null,"center":[10.527727,43.308132],"radiusM":44.6,"source":"osm","ref":"way/458899401"},
       {"name":null,"center":[10.532731,43.31512],"radiusM":39.5,"source":"osm","ref":"way/715212923"},
       {"name":null,"center":[10.502459,43.311109],"radiusM":28.4,"source":"osm","ref":"way/715192325"},
       {"name":"Parco Comunale La Cinquantina","center":[10.498796,43.317972],"radiusM":29.7,"source":"osm","ref":"way/457411619"},
@@ -3769,11 +4036,11 @@
       {"name":"Parco Pastore","center":[10.486952,45.393425],"radiusM":38.6,"source":"osm","ref":"way/36938072"}
     ],
     "gn-3179443": [
-      {"name":"Oasi Variconi, Ramsar Site","center":[13.933302,41.022663],"radiusM":289.6,"source":"osm","ref":"way/280006028"},
+      {"name":"Oasi Variconi, Ramsar Site","center":[13.933304,41.022661],"radiusM":289.7,"source":"osm","ref":"way/280006028"},
       {"name":"Riserva Naturale Regionale “Foce Volturno-Costa di Licola”","center":[13.937887,41.014205],"radiusM":123.1,"source":"osm","ref":"way/1552027650"}
     ],
     "gn-3179560": [
-      {"name":"Parco Tolomelli","center":[11.368863,44.564567],"radiusM":91.6,"source":"osm","ref":"way/286294721"},
+      {"name":"Parco Tolomelli","center":[11.365929,44.56649],"radiusM":80.7,"source":"osm","ref":"way/286294721"},
       {"name":null,"center":[11.365422,44.584161],"radiusM":93.8,"source":"osm","ref":"way/146338562"},
       {"name":"Parco Lupicchio","center":[11.351954,44.564075],"radiusM":59.8,"source":"osm","ref":"way/139791474"},
       {"name":null,"center":[11.348893,44.562506],"radiusM":73.6,"source":"osm","ref":"way/266886997"},
@@ -3803,7 +4070,7 @@
     ],
     "gn-3179686": [
       {"name":"La Stalla","center":[11.04751,44.600334],"radiusM":64.4,"source":"osm","ref":"way/1222780244"},
-      {"name":"Parco Cà Ranuzza","center":[11.0501,44.589443],"radiusM":92.3,"source":"osm","ref":"way/1312432726"},
+      {"name":"Parco Cà Ranuzza","center":[11.05013,44.589429],"radiusM":91.5,"source":"osm","ref":"way/1312432726"},
       {"name":null,"center":[11.027624,44.586844],"radiusM":68.7,"source":"osm","ref":"way/207718682"},
       {"name":null,"center":[11.034232,44.594451],"radiusM":33.3,"source":"osm","ref":"way/979691335"},
       {"name":null,"center":[11.065311,44.591697],"radiusM":29.6,"source":"osm","ref":"way/207875654"},
@@ -3830,7 +4097,8 @@
     ],
     "gn-3179806": [
       {"name":null,"center":[14.297297,40.913161],"radiusM":66.1,"source":"osm","ref":"way/138711117"},
-      {"name":"Parco D'Aquino","center":[14.288384,40.890784],"radiusM":58.1,"source":"osm","ref":"way/135704321"}
+      {"name":"Parco Michelangelo","center":[14.299044,40.897333],"radiusM":56.6,"source":"osm","ref":"way/817551964"},
+      {"name":null,"center":[14.292733,40.917426],"radiusM":31,"source":"osm","ref":"way/138711119"}
     ],
     "gn-3179866": [
       {"name":"Giardini Reali - Parco Reggia di Caserta","center":[14.327467,41.077439],"radiusM":121.6,"source":"osm","ref":"way/24225619"},
@@ -3841,7 +4109,8 @@
       {"name":null,"center":[14.343773,41.083091],"radiusM":48.9,"source":"osm","ref":"way/1560542669"},
       {"name":null,"center":[14.340097,41.090315],"radiusM":41.8,"source":"osm","ref":"way/394339509"},
       {"name":null,"center":[14.354276,41.08018],"radiusM":43.3,"source":"osm","ref":"way/1451091212"},
-      {"name":null,"center":[14.350171,41.080336],"radiusM":41.6,"source":"osm","ref":"way/996115856"}
+      {"name":null,"center":[14.350171,41.080336],"radiusM":41.6,"source":"osm","ref":"way/996115856"},
+      {"name":null,"center":[14.356503,41.067951],"radiusM":28.9,"source":"osm","ref":"way/818131184"}
     ],
     "gn-3179977": [
       {"name":"Parco Collodi","center":[10.530541,43.68058],"radiusM":38.2,"source":"osm","ref":"way/204421401"},
@@ -3860,7 +4129,7 @@
     "gn-3180208": [
       {"name":"Parco fluviale Po e Orba (parte) (way/468005698)","center":[8.479781,45.148122],"radiusM":321.6,"source":"osm","ref":"way/468005698"},
       {"name":"Area Attrezzata Sponde fluviali di Casale Monferrato","center":[8.421194,45.137449],"radiusM":41.2,"source":"osm","ref":"way/81091406"},
-      {"name":"Parco fluviale Po e Orba (parte) (way/472611835)","center":[8.437874,45.142171],"radiusM":188.9,"source":"osm","ref":"way/472611835"},
+      {"name":"Parco fluviale Po e Orba (parte) (way/472611835)","center":[8.437891,45.142171],"radiusM":188.8,"source":"osm","ref":"way/472611835"},
       {"name":null,"center":[8.459204,45.113826],"radiusM":149.4,"source":"osm","ref":"way/184567557"},
       {"name":null,"center":[8.473361,45.138372],"radiusM":56.9,"source":"osm","ref":"way/468787574"},
       {"name":null,"center":[8.454559,45.113157],"radiusM":96.9,"source":"osm","ref":"way/184567556"},
@@ -3878,7 +4147,8 @@
       {"name":null,"center":[11.301448,44.479879],"radiusM":33,"source":"osm","ref":"way/265805969"},
       {"name":null,"center":[11.300475,44.469051],"radiusM":104.2,"source":"osm","ref":"way/265805961"},
       {"name":"Parco Robert e Olawe Baden Powell","center":[11.301414,44.488987],"radiusM":81.4,"source":"osm","ref":"way/243572377"},
-      {"name":null,"center":[11.283809,44.459915],"radiusM":89.3,"source":"osm","ref":"way/260065269"}
+      {"name":null,"center":[11.283809,44.459915],"radiusM":89.3,"source":"osm","ref":"way/260065269"},
+      {"name":"Parco Gianni Rodari","center":[11.271593,44.477393],"radiusM":79.9,"source":"osm","ref":"way/250621935"}
     ],
     "gn-3180240": [
       {"name":null,"center":[14.147995,41.011388],"radiusM":44.5,"source":"osm","ref":"way/177597591"},
@@ -3894,7 +4164,10 @@
       {"name":null,"center":[9.363678,45.545623],"radiusM":65.5,"source":"osm","ref":"way/364019845"},
       {"name":null,"center":[9.35549,45.539971],"radiusM":48.5,"source":"osm","ref":"way/195408293"},
       {"name":null,"center":[9.340084,45.566143],"radiusM":41.9,"source":"osm","ref":"way/480017793"},
-      {"name":null,"center":[9.344561,45.537389],"radiusM":42.7,"source":"osm","ref":"way/289731999"}
+      {"name":null,"center":[9.344561,45.537389],"radiusM":42.7,"source":"osm","ref":"way/289731999"},
+      {"name":"Parco Nuovi Nati","center":[9.340715,45.557163],"radiusM":56.5,"source":"osm","ref":"way/1295192906"},
+      {"name":null,"center":[9.333054,45.546888],"radiusM":58,"source":"osm","ref":"way/79003932"},
+      {"name":null,"center":[9.332844,45.571642],"radiusM":68.6,"source":"osm","ref":"way/176491854"}
     ],
     "gn-3180423": [
       {"name":"Parco Padula","center":[10.094889,44.083003],"radiusM":28.9,"source":"osm","ref":"way/257022409"}
@@ -3926,8 +4199,7 @@
     "gn-3180541": [
       {"name":"Parco Taglia","center":[14.291175,40.94216],"radiusM":112.4,"source":"osm","ref":"way/549304211"},
       {"name":null,"center":[14.290859,40.949146],"radiusM":49.6,"source":"osm","ref":"way/1480438387"},
-      {"name":null,"center":[14.292066,40.952278],"radiusM":51.7,"source":"osm","ref":"way/1480438386"},
-      {"name":null,"center":[14.278728,40.928321],"radiusM":29.9,"source":"osm","ref":"way/1310802201"}
+      {"name":null,"center":[14.292066,40.952278],"radiusM":51.7,"source":"osm","ref":"way/1480438386"}
     ],
     "gn-3180571": [
       {"name":null,"center":[16.83996,41.078402],"radiusM":223,"source":"osm","ref":"way/943251532"},
@@ -3947,8 +4219,11 @@
       {"name":"Parco Villa Cusani Confalonieri","center":[9.239641,45.677664],"radiusM":46.2,"source":"osm","ref":"way/34604218"},
       {"name":null,"center":[9.224341,45.665254],"radiusM":56.9,"source":"osm","ref":"way/664804581"},
       {"name":null,"center":[9.261158,45.675847],"radiusM":47,"source":"osm","ref":"relation/3098745"},
-      {"name":null,"center":[9.21277,45.661667],"radiusM":44.8,"source":"osm","ref":"way/518288673"},
-      {"name":null,"center":[9.227411,45.692418],"radiusM":33.6,"source":"osm","ref":"relation/6153528"}
+      {"name":"Parco delle Fontanelle","center":[9.234173,45.683882],"radiusM":41.7,"source":"osm","ref":"relation/415816"},
+      {"name":null,"center":[9.234561,45.691206],"radiusM":28.7,"source":"osm","ref":"relation/4869439"},
+      {"name":null,"center":[9.232378,45.685044],"radiusM":41.6,"source":"osm","ref":"relation/8124971"},
+      {"name":null,"center":[9.230264,45.667059],"radiusM":45.5,"source":"osm","ref":"way/37884252"},
+      {"name":null,"center":[9.247838,45.658565],"radiusM":30.7,"source":"osm","ref":"way/299895234"}
     ],
     "gn-3180601": [
       {"name":null,"center":[14.185717,41.116503],"radiusM":120.1,"source":"osm","ref":"relation/3522355"},
@@ -3994,7 +4269,7 @@
       {"name":null,"center":[14.668138,41.573041],"radiusM":62.7,"source":"osm","ref":"way/1117341796"}
     ],
     "gn-3181018": [
-      {"name":"Area naturale protetta di interesse locale Stagni di Focognano","center":[11.156683,43.821374],"radiusM":259.5,"source":"osm","ref":"way/1160009934"},
+      {"name":"Area naturale protetta di interesse locale Stagni di Focognano","center":[11.156345,43.821482],"radiusM":238.3,"source":"osm","ref":"way/1160009934"},
       {"name":"Parco di Villa Montalvo","center":[11.146202,43.83237],"radiusM":139.7,"source":"osm","ref":"way/24665417"},
       {"name":null,"center":[11.11389,43.845351],"radiusM":76,"source":"osm","ref":"way/1456235317"},
       {"name":null,"center":[11.136324,43.845637],"radiusM":52,"source":"osm","ref":"way/1425073639"},
@@ -4023,7 +4298,8 @@
       {"name":"Parco delle Rimembranze","center":[8.830453,45.610068],"radiusM":35.1,"source":"osm","ref":"way/97689430"},
       {"name":"Parco Saverio Mayer","center":[8.850666,45.601458],"radiusM":42.4,"source":"osm","ref":"relation/19918584"},
       {"name":null,"center":[8.852437,45.627618],"radiusM":49.4,"source":"osm","ref":"way/1274930359"},
-      {"name":"Parco Comerio","center":[8.843921,45.609129],"radiusM":30.6,"source":"osm","ref":"way/222901052"}
+      {"name":"Parco Comerio","center":[8.843921,45.609129],"radiusM":30.6,"source":"osm","ref":"way/222901052"},
+      {"name":null,"center":[8.827012,45.595414],"radiusM":42,"source":"osm","ref":"way/221966990"}
     ],
     "gn-3181359": [
       {"name":null,"center":[10.863411,45.490632],"radiusM":63.3,"source":"osm","ref":"way/1566510948"},
@@ -4044,10 +4320,13 @@
       {"name":null,"center":[9.278273,45.550471],"radiusM":35.3,"source":"osm","ref":"way/1181738105"},
       {"name":null,"center":[9.284858,45.560106],"radiusM":85,"source":"osm","ref":"way/240650208"},
       {"name":"Parco di Villa Fiorita","center":[9.300104,45.550325],"radiusM":45.8,"source":"osm","ref":"way/25558029"},
-      {"name":null,"center":[9.277862,45.546085],"radiusM":65.4,"source":"osm","ref":"way/550478540"},
-      {"name":null,"center":[9.278384,45.563036],"radiusM":47.5,"source":"osm","ref":"way/231621437"},
-      {"name":"Parco giochi (way/72836086)","center":[9.303269,45.555461],"radiusM":28.9,"source":"osm","ref":"way/72836086"},
-      {"name":null,"center":[9.281687,45.544204],"radiusM":29.5,"source":"osm","ref":"way/550478538"}
+      {"name":"Parco giochi","center":[9.303269,45.555461],"radiusM":28.9,"source":"osm","ref":"way/72836086"},
+      {"name":null,"center":[9.298002,45.571389],"radiusM":43.2,"source":"osm","ref":"way/237016698"},
+      {"name":null,"center":[9.304913,45.541438],"radiusM":51,"source":"osm","ref":"way/176686367"},
+      {"name":null,"center":[9.288206,45.565723],"radiusM":40.7,"source":"osm","ref":"way/242700722"},
+      {"name":"Parco Baracconi","center":[9.297143,45.55699],"radiusM":39.7,"source":"osm","ref":"way/103596294"},
+      {"name":null,"center":[9.26871,45.554166],"radiusM":34.7,"source":"osm","ref":"way/241922156"},
+      {"name":null,"center":[9.303013,45.543008],"radiusM":41,"source":"osm","ref":"way/302026586"}
     ],
     "gn-3181528": [
       {"name":"Parco 19 maggio 2012","center":[17.922085,40.638837],"radiusM":62.4,"source":"osm","ref":"way/264740305"},
@@ -4055,7 +4334,7 @@
       {"name":null,"center":[17.964772,40.633357],"radiusM":77.6,"source":"osm","ref":"way/267250849"},
       {"name":null,"center":[17.959728,40.637497],"radiusM":78.7,"source":"osm","ref":"way/267250839"},
       {"name":"Parco Comunale Cesare Braico","center":[17.921441,40.628988],"radiusM":56.4,"source":"osm","ref":"way/267552005"},
-      {"name":null,"center":[17.958239,40.644254],"radiusM":79.6,"source":"osm","ref":"way/267240738"},
+      {"name":null,"center":[17.958361,40.644223],"radiusM":78.3,"source":"osm","ref":"way/267240738"},
       {"name":null,"center":[17.939899,40.653204],"radiusM":58,"source":"osm","ref":"way/755638519"},
       {"name":null,"center":[17.944575,40.620798],"radiusM":49.6,"source":"osm","ref":"way/340183169"},
       {"name":null,"center":[17.942778,40.63095],"radiusM":28.7,"source":"osm","ref":"relation/13845219"},
@@ -4068,7 +4347,10 @@
       {"name":null,"center":[9.177311,45.532503],"radiusM":65.1,"source":"osm","ref":"way/309386092"},
       {"name":null,"center":[9.183599,45.533857],"radiusM":36.5,"source":"osm","ref":"relation/15909940"},
       {"name":null,"center":[9.197758,45.528395],"radiusM":69.4,"source":"osm","ref":"way/22733645"},
-      {"name":null,"center":[9.199496,45.520653],"radiusM":75.6,"source":"osm","ref":"way/151308847"}
+      {"name":null,"center":[9.199496,45.520653],"radiusM":75.6,"source":"osm","ref":"way/151308847"},
+      {"name":null,"center":[9.16815,45.534305],"radiusM":82.9,"source":"osm","ref":"way/185095418"},
+      {"name":null,"center":[9.200907,45.539431],"radiusM":97.2,"source":"osm","ref":"way/172544482"},
+      {"name":null,"center":[9.176579,45.521298],"radiusM":64.7,"source":"osm","ref":"way/151308850"}
     ],
     "gn-3181550": [
       {"name":null,"center":[11.630068,46.700622],"radiusM":137,"source":"osm","ref":"relation/13590927"},
@@ -4106,13 +4388,21 @@
       {"name":"Bovisio","center":[9.171572,45.6131],"radiusM":141,"source":"osm","ref":"way/74677138"},
       {"name":"Centro di Addestramento Polifunzionale Vigili del Fuoco e Protezione Civile","center":[9.16707,45.609389],"radiusM":28.2,"source":"osm","ref":"relation/15446942"},
       {"name":"Parco di Villa Bagatti Valsecchi","center":[9.160601,45.596428],"radiusM":32,"source":"osm","ref":"way/380320421"},
-      {"name":null,"center":[9.132329,45.615275],"radiusM":77.8,"source":"osm","ref":"way/231247157"}
+      {"name":null,"center":[9.132329,45.615275],"radiusM":77.8,"source":"osm","ref":"way/231247157"},
+      {"name":"Parco Giorgio Perlasca","center":[9.166801,45.610552],"radiusM":62.3,"source":"osm","ref":"way/74666335"},
+      {"name":null,"center":[9.131601,45.618533],"radiusM":41,"source":"osm","ref":"way/283760081"},
+      {"name":"Parco sensoriale","center":[9.1298,45.617682],"radiusM":47.6,"source":"osm","ref":"way/219802659"},
+      {"name":null,"center":[9.162953,45.602857],"radiusM":28.3,"source":"osm","ref":"way/192616271"},
+      {"name":"Giardino di Villa Zari","center":[9.148468,45.610508],"radiusM":37,"source":"osm","ref":"way/534301774"},
+      {"name":null,"center":[9.151357,45.611134],"radiusM":32.4,"source":"osm","ref":"way/1087997736"}
     ],
     "gn-3181683": [
       {"name":null,"center":[14.478786,40.761904],"radiusM":50,"source":"osm","ref":"way/471584858"},
       {"name":null,"center":[14.474384,40.758491],"radiusM":51.6,"source":"osm","ref":"way/471584814"},
       {"name":null,"center":[14.469408,40.765461],"radiusM":45.4,"source":"osm","ref":"way/471584899"},
-      {"name":"Parco Pubblico Via Papa Giovanni XXIII","center":[14.475632,40.778171],"radiusM":38.2,"source":"osm","ref":"way/401425400"}
+      {"name":"Parco Pubblico Via Papa Giovanni XXIII","center":[14.475632,40.778171],"radiusM":38.2,"source":"osm","ref":"way/401425400"},
+      {"name":null,"center":[14.487539,40.762698],"radiusM":42.6,"source":"osm","ref":"way/643588615"},
+      {"name":null,"center":[14.479627,40.763519],"radiusM":31.1,"source":"osm","ref":"way/471584861"}
     ],
     "gn-3181790": [
       {"name":null,"center":[8.469664,45.687643],"radiusM":66.3,"source":"osm","ref":"way/217330863"},
@@ -4127,7 +4417,7 @@
       {"name":null,"center":[8.451724,45.712088],"radiusM":30.3,"source":"osm","ref":"way/174043931"}
     ],
     "gn-3181913": [
-      {"name":"Prati del Talvera - Talferwiesen","center":[11.348348,46.506311],"radiusM":65.7,"source":"osm","ref":"relation/412821"},
+      {"name":"Prati del Talvera - Talferwiesen","center":[11.348363,46.506339],"radiusM":65.7,"source":"osm","ref":"relation/412821"},
       {"name":null,"center":[11.366997,46.477863],"radiusM":65.5,"source":"osm","ref":"way/34053921"},
       {"name":null,"center":[11.344904,46.490648],"radiusM":60.1,"source":"osm","ref":"way/164506322"},
       {"name":"Parco Firmian - Park Firmian","center":[11.312017,46.49117],"radiusM":32.4,"source":"osm","ref":"way/34329842"},
@@ -4145,15 +4435,22 @@
       {"name":null,"center":[11.329788,44.481929],"radiusM":77.9,"source":"osm","ref":"relation/15863227"},
       {"name":"Parco di Paderno","center":[11.320598,44.450929],"radiusM":184.5,"source":"osm","ref":"way/235822841"},
       {"name":"Parco Villa Ghigi","center":[11.326744,44.475732],"radiusM":101.4,"source":"osm","ref":"way/265902012"},
-      {"name":"Parco San Pellegrino","center":[11.310203,44.481589],"radiusM":142.5,"source":"osm","ref":"way/236365282"}
+      {"name":"Parco San Pellegrino","center":[11.310203,44.481589],"radiusM":142.5,"source":"osm","ref":"way/236365282"},
+      {"name":"Giardini Margherita","center":[11.352593,44.481828],"radiusM":78.1,"source":"osm","ref":"way/23296119"},
+      {"name":"Parco di Villa Gotti","center":[11.338981,44.479603],"radiusM":55.7,"source":"osm","ref":"way/265901899"},
+      {"name":"Forte Bandiera","center":[11.350958,44.456057],"radiusM":83.9,"source":"osm","ref":"relation/3173333"}
     ],
     "gn-3181931": [
       {"name":"Parco delle Groane e della Brughiera Briantea","center":[9.131833,45.555863],"radiusM":223.3,"source":"osm","ref":"relation/5345080"},
       {"name":"Parco Martin Luther King","center":[9.109536,45.544487],"radiusM":137.4,"source":"osm","ref":"way/684874995"},
       {"name":null,"center":[9.131666,45.540248],"radiusM":31,"source":"osm","ref":"relation/20410057"},
-      {"name":"Parco Carlo Ghezzi","center":[9.138208,45.534973],"radiusM":57.6,"source":"osm","ref":"way/528937474"},
-      {"name":null,"center":[9.144969,45.542261],"radiusM":33.8,"source":"osm","ref":"way/1496194761"},
-      {"name":null,"center":[9.131647,45.542852],"radiusM":69.6,"source":"osm","ref":"way/400501744"}
+      {"name":null,"center":[9.131647,45.542852],"radiusM":69.6,"source":"osm","ref":"way/400501744"},
+      {"name":null,"center":[9.108526,45.530554],"radiusM":48.5,"source":"osm","ref":"way/184233328"},
+      {"name":null,"center":[9.111533,45.529872],"radiusM":35.6,"source":"osm","ref":"way/501744441"},
+      {"name":null,"center":[9.122199,45.53773],"radiusM":37.6,"source":"osm","ref":"way/1023816834"},
+      {"name":"Parco Fausto Coppi","center":[9.106353,45.540063],"radiusM":32.2,"source":"osm","ref":"way/403934439"},
+      {"name":null,"center":[9.130967,45.539442],"radiusM":39.7,"source":"osm","ref":"way/850616473"},
+      {"name":null,"center":[9.12965,45.542175],"radiusM":30.5,"source":"osm","ref":"way/403940515"}
     ],
     "gn-3181995": [
       {"name":"Villa Comunale","center":[16.696516,41.11231],"radiusM":53.2,"source":"osm","ref":"way/173076233"},
@@ -4249,7 +4546,8 @@
     ],
     "gn-3182336": [
       {"name":"Parco Villa Letizia","center":[14.322188,40.838822],"radiusM":60.9,"source":"osm","ref":"way/133302328"},
-      {"name":"Villa Mascolo","center":[14.330487,40.822515],"radiusM":63.9,"source":"osm","ref":"way/673039078"}
+      {"name":null,"center":[14.329201,40.840536],"radiusM":28.7,"source":"osm","ref":"way/612103569"},
+      {"name":null,"center":[14.325798,40.847004],"radiusM":35.8,"source":"osm","ref":"way/672580588"}
     ],
     "gn-3182340": [
       {"name":null,"center":[16.266789,41.309129],"radiusM":38.2,"source":"osm","ref":"way/44860665"},
@@ -4258,9 +4556,10 @@
       {"name":"Villa Bonelli","center":[16.269902,41.314663],"radiusM":43.4,"source":"osm","ref":"way/44915974"},
       {"name":null,"center":[16.277422,41.322911],"radiusM":30.8,"source":"osm","ref":"way/389746615"},
       {"name":"Giardini De Nittis","center":[16.278721,41.316918],"radiusM":41.7,"source":"osm","ref":"way/44785625"},
-      {"name":null,"center":[16.290721,41.321422],"radiusM":42.6,"source":"osm","ref":"way/926264256"},
+      {"name":null,"center":[16.290719,41.321394],"radiusM":41.2,"source":"osm","ref":"way/926264256"},
       {"name":"Orto Botanico","center":[16.279681,41.312769],"radiusM":42.8,"source":"osm","ref":"way/137837287"},
-      {"name":"Parco Mennea (way/389746613)","center":[16.276023,41.323024],"radiusM":35.4,"source":"osm","ref":"way/389746613"}
+      {"name":"Parco Mennea","center":[16.276023,41.323024],"radiusM":35.4,"source":"osm","ref":"way/389746613"},
+      {"name":null,"center":[16.262293,41.316241],"radiusM":38,"source":"osm","ref":"way/1184726034"}
     ],
     "gn-3182351": [
       {"name":null,"center":[16.897924,41.100715],"radiusM":97.6,"source":"osm","ref":"way/30843357"},
@@ -4281,16 +4580,19 @@
       {"name":null,"center":[9.017661,45.486243],"radiusM":61.9,"source":"osm","ref":"way/523472827"},
       {"name":"Parco Quattro Elle","center":[8.993128,45.48182],"radiusM":56.2,"source":"osm","ref":"way/256286714"},
       {"name":null,"center":[8.970907,45.479282],"radiusM":64.4,"source":"osm","ref":"way/725186325"},
-      {"name":null,"center":[8.990447,45.483841],"radiusM":46.3,"source":"osm","ref":"way/445555000"}
+      {"name":null,"center":[8.990447,45.483841],"radiusM":46.3,"source":"osm","ref":"way/445555000"},
+      {"name":null,"center":[8.97282,45.493518],"radiusM":47.9,"source":"osm","ref":"way/491796886"},
+      {"name":null,"center":[9.007427,45.483164],"radiusM":31.9,"source":"osm","ref":"way/491014647"},
+      {"name":null,"center":[8.967902,45.478289],"radiusM":34.2,"source":"osm","ref":"way/1508066268"}
     ],
     "gn-3182518": [
-      {"name":"Zona B","center":[14.182536,40.793856],"radiusM":110.8,"source":"osm","ref":"relation/5877262"},
       {"name":"Parco Virgiliano","center":[14.178644,40.798584],"radiusM":49.8,"source":"osm","ref":"way/556771847"},
       {"name":null,"center":[14.14481,40.825873],"radiusM":64.1,"source":"osm","ref":"way/414709316"},
       {"name":"Zoo di Napoli","center":[14.181439,40.824801],"radiusM":47.2,"source":"osm","ref":"relation/3363549"},
       {"name":null,"center":[14.140582,40.824456],"radiusM":53.5,"source":"osm","ref":"way/414709336"},
       {"name":null,"center":[14.170114,40.826976],"radiusM":32.6,"source":"osm","ref":"way/318741805"},
-      {"name":"Parco Robinson","center":[14.183861,40.822173],"radiusM":29.8,"source":"osm","ref":"way/225292183"}
+      {"name":"Parco Robinson","center":[14.183861,40.822173],"radiusM":29.8,"source":"osm","ref":"way/225292183"},
+      {"name":null,"center":[14.17876,40.798408],"radiusM":30.6,"source":"osm","ref":"way/1556554016"}
     ],
     "gn-3182599": [
       {"name":"Villa Comunale","center":[14.078277,40.795804],"radiusM":29.5,"source":"osm","ref":"way/240100434"}
@@ -4342,7 +4644,6 @@
       {"name":null,"center":[8.178539,44.897614],"radiusM":56.3,"source":"osm","ref":"way/1337809920"}
     ],
     "gn-3182749": [
-      {"name":"Montagna dei Fiori","center":[13.572344,42.832421],"radiusM":73.9,"source":"osm","ref":"way/497871781"},
       {"name":"Giardino Botanico Didattico \"Benito Di Lorenzo\"","center":[13.596701,42.854311],"radiusM":48,"source":"osm","ref":"way/54968378"},
       {"name":null,"center":[13.567668,42.85848],"radiusM":30.8,"source":"osm","ref":"relation/7552762"},
       {"name":null,"center":[13.59561,42.852431],"radiusM":31.8,"source":"osm","ref":"way/998709939"}
@@ -4361,19 +4662,17 @@
     ],
     "gn-3182765": [
       {"name":null,"center":[14.249147,40.913596],"radiusM":81.3,"source":"osm","ref":"way/987524431"},
-      {"name":"Parco San Gaetano Errico","center":[14.267846,40.891827],"radiusM":43.3,"source":"osm","ref":"way/507643533"},
-      {"name":"Parco Emilia Laudati","center":[14.264974,40.898663],"radiusM":46.8,"source":"osm","ref":"way/262872821"},
       {"name":"Villa Comunale di Arzano","center":[14.266797,40.912561],"radiusM":61.4,"source":"osm","ref":"way/823467791"},
-      {"name":null,"center":[14.260011,40.930345],"radiusM":36.1,"source":"osm","ref":"way/1577640055"}
+      {"name":null,"center":[14.2538,40.908461],"radiusM":33.8,"source":"osm","ref":"way/987726557"}
     ],
     "gn-3182851": [],
     "gn-3182884": [
       {"name":"Parco Colle del Pionta","center":[11.871482,43.460727],"radiusM":121.4,"source":"osm","ref":"way/22719839"},
       {"name":"Parco di Villa Severi","center":[11.899963,43.463107],"radiusM":79.6,"source":"osm","ref":"relation/13113153"},
-      {"name":"Parco Sandro Pertini (relation/13113055)","center":[11.883928,43.458219],"radiusM":78.9,"source":"osm","ref":"relation/13113055"},
+      {"name":"Parco Sandro Pertini","center":[11.883928,43.458219],"radiusM":78.9,"source":"osm","ref":"relation/13113055"},
       {"name":null,"center":[11.852804,43.460093],"radiusM":88.5,"source":"osm","ref":"way/125591658"},
       {"name":null,"center":[11.859961,43.460138],"radiusM":98.6,"source":"osm","ref":"way/125591655"},
-      {"name":"Parco Aldo Ducci (way/125550557)","center":[11.870588,43.465982],"radiusM":80.7,"source":"osm","ref":"way/125550557"},
+      {"name":"Parco Aldo Ducci","center":[11.870588,43.465982],"radiusM":80.7,"source":"osm","ref":"way/125550557"},
       {"name":null,"center":[11.873784,43.484352],"radiusM":80.9,"source":"osm","ref":"way/57291354"},
       {"name":null,"center":[11.862843,43.458488],"radiusM":51,"source":"osm","ref":"way/47076689"},
       {"name":"Parco Arno","center":[11.87557,43.453293],"radiusM":49.9,"source":"osm","ref":"way/1270697388"},
@@ -4385,7 +4684,11 @@
       {"name":"Parco Sansovino","center":[9.083525,45.54005],"radiusM":31.1,"source":"osm","ref":"way/877593141"},
       {"name":"Parchetto Luraghi","center":[9.053125,45.559354],"radiusM":55.4,"source":"osm","ref":"way/758820726"},
       {"name":"Molinello Play Village","center":[9.066908,45.536746],"radiusM":48.7,"source":"osm","ref":"way/1076679238"},
-      {"name":"Parco Europa","center":[9.063598,45.55581],"radiusM":43.7,"source":"osm","ref":"way/966021784"}
+      {"name":"Parco Europa","center":[9.063598,45.55581],"radiusM":43.7,"source":"osm","ref":"way/966021784"},
+      {"name":null,"center":[9.061688,45.552082],"radiusM":66,"source":"osm","ref":"way/371794951"},
+      {"name":null,"center":[9.072705,45.537505],"radiusM":33,"source":"osm","ref":"way/425223181"},
+      {"name":null,"center":[9.072411,45.54225],"radiusM":33.5,"source":"osm","ref":"way/510312295"},
+      {"name":"Parco Papa Giovanni Paolo II","center":[9.086251,45.548894],"radiusM":34.6,"source":"osm","ref":"way/189331495"}
     ],
     "gn-3182897": [
       {"name":null,"center":[12.513067,41.618248],"radiusM":100.3,"source":"osm","ref":"way/1147122855"},
@@ -4397,7 +4700,12 @@
       {"name":null,"center":[9.315623,45.611819],"radiusM":111.5,"source":"osm","ref":"way/302039458"},
       {"name":null,"center":[9.297513,45.636459],"radiusM":42.8,"source":"osm","ref":"relation/3098485"},
       {"name":null,"center":[9.302268,45.619986],"radiusM":48,"source":"osm","ref":"way/300921746"},
-      {"name":null,"center":[9.298973,45.617541],"radiusM":29.4,"source":"osm","ref":"way/300922198"}
+      {"name":null,"center":[9.298973,45.617541],"radiusM":29.4,"source":"osm","ref":"way/300922198"},
+      {"name":null,"center":[9.337248,45.644852],"radiusM":42.4,"source":"osm","ref":"way/148057324"},
+      {"name":null,"center":[9.302657,45.61892],"radiusM":62.5,"source":"osm","ref":"way/300926607"},
+      {"name":null,"center":[9.325157,45.61545],"radiusM":53.6,"source":"osm","ref":"way/509652004"},
+      {"name":null,"center":[9.342084,45.617238],"radiusM":43,"source":"osm","ref":"way/501171821"},
+      {"name":null,"center":[9.31022,45.636328],"radiusM":31.9,"source":"osm","ref":"relation/3098496"}
     ],
     "gn-3182957": [
       {"name":"Parco Europa","center":[12.666012,41.576411],"radiusM":37.9,"source":"osm","ref":"relation/8439685"},
@@ -4464,11 +4772,11 @@
     "gn-3183187": [
       {"name":"Parco della Pace","center":[7.533899,45.096105],"radiusM":50.3,"source":"osm","ref":"way/294737943"},
       {"name":null,"center":[7.543461,45.099911],"radiusM":57.9,"source":"osm","ref":"way/295970882"},
-      {"name":null,"center":[7.548167,45.080225],"radiusM":45.9,"source":"osm","ref":"way/732730859"},
       {"name":null,"center":[7.518856,45.105003],"radiusM":37.7,"source":"osm","ref":"way/308713618"},
-      {"name":null,"center":[7.530278,45.071675],"radiusM":35.1,"source":"osm","ref":"way/307026258"},
-      {"name":"Parco Gaetano Salvemini","center":[7.517499,45.077434],"radiusM":38.8,"source":"osm","ref":"way/290507345"},
-      {"name":null,"center":[7.538557,45.109168],"radiusM":42.4,"source":"osm","ref":"way/295592699"}
+      {"name":null,"center":[7.538557,45.109168],"radiusM":42.4,"source":"osm","ref":"way/295592699"},
+      {"name":null,"center":[7.526007,45.088483],"radiusM":30.4,"source":"osm","ref":"way/302720566"},
+      {"name":null,"center":[7.543046,45.107826],"radiusM":30.6,"source":"osm","ref":"way/294758699"},
+      {"name":null,"center":[7.517695,45.109539],"radiusM":36.6,"source":"osm","ref":"way/433223203"}
     ],
     "gn-3183284": [
       {"name":"Giardini Giuseppe Manno","center":[8.316844,40.559996],"radiusM":40.5,"source":"osm","ref":"way/38765501"},
@@ -4519,8 +4827,7 @@
     "gn-3183455": [
       {"name":null,"center":[14.314113,40.932957],"radiusM":50.3,"source":"osm","ref":"way/137893509"},
       {"name":"Pineta Comunale","center":[14.308923,40.917874],"radiusM":28.2,"source":"osm","ref":"way/137150154"},
-      {"name":null,"center":[14.314323,40.913028],"radiusM":37.9,"source":"osm","ref":"way/1443577263"},
-      {"name":null,"center":[14.292734,40.917424],"radiusM":31,"source":"osm","ref":"way/138711119"}
+      {"name":null,"center":[14.314323,40.913028],"radiusM":37.9,"source":"osm","ref":"way/1443577263"}
     ],
     "gn-3183472": [
       {"name":null,"center":[16.877163,41.007585],"radiusM":48.8,"source":"osm","ref":"way/39246169"},
@@ -4552,7 +4859,8 @@
       {"name":null,"center":[12.333589,41.74025],"radiusM":75.5,"source":"osm","ref":"way/880249962"},
       {"name":null,"center":[12.350671,41.758722],"radiusM":67.3,"source":"osm","ref":"way/406956227"},
       {"name":null,"center":[12.331533,41.742716],"radiusM":76.4,"source":"osm","ref":"way/880249963"},
-      {"name":null,"center":[12.312045,41.755538],"radiusM":104,"source":"osm","ref":"way/879815752"}
+      {"name":null,"center":[12.312045,41.755538],"radiusM":104,"source":"osm","ref":"way/879815752"},
+      {"name":null,"center":[12.338899,41.76028],"radiusM":98.1,"source":"osm","ref":"way/406956226"}
     ],
     "gn-3183541": [
       {"name":null,"center":[14.355485,40.945022],"radiusM":53.9,"source":"osm","ref":"way/727340994"},
@@ -4574,7 +4882,8 @@
       {"name":"Oratorio San Giovanni Bosco","center":[8.916348,45.404344],"radiusM":57.6,"source":"osm","ref":"way/1426918999"},
       {"name":null,"center":[8.915525,45.38575],"radiusM":49.2,"source":"osm","ref":"way/1524993249"},
       {"name":null,"center":[8.907435,45.398755],"radiusM":41.5,"source":"osm","ref":"way/1524953218"},
-      {"name":null,"center":[8.91976,45.379942],"radiusM":30.5,"source":"osm","ref":"way/1524989571"}
+      {"name":null,"center":[8.91976,45.379942],"radiusM":30.5,"source":"osm","ref":"way/1524989571"},
+      {"name":null,"center":[8.906541,45.396135],"radiusM":40.3,"source":"osm","ref":"way/1570327418"}
     ],
     "gn-3183587": [
       {"name":"Parco Villa Bembiana","center":[11.762129,45.366592],"radiusM":54.9,"source":"osm","ref":"way/130028028"},
@@ -4585,7 +4894,8 @@
       {"name":"Parco di Villa Mocenigo-Mainardi","center":[11.812598,45.358911],"radiusM":74.1,"source":"osm","ref":"way/720889285"},
       {"name":"Abano Golf","center":[11.795677,45.363674],"radiusM":45.5,"source":"osm","ref":"way/550264504"},
       {"name":"Parco Flavio Busonera","center":[11.779889,45.346392],"radiusM":46.8,"source":"osm","ref":"way/778503077"},
-      {"name":"Parco San Daniele","center":[11.773829,45.351284],"radiusM":41.3,"source":"osm","ref":"way/40435227"}
+      {"name":"Parco San Daniele","center":[11.773829,45.351284],"radiusM":41.3,"source":"osm","ref":"way/40435227"},
+      {"name":null,"center":[11.793611,45.3587],"radiusM":53.7,"source":"osm","ref":"relation/19406294"}
     ],
     "gn-3219114": [
       {"name":"Parco Nuove Gemme","center":[12.168314,45.495517],"radiusM":90.7,"source":"osm","ref":"way/39063704"},
@@ -4630,7 +4940,9 @@
       {"name":null,"center":[9.037245,45.610682],"radiusM":37.4,"source":"osm","ref":"way/517936649"},
       {"name":null,"center":[9.053047,45.590065],"radiusM":49.1,"source":"osm","ref":"way/251621861"},
       {"name":null,"center":[9.04998,45.589118],"radiusM":41.9,"source":"osm","ref":"way/655192500"},
-      {"name":null,"center":[9.048393,45.61656],"radiusM":31.6,"source":"osm","ref":"way/1471939783"}
+      {"name":null,"center":[9.0408,45.601486],"radiusM":29.1,"source":"osm","ref":"way/251490249"},
+      {"name":null,"center":[9.059074,45.598145],"radiusM":28.8,"source":"osm","ref":"way/693487732"},
+      {"name":null,"center":[9.021041,45.597658],"radiusM":29.8,"source":"osm","ref":"way/685086222"}
     ],
     "gn-6534235": [
       {"name":"Parco del Medio Olona","center":[8.854338,45.673902],"radiusM":157.8,"source":"osm","ref":"relation/3414337"},
@@ -4641,7 +4953,8 @@
       {"name":null,"center":[8.853778,45.666029],"radiusM":64.3,"source":"osm","ref":"way/506037840"},
       {"name":null,"center":[8.85554,45.674564],"radiusM":68.4,"source":"osm","ref":"way/545659121"},
       {"name":null,"center":[8.825907,45.68167],"radiusM":48.9,"source":"osm","ref":"relation/5633140"},
-      {"name":null,"center":[8.840965,45.653587],"radiusM":32.1,"source":"osm","ref":"relation/5502213"}
+      {"name":null,"center":[8.840965,45.653587],"radiusM":32.1,"source":"osm","ref":"relation/5502213"},
+      {"name":null,"center":[8.821876,45.689523],"radiusM":32.8,"source":"osm","ref":"way/380391245"}
     ],
     "gn-6534252": [
       {"name":"Parco di San Pio X","center":[14.486853,41.030665],"radiusM":71.3,"source":"osm","ref":"way/1092979811"},
@@ -4649,12 +4962,10 @@
     ],
     "gn-6534253": [
       {"name":null,"center":[14.32789,41.060226],"radiusM":53,"source":"osm","ref":"way/1214548753"},
-      {"name":null,"center":[14.356503,41.067951],"radiusM":28.9,"source":"osm","ref":"way/818131184"},
-      {"name":null,"center":[14.343886,41.067322],"radiusM":39.6,"source":"osm","ref":"way/139712915"},
       {"name":"Villa Comunale Est Largo Rotonda","center":[14.325977,41.050819],"radiusM":36.3,"source":"osm","ref":"way/472819244"},
       {"name":"Villa Comunale Ovest Largo Rotonda","center":[14.324756,41.050898],"radiusM":36.1,"source":"osm","ref":"way/472819243"},
       {"name":null,"center":[14.329159,41.051861],"radiusM":31.4,"source":"osm","ref":"way/472819245"},
-      {"name":null,"center":[14.352262,41.06864],"radiusM":31,"source":"osm","ref":"way/818131186"}
+      {"name":"Parco Comunale di San Nicola la Strada","center":[14.33088,41.049663],"radiusM":28.8,"source":"osm","ref":"way/1062461659"}
     ],
     "gn-6534256": [
       {"name":null,"center":[14.155196,40.880749],"radiusM":55.4,"source":"osm","ref":"way/448883035"},
@@ -4667,32 +4978,36 @@
       {"name":"Parco Pubblico \"Vasca Castellone\"","center":[14.260702,40.964551],"radiusM":41.5,"source":"osm","ref":"way/359629152"},
       {"name":null,"center":[14.267049,40.982053],"radiusM":67.4,"source":"osm","ref":"way/865680122"},
       {"name":null,"center":[14.276807,40.964526],"radiusM":38.4,"source":"osm","ref":"way/727324156"},
-      {"name":null,"center":[14.252222,40.972902],"radiusM":36.7,"source":"osm","ref":"way/865658879"},
-      {"name":"Villa comunale Domenico Cirillo","center":[14.250547,40.953565],"radiusM":35.2,"source":"osm","ref":"way/297361293"}
+      {"name":null,"center":[14.252222,40.972902],"radiusM":36.7,"source":"osm","ref":"way/865658879"}
     ],
     "gn-6534267": [
       {"name":null,"center":[14.290405,40.884387],"radiusM":106.7,"source":"osm","ref":"way/291405546"},
       {"name":null,"center":[14.285433,40.884861],"radiusM":95.7,"source":"osm","ref":"way/291405251"},
       {"name":null,"center":[14.288525,40.886335],"radiusM":98.9,"source":"osm","ref":"way/291408446"},
-      {"name":null,"center":[14.275719,40.881462],"radiusM":69.7,"source":"osm","ref":"way/291518939"}
+      {"name":null,"center":[14.275719,40.881462],"radiusM":69.7,"source":"osm","ref":"way/291518939"},
+      {"name":"Parco D'Aquino","center":[14.288384,40.890784],"radiusM":58.1,"source":"osm","ref":"way/135704321"},
+      {"name":null,"center":[14.276467,40.884242],"radiusM":45.4,"source":"osm","ref":"way/1032652836"},
+      {"name":null,"center":[14.282212,40.886058],"radiusM":38,"source":"osm","ref":"way/291508598"},
+      {"name":null,"center":[14.283931,40.886779],"radiusM":34.1,"source":"osm","ref":"way/291408456"}
     ],
     "gn-6534268": [
-      {"name":null,"center":[14.344484,40.853461],"radiusM":30,"source":"osm","ref":"way/901205124"},
-      {"name":null,"center":[14.351757,40.86445],"radiusM":35.2,"source":"osm","ref":"way/443112670"},
-      {"name":null,"center":[14.332262,40.871521],"radiusM":31.6,"source":"osm","ref":"way/1290480891"}
+      {"name":null,"center":[14.332262,40.871521],"radiusM":31.6,"source":"osm","ref":"way/1290480891"},
+      {"name":null,"center":[14.338733,40.87011],"radiusM":28.6,"source":"osm","ref":"way/509251894"}
     ],
     "gn-6534275": [
       {"name":"Parco Paolo Borsellino","center":[15.063164,37.562472],"radiusM":42.5,"source":"osm","ref":"way/542436243"}
     ],
     "gn-6534280": [
-      {"name":"Parco delle Cave","center":[9.104191,45.463328],"radiusM":136,"source":"osm","ref":"way/22746526"},
+      {"name":"Parco delle Cave","center":[9.104204,45.4633],"radiusM":134.2,"source":"osm","ref":"way/22746526"},
       {"name":"Parco dei Fontanili","center":[9.104988,45.449948],"radiusM":129.6,"source":"osm","ref":"way/366929911"},
       {"name":"Parco della Vita","center":[9.079192,45.435854],"radiusM":142.7,"source":"osm","ref":"way/746144217"},
       {"name":"Parco Travaglia","center":[9.106261,45.441526],"radiusM":142,"source":"osm","ref":"way/24037503"},
       {"name":"Parco Natura","center":[9.080818,45.447937],"radiusM":66.4,"source":"osm","ref":"relation/7292941"},
       {"name":"Parco Sei Milano","center":[9.113756,45.450017],"radiusM":98.8,"source":"osm","ref":"relation/20195315"},
       {"name":"Parco in memoria delle Vittime Italiane nei Gulag","center":[9.096234,45.455671],"radiusM":68.9,"source":"osm","ref":"way/291207262"},
-      {"name":"Parco della Pace","center":[9.087106,45.452231],"radiusM":87.4,"source":"osm","ref":"way/495912577"}
+      {"name":"Parco della Pace","center":[9.087106,45.452231],"radiusM":87.4,"source":"osm","ref":"way/495912577"},
+      {"name":null,"center":[9.097477,45.4525],"radiusM":35.6,"source":"osm","ref":"way/136615175"},
+      {"name":"Parco Antonio Annarumma","center":[9.117828,45.459166],"radiusM":65.9,"source":"osm","ref":"way/347733813"}
     ],
     "gn-6534284": [
       {"name":"Riserva Naturale della Marcigliana","center":[12.595834,41.993188],"radiusM":487.5,"source":"osm","ref":"way/105289192"},
@@ -4752,7 +5067,7 @@
     "gn-8948704": [
       {"name":"Pista Ciclabile Monteruscello","center":[14.090319,40.868911],"radiusM":32.1,"source":"osm","ref":"way/265454792"},
       {"name":null,"center":[14.090643,40.880994],"radiusM":30.5,"source":"osm","ref":"way/1028182519"},
-      {"name":"Parco pubblico Country Park (way/761603706)","center":[14.078401,40.880042],"radiusM":43.3,"source":"osm","ref":"way/761603706"},
+      {"name":"Parco pubblico Country Park","center":[14.078401,40.880042],"radiusM":43.3,"source":"osm","ref":"way/761603706"},
       {"name":null,"center":[14.079213,40.875394],"radiusM":30.1,"source":"osm","ref":"way/1026858825"},
       {"name":null,"center":[14.09077,40.878418],"radiusM":29.9,"source":"osm","ref":"way/1028182521"},
       {"name":null,"center":[14.089453,40.88076],"radiusM":29.3,"source":"osm","ref":"way/1028182518"},
@@ -4764,7 +5079,11 @@
       {"name":"Parco della Resistenza","center":[9.106996,45.426715],"radiusM":52,"source":"osm","ref":"way/162191276"},
       {"name":null,"center":[9.100802,45.418035],"radiusM":87.4,"source":"osm","ref":"way/1426885009"},
       {"name":null,"center":[9.104573,45.416783],"radiusM":85.5,"source":"osm","ref":"way/202079724"},
-      {"name":"Parco Giorgella","center":[9.112365,45.440389],"radiusM":70.2,"source":"osm","ref":"way/398833392"}
+      {"name":null,"center":[9.109916,45.419179],"radiusM":51.5,"source":"osm","ref":"way/29049854"},
+      {"name":"Parco Via Roma","center":[9.12807,45.406989],"radiusM":35.9,"source":"osm","ref":"way/1161103165"},
+      {"name":null,"center":[9.130018,45.4184],"radiusM":35.1,"source":"osm","ref":"way/1471482902"},
+      {"name":null,"center":[9.112191,45.415242],"radiusM":33.1,"source":"osm","ref":"way/1452820395"},
+      {"name":null,"center":[9.119247,45.411423],"radiusM":33.5,"source":"osm","ref":"way/1452820397"}
     ],
     "gn-8948706": [
       {"name":"Area Attrezzata Demaniale Martogna","center":[12.559655,38.028323],"radiusM":139.4,"source":"osm","ref":"way/404421818"},
@@ -4776,15 +5095,15 @@
       {"name":null,"center":[14.296245,40.887435],"radiusM":78.9,"source":"osm","ref":"way/291405645"},
       {"name":null,"center":[14.302288,40.892332],"radiusM":51.2,"source":"osm","ref":"way/291405693"},
       {"name":null,"center":[14.315322,40.890953],"radiusM":32,"source":"osm","ref":"way/770763037"},
-      {"name":"Parco Michelangelo","center":[14.299044,40.897333],"radiusM":56.6,"source":"osm","ref":"way/817551964"},
       {"name":null,"center":[14.303051,40.891001],"radiusM":45.2,"source":"osm","ref":"way/291405648"},
-      {"name":null,"center":[14.321317,40.903067],"radiusM":33.2,"source":"osm","ref":"way/672525539"}
+      {"name":null,"center":[14.321317,40.903067],"radiusM":33.2,"source":"osm","ref":"way/672525539"},
+      {"name":null,"center":[14.309423,40.895699],"radiusM":29.6,"source":"osm","ref":"way/1473785120"}
     ],
     "gn-8948709": [
       {"name":null,"center":[17.273286,40.523865],"radiusM":36,"source":"osm","ref":"way/408710118"}
     ],
     "gn-9003711": [
-      {"name":"Parco comunale Fabiana Luzzi","center":[16.521165,39.629784],"radiusM":36.6,"source":"osm","ref":"way/552837880"}
+      {"name":"Parco comunale Fabiana Luzzi","center":[16.521186,39.629779],"radiusM":34.7,"source":"osm","ref":"way/552837880"}
     ]
   }
 }
